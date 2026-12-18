@@ -1,5 +1,11 @@
 # STATUS — Oreimo PT-BR
 
+> **PROJETO SUSPENSO (17/12/2026, ≈ 23h, decisão do Mike) e ARQUIVADO no GitHub privado.** Comece por `RETOMADA_COMPLETA_OREIMO.md`
+> (raiz): restauração (ramo `arquivo-completo` + anexos da release `OREIMO_ARQUIVAMENTO_COMPLETO` do repositório privado
+> `Solisfeeld/oreimo-portable-ptbr`), ISOs originais (hashes), patches xdelta3, ambiente, pendências exatas e próximo passo.
+> Pedido: `traducao/AUDITORIA_GLOBAL_06DEZ/PROMPT_MIKE_17DEZ_ARQUIVAMENTO_GITHUB_LIMPEZA.md`. Nada foi aprovado na suspensão.
+
+
 > **17/12/2026 (noite) — auditoria linguística, etapa 2 (10 pontos do Mike):** T-5 confirmado (KIFK_0015A@108 mantida; conferência visual na ISO consolidada); 80 propostas por gravidade (`PROPOSTAS_v2`), 60 de pontuação final (310 conferidas uma a uma), norma do travessão T1–T7 (2.429 ocorrências, 198 para conferir), achado das reticências (D2 usa "......" no meio/fim em ≈ 3.850 lugares, contra o glossário; R-A/B/C), níveis escolares (sem contradição; recomendação A), T-6 com JP/EN/PT, plano L0–L7 (≈ 31.600 falas de leitura; reservas D1 FORA 4.073 + D2 G2 655 / G3 257 dependem do Mike); teste/ferramenta históricos REVERTIDOS (6/6 hashes; adendo em `AG/T5_APROVADO_17DEZ/`); nada aplicado, nenhuma ISO; G-12/G-13 adiados. Pasta: `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/etapa2/LEIA-ME.md`.
 
 > **14/12/2026, 23h17 — DISCO 1 PROMOVIDO (D-D1, autorizado pelo Mike: `traducao/AUDITORIA_GLOBAL_06DEZ/PROMPT_MIKE_14DEZ_DD1_RECONSTRUCAO_D1.md` e `…_PROMOCAO_D1.md`).**

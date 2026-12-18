@@ -1,0 +1,12 @@
+01 integridade exit=0
+02 verificar exit=0
+03 quebras exit=0
+04 roundtrip exit=0
+09 comparacao exit=0
+10 construir exit=0
+10 recursos exit=1
+10 comparacao exit=0
+fontes intactas durante a bateria
+FIM
+(1ª reconstrução: 5.988 arquivos internos, EBOOT, first.dat, envpsp e PARAM iguais; só os 2 PMF diferiram, porque o x264 não repete bytes.
+ construir.py passou a reutilizar build/video_aprovado/; 2ª reconstrução: ISO byte a byte igual à entrega. Ver 10_reconstrucao_comparacao.txt)

@@ -1,5 +1,7 @@
 # Índice de pendências — estado no encerramento da sessão de 01/12/2026
 
+> **17/12/2026, ≈ 23h — PROJETO SUSPENSO e arquivado (GitHub privado). Pendências exatas e próximo passo: `RETOMADA_COMPLETA_OREIMO.md` §7 e §15 (raiz).** As decisões da etapa 2 da auditoria linguística (17/12, 22h30) ficaram INICIADAS, NADA APLICADO.
+
 > **17/12/2026 (noite) — auditoria linguística, etapa 2 (10 pontos do Mike):** T-5 confirmado (KIFK_0015A@108 mantida; conferência visual na ISO consolidada); 80 propostas por gravidade (`PROPOSTAS_v2`), 60 de pontuação final (310 conferidas uma a uma), norma do travessão T1–T7 (2.429 ocorrências, 198 para conferir), achado das reticências (D2 usa "......" no meio/fim em ≈ 3.850 lugares, contra o glossário; R-A/B/C), níveis escolares (sem contradição; recomendação A), T-6 com JP/EN/PT, plano L0–L7 (≈ 31.600 falas de leitura; reservas D1 FORA 4.073 + D2 G2 655 / G3 257 dependem do Mike); teste/ferramenta históricos REVERTIDOS (6/6 hashes; adendo em `AG/T5_APROVADO_17DEZ/`); nada aplicado, nenhuma ISO; G-12/G-13 adiados. Pasta: `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/etapa2/LEIA-ME.md`.
 
 > **15/12/2026 — conferência dos 27 itens:** G-1 APROVADO (E5 D1 84 + D2 53; entra no 22NOV_aq). Pendência nova do G-11: ordem

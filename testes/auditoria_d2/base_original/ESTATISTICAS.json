@@ -1,0 +1,217 @@
+{
+ "leitura_consolidado": {
+  "literal": 2605,
+  "escape CSV": 4,
+  "DIVERGE da fonte": 1
+ },
+ "unidades": 2610,
+ "origem": {
+  "Claude2": 2094,
+  "externa232": 232,
+  "Codex": 284
+ },
+ "conteudo": {
+  "Claude2/revisável": 1417,
+  "Claude2/restrito": 677,
+  "externa232/restrito": 232,
+  "Codex/restrito": 213,
+  "Codex/revisável": 71
+ },
+ "ocorrencias_2610_por_gravidade": {
+  "INFO": 100,
+  "BAIXA": 49,
+  "MEDIA": 39,
+  "BLOQUEANTE": 5,
+  "ALTA": 3
+ },
+ "ocorrencias_2610_por_categoria": {
+  "caixa | ALTA": 1,
+  "caixa | MEDIA": 21,
+  "caixa/¶ | BAIXA": 1,
+  "caracteres | BLOQUEANTE": 1,
+  "caracteres | INFO": 2,
+  "consistencia | BAIXA": 11,
+  "escala | INFO": 4,
+  "fora_do_escopo | MEDIA": 9,
+  "formato_tsv | BLOQUEANTE": 4,
+  "largura | MEDIA": 3,
+  "nomes | BAIXA": 14,
+  "numeros | BAIXA": 5,
+  "origem | ALTA": 1,
+  "pontuacao | BAIXA": 2,
+  "proporcao | BAIXA": 16,
+  "quebra/＿ | INFO": 6,
+  "quebra/＿ | MEDIA": 4,
+  "semantica | ALTA": 1,
+  "semantica | MEDIA": 2,
+  "teste_visual | INFO": 87,
+  "titulo | INFO": 1
+ },
+ "unidades_2610_por_origem_e_gravidade_max": {
+  "Claude2 | BAIXA": 27,
+  "Claude2 | BLOQUEANTE": 1,
+  "Claude2 | INFO": 68,
+  "Claude2 | MEDIA": 5,
+  "Claude2 | nenhuma": 1993,
+  "Codex | ALTA": 1,
+  "Codex | BAIXA": 5,
+  "Codex | BLOQUEANTE": 4,
+  "Codex | INFO": 10,
+  "Codex | MEDIA": 9,
+  "Codex | nenhuma": 255,
+  "externa232 | ALTA": 1,
+  "externa232 | BAIXA": 11,
+  "externa232 | INFO": 9,
+  "externa232 | MEDIA": 21,
+  "externa232 | nenhuma": 190
+ },
+ "layout_2610": {
+  "caixas_1": 2552,
+  "caixas_extras_total": 24,
+  "caixas_2+": 24
+ },
+ "caixas_extras_por_origem": {
+  "externa232": 22,
+  "Claude2": 2
+ },
+ "unidades_por_descricao": {
+  "ALTA | divisão de caixa: CURTA (bloqueia no integrar)": {
+   "externa232": 1
+  },
+  "ALTA | pt-br do consolidado difere da devolução de origem": {
+   "Codex": 1
+  },
+  "ALTA | わたしは、真面目なんですから = 'sou uma garota séria/direita' (não faz isso por safadeza). O PT do conso": {
+   "Codex": 1
+  },
+  "BAIXA | '…' (U+2026) no PT; as 16.376 integradas usam sempre '...'": {
+   "externa232": 2
+  },
+  "BAIXA | a mesma fala JP tem PT diferente em outra unidade das 2.610": {
+   "Claude2": 1,
+   "externa232": 8,
+   "Codex": 2
+  },
+  "BAIXA | nome 'Akagi' no PT sem forma correspondente no JP (sujeito explicitado?)": {
+   "Claude2": 1
+  },
+  "BAIXA | nome 'Kirino' no PT sem forma correspondente no JP (sujeito explicitado?)": {
+   "externa232": 1
+  },
+  "BAIXA | nome 'Kyousuke' no PT sem forma correspondente no JP (sujeito explicitado?)": {
+   "Claude2": 5
+  },
+  "BAIXA | nome do JP (あやせ → Ayase) não aparece no PT (pode ser pronome/vocativo omitido)": {
+   "Claude2": 4
+  },
+  "BAIXA | nome do JP (京介 → Kyousuke) não aparece no PT (pode ser pronome/vocativo omitido)": {
+   "Claude2": 2
+  },
+  "BAIXA | nome do JP (高坂 → Kousaka) não aparece no PT (pode ser pronome/vocativo omitido)": {
+   "externa232": 1
+  },
+  "BAIXA | números em algarismos diferem JP × PT (pode estar por extenso)": {
+   "Claude2": 2,
+   "externa232": 3
+  },
+  "BAIXA | proporção PT/JP atípica (sinal de possível omissão ou acréscimo)": {
+   "Claude2": 13,
+   "Codex": 3
+  },
+  "BAIXA | ¶ no PT força caixa nova (não existe no JP; as integradas não usam) — tecnicamente justifi": {
+   "Claude2": 1
+  },
+  "BLOQUEANTE | glifos fora da fonte do jogo": {
+   "Claude2": 1
+  },
+  "BLOQUEANTE | pt-br gravado com escape CSV (\"…\"\"…\"); lido por split de tab entraria com aspas extras. O ": {
+   "Codex": 4
+  },
+  "INFO | U+3000 dentro de emoticon idêntico ao do JP (token curto; não afeta a quebra)": {
+   "Claude2": 1
+  },
+  "INFO | efeito por caractere/sílaba (≥3 blocos encostados no JP): conferir animação": {
+   "externa232": 2,
+   "Codex": 1,
+   "Claude2": 1
+  },
+  "INFO | emoticon copiado do JP (caracteres japoneses/de meia largura fora do remapeamento)": {
+   "Claude2": 1
+  },
+  "INFO | título longo: o construtor quebra automaticamente em 2 linhas (Histórico)": {
+   "Codex": 1
+  },
+  "INFO | unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)": {
+   "Claude2": 69,
+   "externa232": 9,
+   "Codex": 9
+  },
+  "INFO | ＿ em fronteira de frase/pausa (mesmo uso das integradas que mantêm ＿)": {
+   "Claude2": 2,
+   "externa232": 4
+  },
+  "MEDIA | com ＿, a divisão em caixas é mecânica (a cada 3 linhas), sem a escolha por fim de frase": {
+   "externa232": 2
+  },
+  "MEDIA | conteúdo restrito identificado na leitura: sem revisão semântica": {
+   "Codex": 9
+  },
+  "MEDIA | divisão de caixa: MEIO": {
+   "externa232": 2
+  },
+  "MEDIA | divisão de caixa: REFORMULAR?": {
+   "externa232": 18,
+   "Claude2": 1
+  },
+  "MEDIA | gênero do 店員 sem base no JP: PT 'o vendedor'; o EN diz 'she' (@74 'as she retreated'); a u": {
+   "Claude2": 1
+  },
+  "MEDIA | linha passa da área segura (484) — pode encostar na 1ª estrelinha (x≈426)": {
+   "Claude2": 2,
+   "externa232": 1
+  },
+  "MEDIA | mesmo caso de @69: 'a expressão do vendedor... e ele se recolheu' — EN 'she'; JP sem gêner": {
+   "Claude2": 1
+  },
+  "MEDIA | os ＿ (em fronteira de frase) aumentam o nº de caixas": {
+   "externa232": 1
+  },
+  "MEDIA | ＿ no meio da frase (posição herdada do JP; quebra automática não usada)": {
+   "externa232": 1
+  }
+ },
+ "438": {
+  "revisável": 340,
+  "REVISADA JP×PT": 340,
+  "restrito": 98,
+  "NÃO REVISADA": 98
+ },
+ "232_tecnico_frescura_x_excel": {
+  "excel_bloqueante": 130,
+  "excel_caixas_extras": 61,
+  "frescura_bloqueante": 0,
+  "frescura_caixas_extras": 22
+ },
+ "ocorrencias_438_por_descricao": {
+  "INFO | ＿ em fronteira de frase/pausa (mesmo uso das integradas que mantêm ＿)": 5,
+  "INFO | unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)": 6,
+  "MEDIA | ＿ no meio da frase (posição herdada do JP; quebra automática não usada)": 2,
+  "BAIXA | nome do JP (京介 → Kyousuke) não aparece no PT (pode ser pronome/vocativo omitido)": 2,
+  "BAIXA | nome 'Kyousuke' no PT sem forma correspondente no JP (sujeito explicitado?)": 1,
+  "MEDIA | divisão de caixa: REFORMULAR?": 3,
+  "BAIXA | proporção PT/JP atípica (sinal de possível omissão ou acréscimo)": 1,
+  "BAIXA | números em algarismos diferem JP × PT (pode estar por extenso)": 1,
+  "INFO | efeito por caractere/sílaba (≥3 blocos encostados no JP): conferir animação": 1,
+  "MEDIA | linha passa da área segura (484) — pode encostar na 1ª estrelinha (x≈426)": 1
+ },
+ "revisao_semantica": {
+  "Claude2 | OK": 1409,
+  "Claude2 | OK-NOTA": 6,
+  "Codex | OK": 70,
+  "Codex | DIVERGENCIA": 1,
+  "Claude2 | DUVIDA": 2
+ },
+ "arquivos_protegidos": 490,
+ "arquivos_protegidos_alterados": [],
+ "sha256_consolidado": "1c8d9520803ea09a9e73cef38e3c1cbb675eb45534e3d5d8eac6599dea49a03b"
+}

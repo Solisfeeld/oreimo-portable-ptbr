@@ -1,0 +1,14 @@
+sg_hint_good.gim JP arquivo 639 gim 1296 b'MIG.00.1PSP\x00' {'img': {'fmt': 4, 'order': 1, 'w': 64, 'h': 32, 'bpp': 4, 'pitch': 16, 'hal': 8, 'tam': 1104}, 'pal': {'fmt': 3, 'order': 0, 'w': 16, 'h': 1, 'bpp': 32, 'pitch': 16, 'hal': 1, 'tam': 144}}
+sg_hint_good.gim EN arquivo 639 gim 1296 b'MIG.00.1PSP\x00' {'img': {'fmt': 4, 'order': 1, 'w': 64, 'h': 32, 'bpp': 4, 'pitch': 16, 'hal': 8, 'tam': 1104}, 'pal': {'fmt': 3, 'order': 0, 'w': 16, 'h': 1, 'bpp': 32, 'pitch': 16, 'hal': 1, 'tam': 144}}
+sg_hint_good.gim PT arquivo 1553 gim 3280 b'MIG.00.1PSP\x00' {'img': {'fmt': 5, 'order': 1, 'w': 64, 'h': 32, 'bpp': 8, 'pitch': 16, 'hal': 8, 'tam': 2128}, 'pal': {'fmt': 3, 'order': 0, 'w': 256, 'h': 1, 'bpp': 32, 'pitch': 16, 'hal': 8, 'tam': 1104}}
+sg_hint_bad.gim JP arquivo 604 gim 1296 b'MIG.00.1PSP\x00' {'img': {'fmt': 4, 'order': 1, 'w': 64, 'h': 32, 'bpp': 4, 'pitch': 16, 'hal': 8, 'tam': 1104}, 'pal': {'fmt': 3, 'order': 0, 'w': 16, 'h': 1, 'bpp': 32, 'pitch': 16, 'hal': 1, 'tam': 144}}
+sg_hint_bad.gim EN arquivo 604 gim 1296 b'MIG.00.1PSP\x00' {'img': {'fmt': 4, 'order': 1, 'w': 64, 'h': 32, 'bpp': 4, 'pitch': 16, 'hal': 8, 'tam': 1104}, 'pal': {'fmt': 3, 'order': 0, 'w': 16, 'h': 1, 'bpp': 32, 'pitch': 16, 'hal': 1, 'tam': 144}}
+sg_hint_bad.gim PT arquivo 1863 gim 3280 b'MIG.00.1PSP\x00' {'img': {'fmt': 5, 'order': 1, 'w': 64, 'h': 32, 'bpp': 8, 'pitch': 16, 'hal': 8, 'tam': 2128}, 'pal': {'fmt': 3, 'order': 0, 'w': 256, 'h': 1, 'bpp': 32, 'pitch': 16, 'hal': 8, 'tam': 1104}}
+
+sg_hint_good.gim JP (32, 64, 4) cores 16 alfa>0 x 0 63 y 0 26 | alfa>=128 x 0 60 y 0 26 | px alfa>0 1007 | borda toca: esq 5 dir 2 topo 11 base 0
+sg_hint_good.gim PT (32, 64, 4) cores 181 alfa>0 x 0 63 y 0 26 | alfa>=128 x 0 60 y 0 26 | px alfa>0 1015 | borda toca: esq 5 dir 2 topo 11 base 0
+  pixels com alfa>0 fora da área JP: 8  pixels iguais ao JP: 1607 de 2048
+  coração+pincel x>=46 idêntico: True
+sg_hint_bad.gim JP (32, 64, 4) cores 16 alfa>0 x 0 63 y 0 26 | alfa>=128 x 0 60 y 0 26 | px alfa>0 1073 | borda toca: esq 6 dir 3 topo 48 base 0
+sg_hint_bad.gim PT (32, 64, 4) cores 237 alfa>0 x 0 63 y 0 26 | alfa>=128 x 0 60 y 0 26 | px alfa>0 1083 | borda toca: esq 6 dir 3 topo 48 base 0
+  pixels com alfa>0 fora da área JP: 10  pixels iguais ao JP: 1486 de 2048

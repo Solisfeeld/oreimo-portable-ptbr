@@ -4,6 +4,11 @@ Tradução brasileira nova de *Ore no Imouto ga Konna ni Kawaii Wake ga Nai
 Portable ga Tsuzuku Wake ga Nai*, **a partir do japonês**. Leia antes de agir:
 `STATUS.md` (onde paramos), `FORMATOS.md` (formatos), `GLOSSARIO.md` (estilo).
 
+> **PROJETO SUSPENSO (17/12/2026, ≈ 23h, decisão do Mike) e ARQUIVADO no GitHub privado.** Comece por `RETOMADA_COMPLETA_OREIMO.md`
+> (raiz): restauração (ramo `arquivo-completo` + anexos da release `OREIMO_ARQUIVAMENTO_COMPLETO` do repositório privado
+> `Solisfeeld/oreimo-portable-ptbr`), ISOs originais (hashes), patches xdelta3, ambiente, pendências exatas e próximo passo.
+> Pedido: `traducao/AUDITORIA_GLOBAL_06DEZ/PROMPT_MIKE_17DEZ_ARQUIVAMENTO_GITHUB_LIMPEZA.md`. Nada foi aprovado na suspensão.
+
 ## Estado vigente e retomada (atualizado em 06/12/2026)
 
 * **Começar por:** `PROMPT_RETOMADA_06DEZ.md` (raiz) → `traducao/PREPARACAO_FINAL_21NOV/CHECKPOINT_06DEZ_ETAPA_E.md` (etapa atual) →

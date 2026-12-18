@@ -1,0 +1,10 @@
+do/ram_conversa_jp.bin tabelas [('0x8e027d4', '0x8e02ff0', '0x8e031d0', '0x78')]
+   hint_bad 0x8e0bc90 vt 0x8a84930 tam 64 32 util 64 32 stride 32 fmt 4 pal 0x8e05700 cores 16 palfmt 3 flags 0x411
+   hint_good 0x8e056d0 vt 0x8a84930 tam 64 32 util 64 32 stride 32 fmt 4 pal 0x8e27c40 cores 16 palfmt 3 flags 0x51
+   systex 0x8e03630 vt 0x8a84930 tam 128 64 util 128 56 stride 128 fmt 5 pal 0x8e036c0 cores 256 palfmt 3 flags 0x61
+   go 0x8e09f70 vt 0x8a84930 tam 64 64 util 64 40 stride 64 fmt 5 pal 0x8e0bcc0 cores 256 palfmt 3 flags 0x21
+do/ram_conversa_pt.bin tabelas [('0x8bcb9e4', '0x8bd1890', '0x8bd1a70', '0x78')]
+   hint_bad 0x8ca9a90 vt 0x8a84930 tam 64 32 util 64 32 stride 64 fmt 5 pal 0x8c5fac0 cores 256 palfmt 3 flags 0x411
+   hint_good 0x8c5fa90 vt 0x8a84930 tam 64 32 util 64 32 stride 64 fmt 5 pal 0x8c60340 cores 256 palfmt 3 flags 0x411
+   systex 0x8cabdf0 vt 0x8a84930 tam 128 64 util 128 56 stride 128 fmt 5 pal 0x8cac2c0 cores 256 palfmt 3 flags 0x21
+   go 0x8bd2a20 vt 0x8a84930 tam 64 64 util 64 40 stride 64 fmt 5 pal 0x8ca9ac0 cores 256 palfmt 3 flags 0x221

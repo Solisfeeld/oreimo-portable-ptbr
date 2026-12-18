@@ -1,0 +1,48 @@
+A: OK
+14/12 22:38:55 guarda iniciado (pid 45777); preparo 15/12 00:45, encerramento 01:00, limite 01:05
+14/12 22:38:59 LOTE_FIM sid 45752 log testes/visuais/_teste_guarda_tmp/lA1.log: com marca «LOTE FAKE TERMINOU»
+14/12 22:39:01 LANÇADO da fila: testes/visuais/_teste_guarda_tmp/lA2.log (rc 0) lançado em segundo plano: log testes/visuais/_teste_guarda_tmp/lA2.log (SID 45808)
+14/12 22:39:05 LOTE_FIM sid 45808 log testes/visuais/_teste_guarda_tmp/lA2.log: com marca «LOTE FAKE TERMINOU»
+14/12 22:39:08 FIM_DO_DIA: lotes concluídos e fila vazia; processos restantes 0; inibidores 0
+----
+B: OK
+14/12 22:39:10 guarda iniciado (pid 45903); preparo 15/12 00:45, encerramento 01:00, limite 01:05
+14/12 22:39:12 LOTE_FIM sid 45877 log testes/visuais/_teste_guarda_tmp/lB.log: SEM marca de fim (falha, morte ou encerramento prematuro)
+14/12 22:39:15 FIM_DO_DIA: lotes concluídos e fila vazia; processos restantes 0; inibidores 0
+----
+C: OK
+14/12 22:39:17 guarda iniciado (pid 45961); preparo 15/12 00:45, encerramento 01:00, limite 01:05
+14/12 22:39:23 LOTE_FIM sid 45936 log testes/visuais/_teste_guarda_tmp/lC.log: SEM marca de fim (falha, morte ou encerramento prematuro)
+14/12 22:39:26 FIM_DO_DIA: lotes concluídos e fila vazia; processos restantes 0; inibidores 0
+----
+D: OK
+14/12 22:39:28 guarda iniciado (pid 46021); preparo 15/12 00:45, encerramento 01:00, limite 01:05
+14/12 22:39:37 SEM_PROGRESSO sid 45996: logs parados há 0 min
+14/12 22:39:39 LOTE_FIM sid 45996 log testes/visuais/_teste_guarda_tmp/lD.log: SEM marca de fim (falha, morte ou encerramento prematuro)
+14/12 22:39:42 FIM_DO_DIA: lotes concluídos e fila vazia; processos restantes 0; inibidores 0
+----
+E: OK (sessão 46084 e inibidor liberados)
+15/12 00:44:52 guarda iniciado (pid 46118); preparo 15/12 00:45, encerramento 00:45, limite 00:45
+15/12 00:44:52 PARAR_LOTE criado: a próxima partida (p2, ≈ 28 min) passaria de 01h00 (atual p1: faltam ≈ 28 min)
+15/12 00:45:20 ENCERRANDO sessão 46084 (3 processos): horário (00:45:20); partida em andamento: p1
+15/12 00:45:20 sessão 46084 encerrada
+15/12 00:45:23 FIM_DO_DIA: limite de horário com partida em andamento (interrompida com o cartão quieto); processos restantes 0; inibidores 0
+----
+F: OK
+15/12 00:20:01 guarda iniciado (pid 46274); preparo 15/12 00:45, encerramento 01:00, limite 01:05
+15/12 00:20:01 PARAR_LOTE criado: a próxima partida (p2, ≈ 28 min) passaria de 01h00 (atual p1: faltam ≈ 28 min)
+15/12 00:20:07 LOTE_FIM sid 46249 log testes/visuais/_teste_guarda_tmp/lF.log: com marca «00:20:06 PARAR_LOTE: lote interrompido antes de p2»
+15/12 00:20:10 FIM_DO_DIA: lotes concluídos e fila vazia; processos restantes 0; inibidores 0
+----
+G: OK (guarda pid 46344 líder da própria sessão; esta shell na sessão 45736)
+14/12 22:40:29 guarda iniciado (pid 46344); preparo 15/12 00:45, encerramento 01:00, limite 01:05
+14/12 22:40:45 LOTE_FIM sid 46318 log testes/visuais/_teste_guarda_tmp/lG.log: com marca «LOTE FAKE TERMINOU»
+14/12 22:40:48 FIM_DO_DIA: lotes concluídos e fila vazia; processos restantes 0; inibidores 0
+----
+H: OK
+I: OK (pid velho 46428 → guarda novo 46465)
+14/12 22:40:50 guarda iniciado (pid 46465); preparo 15/12 00:45, encerramento 01:00, limite 01:05
+14/12 22:40:56 LOTE_FIM sid 46435 log testes/visuais/_teste_guarda_tmp/lI.log: com marca «LOTE FAKE TERMINOU»
+14/12 22:40:59 FIM_DO_DIA: lotes concluídos e fila vazia; processos restantes 0; inibidores 0
+----
+J: OK (agora simulado 15/12 00:10; atual p2; início 14/12 23:51; faltam ≈ 7 min)

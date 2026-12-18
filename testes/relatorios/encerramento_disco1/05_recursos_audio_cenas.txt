@@ -1,0 +1,26 @@
+[OK ] G1 mesma árvore de arquivos internos da ISO base — 5988 arquivos internos
+[OK ] G2 todo GIM abre e decodifica — 13650 texturas; {5: 13648, 3: 2}
+[OK ] G3 mesmas dimensões e formato do JP — 13649 comparadas; 1 sem par no JP; []
+     diferentes do EN por tipo: {'gim': 836, 'obj.gz': 299, 'gim.gz': 10, 'dat': 1, 'txt': 1}
+[OK ] G4 só imagens, scripts e tabelas mudaram — 1147 arquivos internos; []
+[OK ] A1 bgm.awb idêntico ao JP e ao EN — 53,966,280 bytes
+[OK ] A1 comment.awb idêntico ao JP e ao EN — 40,686,692 bytes
+[OK ] A1 music.awb idêntico ao JP e ao EN — 55,615,656 bytes
+[OK ] A1 se.awb idêntico ao JP e ao EN — 9,254,538 bytes
+[OK ] A1 voice.awb idêntico ao JP e ao EN — 857,504,644 bytes
+[OK ] A2 HCA internos idênticos ao JP e ao EN — 713 arquivos
+[OK ] A3 OIP_OP.pmf idêntico ao JP 
+[OK ] A3 OIP_ED.pmf idêntico ao JP 
+[OK ] A4 OIP_GEB01: áudio idêntico ao JP, pack a pack — 297 packs
+[OK ] A4 OIP_GEB02: áudio idêntico ao JP, pack a pack — 222 packs
+[OK ] C1 cenas: blocos, ids de voz e saltos iguais aos do JP — 300 cenas, 18132 ids de voz, 50 caixas de continuação; []
+     cenas com o OBJ do EN (não traduzidas de propósito): []
+[OK ] C2 nenhuma cena de jogo ficou com o OBJ do EN — []
+     falas com caractere japonês no corpo: 15 em 3 cenas [('AASTARTPOINT', 13), ('DSAO_0009G', 1), ('DSAO_0010A', 1)]
+[OK ] M1 recursos aprovados idênticos ao manifesto — 1151 arquivos; []
+
+RESUMO: 17/17 verificações OK
+
+real	7m21,070s
+user	7m17,496s
+sys	0m2,634s
