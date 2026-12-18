@@ -1,0 +1,13 @@
+{
+ "descricao": "Composição limpa do 'Pegou!' (ORN149, 02/12; aprovado pelo Mike 03/12). Script: scripts/podre_pegou_limpo_02dez.py",
+ "camadas": "camadas/camadas_polidas_149.npz (forma, letra, plano) = traducao/PROPAGACAO_PEGOU_V12_17NOV/correcao_cor_29nov/lote_final_30nov/camadas_d2/camadas_polidas_149.npz (idênticas nos 54 Records do D2)",
+ "cut_in_aprovado_fonte_dos_opacos": "traducao/PROPAGACAO_PEGOU_V12_17NOV/correcao_cor_29nov/lote_final_c_30nov/D2/CUT_ORN149.png (md5 f1cc52eb59366a8d19b701592e61ecd9)",
+ "opacos": "forma >= 0.999 -> bytes do cut aprovado (3421 px)",
+ "sombra": {"origem": "ferramentas/disco2_imagens._referencia() (= o compositor _compor_get_d2 do disco)", "dx": 2, "dy": 2, "sigma": 0.4,
+            "intensidade": 0.5122782125511791, "cor_0a1": [0.5050271071263425, 0.4965859751146962, 0.49447819329614323],
+            "cor_0a255": [128.8, 126.6, 126.1], "blur": "cv2.GaussianBlur(np.roll(np.roll(forma, dy, 0), dx, 1), (0,0), sigma), borda padrão (REFLECT_101)"},
+ "contorno_parcial": {"cor": [255, 254, 254], "formula": "Pegou_pm = forma*C + (1 - forma)*s*S ; alfa = forma + (1 - forma)*s ; s = intensidade*blur*(1 - forma)"},
+ "contraformas": {"regra": "componentes (8-viz.) com modelo - min_pré-mult_56_cortes > 25 em >= 3 px e alfa mediano >= 250", "valor": "mediana px a px dos 56 cut-ins do D2 com R=G=B=média (tom neutralizado)", "px": 22, "locais_yx": [[93, 102], [98, 39]]},
+ "composicao": "cut_pm = Pegou_pm + (1 - alfa_Pegou) * icone_pm ; opacos = bytes do cut aprovado",
+ "quantizacao": "podre_derivados_definitivos_02dez.paleta_refinada: cores dos px opacos fixas (49) + vagas gulosas (207) + trocas de vagas minimizando soma n*erro^2; transparente (221,0,0,0)"
+}

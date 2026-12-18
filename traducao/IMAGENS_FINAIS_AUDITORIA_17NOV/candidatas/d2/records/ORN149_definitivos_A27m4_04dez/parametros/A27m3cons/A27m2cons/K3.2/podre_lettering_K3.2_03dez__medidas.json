@@ -1,0 +1,1280 @@
+{
+ "descricao": "ORN149 PODRE — acabamento final da K3.1 (03/12, EXPERIMENTAL; nada formalizado). Pasta nova: candidatas/d2/records/podre_lettering_K3.2_03dez/",
+ "regra_dos_canais": "ORN149 PODRE — classificação e correção LOCALIZADA dos canais vermelhos entre letras (03/12). Módulo; não grava nada sozinho.\n\nContexto: o render (podre_refino_vortice_02dez.espacos_confinados, aprovado em 02/12) reduz o contorno vermelho, dentro dos vãos entre\nletras, a um filete de ~1 px; o resto do vão mostra os fios do vórtice. Onde o vão é estreito e o fio do vórtice passa numa faixa\ntransparente, sobra alfa baixo no meio do canal.\n\nRégua = ROTTEN original (EN), medida na mesma geometria (largura do canal w = d1 + d2, distâncias do centro do px à letra mais próxima e\nà 2ª mais próxima, máscaras 8×): w < 3 px → alfa mínimo 191 (nenhum < 128); 3 ≤ w < 4 → mínimo 104; w ≥ 4 → fios transparentes\naparecem naturalmente (mínimo 31 a 4–5 px; 0 acima).\n\nClasses (px fora das letras, alfa < 191, com a 2ª letra a ≤ 4 px):\n  antisserrilhado   — cobertura de letra > 0,02 (borda da própria letra)                                      → preserva\n  quantizacao       — |alfa final − alfa calculado pelo render| > 16                                             → corrige p/ o calculado\n  boca_do_canal     — o componente de alfa < 128 (8-conexo: os fios correm na diagonal) alcança a saída do canal (w ≥ 4,5 ou 2ª letra > 4 px) → preserva (fio do vórtice)\n  fio_largo         — w ≥ 4                                                                                         → preserva (fio do vórtice)\n  transicao_contorno— alfa ≥ mínimo do ROTTEN para a largura − MARGEM (24)                                          → preserva\n  descontinuidade   — filete presente (h > 0), componente fechado, abaixo da faixa                                  → corrige\n  furo              — sem filete (h = 0), componente fechado, w < 4, abaixo da faixa                                 → corrige\nCorreção: média ponderada por alfa dos vizinhos 8-conexos de contorno vermelho puro (R ≥ 200, G e B ≤ 16, alfa ≥ 128) que não são\nletra nem defeito (se não houver: (239,0,0,255)),\nlevada à cor mais próxima já existente na paleta da imagem (sem cor nova). Um px por vez, lista explícita no JSON.",
+ "K3_1_sha256": "a024256e6bc0b0860a3cf6ea108c824f9eea15006716c7f8b7f25ccda280aa32",
+ "J_sha256": "cb832959609bc12658399c0a4728589d3b0e64f4bde45fc55cc0f3c9bbe6cb40",
+ "busca_D": [
+  {
+   "s": 1.1,
+   "asp": 1.25,
+   "th": 8,
+   "base": 48.5,
+   "peso": 4.6,
+   "D_alt": 29.75,
+   "D_larg": 16.88,
+   "D_traco": 4.5,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     2.183,
+     3.493
+    ],
+    "D–R": [
+     1.912,
+     3.344
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 355.8,
+   "D_caveira": 1.94,
+   "R_mao": 2.85
+  },
+  {
+   "s": 1.12,
+   "asp": 1.2,
+   "th": 8,
+   "base": 48.5,
+   "peso": 4.6,
+   "D_alt": 29.38,
+   "D_larg": 17.5,
+   "D_traco": 4.37,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     2.795,
+     3.958
+    ],
+    "D–R": [
+     1.941,
+     3.375
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 338.4,
+   "D_caveira": 2.03,
+   "R_mao": 3.58
+  },
+  {
+   "s": 1.12,
+   "asp": 1.2,
+   "th": 10,
+   "base": 48.5,
+   "peso": 4.6,
+   "D_alt": 29.62,
+   "D_larg": 16.75,
+   "D_traco": 4.37,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     2.25,
+     3.539
+    ],
+    "D–R": [
+     1.858,
+     3.224
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 346.5,
+   "D_caveira": 2.03,
+   "R_mao": 3.21
+  },
+  {
+   "s": 1.12,
+   "asp": 1.2,
+   "th": 8,
+   "base": 48.0,
+   "peso": 4.6,
+   "D_alt": 29.38,
+   "D_larg": 17.5,
+   "D_traco": 4.37,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     2.25,
+     3.534
+    ],
+    "D–R": [
+     1.941,
+     3.414
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 347.8,
+   "D_caveira": 2.05,
+   "R_mao": 2.97
+  },
+  {
+   "s": 1.12,
+   "asp": 1.2,
+   "th": 8,
+   "base": 49.0,
+   "peso": 4.6,
+   "D_alt": 29.38,
+   "D_larg": 17.5,
+   "D_traco": 4.37,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     3.384,
+     4.329
+    ],
+    "D–R": [
+     1.912,
+     3.345
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 328.5,
+   "D_caveira": 2.05,
+   "R_mao": 4.19
+  },
+  {
+   "s": 1.14,
+   "asp": 1.15,
+   "th": 8,
+   "base": 48.5,
+   "peso": 4.6,
+   "D_alt": 29.38,
+   "D_larg": 18.25,
+   "D_traco": 4.5,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     3.041,
+     4.116
+    ],
+    "D–R": [
+     1.941,
+     3.491
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 326.3,
+   "D_caveira": 2.03,
+   "R_mao": 4.19
+  },
+  {
+   "s": 1.1,
+   "asp": 1.25,
+   "th": 8,
+   "base": 48.0,
+   "peso": 4.6,
+   "D_alt": 29.75,
+   "D_larg": 16.88,
+   "D_traco": 4.5,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     1.75,
+     3.142
+    ],
+    "D–R": [
+     1.912,
+     3.378
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 361.2,
+   "D_caveira": 2.03,
+   "R_mao": 2.37
+  },
+  {
+   "s": 1.1,
+   "asp": 1.25,
+   "th": 8,
+   "base": 47.5,
+   "peso": 4.6,
+   "D_alt": 29.75,
+   "D_larg": 16.88,
+   "D_traco": 4.5,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     1.79,
+     3.211
+    ],
+    "D–R": [
+     1.846,
+     3.305
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 359.5,
+   "D_caveira": 2.47,
+   "R_mao": 2.25
+  },
+  {
+   "s": 1.1,
+   "asp": 1.25,
+   "th": 8,
+   "base": 47.0,
+   "peso": 4.6,
+   "D_alt": 29.75,
+   "D_larg": 16.88,
+   "D_traco": 4.5,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     1.741,
+     3.171
+    ],
+    "D–R": [
+     1.904,
+     3.349
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 357.3,
+   "D_caveira": 2.83,
+   "R_mao": 2.14
+  },
+  {
+   "s": 1.1,
+   "asp": 1.25,
+   "th": 10,
+   "base": 48.0,
+   "peso": 4.6,
+   "D_alt": 29.88,
+   "D_larg": 16.25,
+   "D_traco": 4.5,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     1.75,
+     3.136
+    ],
+    "D–R": [
+     1.941,
+     3.262
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 357.7,
+   "D_caveira": 2.23,
+   "R_mao": 2.61
+  },
+  {
+   "s": 1.1,
+   "asp": 1.25,
+   "th": 6,
+   "base": 48.0,
+   "peso": 4.6,
+   "D_alt": 29.75,
+   "D_larg": 17.62,
+   "D_traco": 4.5,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     2.14,
+     3.46
+    ],
+    "D–R": [
+     1.892,
+     3.436
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 358.7,
+   "D_caveira": 1.94,
+   "R_mao": 2.49
+  },
+  {
+   "s": 1.08,
+   "asp": 1.25,
+   "th": 8,
+   "base": 48.0,
+   "peso": 4.6,
+   "D_alt": 29.12,
+   "D_larg": 16.62,
+   "D_traco": 4.5,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     1.754,
+     3.119
+    ],
+    "D–R": [
+     1.912,
+     3.326
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 364.6,
+   "D_caveira": 1.88,
+   "R_mao": 2.25
+  }
+ ],
+ "busca_alvo_O_D": [
+  {
+   "alvo_menor_D": 1.85,
+   "alvo_menor_R": 1.85,
+   "base_D": 47.0,
+   "D_alt": 29.75,
+   "D_larg": 16.88,
+   "D_traco": 4.5,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     1.741,
+     3.171
+    ],
+    "D–R": [
+     1.904,
+     3.349
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 357.3,
+   "D_caveira": 2.83,
+   "R_mao": 2.14,
+   "pequeno_antes_dos_canais": {
+    "P–O": 110.9,
+    "O–D": 144.8,
+    "D–R": 69.8,
+    "R–E": 124.2
+   }
+  },
+  {
+   "alvo_menor_D": 2.0,
+   "alvo_menor_R": 1.85,
+   "base_D": 47.0,
+   "D_alt": 29.75,
+   "D_larg": 16.88,
+   "D_traco": 4.5,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     1.858,
+     3.277
+    ],
+    "D–R": [
+     1.904,
+     3.349
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 355.2,
+   "D_caveira": 2.92,
+   "R_mao": 2.25,
+   "pequeno_antes_dos_canais": {
+    "P–O": 110.9,
+    "O–D": 141.7,
+    "D–R": 73.3,
+    "R–E": 123.8
+   }
+  },
+  {
+   "alvo_menor_D": 2.1,
+   "alvo_menor_R": 1.85,
+   "base_D": 47.0,
+   "D_alt": 29.75,
+   "D_larg": 16.88,
+   "D_traco": 4.5,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     1.976,
+     3.382
+    ],
+    "D–R": [
+     1.904,
+     3.349
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 353.0,
+   "D_caveira": 3.01,
+   "R_mao": 2.37,
+   "pequeno_antes_dos_canais": {
+    "P–O": 110.9,
+    "O–D": 132.8,
+    "D–R": 78.1,
+    "R–E": 137.7
+   }
+  },
+  {
+   "alvo_menor_D": 2.0,
+   "alvo_menor_R": 2.0,
+   "base_D": 47.0,
+   "D_alt": 29.75,
+   "D_larg": 16.88,
+   "D_traco": 4.5,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     1.858,
+     3.277
+    ],
+    "D–R": [
+     2.019,
+     3.462
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 352.7,
+   "D_caveira": 2.92,
+   "R_mao": 2.37,
+   "pequeno_antes_dos_canais": {
+    "P–O": 110.9,
+    "O–D": 141.7,
+    "D–R": 75.6,
+    "R–E": 137.7
+   }
+  },
+  {
+   "alvo_menor_D": 2.0,
+   "alvo_menor_R": 1.85,
+   "base_D": 47.5,
+   "D_alt": 29.75,
+   "D_larg": 16.88,
+   "D_traco": 4.5,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     1.912,
+     3.318
+    ],
+    "D–R": [
+     1.846,
+     3.305
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 357.3,
+   "D_caveira": 2.56,
+   "R_mao": 2.37,
+   "pequeno_antes_dos_canais": {
+    "P–O": 110.9,
+    "O–D": 144.8,
+    "D–R": 90.3,
+    "R–E": 137.7
+   }
+  }
+ ],
+ "escolha_D": {
+  "spec": {
+   "s": 1.1,
+   "asp": 1.25,
+   "th": 8,
+   "base": 47.0,
+   "peso": 4.6,
+   "alvo_menor": 2.1
+  },
+  "motivo": "D de 32,1 → 29,75 px (91 % do P; K3.1 98 %), traço 5,0 → 4,5 (P 4,78), mesma inclinação; base 48,5 → 47,0 e alvo de menor distância O–D 1,85 → 2,1 px: afasta o D da caveira (1,9 → 3,0 px; ROTTEN ~4) e equilibra os vãos do pequeno (pior vão 137,7, igual ao da K3.1.1) sem perder o miolo. Variantes testadas em medidas.json → busca_D e busca_alvo_O_D.",
+  "K3_1": {
+   "D_alt": 32.12,
+   "D_larg": 18.38,
+   "D_traco": 5.0,
+   "vaos": {
+    "P–O": [
+     1.858,
+     4.481
+    ],
+    "O–D": [
+     2.14,
+     3.546
+    ],
+    "D–R": [
+     1.904,
+     3.386
+    ],
+    "R–E": [
+     1.668,
+     4.054
+    ]
+   },
+   "miolo_px2": 341.5,
+   "D_caveira": 1.86,
+   "R_mao": 3.82
+  },
+  "J": {
+   "D_alt": 28.0,
+   "D_larg": 20.0,
+   "D_traco": 4.51,
+   "vaos": {
+    "P–O": [
+     1.7,
+     4.571
+    ],
+    "O–D": [
+     1.976,
+     3.41
+    ],
+    "D–R": [
+     1.668,
+     3.566
+    ],
+    "R–E": [
+     1.458,
+     3.889
+    ]
+   },
+   "miolo_px2": 196.7,
+   "D_caveira": 6.82,
+   "R_mao": 8.62
+  }
+ },
+ "J_canais_mesma_regra_so_registro": {
+  "resumo": {
+   "fio_largo": 22,
+   "boca_do_canal": 37,
+   "descontinuidade": 4,
+   "transicao_contorno": 9,
+   "antisserrilhado": 1
+  },
+  "defeitos": [
+   {
+    "y": 23,
+    "x": 70,
+    "rgba": [
+     241,
+     0,
+     0,
+     112
+    ],
+    "classe": "descontinuidade",
+    "largura_px": 1.79,
+    "d1": 0.84,
+    "d2": 0.95,
+    "filete_h": 0.41,
+    "alfa_calculado": 111.0,
+    "minimo_rotten_para_a_largura": 191,
+    "componente_aberto": false
+   },
+   {
+    "y": 28,
+    "x": 83,
+    "rgba": [
+     241,
+     0,
+     0,
+     112
+    ],
+    "classe": "descontinuidade",
+    "largura_px": 2.64,
+    "d1": 1.12,
+    "d2": 1.51,
+    "filete_h": 0.41,
+    "alfa_calculado": 111.0,
+    "minimo_rotten_para_a_largura": 191,
+    "componente_aberto": false
+   },
+   {
+    "y": 29,
+    "x": 83,
+    "rgba": [
+     241,
+     1,
+     1,
+     149
+    ],
+    "classe": "descontinuidade",
+    "largura_px": 2.5,
+    "d1": 1.15,
+    "d2": 1.35,
+    "filete_h": 0.41,
+    "alfa_calculado": 148.0,
+    "minimo_rotten_para_a_largura": 191,
+    "componente_aberto": false
+   },
+   {
+    "y": 51,
+    "x": 106,
+    "rgba": [
+     239,
+     0,
+     0,
+     147
+    ],
+    "classe": "descontinuidade",
+    "largura_px": 2.48,
+    "d1": 1.23,
+    "d2": 1.25,
+    "filete_h": 0.41,
+    "alfa_calculado": 147.0,
+    "minimo_rotten_para_a_largura": 191,
+    "componente_aberto": false
+   }
+  ]
+ },
+ "K3.1.1": {
+  "hierarquia_P_D": {
+   "alt_D_sobre_P": 0.981,
+   "traco_D_sobre_P": 1.046,
+   "area_D_sobre_P": 1.08
+  },
+  "vaos": {
+   "P–O": {
+    "menor": 1.858,
+    "vao_medio": 4.481,
+    "linhas_comuns_px": 20.25
+   },
+   "O–D": {
+    "menor": 2.14,
+    "vao_medio": 3.546,
+    "linhas_comuns_px": 21.75
+   },
+   "D–R": {
+    "menor": 1.904,
+    "vao_medio": 3.386,
+    "linhas_comuns_px": 11.25
+   },
+   "R–E": {
+    "menor": 1.668,
+    "vao_medio": 4.054,
+    "linhas_comuns_px": 15.0
+   }
+  },
+  "proximidade_px": {
+   "P": {
+    "personagem": 0.88,
+    "caveira": 12.48
+   },
+   "O": {
+    "personagem": 13.02,
+    "caveira": 3.62
+   },
+   "D": {
+    "personagem": 9.38,
+    "caveira": 1.86
+   },
+   "R": {
+    "personagem": 3.82,
+    "caveira": 12.89
+   },
+   "E": {
+    "personagem": 13.3,
+    "caveira": 26.72
+   }
+  },
+  "ocupacao_miolo": {
+   "massa_de_letra_px2": 341.5,
+   "px_brancos_no_icone": 298,
+   "px_brancos_no_cutin": 295
+  },
+  "px_diferentes": {
+   "K3_1": 8,
+   "J": 2009
+  },
+  "fora_das_regioes_identico_a_J": true,
+  "regioes_protegidas_identicas_a_J": {
+   "personagem": true,
+   "caveira": true,
+   "copia_EN": true,
+   "juncao": true,
+   "pe_do_P": true,
+   "fumaca_P_anexo22": true
+  },
+  "paleta": {
+   "cores": 256,
+   "ate_256": true
+  },
+  "ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  },
+  "defeitos": {
+   "brancos_soltos": 0,
+   "buracos_1px": 0,
+   "picos_luminancia": [],
+   "alfa_parcial_cercado_de_opacos": {
+    "total": 22,
+    "brancos_alfa_ge_242": 22,
+    "outros": []
+   },
+   "componentes_brancos_menores_que_6px": [],
+   "massa_branca_px": 1206
+  },
+  "hashes": {
+   "sha256": "60d389d9850ac5ae11d08bed34b03da867d01d28ee12d2e3da4296c894d2f3a7",
+   "md5": "37b51ad1a10071de8295b303defee39d",
+   "bytes": 23083
+  },
+  "canais": {
+   "resumo_antes": {
+    "boca_do_canal": 49,
+    "fio_largo": 16,
+    "transicao_contorno": 10,
+    "furo": 3,
+    "descontinuidade": 5
+   },
+   "correcoes": [
+    {
+     "y": 26,
+     "x": 67,
+     "classe": "furo",
+     "antes": [
+      239,
+      0,
+      0,
+      8
+     ],
+     "depois": [
+      239,
+      0,
+      0,
+      221
+     ],
+     "alvo": [
+      240.8,
+      1.8,
+      1.8,
+      222.2
+     ]
+    },
+    {
+     "y": 26,
+     "x": 68,
+     "classe": "descontinuidade",
+     "antes": [
+      239,
+      0,
+      0,
+      103
+     ],
+     "depois": [
+      243,
+      0,
+      0,
+      236
+     ],
+     "alvo": [
+      242.2,
+      4.3,
+      4.3,
+      238.8
+     ]
+    },
+    {
+     "y": 29,
+     "x": 84,
+     "classe": "descontinuidade",
+     "antes": [
+      242,
+      0,
+      0,
+      109
+     ],
+     "depois": [
+      239,
+      0,
+      0,
+      251
+     ],
+     "alvo": [
+      239.0,
+      0.0,
+      0.0,
+      251.0
+     ]
+    },
+    {
+     "y": 30,
+     "x": 84,
+     "classe": "descontinuidade",
+     "antes": [
+      242,
+      0,
+      0,
+      109
+     ],
+     "depois": [
+      243,
+      0,
+      0,
+      255
+     ],
+     "alvo": [
+      243.0,
+      0.0,
+      0.0,
+      255.0
+     ]
+    },
+    {
+     "y": 36,
+     "x": 82,
+     "classe": "furo",
+     "antes": [
+      239,
+      0,
+      0,
+      48
+     ],
+     "depois": [
+      239,
+      0,
+      0,
+      235
+     ],
+     "alvo": [
+      241.0,
+      0.2,
+      0.0,
+      234.7
+     ]
+    },
+    {
+     "y": 37,
+     "x": 99,
+     "classe": "descontinuidade",
+     "antes": [
+      239,
+      0,
+      0,
+      103
+     ],
+     "depois": [
+      242,
+      4,
+      5,
+      252
+     ],
+     "alvo": [
+      240.8,
+      5.7,
+      5.7,
+      245.2
+     ]
+    },
+    {
+     "y": 40,
+     "x": 98,
+     "classe": "descontinuidade",
+     "antes": [
+      239,
+      0,
+      0,
+      111
+     ],
+     "depois": [
+      243,
+      3,
+      3,
+      254
+     ],
+     "alvo": [
+      241.6,
+      2.8,
+      2.8,
+      254.4
+     ]
+    },
+    {
+     "y": 41,
+     "x": 98,
+     "classe": "furo",
+     "antes": [
+      239,
+      0,
+      0,
+      7
+     ],
+     "depois": [
+      243,
+      3,
+      3,
+      254
+     ],
+     "alvo": [
+      241.3,
+      3.5,
+      3.5,
+      254.2
+     ]
+    }
+   ],
+   "resumo_depois": {
+    "boca_do_canal": 49,
+    "fio_largo": 16,
+    "transicao_contorno": 10
+   }
+  },
+  "pequeno": {
+   "brancura_nos_vaos": {
+    "P–O": 106.5,
+    "O–D": 137.3,
+    "D–R": 123.4,
+    "R–E": 111.9
+   },
+   "brancura_no_miolo_das_letras": {
+    "P": 211.4,
+    "O": 185.8,
+    "D": 197.4,
+    "R": 192.6,
+    "E": 194.9
+   },
+   "ciclo_gim": {
+    "aviso": null,
+    "identico": true,
+    "formato": "5"
+   }
+  },
+  "cut_in": {
+   "pegou_opaco_identico_ao_CUT_J": true,
+   "ciclo_gim": {
+    "aviso": null,
+    "identico": true,
+    "formato": "5"
+   }
+  }
+ },
+ "K3.2": {
+  "hierarquia_P_D": {
+   "alt_D_sobre_P": 0.908,
+   "traco_D_sobre_P": 0.941,
+   "area_D_sobre_P": 0.895
+  },
+  "vaos": {
+   "P–O": {
+    "menor": 1.858,
+    "vao_medio": 4.481,
+    "linhas_comuns_px": 20.25
+   },
+   "O–D": {
+    "menor": 1.976,
+    "vao_medio": 3.382,
+    "linhas_comuns_px": 21.75
+   },
+   "D–R": {
+    "menor": 1.904,
+    "vao_medio": 3.349,
+    "linhas_comuns_px": 9.62
+   },
+   "R–E": {
+    "menor": 1.668,
+    "vao_medio": 4.054,
+    "linhas_comuns_px": 15.0
+   }
+  },
+  "proximidade_px": {
+   "P": {
+    "personagem": 0.88,
+    "caveira": 12.48
+   },
+   "O": {
+    "personagem": 13.02,
+    "caveira": 3.62
+   },
+   "D": {
+    "personagem": 11.0,
+    "caveira": 3.01
+   },
+   "R": {
+    "personagem": 2.37,
+    "caveira": 11.41
+   },
+   "E": {
+    "personagem": 11.99,
+    "caveira": 25.39
+   }
+  },
+  "ocupacao_miolo": {
+   "massa_de_letra_px2": 353.0,
+   "px_brancos_no_icone": 309,
+   "px_brancos_no_cutin": 310
+  },
+  "px_diferentes": {
+   "K3_1": 1341,
+   "J": 1928
+  },
+  "fora_das_regioes_identico_a_J": true,
+  "regioes_protegidas_identicas_a_J": {
+   "personagem": true,
+   "caveira": true,
+   "copia_EN": true,
+   "juncao": true,
+   "pe_do_P": true,
+   "fumaca_P_anexo22": true
+  },
+  "paleta": {
+   "cores": 256,
+   "ate_256": true
+  },
+  "ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  },
+  "defeitos": {
+   "brancos_soltos": 0,
+   "buracos_1px": 0,
+   "picos_luminancia": [],
+   "alfa_parcial_cercado_de_opacos": {
+    "total": 21,
+    "brancos_alfa_ge_242": 21,
+    "outros": []
+   },
+   "componentes_brancos_menores_que_6px": [],
+   "massa_branca_px": 1150
+  },
+  "hashes": {
+   "sha256": "ae50a9f4b3f64eec209e90f551aece8071e36e3e94ac8302ad217d1a46a54855",
+   "md5": "176641e30ca0b90020081c66e1f058a6",
+   "bytes": 23067
+  },
+  "canais": {
+   "resumo_antes": {
+    "boca_do_canal": 55,
+    "fio_largo": 17,
+    "transicao_contorno": 7,
+    "descontinuidade": 3,
+    "furo": 2
+   },
+   "correcoes": [
+    {
+     "y": 23,
+     "x": 70,
+     "classe": "descontinuidade",
+     "antes": [
+      241,
+      0,
+      0,
+      112
+     ],
+     "depois": [
+      239,
+      0,
+      0,
+      251
+     ],
+     "alvo": [
+      241.0,
+      0.0,
+      0.0,
+      250.5
+     ]
+    },
+    {
+     "y": 26,
+     "x": 67,
+     "classe": "furo",
+     "antes": [
+      239,
+      0,
+      0,
+      8
+     ],
+     "depois": [
+      239,
+      0,
+      0,
+      221
+     ],
+     "alvo": [
+      240.8,
+      1.8,
+      1.8,
+      222.2
+     ]
+    },
+    {
+     "y": 26,
+     "x": 68,
+     "classe": "descontinuidade",
+     "antes": [
+      239,
+      0,
+      0,
+      103
+     ],
+     "depois": [
+      243,
+      0,
+      0,
+      236
+     ],
+     "alvo": [
+      242.2,
+      4.3,
+      4.3,
+      238.8
+     ]
+    },
+    {
+     "y": 29,
+     "x": 84,
+     "classe": "descontinuidade",
+     "antes": [
+      242,
+      0,
+      0,
+      109
+     ],
+     "depois": [
+      241,
+      0,
+      0,
+      254
+     ],
+     "alvo": [
+      241.0,
+      0.0,
+      0.0,
+      253.0
+     ]
+    },
+    {
+     "y": 36,
+     "x": 82,
+     "classe": "furo",
+     "antes": [
+      239,
+      0,
+      0,
+      48
+     ],
+     "depois": [
+      239,
+      0,
+      0,
+      241
+     ],
+     "alvo": [
+      241.3,
+      0.2,
+      0.0,
+      240.8
+     ]
+    }
+   ],
+   "resumo_depois": {
+    "boca_do_canal": 55,
+    "fio_largo": 17,
+    "transicao_contorno": 7
+   }
+  },
+  "pequeno": {
+   "brancura_nos_vaos": {
+    "P–O": 106.5,
+    "O–D": 132.8,
+    "D–R": 78.1,
+    "R–E": 137.7
+   },
+   "brancura_no_miolo_das_letras": {
+    "P": 211.4,
+    "O": 185.5,
+    "D": 191.1,
+    "R": 190.9,
+    "E": 196.0
+   },
+   "ciclo_gim": {
+    "aviso": null,
+    "identico": true,
+    "formato": "5"
+   }
+  },
+  "cut_in": {
+   "pegou_opaco_identico_ao_CUT_J": true,
+   "ciclo_gim": {
+    "aviso": null,
+    "identico": true,
+    "formato": "5"
+   }
+  }
+ }
+}

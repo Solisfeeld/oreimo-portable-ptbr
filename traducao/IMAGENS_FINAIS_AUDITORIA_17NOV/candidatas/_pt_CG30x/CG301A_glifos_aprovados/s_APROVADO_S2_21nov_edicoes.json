@@ -1,0 +1,137 @@
+{
+ "base": "s extraído (H/s_ANTERIOR_extraido_contorno_21nov.npy)",
+ "pixels_alterados": 14,
+ "edicoes": [
+  {
+   "y": 127,
+   "coluna": 17,
+   "antes": 0.057,
+   "antes_nonos": 1,
+   "depois": 0.0,
+   "depois_nonos": 0,
+   "motivo": "pixel solto: antisserrilhado do 't' vizinho (dilatação da máscara)"
+  },
+  {
+   "y": 128,
+   "coluna": 10,
+   "antes": 0.557,
+   "antes_nonos": 5,
+   "depois": 0.333,
+   "depois_nonos": 3,
+   "motivo": "bico superior: AA uniforme do corte (ponta junto ao olho)"
+  },
+  {
+   "y": 128,
+   "coluna": 11,
+   "antes": 0.724,
+   "antes_nonos": 7,
+   "depois": 0.444,
+   "depois_nonos": 4,
+   "motivo": "bico superior: AA uniforme 4/9 (como o corte do 'e' original)"
+  },
+  {
+   "y": 128,
+   "coluna": 12,
+   "antes": 0.724,
+   "antes_nonos": 7,
+   "depois": 0.444,
+   "depois_nonos": 4,
+   "motivo": "bico superior: AA uniforme 4/9 (como o corte do 'e' original)"
+  },
+  {
+   "y": 128,
+   "coluna": 13,
+   "antes": 0.724,
+   "antes_nonos": 7,
+   "depois": 0.444,
+   "depois_nonos": 4,
+   "motivo": "bico superior: AA uniforme 4/9 (como o corte do 'e' original)"
+  },
+  {
+   "y": 128,
+   "coluna": 14,
+   "antes": 0.724,
+   "antes_nonos": 7,
+   "depois": 0.444,
+   "depois_nonos": 4,
+   "motivo": "bico superior: AA uniforme 4/9 (como o corte do 'e' original)"
+  },
+  {
+   "y": 128,
+   "coluna": 15,
+   "antes": 0.504,
+   "antes_nonos": 5,
+   "depois": 0.333,
+   "depois_nonos": 3,
+   "motivo": "bico superior: AA da ponta (canto do corte)"
+  },
+  {
+   "y": 133,
+   "coluna": 1,
+   "antes": 0.366,
+   "antes_nonos": 3,
+   "depois": 0.333,
+   "depois_nonos": 3,
+   "motivo": "bico inferior: AA da ponta (canto do corte)"
+  },
+  {
+   "y": 133,
+   "coluna": 2,
+   "antes": 0.449,
+   "antes_nonos": 4,
+   "depois": 0.444,
+   "depois_nonos": 4,
+   "motivo": "bico inferior: AA uniforme 4/9 (como o corte do 'e' original)"
+  },
+  {
+   "y": 133,
+   "coluna": 3,
+   "antes": 0.449,
+   "antes_nonos": 4,
+   "depois": 0.444,
+   "depois_nonos": 4,
+   "motivo": "bico inferior: AA uniforme 4/9 (como o corte do 'e' original)"
+  },
+  {
+   "y": 133,
+   "coluna": 4,
+   "antes": 0.449,
+   "antes_nonos": 4,
+   "depois": 0.444,
+   "depois_nonos": 4,
+   "motivo": "bico inferior: AA uniforme 4/9 (como o corte do 'e' original)"
+  },
+  {
+   "y": 133,
+   "coluna": 5,
+   "antes": 0.78,
+   "antes_nonos": 7,
+   "depois": 0.444,
+   "depois_nonos": 4,
+   "motivo": "bico inferior: AA uniforme 4/9 (como o corte do 'e' original)"
+  },
+  {
+   "y": 133,
+   "coluna": 6,
+   "antes": 0.778,
+   "antes_nonos": 7,
+   "depois": 0.444,
+   "depois_nonos": 4,
+   "motivo": "bico inferior: AA uniforme 4/9 (como o corte do 'e' original)"
+  },
+  {
+   "y": 133,
+   "coluna": 7,
+   "antes": 0.309,
+   "antes_nonos": 3,
+   "depois": 0.0,
+   "depois_nonos": 0,
+   "motivo": "bico inferior: fenda aberta entre o bico e o olho (era 3/9, entupia a ligação)"
+  }
+ ],
+ "nucleo_x": [
+  1,
+  15
+ ],
+ "formato": "array 26×19, linha 0 = y 115 da textura, valores = cobertura de branco 0–1"
+}

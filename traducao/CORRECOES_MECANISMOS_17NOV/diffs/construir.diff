@@ -1,0 +1,10 @@
+--- build/correcoes_mecanismos_17nov/antigo/construir.py	2026-11-17 19:27:46.988383501 -0300
++++ ferramentas/construir.py	2026-11-17 19:27:46.999842586 -0300
+@@ -168,6 +168,7 @@
+             continue
+         else:
+             report["fallback_jp"] += 1
++            report.setdefault("fallback_jp_idx", []).append(i)   # (17/11) QUAIS unidades ficaram em JP, não só quantas
+             continue
+         if b.type == 700 and LINE_BREAK not in body and width(body, False) > TITULO_MAX:
+             # título longo: o Histórico mostra o título da cena como cabeçalho e re-quebra por caractere

@@ -1,0 +1,150 @@
+{
+ "T1_antigo": {
+  "rc": 0,
+  "arquivo_mudou": true,
+  "celulas_alteradas": {
+   "en": 47,
+   "es": 5,
+   "contexto": 2544,
+   "falante": 0,
+   "ouvinte": 0
+  },
+  "saida": "reservadas.tsv: 2610 unidades com JP/EN/ES/FALANTE/OUVINTE/CONTEXTO\n"
+ },
+ "T2_antigo": {
+  "rc": 0,
+  "coluna_motivo_presente": false,
+  "motivos_iguais": 0,
+  "linhas": 2610,
+  "saida": "reservadas.tsv: 2610 unidades com JP/EN/ES/FALANTE/OUVINTE/CONTEXTO\n"
+ },
+ "T3_antigo": {
+  "cena": "_BKIR_0026A",
+  "reservas_traduzidas": 71,
+  "pt_perdido": 71,
+  "rc": 0,
+  "saida": "_BKIR_0026A.tsv: {'PENDENTE DE TRADUÇÃO EXTERNA': 71, 'AGUARDANDO REVISÃO': 18}; 89 PT tiradas do arquivo de cena\n"
+ },
+ "T4_antigo": {
+  "rcs": [
+   0,
+   0,
+   0
+  ],
+  "cenas_iguais": true,
+  "motivos_iguais": true,
+  "reservadas_igual": true,
+  "saida": "0 unidades sem PT nas cenas, em 0 cenas -> /home/mike/Documentos/Oreimo/build/correcoes_mecanismos_17nov/raizes/antigo_t4/traducao/disco2/humana/pendentes.tsv: {}\n ||  || ; erros: 0; avisos de caixa: 0\n/home/mike/Documentos/Oreimo/build/correcoes_mecanismos_17nov/raizes/antigo_t4/traducao/disco2/revisao_humana/_LTAM_0003A.tsv: 0 APROVADAS; erros: 0; avisos de caixa: 0\n"
+ },
+ "T1_novo": {
+  "rc": 0,
+  "arquivo_mudou": false,
+  "celulas_alteradas": {
+   "en": 0,
+   "es": 0,
+   "contexto": 0,
+   "falante": 0,
+   "ouvinte": 0
+  },
+  "saida": "reservadas.tsv: 2610 unidades com JP/EN/ES/FALANTE/OUVINTE/CONTEXTO; campos já preenchidos mantidos (o recálculo divergia): {'contexto': 2527, 'en': 1, 'es': 1}\n[reservadas] reservas conferidas: 2610 chaves, 2610 motivos (nenhuma perda)\n"
+ },
+ "T2_novo": {
+  "rc": 0,
+  "coluna_motivo_presente": true,
+  "motivos_iguais": 2610,
+  "linhas": 2610,
+  "saida": "reservadas.tsv: 2610 unidades com JP/EN/ES/FALANTE/OUVINTE/CONTEXTO; campos já preenchidos mantidos (o recálculo divergia): {'contexto': 2527, 'en': 1, 'es': 1}\n[reservadas] reservas conferidas: 2610 chaves, 2610 motivos (nenhuma perda)\n"
+ },
+ "T3_novo": {
+  "cena": "_BKIR_0026A",
+  "reservas_traduzidas": 71,
+  "pt_perdido": 0,
+  "rc": 0,
+  "saida": "_BKIR_0026A.tsv: {'AGUARDANDO REVISÃO': 89}; 89 PT tiradas do arquivo de cena\n[revisao] reservas conferidas: 2610 chaves, 2610 motivos (nenhuma perda)\n"
+ },
+ "T4_novo": {
+  "rcs": [
+   0,
+   0,
+   0
+  ],
+  "cenas_iguais": true,
+  "motivos_iguais": true,
+  "reservadas_igual": true,
+  "saida": "enas -> /home/mike/Documentos/Oreimo/build/correcoes_mecanismos_17nov/raizes/novo_t4/traducao/disco2/humana/pendentes.tsv: {}\n[exportar] reservas conferidas: 2610 chaves, 2610 motivos (nenhuma perda)\n || [revisao] reservas conferidas: 2610 chaves, 2610 motivos (nenhuma perda)\n || AS; erros: 0; avisos de caixa: 0\n/home/mike/Documentos/Oreimo/build/correcoes_mecanismos_17nov/raizes/novo_t4/traducao/disco2/revisao_humana/_LTAM_0003A.tsv: 0 APROVADAS; erros: 0; avisos de caixa: 0\n"
+ },
+ "T5_novo": {
+  "rc": 0,
+  "linhas": 2567,
+  "pt_igual_F14": 2555,
+  "diferentes": [
+   [
+    "_GSEN_0000A",
+    82
+   ],
+   [
+    "_GSEN_0002A",
+    44
+   ],
+   [
+    "_GSEN_0016A",
+    122
+   ],
+   [
+    "_FAYA_0000A",
+    265
+   ],
+   [
+    "_FAYA_0028A",
+    69
+   ],
+   [
+    "_FAYA_0028A",
+    73
+   ],
+   [
+    "_FAYA_0028A",
+    74
+   ],
+   [
+    "_FAYA_0032A",
+    67
+   ],
+   [
+    "_KIFK_0007A",
+    159
+   ],
+   [
+    "_KIFK_0012A",
+    382
+   ]
+  ],
+  "saida": "ultural foram＿definidos, a reconciliação dos irmãos Akagi deu＿um passo adiante e, ¶ além disso, a contagem regressiva para os peitos está＿avançando a passos firmes.\n   _GSEN_0025A 200 caixas: REFORMULAR?(excede por 1 linha) → Ah, é verdade! Eu ficava todo feliz só de pensar＿que, cada vez que eu me tornava＿mais próximo dela, ¶ o número da contagem regressiva＿dos peitos diminuía!\n   _FAYA_0027A 52 caixas: REFORMULAR?(excede por 1 linha) → As costas brancas da Ayase pareciam brilhar,＿mesmo sob o sol forte da praia. ¶ A combinação daquela brancura com o calor＿escaldante me deixou levemente tonto.\n"
+ },
+ "T6_novo": {
+  "truncadas": 7,
+  "recusadas": 7,
+  "completas_aceitas": 7
+ },
+ "T7_antigo": {
+  "rc": 0,
+  "reserva_nova": [
+   "_AASTARTPOINT",
+   1
+  ],
+  "motivo_registrado": null,
+  "total_motivos": 2610,
+  "saida": "_AASTARTPOINT.tsv: {}\nlote lote.py: 0 PT; integradas: 0; erros: 0; avisos de caixa: 0 (graves CURTA/PREP/EXPR: 0); reservadas no lote: 1\n"
+ },
+ "T7_novo": {
+  "rc": 0,
+  "reserva_nova": [
+   "_AASTARTPOINT",
+   1
+  ],
+  "motivo_registrado": "teste de regressão 17/11",
+  "total_motivos": 2611,
+  "saida": "_AASTARTPOINT.tsv: {}\nlote lote.py: 0 PT; integradas: 0; erros: 0; avisos de caixa: 0 (graves CURTA/PREP/EXPR: 0); reservadas no lote: 1\n[integrar] reservas conferidas: 2611 chaves, 2611 motivos (nenhuma perda)\n"
+ },
+ "oficiais_intactos": true
+}

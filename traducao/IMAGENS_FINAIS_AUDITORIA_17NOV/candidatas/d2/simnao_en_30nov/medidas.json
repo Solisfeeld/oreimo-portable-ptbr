@@ -1,0 +1,167 @@
+{
+ "ORN100_SIM_v1": {
+  "geometria": {
+   "x": [
+    31.78,
+    56.94,
+    66.72
+   ],
+   "larguras": [
+    17.66,
+    2.28,
+    17.5
+   ],
+   "alturas": [
+    26.5,
+    23.1,
+    18.68
+   ]
+  },
+  "grande": {
+   "cores": 195,
+   "px_fora_da_faixa": 0,
+   "erro_quant_max": 0.009,
+   "alfa_igual_EN": true
+  },
+  "vaos_visuais_grande": [
+   [
+    10.25,
+    4
+   ],
+   [
+    5.5,
+    5
+   ]
+  ],
+  "pequeno": {
+   "cores": 153,
+   "px_diferentes_do_EN": 326
+  }
+ },
+ "ORN100_SIM_v2_espaco": {
+  "geometria": {
+   "x": [
+    24.67,
+    52.18,
+    68.69
+   ],
+   "centro": 55.25,
+   "vaos_esqueleto": [
+    9.85,
+    14.4
+   ],
+   "vaos_visuais_medio_minimo": [
+    [
+     12.83,
+     7
+    ],
+    [
+     12.3,
+     12
+    ]
+   ],
+   "alturas": [
+    26.5,
+    22.71,
+    18.69
+   ],
+   "larguras": [
+    17.66,
+    2.1,
+    17.14
+   ],
+   "topos": [
+    51.84,
+    47.63,
+    44.99
+   ],
+   "pes": [
+    78.34,
+    70.35,
+    63.68
+   ]
+  },
+  "grande": {
+   "cores": 195,
+   "px_fora_da_faixa": 0,
+   "erro_quant_max": 0.009,
+   "alfa_igual_EN": true
+  },
+  "vaos_visuais_grande": [
+   [
+    12.83,
+    7
+   ],
+   [
+    12.3,
+    12
+   ]
+  ],
+  "pequeno": {
+   "cores": 159,
+   "px_diferentes_do_EN": 330
+  }
+ },
+ "ORN101_NAO_v1": {
+  "geometria": {
+   "x": [
+    27.6,
+    52.01,
+    70.01
+   ],
+   "larguras": [
+    19.41,
+    13.5,
+    18.4
+   ],
+   "alturas": [
+    25.5,
+    19.55,
+    17.64
+   ],
+   "til": {
+    "cx": 62.43,
+    "w": 9.5,
+    "amp": 1.2,
+    "larg": 3.0
+   }
+  },
+  "grande": {
+   "cores": 204,
+   "px_fora_da_faixa": 0,
+   "erro_quant_max": 0.0115,
+   "alfa_igual_EN": true
+  },
+  "vaos_visuais_grande": [
+   [
+    7.21,
+    5
+   ],
+   [
+    6.05,
+    4
+   ]
+  ],
+  "pequeno": {
+   "cores": 157,
+   "px_diferentes_do_EN": 309
+  }
+ },
+ "referencia_YES": {
+  "vaos_visuais": [
+   [
+    12.83,
+    8
+   ],
+   [
+    21.85,
+    12
+   ]
+  ],
+  "alturas_papeis": [
+   28.69,
+   24.6,
+   21.38
+  ]
+ }
+}

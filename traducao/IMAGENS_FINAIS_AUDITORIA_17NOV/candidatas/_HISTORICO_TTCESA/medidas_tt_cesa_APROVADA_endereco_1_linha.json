@@ -1,0 +1,367 @@
+{
+ "regra": "altura = corpo da letra: versais sem acento e altura-x (minúsculas sem haste/descendente/acento); til, cedilha, acentos, hastes e descendentes NÃO entram; 'total_com_diacriticos' é só informativo",
+ "en": {
+  "titulo_1": {
+   "versal": 15.4,
+   "n_versais": 1,
+   "altura_x": 11.4,
+   "n_x": 17,
+   "total_com_diacriticos": 19.0,
+   "total_linhas_tinta": [
+    3,
+    21
+   ]
+  },
+  "titulo_2": {
+   "versal": 15.4,
+   "n_versais": 2,
+   "altura_x": 11.4,
+   "n_x": 14,
+   "total_com_diacriticos": 19.33,
+   "total_linhas_tinta": [
+    3,
+    21
+   ]
+  },
+  "corpo_1": {
+   "versal": 11.62,
+   "n_versais": 1,
+   "altura_x": 8.62,
+   "n_x": 15,
+   "total_com_diacriticos": 14.75,
+   "total_linhas_tinta": [
+    4,
+    17
+   ]
+  },
+  "corpo_2": {
+   "versal": null,
+   "n_versais": 0,
+   "altura_x": 8.62,
+   "n_x": 16,
+   "total_com_diacriticos": 14.84,
+   "total_linhas_tinta": [
+    4,
+    17
+   ]
+  },
+  "corpo_3": {
+   "versal": null,
+   "n_versais": 0,
+   "altura_x": 8.62,
+   "n_x": 14,
+   "total_com_diacriticos": 14.42,
+   "total_linhas_tinta": [
+    3,
+    16
+   ]
+  },
+  "corpo_5": {
+   "versal": 11.62,
+   "n_versais": 3,
+   "altura_x": 8.62,
+   "n_x": 16,
+   "total_com_diacriticos": 15.1,
+   "total_linhas_tinta": [
+    3,
+    17
+   ]
+  }
+ },
+ "en_resumo": {
+  "titulo": {
+   "versal": 15.4,
+   "altura_x": 11.4
+  },
+  "corpo": {
+   "versal": 11.62,
+   "altura_x": 8.62
+  }
+ },
+ "jp": {
+  "titulo_kanji_注意": 20.82,
+  "titulo_total_com_dakuten": 20.82,
+  "corpo_linha1_altura_do_quadro": 16.01,
+  "passo_linhas": 24,
+  "vao_livre_entre_linhas": 8,
+  "vao_titulo_1a_linha": 16,
+  "observacao": "kanji/kana ocupam o quadro inteiro; não há versal/altura-x — referência de ritmo, não de altura de letra latina"
+ },
+ "pt_atual": {
+  "titulo": {
+   "versal": 13.0,
+   "n_versais": 1,
+   "altura_x": 9.43,
+   "n_x": 17,
+   "total_com_diacriticos": 17.41,
+   "total_linhas_tinta": [
+    8,
+    24
+   ]
+  },
+  "corpo_1": {
+   "versal": 10.0,
+   "n_versais": 1,
+   "altura_x": 7.09,
+   "n_x": 20,
+   "total_com_diacriticos": 12.88,
+   "total_linhas_tinta": [
+    4,
+    16
+   ]
+  },
+  "corpo_2": {
+   "versal": null,
+   "n_versais": 0,
+   "altura_x": 7.09,
+   "n_x": 24,
+   "total_com_diacriticos": 12.94,
+   "total_linhas_tinta": [
+    4,
+    16
+   ]
+  },
+  "corpo_3": {
+   "versal": 10.07,
+   "n_versais": 2,
+   "altura_x": 7.13,
+   "n_x": 10,
+   "total_com_diacriticos": 12.63,
+   "total_linhas_tinta": [
+    4,
+    16
+   ]
+  },
+  "corpo_4": {
+   "versal": 10.0,
+   "n_versais": 1,
+   "altura_x": 7.13,
+   "n_x": 18,
+   "total_com_diacriticos": 12.88,
+   "total_linhas_tinta": [
+    4,
+    16
+   ]
+  },
+  "corpo_5": {
+   "versal": null,
+   "n_versais": 0,
+   "altura_x": 7.14,
+   "n_x": 18,
+   "total_com_diacriticos": 12.39,
+   "total_linhas_tinta": [
+    4,
+    16
+   ]
+  },
+  "corpo_6": {
+   "versal": 10.13,
+   "n_versais": 1,
+   "altura_x": 7.11,
+   "n_x": 28,
+   "total_com_diacriticos": 12.75,
+   "total_linhas_tinta": [
+    4,
+    16
+   ]
+  },
+  "corpo_7": {
+   "versal": 10.0,
+   "n_versais": 1,
+   "altura_x": 7.13,
+   "n_x": 21,
+   "total_com_diacriticos": 12.94,
+   "total_linhas_tinta": [
+    4,
+    16
+   ]
+  },
+  "corpo_8": {
+   "versal": null,
+   "n_versais": 0,
+   "altura_x": 7.09,
+   "n_x": 24,
+   "total_com_diacriticos": 12.75,
+   "total_linhas_tinta": [
+    4,
+    16
+   ]
+  }
+ },
+ "pt_atual_resumo": {
+  "titulo": {
+   "versal": 13.0,
+   "altura_x": 9.43
+  },
+  "corpo": {
+   "versal": 10.0,
+   "altura_x": 7.12
+  }
+ },
+ "pt_corrigida": {
+  "titulo": {
+   "versal": 15.48,
+   "n_versais": 1,
+   "altura_x": 11.81,
+   "n_x": 17,
+   "total_com_diacriticos": 21.35,
+   "total_linhas_tinta": [
+    25,
+    45
+   ]
+  },
+  "corpo_1": {
+   "versal": 12.0,
+   "n_versais": 1,
+   "altura_x": 9.13,
+   "n_x": 18,
+   "total_com_diacriticos": 15.91,
+   "total_linhas_tinta": [
+    57,
+    71
+   ]
+  },
+  "corpo_2": {
+   "versal": null,
+   "n_versais": 0,
+   "altura_x": 9.13,
+   "n_x": 24,
+   "total_com_diacriticos": 15.92,
+   "total_linhas_tinta": [
+    76,
+    90
+   ]
+  },
+  "corpo_3": {
+   "versal": 12.13,
+   "n_versais": 1,
+   "altura_x": 9.13,
+   "n_x": 12,
+   "total_com_diacriticos": 15.8,
+   "total_linhas_tinta": [
+    96,
+    110
+   ]
+  },
+  "corpo_4": {
+   "versal": 12.0,
+   "n_versais": 1,
+   "altura_x": 9.13,
+   "n_x": 18,
+   "total_com_diacriticos": 15.8,
+   "total_linhas_tinta": [
+    116,
+    130
+   ]
+  },
+  "corpo_5": {
+   "versal": null,
+   "n_versais": 0,
+   "altura_x": 9.13,
+   "n_x": 17,
+   "total_com_diacriticos": 15.92,
+   "total_linhas_tinta": [
+    135,
+    149
+   ]
+  },
+  "corpo_6": {
+   "versal": 12.13,
+   "n_versais": 1,
+   "altura_x": 9.13,
+   "n_x": 23,
+   "total_com_diacriticos": 15.8,
+   "total_linhas_tinta": [
+    155,
+    169
+   ]
+  },
+  "corpo_7": {
+   "versal": 12.0,
+   "n_versais": 1,
+   "altura_x": 9.12,
+   "n_x": 21,
+   "total_com_diacriticos": 14.12,
+   "total_linhas_tinta": [
+    175,
+    188
+   ]
+  },
+  "corpo_8": {
+   "versal": null,
+   "n_versais": 0,
+   "altura_x": 9.13,
+   "n_x": 24,
+   "total_com_diacriticos": 15.92,
+   "total_linhas_tinta": [
+    194,
+    208
+   ]
+  },
+  "corpo_9": {
+   "versal": null,
+   "n_versais": 0,
+   "altura_x": 9.13,
+   "n_x": 5,
+   "total_com_diacriticos": 15.92,
+   "total_linhas_tinta": [
+    214,
+    228
+   ]
+  }
+ },
+ "pt_corrigida_resumo": {
+  "titulo": {
+   "versal": 15.48,
+   "altura_x": 11.81
+  },
+  "corpo": {
+   "versal": 12.0,
+   "altura_x": 9.13
+  }
+ },
+ "geometria": {
+  "corpo_titulo_px": 22.5,
+  "corpo_texto_px": 16.75,
+  "base_titulo": 41.25,
+  "bases_corpo": [
+   69,
+   88,
+   108,
+   128,
+   147,
+   167,
+   187,
+   206,
+   226
+  ],
+  "passo": 19.62,
+  "versal_fonte_titulo": 15.5,
+  "versal_fonte_corpo": 11.62,
+  "largura_titulo": 334.5,
+  "titulo_x": [
+   72.3,
+   406.7
+  ],
+  "maior_linha": 332.5,
+  "linha_mais_a_direita_x": 403.5
+ },
+ "fonte": {
+  "titulo": {
+   "arquivo": "Saira",
+   "peso": 600,
+   "largura": 100,
+   "track": -0.7,
+   "palavra": 1.3
+  },
+  "corpo": {
+   "arquivo": "Saira",
+   "peso": 500,
+   "largura": 112,
+   "track": -0.6,
+   "palavra": 1.4
+  }
+ },
+ "px_alterados_fora_do_interior": 0,
+ "cores": 31
+}

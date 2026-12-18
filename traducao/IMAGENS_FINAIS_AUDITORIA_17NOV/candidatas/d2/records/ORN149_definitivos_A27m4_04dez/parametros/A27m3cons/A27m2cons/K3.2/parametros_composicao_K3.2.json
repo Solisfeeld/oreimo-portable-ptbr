@@ -1,0 +1,366 @@
+{
+ "matriz": {
+  "arquivo": "podre_lettering_K3.2_03dez/K3.2/ORN149_ornament_K3.2.png",
+  "sha256": "ae50a9f4b3f64eec209e90f551aece8071e36e3e94ac8302ad217d1a46a54855",
+  "md5": "176641e30ca0b90020081c66e1f058a6",
+  "bytes": 23067,
+  "estado": "APROVADA definitivamente pelo Mike em 03/12 como nova matriz artística do ORN149, em substituição à J; trabalho artístico encerrado"
+ },
+ "cadeia_da_matriz": [
+  "… cadeia até a J: ver parametros/J/parametros_composicao_J.json",
+  "podre_lettering_desenho_03dez/J (cb832959…; aprovada e formalizada no 22NOV_ao)",
+  "podre_lettering_K_03dez K1/K2/K3 (retoque do Mike: preencher o miolo; K3 b68f1e19…)",
+  "podre_lettering_K3.1_03dez (K3 + correção só do px (23,70); a024256e…)",
+  "podre_lettering_K3.2_03dez/K3.1.1 (K3.1 + correção dos canais pela régua do ROTTEN; 60d389d9…)",
+  "podre_lettering_K3.2_03dez/K3.2 (D menor + correção dos canais; ae50a9f4… — APROVADA DEFINITIVAMENTE)"
+ ],
+ "lettering_K3_2": {
+  "spec": {
+   "O": {
+    "s": 1.03,
+    "asp": 1.15,
+    "th": 2,
+    "base": 41.5,
+    "peso": 3.95
+   },
+   "D": {
+    "s": 1.1,
+    "asp": 1.25,
+    "th": 8,
+    "base": 47.0,
+    "peso": 4.6,
+    "alvo_menor": 2.1
+   },
+   "R": {
+    "s": 1.06,
+    "asp": 1.15,
+    "th": 5.43,
+    "base": 62.5,
+    "peso": 3.9
+   },
+   "E": {
+    "s": 0.96,
+    "asp": 1.34,
+    "th": -4,
+    "base": 75.5,
+    "peso": 4.25
+   }
+  },
+  "escolha_D": "D de 32,1 → 29,75 px (91 % do P; K3.1 98 %), traço 5,0 → 4,5 (P 4,78), mesma inclinação; base 48,5 → 47,0 e alvo de menor distância O–D 1,85 → 2,1 px: afasta o D da caveira (1,9 → 3,0 px; ROTTEN ~4) e equilibra os vãos do pequeno (pior vão 137,7, igual ao da K3.1.1) sem perder o miolo. Variantes testadas em medidas.json → busca_D e busca_alvo_O_D.",
+  "letras": {
+   "P": {
+    "alt": 32.75,
+    "larg": 19.0,
+    "inclinacao_graus": 21.1,
+    "traco_p50": 4.78,
+    "topo": 7.25,
+    "base": 40.0,
+    "esquerda": 52.75,
+    "raio": 45.8,
+    "angulo": 93.6
+   },
+   "O": {
+    "alt": 21.75,
+    "larg": 15.75,
+    "inclinacao_graus": 24.6,
+    "traco_p50": 4.14,
+    "topo": 19.75,
+    "base": 41.5,
+    "esquerda": 68.12,
+    "raio": 38.3,
+    "angulo": 71.6
+   },
+   "D": {
+    "alt": 29.75,
+    "larg": 16.88,
+    "inclinacao_graus": 10.3,
+    "traco_p50": 4.5,
+    "topo": 17.38,
+    "base": 47.12,
+    "esquerda": 81.62,
+    "raio": 43.6,
+    "angulo": 51.9
+   },
+   "R": {
+    "alt": 25.0,
+    "larg": 16.38,
+    "inclinacao_graus": 10.6,
+    "traco_p50": 4.0,
+    "topo": 37.5,
+    "base": 62.5,
+    "esquerda": 93.12,
+    "raio": 41.4,
+    "angulo": 23.9
+   },
+   "E": {
+    "alt": 28.25,
+    "larg": 18.5,
+    "inclinacao_graus": 19.7,
+    "traco_p50": 4.19,
+    "topo": 47.5,
+    "base": 75.75,
+    "esquerda": 103.12,
+    "raio": 48.8,
+    "angulo": 5.7
+   }
+  },
+  "hierarquia_P_D": {
+   "alt_D_sobre_P": 0.908,
+   "traco_D_sobre_P": 0.941,
+   "area_D_sobre_P": 0.895
+  },
+  "vaos": {
+   "P–O": {
+    "menor": 1.858,
+    "vao_medio": 4.481,
+    "linhas_comuns_px": 20.25
+   },
+   "O–D": {
+    "menor": 1.976,
+    "vao_medio": 3.382,
+    "linhas_comuns_px": 21.75
+   },
+   "D–R": {
+    "menor": 1.904,
+    "vao_medio": 3.349,
+    "linhas_comuns_px": 9.62
+   },
+   "R–E": {
+    "menor": 1.668,
+    "vao_medio": 4.054,
+    "linhas_comuns_px": 15.0
+   }
+  },
+  "contraformas_px2": {
+   "P": 45.8,
+   "O": 57.4,
+   "D": 76.4,
+   "R": 17.6,
+   "E": 0.0
+  },
+  "proximidade_px": {
+   "P": {
+    "personagem": 0.88,
+    "caveira": 12.48
+   },
+   "O": {
+    "personagem": 13.02,
+    "caveira": 3.62
+   },
+   "D": {
+    "personagem": 11.0,
+    "caveira": 3.01
+   },
+   "R": {
+    "personagem": 2.37,
+    "caveira": 11.41
+   },
+   "E": {
+    "personagem": 11.99,
+    "caveira": 25.39
+   }
+  },
+  "ocupacao_miolo": {
+   "massa_de_letra_px2": 353.0,
+   "px_brancos_no_icone": 309,
+   "px_brancos_no_cutin": 310
+  },
+  "colocacao": "PK.layout_miolo: letras a FOLGA 1,25 px da personagem e da caveira, acima de y 77; score = |vão médio − alvo| + 1,5·|menor − alvo_menor| (D: alvo_menor 2,1); UMA reamostragem afim por letra (σ = 1/8 px)",
+  "render": "RF.render a partir da base do anexo 25 (sem render em cadeia); espacos_confinados (02/12); tapa_furos; paleta_refinada; transparente (255,255,255,0)",
+  "canais": {
+   "regra": "canais_podre_03dez.py (régua do ROTTEN: w<3 → α≥191; 3≤w<4 → α≥104; w≥4 fios naturais; MARGEM 24; 8-conexo)",
+   "resumo_antes": {
+    "boca_do_canal": 55,
+    "fio_largo": 17,
+    "transicao_contorno": 7,
+    "descontinuidade": 3,
+    "furo": 2
+   },
+   "correcoes": [
+    {
+     "y": 23,
+     "x": 70,
+     "classe": "descontinuidade",
+     "antes": [
+      241,
+      0,
+      0,
+      112
+     ],
+     "depois": [
+      239,
+      0,
+      0,
+      251
+     ],
+     "alvo": [
+      241.0,
+      0.0,
+      0.0,
+      250.5
+     ]
+    },
+    {
+     "y": 26,
+     "x": 67,
+     "classe": "furo",
+     "antes": [
+      239,
+      0,
+      0,
+      8
+     ],
+     "depois": [
+      239,
+      0,
+      0,
+      221
+     ],
+     "alvo": [
+      240.8,
+      1.8,
+      1.8,
+      222.2
+     ]
+    },
+    {
+     "y": 26,
+     "x": 68,
+     "classe": "descontinuidade",
+     "antes": [
+      239,
+      0,
+      0,
+      103
+     ],
+     "depois": [
+      243,
+      0,
+      0,
+      236
+     ],
+     "alvo": [
+      242.2,
+      4.3,
+      4.3,
+      238.8
+     ]
+    },
+    {
+     "y": 29,
+     "x": 84,
+     "classe": "descontinuidade",
+     "antes": [
+      242,
+      0,
+      0,
+      109
+     ],
+     "depois": [
+      241,
+      0,
+      0,
+      254
+     ],
+     "alvo": [
+      241.0,
+      0.0,
+      0.0,
+      253.0
+     ]
+    },
+    {
+     "y": 36,
+     "x": 82,
+     "classe": "furo",
+     "antes": [
+      239,
+      0,
+      0,
+      48
+     ],
+     "depois": [
+      239,
+      0,
+      0,
+      241
+     ],
+     "alvo": [
+      241.3,
+      0.2,
+      0.0,
+      240.8
+     ]
+    }
+   ],
+   "resumo_depois": {
+    "boca_do_canal": 55,
+    "fio_largo": 17,
+    "transicao_contorno": 7
+   }
+  },
+  "P_identico_a_J": true,
+  "regioes_protegidas_identicas_a_J": {
+   "personagem": true,
+   "caveira": true,
+   "copia_EN": true,
+   "juncao": true,
+   "pe_do_P": true,
+   "fumaca_P_anexo22": true
+  },
+  "fora_das_regioes_identico_a_J": true
+ },
+ "pequeno": {
+  "metodo": "records_pequenos.pequeno + na_paleta (base e paleta EN) + valores da redução linear BICUBIC só no miolo",
+  "caixa_letras": "[0:80, 50:128]",
+  "limiar_cobertura": 0.65,
+  "enquadramento": "48×48 em x 0; colunas 48–63 transparentes"
+ },
+ "cutin": {
+  "camada": "podre_pegou_limpo_02dez/camada_pegou.npz (sha256 3ea7cb81…)",
+  "composicao": "cut_pm = Pegou_pm + (1 − alfa)·matriz_pm",
+  "opacos": "bytes do cut aprovado (lote_final_c_30nov/D2/CUT_ORN149.png)",
+  "quantizacao": "paleta_refinada; cores dos opacos fixas",
+  "transparente": [
+   221,
+   0,
+   0,
+   0
+  ],
+  "B": {
+   "seis_px": [
+    [
+     127,
+     57,
+     58
+    ],
+    [
+     119,
+     125,
+     110
+    ],
+    [
+     117,
+     126,
+     110
+    ],
+    [
+     127,
+     67,
+     58
+    ],
+    [
+     127,
+     68,
+     19
+    ],
+    [
+     87,
+     127,
+     19
+    ]
+   ],
+   "quantizacao": "cinza-sombra (129,127,126,α) da paleta de A mais próximo; empate mantém"
+  }
+ }
+}

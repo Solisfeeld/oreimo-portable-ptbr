@@ -1,0 +1,835 @@
+{
+ "original": [
+  {
+   "letra": "A",
+   "x": [
+    89,
+    109
+   ],
+   "base_mediana": 139.0,
+   "base_max": 139.0
+  },
+  {
+   "letra": "n",
+   "x": [
+    112,
+    127
+   ],
+   "base_mediana": 139.0,
+   "base_max": 139.0
+  },
+  {
+   "letra": "o",
+   "x": [
+    130,
+    144
+   ],
+   "base_mediana": 138.62,
+   "base_max": 139.5
+  },
+  {
+   "letra": "t",
+   "x": [
+    147,
+    157
+   ],
+   "base_mediana": 139.13,
+   "base_max": 139.75
+  },
+  {
+   "letra": "h",
+   "x": [
+    159,
+    174
+   ],
+   "base_mediana": 139.0,
+   "base_max": 139.0
+  },
+  {
+   "letra": "e",
+   "x": [
+    176,
+    191
+   ],
+   "base_mediana": 138.63,
+   "base_max": 139.5
+  },
+  {
+   "letra": "r",
+   "x": [
+    194,
+    204
+   ],
+   "base_mediana": 130.88,
+   "base_max": 139.0
+  },
+  {
+   "letra": "S",
+   "x": [
+    210,
+    226
+   ],
+   "base_mediana": 138.69,
+   "base_max": 139.5
+  },
+  {
+   "letra": "t",
+   "x": [
+    228,
+    238
+   ],
+   "base_mediana": 138.97,
+   "base_max": 139.75
+  },
+  {
+   "letra": "o",
+   "x": [
+    240,
+    255
+   ],
+   "base_mediana": 138.31,
+   "base_max": 139.5
+  },
+  {
+   "letra": "r",
+   "x": [
+    258,
+    268
+   ],
+   "base_mediana": 130.69,
+   "base_max": 139.0
+  },
+  {
+   "letra": "y",
+   "x": [
+    270,
+    286
+   ],
+   "base_mediana": 140.89,
+   "base_max": 141.0
+  },
+  {
+   "letra": "i",
+   "x": [
+    329,
+    333
+   ],
+   "base_mediana": 139.0,
+   "base_max": 139.0
+  },
+  {
+   "letra": "f",
+   "x": [
+    336,
+    346
+   ],
+   "base_mediana": 138.56,
+   "base_max": 139.0
+  },
+  {
+   "letra": "r",
+   "x": [
+    353,
+    363
+   ],
+   "base_mediana": 130.69,
+   "base_max": 139.0
+  },
+  {
+   "letra": "o",
+   "x": [
+    365,
+    380
+   ],
+   "base_mediana": 138.44,
+   "base_max": 139.5
+  },
+  {
+   "letra": "u",
+   "x": [
+    383,
+    397
+   ],
+   "base_mediana": 139.0,
+   "base_max": 139.5
+  },
+  {
+   "letra": "t",
+   "x": [
+    400,
+    410
+   ],
+   "base_mediana": 139.31,
+   "base_max": 139.75
+  },
+  {
+   "letra": "e",
+   "x": [
+    412,
+    426
+   ],
+   "base_mediana": 138.62,
+   "base_max": 139.5
+  }
+ ],
+ "tabela": [
+  {
+   "n": 1,
+   "letra": "H",
+   "x": [
+    89,
+    106
+   ],
+   "y_tinta": [
+    117,
+    139
+   ],
+   "classe": "reto",
+   "base_esperada": 139.0,
+   "base_encontrada": 138.86,
+   "diferenca": -0.14,
+   "origem": "referência PT (H1 aprovado)"
+  },
+  {
+   "n": 2,
+   "letra": "i",
+   "x": [
+    110,
+    114
+   ],
+   "y_tinta": [
+    117,
+    138
+   ],
+   "classe": "reto",
+   "base_esperada": 139.0,
+   "base_encontrada": 139.0,
+   "diferenca": 0.0,
+   "origem": "inglês original"
+  },
+  {
+   "n": 3,
+   "letra": "s",
+   "x": [
+    118,
+    132
+   ],
+   "y_tinta": [
+    122,
+    139
+   ],
+   "classe": "curva",
+   "base_esperada": 139.5,
+   "base_encontrada": 139.1,
+   "diferenca": -0.4,
+   "origem": "referência PT (S2 aprovado)"
+  },
+  {
+   "n": 4,
+   "letra": "t",
+   "x": [
+    135,
+    145
+   ],
+   "y_tinta": [
+    119,
+    139
+   ],
+   "classe": "gancho do t",
+   "base_esperada": 139.75,
+   "base_encontrada": 139.75,
+   "diferenca": 0.0,
+   "origem": "inglês original"
+  },
+  {
+   "n": 5,
+   "letra": "ó",
+   "x": [
+    148,
+    162
+   ],
+   "y_tinta": [
+    117,
+    139
+   ],
+   "classe": "curva",
+   "base_esperada": 139.5,
+   "base_encontrada": 139.5,
+   "diferenca": 0.0,
+   "origem": "o inglês + acento da referência (V1 aprovado)"
+  },
+  {
+   "n": 6,
+   "letra": "r",
+   "x": [
+    166,
+    176
+   ],
+   "y_tinta": [
+    122,
+    138
+   ],
+   "classe": "reto",
+   "base_esperada": 139.0,
+   "base_encontrada": 139.0,
+   "diferenca": 0.0,
+   "origem": "inglês original"
+  },
+  {
+   "n": 7,
+   "letra": "i",
+   "x": [
+    179,
+    183
+   ],
+   "y_tinta": [
+    117,
+    138
+   ],
+   "classe": "reto",
+   "base_esperada": 139.0,
+   "base_encontrada": 139.0,
+   "diferenca": 0.0,
+   "origem": "inglês original"
+  },
+  {
+   "n": 8,
+   "letra": "a",
+   "x": [
+    186,
+    201
+   ],
+   "y_tinta": [
+    122,
+    139
+   ],
+   "classe": "curva",
+   "base_esperada": 139.5,
+   "base_encontrada": 139.1,
+   "diferenca": -0.4,
+   "origem": "referência PT (A2 aprovado)"
+  },
+  {
+   "n": 9,
+   "letra": "A",
+   "x": [
+    209,
+    229
+   ],
+   "y_tinta": [
+    116,
+    138
+   ],
+   "classe": "reto",
+   "base_esperada": 139.0,
+   "base_encontrada": 139.0,
+   "diferenca": 0.0,
+   "origem": "inglês original"
+  },
+  {
+   "n": 10,
+   "letra": "l",
+   "x": [
+    231,
+    236
+   ],
+   "y_tinta": [
+    117,
+    139
+   ],
+   "classe": "reto",
+   "base_esperada": 139.0,
+   "base_encontrada": 138.86,
+   "diferenca": -0.14,
+   "origem": "referência PT"
+  },
+  {
+   "n": 11,
+   "letra": "t",
+   "x": [
+    239,
+    249
+   ],
+   "y_tinta": [
+    119,
+    139
+   ],
+   "classe": "gancho do t",
+   "base_esperada": 139.75,
+   "base_encontrada": 139.75,
+   "diferenca": 0.0,
+   "origem": "inglês original"
+  },
+  {
+   "n": 12,
+   "letra": "e",
+   "x": [
+    250,
+    265
+   ],
+   "y_tinta": [
+    123,
+    139
+   ],
+   "classe": "curva",
+   "base_esperada": 139.5,
+   "base_encontrada": 139.5,
+   "diferenca": 0.0,
+   "origem": "inglês original"
+  },
+  {
+   "n": 13,
+   "letra": "r",
+   "x": [
+    268,
+    278
+   ],
+   "y_tinta": [
+    122,
+    138
+   ],
+   "classe": "reto",
+   "base_esperada": 139.0,
+   "base_encontrada": 139.0,
+   "diferenca": 0.0,
+   "origem": "inglês original"
+  },
+  {
+   "n": 14,
+   "letra": "n",
+   "x": [
+    281,
+    296
+   ],
+   "y_tinta": [
+    122,
+    138
+   ],
+   "classe": "reto",
+   "base_esperada": 139.0,
+   "base_encontrada": 139.0,
+   "diferenca": 0.0,
+   "origem": "inglês original"
+  },
+  {
+   "n": 15,
+   "letra": "a",
+   "x": [
+    298,
+    313
+   ],
+   "y_tinta": [
+    122,
+    139
+   ],
+   "classe": "curva",
+   "base_esperada": 139.5,
+   "base_encontrada": 139.1,
+   "diferenca": -0.4,
+   "origem": "referência PT (A2 aprovado)"
+  },
+  {
+   "n": 16,
+   "letra": "t",
+   "x": [
+    316,
+    326
+   ],
+   "y_tinta": [
+    119,
+    139
+   ],
+   "classe": "gancho do t",
+   "base_esperada": 139.75,
+   "base_encontrada": 139.75,
+   "diferenca": 0.0,
+   "origem": "inglês original"
+  },
+  {
+   "n": 17,
+   "letra": "i",
+   "x": [
+    328,
+    332
+   ],
+   "y_tinta": [
+    117,
+    138
+   ],
+   "classe": "reto",
+   "base_esperada": 139.0,
+   "base_encontrada": 139.0,
+   "diferenca": 0.0,
+   "origem": "inglês original"
+  },
+  {
+   "n": 18,
+   "letra": "v",
+   "x": [
+    334,
+    350
+   ],
+   "y_tinta": [
+    123,
+    139
+   ],
+   "classe": "pé plano (vértice truncado)",
+   "base_esperada": 139.0,
+   "base_encontrada": 139.1,
+   "diferenca": 0.1,
+   "origem": "referência PT"
+  },
+  {
+   "n": 19,
+   "letra": "a",
+   "x": [
+    353,
+    368
+   ],
+   "y_tinta": [
+    122,
+    139
+   ],
+   "classe": "curva",
+   "base_esperada": 139.5,
+   "base_encontrada": 139.1,
+   "diferenca": -0.4,
+   "origem": "referência PT (A2 aprovado)"
+  }
+ ],
+ "va": {
+  "anterior": {
+   "par": "va",
+   "vao_nucleo": 2,
+   "vao_min_por_linha": 3,
+   "linhas_no_minimo": [
+    125
+   ],
+   "pontes_aa": 0,
+   "px_tinta_dos_dois": 0,
+   "px_encostados": 0,
+   "vao_efetivo": 5.59
+  },
+  "VA-2": {
+   "par": "va",
+   "vao_nucleo": 0,
+   "vao_min_por_linha": 1,
+   "linhas_no_minimo": [
+    125
+   ],
+   "pontes_aa": 0,
+   "px_tinta_dos_dois": 0,
+   "px_encostados": 3,
+   "vao_efetivo": 3.84
+  },
+  "VA-1": {
+   "par": "va",
+   "vao_nucleo": 1,
+   "vao_min_por_linha": 2,
+   "linhas_no_minimo": [
+    125
+   ],
+   "pontes_aa": 0,
+   "px_tinta_dos_dois": 0,
+   "px_encostados": 0,
+   "vao_efetivo": 4.77
+  }
+ },
+ "posicoes_anterior": [
+  [
+   "H",
+   89,
+   106
+  ],
+  [
+   "i",
+   110,
+   114
+  ],
+  [
+   "s",
+   118,
+   132
+  ],
+  [
+   "t",
+   135,
+   145
+  ],
+  [
+   "ó",
+   148,
+   162
+  ],
+  [
+   "r",
+   166,
+   176
+  ],
+  [
+   "i",
+   179,
+   183
+  ],
+  [
+   "a",
+   186,
+   201
+  ],
+  [
+   "A",
+   209,
+   229
+  ],
+  [
+   "l",
+   231,
+   236
+  ],
+  [
+   "t",
+   239,
+   249
+  ],
+  [
+   "e",
+   250,
+   265
+  ],
+  [
+   "r",
+   268,
+   278
+  ],
+  [
+   "n",
+   281,
+   296
+  ],
+  [
+   "a",
+   298,
+   313
+  ],
+  [
+   "t",
+   316,
+   326
+  ],
+  [
+   "i",
+   328,
+   332
+  ],
+  [
+   "v",
+   334,
+   350
+  ],
+  [
+   "a",
+   353,
+   368
+  ]
+ ],
+ "posicoes_variantes": {
+  "VA-2": [
+   [
+    "H",
+    89,
+    106
+   ],
+   [
+    "i",
+    110,
+    114
+   ],
+   [
+    "s",
+    118,
+    132
+   ],
+   [
+    "t",
+    135,
+    145
+   ],
+   [
+    "ó",
+    148,
+    162
+   ],
+   [
+    "r",
+    166,
+    176
+   ],
+   [
+    "i",
+    179,
+    183
+   ],
+   [
+    "a",
+    186,
+    201
+   ],
+   [
+    "A",
+    209,
+    229
+   ],
+   [
+    "l",
+    231,
+    236
+   ],
+   [
+    "t",
+    239,
+    249
+   ],
+   [
+    "e",
+    250,
+    265
+   ],
+   [
+    "r",
+    268,
+    278
+   ],
+   [
+    "n",
+    281,
+    296
+   ],
+   [
+    "a",
+    298,
+    313
+   ],
+   [
+    "t",
+    316,
+    326
+   ],
+   [
+    "i",
+    328,
+    332
+   ],
+   [
+    "v",
+    334,
+    350
+   ],
+   [
+    "a",
+    351,
+    366
+   ]
+  ],
+  "VA-1": [
+   [
+    "H",
+    89,
+    106
+   ],
+   [
+    "i",
+    110,
+    114
+   ],
+   [
+    "s",
+    118,
+    132
+   ],
+   [
+    "t",
+    135,
+    145
+   ],
+   [
+    "ó",
+    148,
+    162
+   ],
+   [
+    "r",
+    166,
+    176
+   ],
+   [
+    "i",
+    179,
+    183
+   ],
+   [
+    "a",
+    186,
+    201
+   ],
+   [
+    "A",
+    209,
+    229
+   ],
+   [
+    "l",
+    231,
+    236
+   ],
+   [
+    "t",
+    239,
+    249
+   ],
+   [
+    "e",
+    250,
+    265
+   ],
+   [
+    "r",
+    268,
+    278
+   ],
+   [
+    "n",
+    281,
+    296
+   ],
+   [
+    "a",
+    298,
+    313
+   ],
+   [
+    "t",
+    316,
+    326
+   ],
+   [
+    "i",
+    328,
+    332
+   ],
+   [
+    "v",
+    334,
+    350
+   ],
+   [
+    "a",
+    352,
+    367
+   ]
+  ]
+ },
+ "testes_verificacao": {
+  "i_1px_abaixo": "as 3 ocorrências do i descem 1 px (terminariam em 140,00: 1 px ABAIXO de n, r, A, h e do i original)",
+  "v_1px_abaixo": "o v desce 1 px (pé em 140,10 e topo dos braços em 124,25, abaixo da altura-x 123)"
+ }
+}

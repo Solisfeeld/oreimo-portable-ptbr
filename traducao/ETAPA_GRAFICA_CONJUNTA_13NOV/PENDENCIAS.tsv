@@ -1,0 +1,21 @@
+disco	item	descricao	estado	proximo_passo
+1 e 2	AVALIAÇÃO	487 candidatas desta etapa (MANIFESTO_CANDIDATAS.tsv) aguardam a avaliação visual geral do Mike	nenhuma aprovação visual registrada	avaliar pelo INDICE.md; depois, integração controlada
+1 e 2	ESCOLHAS	13 itens com alternativas guardadas (ALTERNATIVAS_PARA_ESCOLHA.md)	provisório: a 1ª opção de cada item é a candidata	escolha do Mike
+1	ENTREGA	a ISO de entrega do Disco 1 (md5 53eab298…) fica intocada; as candidatas do Disco 1 (carimbos, 242 balões, 63 'Pegou!', os_icon, bd_smenu, bd_tmenu, bd_pmenu, CG200A, sg_page, fonte) só entram com autorização expressa	registrado	decisão do Mike depois da avaliação
+2	TEXTO	fala @100 de _DSAO_0003T ('Era só vir como Bajeena, ué.') preparada em PROPOSTAS_TEXTO/; a cena oficial não foi alterada	proposta	integrar junto com o balão DSAO_0003TB, só com autorização
+2	TEXTO	termo do título da CG312A ('Sala de conselhos de vida na porrada de Kousaka Daisuke') é provisório; token 5437 do envpsp (高坂京介の人生相談室) segue sem PT	provisório	confirmar o termo com o Mike; alinhar com o envpsp
+2	TESTE	não alcançados no PPSSPP: 'Missão Cumprida!', 'Missão Completa!' e o botão 'Próximo' (exigem vencer a fase); et_icon2 e os cartões os01–07 (Cenários extras bloqueados no save descartável); CG312A e CG226B (rotas avançadas)	limitação dos roteiros	conferência manual do Mike ou save com esses conteúdos liberados
+1	TESTE	minijogo do Disco 1 sem acesso pelo jogo (os Extras não têm o ícone): bd_smenu, bd_tmenu, bd_pmenu e letreiros do Disco 1 não são testáveis	limitação	—
+1 e 2	TESTE	carimbos s2_t00x: uso no jogo não localizado; aviso de ficção (CG200A/CG300A) e balão 'página' (sg_page) não exibidos nos percursos	visual inconclusivo	procurar o gatilho ou conferência do Mike
+1 e 2	TESTE	dos 323 balões corrigidos, 13 foram vistos no jogo (9 do Disco 2, 4 do Disco 1); dos 119 'Pegou!', 3; os demais conferidos em imagem e por codificação	amostragem	ampliar se o Mike pedir
+2	JP	9 balões de réplica de conteúdo reservado e 24 ícones/nomes de Record ficam em japonês (RECURSOS_AINDA_EM_JAPONES.tsv)	decisão a confirmar	Mike
+2	JP	13 títulos do Álbum do Disco 2 em japonês (texto de sistema, não imagem); nunca vistos no jogo	pendente (fora das imagens)	tratar com os textos de sistema
+1	JP	HUD 'block/残' do bd_gbg do Disco 1 fica como na entrega (minijogo sem acesso; círculo menor)	registrado	aplicar a solução do Disco 2 se o Mike pedir
+2	G21	letreiros de missão: v5 é a candidata; v3, v4 e v2 guardadas	aguarda avaliação	—
+1	G29	letreiros de missão do Disco 1: reformatados (v1, só composição) a pedido do Mike; não testáveis no jogo (minijogo do Disco 1 sem acesso)	aguarda avaliação	—
+1 e 2	G16	sombra dos carimbos v11 ainda um pouco abaixo do JP a 3 px da letra (0,92 × 1,00)	diferença medida	afinar se o Mike notar
+1 e 2	G13	anel externo das letras dos balões: PT ~0,6 px mais largo que o JP nos dois discos (aprovado no Disco 1 em 30/10)	observação	só se o Mike quiser rever
+1 e 2	G11	'Informações' (fl_info) com letra mais leve que o JP	aprovado antes (24/10)	só se o Mike quiser rever
+1 e 2	AUDITORIA	AUDITORIA_CANDIDATAS.tsv marca 'VER' em 323 balões e 74 'Pegou!' por variações de cor longe da edição: nos balões é o próprio degradê corrigido (mudança intencional no miolo todo); nos cut-ins é a paleta nova de 256 cores sobre a arte (diferenças pequenas e espalhadas, as mesmas da versão anterior aprovada). bd_pmenu: 31 px da borda do pincel com alfa um pouco menor (herdado do gerador aprovado)	explicado; sem defeito novo	—
+1 e 2	REVISÃO	a revisão JP × PT dos 333 balões (REVISAO_TRADUCAO_BALOES.tsv) foi feita pelo Claude, não é revisão humana; 218 balões do Disco 1 conferidos sem reler a cena inteira	limite registrado	reler as cenas se o Mike quiser
+2	ESPAÇO	build/grafica guarda 9 ISOs de teste de 13/11 (13 GB) desta etapa; não apagadas sem autorização	registrado	Mike decide se podem ser apagadas (são reprodutíveis)

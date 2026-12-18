@@ -1,0 +1,196 @@
+{
+ "ORN149_ornament.png": {
+  "sha256": "7bb141d7b10439ab521dc7452e10b001a69c1f45860500bba1c52f4ae037d85d",
+  "md5": "ae2d726b18eab6ad85da5d0a5d756275",
+  "bytes": 22471,
+  "identico_ao_aprovado": true,
+  "aprovado": "podre_R_retoque_02dez/ORN149_ornament_R_retoque.png",
+  "dimensoes": [
+   128,
+   128
+  ],
+  "dimensoes_ok": true,
+  "modo_png": "RGBA",
+  "cores": 256,
+  "transparentes": 3211,
+  "cor_transparente": [
+   [
+    255,
+    255,
+    255,
+    0
+   ]
+  ],
+  "transparente_unico": true,
+  "transparente_dos_aprovados_do_formato": {
+   "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/candidatas/d2/records/aluna_en/orn102_distribuicao_02dez/leve/ORN102_ornament_dist_leve.png": [
+    [
+     255,
+     255,
+     255,
+     0
+    ]
+   ],
+   "build/imagens/disco2/en/image_ornament__ORN149.gim.png": [
+    [
+     221,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  },
+  "paleta_ate_256": true,
+  "matriz_PODRE_preservada": true
+ },
+ "ORN149_main.png": {
+  "sha256": "6a9c939868b763f710d84b268442f0ed4fabb9cd378213a0a9567fb233010bbc",
+  "md5": "f7a63f744eeb3a1d12743fa9fc3b1b6f",
+  "bytes": 5594,
+  "identico_ao_aprovado": true,
+  "aprovado": "podre_pequeno_refino_02dez/ORN149_main_refino.png",
+  "dimensoes": [
+   64,
+   48
+  ],
+  "dimensoes_ok": true,
+  "modo_png": "RGBA",
+  "cores": 225,
+  "transparentes": 1103,
+  "cor_transparente": [
+   [
+    238,
+    0,
+    0,
+    0
+   ]
+  ],
+  "transparente_unico": true,
+  "transparente_dos_aprovados_do_formato": {
+   "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/candidatas/d2/records/aluna_en/orn102_distribuicao_02dez/leve/ORN102_main_dist_leve.png": [
+    [
+     12,
+     159,
+     152,
+     0
+    ]
+   ],
+   "build/imagens/disco2/en/image_main__ORN149.gim.png": [
+    [
+     238,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  },
+  "paleta_ate_256": true,
+  "colunas_48_63_transparentes": true
+ },
+ "CUT_ORN149.png": {
+  "sha256": "43fcc70bcd183bd267f59ec0e4cd7d29bc0dd716aba97e3e49915bfe75de6035",
+  "md5": "3937e033f7ef50cdd56917914b40db4c",
+  "bytes": 21906,
+  "identico_ao_aprovado": true,
+  "aprovado": "podre_pegou_limpo_02dez/CUT_ORN149.png",
+  "dimensoes": [
+   128,
+   128
+  ],
+  "dimensoes_ok": true,
+  "modo_png": "RGBA",
+  "cores": 256,
+  "transparentes": 2458,
+  "cor_transparente": [
+   [
+    221,
+    0,
+    0,
+    0
+   ]
+  ],
+  "transparente_unico": true,
+  "transparente_dos_aprovados_do_formato": {
+   "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/candidatas/d2/records/aluna_en/records_102_103_final_02dez/CUT_ORN102.png": [
+    [
+     255,
+     255,
+     255,
+     0
+    ]
+   ],
+   "traducao/PROPAGACAO_PEGOU_V12_17NOV/correcao_cor_29nov/lote_final_c_30nov/D2/CUT_ORN149.png": [
+    [
+     221,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  },
+  "paleta_ate_256": true,
+  "pegou_opaco_identico_ao_cut_aprovado": true,
+  "residuo_fundo_antigo": {
+   "vermelho_antigo_fora_da_forma": 0,
+   "fora_da_zona_mais_perto_do_icone_antigo": 1,
+   "fora_da_zona_dif_a_matriz_max": 18.5
+  },
+  "erro_quantizacao_vs_composicao": {
+   "medio": 0.71,
+   "max": 19.0
+  },
+  "camada_pegou": {
+   "componentes_visiveis": 1,
+   "px_soltos_fora_do_componente_principal": 0,
+   "rosados_ou_vermelhos": 0,
+   "tom_R_menos_GB_max": 2.42,
+   "png_isolado_igual_a_camada": true
+  },
+  "recorte_da_sombra_nas_bordas": {
+   "inferior (y 124–127)": {
+    "px_com_sombra_camada_limpa": 80,
+    "px_com_sombra_lettering_aprovado": 77,
+    "mesma_area": 509,
+    "total": 512,
+    "dif_alfa_ao_lettering_aprovado": {
+     "media": 0.58,
+     "max": 22.6
+    },
+    "contra_cut_aprovado_onde_o_fundo_era_vazio": {
+     "px": 305,
+     "dif_alfa_max": 8.3
+    }
+   },
+   "direita (x 124–127)": {
+    "px_com_sombra_camada_limpa": 133,
+    "px_com_sombra_lettering_aprovado": 122,
+    "mesma_area": 501,
+    "total": 512,
+    "dif_alfa_ao_lettering_aprovado": {
+     "media": 1.11,
+     "max": 21.0
+    },
+    "contra_cut_aprovado_onde_o_fundo_era_vazio": {
+     "px": 479,
+     "dif_alfa_max": 10.5
+    }
+   }
+  }
+ },
+ "resumo_ok": true
+}

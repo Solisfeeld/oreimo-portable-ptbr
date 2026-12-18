@@ -1,0 +1,32 @@
+{
+ "base": "G",
+ "deslocamento_px": 1,
+ "colunas": [
+  23,
+  27
+ ],
+ "pixels_alterados_vs_G": 11,
+ "pixels_alterados_vs_F": 15,
+ "fora_da_zona_do_til": 0,
+ "alfa_inalterado": true,
+ "cores": 228,
+ "cobertura_til": {
+  "23,15": 0.1,
+  "23,16": 0.75,
+  "24,15": 0.85,
+  "24,16": 0.1,
+  "25,15": 0.55,
+  "25,16": 0.4,
+  "26,15": 0.15,
+  "26,16": 0.85,
+  "27,15": 0.8,
+  "27,16": 0.15
+ },
+ "soma_por_coluna": [
+  0.85,
+  0.95,
+  0.95,
+  1.0,
+  0.95
+ ]
+}

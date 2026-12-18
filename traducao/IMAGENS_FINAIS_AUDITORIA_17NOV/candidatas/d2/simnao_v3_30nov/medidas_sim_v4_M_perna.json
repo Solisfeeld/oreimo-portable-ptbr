@@ -1,0 +1,49 @@
+{
+ "perna_dir_inclinacao": {
+  "antes": 0.145,
+  "depois": -0.061,
+  "figma": -0.061
+ },
+ "pe_direito": {
+  "antes": [
+   83.19,
+   63.14
+  ],
+  "depois": [
+   86.87,
+   62.14
+  ]
+ },
+ "base_M": {
+  "antes": 14.5,
+  "depois": 18.19,
+  "topo": 14.96
+ },
+ "vaos_min_SI_IM": [
+  9.65,
+  9.67
+ ],
+ "deslocamento": [
+  2,
+  -1
+ ],
+ "centro_caixa": [
+  57.5,
+  61.0
+ ],
+ "centro_YES": [
+  58.0,
+  61.5
+ ],
+ "margem_min_claro": 3.0,
+ "margem_min_cheio": 3.0,
+ "px_mudados_vs_escolhida": 106,
+ "px_fora_da_perna": 0,
+ "grande": {
+  "cores": 196,
+  "px_fora_da_faixa": 0,
+  "erro_quant_max": 0.0087,
+  "alfa_igual_EN": true,
+  "px_sobre_borda_da_faixa": 0
+ }
+}

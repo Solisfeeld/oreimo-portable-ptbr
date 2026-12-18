@@ -1,0 +1,26 @@
+disco	item	descricao	estado	proximo_passo
+1 e 2	G11	'Informações' com letra mais leve que o JP	aprovado antes (24/10)	só se o Mike quiser rever
+2	balões	9 balões de réplica em JP (conteúdo reservado)	JP	decisão de conteúdo / revisão humana
+2	Álbum	13 títulos do Álbum em JP; títulos do Disco 2 nunca vistos no jogo (save descartável sem CG do Disco 2)	pendente	achar save/caminho com CGs do Disco 2 liberadas
+2	imagens	CG312A, CG226B, os01–07, bd_smenu, bd_gbg/bd_sbg, et_icon/et_icon2 em JP	pendente	lotes seguintes
+2	ORN	24 ícones/nomes de Record em imagem mantidos em JP por analogia à decisão do Disco 1 (o EN traduziu 12)	decisão a confirmar	confirmar com o Mike
+2	revisão	191 imagens PT do Disco 2 já na candidata, sem avaliação visual do Mike (suspensa desde 04/11)	pendente	lotes seguintes
+1	revisão	balões TK (242) e 'Pegou!' (64): aprovados pelo Mike; não reabertos	—	só defeito objetivo
+1 e 2	jogo	carimbos s2_t00x: uso no jogo não localizado (não testáveis no PPSSPP)	limitação	procurar o gatilho
+1 e 2	jogo	minijogo bd_*: sem acesso no jogo	limitação	—
+1	teste	diálogo com Á no Disco 1 não capturado (roteiro parou no bloco 1); mesma fonte do Disco 2, validada lá	inconclusivo	repetir com outro roteiro se necessário
+1 e 2	jogo	aviso de ficção (CG200A/CG300A v1) e balão 'página' (sg_page v1): não exibidos nos percursos L1	visual inconclusivo	roteiro que passe pelo aviso (início/fim de capítulo) e save com Lista O.R.E. preenchida, ou conferência do Mike
+1 e 2	anel	espessura do anel externo das letras: PT ~0,6 px mais largo que o JP nos dois discos (JP até 5,8–6,4 px do preto; PT 6,4–7,0)	observação; D1 aprovado em 30/10 (R = 1,6 medido)	só se o Mike quiser rever
+1	G12/G15	os carimbos s2_t00x fazem parte da ISO de entrega do Disco 1 (md5 53eab298…), que fica intocada	registrado	qualquer troca no Disco 1 depende de autorização expressa do Mike
+2	G14	anel laranja visto no PPSSPP em 3 cenas (8 balões, 6 com anel); os outros 55 balões corrigidos não foram vistos no jogo	amostragem	ampliar se o Mike pedir
+2	TRAD	'Era só vir como Bajeena': se aprovado, a fala @100 de _DSAO_0003T precisa acompanhar (arquivo de cena oficial não alterado)	proposta	decisão do Mike; alteração oficial só com autorização
+1	TRAD	218 balões do Disco 1 conferidos JP × PT com a nota da tabela, sem reler a cena inteira	limite registrado	reler as cenas se o Mike quiser a conferência completa
+2	TRAD	9 balões do Disco 2 mantidos em japonês (conteúdo reservado): sem PT para conferir	fora do escopo	—
+1 e 2	G16	sombra da v11 ainda um pouco abaixo do JP a 3 px da letra (0,92 × 1,00)	diferença medida	afinar se o Mike notar
+1 e 2	C	'Pegou!': revisão da tradução e da letra g nos dois discos (64 ícones no Disco 1, 56 no Disco 2)	não iniciado	próximo lote
+2	D	'Missão Cumprida!' / 'Missão Fracassada!' no estilo do Disco 2	diagnosticado (G21)	próximo lote
+1 e 2	E	botões de menu: tipografia; verde do estado selecionado do Disco 1	diagnosticado (G18)	próximo lote
+1 e 2	G	ESCOLHA / USAR? / USOU!!: rótulos com contorno por letra	diagnosticado (G20)	próximo lote
+2	TRAD	fala @100 'Era só vir como Bajeena, ué.' preparada em PROPOSTAS_TEXTO/; não vista no jogo (exige reconstruir a cena)	proposta	integração só com autorização do Mike
+2	G19	bd_smenu do Disco 2: escolher A (corpo 19) ou B (corpo 21); ver no jogo exige acesso ao minijogo	aguarda o Mike	—
+1	G22	bd_smenu do Disco 1: correção separada de 4 pixels (só afeta a ISO de entrega com autorização)	aguarda o Mike	—

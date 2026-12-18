@@ -1,0 +1,37 @@
+{
+ "base": "H extraído (H/H_ANTERIOR_extraido_contorno_21nov.npy)",
+ "pixels_alterados": 3,
+ "edicoes": [
+  {
+   "y": 125,
+   "coluna": 7,
+   "antes": 0.665,
+   "antes_nonos": 6,
+   "depois": 0.444,
+   "depois_nonos": 4,
+   "motivo": "quina interna sup. esq. da barra: viva = 3/9 (haste) + 6/9 × 2/9 (borda da barra) ≈ 4/9 (era 6/9: filete do desfoque)"
+  },
+  {
+   "y": 125,
+   "coluna": 8,
+   "antes": 0.301,
+   "antes_nonos": 3,
+   "depois": 0.222,
+   "depois_nonos": 2,
+   "motivo": "vizinha da quina sup. esq.: = borda da barra 2/9 (era 3/9)"
+  },
+  {
+   "y": 125,
+   "coluna": 12,
+   "antes": 0.504,
+   "antes_nonos": 5,
+   "depois": 0.333,
+   "depois_nonos": 3,
+   "motivo": "quina interna sup. dir.: viva = 1/9 (haste) + 8/9 × 2/9 ≈ 3/9 (era 5/9)"
+  }
+ ],
+ "nucleo_x": [
+  1,
+  18
+ ]
+}

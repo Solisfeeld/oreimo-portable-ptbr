@@ -1,0 +1,364 @@
+{
+ "matriz": [
+  [
+   0.9103,
+   0.6974,
+   0.0132,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.7919,
+   0.4534,
+   0.6878,
+   0.4737,
+   1.0,
+   0.3062,
+   0.7153,
+   0.3421,
+   0.6986,
+   0.7548
+  ],
+  [
+   1.0,
+   0.8158,
+   0.2679,
+   0.256,
+   0.8553,
+   0.6316,
+   0.7823,
+   0.4629,
+   0.6208,
+   0.7991
+  ]
+ ],
+ "origem": "V1U (candidatas/_ICONES_DISCO_V1U)",
+ "icones": {
+  "D1_raiz_ICON0": {
+   "arquivo": "candidatas/_ICONES_DISCO_V1UF/D1_raiz_ICON0_Disco_V1UF_22nov.png",
+   "md5": "00dd6c9fca83e70edade71d0d1d5bc08",
+   "sha256": "c9a143cf9bce09282587a349244ad41137c5cccbb13df2f567094b2e909ef597",
+   "palavra": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     56,
+     58
+    ]
+   },
+   "palavra_V1U": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     55,
+     57
+    ]
+   },
+   "topo_numero": 59,
+   "opcoes": [
+    {
+     "x": 131,
+     "diag_max": 0.32,
+     "desvio_centro": 0.52
+    }
+   ],
+   "centro_palavra_menos_cx": -0.52,
+   "contato_ortogonal": [],
+   "contato_so_diagonal": [
+    {
+     "x": 130,
+     "y": 55,
+     "cobertura": 0.32
+    }
+   ],
+   "folga_D": {
+    "px_livres_diagonal": 0,
+    "px_livres_ortogonal": 1
+   },
+   "px_alterados_vs_V1": 34,
+   "fora_da_regiao": 0,
+   "linhas_numero_intactas": true,
+   "erro_max_matriz": 0.0012,
+   "destinos": "ISO:PSP_GAME/ICON0.PNG"
+  },
+  "D1_INSDIR_ICON0": {
+   "arquivo": "candidatas/_ICONES_DISCO_V1UF/D1_INSDIR_ICON0_Disco_V1UF_22nov.png",
+   "md5": "f28592b4d9baa102fe7baeda98ab0e82",
+   "sha256": "e11acff8620dfc45367aac042fe613d28ab7c49d4659431adab922b5f645fa48",
+   "palavra": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     48,
+     50
+    ]
+   },
+   "palavra_V1U": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     47,
+     49
+    ]
+   },
+   "topo_numero": 51,
+   "opcoes": [
+    {
+     "x": 131,
+     "diag_max": 0.32,
+     "desvio_centro": 0.52
+    }
+   ],
+   "centro_palavra_menos_cx": -0.52,
+   "contato_ortogonal": [],
+   "contato_so_diagonal": [
+    {
+     "x": 130,
+     "y": 47,
+     "cobertura": 0.32
+    }
+   ],
+   "folga_D": {
+    "px_livres_diagonal": 0,
+    "px_livres_ortogonal": 1
+   },
+   "px_alterados_vs_V1": 34,
+   "fora_da_regiao": 0,
+   "linhas_numero_intactas": true,
+   "erro_max_matriz": 0.0012,
+   "destinos": "ISO:PSP_GAME/INSDIR/ICON0.PNG + first.dat save/ICON1.PNG"
+  },
+  "D1_save_ICON0": {
+   "arquivo": "candidatas/_ICONES_DISCO_V1UF/D1_save_ICON0_Disco_V1UF_22nov.png",
+   "md5": "5f6677925e07d981be35b3c0cc88fe8d",
+   "sha256": "cc2231ab612fcf4330fe24e1f492f9680b82ed4c3f27f2e986a68398b4187a1e",
+   "palavra": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     48,
+     50
+    ]
+   },
+   "palavra_V1U": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     47,
+     49
+    ]
+   },
+   "topo_numero": 51,
+   "opcoes": [
+    {
+     "x": 131,
+     "diag_max": 0.32,
+     "desvio_centro": 0.52
+    }
+   ],
+   "centro_palavra_menos_cx": -0.52,
+   "contato_ortogonal": [],
+   "contato_so_diagonal": [
+    {
+     "x": 130,
+     "y": 47,
+     "cobertura": 0.32
+    }
+   ],
+   "folga_D": {
+    "px_livres_diagonal": 0,
+    "px_livres_ortogonal": 1
+   },
+   "px_alterados_vs_V1": 34,
+   "fora_da_regiao": 0,
+   "linhas_numero_intactas": true,
+   "erro_max_matriz": 0.0012,
+   "destinos": "first.dat save/ICON0.PNG"
+  },
+  "D2_raiz_ICON0": {
+   "arquivo": "candidatas/_ICONES_DISCO_V1UF/D2_raiz_ICON0_Disco_V1UF_22nov.png",
+   "md5": "1009a1f0d279972a13274bf1d4f73fb3",
+   "sha256": "8d07f4cffa8f4c5adead8b44e9a5b26ea2d5708704bed6c81c2a4f33716a25d6",
+   "palavra": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     55,
+     57
+    ]
+   },
+   "palavra_V1U": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     54,
+     56
+    ]
+   },
+   "topo_numero": 58,
+   "opcoes": [
+    {
+     "x": 131,
+     "diag_max": 0.11,
+     "desvio_centro": 0.44
+    },
+    {
+     "x": 130,
+     "diag_max": 0.66,
+     "desvio_centro": 0.56
+    }
+   ],
+   "centro_palavra_menos_cx": 0.44,
+   "contato_ortogonal": [],
+   "contato_so_diagonal": [
+    {
+     "x": 141,
+     "y": 55,
+     "cobertura": 0.11
+    }
+   ],
+   "folga_D": {
+    "px_livres_diagonal": 1,
+    "px_livres_ortogonal": 2
+   },
+   "px_alterados_vs_V1": 32,
+   "fora_da_regiao": 0,
+   "linhas_numero_intactas": true,
+   "erro_max_matriz": 0.003,
+   "destinos": "ISO:PSP_GAME/ICON0.PNG"
+  },
+  "D2_INSDIR_ICON0": {
+   "arquivo": "candidatas/_ICONES_DISCO_V1UF/D2_INSDIR_ICON0_Disco_V1UF_22nov.png",
+   "md5": "194420bf688c97e7b34ae312635859ad",
+   "sha256": "7eaf5151f8109688da834ad18bc1a165dcfc3eed74befbe25868e1766bb8212b",
+   "palavra": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     48,
+     50
+    ]
+   },
+   "palavra_V1U": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     47,
+     49
+    ]
+   },
+   "topo_numero": 51,
+   "opcoes": [
+    {
+     "x": 132,
+     "diag_max": 0.26,
+     "desvio_centro": 0.72
+    },
+    {
+     "x": 131,
+     "diag_max": 0.27,
+     "desvio_centro": 0.28
+    }
+   ],
+   "centro_palavra_menos_cx": -0.28,
+   "contato_ortogonal": [],
+   "contato_so_diagonal": [
+    {
+     "x": 130,
+     "y": 47,
+     "cobertura": 0.27
+    }
+   ],
+   "folga_D": {
+    "px_livres_diagonal": 0,
+    "px_livres_ortogonal": 1
+   },
+   "px_alterados_vs_V1": 32,
+   "fora_da_regiao": 0,
+   "linhas_numero_intactas": true,
+   "erro_max_matriz": 0.0025,
+   "destinos": "ISO:PSP_GAME/INSDIR/ICON0.PNG + first.dat save/ICON1.PNG"
+  },
+  "D2_save_ICON0": {
+   "arquivo": "candidatas/_ICONES_DISCO_V1UF/D2_save_ICON0_Disco_V1UF_22nov.png",
+   "md5": "fab104043265b98ed1d8ef9aebe9eae8",
+   "sha256": "18fa2dfe83dc6f67dc9dd9369a9315ea4cae9fc51ac11b16efb05dff88e6385e",
+   "palavra": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     48,
+     50
+    ]
+   },
+   "palavra_V1U": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     47,
+     49
+    ]
+   },
+   "topo_numero": 51,
+   "opcoes": [
+    {
+     "x": 131,
+     "diag_max": 0.11,
+     "desvio_centro": 0.44
+    },
+    {
+     "x": 130,
+     "diag_max": 0.66,
+     "desvio_centro": 0.56
+    }
+   ],
+   "centro_palavra_menos_cx": 0.44,
+   "contato_ortogonal": [],
+   "contato_so_diagonal": [
+    {
+     "x": 141,
+     "y": 48,
+     "cobertura": 0.11
+    }
+   ],
+   "folga_D": {
+    "px_livres_diagonal": 1,
+    "px_livres_ortogonal": 2
+   },
+   "px_alterados_vs_V1": 32,
+   "fora_da_regiao": 0,
+   "linhas_numero_intactas": true,
+   "erro_max_matriz": 0.003,
+   "destinos": "first.dat save/ICON0.PNG"
+  }
+ }
+}

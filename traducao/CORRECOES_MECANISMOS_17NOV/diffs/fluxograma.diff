@@ -1,0 +1,17 @@
+--- build/correcoes_mecanismos_17nov/antigo/fluxograma.py	2026-11-17 19:27:46.986467453 -0300
++++ ferramentas/fluxograma.py	2026-11-17 19:27:46.999156426 -0300
+@@ -48,6 +48,14 @@
+         for r in csv.DictReader(fh, delimiter="\t"):
+             if r.get("pt"):
+                 mapa.setdefault(r["jp"].strip(), r["pt"].replace("_", " ").replace("＿", " "))
++    # (17/11) strings do map.dat que não existem em cena nem no envpsp (ex.: o rótulo 「彼方のマンション。」 do Disco 2):
++    # antes ficavam em JP sem aviso de origem; agora vêm de sistema/fluxograma_extra.tsv (jp, pt, cena, nota), se existir.
++    extra = ROOT / "traducao" / f"disco{disco}" / "sistema" / "fluxograma_extra.tsv"
++    if extra.exists():
++        with open(extra, encoding="utf-8") as fh:
++            for r in csv.DictReader(fh, delimiter="\t"):
++                if r.get("pt"):
++                    mapa.setdefault(r["jp"].strip(), r["pt"].strip())
+     return mapa
+ 
+ 

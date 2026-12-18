@@ -1,0 +1,5 @@
+RASCUNHO (02/12) — primeira geração dos derivados definitivos do ORN149 (matriz podre_R_retoque_02dez). NÃO usar.
+Ícone e pequeno idênticos à geração seguinte. Defeito comprovado no CUT_ORN149.png: no limite físico do alfa (px opacos do ícone
+antigo), o ruído de quantização do cut aprovado (até 20 por canal, medido longe do Pegou) virava alfa do Pegou (ex.: R 252 × 248 → 0,57)
+e trazia o vermelho do vórtice ANTIGO sobre o escuro da matriz: 17 px de pontos vermelhos fora da forma (ex. y 85 x 44, 56; y 86 x 55).
+Também erro máximo de quantização 43,5 (paleta só gulosa). Corrigido em podre_derivados_definitivos_02dez/ (TOL_RUIDO 20 + paleta_refinada).

@@ -1,0 +1,250 @@
+{
+ "candidata": "controle — matriz pré-aprovada (C), intacta",
+ "spec": "C",
+ "letras": {
+  "P": {
+   "centro": [
+    19.98,
+    60.9
+   ],
+   "alt": 32.62,
+   "larg": 21.25,
+   "area": 344.2,
+   "inclinacao_graus": 21.5,
+   "peso_traco": 4.75,
+   "topo": 7.25,
+   "base": 39.88,
+   "dir": 73.12,
+   "traco_p10": 3.75,
+   "traco_p50": 4.75,
+   "traco_p90": 7.25,
+   "contraste": 1.93,
+   "mancha": 0.496,
+   "contraformas": [
+    {
+     "area": 53.0,
+     "larg_max": 5.77
+    }
+   ]
+  },
+  "O": {
+   "centro": [
+    30.86,
+    75.16
+   ],
+   "alt": 19.38,
+   "larg": 16.62,
+   "area": 176.6,
+   "inclinacao_graus": 37.6,
+   "peso_traco": 3.95,
+   "topo": 21.62,
+   "base": 41.0,
+   "dir": 83.62,
+   "traco_p10": 2.75,
+   "traco_p50": 3.95,
+   "traco_p90": 5.29,
+   "contraste": 1.92,
+   "mancha": 0.548,
+   "contraformas": [
+    {
+     "area": 53.9,
+     "larg_max": 4.45
+    }
+   ],
+   "vao_com_anterior": {
+    "menor": 1.329,
+    "vao_medio": 4.394,
+    "linhas_comuns_px": 18.25
+   },
+   "folgas": {
+    "caveira": 4.12,
+    "personagem": 12.37,
+    "copia_EN": 10.96,
+    "borda_dir": 44.38,
+    "topo": 21.62
+   }
+  },
+  "D": {
+   "centro": [
+    30.56,
+    91.21
+   ],
+   "alt": 24.0,
+   "larg": 19.62,
+   "area": 215.4,
+   "inclinacao_graus": 25.4,
+   "peso_traco": 4.19,
+   "topo": 18.5,
+   "base": 42.5,
+   "dir": 100.12,
+   "traco_p10": 3.18,
+   "traco_p50": 4.19,
+   "traco_p90": 4.47,
+   "contraste": 1.41,
+   "mancha": 0.457,
+   "contraformas": [
+    {
+     "area": 68.0,
+     "larg_max": 4.25
+    }
+   ],
+   "vao_com_anterior": {
+    "menor": 2.016,
+    "vao_medio": 3.588,
+    "linhas_comuns_px": 19.38
+   },
+   "folgas": {
+    "caveira": 5.99,
+    "personagem": 15.62,
+    "copia_EN": 13.63,
+    "borda_dir": 27.88,
+    "topo": 18.5
+   }
+  },
+  "R": {
+   "centro": [
+    45.03,
+    101.64
+   ],
+   "alt": 22.38,
+   "larg": 17.12,
+   "area": 177.8,
+   "inclinacao_graus": 15.3,
+   "peso_traco": 4.03,
+   "topo": 34.12,
+   "base": 56.5,
+   "dir": 110.0,
+   "traco_p10": 2.87,
+   "traco_p50": 4.03,
+   "traco_p90": 4.5,
+   "contraste": 1.57,
+   "mancha": 0.464,
+   "contraformas": [
+    {
+     "area": 16.3,
+     "larg_max": 3.35
+    }
+   ],
+   "vao_com_anterior": {
+    "menor": 1.51,
+    "vao_medio": 3.537,
+    "linhas_comuns_px": 8.38
+   },
+   "folgas": {
+    "caveira": 11.0,
+    "personagem": 6.04,
+    "copia_EN": 5.62,
+    "borda_dir": 18.0,
+    "topo": 34.12
+   }
+  },
+  "E": {
+   "centro": [
+    51.97,
+    114.06
+   ],
+   "alt": 24.0,
+   "larg": 19.38,
+   "area": 182.6,
+   "inclinacao_graus": 23.1,
+   "peso_traco": 4.14,
+   "topo": 40.0,
+   "base": 64.0,
+   "dir": 124.0,
+   "traco_p10": 2.53,
+   "traco_p50": 4.14,
+   "traco_p90": 4.67,
+   "contraste": 1.84,
+   "mancha": 0.393,
+   "contraformas": [],
+   "vao_com_anterior": {
+    "menor": 1.375,
+    "vao_medio": 3.767,
+    "linhas_comuns_px": 16.5
+   },
+   "folgas": {
+    "caveira": 23.08,
+    "personagem": 11.99,
+    "copia_EN": 12.23,
+    "borda_dir": 4.0,
+    "topo": 40.0
+   }
+  }
+ },
+ "vaos": {
+  "P–O": {
+   "menor": 1.329,
+   "vao_medio": 4.394,
+   "linhas_comuns_px": 18.25
+  },
+  "O–D": {
+   "menor": 2.016,
+   "vao_medio": 3.588,
+   "linhas_comuns_px": 19.38
+  },
+  "D–R": {
+   "menor": 1.51,
+   "vao_medio": 3.537,
+   "linhas_comuns_px": 8.38
+  },
+  "R–E": {
+   "menor": 1.375,
+   "vao_medio": 3.767,
+   "linhas_comuns_px": 16.5
+  }
+ },
+ "px_alterados_vs_C": 0,
+ "px_alterados_vs_matriz_anexo25": 1885,
+ "alterados_a_mais_de_6px_das_letras": 33,
+ "fora_da_regiao_identico": true,
+ "regioes_protegidas_intactas": {
+  "personagem": true,
+  "caveira": true,
+  "copia_EN": true,
+  "juncao": true,
+  "pe_do_P": true,
+  "fumaca_P_anexo22": true
+ },
+ "brilho_vermelho_forte_r36": [
+  1510,
+  1556,
+  1556
+ ],
+ "vermelho_239": {
+  "matriz": 6190,
+  "C": 6100,
+  "candidata": 6100
+ },
+ "paleta": {
+  "cores_fixas": 247,
+  "vagas_usadas": 9,
+  "erro_medio": 1.61,
+  "erro_max": 14.0,
+  "trocas_por_alfa": 113,
+  "cores": 256,
+  "ate_256": true
+ },
+ "dimensoes": [
+  128,
+  128
+ ],
+ "transparentes": 2913,
+ "cor_transparente": [
+  [
+   255,
+   255,
+   255,
+   0
+  ]
+ ],
+ "ciclo_gim": {
+  "aviso": null,
+  "identico": true,
+  "formato": "5"
+ },
+ "hashes": {
+  "sha256": "414c0c37504ac11b95e79a808cd73e3a17fe3f853fc9e25735f2c6a13460a960",
+  "md5": "48953f31f3591cda003e8be88f63c22f",
+  "bytes": 23149
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "icone_final": "candidatas/d2/records/podre_experimental_02dez/ORN149_ornament_E.png",
+ "icone_sha256": "165ccbf4295a3e7d5efc88ae028dd0b5b208e292811c749396d84d88f966481e",
+ "ORN149_ornament": {
+  "copia_byte_a_byte": true,
+  "dimensoes": [
+   128,
+   128
+  ],
+  "cores": 236,
+  "transparentes": 3219,
+  "ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  }
+ },
+ "ORN149_main": {
+  "dimensoes": [
+   48,
+   64
+  ],
+  "cores": 224,
+  "colunas_48_63_transparentes": true,
+  "px_da_reducao_PT_direta": 1608,
+  "erro_paleta_EN": {
+   "medio": 3.0,
+   "p99": 18.0,
+   "max": 36.0
+  },
+  "transparentes": 1103,
+  "ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  }
+ },
+ "CUT_ORN149": {
+  "sombra_ajustada": {
+   "dx": 2,
+   "dy": 2,
+   "sigma": 0.4,
+   "intensidade": 0.5292,
+   "erro_medio_alfa_px_exatos": 0.0122,
+   "px": 1094
+  },
+  "px_trocados": 12416,
+  "px_mantidos_do_cut_aprovado": 3968,
+  "pegou_opaco_identico": true,
+  "px_pegou_parcial": {
+   "total": 1750,
+   "sobre_icone_antigo_opaco": 486
+  },
+  "residuo_fundo_anterior": {
+   "dif_ao_fundo_NOVO_p99": 23.63,
+   "dif_ao_fundo_ANTIGO_p50": 0.0
+  },
+  "fora_da_zona_dif_ao_icone": {
+   "p99": 4.0,
+   "max": 24.0
+  },
+  "emenda_borda_zona": {
+   "p99": 6.8,
+   "max": 12.4
+  },
+  "halo_anel_1_5px": {
+   "p99": 11.3,
+   "max": 31.0
+  },
+  "transparentes": {
+   "cut": 2313,
+   "icone": 3219,
+   "canonicos": true,
+   "cor": [
+    221,
+    0,
+    0,
+    0
+   ]
+  },
+  "paleta": {
+   "cores": 256,
+   "vagas_usadas": 169,
+   "cores_do_pegou_opaco_presentes": true,
+   "erro_quant": {
+    "medio": 0.59,
+    "p99": 12.2,
+    "max": 34.3
+   }
+  },
+  "dimensoes": [
+   128,
+   128
+  ],
+  "ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  }
+ },
+ "hashes": {
+  "ORN149_ornament.png": {
+   "sha256": "165ccbf4295a3e7d5efc88ae028dd0b5b208e292811c749396d84d88f966481e",
+   "md5": "d47d74a7da6c6e797750d6c43f2926e5"
+  },
+  "ORN149_main.png": {
+   "sha256": "ddcbdf26ba6f4004023a55138c7739986eb04b474211fc9bf55dde3246013af1",
+   "md5": "b24ccae5a7e6c8f27be61a82079cb06a"
+  },
+  "CUT_ORN149.png": {
+   "sha256": "d5b9ed8e8d8deb7c08316fb36a25fc0ed0b85fe824d505b4fad649a8d0d02d06",
+   "md5": "6dd61b83aedecc207f89214c8216afb5"
+  }
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "base": "candidatas/d2/records/podre_borda_en_02dez/ORN149_ornament_borda_en.png",
+ "base_sha256": "4a9a35a67693172db9444e543f94bd4b75650f524607ca864d4dda99261f77be",
+ "deslocamento_O_px": [
+  -3,
+  1
+ ],
+ "peso_px": 0.75,
+ "letras_encorpadas": "POR",
+ "por_letra": {
+  "hibrida": {
+   "P": {
+    "branco_px": 372,
+    "traco": 7.21
+   },
+   "O": {
+    "branco_px": 159,
+    "traco": 4.0
+   },
+   "D": {
+    "branco_px": 174,
+    "traco": 4.47
+   },
+   "R": {
+    "branco_px": 174,
+    "traco": 4.47
+   },
+   "E": {
+    "branco_px": 161,
+    "traco": 4.0
+   }
+  },
+  "refinada": {
+   "P": {
+    "branco_px": 310,
+    "traco": 6.0
+   },
+   "O": {
+    "branco_px": 125,
+    "traco": 2.83
+   },
+   "D": {
+    "branco_px": 174,
+    "traco": 4.47
+   },
+   "R": {
+    "branco_px": 136,
+    "traco": 4.0
+   },
+   "E": {
+    "branco_px": 161,
+    "traco": 4.0
+   }
+  },
+  "A": {
+   "P": {
+    "branco_px": 310,
+    "traco": 6.0
+   },
+   "O": {
+    "branco_px": 125,
+    "traco": 2.83
+   },
+   "D": {
+    "branco_px": 174,
+    "traco": 4.47
+   },
+   "R": {
+    "branco_px": 136,
+    "traco": 4.0
+   },
+   "E": {
+    "branco_px": 161,
+    "traco": 4.0
+   }
+  }
+ },
+ "D_E_vs_candidata_A": {
+  "px_celulas": 2199,
+  "dif_max": 5.0,
+  "px_dif_maior_que_4": 6
+ },
+ "P_O_R_vs_candidata_B": {
+  "px_celulas": 2621,
+  "dif_p50": 0.0,
+  "px_dif_maior_que_4": 221
+ },
+ "aneis_sobre_escuro": {
+  "EN": [
+   0.88,
+   0.39,
+   0.15,
+   0.09,
+   0.11
+  ],
+  "hibrida": [
+   0.85,
+   0.33,
+   0.12,
+   0.05,
+   0.04
+  ]
+ },
+ "contraformas": [
+  12,
+  43,
+  49,
+  61
+ ],
+ "folgas": {
+  "P_O": 2.0,
+  "O_D": 2.83,
+  "D_R": 2.83,
+  "R_E": 2.83,
+  "O_caveira": null,
+  "caixas": {
+   "P": [
+    52,
+    72,
+    7,
+    40
+   ],
+   "O": [
+    67,
+    83,
+    21,
+    39
+   ],
+   "D": [
+    80,
+    96,
+    22,
+    41
+   ],
+   "R": [
+    91,
+    108,
+    34,
+    57
+   ],
+   "E": [
+    102,
+    120,
+    41,
+    63
+   ]
+  }
+ },
+ "px_alterados_vs_refinada": 1331,
+ "personagem_intacta": true,
+ "caveira_intacta": true,
+ "transparentes": 3753,
+ "cores": 256,
+ "erro_p8": {
+  "medio": 0.64,
+  "max": 13.0
+ },
+ "ciclo_gim": {
+  "aviso": null,
+  "identico": true,
+  "formato": "5"
+ }
+}

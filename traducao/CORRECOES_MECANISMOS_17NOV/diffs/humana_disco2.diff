@@ -1,0 +1,273 @@
+--- build/correcoes_mecanismos_17nov/antigo/humana_disco2.py	2026-11-17 19:01:26.352445439 -0300
++++ ferramentas/humana_disco2.py	2026-11-17 19:01:48.318009654 -0300
+@@ -40,6 +40,9 @@
+ HUMANA = ROOT / "traducao" / "disco2" / "humana"
+ SAIDA = HUMANA / "pendentes.tsv"
+ RESERVADAS = HUMANA / "reservadas.tsv"   # cena, idx + tipo, falante, ouvinte, jp, en, es, contexto (CAMPOS_RES; sem motivo)
++# (17/11, estratégia B aprovada pelo Mike) os motivos das reservas ficam num arquivo próprio: cena, idx, motivo.
++# Nenhum comando deste script o regrava; `integrar` só ACRESCENTA motivos de reservas novas. Conferido antes/depois (_guarda).
++MOTIVOS = HUMANA / "motivos_reservas_2610.tsv"
+ REVISAO = ROOT / "traducao" / "disco2" / "revisao_humana"
+ CAMPOS = ["cena", "idx", "tipo", "locutor_jp", "locutor_pt", "genero_locutor", "destinatario", "genero_destinatario",
+           "evidencia_destinatario", "relacao", "personagens_cena", "situacao_cena", "forma_enunciado",
+@@ -333,11 +336,25 @@
+ 
+ 
+ def _gravar_reservadas(linhas):
++    """(17/11) ANTES: gravava sempre CAMPOS_RES, apagando sem aviso qualquer outra coluna (ex.: `motivo`). Agora grava o
++    cabeçalho que o arquivo JÁ tem (mais as colunas de CAMPOS_RES que faltarem, ao fim) e confere que nenhuma chave
++    (cena, idx) nem nenhuma célula preenchida de coluna fora de CAMPOS_RES se perdeu."""
++    cab = []
++    if RESERVADAS.exists():
++        cab = open(RESERVADAS, encoding="utf-8").read().lstrip("\ufeff").split("\n", 1)[0].split("\t")
++    cab = cab + [c for c in CAMPOS_RES if c not in cab] if cab else list(CAMPOS_RES)
++    antes = {(r["cena"], r["idx"]): r for r in _ler_reservadas()} if RESERVADAS.exists() else {}
+     with open(RESERVADAS, "w", encoding="utf-8", newline="") as fh:
+-        w = csv.DictWriter(fh, fieldnames=CAMPOS_RES, delimiter="\t", lineterminator="\n", extrasaction="ignore",
++        w = csv.DictWriter(fh, fieldnames=cab, delimiter="\t", lineterminator="\n", extrasaction="ignore",
+                            restval="", quoting=csv.QUOTE_NONE, quotechar=None, escapechar=None)
+         w.writeheader()
+         w.writerows(linhas)
++    depois = {(r["cena"], r["idx"]): r for r in _ler_reservadas()}
++    faltam = set(antes) - set(depois)
++    extras = [c for c in cab if c not in CAMPOS_RES]
++    perdidas = [(k, c) for k, r in antes.items() if k in depois for c in extras if (r.get(c) or "") and depois[k].get(c) != r.get(c)]
++    if faltam or perdidas:
++        raise SystemExit(f"{RESERVADAS}: gravação perderia dados (chaves: {sorted(faltam)[:5]}; células: {perdidas[:5]})")
+ 
+ 
+ _MOTIVOS_HIST = None
+@@ -365,14 +382,48 @@
+     """{(cena, idx): motivo}. A reserva vale pela chave; motivo = coluna `motivo` (formato antigo), senão o registro
+     histórico de pendentes.tsv, senão vazio. Nunca exige a coluna."""
+     linhas = _ler_reservadas()
+-    hist = _motivos_historicos() if linhas and "motivo" not in linhas[0] else {}
++    arq = _ler_motivos()
++    hist = _motivos_historicos() if linhas and "motivo" not in linhas[0] and not arq else {}
+     out = {}
+     for r in linhas:
+         k = (r["cena"], int(r["idx"]))
+-        out[k] = r["motivo"] if "motivo" in r else hist.get(k, "")
++        out[k] = r["motivo"] if "motivo" in r else arq.get(k, hist.get(k, ""))
+     return out
+ 
+ 
++def _ler_motivos():
++    """{(cena, idx): motivo} de humana/motivos_reservas_2610.tsv (estratégia B), ou {} se não existir."""
++    if not MOTIVOS.exists():
++        return {}
++    return {(r["cena"], int(r["idx"])): r["motivo"] for r in
++            csv.DictReader(open(MOTIVOS, encoding="utf-8").read().lstrip("\ufeff").splitlines(), delimiter="\t", quoting=csv.QUOTE_NONE)}
++
++
++def _guarda(acao):
++    """(17/11) Conferência de integridade das reservas antes/depois de todo comando que grava: as chaves de reservadas.tsv e
++    as do arquivo de motivos têm de coincidir e nenhum motivo pode estar vazio; o arquivo de motivos só pode crescer (por
++    `integrar`), nunca mudar o que já tem. Devolve um retrato para comparar depois."""
++    import hashlib
++    res = {(r["cena"], int(r["idx"])) for r in _ler_reservadas()}
++    mot = _ler_motivos()
++    if MOTIVOS.exists():
++        if set(mot) != res:
++            raise SystemExit(f"[{acao}] reservadas.tsv ({len(res)}) × {MOTIVOS.name} ({len(mot)}): chaves diferentes — nada gravado")
++        vaz = [k for k, v in mot.items() if not v.strip()]
++        if vaz:
++            raise SystemExit(f"[{acao}] {len(vaz)} motivos vazios em {MOTIVOS.name} — nada gravado")
++    return dict(res=res, mot=dict(mot), sha=hashlib.sha256(MOTIVOS.read_bytes()).hexdigest() if MOTIVOS.exists() else None)
++
++
++def _guarda_depois(acao, antes, novas=()):
++    depois = _guarda(acao)
++    perdidas = antes["res"] - depois["res"]
++    alteradas = [k for k, v in antes["mot"].items() if depois["mot"].get(k) != v]
++    if perdidas or alteradas or (not novas and antes["sha"] != depois["sha"]):
++        raise SystemExit(f"[{acao}] INTEGRIDADE: reservas perdidas {sorted(perdidas)[:5]}, motivos alterados {alteradas[:5]}")
++    print(f"[{acao}] reservas conferidas: {len(depois['res'])} chaves, {len(depois['mot'])} motivos (nenhuma perda)")
++
++
+ def _gen_maiusc(g):
+     g = (g or "").strip()
+     if g.startswith("masculino"):
+@@ -392,6 +443,9 @@
+     return f"{r['pt']} ({_gen_maiusc(r['genero'])})"
+ 
+ 
++DIVERG_RES = {}
++
++
+ def enriquecer_reservadas(cenas=None):
+     """Completa humana/reservadas.tsv com tipo, FALANTE, OUVINTE (nome + gênero confirmado), JP, EN, ES e CONTEXTO, a
+     partir dos mesmos dados das planilhas de revisão (scripts, personagens.tsv, alinhamento EN/ES, resumos). Preserva
+@@ -403,7 +457,7 @@
+     por_cena = collections.defaultdict(list)
+     for r in linhas:
+         por_cena[r["cena"]].append(r)
+-    n = 0
++    n = preenchidos = 0
+     for cena, rs in por_cena.items():
+         if cenas is not None and cena not in cenas and all(r.get("jp") for r in rs):
+             continue
+@@ -437,13 +491,22 @@
+                    f"relação: {L['relacao']}" if L["relacao"] else "",
+                    f"personagens da cena: {L['personagens_cena']}" if L["personagens_cena"] else "",
+                    f"antes: {L['contexto_antes']}", f"depois: {L['contexto_depois']}"]
+-            r.update(tipo=L["tipo"], falante=falante, ouvinte=ouvinte, jp=e.jp,
+-                     en=L["en"] or "NÃO DISPONÍVEL", es=L["es"] or "NÃO DISPONÍVEL",
+-                     contexto=" | ".join(x.replace("\t", " ").replace("\n", " ") for x in ctx if x))
++            novo = dict(tipo=L["tipo"], falante=falante, ouvinte=ouvinte, jp=e.jp,
++                        en=L["en"] or "NÃO DISPONÍVEL", es=L["es"] or "NÃO DISPONÍVEL",
++                        contexto=" | ".join(x.replace("\t", " ").replace("\n", " ") for x in ctx if x))
+             for k in ("jp", "en", "es"):
+-                r[k] = r[k].replace("\t", " ").replace("\n", "＿")
++                novo[k] = novo[k].replace("\t", " ").replace("\n", "＿")
++            # (17/11) ANTES: r.update(novo) — recalculava e SOBRESCREVIA EN/ES/contexto já preenchidos (ensaio de 17/11: 47 EN
++            # e 5 ES reescritos). Agora só completa campos vazios; o que já existe fica e a divergência é só contada.
++            for k, v in novo.items():
++                if not (r.get(k) or "").strip():
++                    r[k] = v
++                    preenchidos += 1
++                elif r[k] != v:
++                    DIVERG_RES[k] = DIVERG_RES.get(k, 0) + 1
+             n += 1
+-    _gravar_reservadas(linhas)
++    if preenchidos:              # (17/11) nada a completar → o arquivo não é regravado (fica byte a byte como está)
++        _gravar_reservadas(linhas)
+     return n
+ 
+ 
+@@ -463,10 +526,13 @@
+     obs = list(extra) + obs
+     if (cena, e.idx) in reserv:
+         obs.insert(0, PREFIXO_MOTIVO + (": " + reserv[(cena, e.idx)] if reserv[(cena, e.idx)] else ""))
+-        pt = ""
++        # (17/11) ANTES: `pt = ""` — apagava o PT de toda unidade reservada nas planilhas/índices, mesmo traduzida (e, com
++        # `revisao --tirar-da-cena`, a tradução saía da cena e não ia para a planilha: perda real). Agora o PT recebido é
++        # mantido; a distinção da reserva continua no estado e na observação, e `revisao` não aceita PT de lote do Claude
++        # para unidade reservada (ver revisao).
+     if e.speaker_jp and e.speaker_jp not in nomes:
+         obs.append("locutor sem nome PT em traducao/disco2/nomes.tsv")
+-    if (cena, e.idx) in reserv and estado != APROVADA:
++    if (cena, e.idx) in reserv and estado != APROVADA and not pt:
+         estado = PENDENTE_EXT
+     return dict(cena=cena, idx=e.idx, tipo=TIPOS.get(e.type, e.kind), locutor_jp=e.speaker_jp or "",
+                 locutor_pt=nomes.get(e.speaker_jp, "") if e.speaker_jp else "",
+@@ -543,7 +609,8 @@
+             continue
+         if a and not extra:
+             extra = _notas_humanas(a)
+-        pt = prov.get(e.idx) or (e.pt if tirar_da_cena else "") or (a["pt"] if a else "")
++        lote_pt = "" if (cena, e.idx) in reserv else prov.get(e.idx)        # reserva: PT de lote do Claude não entra
++        pt = lote_pt or (e.pt if tirar_da_cena else "") or (a["pt"] if a else "")
+         linhas.append(linha(cena, ents, i, nomes, reserv, pt, None, extra))
+         if tirar_da_cena and e.pt:
+             e.pt, e.st, e.nt = "", "", ""
+@@ -588,6 +655,10 @@
+             erros.append((cena, idx, 'pt com aspas de CSV ("…""…"): salve a planilha sem delimitador de texto'))
+         elif "「" in pt or "」" in pt:
+             erros.append((cena, idx, "pt com 「」 (escreva só o texto, sem nome e sem 「」)"))
++        elif _truncada(e.jp, pt, e.pt):
++            # (17/11) causa das 7 falas cortadas do D2 (09/11): uma tabela de aprovação mostrava só o trecho alterado com
++            # "..." e esse trecho foi integrado como se fosse a fala inteira. Agora é recusado.
++            erros.append((cena, idx, f"PT parece TRECHO de fala (truncado): {_truncada(e.jp, pt, e.pt)}"))
+         elif [c for c in re.findall(r"｛\d+：", e.jp) if pt.count(c) < e.jp.count(c)] or \
+                 [c for c in "①♪" if c in e.jp and c not in pt] or pt.count("｛") != pt.count("｝"):
+             falt = [c for c in re.findall(r"｛\d+：", e.jp) if pt.count(c) < e.jp.count(c)] + \
+@@ -607,6 +678,27 @@
+     return por, erros, avisos
+ 
+ 
++_ABRE_JP = ("…", "‥", "・", "―", "─", "ー", "～", "〜", "。", "、", "　", "っ", "ッ", "！", "？", "!", "?")
++
++
++def _razao(jp, pt):
++    j = len(re.sub(r"[…‥・―─　 、。！？!?「」]", "", jp)); p = len(re.sub(r"[.…!? ,]", "", pt))
++    return p / max(j, 1)
++
++
++def _truncada(jp, pt, pt_atual=""):
++    """motivo (str) se o PT parece um TRECHO cortado de fala. Assinatura das 7 falas cortadas do D2 (09/11): começa com
++    reticências, o JP não começa com pausa/reticência/ofego, e o PT é curto para o JP (< 1,4 × os caracteres do JP; as
++    traduções completas ficam acima disso). Calibrada em 17/11: pega 7/7 truncadas, 0 das 7 completas e 0 das 18.986
++    unidades traduzidas da F14. Também: pedaço estrito (< 70 %) do PT que a unidade já tem."""
++    p = pt.lstrip()
++    if (p.startswith("...") or p.startswith("…")) and not jp.lstrip("「『（(").startswith(_ABRE_JP) and _razao(jp, pt) < 1.4:
++        return f"começa com reticências, o JP não, e o PT é curto para o JP (razão {_razao(jp, pt):.2f})"
++    if pt_atual and pt != pt_atual and pt.strip(" .…") and pt.strip(" .…") in pt_atual and len(pt) < 0.7 * len(pt_atual):
++        return "é pedaço do PT atual"
++    return ""
++
++
+ def _aprovadas(arq):
+     return [r for r in _ler(arq) if (r.get("estado") or "").strip().upper() == APROVADA]
+ 
+@@ -623,6 +715,7 @@
+ 
+ 
+ def importar(arq, simular=False, sobrescrever=False, parcial=False):
++    g0 = _guarda("importar")
+     rows = _aprovadas(arq)
+     por, erros, avisos = _conferir(rows, sobrescrever)
+     hoje = datetime.date.today().isoformat()
+@@ -639,6 +732,7 @@
+             n += 1
+         if gravar and ok:
+             (CENAS / f"{cena}.txt").write_text(tradfile.render(s, ents), encoding="utf-8")
++    _guarda_depois("importar", g0)
+     motivo = " (simulação: nada gravado)" if simular else ("" if gravar else " (há erros: nada gravado; corrija ou use --parcial)")
+     print(f"APROVADAS: {len(rows)}; prontas: {n}; erros: {len(erros)}; avisos de caixa: {len(avisos)}{motivo}")
+     for x in erros + avisos:
+@@ -736,8 +830,16 @@
+         if res:
+             linhas = [r for r in _ler_reservadas()
+                       if (r["cena"], int(r["idx"])) not in {(c, int(i)) for c, dd in res.items() for i in dd}]
+-            linhas += [dict(cena=c, idx=i) for c, dd in res.items() for i in dd]   # motivo fica só no lote
++            linhas += [dict(cena=c, idx=i) for c, dd in res.items() for i in dd]
+             _gravar_reservadas(linhas)
++            # (17/11) ANTES: "motivo fica só no lote" (perdia-se). Agora vai para o arquivo de motivos (só acréscimo).
++            if MOTIVOS.exists():
++                ja = _ler_motivos()
++                with open(MOTIVOS, "a", encoding="utf-8", newline="") as fh:
++                    for c, dd in res.items():
++                        for i, m in dd.items():
++                            if (c, int(i)) not in ja:
++                                fh.write(f"{c}\t{int(i)}\t{(m or 'reservada pelo lote ' + Path(lote).name).replace(chr(9), ' ')}\n")
+             enriquecer_reservadas(set(res))
+         for cena in sorted(set(T) | set(res)):
+             if (CENAS / f"{cena}.txt").exists():
+@@ -785,6 +887,8 @@
+     ap.add_argument("--parcial", action="store_true", help="importar: grava as linhas sem erro mesmo havendo erros")
+     ap.add_argument("--provisorias", action="store_true", help="validar: confere também as linhas AGUARDANDO REVISÃO")
+     a = ap.parse_args()
++    # (17/11) toda ação que grava é conferida antes/depois (reservas e motivos sem perda); importar tem a própria conferência
++    G = _guarda(a.acao) if a.acao in ("exportar", "reservadas", "integrar", "revisao") else None
+     if a.acao == "exportar":
+         exportar()
+     elif a.acao == "situacao":
+@@ -792,9 +896,12 @@
+     elif a.acao == "glossario":
+         glossario()
+     elif a.acao == "reservadas":
+-        print(f"reservadas.tsv: {enriquecer_reservadas()} unidades com JP/EN/ES/FALANTE/OUVINTE/CONTEXTO")
++        print(f"reservadas.tsv: {enriquecer_reservadas()} unidades com JP/EN/ES/FALANTE/OUVINTE/CONTEXTO"
++              + (f"; campos já preenchidos mantidos (o recálculo divergia): {DIVERG_RES}" if DIVERG_RES else ""))
+     elif a.acao == "integrar":
+-        sys.exit(integrar(a.arquivo, a.simular, a.sobrescrever))
++        rc = integrar(a.arquivo, a.simular, a.sobrescrever)
++        _guarda_depois("integrar", G, novas=True)
++        sys.exit(rc)
+     elif a.acao == "revisao":
+         if a.todas:
+             for f in sorted(CENAS.glob("*.txt")):
+@@ -802,8 +909,10 @@
+                     revisao(f.stem)
+         else:
+             revisao(a.arquivo, a.lote, a.tirar_da_cena)
+-    elif a.acao == "validar":
++    if G is not None:
++        _guarda_depois(a.acao, G)
++    if a.acao == "validar":
+         alvos = sorted(REVISAO.glob("*.tsv")) if a.arquivo in (None, "todas") else [Path(a.arquivo)]
+         sys.exit(max([validar(x, a.provisorias) for x in alvos] or [0]))
+-    else:
++    elif a.acao == "importar":
+         sys.exit(importar(a.arquivo, a.simular, a.sobrescrever, a.parcial))

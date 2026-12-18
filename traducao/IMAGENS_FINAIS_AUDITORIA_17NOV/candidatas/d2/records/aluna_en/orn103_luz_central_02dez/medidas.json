@@ -1,0 +1,115 @@
+{
+ "curva": {
+  "S_px": 30.0,
+  "centro": [
+   63.5,
+   63.4
+  ]
+ },
+ "laranja_visivel_centro": {
+  "JP": {
+   "p50": 28.4,
+   "p90": 60.9,
+   "p99": 65.3,
+   "saturacao": 0.723
+  },
+  "base": {
+   "p50": 47.3,
+   "p90": 59.5,
+   "p99": 68.7,
+   "saturacao": 0.718
+  }
+ },
+ "niveis": {
+  "leve": {
+   "reforco_centro": 12,
+   "fundo_alfa": {
+    "r0": 139.7,
+    "r16": 125.6,
+    "r32": 91.7,
+    "r48": 52.0
+   },
+   "fundo_alfa_base": {
+    "r0": 127.7,
+    "r16": 116.4,
+    "r32": 87.7,
+    "r48": 51.0
+   },
+   "laranja_visivel_centro": {
+    "p50": 50.0,
+    "p90": 63.2,
+    "p99": 75.3,
+    "saturacao": 0.717
+   },
+   "texto_branco_identico": true,
+   "escurecimento_marca_absoluto_mantido": true,
+   "px_alterados": 4364,
+   "erro_p8": {
+    "medio": 2.32,
+    "max": 16.0
+   },
+   "cores": 256,
+   "cores_pequeno": 190
+  },
+  "moderada": {
+   "reforco_centro": 24,
+   "fundo_alfa": {
+    "r0": 151.7,
+    "r16": 134.8,
+    "r32": 95.7,
+    "r48": 53.0
+   },
+   "fundo_alfa_base": {
+    "r0": 127.7,
+    "r16": 116.4,
+    "r32": 87.7,
+    "r48": 51.0
+   },
+   "laranja_visivel_centro": {
+    "p50": 53.6,
+    "p90": 66.9,
+    "p99": 81.5,
+    "saturacao": 0.718
+   },
+   "texto_branco_identico": true,
+   "escurecimento_marca_absoluto_mantido": true,
+   "px_alterados": 6485,
+   "erro_p8": {
+    "medio": 2.09,
+    "max": 17.2
+   },
+   "cores": 256,
+   "cores_pequeno": 190
+  },
+  "forte": {
+   "reforco_centro": 36,
+   "fundo_alfa": {
+    "r0": 163.7,
+    "r16": 143.9,
+    "r32": 99.7,
+    "r48": 53.9
+   },
+   "fundo_alfa_base": {
+    "r0": 127.7,
+    "r16": 116.4,
+    "r32": 87.7,
+    "r48": 51.0
+   },
+   "laranja_visivel_centro": {
+    "p50": 57.1,
+    "p90": 70.4,
+    "p99": 88.2,
+    "saturacao": 0.718
+   },
+   "texto_branco_identico": true,
+   "escurecimento_marca_absoluto_mantido": true,
+   "px_alterados": 7635,
+   "erro_p8": {
+    "medio": 1.99,
+    "max": 21.3
+   },
+   "cores": 256,
+   "cores_pequeno": 189
+  }
+ }
+}

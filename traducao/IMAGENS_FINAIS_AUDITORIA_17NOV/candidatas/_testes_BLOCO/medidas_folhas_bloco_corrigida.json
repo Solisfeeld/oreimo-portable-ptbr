@@ -1,0 +1,1276 @@
+{
+ "medidas": {
+  "EN": [
+   {
+    "texto": "D-Pad",
+    "caixa": [
+     160,
+     17,
+     196,
+     25
+    ],
+    "largura": 37,
+    "base": 25,
+    "altura_maiuscula": 9,
+    "altura_x": 9,
+    "haste": 2.0,
+    "vao_letras": 2.0,
+    "vao_palavras": null,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.48,
+    "px_tinta": 129
+   },
+   {
+    "texto": "Move Paddle",
+    "caixa": [
+     261,
+     17,
+     338,
+     25
+    ],
+    "largura": 78,
+    "base": 25,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.55,
+    "px_tinta": 318
+   },
+   {
+    "texto": "○ Button",
+    "caixa": [
+     161,
+     32,
+     221,
+     42
+    ],
+    "largura": 61,
+    "base": 41,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 1.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.5,
+    "px_tinta": 206
+   },
+   {
+    "texto": "Launch Ball",
+    "caixa": [
+     261,
+     33,
+     332,
+     41
+    ],
+    "largura": 72,
+    "base": 41,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 7.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.56,
+    "px_tinta": 264
+   },
+   {
+    "texto": "START Button",
+    "caixa": [
+     160,
+     49,
+     245,
+     57
+    ],
+    "largura": 86,
+    "base": 57,
+    "altura_maiuscula": 9,
+    "altura_x": 9,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 5.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.47,
+    "px_tinta": 294
+   },
+   {
+    "texto": "Quit Game",
+    "caixa": [
+     247,
+     48,
+     327,
+     57
+    ],
+    "largura": 81,
+    "base": 57,
+    "altura_maiuscula": 7,
+    "altura_x": 7,
+    "haste": 1.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 9.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.46,
+    "px_tinta": 245
+   },
+   {
+    "texto": "Get 1-up!",
+    "caixa": [
+     161,
+     77,
+     220,
+     88
+    ],
+    "largura": 60,
+    "base": 85,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.59,
+    "px_tinta": 192
+   },
+   {
+    "texto": "Ball Penetrates Blocks!",
+    "caixa": [
+     161,
+     101,
+     308,
+     109
+    ],
+    "largura": 148,
+    "base": 109,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.46,
+    "px_tinta": 540
+   },
+   {
+    "texto": "Paddle Becomes Wider!",
+    "caixa": [
+     161,
+     124,
+     308,
+     133
+    ],
+    "largura": 148,
+    "base": 133,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 5.5,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.48,
+    "px_tinta": 544
+   },
+   {
+    "texto": "Paddle Speeds Up!",
+    "caixa": [
+     161,
+     149,
+     277,
+     160
+    ],
+    "largura": 117,
+    "base": 157,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.51,
+    "px_tinta": 437
+   },
+   {
+    "texto": "Paddle Becomes Sticky!",
+    "caixa": [
+     161,
+     172,
+     310,
+     184
+    ],
+    "largura": 150,
+    "base": 181,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.47,
+    "px_tinta": 547
+   },
+   {
+    "texto": "Ball Multiplier!",
+    "caixa": [
+     161,
+     196,
+     250,
+     208
+    ],
+    "largura": 90,
+    "base": 205,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.54,
+    "px_tinta": 355
+   },
+   {
+    "texto": "Ball Speeds Up!",
+    "caixa": [
+     161,
+     221,
+     259,
+     232
+    ],
+    "largura": 99,
+    "base": 229,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.5,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.54,
+    "px_tinta": 382
+   },
+   {
+    "texto": "Ball-saving Barrier (3 times)!",
+    "caixa": [
+     161,
+     244,
+     344,
+     256
+    ],
+    "largura": 184,
+    "base": 253,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.51,
+    "px_tinta": 635
+   }
+  ],
+  "PT_ATUAL": [
+   {
+    "texto": "Direcionais",
+    "caixa": [
+     160,
+     17,
+     230,
+     27
+    ],
+    "largura": 71,
+    "base": 27,
+    "altura_maiuscula": 11,
+    "altura_x": 8,
+    "haste": 2.0,
+    "vao_letras": 2.0,
+    "vao_palavras": null,
+    "cor_nucleo": [
+     231,
+     231,
+     231
+    ],
+    "meio_tom": 0.72,
+    "px_tinta": 269
+   },
+   {
+    "texto": "Mover a raquete",
+    "caixa": [
+     248,
+     15,
+     350,
+     29
+    ],
+    "largura": 103,
+    "base": 25,
+    "altura_maiuscula": 11,
+    "altura_x": 8,
+    "haste": 1.0,
+    "vao_letras": 2.0,
+    "vao_palavras": 4.5,
+    "cor_nucleo": [
+     216,
+     216,
+     216
+    ],
+    "meio_tom": 0.6,
+    "px_tinta": 351
+   },
+   {
+    "texto": "Botão ○",
+    "caixa": [
+     160,
+     32,
+     213,
+     45
+    ],
+    "largura": 54,
+    "base": 43,
+    "altura_maiuscula": 11,
+    "altura_x": 8,
+    "haste": 1.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 5.0,
+    "cor_nucleo": [
+     216,
+     216,
+     216
+    ],
+    "meio_tom": 0.69,
+    "px_tinta": 187
+   },
+   {
+    "texto": "Lançar a bola",
+    "caixa": [
+     248,
+     31,
+     333,
+     45
+    ],
+    "largura": 86,
+    "base": 41,
+    "altura_maiuscula": 11,
+    "altura_x": 8,
+    "haste": 2.0,
+    "vao_letras": 2.0,
+    "vao_palavras": 4.5,
+    "cor_nucleo": [
+     216,
+     216,
+     216
+    ],
+    "meio_tom": 0.73,
+    "px_tinta": 308
+   },
+   {
+    "texto": "Botão START",
+    "caixa": [
+     160,
+     48,
+     241,
+     59
+    ],
+    "largura": 82,
+    "base": 59,
+    "altura_maiuscula": 11,
+    "altura_x": 11,
+    "haste": 1.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 5.0,
+    "cor_nucleo": [
+     231,
+     231,
+     231
+    ],
+    "meio_tom": 0.65,
+    "px_tinta": 329
+   },
+   {
+    "texto": "Pausar o jogo",
+    "caixa": [
+     248,
+     47,
+     333,
+     61
+    ],
+    "largura": 86,
+    "base": 57,
+    "altura_maiuscula": 11,
+    "altura_x": 8,
+    "haste": 2.0,
+    "vao_letras": 2.0,
+    "vao_palavras": 5.0,
+    "cor_nucleo": [
+     231,
+     231,
+     231
+    ],
+    "meio_tom": 0.65,
+    "px_tinta": 313
+   },
+   {
+    "texto": "Ganha uma raquete extra!",
+    "caixa": [
+     161,
+     74,
+     326,
+     88
+    ],
+    "largura": 166,
+    "base": 84,
+    "altura_maiuscula": 11,
+    "altura_x": 8,
+    "haste": 1.0,
+    "vao_letras": 2.0,
+    "vao_palavras": 5.0,
+    "cor_nucleo": [
+     216,
+     216,
+     216
+    ],
+    "meio_tom": 0.65,
+    "px_tinta": 567
+   },
+   {
+    "texto": "A bola atravessa os blocos!",
+    "caixa": [
+     160,
+     100,
+     332,
+     110
+    ],
+    "largura": 173,
+    "base": 110,
+    "altura_maiuscula": 11,
+    "altura_x": 8,
+    "haste": 1.5,
+    "vao_letras": 2.0,
+    "vao_palavras": 5.0,
+    "cor_nucleo": [
+     223,
+     223,
+     223
+    ],
+    "meio_tom": 0.67,
+    "px_tinta": 586
+   },
+   {
+    "texto": "A raquete fica mais comprida!",
+    "caixa": [
+     160,
+     121,
+     351,
+     136
+    ],
+    "largura": 192,
+    "base": 132,
+    "altura_maiuscula": 11,
+    "altura_x": 8,
+    "haste": 1.0,
+    "vao_letras": 2.0,
+    "vao_palavras": 5.0,
+    "cor_nucleo": [
+     231,
+     231,
+     231
+    ],
+    "meio_tom": 0.66,
+    "px_tinta": 648
+   },
+   {
+    "texto": "A raquete fica mais rápida!?",
+    "caixa": [
+     160,
+     145,
+     338,
+     160
+    ],
+    "largura": 179,
+    "base": 156,
+    "altura_maiuscula": 11,
+    "altura_x": 8,
+    "haste": 1.0,
+    "vao_letras": 2.0,
+    "vao_palavras": 5.0,
+    "cor_nucleo": [
+     223,
+     223,
+     223
+    ],
+    "meio_tom": 0.67,
+    "px_tinta": 610
+   },
+   {
+    "texto": "A bola gruda na raquete!",
+    "caixa": [
+     160,
+     170,
+     317,
+     184
+    ],
+    "largura": 158,
+    "base": 180,
+    "altura_maiuscula": 11,
+    "altura_x": 8,
+    "haste": 1.0,
+    "vao_letras": 2.0,
+    "vao_palavras": 5.0,
+    "cor_nucleo": [
+     216,
+     216,
+     216
+    ],
+    "meio_tom": 0.63,
+    "px_tinta": 542
+   },
+   {
+    "texto": "A bola se divide!",
+    "caixa": [
+     160,
+     196,
+     263,
+     206
+    ],
+    "largura": 104,
+    "base": 206,
+    "altura_maiuscula": 11,
+    "altura_x": 8,
+    "haste": 1.0,
+    "vao_letras": 1.5,
+    "vao_palavras": 5.0,
+    "cor_nucleo": [
+     216,
+     216,
+     216
+    ],
+    "meio_tom": 0.62,
+    "px_tinta": 351
+   },
+   {
+    "texto": "A bola fica mais rápida!?",
+    "caixa": [
+     160,
+     217,
+     316,
+     232
+    ],
+    "largura": 157,
+    "base": 228,
+    "altura_maiuscula": 11,
+    "altura_x": 8,
+    "haste": 1.0,
+    "vao_letras": 2.0,
+    "vao_palavras": 5.0,
+    "cor_nucleo": [
+     216,
+     216,
+     216
+    ],
+    "meio_tom": 0.71,
+    "px_tinta": 557
+   },
+   {
+    "texto": "Uma barreira impede a bola de cair 3 vezes!",
+    "caixa": [
+     160,
+     242,
+     439,
+     256
+    ],
+    "largura": 280,
+    "base": 252,
+    "altura_maiuscula": 11,
+    "altura_x": 8,
+    "haste": 2.0,
+    "vao_letras": 2.0,
+    "vao_palavras": 5.0,
+    "cor_nucleo": [
+     216,
+     216,
+     216
+    ],
+    "meio_tom": 0.68,
+    "px_tinta": 938
+   }
+  ],
+  "PT_CORRIGIDA": [
+   {
+    "texto": "Direcionais",
+    "caixa": [
+     160,
+     16,
+     228,
+     25
+    ],
+    "largura": 69,
+    "base": 25,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 1.0,
+    "vao_letras": 1.0,
+    "vao_palavras": null,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.49,
+    "px_tinta": 268
+   },
+   {
+    "texto": "Mover a raquete",
+    "caixa": [
+     261,
+     17,
+     370,
+     28
+    ],
+    "largura": 110,
+    "base": 25,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.52,
+    "px_tinta": 382
+   },
+   {
+    "texto": "Botão ○",
+    "caixa": [
+     160,
+     32,
+     212,
+     42
+    ],
+    "largura": 53,
+    "base": 41,
+    "altura_maiuscula": 9,
+    "altura_x": 9,
+    "haste": 1.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.42,
+    "px_tinta": 185
+   },
+   {
+    "texto": "Lançar a bola",
+    "caixa": [
+     261,
+     33,
+     344,
+     44
+    ],
+    "largura": 84,
+    "base": 41,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.46,
+    "px_tinta": 269
+   },
+   {
+    "texto": "Botão START",
+    "caixa": [
+     160,
+     48,
+     241,
+     57
+    ],
+    "largura": 82,
+    "base": 57,
+    "altura_maiuscula": 9,
+    "altura_x": 9,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.41,
+    "px_tinta": 287
+   },
+   {
+    "texto": "Pausar o jogo",
+    "caixa": [
+     261,
+     48,
+     346,
+     60
+    ],
+    "largura": 86,
+    "base": 57,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 1.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.44,
+    "px_tinta": 306
+   },
+   {
+    "texto": "Ganha uma raquete extra!",
+    "caixa": [
+     161,
+     77,
+     329,
+     88
+    ],
+    "largura": 169,
+    "base": 85,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 1.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.47,
+    "px_tinta": 554
+   },
+   {
+    "texto": "A bola atravessa os blocos!",
+    "caixa": [
+     161,
+     101,
+     338,
+     109
+    ],
+    "largura": 178,
+    "base": 109,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.48,
+    "px_tinta": 577
+   },
+   {
+    "texto": "A raquete fica mais comprida!",
+    "caixa": [
+     161,
+     124,
+     356,
+     136
+    ],
+    "largura": 196,
+    "base": 133,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 1.5,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.48,
+    "px_tinta": 653
+   },
+   {
+    "texto": "A raquete fica mais rápida!?",
+    "caixa": [
+     161,
+     148,
+     346,
+     160
+    ],
+    "largura": 186,
+    "base": 157,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 1.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.47,
+    "px_tinta": 611
+   },
+   {
+    "texto": "A bola gruda na raquete!",
+    "caixa": [
+     161,
+     173,
+     321,
+     184
+    ],
+    "largura": 161,
+    "base": 181,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 1.5,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.5,
+    "px_tinta": 542
+   },
+   {
+    "texto": "A bola se divide!",
+    "caixa": [
+     161,
+     196,
+     265,
+     205
+    ],
+    "largura": 105,
+    "base": 205,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.55,
+    "px_tinta": 363
+   },
+   {
+    "texto": "A bola fica mais rápida!?",
+    "caixa": [
+     161,
+     220,
+     318,
+     232
+    ],
+    "largura": 158,
+    "base": 229,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.48,
+    "px_tinta": 520
+   },
+   {
+    "texto": "Uma barreira impede a bola de cair 3 vezes!",
+    "caixa": [
+     161,
+     244,
+     448,
+     256
+    ],
+    "largura": 288,
+    "base": 253,
+    "altura_maiuscula": 9,
+    "altura_x": 7,
+    "haste": 2.0,
+    "vao_letras": 1.0,
+    "vao_palavras": 6.0,
+    "cor_nucleo": [
+     229,
+     229,
+     229
+    ],
+    "meio_tom": 0.5,
+    "px_tinta": 929
+   }
+  ]
+ },
+ "alturas_por_caractere_corrigida": {
+  "D": [
+   [
+    9,
+    -8,
+    0
+   ]
+  ],
+  "i": [
+   [
+    7,
+    -6,
+    0
+   ]
+  ],
+  "r": [
+   [
+    7,
+    -6,
+    0
+   ]
+  ],
+  "e": [
+   [
+    7,
+    -6,
+    0
+   ]
+  ],
+  "c": [
+   [
+    7,
+    -6,
+    0
+   ]
+  ],
+  "o": [
+   [
+    7,
+    -6,
+    0
+   ]
+  ],
+  "n": [
+   [
+    7,
+    -6,
+    0
+   ]
+  ],
+  "a": [
+   [
+    7,
+    -6,
+    0
+   ]
+  ],
+  "s": [
+   [
+    7,
+    -6,
+    0
+   ]
+  ],
+  "M": [
+   [
+    9,
+    -8,
+    0
+   ]
+  ],
+  "v": [
+   [
+    7,
+    -6,
+    0
+   ]
+  ],
+  "q": [
+   [
+    10,
+    -6,
+    3
+   ]
+  ],
+  "u": [
+   [
+    7,
+    -6,
+    0
+   ]
+  ],
+  "t": [
+   [
+    8,
+    -7,
+    0
+   ]
+  ],
+  "B": [
+   [
+    9,
+    -8,
+    0
+   ]
+  ],
+  "ã": [
+   [
+    7,
+    -6,
+    0
+   ]
+  ],
+  "○": [
+   [
+    11,
+    -9,
+    1
+   ]
+  ],
+  "L": [
+   [
+    9,
+    -8,
+    0
+   ]
+  ],
+  "ç": [
+   [
+    10,
+    -6,
+    3
+   ]
+  ],
+  "b": [
+   [
+    9,
+    -8,
+    0
+   ]
+  ],
+  "l": [
+   [
+    9,
+    -8,
+    0
+   ]
+  ],
+  "P": [
+   [
+    9,
+    -8,
+    0
+   ]
+  ],
+  "j": [
+   [
+    10,
+    -6,
+    3
+   ]
+  ],
+  "g": [
+   [
+    10,
+    -6,
+    3
+   ]
+  ],
+  "G": [
+   [
+    9,
+    -8,
+    0
+   ]
+  ],
+  "h": [
+   [
+    9,
+    -8,
+    0
+   ]
+  ],
+  "m": [
+   [
+    7,
+    -6,
+    0
+   ]
+  ],
+  "x": [
+   [
+    7,
+    -6,
+    0
+   ]
+  ],
+  "!": [
+   [
+    7,
+    -8,
+    -2
+   ]
+  ],
+  "A": [
+   [
+    9,
+    -8,
+    0
+   ]
+  ],
+  "f": [
+   [
+    9,
+    -8,
+    0
+   ]
+  ],
+  "p": [
+   [
+    10,
+    -6,
+    3
+   ]
+  ],
+  "d": [
+   [
+    9,
+    -8,
+    0
+   ]
+  ],
+  "á": [
+   [
+    7,
+    -6,
+    0
+   ]
+  ],
+  "?": [
+   [
+    7,
+    -8,
+    -2
+   ]
+  ],
+  "U": [
+   [
+    9,
+    -8,
+    0
+   ]
+  ],
+  "3": [
+   [
+    9,
+    -8,
+    0
+   ]
+  ],
+  "z": [
+   [
+    7,
+    -6,
+    0
+   ]
+  ]
+ },
+ "ciclo_gim": {
+  "1": {
+   "formato": 5,
+   "px_diferentes": 0,
+   "aviso": false,
+   "md5_png": "2349a899ea0a006c35fc60d96f0b05e8",
+   "md5_gim": "b66d1ef6b23bcbcd12ebef24ab1ea951",
+   "cores": 256,
+   "tamanho": [
+    272,
+    512
+   ]
+  },
+  "2": {
+   "formato": 5,
+   "px_diferentes": 0,
+   "aviso": false,
+   "md5_png": "2349a899ea0a006c35fc60d96f0b05e8",
+   "md5_gim": "b66d1ef6b23bcbcd12ebef24ab1ea951",
+   "cores": 256,
+   "tamanho": [
+    272,
+    512
+   ]
+  }
+ },
+ "arte": {
+  "px_fora_do_texto_iguais_ao_JP": 57902,
+  "px_fora_do_texto": 58084,
+  "dif_max_fora": 12,
+  "alfa_igual_JP": false
+ }
+}

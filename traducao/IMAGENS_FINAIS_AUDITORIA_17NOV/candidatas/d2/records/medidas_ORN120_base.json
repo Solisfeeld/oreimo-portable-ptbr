@@ -1,0 +1,56 @@
+{
+ "px_ocultos": 5170,
+ "sol": {
+  "centro": [
+   64.0,
+   64.0
+  ],
+  "raios": 57,
+  "erro_medio_alfa": 3.13,
+  "erro_p95_alfa": 10.53,
+  "pixels_usados": 6772
+ },
+ "nucleo": {
+  "centro": [
+   65.31,
+   66.19
+  ],
+  "raio": 15.38,
+  "alfa": 222.9,
+  "erro_medio_alfa": 9.73,
+  "pixels": 231
+ },
+ "anel": {
+  "centro": [
+   64.31,
+   86.08
+  ],
+  "raio_int": 26.1,
+  "raio_ext": 40.38,
+  "cor_erro_medio": 1.65,
+  "cor_erro_p95": 3.81,
+  "cobertura_erro_medio": 0.028
+ },
+ "X": {
+  "barra1": {
+   "angulo_graus": -45.33,
+   "meia_largura": 5.6
+  },
+  "barra2": {
+   "angulo_graus": -136.05,
+   "meia_largura": 5.7
+  },
+  "cor_erro_medio": 1.67,
+  "cor_erro_p95": 3.56,
+  "cobertura_erro_medio": 0.052
+ },
+ "modelo_vs_EN_visivel": {
+  "erro_medio": 84.08,
+  "p95": 252.24
+ },
+ "modelo_vs_EN_na_borda_da_mascara": {
+  "erro_medio": 107.68,
+  "p95": 250.47
+ },
+ "cores": 141
+}

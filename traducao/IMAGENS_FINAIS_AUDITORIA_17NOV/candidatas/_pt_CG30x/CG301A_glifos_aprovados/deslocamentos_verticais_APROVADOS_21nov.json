@@ -1,0 +1,207 @@
+{
+ "data": "2026-11-21",
+ "observacao": "AJUSTES ÓPTICOS VERTICAIS APROVADOS pelo Mike (21/11) — intencionais; NÃO reverter para reproduzir mecanicamente a linha de base inglesa. Aplicados na montagem (o glifo é deslocado inteiro, com acento/AA); os arquivos dos glifos aprovados NÃO mudam. dy < 0 = para cima.",
+ "deslocamentos": [
+  {
+   "indice": 3,
+   "ocorrencia": 4,
+   "letra": "t",
+   "x_nucleo": 135,
+   "palavra": "História",
+   "dy": -1
+  },
+  {
+   "indice": 4,
+   "ocorrencia": 5,
+   "letra": "ó",
+   "x_nucleo": 148,
+   "palavra": "História",
+   "dy": -1
+  },
+  {
+   "indice": 10,
+   "ocorrencia": 11,
+   "letra": "t",
+   "x_nucleo": 239,
+   "palavra": "Alternativa",
+   "dy": -1
+  },
+  {
+   "indice": 11,
+   "ocorrencia": 12,
+   "letra": "e",
+   "x_nucleo": 250,
+   "palavra": "Alternativa",
+   "dy": -1
+  },
+  {
+   "indice": 15,
+   "ocorrencia": 16,
+   "letra": "t",
+   "x_nucleo": 316,
+   "palavra": "Alternativa",
+   "dy": -1
+  }
+ ],
+ "demais_ocorrencias_dy": 0,
+ "posicoes_horizontais": "espacamentos_APROVADOS_21nov_VA1.json (inalteradas)",
+ "variante_de_origem": {
+  "arquivo": "candidatas/_testes_CG30x/cg301a_glifos/CG301A_pt_VARIANTE_vertical_21nov.png",
+  "md5": "9f9582ca5360a0119667b723ca7816df",
+  "sha256": "1e635e113c6344594bbb270b2295215d21d0414f3205d0509a54dcc507b20835"
+ },
+ "pares_afetados": [
+  {
+   "par": "st",
+   "antes": {
+    "vao_nucleo": 2,
+    "min_por_linha": 2,
+    "efetivo": 4.65,
+    "compartilhados": 0,
+    "encostados": 0,
+    "pontes": 0
+   },
+   "depois": {
+    "vao_nucleo": 2,
+    "min_por_linha": 3,
+    "efetivo": 4.78,
+    "compartilhados": 0,
+    "encostados": 0,
+    "pontes": 0
+   }
+  },
+  {
+   "par": "tó",
+   "antes": {
+    "vao_nucleo": 2,
+    "min_por_linha": 2,
+    "efetivo": 4.86,
+    "compartilhados": 0,
+    "encostados": 0,
+    "pontes": 0
+   },
+   "depois": {
+    "vao_nucleo": 2,
+    "min_por_linha": 2,
+    "efetivo": 4.86,
+    "compartilhados": 0,
+    "encostados": 0,
+    "pontes": 0
+   }
+  },
+  {
+   "par": "ór",
+   "antes": {
+    "vao_nucleo": 3,
+    "min_por_linha": 3,
+    "efetivo": 3.27,
+    "compartilhados": 0,
+    "encostados": 0,
+    "pontes": 0
+   },
+   "depois": {
+    "vao_nucleo": 3,
+    "min_por_linha": 3,
+    "efetivo": 3.12,
+    "compartilhados": 0,
+    "encostados": 0,
+    "pontes": 0
+   }
+  },
+  {
+   "par": "lt",
+   "antes": {
+    "vao_nucleo": 2,
+    "min_por_linha": 2,
+    "efetivo": 3.29,
+    "compartilhados": 0,
+    "encostados": 0,
+    "pontes": 0
+   },
+   "depois": {
+    "vao_nucleo": 2,
+    "min_por_linha": 2,
+    "efetivo": 3.48,
+    "compartilhados": 0,
+    "encostados": 0,
+    "pontes": 0
+   }
+  },
+  {
+   "par": "te",
+   "antes": {
+    "vao_nucleo": 0,
+    "min_por_linha": 1,
+    "efetivo": 3.17,
+    "compartilhados": 0,
+    "encostados": 7,
+    "pontes": 0
+   },
+   "depois": {
+    "vao_nucleo": 0,
+    "min_por_linha": 1,
+    "efetivo": 3.17,
+    "compartilhados": 0,
+    "encostados": 7,
+    "pontes": 0
+   }
+  },
+  {
+   "par": "er",
+   "antes": {
+    "vao_nucleo": 2,
+    "min_por_linha": 2,
+    "efetivo": 3.27,
+    "compartilhados": 0,
+    "encostados": 0,
+    "pontes": 0
+   },
+   "depois": {
+    "vao_nucleo": 2,
+    "min_por_linha": 2,
+    "efetivo": 3.15,
+    "compartilhados": 0,
+    "encostados": 0,
+    "pontes": 0
+   }
+  },
+  {
+   "par": "at",
+   "antes": {
+    "vao_nucleo": 2,
+    "min_por_linha": 2,
+    "efetivo": 3.72,
+    "compartilhados": 0,
+    "encostados": 0,
+    "pontes": 0
+   },
+   "depois": {
+    "vao_nucleo": 2,
+    "min_por_linha": 3,
+    "efetivo": 4.04,
+    "compartilhados": 0,
+    "encostados": 0,
+    "pontes": 0
+   }
+  },
+  {
+   "par": "ti",
+   "antes": {
+    "vao_nucleo": 1,
+    "min_por_linha": 1,
+    "efetivo": 3.18,
+    "compartilhados": 0,
+    "encostados": 0,
+    "pontes": 0
+   },
+   "depois": {
+    "vao_nucleo": 1,
+    "min_por_linha": 1,
+    "efetivo": 3.19,
+    "compartilhados": 0,
+    "encostados": 0,
+    "pontes": 0
+   }
+  }
+ ]
+}

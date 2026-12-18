@@ -1,0 +1,446 @@
+{
+ "ajuste": {
+  "D": {
+   "crescimento_px": 0.3,
+   "contra_forma_min_px": 0.5
+  },
+  "A": {
+   "crescimento_px": 0.4,
+   "contra_forma_min_px": 0.4
+  }
+ },
+ "colunas_da_marca_alteradas": [
+  38,
+  113
+ ],
+ "px_alterados_vs_C_M": 55,
+ "colunas_alteradas": [
+  38,
+  112
+ ],
+ "M_intacto": true,
+ "altura_linhas": {
+  "C_M": [
+   56,
+   78
+  ],
+  "refinada": [
+   56,
+   78
+  ]
+ },
+ "extensao_x": {
+  "C_M": [
+   2,
+   125
+  ],
+  "refinada": [
+   2,
+   125
+  ]
+ },
+ "vaos_reais_px": {
+  "C_M": [
+   1.88,
+   2.5,
+   2.75,
+   1.75,
+   2.0,
+   2.88,
+   2.38,
+   2.0,
+   1.12,
+   2.12
+  ],
+  "refinada": [
+   1.88,
+   2.5,
+   2.75,
+   1.75,
+   2.0,
+   2.88,
+   2.38,
+   2.0,
+   1.12,
+   2.12
+  ],
+  "ordem": "F-U U-N N-D D-A A-M M-E E-N N-T T-A A-L"
+ },
+ "fora_da_marca_identico_aprovada": true,
+ "cores": 256,
+ "erro_quant_max": 7.3,
+ "letras": {
+  "C_M": [
+   {
+    "letra": "F",
+    "cortes_horizontais_px": {
+     "0.30": [
+      3.88
+     ],
+     "0.50": [
+      5.88
+     ],
+     "0.70": [
+      3.88
+     ]
+    },
+    "densidade": 0.719
+   },
+   {
+    "letra": "U",
+    "cortes_horizontais_px": {
+     "0.30": [
+      4.0,
+      4.0
+     ],
+     "0.50": [
+      4.0,
+      4.0
+     ],
+     "0.70": [
+      4.0,
+      4.0
+     ]
+    },
+    "densidade": 0.831
+   },
+   {
+    "letra": "N",
+    "cortes_horizontais_px": {
+     "0.30": [
+      4.75,
+      3.75
+     ],
+     "0.50": [
+      9.12
+     ],
+     "0.70": [
+      3.75,
+      4.75
+     ]
+    },
+    "densidade": 0.862
+   },
+   {
+    "letra": "D",
+    "cortes_horizontais_px": {
+     "0.30": [
+      3.88,
+      3.88
+     ],
+     "0.50": [
+      3.88,
+      3.88
+     ],
+     "0.70": [
+      3.88,
+      3.88
+     ]
+    },
+    "densidade": 0.837
+   },
+   {
+    "letra": "A",
+    "cortes_horizontais_px": {
+     "0.30": [
+      3.5,
+      3.5
+     ],
+     "0.50": [
+      3.62,
+      3.62
+     ],
+     "0.70": [
+      9.0
+     ]
+    },
+    "densidade": 0.706
+   },
+   {
+    "letra": "M",
+    "cortes_horizontais_px": {
+     "0.30": [
+      6.88,
+      6.88
+     ],
+     "0.50": [
+      3.88,
+      6.38,
+      4.0
+     ],
+     "0.70": [
+      3.88,
+      4.88,
+      4.0
+     ]
+    },
+    "densidade": 0.824
+   },
+   {
+    "letra": "E",
+    "cortes_horizontais_px": {
+     "0.30": [
+      3.88
+     ],
+     "0.50": [
+      6.25
+     ],
+     "0.70": [
+      3.88
+     ]
+    },
+    "densidade": 0.78
+   },
+   {
+    "letra": "N",
+    "cortes_horizontais_px": {
+     "0.30": [
+      4.75,
+      3.75
+     ],
+     "0.50": [
+      9.12
+     ],
+     "0.70": [
+      3.75,
+      4.75
+     ]
+    },
+    "densidade": 0.862
+   },
+   {
+    "letra": "T",
+    "cortes_horizontais_px": {
+     "0.30": [
+      4.0
+     ],
+     "0.50": [
+      4.0
+     ],
+     "0.70": [
+      4.0
+     ]
+    },
+    "densidade": 0.541
+   },
+   {
+    "letra": "A",
+    "cortes_horizontais_px": {
+     "0.30": [
+      3.38,
+      3.5
+     ],
+     "0.50": [
+      3.62,
+      3.5
+     ],
+     "0.70": [
+      9.12
+     ]
+    },
+    "densidade": 0.706
+   },
+   {
+    "letra": "L",
+    "cortes_horizontais_px": {
+     "0.30": [
+      4.0
+     ],
+     "0.50": [
+      4.0
+     ],
+     "0.70": [
+      4.0
+     ]
+    },
+    "densidade": 0.658
+   }
+  ],
+  "refinada": [
+   {
+    "letra": "F",
+    "cortes_horizontais_px": {
+     "0.30": [
+      3.88
+     ],
+     "0.50": [
+      5.88
+     ],
+     "0.70": [
+      3.88
+     ]
+    },
+    "densidade": 0.719
+   },
+   {
+    "letra": "U",
+    "cortes_horizontais_px": {
+     "0.30": [
+      4.0,
+      4.0
+     ],
+     "0.50": [
+      4.0,
+      4.0
+     ],
+     "0.70": [
+      4.0,
+      4.0
+     ]
+    },
+    "densidade": 0.831
+   },
+   {
+    "letra": "N",
+    "cortes_horizontais_px": {
+     "0.30": [
+      4.75,
+      3.75
+     ],
+     "0.50": [
+      9.12
+     ],
+     "0.70": [
+      3.75,
+      4.75
+     ]
+    },
+    "densidade": 0.862
+   },
+   {
+    "letra": "D",
+    "cortes_horizontais_px": {
+     "0.30": [
+      4.12,
+      4.12
+     ],
+     "0.50": [
+      4.12,
+      4.12
+     ],
+     "0.70": [
+      4.12,
+      4.12
+     ]
+    },
+    "densidade": 0.863
+   },
+   {
+    "letra": "A",
+    "cortes_horizontais_px": {
+     "0.30": [
+      3.5,
+      3.5
+     ],
+     "0.50": [
+      3.88,
+      3.88
+     ],
+     "0.70": [
+      9.0
+     ]
+    },
+    "densidade": 0.732
+   },
+   {
+    "letra": "M",
+    "cortes_horizontais_px": {
+     "0.30": [
+      6.88,
+      6.88
+     ],
+     "0.50": [
+      3.88,
+      6.38,
+      4.0
+     ],
+     "0.70": [
+      3.88,
+      4.88,
+      4.0
+     ]
+    },
+    "densidade": 0.824
+   },
+   {
+    "letra": "E",
+    "cortes_horizontais_px": {
+     "0.30": [
+      3.88
+     ],
+     "0.50": [
+      6.25
+     ],
+     "0.70": [
+      3.88
+     ]
+    },
+    "densidade": 0.78
+   },
+   {
+    "letra": "N",
+    "cortes_horizontais_px": {
+     "0.30": [
+      4.75,
+      3.75
+     ],
+     "0.50": [
+      9.12
+     ],
+     "0.70": [
+      3.75,
+      4.75
+     ]
+    },
+    "densidade": 0.862
+   },
+   {
+    "letra": "T",
+    "cortes_horizontais_px": {
+     "0.30": [
+      4.0
+     ],
+     "0.50": [
+      4.0
+     ],
+     "0.70": [
+      4.0
+     ]
+    },
+    "densidade": 0.541
+   },
+   {
+    "letra": "A",
+    "cortes_horizontais_px": {
+     "0.30": [
+      3.5,
+      3.62
+     ],
+     "0.50": [
+      4.0,
+      4.0
+     ],
+     "0.70": [
+      9.12
+     ]
+    },
+    "densidade": 0.733
+   },
+   {
+    "letra": "L",
+    "cortes_horizontais_px": {
+     "0.30": [
+      4.0
+     ],
+     "0.50": [
+      4.0
+     ],
+     "0.70": [
+      4.0
+     ]
+    },
+    "densidade": 0.658
+   }
+  ]
+ }
+}

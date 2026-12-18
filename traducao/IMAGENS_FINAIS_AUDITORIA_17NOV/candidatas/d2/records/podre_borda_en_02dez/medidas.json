@@ -1,0 +1,91 @@
+{
+ "base": "candidatas/d2/records/ORN149_ornament.png",
+ "base_sha256": "eee3b64bd946ea330316c417b3a45d6f8c4b10e108cf0794887ebdc46eefca1b",
+ "recuo_px": 1.5,
+ "faixa_px": [
+  6.0,
+  9.0
+ ],
+ "aneis_sobre_escuro": {
+  "EN": [
+   0.88,
+   0.39,
+   0.15,
+   0.09,
+   0.11
+  ],
+  "PT_18_11": [
+   0.96,
+   0.86,
+   0.49,
+   0.18,
+   0.06
+  ],
+  "refinada": [
+   0.86,
+   0.35,
+   0.12,
+   0.04,
+   0.02
+  ]
+ },
+ "aureola_distancia_ao_escuro_p10_p25_p50_p75": {
+  "EN": [
+   2.83,
+   3.16,
+   4.47,
+   7.0
+  ],
+  "PT_18_11": [
+   4.0,
+   4.47,
+   5.83,
+   8.0
+  ],
+  "refinada": [
+   2.93,
+   3.61,
+   5.39,
+   7.81
+  ]
+ },
+ "traco": {
+  "EN": 4.0,
+  "PT_18_11": 4.0,
+  "refinada": 4.0
+ },
+ "contraformas": {
+  "PT_18_11": [
+   12,
+   43,
+   49,
+   61
+  ],
+  "refinada": [
+   12,
+   43,
+   49,
+   61
+  ]
+ },
+ "escorrido_px": 50,
+ "px_alterados": 1097,
+ "px_alterados_alem_de_9px": 0,
+ "branco_das_letras_fora_do_escorrido_max_dif": 0.0,
+ "personagem_intacta": true,
+ "caveira_intacta": true,
+ "transparentes": {
+  "PT_18_11": 3745,
+  "refinada": 3778
+ },
+ "cores": 256,
+ "erro_p8": {
+  "medio": 1.2,
+  "max": 19.2
+ },
+ "ciclo_gim": {
+  "aviso": null,
+  "identico": true,
+  "formato": "5"
+ }
+}

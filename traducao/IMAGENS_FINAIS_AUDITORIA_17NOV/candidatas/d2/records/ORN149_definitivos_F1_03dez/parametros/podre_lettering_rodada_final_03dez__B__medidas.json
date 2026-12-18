@@ -1,0 +1,270 @@
+{
+ "proposta": "refinamento profundo da atual (escada, letras redesenhadas, vãos ópticos, R maior, E mais leve)",
+ "letras_origem": "cc4b corrigidas",
+ "spec": {
+  "O": {
+   "base": 43.0
+  },
+  "D": {
+   "s": 1.049,
+   "th": 5.22,
+   "base": 44.0
+  },
+  "R": {
+   "s": 1.03,
+   "th": 5.43,
+   "base": 56.0
+  },
+  "E": {
+   "s": 0.95,
+   "th": -2,
+   "base": 63.5
+  }
+ },
+ "letras": {
+  "P": {
+   "centro": [
+    19.98,
+    60.9
+   ],
+   "alt": 32.62,
+   "larg": 21.25,
+   "area": 344.2,
+   "inclinacao_graus": 21.5,
+   "peso_traco": 4.75,
+   "topo": 7.25,
+   "base": 39.88,
+   "dir": 73.12,
+   "traco_p10": 3.75,
+   "traco_p50": 4.75,
+   "traco_p90": 7.25,
+   "contraste": 1.93,
+   "mancha": 0.496,
+   "contraformas": [
+    {
+     "area": 53.0,
+     "larg_max": 5.77
+    }
+   ]
+  },
+  "O": {
+   "centro": [
+    32.86,
+    72.29
+   ],
+   "alt": 19.38,
+   "larg": 16.62,
+   "area": 176.6,
+   "inclinacao_graus": 37.6,
+   "peso_traco": 3.95,
+   "topo": 23.62,
+   "base": 43.0,
+   "dir": 80.75,
+   "traco_p10": 2.75,
+   "traco_p50": 3.95,
+   "traco_p90": 5.29,
+   "contraste": 1.92,
+   "mancha": 0.548,
+   "contraformas": [
+    {
+     "area": 53.9,
+     "larg_max": 4.45
+    }
+   ],
+   "vao_com_anterior": {
+    "menor": 1.398,
+    "vao_medio": 4.49,
+    "linhas_comuns_px": 16.25
+   },
+   "folgas": {
+    "caveira": 2.89,
+    "personagem": 8.93,
+    "copia_EN": 7.51,
+    "borda_dir": 47.25,
+    "topo": 23.62
+   }
+  },
+  "D": {
+   "centro": [
+    32.94,
+    87.76
+   ],
+   "alt": 22.75,
+   "larg": 17.38,
+   "area": 199.0,
+   "inclinacao_graus": 19.0,
+   "peso_traco": 4.27,
+   "topo": 21.12,
+   "base": 43.88,
+   "dir": 96.0,
+   "traco_p10": 3.3,
+   "traco_p50": 4.27,
+   "traco_p90": 4.59,
+   "contraste": 1.39,
+   "mancha": 0.504,
+   "contraformas": [
+    {
+     "area": 47.8,
+     "larg_max": 4.03
+    }
+   ],
+   "vao_com_anterior": {
+    "menor": 1.976,
+    "vao_medio": 3.569,
+    "linhas_comuns_px": 19.38
+   },
+   "folgas": {
+    "caveira": 2.57,
+    "personagem": 15.01,
+    "copia_EN": 13.07,
+    "borda_dir": 32.0,
+    "topo": 21.12
+   }
+  },
+  "R": {
+   "centro": [
+    44.4,
+    100.39
+   ],
+   "alt": 22.62,
+   "larg": 17.25,
+   "area": 181.0,
+   "inclinacao_graus": 15.3,
+   "peso_traco": 4.07,
+   "topo": 33.38,
+   "base": 56.0,
+   "dir": 108.75,
+   "traco_p10": 2.76,
+   "traco_p50": 4.07,
+   "traco_p90": 4.5,
+   "contraste": 1.63,
+   "mancha": 0.464,
+   "contraformas": [
+    {
+     "area": 16.7,
+     "larg_max": 3.35
+    }
+   ],
+   "vao_com_anterior": {
+    "menor": 1.858,
+    "vao_medio": 3.595,
+    "linhas_comuns_px": 10.5
+   },
+   "folgas": {
+    "caveira": 9.62,
+    "personagem": 6.05,
+    "copia_EN": 5.77,
+    "borda_dir": 19.25,
+    "topo": 33.38
+   }
+  },
+  "E": {
+   "centro": [
+    51.59,
+    112.94
+   ],
+   "alt": 23.75,
+   "larg": 19.75,
+   "area": 178.5,
+   "inclinacao_graus": 25.1,
+   "peso_traco": 4.08,
+   "topo": 39.75,
+   "base": 63.5,
+   "dir": 123.12,
+   "traco_p10": 2.8,
+   "traco_p50": 4.08,
+   "traco_p90": 4.6,
+   "contraste": 1.64,
+   "mancha": 0.38,
+   "contraformas": [],
+   "vao_com_anterior": {
+    "menor": 1.381,
+    "vao_medio": 3.952,
+    "linhas_comuns_px": 16.25
+   },
+   "folgas": {
+    "caveira": 21.73,
+    "personagem": 10.96,
+    "copia_EN": 11.5,
+    "borda_dir": 4.88,
+    "topo": 39.75
+   }
+  }
+ },
+ "vaos": {
+  "P–O": {
+   "menor": 1.398,
+   "vao_medio": 4.49,
+   "linhas_comuns_px": 16.25
+  },
+  "O–D": {
+   "menor": 1.976,
+   "vao_medio": 3.569,
+   "linhas_comuns_px": 19.38
+  },
+  "D–R": {
+   "menor": 1.858,
+   "vao_medio": 3.595,
+   "linhas_comuns_px": 10.5
+  },
+  "R–E": {
+   "menor": 1.381,
+   "vao_medio": 3.952,
+   "linhas_comuns_px": 16.25
+  }
+ },
+ "P_intacta_8x": true,
+ "px_regiao": 1486,
+ "px_alterados_vs_A": 1418,
+ "alterados_a_mais_de_6px_das_letras": 27,
+ "fora_da_regiao_identico": true,
+ "regioes_protegidas_intactas": {
+  "personagem": true,
+  "caveira": true,
+  "copia_EN": true,
+  "juncao": true,
+  "pe_do_P": true,
+  "fumaca_P_anexo22": true
+ },
+ "brilho_vermelho_forte_r36": [
+  1510,
+  1521
+ ],
+ "vermelho_239": {
+  "base": 6190,
+  "proposta": 6144
+ },
+ "paleta": {
+  "cores_fixas": 248,
+  "vagas_usadas": 8,
+  "erro_medio": 1.72,
+  "erro_max": 19.3,
+  "trocas_por_alfa": 71,
+  "cores": 256,
+  "ate_256": true
+ },
+ "dimensoes": [
+  128,
+  128
+ ],
+ "transparentes": 2920,
+ "mesmos_transparentes_da_matriz_anexo24": false,
+ "cor_transparente": [
+  [
+   255,
+   255,
+   255,
+   0
+  ]
+ ],
+ "ciclo_gim": {
+  "aviso": null,
+  "identico": true,
+  "formato": "5"
+ },
+ "hashes": {
+  "sha256": "8d5f4d0ff19a2042e867e63ab5191e006a681d283ccd9c1d5437fc83797d98ba",
+  "md5": "09ad71e40f5172dd04ee17674bea1314",
+  "bytes": 23010
+ }
+}

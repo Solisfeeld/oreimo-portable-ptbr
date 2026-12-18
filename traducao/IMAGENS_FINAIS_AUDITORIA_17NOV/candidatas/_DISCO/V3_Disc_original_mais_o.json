@@ -1,0 +1,56 @@
+{
+ "D1": {
+  "textura_en": "effe957c78e6593e7f87c510bfc090a9",
+  "arquivo": "D1_sg_title_disc_V3_Disc_original_mais_o_22nov.png",
+  "md5": "8c794ff9ebf1e6f8428cec470230b48d",
+  "translacao": {
+   "palavra_dx": -4,
+   "palavra_dy": 3,
+   "numero_dy": 2
+  },
+  "prova_glifos_identicos_px_diferentes": {
+   "D": 0,
+   "i": 0,
+   "s": 0,
+   "c": 0,
+   "numero": 0
+  },
+  "alfa_identico": true,
+  "cores_novas": 0,
+  "pixels_alterados": 403,
+  "por_classe": {
+   "o_novo": 52,
+   "glifo_transladado": 232,
+   "fundo_restaurado": 119,
+   "outros": 0
+  }
+ },
+ "D2": {
+  "textura_en": "5bd479f6d830dd65efbd3ae0388fcce4",
+  "arquivo": "D2_sg_title_disc_V3_Disc_original_mais_o_22nov.png",
+  "md5": "2eede10a473baadc34a69fa0e870a8ed",
+  "translacao": {
+   "palavra_dx": -4,
+   "palavra_dy": 3,
+   "numero_dy": 2
+  },
+  "prova_glifos_identicos_px_diferentes": {
+   "D": 0,
+   "i": 0,
+   "s": 0,
+   "c": 0,
+   "numero": 0
+  },
+  "alfa_identico": true,
+  "cores_novas": 0,
+  "pixels_alterados": 533,
+  "por_classe": {
+   "o_novo": 51,
+   "glifo_transladado": 330,
+   "fundo_restaurado": 152,
+   "outros": 0
+  }
+ },
+ "busca_o": "nenhum 'o' da mesma fonte/corpo nas 3.708 texturas EN/JP dos 2 discos (correlação ≥ 0,85 só achou o s e o c do próprio selo; os melhores 'o' (0,78–0,82, os02–os07 do D2) são outra família, estreita e de traço uniforme, em texto vertical)",
+ "geometria": "Disco = 37 colunas no corpo original; círculo útil nas linhas 7–16 = 29–35 colunas → só translação horizontal não cabe (falta 5 px). Busca exaustiva (o 8/9 colunas, vão D–i, vão c–o, descida palavra 0–4, número 0–2, dx): nenhuma solução sem descer a palavra; a única comum aos 2 discos sem mexer em espaçamentos é palavra ↓3 · ←4, número ↓2; margem até o último pixel opaco = 0; vão palavra–número 1 linha (original 2)"
+}

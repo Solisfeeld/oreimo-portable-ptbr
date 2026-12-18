@@ -1,0 +1,622 @@
+{
+ "descricao": "ORN149 PODRE — A27 com o PÉ DO P refeito pelo pé do R do ROTTEN (EN) (pedido do Mike, 04/12). EXPERIMENTAL; nada formalizado.",
+ "J_sha256": "cb832959609bc12658399c0a4728589d3b0e64f4bde45fc55cc0f3c9bbe6cb40",
+ "A27_sha256": "29b63e9027828af28eb848199edff02d8d2e0080cb2df8126dfea7821f2dc7c0",
+ "variante": {
+  "deslocamento": {
+   "letras_dy": 3,
+   "letras_dx": 1,
+   "caveira_dy": 1,
+   "caveira_dx": -1
+  },
+  "letras": {
+   "P": {
+    "topo": 10.25,
+    "base": 43.12,
+    "esq": 53.75,
+    "dir": 72.75
+   },
+   "O": {
+    "topo": 23.88,
+    "base": 44.5,
+    "esq": 68.5,
+    "dir": 83.5
+   },
+   "D": {
+    "topo": 16.62,
+    "base": 44.62,
+    "esq": 81.25,
+    "dir": 101.25
+   },
+   "R": {
+    "topo": 35.25,
+    "base": 57.0,
+    "esq": 94.62,
+    "dir": 110.25
+   },
+   "E": {
+    "topo": 41.12,
+    "base": 67.62,
+    "esq": 104.88,
+    "dir": 123.5
+   }
+  },
+  "margem_direita_E": 4.5,
+  "vaos": {
+   "P–O": {
+    "menor": 1.7,
+    "vao_medio": 4.571,
+    "linhas_comuns_px": 19.25
+   },
+   "O–D": {
+    "menor": 1.976,
+    "vao_medio": 3.41,
+    "linhas_comuns_px": 20.62
+   },
+   "D–R": {
+    "menor": 1.668,
+    "vao_medio": 3.566,
+    "linhas_comuns_px": 9.38
+   },
+   "R–E": {
+    "menor": 1.458,
+    "vao_medio": 3.889,
+    "linhas_comuns_px": 15.88
+   }
+  },
+  "forma_identica_a_J": true,
+  "P": {
+   "folga_personagem": 0.8,
+   "folga_copia_EN": 0.0,
+   "cobertura_sobre_copia_EN_px2": 0.02,
+   "cobertura_sobre_personagem_px2": 0.0
+  },
+  "caveira": {
+   "topo": 46,
+   "base": 65,
+   "esq": 65,
+   "dir": 80,
+   "distancia_personagem": 4.12,
+   "distancia_copia_EN": 2.24,
+   "distancia_letras": {
+    "O": 1.62,
+    "D": 6.45,
+    "R": 13.75
+   }
+  },
+  "miolo": {
+   "massa_de_letra_px2": 229.8,
+   "px_brancos_no_icone": 200,
+   "px_brancos_no_cutin": 200
+  },
+  "E_base": 67.62,
+  "folga_E_pegou_px": 11.38,
+  "pequeno_brancura_nos_vaos": {
+   "P–O": 140.6,
+   "O–D": 155.7,
+   "D–R": 134.4,
+   "R–E": 139.8
+  },
+  "personagem_identica_a_J": true,
+  "copia_EN_identica_a_J": true,
+  "juncao_identica_a_J": true,
+  "px_diferentes_da_J": 2580,
+  "px_diferentes_fora": 22,
+  "paleta": 256,
+  "transparentes": 2912,
+  "cor_transparente": [
+   [
+    255,
+    255,
+    255,
+    0
+   ]
+  ],
+  "defeitos": {
+   "brancos_soltos": 0,
+   "buracos_1px": 0,
+   "picos_luminancia": [
+    [
+     61,
+     69
+    ]
+   ],
+   "alfa_parcial_cercado_de_opacos": {
+    "total": 24,
+    "brancos_alfa_ge_242": 24,
+    "outros": []
+   },
+   "componentes_brancos_menores_que_6px": [],
+   "massa_branca_px": 1089
+  },
+  "auditoria_estrita_canais": {
+   "n": 52,
+   "alfa_min": 11,
+   "alfa_p10": 187.3,
+   "alfa_p50": 255.0,
+   "abaixo_de_128": 3,
+   "px_abaixo_de_128": [
+    [
+     31,
+     84,
+     119
+    ],
+    [
+     37,
+     98,
+     111
+    ],
+    [
+     38,
+     98,
+     11
+    ]
+   ]
+  },
+  "pe_do_P": {
+   "escala_horizontal": 1.4286,
+   "cintura_px": 4,
+   "cintura_R": 2.625,
+   "cintura_P": 3.75,
+   "fundo_R_8x": 324,
+   "fundo_P_8x": 319,
+   "sigma_8x": 1.0,
+   "perfis": {
+    "R": [
+     {
+      "d": 0.0,
+      "esq": 55.875,
+      "dir": 56.875,
+      "largura": 1.0
+     },
+     {
+      "d": 0.25,
+      "esq": 55.125,
+      "dir": 57.5,
+      "largura": 2.375
+     },
+     {
+      "d": 0.5,
+      "esq": 54.875,
+      "dir": 57.875,
+      "largura": 3.0
+     },
+     {
+      "d": 0.75,
+      "esq": 54.75,
+      "dir": 58.125,
+      "largura": 3.375
+     },
+     {
+      "d": 1.0,
+      "esq": 54.75,
+      "dir": 58.375,
+      "largura": 3.625
+     },
+     {
+      "d": 1.25,
+      "esq": 54.75,
+      "dir": 58.5,
+      "largura": 3.75
+     },
+     {
+      "d": 1.5,
+      "esq": 54.75,
+      "dir": 58.625,
+      "largura": 3.875
+     },
+     {
+      "d": 1.75,
+      "esq": 54.75,
+      "dir": 58.5,
+      "largura": 3.75
+     },
+     {
+      "d": 2.0,
+      "esq": 54.875,
+      "dir": 58.375,
+      "largura": 3.5
+     },
+     {
+      "d": 2.25,
+      "esq": 55.0,
+      "dir": 58.25,
+      "largura": 3.25
+     },
+     {
+      "d": 2.5,
+      "esq": 55.0,
+      "dir": 58.125,
+      "largura": 3.125
+     },
+     {
+      "d": 2.75,
+      "esq": 55.125,
+      "dir": 58.125,
+      "largura": 3.0
+     },
+     {
+      "d": 3.0,
+      "esq": 55.125,
+      "dir": 58.0,
+      "largura": 2.875
+     },
+     {
+      "d": 3.25,
+      "esq": 55.125,
+      "dir": 58.0,
+      "largura": 2.875
+     },
+     {
+      "d": 3.5,
+      "esq": 55.25,
+      "dir": 57.875,
+      "largura": 2.625
+     },
+     {
+      "d": 3.75,
+      "esq": 55.25,
+      "dir": 57.875,
+      "largura": 2.625
+     },
+     {
+      "d": 4.0,
+      "esq": 55.25,
+      "dir": 57.875,
+      "largura": 2.625
+     }
+    ],
+    "P_J": [
+     {
+      "d": 0.0,
+      "esq": 54.875,
+      "dir": 55.25,
+      "largura": 0.375
+     },
+     {
+      "d": 0.25,
+      "esq": 54.0,
+      "dir": 58.875,
+      "largura": 4.875
+     },
+     {
+      "d": 0.5,
+      "esq": 54.0,
+      "dir": 58.875,
+      "largura": 4.875
+     },
+     {
+      "d": 0.75,
+      "esq": 54.0,
+      "dir": 58.75,
+      "largura": 4.75
+     },
+     {
+      "d": 1.0,
+      "esq": 54.0,
+      "dir": 58.625,
+      "largura": 4.625
+     },
+     {
+      "d": 1.25,
+      "esq": 54.0,
+      "dir": 58.5,
+      "largura": 4.5
+     },
+     {
+      "d": 1.5,
+      "esq": 54.0,
+      "dir": 58.375,
+      "largura": 4.375
+     },
+     {
+      "d": 1.75,
+      "esq": 54.0,
+      "dir": 58.375,
+      "largura": 4.375
+     },
+     {
+      "d": 2.0,
+      "esq": 54.0,
+      "dir": 58.25,
+      "largura": 4.25
+     },
+     {
+      "d": 2.25,
+      "esq": 54.0,
+      "dir": 58.125,
+      "largura": 4.125
+     },
+     {
+      "d": 2.5,
+      "esq": 54.0,
+      "dir": 58.125,
+      "largura": 4.125
+     },
+     {
+      "d": 2.75,
+      "esq": 54.0,
+      "dir": 58.0,
+      "largura": 4.0
+     },
+     {
+      "d": 3.0,
+      "esq": 54.0,
+      "dir": 57.875,
+      "largura": 3.875
+     },
+     {
+      "d": 3.25,
+      "esq": 54.0,
+      "dir": 57.75,
+      "largura": 3.75
+     },
+     {
+      "d": 3.5,
+      "esq": 54.0,
+      "dir": 57.75,
+      "largura": 3.75
+     },
+     {
+      "d": 3.75,
+      "esq": 54.0,
+      "dir": 57.75,
+      "largura": 3.75
+     },
+     {
+      "d": 4.0,
+      "esq": 54.0,
+      "dir": 57.75,
+      "largura": 3.75
+     }
+    ],
+    "P_novo": [
+     {
+      "d": 0.0,
+      "esq": 54.125,
+      "dir": 57.0,
+      "largura": 2.875
+     },
+     {
+      "d": 0.25,
+      "esq": 53.75,
+      "dir": 57.625,
+      "largura": 3.875
+     },
+     {
+      "d": 0.5,
+      "esq": 53.375,
+      "dir": 58.0,
+      "largura": 4.625
+     },
+     {
+      "d": 0.75,
+      "esq": 53.375,
+      "dir": 58.375,
+      "largura": 5.0
+     },
+     {
+      "d": 1.0,
+      "esq": 53.375,
+      "dir": 58.75,
+      "largura": 5.375
+     },
+     {
+      "d": 1.25,
+      "esq": 53.375,
+      "dir": 58.875,
+      "largura": 5.5
+     },
+     {
+      "d": 1.5,
+      "esq": 53.375,
+      "dir": 58.75,
+      "largura": 5.375
+     },
+     {
+      "d": 1.75,
+      "esq": 53.5,
+      "dir": 58.75,
+      "largura": 5.25
+     },
+     {
+      "d": 2.0,
+      "esq": 53.5,
+      "dir": 58.5,
+      "largura": 5.0
+     },
+     {
+      "d": 2.25,
+      "esq": 53.75,
+      "dir": 58.375,
+      "largura": 4.625
+     },
+     {
+      "d": 2.5,
+      "esq": 53.875,
+      "dir": 58.125,
+      "largura": 4.25
+     },
+     {
+      "d": 2.75,
+      "esq": 53.875,
+      "dir": 58.0,
+      "largura": 4.125
+     },
+     {
+      "d": 3.0,
+      "esq": 53.875,
+      "dir": 58.0,
+      "largura": 4.125
+     },
+     {
+      "d": 3.25,
+      "esq": 54.0,
+      "dir": 57.875,
+      "largura": 3.875
+     },
+     {
+      "d": 3.5,
+      "esq": 54.0,
+      "dir": 57.875,
+      "largura": 3.875
+     },
+     {
+      "d": 3.75,
+      "esq": 54.0,
+      "dir": 57.875,
+      "largura": 3.875
+     },
+     {
+      "d": 4.0,
+      "esq": 54.0,
+      "dir": 57.75,
+      "largura": 3.75
+     }
+    ]
+   },
+   "zona_linhas_8x": [
+    288,
+    319
+   ],
+   "cobertura_sobre_copia_EN_px2": 0.016,
+   "cobertura_sobre_personagem_px2": 0.0,
+   "zona_base_recomposta_px": 37
+  },
+  "vs_A27": {
+   "px_diferentes": 26,
+   "px_diferentes_fora_da_zona_do_pe": 0,
+   "onde_fora": []
+  },
+  "descricao": "A27 (lettering 3 px abaixo e 1 px à direita; caveira 1 px abaixo e 1 px à esquerda) com o pé do P refeito pelo pé do R do EN",
+  "geracao": {
+   "regioes_do_P_transladadas_px": 81,
+   "regiao_antiga_liberada_px": 43,
+   "furos_tapados": [],
+   "paleta_render": {
+    "cores_fixas": 231,
+    "vagas_usadas": 25,
+    "erro_medio": 1.45,
+    "erro_max": 12.4,
+    "trocas_por_alfa": 117
+   },
+   "caveira": {
+    "anel_recomposto_px": 85,
+    "bloco_J_transladado_px": 299,
+    "identica_a_J_transladada": true
+   },
+   "ponta_do_O": {
+    "px_na_zona": 21,
+    "px_trocados": 9,
+    "zona": [
+     [
+      42,
+      71
+     ],
+     [
+      42,
+      72
+     ],
+     [
+      42,
+      73
+     ],
+     [
+      42,
+      74
+     ],
+     [
+      43,
+      69
+     ],
+     [
+      43,
+      70
+     ],
+     [
+      43,
+      71
+     ],
+     [
+      43,
+      72
+     ],
+     [
+      43,
+      73
+     ],
+     [
+      43,
+      74
+     ],
+     [
+      43,
+      75
+     ],
+     [
+      43,
+      76
+     ],
+     [
+      44,
+      70
+     ],
+     [
+      44,
+      71
+     ],
+     [
+      44,
+      72
+     ],
+     [
+      44,
+      73
+     ],
+     [
+      44,
+      74
+     ],
+     [
+      44,
+      75
+     ],
+     [
+      44,
+      76
+     ],
+     [
+      44,
+      77
+     ],
+     [
+      45,
+      76
+     ]
+    ],
+    "ajuste_paleta": []
+   }
+  },
+  "ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  },
+  "pequeno_ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  },
+  "cutin_ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  },
+  "cutin_pegou_opaco_identico_ao_CUT_J": true,
+  "hashes": {
+   "sha256": "03e90f80208d0370273e5cf471eb25f9a2ed3517a3250fe7c0156f3157f4bf4c",
+   "md5": "330ca8ced339184c04159a5da629878f",
+   "bytes": 23306
+  }
+ }
+}

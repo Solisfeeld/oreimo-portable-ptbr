@@ -1,0 +1,328 @@
+{
+ "mestre": {
+  "icone": "D1_INSDIR_ICON0",
+  "linhas": [
+   47,
+   49
+  ],
+  "colunas": [
+   131,
+   140
+  ]
+ },
+ "matriz": [
+  [
+   0.9103,
+   0.6974,
+   0.0132,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.7919,
+   0.4534,
+   0.6878,
+   0.4737,
+   1.0,
+   0.3062,
+   0.7153,
+   0.3421,
+   0.6986,
+   0.7548
+  ],
+  [
+   1.0,
+   0.8158,
+   0.2679,
+   0.256,
+   0.8553,
+   0.6316,
+   0.7823,
+   0.4629,
+   0.6208,
+   0.7991
+  ]
+ ],
+ "retoques": [],
+ "icones": {
+  "D1_raiz_ICON0": {
+   "desloc_centro": [
+    0.0,
+    8.0
+   ],
+   "opcoes_coluna": [
+    {
+     "x": 131,
+     "contato_max": 0.32,
+     "desvio_centro": 0.52
+    },
+    {
+     "x": 132,
+     "contato_max": 0.43,
+     "desvio_centro": 0.48
+    }
+   ],
+   "centro_palavra_menos_cx": -0.52,
+   "palavra": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     55,
+     57
+    ]
+   },
+   "linha_ys": 58,
+   "topo_numero": 59,
+   "subiu_1_linha": false,
+   "px_vizinhos_ao_contorno": [
+    [
+     130,
+     55
+    ]
+   ],
+   "px_alterados_vs_V1": 0,
+   "fora_da_regiao": 0,
+   "erro_max_matriz_reconstruida": 0.0,
+   "arquivo": "candidatas/_ICONES_DISCO_V1U/D1_raiz_ICON0_Disco_V1U_22nov.png",
+   "md5": "1d886c0ee1f0104ae8cc1cc297809d1e",
+   "sha256": "5b959da8e10e2f80f0d251f3d4b308252c6c5d146f3aa3c446fc18def3029986",
+   "destinos": "ISO:PSP_GAME/ICON0.PNG"
+  },
+  "D1_INSDIR_ICON0": {
+   "desloc_centro": [
+    0.0,
+    0.0
+   ],
+   "opcoes_coluna": [
+    {
+     "x": 131,
+     "contato_max": 0.32,
+     "desvio_centro": 0.52
+    },
+    {
+     "x": 132,
+     "contato_max": 0.43,
+     "desvio_centro": 0.48
+    }
+   ],
+   "centro_palavra_menos_cx": -0.52,
+   "palavra": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     47,
+     49
+    ]
+   },
+   "linha_ys": 50,
+   "topo_numero": 51,
+   "subiu_1_linha": false,
+   "px_vizinhos_ao_contorno": [
+    [
+     130,
+     47
+    ]
+   ],
+   "px_alterados_vs_V1": 0,
+   "fora_da_regiao": 0,
+   "erro_max_matriz_reconstruida": 0.0,
+   "arquivo": "candidatas/_ICONES_DISCO_V1U/D1_INSDIR_ICON0_Disco_V1U_22nov.png",
+   "md5": "c3cb30be09067c8e2423926a2da755ef",
+   "sha256": "30ab6828b52069c7df5f0f293bae2bc1207d44fd60198e61f81389882f763f21",
+   "destinos": "ISO:PSP_GAME/INSDIR/ICON0.PNG + first.dat save/ICON1.PNG"
+  },
+  "D1_save_ICON0": {
+   "desloc_centro": [
+    0.0,
+    0.0
+   ],
+   "opcoes_coluna": [
+    {
+     "x": 131,
+     "contato_max": 0.32,
+     "desvio_centro": 0.52
+    },
+    {
+     "x": 132,
+     "contato_max": 0.43,
+     "desvio_centro": 0.48
+    }
+   ],
+   "centro_palavra_menos_cx": -0.52,
+   "palavra": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     47,
+     49
+    ]
+   },
+   "linha_ys": 50,
+   "topo_numero": 51,
+   "subiu_1_linha": false,
+   "px_vizinhos_ao_contorno": [
+    [
+     130,
+     47
+    ]
+   ],
+   "px_alterados_vs_V1": 0,
+   "fora_da_regiao": 0,
+   "erro_max_matriz_reconstruida": 0.0,
+   "arquivo": "candidatas/_ICONES_DISCO_V1U/D1_save_ICON0_Disco_V1U_22nov.png",
+   "md5": "52fc316c2e09b50d165e8390c4f73a18",
+   "sha256": "9b7e5c707f467725fec158494334a254fc554c22399777182aacee815e990d70",
+   "destinos": "first.dat save/ICON0.PNG"
+  },
+  "D2_raiz_ICON0": {
+   "desloc_centro": [
+    -0.96,
+    7.24
+   ],
+   "opcoes_coluna": [
+    {
+     "x": 131,
+     "contato_max": 0.11,
+     "desvio_centro": 0.44
+    },
+    {
+     "x": 130,
+     "contato_max": 0.66,
+     "desvio_centro": 0.56
+    }
+   ],
+   "centro_palavra_menos_cx": 0.44,
+   "palavra": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     54,
+     56
+    ]
+   },
+   "linha_ys": 57,
+   "topo_numero": 58,
+   "subiu_1_linha": false,
+   "px_vizinhos_ao_contorno": [
+    [
+     141,
+     55
+    ]
+   ],
+   "px_alterados_vs_V1": 20,
+   "fora_da_regiao": 0,
+   "erro_max_matriz_reconstruida": 0.0033,
+   "arquivo": "candidatas/_ICONES_DISCO_V1U/D2_raiz_ICON0_Disco_V1U_22nov.png",
+   "md5": "a70886c22d6f510bb827c865a05ac7f1",
+   "sha256": "a25c0829e3ba791a1e35b9995ecd27b1fe5b207cb1225ef48fde966ef80871e0",
+   "destinos": "ISO:PSP_GAME/ICON0.PNG"
+  },
+  "D2_INSDIR_ICON0": {
+   "desloc_centro": [
+    -0.24,
+    0.65
+   ],
+   "opcoes_coluna": [
+    {
+     "x": 132,
+     "contato_max": 0.26,
+     "desvio_centro": 0.72
+    },
+    {
+     "x": 131,
+     "contato_max": 0.27,
+     "desvio_centro": 0.28
+    }
+   ],
+   "centro_palavra_menos_cx": -0.28,
+   "palavra": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     47,
+     49
+    ]
+   },
+   "linha_ys": 51,
+   "topo_numero": 51,
+   "subiu_1_linha": true,
+   "px_vizinhos_ao_contorno": [
+    [
+     131,
+     46
+    ],
+    [
+     130,
+     47
+    ]
+   ],
+   "px_alterados_vs_V1": 23,
+   "fora_da_regiao": 0,
+   "erro_max_matriz_reconstruida": 0.0025,
+   "arquivo": "candidatas/_ICONES_DISCO_V1U/D2_INSDIR_ICON0_Disco_V1U_22nov.png",
+   "md5": "add81f23f5d44b1729969ee755fca1fc",
+   "sha256": "1707aa54de39e7483b2666ff714d0cf438b36f8d251af09f2bb6a0feda0cffc5",
+   "destinos": "ISO:PSP_GAME/INSDIR/ICON0.PNG + first.dat save/ICON1.PNG"
+  },
+  "D2_save_ICON0": {
+   "desloc_centro": [
+    -0.96,
+    0.21
+   ],
+   "opcoes_coluna": [
+    {
+     "x": 131,
+     "contato_max": 0.11,
+     "desvio_centro": 0.44
+    },
+    {
+     "x": 130,
+     "contato_max": 0.66,
+     "desvio_centro": 0.56
+    }
+   ],
+   "centro_palavra_menos_cx": 0.44,
+   "palavra": {
+    "x": [
+     131,
+     140
+    ],
+    "y": [
+     47,
+     49
+    ]
+   },
+   "linha_ys": 50,
+   "topo_numero": 51,
+   "subiu_1_linha": false,
+   "px_vizinhos_ao_contorno": [
+    [
+     141,
+     48
+    ]
+   ],
+   "px_alterados_vs_V1": 20,
+   "fora_da_regiao": 0,
+   "erro_max_matriz_reconstruida": 0.0033,
+   "arquivo": "candidatas/_ICONES_DISCO_V1U/D2_save_ICON0_Disco_V1U_22nov.png",
+   "md5": "44d17cf2f4c6f10ab911267c686b9e9e",
+   "sha256": "8798f25df52776561e79502dcf6d9ab33e69abe6c08a4e2ecf87c2033681aef4",
+   "destinos": "first.dat save/ICON0.PNG"
+  }
+ }
+}

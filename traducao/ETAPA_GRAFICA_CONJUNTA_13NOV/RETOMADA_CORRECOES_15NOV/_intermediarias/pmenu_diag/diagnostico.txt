@@ -1,0 +1,96 @@
+
+===== DISCO 1 =====
+Silhuetas (bbox): {'Iniciar': (88, 41), 'Ajuda': (88, 41), 'Sair': (88, 41), 'Continuar': (88, 41), 'Personagens': (94, 41), 'Título': (88, 41), 'Próximo': (88, 41), 'Repetir': (88, 42)}
+IoU após a melhor translação (linha × coluna):
+             Iniciar    Ajuda     Sair  Continu  Persona   Título  Próximo  Repetir
+Iniciar        1.000    0.990    0.990    0.954    0.859    0.993    0.981    0.981
+Ajuda          0.990    1.000    0.986    0.950    0.859    0.991    0.985    0.982
+Sair           0.990    0.986    1.000    0.951    0.863    0.990    0.976    0.978
+Continuar      0.954    0.950    0.951    1.000    0.882    0.953    0.947    0.943
+Personagens    0.859    0.859    0.863    0.882    1.000    0.860    0.858    0.857
+Título         0.993    0.991    0.990    0.953    0.860    1.000    0.979    0.980
+Próximo        0.981    0.985    0.976    0.947    0.858    0.979    1.000    0.984
+Repetir        0.981    0.982    0.978    0.943    0.857    0.980    0.984    1.000
+  pmenu Continuar: mancha normal × selecionada IoU 0.658 desloc (0, 0)
+  pmenu Personagens: mancha normal × selecionada IoU 0.424 desloc (0, 0)
+  pmenu Título: mancha normal × selecionada IoU 0.727 desloc (0, 0)
+  pmenu Próximo: mancha normal × selecionada IoU 0.816 desloc (0, 0)
+  pmenu Repetir: mancha normal × selecionada IoU 0.718 desloc (0, 0)
+  JP つづける          73×21 px  traço 3.00  base -2.1°  centro x  64.5 (mancha  63.0)  y 19.5  fora da mancha 0 px
+  JP キャラ選択         92×21 px  traço 3.00  base -3.1°  centro x  63.0 (mancha  64.0)  y 22.5  fora da mancha 0 px
+  JP タイトル          67×20 px  traço 4.00  base -0.6°  centro x  63.5 (mancha  62.0)  y 20.0  fora da mancha 0 px
+  JP 次へ            42×21 px  traço 3.00  base +12.2°  centro x  64.0 (mancha  62.0)  y 21.5  fora da mancha 0 px
+  JP リトライ          62×20 px  traço 3.00  base +7.1°  centro x  66.0 (mancha  62.0)  y 21.0  fora da mancha 0 px
+  PT Continuar     61×16 px  traço 3.50  base +0.9°  centro x  61.5 (mancha  63.0)  y 26.0  fora da mancha 0 px
+  PT Personagens   83×17 px  traço 4.00  base -1.3°  centro x  61.5 (mancha  61.0)  y 27.5  fora da mancha 0 px
+  PT Título        35×17 px  traço 3.00  base -10.0°  centro x  61.5 (mancha  62.0)  y 25.5  fora da mancha 0 px
+  PT Próximo       51×17 px  traço 3.50  base -1.9°  centro x  61.5 (mancha  62.0)  y 25.5  fora da mancha 0 px
+  PT Repetir       45×17 px  traço 7.00  base +3.3°  centro x  61.5 (mancha  62.0)  y 26.5  fora da mancha 0 px
+  v1 Continuar     61×16 px  traço 3.50  base +0.8°  centro x  61.5 (mancha  63.0)  y 26.0  fora da mancha 0 px
+  v1 Personagens   83×17 px  traço 4.00  base -1.4°  centro x  61.5 (mancha  61.0)  y 27.5  fora da mancha 0 px
+  v1 Título        35×17 px  traço 3.00  base -10.3°  centro x  61.5 (mancha  62.0)  y 25.5  fora da mancha 0 px
+  v1 Próximo       51×17 px  traço 3.00  base -2.4°  centro x  61.5 (mancha  62.0)  y 25.5  fora da mancha 0 px
+  v1 Repetir       45×17 px  traço 7.00  base +3.2°  centro x  61.5 (mancha  62.0)  y 26.5  fora da mancha 0 px
+  PT Continuar    furos que não são letra:   6 px | vazado × colorido (geometria):  72 px diferentes | contorno × JP fora do texto: 0 px | zona do texto JP: 183 px
+  PT Personagens  furos que não são letra:   0 px | vazado × colorido (geometria): 929 px diferentes | contorno × JP fora do texto: 0 px | zona do texto JP: 525 px
+  PT Título       furos que não são letra:   3 px | vazado × colorido (geometria):  34 px diferentes | contorno × JP fora do texto: 0 px | zona do texto JP: 26 px
+  PT Próximo      furos que não são letra:   3 px | vazado × colorido (geometria):  31 px diferentes | contorno × JP fora do texto: 0 px | zona do texto JP: 36 px
+  PT Repetir      furos que não são letra:   4 px | vazado × colorido (geometria):  66 px diferentes | contorno × JP fora do texto: 0 px | zona do texto JP: 50 px
+  v1 Continuar    furos que não são letra:   6 px | vazado × colorido (geometria):  67 px diferentes | contorno × JP fora do texto: 0 px | zona do texto JP: 183 px
+  v1 Personagens  furos que não são letra:   0 px | vazado × colorido (geometria): 918 px diferentes | contorno × JP fora do texto: 0 px | zona do texto JP: 525 px
+  v1 Título       furos que não são letra:   3 px | vazado × colorido (geometria):  33 px diferentes | contorno × JP fora do texto: 0 px | zona do texto JP: 26 px
+  v1 Próximo      furos que não são letra:   3 px | vazado × colorido (geometria):  23 px diferentes | contorno × JP fora do texto: 0 px | zona do texto JP: 36 px
+  v1 Repetir      furos que não são letra:   4 px | vazado × colorido (geometria):  61 px diferentes | contorno × JP fora do texto: 0 px | zona do texto JP: 50 px
+
+===== DISCO 2 =====
+Silhuetas (bbox): {'Iniciar': (88, 42), 'Ajuda': (88, 42), 'Sair': (88, 42), 'Continuar': (88, 42), 'Personagens': (94, 42), 'Título': (88, 42), 'Próximo': (88, 42), 'Repetir': (88, 42)}
+IoU após a melhor translação (linha × coluna):
+             Iniciar    Ajuda     Sair  Continu  Persona   Título  Próximo  Repetir
+Iniciar        1.000    0.993    0.991    0.954    0.864    0.988    0.983    0.984
+Ajuda          0.993    1.000    0.990    0.955    0.866    0.991    0.988    0.984
+Sair           0.991    0.990    1.000    0.956    0.867    0.986    0.979    0.984
+Continuar      0.954    0.955    0.956    1.000    0.883    0.958    0.951    0.951
+Personagens    0.864    0.866    0.867    0.883    1.000    0.864    0.862    0.866
+Título         0.988    0.991    0.986    0.958    0.864    1.000    0.984    0.984
+Próximo        0.983    0.988    0.979    0.951    0.862    0.984    1.000    0.985
+Repetir        0.984    0.984    0.984    0.951    0.866    0.984    0.985    1.000
+  pmenu Continuar: mancha normal × selecionada IoU 0.654 desloc (0, 0)
+  pmenu Personagens: mancha normal × selecionada IoU 0.421 desloc (0, 0)
+  pmenu Título: mancha normal × selecionada IoU 0.715 desloc (0, 0)
+  pmenu Próximo: mancha normal × selecionada IoU 0.799 desloc (0, 0)
+  pmenu Repetir: mancha normal × selecionada IoU 0.706 desloc (0, 0)
+  JP つづける          74×20 px  traço 2.80  base -3.3°  centro x  65.0 (mancha  63.0)  y 19.0  fora da mancha 0 px
+  JP キャラ選択         92×21 px  traço 2.00  base -3.3°  centro x  63.0 (mancha  63.0)  y 22.5  fora da mancha 0 px
+  JP タイトル          65×20 px  traço 3.00  base -0.3°  centro x  63.5 (mancha  62.0)  y 20.0  fora da mancha 0 px
+  JP 次へ            40×22 px  traço 2.80  base +12.7°  centro x  64.0 (mancha  62.0)  y 21.0  fora da mancha 0 px
+  JP リトライ          62×20 px  traço 3.00  base +6.9°  centro x  66.0 (mancha  62.0)  y 21.0  fora da mancha 0 px
+  PT Continuar     60×15 px  traço 3.00  base +1.2°  centro x  62.0 (mancha  63.0)  y 25.5  fora da mancha 0 px
+  PT Personagens   82×16 px  traço 3.00  base -1.4°  centro x  62.0 (mancha  61.0)  y 27.0  fora da mancha 0 px
+  PT Título        34×15 px  traço 3.00  base -10.7°  centro x  61.0 (mancha  62.0)  y 25.5  fora da mancha 0 px
+  PT Próximo       51×15 px  traço 3.00  base -3.3°  centro x  61.5 (mancha  62.0)  y 25.5  fora da mancha 0 px
+  PT Repetir       44×17 px  traço 3.00  base +2.2°  centro x  62.0 (mancha  62.0)  y 26.5  fora da mancha 0 px
+  v1 Continuar     60×15 px  traço 3.00  base +1.2°  centro x  62.0 (mancha  63.0)  y 25.5  fora da mancha 0 px
+  v1 Personagens   82×16 px  traço 3.00  base -1.3°  centro x  62.0 (mancha  61.0)  y 27.0  fora da mancha 0 px
+  v1 Título        33×15 px  traço 3.00  base -9.0°  centro x  61.5 (mancha  62.0)  y 25.5  fora da mancha 0 px
+  v1 Próximo       51×15 px  traço 3.00  base -3.4°  centro x  61.5 (mancha  62.0)  y 25.5  fora da mancha 0 px
+  v1 Repetir       44×17 px  traço 3.00  base +2.2°  centro x  62.0 (mancha  62.0)  y 26.5  fora da mancha 0 px
+  PT Continuar    furos que não são letra:   1 px | vazado × colorido (geometria):  86 px diferentes | contorno × JP fora do texto: 3 px | zona do texto JP: 195 px
+  PT Personagens  furos que não são letra:   0 px | vazado × colorido (geometria): 751 px diferentes | contorno × JP fora do texto: 2 px | zona do texto JP: 534 px
+  PT Título       furos que não são letra:   0 px | vazado × colorido (geometria):  52 px diferentes | contorno × JP fora do texto: 10 px | zona do texto JP: 51 px
+  PT Próximo      furos que não são letra:   0 px | vazado × colorido (geometria):  54 px diferentes | contorno × JP fora do texto: 14 px | zona do texto JP: 53 px
+  PT Repetir      furos que não são letra:   1 px | vazado × colorido (geometria):  65 px diferentes | contorno × JP fora do texto: 4 px | zona do texto JP: 72 px
+  v1 Continuar    furos que não são letra:   1 px | vazado × colorido (geometria):  99 px diferentes | contorno × JP fora do texto: 3 px | zona do texto JP: 195 px
+  v1 Personagens  furos que não são letra:   0 px | vazado × colorido (geometria): 741 px diferentes | contorno × JP fora do texto: 2 px | zona do texto JP: 534 px
+  v1 Título       furos que não são letra:   0 px | vazado × colorido (geometria):  61 px diferentes | contorno × JP fora do texto: 10 px | zona do texto JP: 51 px
+  v1 Próximo      furos que não são letra:   0 px | vazado × colorido (geometria):  57 px diferentes | contorno × JP fora do texto: 14 px | zona do texto JP: 53 px
+  v1 Repetir      furos que não são letra:   1 px | vazado × colorido (geometria):  66 px diferentes | contorno × JP fora do texto: 4 px | zona do texto JP: 72 px
+
+===== DISCO 1 × DISCO 2 (mesma mancha?) =====
+  Iniciar      IoU 0.987 desloc (1, 0)
+  Ajuda        IoU 0.985 desloc (-1, 0)
+  Sair         IoU 0.986 desloc (0, 0)
+  Continuar    IoU 0.969 desloc (0, 0)
+  Personagens  IoU 0.935 desloc (0, 0)
+  Título       IoU 0.981 desloc (0, 0)
+  Próximo      IoU 0.979 desloc (0, 0)
+  Repetir      IoU 0.978 desloc (0, 0)

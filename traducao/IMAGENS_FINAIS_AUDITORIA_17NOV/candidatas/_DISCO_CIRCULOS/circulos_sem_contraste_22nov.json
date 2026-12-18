@@ -1,0 +1,818 @@
+{
+ "D1_raiz_ICON0": {
+  "disco": "D1",
+  "recurso": "raiz_ICON0",
+  "destinos": "ISO:PSP_GAME/ICON0.PNG",
+  "base": "e9ea4e48d10653a32ab26813d94ea56d.png",
+  "cor_circulo": [
+   136.0,
+   194.0,
+   76.0
+  ],
+  "circulo": {
+   "cx": 136.02,
+   "cy": 59.18,
+   "raio": 7.55
+  },
+  "linha_palavra_numero": 58,
+  "ajuste_Disc_EN": {
+   "correlacao": 0.9807,
+   "escala": 0.344,
+   "ox": 129.357,
+   "oy": 53.502
+  },
+  "tinta_Disc_original": {
+   "x": [
+    131,
+    140
+   ],
+   "y": [
+    54,
+    57
+   ],
+   "largura": 10
+  },
+  "margens_Disc_original": {
+   "esq": 1.69,
+   "dir": 1.75
+  },
+  "variantes": {
+   "1": {
+    "arquivo": "D1_raiz_ICON0_Disco_1_22nov.png",
+    "md5": "e151b38c01ee387d5b66cdde5a42ef4e",
+    "k": 0.86,
+    "escala": 0.2955,
+    "reducao_vs_Disc_pct": 14.0,
+    "tinta": {
+     "x": [
+      131,
+      140
+     ],
+     "y": [
+      55,
+      57
+     ],
+     "largura": 10
+    },
+    "margens": {
+     "esq": 1.72,
+     "dir": 2.33
+    },
+    "dentro_da_area_do_Disc": true,
+    "px_alterados": 56,
+    "area_alterada": [
+     130,
+     141,
+     53,
+     58
+    ],
+    "fora_do_circulo": 0
+   },
+   "2": {
+    "arquivo": "D1_raiz_ICON0_Disco_2_22nov.png",
+    "md5": "04d6793fbd9f96f3fb4b9dedfae0bb18",
+    "k": 0.77,
+    "escala": 0.2645,
+    "reducao_vs_Disc_pct": 23.0,
+    "tinta": {
+     "x": [
+      131,
+      139
+     ],
+     "y": [
+      55,
+      57
+     ],
+     "largura": 9
+    },
+    "margens": {
+     "esq": 1.72,
+     "dir": 3.15
+    },
+    "dentro_da_area_do_Disc": true,
+    "px_alterados": 61,
+    "area_alterada": [
+     130,
+     141,
+     53,
+     58
+    ],
+    "fora_do_circulo": 0
+   }
+  }
+ },
+ "D1_INSDIR_ICON0": {
+  "disco": "D1",
+  "recurso": "INSDIR_ICON0",
+  "destinos": "ISO:PSP_GAME/INSDIR/ICON0.PNG + first.dat save/ICON1.PNG",
+  "base": "candidatas/d1/ICON0.PNG",
+  "cor_circulo": [
+   136.0,
+   194.0,
+   76.0
+  ],
+  "circulo": {
+   "cx": 136.02,
+   "cy": 51.18,
+   "raio": 7.55
+  },
+  "linha_palavra_numero": 50,
+  "ajuste_Disc_EN": {
+   "correlacao": 0.9807,
+   "escala": 0.344,
+   "ox": 129.357,
+   "oy": 45.502
+  },
+  "tinta_Disc_original": {
+   "x": [
+    131,
+    140
+   ],
+   "y": [
+    46,
+    49
+   ],
+   "largura": 10
+  },
+  "margens_Disc_original": {
+   "esq": 1.69,
+   "dir": 1.75
+  },
+  "variantes": {
+   "1": {
+    "arquivo": "D1_INSDIR_ICON0_Disco_1_22nov.png",
+    "md5": "7758c84c9373fc246ad2131fb533683c",
+    "k": 0.86,
+    "escala": 0.2955,
+    "reducao_vs_Disc_pct": 14.0,
+    "tinta": {
+     "x": [
+      131,
+      140
+     ],
+     "y": [
+      47,
+      49
+     ],
+     "largura": 10
+    },
+    "margens": {
+     "esq": 1.72,
+     "dir": 2.33
+    },
+    "dentro_da_area_do_Disc": true,
+    "px_alterados": 56,
+    "area_alterada": [
+     130,
+     141,
+     45,
+     50
+    ],
+    "fora_do_circulo": 0
+   },
+   "2": {
+    "arquivo": "D1_INSDIR_ICON0_Disco_2_22nov.png",
+    "md5": "dde8c6fa72020376379aa12ab159f4c6",
+    "k": 0.77,
+    "escala": 0.2645,
+    "reducao_vs_Disc_pct": 23.0,
+    "tinta": {
+     "x": [
+      131,
+      139
+     ],
+     "y": [
+      47,
+      49
+     ],
+     "largura": 9
+    },
+    "margens": {
+     "esq": 1.72,
+     "dir": 3.15
+    },
+    "dentro_da_area_do_Disc": true,
+    "px_alterados": 61,
+    "area_alterada": [
+     130,
+     141,
+     45,
+     50
+    ],
+    "fora_do_circulo": 0
+   }
+  }
+ },
+ "D1_save_ICON0": {
+  "disco": "D1",
+  "recurso": "save_ICON0",
+  "destinos": "first.dat save/ICON0.PNG",
+  "base": "candidatas/_ICONES_SISTEMA/D1_save_ICON0_DADOS_DE_SALVAMENTO_ESCOLHIDA_VB_22nov.png",
+  "cor_circulo": [
+   136.0,
+   194.0,
+   76.0
+  ],
+  "circulo": {
+   "cx": 136.02,
+   "cy": 51.18,
+   "raio": 7.55
+  },
+  "linha_palavra_numero": 50,
+  "ajuste_Disc_EN": {
+   "correlacao": 0.9807,
+   "escala": 0.344,
+   "ox": 129.357,
+   "oy": 45.502
+  },
+  "tinta_Disc_original": {
+   "x": [
+    131,
+    140
+   ],
+   "y": [
+    46,
+    49
+   ],
+   "largura": 10
+  },
+  "margens_Disc_original": {
+   "esq": 1.69,
+   "dir": 1.75
+  },
+  "variantes": {
+   "1": {
+    "arquivo": "D1_save_ICON0_Disco_1_22nov.png",
+    "md5": "08bfad91df2811706438e8d3e3bedcd5",
+    "k": 0.86,
+    "escala": 0.2955,
+    "reducao_vs_Disc_pct": 14.0,
+    "tinta": {
+     "x": [
+      131,
+      140
+     ],
+     "y": [
+      47,
+      49
+     ],
+     "largura": 10
+    },
+    "margens": {
+     "esq": 1.72,
+     "dir": 2.33
+    },
+    "dentro_da_area_do_Disc": true,
+    "px_alterados": 56,
+    "area_alterada": [
+     130,
+     141,
+     45,
+     50
+    ],
+    "fora_do_circulo": 0
+   },
+   "2": {
+    "arquivo": "D1_save_ICON0_Disco_2_22nov.png",
+    "md5": "1adfbd13e7a95ba39268ce27de5dd41e",
+    "k": 0.77,
+    "escala": 0.2645,
+    "reducao_vs_Disc_pct": 23.0,
+    "tinta": {
+     "x": [
+      131,
+      139
+     ],
+     "y": [
+      47,
+      49
+     ],
+     "largura": 9
+    },
+    "margens": {
+     "esq": 1.72,
+     "dir": 3.15
+    },
+    "dentro_da_area_do_Disc": true,
+    "px_alterados": 61,
+    "area_alterada": [
+     130,
+     141,
+     45,
+     50
+    ],
+    "fora_do_circulo": 0
+   }
+  }
+ },
+ "D1_PIC1": {
+  "disco": "D1",
+  "recurso": "PIC1",
+  "destinos": "ISO:PSP_GAME/PIC1.PNG + INSDIR/PIC1.PNG + first.dat save/PIC1.PNG",
+  "base": "candidatas/d1/PIC1.PNG",
+  "cor_circulo": [
+   142.0,
+   197.0,
+   85.0
+  ],
+  "circulo": {
+   "cx": 198.56,
+   "cy": 255.4,
+   "raio": 13.7
+  },
+  "linha_palavra_numero": 254,
+  "ajuste_Disc_EN": {
+   "correlacao": 0.9942,
+   "escala": 0.646,
+   "ox": 186.33,
+   "oy": 244.873
+  },
+  "tinta_Disc_original": {
+   "x": [
+    190,
+    207
+   ],
+   "y": [
+    247,
+    253
+   ],
+   "largura": 18
+  },
+  "margens_Disc_original": {
+   "esq": 2.42,
+   "dir": 2.99
+  },
+  "variantes": {
+   "1": {
+    "arquivo": "D1_PIC1_Disco_1_22nov.png",
+    "md5": "38a70e2b94a88ca39c5474f08cc6a561",
+    "k": 0.81,
+    "escala": 0.5236,
+    "reducao_vs_Disc_pct": 19.0,
+    "tinta": {
+     "x": [
+      190,
+      207
+     ],
+     "y": [
+      248,
+      253
+     ],
+     "largura": 18
+    },
+    "margens": {
+     "esq": 3.09,
+     "dir": 3.51
+    },
+    "dentro_da_area_do_Disc": true,
+    "px_alterados": 176,
+    "area_alterada": [
+     187,
+     209,
+     244,
+     254
+    ],
+    "fora_do_circulo": 0
+   },
+   "2": {
+    "arquivo": "D1_PIC1_Disco_2_22nov.png",
+    "md5": "2bf3feec9760b14d9907315d6f391e59",
+    "k": 0.73,
+    "escala": 0.4719,
+    "reducao_vs_Disc_pct": 27.0,
+    "tinta": {
+     "x": [
+      190,
+      206
+     ],
+     "y": [
+      248,
+      253
+     ],
+     "largura": 17
+    },
+    "margens": {
+     "esq": 3.71,
+     "dir": 4.37
+    },
+    "dentro_da_area_do_Disc": true,
+    "px_alterados": 175,
+    "area_alterada": [
+     187,
+     209,
+     244,
+     254
+    ],
+    "fora_do_circulo": 0
+   }
+  }
+ },
+ "D2_raiz_ICON0": {
+  "disco": "D2",
+  "recurso": "raiz_ICON0",
+  "destinos": "ISO:PSP_GAME/ICON0.PNG",
+  "base": "30d253a27e7e79e991dab5cce7462c16.png",
+  "cor_circulo": [
+   227.0,
+   128.0,
+   30.0
+  ],
+  "circulo": {
+   "cx": 135.06,
+   "cy": 58.42,
+   "raio": 7.74
+  },
+  "linha_palavra_numero": 57,
+  "ajuste_Disc_EN": {
+   "correlacao": 0.9641,
+   "escala": 0.328,
+   "ox": 129.259,
+   "oy": 52.78
+  },
+  "tinta_Disc_original": {
+   "x": [
+    131,
+    140
+   ],
+   "y": [
+    54,
+    56
+   ],
+   "largura": 10
+  },
+  "margens_Disc_original": {
+   "esq": 2.44,
+   "dir": 1.56
+  },
+  "variantes": {
+   "1": {
+    "arquivo": "D2_raiz_ICON0_Disco_1_22nov.png",
+    "md5": "efd41404dd141feaa1efa488b22f051f",
+    "k": 0.9,
+    "escala": 0.2954,
+    "reducao_vs_Disc_pct": 10.0,
+    "tinta": {
+     "x": [
+      131,
+      140
+     ],
+     "y": [
+      54,
+      56
+     ],
+     "largura": 10
+    },
+    "margens": {
+     "esq": 2.44,
+     "dir": 1.56
+    },
+    "dentro_da_area_do_Disc": true,
+    "px_alterados": 62,
+    "area_alterada": [
+     129,
+     141,
+     52,
+     57
+    ],
+    "fora_do_circulo": 0
+   },
+   "2": {
+    "arquivo": "D2_raiz_ICON0_Disco_2_22nov.png",
+    "md5": "cbc3428253c340b38c4886148038a7d0",
+    "k": 0.8,
+    "escala": 0.2626,
+    "reducao_vs_Disc_pct": 20.0,
+    "tinta": {
+     "x": [
+      132,
+      140
+     ],
+     "y": [
+      54,
+      56
+     ],
+     "largura": 9
+    },
+    "margens": {
+     "esq": 3.05,
+     "dir": 1.56
+    },
+    "dentro_da_area_do_Disc": true,
+    "px_alterados": 64,
+    "area_alterada": [
+     129,
+     141,
+     52,
+     57
+    ],
+    "fora_do_circulo": 0
+   }
+  }
+ },
+ "D2_INSDIR_ICON0": {
+  "disco": "D2",
+  "recurso": "INSDIR_ICON0",
+  "destinos": "ISO:PSP_GAME/INSDIR/ICON0.PNG + first.dat save/ICON1.PNG",
+  "base": "candidatas/_ICONES_SISTEMA/D2_INSDIR_ICON0_DADOS_DE_INSTALACAO_candidata_22nov.png",
+  "cor_circulo": [
+   227.0,
+   126.0,
+   26.0
+  ],
+  "circulo": {
+   "cx": 135.78,
+   "cy": 51.83,
+   "raio": 8.12
+  },
+  "linha_palavra_numero": 51,
+  "ajuste_Disc_EN": {
+   "correlacao": 0.8849,
+   "escala": 0.385,
+   "ox": 128.152,
+   "oy": 45.629
+  },
+  "tinta_Disc_original": {
+   "x": [
+    130,
+    140
+   ],
+   "y": [
+    47,
+    50
+   ],
+   "largura": 11
+  },
+  "margens_Disc_original": {
+   "esq": 1.88,
+   "dir": 2.34
+  },
+  "variantes": {
+   "1": {
+    "arquivo": "D2_INSDIR_ICON0_Disco_1_22nov.png",
+    "md5": "2cd55d0b13eaf301cca5d0ffb670d2fe",
+    "k": 0.84,
+    "escala": 0.3231,
+    "reducao_vs_Disc_pct": 16.0,
+    "tinta": {
+     "x": [
+      130,
+      140
+     ],
+     "y": [
+      48,
+      50
+     ],
+     "largura": 11
+    },
+    "margens": {
+     "esq": 1.88,
+     "dir": 2.34
+    },
+    "dentro_da_area_do_Disc": true,
+    "px_alterados": 75,
+    "area_alterada": [
+     128,
+     142,
+     45,
+     51
+    ],
+    "fora_do_circulo": 0
+   },
+   "2": {
+    "arquivo": "D2_INSDIR_ICON0_Disco_2_22nov.png",
+    "md5": "d38820fe7652cf5615cf493e22cc7df0",
+    "k": 0.75,
+    "escala": 0.2885,
+    "reducao_vs_Disc_pct": 25.0,
+    "tinta": {
+     "x": [
+      131,
+      140
+     ],
+     "y": [
+      47,
+      50
+     ],
+     "largura": 10
+    },
+    "margens": {
+     "esq": 2.03,
+     "dir": 2.34
+    },
+    "dentro_da_area_do_Disc": true,
+    "px_alterados": 75,
+    "area_alterada": [
+     128,
+     142,
+     45,
+     51
+    ],
+    "fora_do_circulo": 0
+   }
+  }
+ },
+ "D2_save_ICON0": {
+  "disco": "D2",
+  "recurso": "save_ICON0",
+  "destinos": "first.dat save/ICON0.PNG",
+  "base": "candidatas/_ICONES_SISTEMA/D2_save_ICON0_DADOS_DE_SALVAMENTO_ESCOLHIDA_VB_22nov.png",
+  "cor_circulo": [
+   227.0,
+   128.0,
+   30.0
+  ],
+  "circulo": {
+   "cx": 135.06,
+   "cy": 51.39,
+   "raio": 7.74
+  },
+  "linha_palavra_numero": 50,
+  "ajuste_Disc_EN": {
+   "correlacao": 0.9641,
+   "escala": 0.328,
+   "ox": 129.259,
+   "oy": 45.78
+  },
+  "tinta_Disc_original": {
+   "x": [
+    131,
+    140
+   ],
+   "y": [
+    47,
+    49
+   ],
+   "largura": 10
+  },
+  "margens_Disc_original": {
+   "esq": 2.46,
+   "dir": 1.57
+  },
+  "variantes": {
+   "1": {
+    "arquivo": "D2_save_ICON0_Disco_1_22nov.png",
+    "md5": "16465418c0e3cb4b9e0bd0487832a130",
+    "k": 0.9,
+    "escala": 0.2954,
+    "reducao_vs_Disc_pct": 10.0,
+    "tinta": {
+     "x": [
+      131,
+      140
+     ],
+     "y": [
+      47,
+      49
+     ],
+     "largura": 10
+    },
+    "margens": {
+     "esq": 2.46,
+     "dir": 1.57
+    },
+    "dentro_da_area_do_Disc": true,
+    "px_alterados": 62,
+    "area_alterada": [
+     129,
+     141,
+     45,
+     50
+    ],
+    "fora_do_circulo": 0
+   },
+   "2": {
+    "arquivo": "D2_save_ICON0_Disco_2_22nov.png",
+    "md5": "5d28e934c0579adab2d6d0284aca13bc",
+    "k": 0.8,
+    "escala": 0.2626,
+    "reducao_vs_Disc_pct": 20.0,
+    "tinta": {
+     "x": [
+      132,
+      140
+     ],
+     "y": [
+      47,
+      49
+     ],
+     "largura": 9
+    },
+    "margens": {
+     "esq": 3.08,
+     "dir": 1.57
+    },
+    "dentro_da_area_do_Disc": true,
+    "px_alterados": 64,
+    "area_alterada": [
+     129,
+     141,
+     45,
+     50
+    ],
+    "fora_do_circulo": 0
+   }
+  }
+ },
+ "D2_PIC1": {
+  "disco": "D2",
+  "recurso": "PIC1",
+  "destinos": "ISO:PSP_GAME/PIC1.PNG + INSDIR/PIC1.PNG + first.dat save/PIC1.PNG",
+  "base": "candidatas/d2/PIC1.PNG",
+  "cor_circulo": [
+   228.0,
+   132.0,
+   37.0
+  ],
+  "circulo": {
+   "cx": 194.47,
+   "cy": 254.49,
+   "raio": 13.89
+  },
+  "linha_palavra_numero": 253,
+  "ajuste_Disc_EN": {
+   "correlacao": 0.9832,
+   "escala": 0.641,
+   "ox": 182.268,
+   "oy": 244.061
+  },
+  "tinta_Disc_original": {
+   "x": [
+    186,
+    203
+   ],
+   "y": [
+    246,
+    252
+   ],
+   "largura": 18
+  },
+  "margens_Disc_original": {
+   "esq": 2.6,
+   "dir": 3.06
+  },
+  "variantes": {
+   "1": {
+    "arquivo": "D2_PIC1_Disco_1_22nov.png",
+    "md5": "b969c6e752a696d9a9ccf372c093d187",
+    "k": 0.81,
+    "escala": 0.5196,
+    "reducao_vs_Disc_pct": 19.0,
+    "tinta": {
+     "x": [
+      186,
+      203
+     ],
+     "y": [
+      247,
+      252
+     ],
+     "largura": 18
+    },
+    "margens": {
+     "esq": 3.29,
+     "dir": 3.58
+    },
+    "dentro_da_area_do_Disc": true,
+    "px_alterados": 200,
+    "area_alterada": [
+     182,
+     205,
+     243,
+     253
+    ],
+    "fora_do_circulo": 0
+   },
+   "2": {
+    "arquivo": "D2_PIC1_Disco_2_22nov.png",
+    "md5": "243fad4a2197d457b88052648ecf341b",
+    "k": 0.74,
+    "escala": 0.4747,
+    "reducao_vs_Disc_pct": 26.0,
+    "tinta": {
+     "x": [
+      186,
+      202
+     ],
+     "y": [
+      247,
+      252
+     ],
+     "largura": 17
+    },
+    "margens": {
+     "esq": 3.92,
+     "dir": 4.44
+    },
+    "dentro_da_area_do_Disc": true,
+    "px_alterados": 200,
+    "area_alterada": [
+     182,
+     205,
+     243,
+     253
+    ],
+    "fora_do_circulo": 0
+   }
+  }
+ }
+}

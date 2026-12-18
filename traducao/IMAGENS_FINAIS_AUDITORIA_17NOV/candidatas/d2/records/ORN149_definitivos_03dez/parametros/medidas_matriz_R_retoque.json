@@ -1,0 +1,98 @@
+{
+ "base": "candidatas/d2/records/podre_P_haste_02dez/ORN149_ornament_P_haste.png",
+ "anexo": "referencias_mike/ORN149_ref_R_retoque_anexo19_02dez.png",
+ "registro": {
+  "escala": 6,
+  "ox": 216,
+  "oy": 17
+ },
+ "regressao_base": {
+  "px_iguais": 7163,
+  "px_dif_maior_12": 202
+ },
+ "letras_P_O_D_E_identicas": true,
+ "R_acima_de_y51_identico": true,
+ "R": {
+  "antes": {
+   "centro": [
+    45.83,
+    97.94
+   ],
+   "caixa": [
+    35.31,
+    57.94,
+    88.94,
+    106.06
+   ],
+   "area_px": 158.1,
+   "eixo_principal_graus": 110.4
+  },
+  "depois": {
+   "centro": [
+    45.7,
+    97.97
+   ],
+   "caixa": [
+    35.31,
+    57.06,
+    88.94,
+    106.06
+   ],
+   "area_px": 156.5,
+   "eixo_principal_graus": 111.3
+  }
+ },
+ "dimensoes": [
+  128,
+  128
+ ],
+ "px_alterados": 39,
+ "caixa_alterada": [
+  52,
+  60,
+  94,
+  102
+ ],
+ "fora_da_regiao_identico": true,
+ "erro_paleta": {
+  "medio": 1.48,
+  "max": 5.0,
+  "vagas_usadas": 0
+ },
+ "transparentes": {
+  "nova": 3211,
+  "base": 3211
+ },
+ "personagem_intacta": true,
+ "caveira_intacta": true,
+ "cores": 256,
+ "ciclo_gim": {
+  "aviso": null,
+  "identico": true,
+  "formato": "5"
+ },
+ "efeitos": {
+  "fundo": {
+   "px_diferentes": 9,
+   "todos_em_contraformas_ou_frestas": true,
+   "r_menor_36_fora_das_contraformas": 0
+  },
+  "contorno_fumaca": {
+   "px_diferentes": 35,
+   "todos_a_ate_4px_da_perna": false,
+   "fumaca_massa": [
+    105.33,
+    105.33
+   ]
+  },
+  "brilho_vermelho_forte": {
+   "base": 1863,
+   "nova": 1869,
+   "mudancas_fora_de_3px_da_perna": 1,
+   "r_menor_36": [
+    1569,
+    1574
+   ]
+  }
+ }
+}

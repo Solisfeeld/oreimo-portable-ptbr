@@ -1,0 +1,288 @@
+{
+ "base": "podre_lado_esquerdo_03dez/ORN149_ornament_lado_esquerdo.png",
+ "base_sha256": "608488532671e1fc2d779f07c62cac6379cf62207ad40a46f229055fb21ba0f1",
+ "regiao": {
+  "y_max": 9,
+  "nota": "muda na composição; y ≤ 9; fora da cópia EN, da junção e de px do branco das letras"
+ },
+ "A": {
+  "identica_a_base": true,
+  "sha256": "608488532671e1fc2d779f07c62cac6379cf62207ad40a46f229055fb21ba0f1",
+  "dif_ao_EN_y0_7_x50_77": {
+   "alfa_media": 44.48,
+   "pre_mult_media": 46.09
+  }
+ },
+ "B": {
+  "px_na_regiao": 136,
+  "px_alterados": 133,
+  "caixa": [
+   0,
+   9,
+   46,
+   77
+  ],
+  "fora_da_regiao_identico": true,
+  "mudancas_da_composicao_fora_da_regiao": {
+   "px": 17,
+   "nota": "não aplicadas (y > 9 na lateral do bojo, cópia EN ou junção)",
+   "yx": [
+    [
+     10,
+     72
+    ],
+    [
+     10,
+     73
+    ],
+    [
+     11,
+     73
+    ],
+    [
+     11,
+     74
+    ],
+    [
+     15,
+     50
+    ],
+    [
+     15,
+     51
+    ],
+    [
+     15,
+     74
+    ],
+    [
+     16,
+     51
+    ],
+    [
+     16,
+     74
+    ],
+    [
+     16,
+     75
+    ],
+    [
+     17,
+     74
+    ],
+    [
+     17,
+     75
+    ],
+    [
+     17,
+     76
+    ],
+    [
+     18,
+     75
+    ],
+    [
+     18,
+     76
+    ],
+    [
+     19,
+     76
+    ],
+    [
+     19,
+     77
+    ]
+   ]
+  },
+  "branco_das_letras_intacto": true,
+  "copia_EN_intacta": true,
+  "juncao_intacta": true,
+  "personagem_e_caveira_intactas": true,
+  "quantizacao": {
+   "vagas_usadas": 0,
+   "erro_medio": 0.78,
+   "erro_max": 2.3
+  },
+  "massa_fumaca_acima_do_P": {
+   "A": 51.88,
+   "nova": 33.58
+  },
+  "largura_fumaca_acima_do_P_px": {
+   "A": 27,
+   "nova": 22
+  },
+  "vermelho_forte_acima_do_P_px": {
+   "A": 23,
+   "nova": 20
+  },
+  "vortice_na_regiao_alfa_medio": 0.135,
+  "dimensoes": [
+   128,
+   128
+  ],
+  "cores": 256,
+  "paleta_ate_256": true,
+  "transparentes": 2943,
+  "cor_transparente": [
+   [
+    255,
+    255,
+    255,
+    0
+   ]
+  ],
+  "ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  },
+  "hashes": {
+   "sha256": "09128248ffdb793c27b7a4d7949c2ba4cc1a938ca5f0c8ac9d4b7c1edd86680a",
+   "md5": "d966552ce369efd9b86ff82e50e28b6d",
+   "bytes": 22870
+  },
+  "dif_ao_EN_y0_7_x50_77": {
+   "alfa_media": 30.08,
+   "pre_mult_media": 31.7
+  }
+ },
+ "C": {
+  "px_na_regiao": 181,
+  "px_alterados": 177,
+  "caixa": [
+   0,
+   9,
+   46,
+   77
+  ],
+  "fora_da_regiao_identico": true,
+  "mudancas_da_composicao_fora_da_regiao": {
+   "px": 17,
+   "nota": "não aplicadas (y > 9 na lateral do bojo, cópia EN ou junção)",
+   "yx": [
+    [
+     10,
+     72
+    ],
+    [
+     10,
+     73
+    ],
+    [
+     11,
+     73
+    ],
+    [
+     11,
+     74
+    ],
+    [
+     15,
+     50
+    ],
+    [
+     15,
+     51
+    ],
+    [
+     15,
+     74
+    ],
+    [
+     16,
+     51
+    ],
+    [
+     16,
+     74
+    ],
+    [
+     16,
+     75
+    ],
+    [
+     17,
+     74
+    ],
+    [
+     17,
+     75
+    ],
+    [
+     17,
+     76
+    ],
+    [
+     18,
+     75
+    ],
+    [
+     18,
+     76
+    ],
+    [
+     19,
+     76
+    ],
+    [
+     19,
+     77
+    ]
+   ]
+  },
+  "branco_das_letras_intacto": true,
+  "copia_EN_intacta": true,
+  "juncao_intacta": true,
+  "personagem_e_caveira_intactas": true,
+  "quantizacao": {
+   "vagas_usadas": 0,
+   "erro_medio": 0.94,
+   "erro_max": 4.1
+  },
+  "massa_fumaca_acima_do_P": {
+   "A": 51.88,
+   "nova": 28.78
+  },
+  "largura_fumaca_acima_do_P_px": {
+   "A": 27,
+   "nova": 22
+  },
+  "vermelho_forte_acima_do_P_px": {
+   "A": 23,
+   "nova": 11
+  },
+  "vortice_na_regiao_alfa_medio": 0.151,
+  "dimensoes": [
+   128,
+   128
+  ],
+  "cores": 256,
+  "paleta_ate_256": true,
+  "transparentes": 2942,
+  "cor_transparente": [
+   [
+    255,
+    255,
+    255,
+    0
+   ]
+  ],
+  "ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  },
+  "hashes": {
+   "sha256": "789a41a3b772eaefe039bcdf7e976cf96e3f6f404906657a66f5f9db9b8a43bb",
+   "md5": "098accc2e294c46408b484fe42e08996",
+   "bytes": 22834
+  },
+  "dif_ao_EN_y0_7_x50_77": {
+   "alfa_media": 27.36,
+   "pre_mult_media": 29.02
+  }
+ }
+}

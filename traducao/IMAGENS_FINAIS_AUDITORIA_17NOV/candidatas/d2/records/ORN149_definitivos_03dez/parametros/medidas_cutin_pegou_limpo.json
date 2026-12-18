@@ -1,0 +1,93 @@
+{
+ "matriz_sha256": "7bb141d7b10439ab521dc7452e10b001a69c1f45860500bba1c52f4ae037d85d",
+ "camada": {
+  "sombra": {
+   "dx": 2,
+   "dy": 2,
+   "sigma": 0.4,
+   "intensidade": 0.5122782125511791,
+   "cor": [
+    128.8,
+    126.6,
+    126.1
+   ]
+  },
+  "contorno": [
+   255.0,
+   254.0,
+   254.0
+  ],
+  "px_opacos_do_cut_aprovado": 3421,
+  "px_contraformas": 22,
+  "contraformas_yx": [
+   [
+    93,
+    102
+   ],
+   [
+    98,
+    39
+   ]
+  ],
+  "px_modelo": 1420,
+  "modelo_x_56_cortes_mediana": 1.37
+ },
+ "auditoria_camada": {
+  "px_parciais": 1063,
+  "tom_R_menos_GB": {
+   "min": 0.0,
+   "max": 2.4
+  },
+  "componentes_visiveis": 1,
+  "componentes_pequenos": [],
+  "rosados_ou_vermelhos": 0
+ },
+ "ORN149_ornament": {
+  "igual_a_matriz": true
+ },
+ "CUT_ORN149": {
+  "dimensoes": [
+   128,
+   128
+  ],
+  "cores": 256,
+  "vagas": 207,
+  "opacos_do_pegou_identicos": true,
+  "transparentes": 2458,
+  "cor_transparente": [
+   221,
+   0,
+   0,
+   0
+  ],
+  "erro_quant": {
+   "medio": 0.71,
+   "p99": 10.9,
+   "max": 19.0
+  },
+  "fora_da_zona_dif_a_matriz_max": 18.5,
+  "vermelho_do_fundo_antigo_px": 0,
+  "ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  }
+ },
+ "hashes": {
+  "podre_pegou_limpo_02dez/ORN149_ornament.png": {
+   "sha256": "7bb141d7b10439ab521dc7452e10b001a69c1f45860500bba1c52f4ae037d85d",
+   "md5": "ae2d726b18eab6ad85da5d0a5d756275",
+   "bytes": 22471
+  },
+  "podre_derivados_definitivos_02dez/ORN149_main.png": {
+   "sha256": "861d574db4141c6ce968c25a1ff338ad183300d74adbb3a52739ad4e895bf560",
+   "md5": "f0b5b215eab8c73521b194dafd75339d",
+   "bytes": 5617
+  },
+  "podre_pegou_limpo_02dez/CUT_ORN149.png": {
+   "sha256": "43fcc70bcd183bd267f59ec0e4cd7d29bc0dd716aba97e3e49915bfe75de6035",
+   "md5": "3937e033f7ef50cdd56917914b40db4c",
+   "bytes": 21906
+  }
+ }
+}

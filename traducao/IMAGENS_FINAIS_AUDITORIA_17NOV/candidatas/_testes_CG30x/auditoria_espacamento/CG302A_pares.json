@@ -1,0 +1,2558 @@
+[
+{
+"par": "Mu",
+"bbox": [
+89,
+217,
+108,
+227
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 1.54,
+"vao_nucleo": 1.88,
+"linhas": 8,
+"classe": "haste|haste",
+"x": 99,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "an",
+"bbox": [
+124,
+220,
+139,
+227
+],
+"vao": 1.82
+},
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "in",
+"bbox": [
+150,
+217,
+159,
+227
+],
+"vao": 1.54
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "an",
+"bbox": [
+124,
+220,
+139,
+227
+],
+"vao": 1.68
+}
+],
+"faixa": "superior",
+"palavra": "Mudança",
+"ritmo": -0.03,
+"ref_tipo": "equivalente haste|haste: an,in,ir,mi,uk",
+"ref_n": 36,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 1.69,
+"ref_folga8_min": 0,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": -0.15,
+"alertas": ""
+},
+{
+"par": "ud",
+"bbox": [
+101,
+217,
+118,
+227
+],
+"pontes": 0,
+"folga_composta": 2,
+"folga_nucleo": 2,
+"folga_borda": 1,
+"folga8": 2,
+"sobrepos_borda": 0,
+"folga_clara": 1,
+"vao_optico": 2.38,
+"vao_nucleo": 2.75,
+"linhas": 8,
+"classe": "haste|curva",
+"x": 107,
+"folga8_exata": 2,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 2,
+"pontes_exata": 0,
+"folga_composta_exata": 2,
+"refs": [
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Kyousuke View",
+"par": "us",
+"bbox": [
+346,
+237,
+360,
+244
+],
+"vao": 2.8
+}
+],
+"faixa": "superior",
+"palavra": "Mudança",
+"ritmo": 0.81,
+"ref_tipo": "equivalente haste|curva: us",
+"ref_n": 1,
+"ref_ex": "EN 'Kyousuke View' (CG303A)",
+"ref_vao_optico": 2.8,
+"ref_folga8_min": 2,
+"ref_folga_clara_min": 1,
+"ref_pontes_max": 0,
+"delta_ref": -0.42,
+"alertas": ""
+},
+{
+"par": "da",
+"bbox": [
+110,
+217,
+125,
+227
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 0,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": -1,
+"vao_optico": 1.6,
+"vao_nucleo": 2.25,
+"linhas": 8,
+"classe": "haste|curva",
+"x": 117,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ha",
+"bbox": [
+116,
+217,
+131,
+227
+],
+"vao": 2.14
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ha",
+"bbox": [
+116,
+217,
+131,
+227
+],
+"vao": 1.93
+},
+{
+"arquivo": "CG305A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ha",
+"bbox": [
+116,
+217,
+131,
+227
+],
+"vao": 1.94
+}
+],
+"faixa": "superior",
+"palavra": "Mudança",
+"ritmo": 0.03,
+"ref_tipo": "equivalente haste|curva: Ma,ha,na",
+"ref_n": 13,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 1.96,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": -0.36,
+"alertas": ""
+},
+{
+"par": "an",
+"bbox": [
+118,
+220,
+134,
+227
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 1.32,
+"vao_nucleo": 1.38,
+"linhas": 8,
+"classe": "diagonal|haste",
+"x": 125,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "an",
+"bbox": [
+124,
+220,
+139,
+227
+],
+"vao": 1.82
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Changing Perspective",
+"par": "an",
+"bbox": [
+124,
+220,
+139,
+227
+],
+"vao": 1.82
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "an",
+"bbox": [
+124,
+220,
+139,
+227
+],
+"vao": 1.68
+}
+],
+"faixa": "superior",
+"palavra": "Mudança",
+"ritmo": -0.25,
+"ref_tipo": "mesmo par",
+"ref_n": 16,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 1.69,
+"ref_folga8_min": 2,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": -0.37,
+"alertas": ""
+},
+{
+"par": "nç",
+"bbox": [
+127,
+220,
+142,
+229
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 0,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 1.41,
+"vao_nucleo": 1.62,
+"linhas": 8,
+"classe": "diagonal|curva",
+"x": 133,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ng",
+"bbox": [
+132,
+220,
+148,
+229
+],
+"vao": 2.11
+},
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ng",
+"bbox": [
+153,
+220,
+169,
+229
+],
+"vao": 2.06
+},
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Another Story if route",
+"par": "no",
+"bbox": [
+332,
+237,
+347,
+244
+],
+"vao": 1.87
+}
+],
+"faixa": "superior",
+"palavra": "Mudança",
+"ritmo": -0.16,
+"ref_tipo": "equivalente haste|curva: na,ng,no",
+"ref_n": 29,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 2.06,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": -1,
+"ref_pontes_max": 0,
+"delta_ref": -0.65,
+"alertas": "um pouco apertado: vão efetivo 1.41 × 2.06 (-0.65)"
+},
+{
+"par": "ça",
+"bbox": [
+135,
+220,
+149,
+229
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 0,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 2.74,
+"vao_nucleo": 3.0,
+"linhas": 8,
+"classe": "curva|curva",
+"x": 141,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "pe",
+"bbox": [
+206,
+220,
+222,
+229
+],
+"vao": 1.57
+},
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ec",
+"bbox": [
+214,
+220,
+229,
+227
+],
+"vao": 2.38
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "pe",
+"bbox": [
+206,
+220,
+222,
+229
+],
+"vao": 1.55
+}
+],
+"faixa": "superior",
+"palavra": "Mudança",
+"ritmo": 1.17,
+"ref_tipo": "equivalente curva|curva: ec,pe,se,ss",
+"ref_n": 24,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 2.36,
+"ref_folga8_min": 0,
+"ref_folga_clara_min": -1,
+"ref_pontes_max": 0,
+"delta_ref": 0.38,
+"alertas": ""
+},
+{
+"par": "de",
+"bbox": [
+155,
+217,
+170,
+227
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 0,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": -2,
+"vao_optico": 1.44,
+"vao_nucleo": 2.12,
+"linhas": 8,
+"classe": "haste|curva",
+"x": 162,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Another Story if route",
+"par": "he",
+"bbox": [
+353,
+234,
+369,
+244
+],
+"vao": 2.09
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Kyousuke View",
+"par": "ie",
+"bbox": [
+399,
+234,
+408,
+244
+],
+"vao": 1.87
+},
+{
+"arquivo": "CG304A",
+"origem": "EN",
+"texto": "Kirino View",
+"par": "ie",
+"bbox": [
+374,
+234,
+384,
+244
+],
+"vao": 1.88
+}
+],
+"faixa": "superior",
+"palavra": "de",
+"ritmo": 0.0,
+"ref_tipo": "equivalente haste|curva: he,ie",
+"ref_n": 6,
+"ref_ex": "EN 'Another Story if route' (CG302A)",
+"ref_vao_optico": 1.98,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": -0.54,
+"alertas": "sombra mais colada que no original (-2 × 0); um pouco apertado: vão efetivo 1.44 × 1.98 (-0.54)"
+},
+{
+"par": "pe",
+"bbox": [
+176,
+220,
+191,
+229
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 0,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": -1,
+"vao_optico": 1.58,
+"vao_nucleo": 2.0,
+"linhas": 8,
+"classe": "curva|curva",
+"x": 183,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "pe",
+"bbox": [
+206,
+220,
+222,
+229
+],
+"vao": 1.57
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Changing Perspective",
+"par": "pe",
+"bbox": [
+206,
+220,
+222,
+229
+],
+"vao": 1.57
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "pe",
+"bbox": [
+206,
+220,
+222,
+229
+],
+"vao": 1.55
+}
+],
+"faixa": "superior",
+"palavra": "perspectiva",
+"ritmo": -0.67,
+"ref_tipo": "mesmo par",
+"ref_n": 9,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 1.55,
+"ref_folga8_min": 0,
+"ref_folga_clara_min": -1,
+"ref_pontes_max": 0,
+"delta_ref": 0.03,
+"alertas": ""
+},
+{
+"par": "er",
+"bbox": [
+184,
+220,
+197,
+227
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 2.46,
+"vao_nucleo": 2.88,
+"linhas": 8,
+"classe": "curva|haste",
+"x": 191,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "er",
+"bbox": [
+183,
+220,
+197,
+227
+],
+"vao": 2.43
+},
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Another Story if route",
+"par": "er",
+"bbox": [
+362,
+237,
+375,
+244
+],
+"vao": 2.14
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Changing Perspective",
+"par": "er",
+"bbox": [
+183,
+220,
+197,
+227
+],
+"vao": 2.43
+}
+],
+"faixa": "superior",
+"palavra": "perspectiva",
+"ritmo": 0.21,
+"ref_tipo": "mesmo par",
+"ref_n": 17,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 2.3,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": -1,
+"ref_pontes_max": 0,
+"delta_ref": 0.16,
+"alertas": ""
+},
+{
+"par": "rs",
+"bbox": [
+193,
+220,
+206,
+227
+],
+"pontes": 0,
+"folga_composta": 2,
+"folga_nucleo": 2,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 4.2,
+"vao_nucleo": 4.38,
+"linhas": 8,
+"classe": "diagonal|curva",
+"x": 197,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 2,
+"pontes_exata": 0,
+"folga_composta_exata": 2,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "rs",
+"bbox": [
+192,
+220,
+205,
+227
+],
+"vao": 4.11
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Changing Perspective",
+"par": "rs",
+"bbox": [
+192,
+220,
+205,
+227
+],
+"vao": 4.11
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "rs",
+"bbox": [
+192,
+220,
+205,
+227
+],
+"vao": 4.01
+}
+],
+"faixa": "superior",
+"palavra": "perspectiva",
+"ritmo": 1.96,
+"ref_tipo": "mesmo par",
+"ref_n": 13,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 4.11,
+"ref_folga8_min": 2,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": 0.09,
+"alertas": ""
+},
+{
+"par": "sp",
+"bbox": [
+199,
+220,
+215,
+229
+],
+"pontes": 0,
+"folga_composta": 2,
+"folga_nucleo": 2,
+"folga_borda": 0,
+"folga8": 2,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 2.75,
+"vao_nucleo": 3.12,
+"linhas": 8,
+"classe": "curva|haste",
+"x": 205,
+"folga8_exata": 2,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 2,
+"pontes_exata": 0,
+"folga_composta_exata": 2,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "sp",
+"bbox": [
+198,
+220,
+214,
+229
+],
+"vao": 3.01
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Changing Perspective",
+"par": "sp",
+"bbox": [
+198,
+220,
+214,
+229
+],
+"vao": 3.01
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "sp",
+"bbox": [
+198,
+220,
+214,
+229
+],
+"vao": 2.84
+}
+],
+"faixa": "superior",
+"palavra": "perspectiva",
+"ritmo": 0.5,
+"ref_tipo": "mesmo par",
+"ref_n": 9,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 2.85,
+"ref_folga8_min": 2,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": -0.1,
+"alertas": ""
+},
+{
+"par": "pe",
+"bbox": [
+207,
+220,
+223,
+229
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 0,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": -1,
+"vao_optico": 1.58,
+"vao_nucleo": 2.0,
+"linhas": 8,
+"classe": "curva|curva",
+"x": 214,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "pe",
+"bbox": [
+206,
+220,
+222,
+229
+],
+"vao": 1.57
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Changing Perspective",
+"par": "pe",
+"bbox": [
+206,
+220,
+222,
+229
+],
+"vao": 1.57
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "pe",
+"bbox": [
+206,
+220,
+222,
+229
+],
+"vao": 1.55
+}
+],
+"faixa": "superior",
+"palavra": "perspectiva",
+"ritmo": -0.67,
+"ref_tipo": "mesmo par",
+"ref_n": 9,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 1.55,
+"ref_folga8_min": 0,
+"ref_folga_clara_min": -1,
+"ref_pontes_max": 0,
+"delta_ref": 0.03,
+"alertas": ""
+},
+{
+"par": "ec",
+"bbox": [
+215,
+220,
+230,
+227
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 0,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 2.37,
+"vao_nucleo": 2.62,
+"linhas": 8,
+"classe": "curva|curva",
+"x": 222,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ec",
+"bbox": [
+214,
+220,
+229,
+227
+],
+"vao": 2.38
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Changing Perspective",
+"par": "ec",
+"bbox": [
+214,
+220,
+229,
+227
+],
+"vao": 2.38
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ec",
+"bbox": [
+214,
+220,
+229,
+227
+],
+"vao": 2.35
+}
+],
+"faixa": "superior",
+"palavra": "perspectiva",
+"ritmo": 0.12,
+"ref_tipo": "mesmo par",
+"ref_n": 12,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 2.38,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": -0.01,
+"alertas": ""
+},
+{
+"par": "ct",
+"bbox": [
+224,
+218,
+236,
+227
+],
+"pontes": 0,
+"folga_composta": 2,
+"folga_nucleo": 2,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 1,
+"vao_optico": 3.56,
+"vao_nucleo": 3.88,
+"linhas": 8,
+"classe": "curva|diagonal",
+"x": 230,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 2,
+"pontes_exata": 0,
+"folga_composta_exata": 2,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ct",
+"bbox": [
+223,
+218,
+235,
+227
+],
+"vao": 3.51
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Changing Perspective",
+"par": "ct",
+"bbox": [
+223,
+218,
+235,
+227
+],
+"vao": 3.51
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ct",
+"bbox": [
+223,
+218,
+235,
+227
+],
+"vao": 3.5
+}
+],
+"faixa": "superior",
+"palavra": "perspectiva",
+"ritmo": 1.31,
+"ref_tipo": "mesmo par",
+"ref_n": 11,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 3.51,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": 0.05,
+"alertas": ""
+},
+{
+"par": "ti",
+"bbox": [
+232,
+217,
+239,
+227
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 0,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": -1,
+"vao_optico": 2.03,
+"vao_nucleo": 2.12,
+"linhas": 8,
+"classe": "curva|haste",
+"x": 236,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ti",
+"bbox": [
+230,
+217,
+238,
+227
+],
+"vao": 2.02
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Changing Perspective",
+"par": "ti",
+"bbox": [
+230,
+217,
+238,
+227
+],
+"vao": 2.02
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ti",
+"bbox": [
+230,
+217,
+238,
+227
+],
+"vao": 2.02
+}
+],
+"faixa": "superior",
+"palavra": "perspectiva",
+"ritmo": -0.22,
+"ref_tipo": "mesmo par",
+"ref_n": 11,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 2.02,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": -1,
+"ref_pontes_max": 0,
+"delta_ref": 0.01,
+"alertas": ""
+},
+{
+"par": "iv",
+"bbox": [
+237,
+217,
+247,
+227
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 2.12,
+"vao_nucleo": 2.25,
+"linhas": 8,
+"classe": "haste|diagonal",
+"x": 239,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "iv",
+"bbox": [
+236,
+217,
+247,
+227
+],
+"vao": 2.13
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Changing Perspective",
+"par": "iv",
+"bbox": [
+236,
+217,
+247,
+227
+],
+"vao": 2.13
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "iv",
+"bbox": [
+236,
+217,
+247,
+227
+],
+"vao": 2.11
+}
+],
+"faixa": "superior",
+"palavra": "perspectiva",
+"ritmo": -0.12,
+"ref_tipo": "mesmo par",
+"ref_n": 12,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 2.12,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": 0.0,
+"alertas": ""
+},
+{
+"par": "va",
+"bbox": [
+241,
+220,
+255,
+227
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 2.12,
+"vao_nucleo": 2.5,
+"linhas": 8,
+"classe": "diagonal|curva",
+"x": 247,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ve",
+"bbox": [
+240,
+220,
+255,
+227
+],
+"vao": 2.56
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ve",
+"bbox": [
+240,
+220,
+255,
+227
+],
+"vao": 2.46
+},
+{
+"arquivo": "CG305A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ve",
+"bbox": [
+240,
+220,
+255,
+227
+],
+"vao": 2.4
+}
+],
+"faixa": "superior",
+"palavra": "perspectiva",
+"ritmo": -0.12,
+"ref_tipo": "equivalente diagonal|curva: ve,ya",
+"ref_n": 13,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 2.48,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": -0.36,
+"alertas": ""
+},
+{
+"par": "Hi",
+"bbox": [
+321,
+234,
+331,
+244
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 1.0,
+"vao_nucleo": 1.0,
+"linhas": 9,
+"classe": "haste|haste",
+"x": 328,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG307A",
+"origem": "EN",
+"texto": "an intermission",
+"par": "mi",
+"bbox": [
+373,
+234,
+387,
+244
+],
+"vao": 1.73
+},
+{
+"arquivo": "CG307A",
+"origem": "JP",
+"texto": "an intermission",
+"par": "mi",
+"bbox": [
+373,
+234,
+387,
+244
+],
+"vao": 1.73
+}
+],
+"faixa": "inferior",
+"palavra": "História",
+"ritmo": -1.44,
+"ref_tipo": "equivalente haste|haste: mi",
+"ref_n": 2,
+"ref_ex": "EN 'an intermission' (CG307A)",
+"ref_vao_optico": 1.73,
+"ref_folga8_min": 2,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": -0.73,
+"alertas": "um pouco apertado: vão efetivo 1.0 × 1.73 (-0.73)"
+},
+{
+"par": "is",
+"bbox": [
+330,
+234,
+340,
+244
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 2.34,
+"vao_nucleo": 2.5,
+"linhas": 8,
+"classe": "haste|curva",
+"x": 331,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG307A",
+"origem": "EN",
+"texto": "an intermission",
+"par": "is",
+"bbox": [
+386,
+234,
+395,
+244
+],
+"vao": 2.5
+},
+{
+"arquivo": "CG307A",
+"origem": "JP",
+"texto": "an intermission",
+"par": "is",
+"bbox": [
+386,
+234,
+395,
+244
+],
+"vao": 2.5
+}
+],
+"faixa": "inferior",
+"palavra": "História",
+"ritmo": -0.1,
+"ref_tipo": "mesmo par",
+"ref_n": 2,
+"ref_ex": "EN 'an intermission' (CG307A)",
+"ref_vao_optico": 2.5,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": -0.16,
+"alertas": ""
+},
+{
+"par": "st",
+"bbox": [
+333,
+235,
+346,
+244
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 1,
+"vao_optico": 3.07,
+"vao_nucleo": 3.5,
+"linhas": 8,
+"classe": "curva|diagonal",
+"x": 339,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ct",
+"bbox": [
+223,
+218,
+235,
+227
+],
+"vao": 3.51
+},
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Another Story if route",
+"par": "ot",
+"bbox": [
+340,
+235,
+353,
+244
+],
+"vao": 2.3
+},
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Another Story if route",
+"par": "St",
+"bbox": [
+381,
+234,
+395,
+244
+],
+"vao": 3.25
+}
+],
+"faixa": "inferior",
+"palavra": "História",
+"ritmo": 0.63,
+"ref_tipo": "equivalente curva|t: St,ct,ot",
+"ref_n": 15,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 3.51,
+"ref_folga8_min": 0,
+"ref_folga_clara_min": -2,
+"ref_pontes_max": 0,
+"delta_ref": -0.44,
+"alertas": ""
+},
+{
+"par": "tó",
+"bbox": [
+341,
+234,
+354,
+244
+],
+"pontes": 0,
+"folga_composta": 2,
+"folga_nucleo": 2,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 2.61,
+"vao_nucleo": 2.88,
+"linhas": 8,
+"classe": "curva|curva",
+"x": 345,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 2,
+"pontes_exata": 0,
+"folga_composta_exata": 2,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Another Story if route",
+"par": "to",
+"bbox": [
+390,
+235,
+404,
+244
+],
+"vao": 1.91
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Another Story if route",
+"par": "to",
+"bbox": [
+390,
+235,
+404,
+244
+],
+"vao": 1.91
+}
+],
+"faixa": "inferior",
+"palavra": "História",
+"ritmo": 0.17,
+"ref_tipo": "mesmo par",
+"ref_n": 2,
+"ref_ex": "EN 'Another Story if route' (CG302A)",
+"ref_vao_optico": 1.91,
+"ref_folga8_min": 0,
+"ref_folga_clara_min": -1,
+"ref_pontes_max": 0,
+"delta_ref": 0.7,
+"alertas": ""
+},
+{
+"par": "ór",
+"bbox": [
+347,
+234,
+360,
+244
+],
+"pontes": 0,
+"folga_composta": 2,
+"folga_nucleo": 2,
+"folga_borda": 1,
+"folga8": 2,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 2.44,
+"vao_nucleo": 3.12,
+"linhas": 8,
+"classe": "curva|haste",
+"x": 353,
+"folga8_exata": 2,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 2,
+"pontes_exata": 0,
+"folga_composta_exata": 2,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Another Story if route",
+"par": "or",
+"bbox": [
+395,
+237,
+409,
+244
+],
+"vao": 1.77
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Another Story if route",
+"par": "or",
+"bbox": [
+395,
+237,
+409,
+244
+],
+"vao": 1.77
+}
+],
+"faixa": "inferior",
+"palavra": "História",
+"ritmo": 0.0,
+"ref_tipo": "mesmo par",
+"ref_n": 2,
+"ref_ex": "EN 'Another Story if route' (CG302A)",
+"ref_vao_optico": 1.77,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": -1,
+"ref_pontes_max": 0,
+"delta_ref": 0.67,
+"alertas": ""
+},
+{
+"par": "ri",
+"bbox": [
+356,
+234,
+364,
+244
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 3.23,
+"vao_nucleo": 3.25,
+"linhas": 8,
+"classe": "diagonal|haste",
+"x": 360,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG304A",
+"origem": "EN",
+"texto": "Kirino View",
+"par": "ri",
+"bbox": [
+332,
+234,
+342,
+244
+],
+"vao": 4.33
+}
+],
+"faixa": "inferior",
+"palavra": "História",
+"ritmo": 0.79,
+"ref_tipo": "mesmo par",
+"ref_n": 1,
+"ref_ex": "EN 'Kirino View' (CG304A)",
+"ref_vao_optico": 4.33,
+"ref_folga8_min": 2,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": -1.1,
+"alertas": "APERTADO (nível do A-y revogado): vão efetivo 3.23 × 4.33 (-1.1)"
+},
+{
+"par": "ia",
+"bbox": [
+362,
+234,
+371,
+244
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 0,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": -1,
+"vao_optico": 1.22,
+"vao_nucleo": 1.5,
+"linhas": 8,
+"classe": "haste|curva",
+"x": 363,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ha",
+"bbox": [
+116,
+217,
+131,
+227
+],
+"vao": 2.14
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ha",
+"bbox": [
+116,
+217,
+131,
+227
+],
+"vao": 1.93
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Kyousuke View",
+"par": "ie",
+"bbox": [
+399,
+234,
+408,
+244
+],
+"vao": 1.87
+}
+],
+"faixa": "inferior",
+"palavra": "História",
+"ritmo": -1.22,
+"ref_tipo": "equivalente haste|curva: Ma,ha,ie,io,is,na",
+"ref_n": 21,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 1.99,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": -0.77,
+"alertas": "APERTADO (nível do A-y revogado): vão efetivo 1.22 × 1.99 (-0.77)"
+},
+{
+"par": "al",
+"bbox": [
+377,
+234,
+387,
+244
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 1.7,
+"vao_nucleo": 2.12,
+"linhas": 8,
+"classe": "diagonal|haste",
+"x": 384,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "an",
+"bbox": [
+124,
+220,
+139,
+227
+],
+"vao": 1.82
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "an",
+"bbox": [
+124,
+220,
+139,
+227
+],
+"vao": 1.68
+},
+{
+"arquivo": "CG305A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "an",
+"bbox": [
+124,
+220,
+139,
+227
+],
+"vao": 1.69
+}
+],
+"faixa": "inferior",
+"palavra": "alternativa",
+"ritmo": -0.42,
+"ref_tipo": "equivalente haste|haste: an",
+"ref_n": 16,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 1.69,
+"ref_folga8_min": 2,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": 0.01,
+"alertas": ""
+},
+{
+"par": "lt",
+"bbox": [
+386,
+234,
+394,
+244
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 2.23,
+"vao_nucleo": 2.56,
+"linhas": 9,
+"classe": "haste|curva",
+"x": 387,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Another Story if route",
+"par": "ut",
+"bbox": [
+449,
+235,
+462,
+244
+],
+"vao": 2.34
+},
+{
+"arquivo": "CG307A",
+"origem": "EN",
+"texto": "an intermission",
+"par": "nt",
+"bbox": [
+346,
+235,
+358,
+244
+],
+"vao": 2.6
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Another Story if route",
+"par": "ut",
+"bbox": [
+449,
+235,
+462,
+244
+],
+"vao": 2.34
+}
+],
+"faixa": "inferior",
+"palavra": "alternativa",
+"ritmo": 0.11,
+"ref_tipo": "equivalente haste|t: nt,ut",
+"ref_n": 4,
+"ref_ex": "EN 'Another Story if route' (CG302A)",
+"ref_vao_optico": 2.47,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": -0.24,
+"alertas": ""
+},
+{
+"par": "te",
+"bbox": [
+389,
+235,
+401,
+244
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 0,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": -1,
+"vao_optico": 2.09,
+"vao_nucleo": 2.5,
+"linhas": 8,
+"classe": "curva|curva",
+"x": 393,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Another Story if route",
+"par": "te",
+"bbox": [
+457,
+235,
+469,
+244
+],
+"vao": 2.0
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Another Story if route",
+"par": "te",
+"bbox": [
+457,
+235,
+469,
+244
+],
+"vao": 2.0
+},
+{
+"arquivo": "CG307A",
+"origem": "EN",
+"texto": "an intermission",
+"par": "te",
+"bbox": [
+353,
+235,
+366,
+244
+],
+"vao": 2.28
+}
+],
+"faixa": "inferior",
+"palavra": "alternativa",
+"ritmo": -0.03,
+"ref_tipo": "mesmo par",
+"ref_n": 4,
+"ref_ex": "EN 'Another Story if route' (CG302A)",
+"ref_vao_optico": 2.14,
+"ref_folga8_min": 0,
+"ref_folga_clara_min": -1,
+"ref_pontes_max": 0,
+"delta_ref": -0.05,
+"alertas": ""
+},
+{
+"par": "er",
+"bbox": [
+394,
+237,
+407,
+244
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 2.46,
+"vao_nucleo": 2.88,
+"linhas": 8,
+"classe": "curva|haste",
+"x": 401,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "er",
+"bbox": [
+183,
+220,
+197,
+227
+],
+"vao": 2.43
+},
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Another Story if route",
+"par": "er",
+"bbox": [
+362,
+237,
+375,
+244
+],
+"vao": 2.14
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Changing Perspective",
+"par": "er",
+"bbox": [
+183,
+220,
+197,
+227
+],
+"vao": 2.43
+}
+],
+"faixa": "inferior",
+"palavra": "alternativa",
+"ritmo": 0.34,
+"ref_tipo": "mesmo par",
+"ref_n": 17,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 2.3,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": -1,
+"ref_pontes_max": 0,
+"delta_ref": 0.16,
+"alertas": ""
+},
+{
+"par": "rn",
+"bbox": [
+403,
+237,
+416,
+244
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 3.23,
+"vao_nucleo": 3.25,
+"linhas": 8,
+"classe": "diagonal|haste",
+"x": 407,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG304A",
+"origem": "EN",
+"texto": "Kirino View",
+"par": "ri",
+"bbox": [
+332,
+234,
+342,
+244
+],
+"vao": 4.33
+},
+{
+"arquivo": "CG307A",
+"origem": "EN",
+"texto": "an intermission",
+"par": "rm",
+"bbox": [
+368,
+237,
+384,
+244
+],
+"vao": 3.42
+},
+{
+"arquivo": "CG307A",
+"origem": "JP",
+"texto": "an intermission",
+"par": "rm",
+"bbox": [
+368,
+237,
+384,
+244
+],
+"vao": 3.42
+}
+],
+"faixa": "inferior",
+"palavra": "alternativa",
+"ritmo": 1.11,
+"ref_tipo": "equivalente r|haste: ri,rm",
+"ref_n": 3,
+"ref_ex": "EN 'Kirino View' (CG304A)",
+"ref_vao_optico": 3.42,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": -0.19,
+"alertas": ""
+},
+{
+"par": "na",
+"bbox": [
+409,
+237,
+423,
+244
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 0,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": -1,
+"vao_optico": 1.42,
+"vao_nucleo": 1.75,
+"linhas": 8,
+"classe": "diagonal|curva",
+"x": 415,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG308A",
+"origem": "EN",
+"texto": "Manami View",
+"par": "na",
+"bbox": [
+343,
+237,
+357,
+245
+],
+"vao": 2.8
+}
+],
+"faixa": "inferior",
+"palavra": "alternativa",
+"ritmo": -0.7,
+"ref_tipo": "mesmo par",
+"ref_n": 1,
+"ref_ex": "EN 'Manami View' (CG308A)",
+"ref_vao_optico": 2.8,
+"ref_folga8_min": 2,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": -1.38,
+"alertas": "APERTADO (nível do A-y revogado): vão efetivo 1.42 × 2.8 (-1.38)"
+},
+{
+"par": "at",
+"bbox": [
+417,
+235,
+429,
+244
+],
+"pontes": 0,
+"folga_composta": 2,
+"folga_nucleo": 2,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 1,
+"vao_optico": 2.51,
+"vao_nucleo": 2.88,
+"linhas": 8,
+"classe": "diagonal|diagonal",
+"x": 423,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 2,
+"pontes_exata": 0,
+"folga_composta_exata": 2,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Another Story if route",
+"par": "ut",
+"bbox": [
+449,
+235,
+462,
+244
+],
+"vao": 2.34
+},
+{
+"arquivo": "CG307A",
+"origem": "EN",
+"texto": "an intermission",
+"par": "nt",
+"bbox": [
+346,
+235,
+358,
+244
+],
+"vao": 2.6
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Another Story if route",
+"par": "ut",
+"bbox": [
+449,
+235,
+462,
+244
+],
+"vao": 2.34
+}
+],
+"faixa": "inferior",
+"palavra": "alternativa",
+"ritmo": 0.39,
+"ref_tipo": "equivalente haste|t: nt,ut",
+"ref_n": 4,
+"ref_ex": "EN 'Another Story if route' (CG302A)",
+"ref_vao_optico": 2.47,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": 0.04,
+"alertas": ""
+},
+{
+"par": "ti",
+"bbox": [
+425,
+234,
+432,
+244
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 0,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": -1,
+"vao_optico": 2.03,
+"vao_nucleo": 2.12,
+"linhas": 8,
+"classe": "curva|haste",
+"x": 429,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ti",
+"bbox": [
+230,
+217,
+238,
+227
+],
+"vao": 2.02
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Changing Perspective",
+"par": "ti",
+"bbox": [
+230,
+217,
+238,
+227
+],
+"vao": 2.02
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ti",
+"bbox": [
+230,
+217,
+238,
+227
+],
+"vao": 2.02
+}
+],
+"faixa": "inferior",
+"palavra": "alternativa",
+"ritmo": -0.09,
+"ref_tipo": "mesmo par",
+"ref_n": 11,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 2.02,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": -1,
+"ref_pontes_max": 0,
+"delta_ref": 0.01,
+"alertas": ""
+},
+{
+"par": "iv",
+"bbox": [
+430,
+234,
+440,
+244
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 2.12,
+"vao_nucleo": 2.25,
+"linhas": 8,
+"classe": "haste|diagonal",
+"x": 432,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "iv",
+"bbox": [
+236,
+217,
+247,
+227
+],
+"vao": 2.13
+},
+{
+"arquivo": "CG302A",
+"origem": "JP",
+"texto": "Changing Perspective",
+"par": "iv",
+"bbox": [
+236,
+217,
+247,
+227
+],
+"vao": 2.13
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "iv",
+"bbox": [
+236,
+217,
+247,
+227
+],
+"vao": 2.11
+}
+],
+"faixa": "inferior",
+"palavra": "alternativa",
+"ritmo": 0.0,
+"ref_tipo": "mesmo par",
+"ref_n": 12,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 2.12,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": 0.0,
+"alertas": ""
+},
+{
+"par": "va",
+"bbox": [
+434,
+237,
+448,
+244
+],
+"pontes": 0,
+"folga_composta": 1,
+"folga_nucleo": 1,
+"folga_borda": 1,
+"folga8": 1,
+"sobrepos_borda": 0,
+"folga_clara": 0,
+"vao_optico": 2.12,
+"vao_nucleo": 2.5,
+"linhas": 8,
+"classe": "diagonal|curva",
+"x": 440,
+"folga8_exata": 1,
+"sobrepos_exata": 0,
+"folga_nucleo_exata": 1,
+"pontes_exata": 0,
+"folga_composta_exata": 1,
+"refs": [
+{
+"arquivo": "CG302A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ve",
+"bbox": [
+240,
+220,
+255,
+227
+],
+"vao": 2.56
+},
+{
+"arquivo": "CG303A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ve",
+"bbox": [
+240,
+220,
+255,
+227
+],
+"vao": 2.46
+},
+{
+"arquivo": "CG305A",
+"origem": "EN",
+"texto": "Changing Perspective",
+"par": "ve",
+"bbox": [
+240,
+220,
+255,
+227
+],
+"vao": 2.4
+}
+],
+"faixa": "inferior",
+"palavra": "alternativa",
+"ritmo": 0.0,
+"ref_tipo": "equivalente diagonal|curva: ve,ya",
+"ref_n": 13,
+"ref_ex": "EN 'Changing Perspective' (CG302A)",
+"ref_vao_optico": 2.48,
+"ref_folga8_min": 1,
+"ref_folga_clara_min": 0,
+"ref_pontes_max": 0,
+"delta_ref": -0.36,
+"alertas": ""
+}
+]

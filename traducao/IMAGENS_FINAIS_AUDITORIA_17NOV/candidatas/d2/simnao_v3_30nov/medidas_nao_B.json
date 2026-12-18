@@ -1,0 +1,48 @@
+{
+ "deslocamento": [
+  -3,
+  2
+ ],
+ "centro": [
+  62.5,
+  58.5
+ ],
+ "centro_A": [
+  65.5,
+  56.5
+ ],
+ "centro_NO": [
+  63.0,
+  59.0
+ ],
+ "til": {
+  "dist_min_ate_transparente": {
+   "A": 0.0,
+   "B": 1.0
+  },
+  "cobertura_sobre_borda_semitransparente": {
+   "A": 17.08,
+   "B": 1.14
+  }
+ },
+ "base_N_A_O": {
+  "px_abaixo_da_margem_do_EN": {
+   "A": 0,
+   "B": 16
+  },
+  "margem_min_claro_cheio": {
+   "A": [
+    2.0,
+    3.0
+   ],
+   "B": [
+    1.0,
+    1.41
+   ]
+  },
+  "onde": "pé direito do A e base do O"
+ },
+ "px_letra_copiados_da_A": 888,
+ "px_letra_recompostos": 56,
+ "cores": 223
+}

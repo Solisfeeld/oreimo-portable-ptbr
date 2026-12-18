@@ -1,0 +1,80 @@
+{
+ "regra": "tinta (>0,04) dentro de x 15–43 e linhas ≤ 16 (caixa do 'Disc' EN)",
+ "escala": 0.805,
+ "fase": {
+  "x": -8,
+  "y": -4
+ },
+ "D1": {
+  "arquivo": "D1_sg_title_disc_V5b_caixa_22nov.png",
+  "md5": "bf33ecde195d8031b2d96f4065f949eb",
+  "sha256": "d5e0b2ed8edb072d7f3de84969d1df7dcec394cd4ebe33e816700a1e80cb4bf2",
+  "tinta": {
+   "x": [
+    16,
+    43
+   ],
+   "y": [
+    9,
+    16
+   ]
+  },
+  "eixo": 30.0,
+  "correcao_vao_i": [
+   [
+    10,
+    23,
+    0.16
+   ],
+   [
+    10,
+    24,
+    0.41
+   ],
+   [
+    10,
+    25,
+    0.03
+   ]
+  ],
+  "numero_identico": true,
+  "alfa_identico": true,
+  "cores_novas": 0
+ },
+ "D2": {
+  "arquivo": "D2_sg_title_disc_V5b_caixa_22nov.png",
+  "md5": "7069c686f929d56d714ab1ab366f4d61",
+  "sha256": "6570bf673a619e3557de07a1b3bb2587f0d19964f4d0ca99a86f52681f77132c",
+  "tinta": {
+   "x": [
+    16,
+    43
+   ],
+   "y": [
+    9,
+    16
+   ]
+  },
+  "eixo": 30.0,
+  "correcao_vao_i": [
+   [
+    10,
+    23,
+    0.32
+   ],
+   [
+    10,
+    24,
+    0.88
+   ],
+   [
+    10,
+    25,
+    0.06
+   ]
+  ],
+  "numero_identico": true,
+  "alfa_identico": true,
+  "cores_novas": 0
+ }
+}

@@ -1,0 +1,287 @@
+{
+ "deslocamento": {
+  "letras_dy": 3,
+  "letras_dx": 1,
+  "caveira_dy": 1,
+  "caveira_dx": -1
+ },
+ "letras": {
+  "P": {
+   "topo": 10.25,
+   "base": 43.0,
+   "esq": 53.75,
+   "dir": 72.75
+  },
+  "O": {
+   "topo": 23.88,
+   "base": 44.5,
+   "esq": 68.5,
+   "dir": 83.5
+  },
+  "D": {
+   "topo": 16.62,
+   "base": 44.62,
+   "esq": 81.25,
+   "dir": 101.25
+  },
+  "R": {
+   "topo": 35.25,
+   "base": 57.0,
+   "esq": 94.62,
+   "dir": 110.25
+  },
+  "E": {
+   "topo": 41.12,
+   "base": 67.62,
+   "esq": 104.88,
+   "dir": 123.5
+  }
+ },
+ "margem_direita_E": 4.5,
+ "vaos": {
+  "P–O": {
+   "menor": 1.7,
+   "vao_medio": 4.571,
+   "linhas_comuns_px": 19.12
+  },
+  "O–D": {
+   "menor": 1.976,
+   "vao_medio": 3.41,
+   "linhas_comuns_px": 20.62
+  },
+  "D–R": {
+   "menor": 1.668,
+   "vao_medio": 3.566,
+   "linhas_comuns_px": 9.38
+  },
+  "R–E": {
+   "menor": 1.458,
+   "vao_medio": 3.889,
+   "linhas_comuns_px": 15.88
+  }
+ },
+ "forma_identica_a_J": true,
+ "P": {
+  "folga_personagem": 1.19,
+  "folga_copia_EN": 0.12,
+  "cobertura_sobre_copia_EN_px2": 0.0,
+  "cobertura_sobre_personagem_px2": 0.0
+ },
+ "caveira": {
+  "topo": 46,
+  "base": 65,
+  "esq": 65,
+  "dir": 80,
+  "distancia_personagem": 4.12,
+  "distancia_copia_EN": 2.24,
+  "distancia_letras": {
+   "O": 1.62,
+   "D": 6.45,
+   "R": 13.75
+  }
+ },
+ "miolo": {
+  "massa_de_letra_px2": 229.8,
+  "px_brancos_no_icone": 200,
+  "px_brancos_no_cutin": 200
+ },
+ "E_base": 67.62,
+ "folga_E_pegou_px": 11.38,
+ "pequeno_brancura_nos_vaos": {
+  "P–O": 140.6,
+  "O–D": 155.7,
+  "D–R": 134.4,
+  "R–E": 139.8
+ },
+ "personagem_identica_a_J": true,
+ "copia_EN_identica_a_J": true,
+ "juncao_identica_a_J": true,
+ "px_diferentes_da_J": 2579,
+ "px_diferentes_fora": 22,
+ "paleta": 256,
+ "transparentes": 2912,
+ "cor_transparente": [
+  [
+   255,
+   255,
+   255,
+   0
+  ]
+ ],
+ "defeitos": {
+  "brancos_soltos": 0,
+  "buracos_1px": 0,
+  "picos_luminancia": [
+   [
+    61,
+    69
+   ]
+  ],
+  "alfa_parcial_cercado_de_opacos": {
+   "total": 24,
+   "brancos_alfa_ge_242": 24,
+   "outros": []
+  },
+  "componentes_brancos_menores_que_6px": [],
+  "massa_branca_px": 1090
+ },
+ "auditoria_estrita_canais": {
+  "n": 52,
+  "alfa_min": 11,
+  "alfa_p10": 187.3,
+  "alfa_p50": 255.0,
+  "abaixo_de_128": 3,
+  "px_abaixo_de_128": [
+   [
+    31,
+    84,
+    119
+   ],
+   [
+    37,
+    98,
+    111
+   ],
+   [
+    38,
+    98,
+    11
+   ]
+  ]
+ },
+ "O_perto_da_caveira_vs_J_transladada": {
+  "ate_4px_dif_max": 0,
+  "ate_6px_dif_max": 9,
+  "nota": "até 4 px = faixa reservada pelo compositor (px da J); além = render da J (variação de paleta)"
+ },
+ "descricao": "posição da referência: lettering 3 px abaixo e 1 px à direita; caveira 1 px abaixo e 1 px à esquerda",
+ "geracao": {
+  "regioes_do_P_transladadas_px": 90,
+  "regiao_antiga_liberada_px": 51,
+  "furos_tapados": [],
+  "paleta_render": {
+   "cores_fixas": 231,
+   "vagas_usadas": 25,
+   "erro_medio": 1.46,
+   "erro_max": 12.4,
+   "trocas_por_alfa": 120
+  },
+  "caveira": {
+   "anel_recomposto_px": 85,
+   "bloco_J_transladado_px": 299,
+   "identica_a_J_transladada": true
+  },
+  "ponta_do_O": {
+   "px_na_zona": 21,
+   "px_trocados": 9,
+   "zona": [
+    [
+     42,
+     71
+    ],
+    [
+     42,
+     72
+    ],
+    [
+     42,
+     73
+    ],
+    [
+     42,
+     74
+    ],
+    [
+     43,
+     69
+    ],
+    [
+     43,
+     70
+    ],
+    [
+     43,
+     71
+    ],
+    [
+     43,
+     72
+    ],
+    [
+     43,
+     73
+    ],
+    [
+     43,
+     74
+    ],
+    [
+     43,
+     75
+    ],
+    [
+     43,
+     76
+    ],
+    [
+     44,
+     70
+    ],
+    [
+     44,
+     71
+    ],
+    [
+     44,
+     72
+    ],
+    [
+     44,
+     73
+    ],
+    [
+     44,
+     74
+    ],
+    [
+     44,
+     75
+    ],
+    [
+     44,
+     76
+    ],
+    [
+     44,
+     77
+    ],
+    [
+     45,
+     76
+    ]
+   ],
+   "ajuste_paleta": []
+  }
+ },
+ "ciclo_gim": {
+  "aviso": null,
+  "identico": true,
+  "formato": "5"
+ },
+ "pequeno_ciclo_gim": {
+  "aviso": null,
+  "identico": true,
+  "formato": "5"
+ },
+ "cutin_ciclo_gim": {
+  "aviso": null,
+  "identico": true,
+  "formato": "5"
+ },
+ "cutin_pegou_opaco_identico_ao_CUT_J": true,
+ "hashes": {
+  "sha256": "29b63e9027828af28eb848199edff02d8d2e0080cb2df8126dfea7821f2dc7c0",
+  "md5": "90d3d88af1cdac89d1b17077cd821fd9",
+  "bytes": 23278
+ }
+}

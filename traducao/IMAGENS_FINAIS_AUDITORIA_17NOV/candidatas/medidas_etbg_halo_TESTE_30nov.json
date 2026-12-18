@@ -1,0 +1,65 @@
+{
+ "px_nucleo": 117,
+ "px_anel": 207,
+ "px_regiao": 324,
+ "px_mudados": 266,
+ "px_mudados_fora_da_regiao": 0,
+ "vagas_livres": 0,
+ "cores_total": 256,
+ "L_nucleo_p5_50_95_max": [
+  116.0,
+  123.0,
+  152.0,
+  152
+ ],
+ "erro_paleta_rgb_medio_p95_max": [
+  10.4,
+  16.8,
+  20.3
+ ],
+ "delta_nucleo_EN_por_grau": {
+  "1": [
+   -80.0,
+   -60.0,
+   -60.0
+  ],
+  "2": [
+   -99.0,
+   -75.0,
+   -83.0
+  ],
+  "3": [
+   -106.0,
+   -75.0,
+   -79.0
+  ],
+  "0": [
+   -106.0,
+   -75.0,
+   -79.0
+  ]
+ },
+ "delta_ponta_EN": [
+  -80.0,
+  -51.0,
+  -57.0
+ ],
+ "EN": {
+  "coracao_ate_x": 78,
+  "px_esqueleto": 449,
+  "alfa_esqueleto_p10_50_90": [
+   0.58,
+   0.84,
+   1.0
+  ],
+  "L_esqueleto_p10_50_90": [
+   87.0,
+   106.0,
+   130.0
+  ],
+  "creme_px(dL>+6 no anel)": 563,
+  "escuro_px(dL<-15 no anel)": 199,
+  "px_anel": 1306
+ },
+ "trecho": "ore no imouto (x <= 122)"
+}

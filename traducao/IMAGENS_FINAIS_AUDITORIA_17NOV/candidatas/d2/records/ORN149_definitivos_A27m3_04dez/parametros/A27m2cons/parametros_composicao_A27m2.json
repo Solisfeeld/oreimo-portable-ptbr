@@ -1,0 +1,343 @@
+{
+ "matriz": {
+  "arquivo": "podre_lettering_J_A27m2_04dez/A27m2/ORN149_ornament_J_A27m2.png",
+  "sha256": "cbe8a72b81a359bec24cf04887d949ba44da742eec7894da1d94009255bb88ca",
+  "md5": "af4c623f9fef0055314d02c35f377d48",
+  "bytes": 23214,
+  "estado": "APROVADA definitivamente pelo Mike em 04/12 como matriz artística FINAL do ORN149, em substituição à J e à K3.2; trabalho artístico encerrado"
+ },
+ "cadeia_da_matriz": [
+  "… cadeia até a J: ver parametros/K3.2/J/parametros_composicao_J.json",
+  "podre_lettering_desenho_03dez/J (cb832959…; aprovada e formalizada no 22NOV_ao)",
+  "[ramo K: K1/K2/K3 → K3.1 → K3.1.1 → K3.2 (ae50a9f4…, aprovada 03/12, consolidada, NUNCA formalizada; substituída pela A27m2)]",
+  "podre_lettering_J_desce_04dez J_d2/J_d3/J_d4 (J descida 2/3/4 px com a caveira; retorno à composição da J)",
+  "podre_lettering_J_refino_04dez R1/R2/R3 (descida + deslocamento horizontal para não morder o P)",
+  "podre_lettering_J_anexo27_04dez A27 (29b63e90…) / A27b — posição medida no Paint do Mike (anexo 27): letras (3, 1), caveira (1, −1)",
+  "podre_lettering_J_A27_peP_04dez A27_peP (03e90f80…) — pé do P refeito pelo pé do R do EN",
+  "podre_lettering_J_A27r_04dez A27r (f00effbb…) — O regularizado (elipse própria, área mantida); pé em U e faixa J (NÃO adotados)",
+  "podre_lettering_J_A27m_04dez A27m (cc82f7d1…) — A27_peP + O da A27r + 19 px do Mike + fundo limpo acima do P + contorno cabeça×P",
+  "podre_lettering_J_A27m2_04dez A27m2 (cbe8a72b…) — A27m + 4 px do Mike (topo do D, base do O) — APROVADA DEFINITIVAMENTE"
+ ],
+ "posicao": {
+  "letras_dy_dx_em_relacao_a_J": [
+   3,
+   1
+  ],
+  "caveira_dy_dx_em_relacao_a_J": [
+   1,
+   -1
+  ],
+  "letras": {
+   "P": {
+    "topo": 10.25,
+    "base": 43.12,
+    "esq": 53.75,
+    "dir": 72.75
+   },
+   "O": {
+    "topo": 24.0,
+    "base": 44.0,
+    "esq": 68.38,
+    "dir": 83.38
+   },
+   "D": {
+    "topo": 16.62,
+    "base": 44.62,
+    "esq": 81.25,
+    "dir": 101.25
+   },
+   "R": {
+    "topo": 35.25,
+    "base": 57.0,
+    "esq": 94.62,
+    "dir": 110.25
+   },
+   "E": {
+    "topo": 41.12,
+    "base": 67.62,
+    "esq": 104.88,
+    "dir": 123.5
+   }
+  },
+  "caveira": {
+   "topo": 46,
+   "base": 65,
+   "esq": 65,
+   "dir": 80,
+   "distancia_personagem": 4.12,
+   "distancia_copia_EN": 2.24,
+   "distancia_letras": {
+    "O": 2.12,
+    "D": 6.45,
+    "R": 13.75
+   }
+  },
+  "vaos": {
+   "P–O": {
+    "menor": 1.858,
+    "vao_medio": 4.56,
+    "linhas_comuns_px": 19.12
+   },
+   "O–D": {
+    "menor": 1.953,
+    "vao_medio": 3.322,
+    "linhas_comuns_px": 20.0
+   },
+   "D–R": {
+    "menor": 1.668,
+    "vao_medio": 3.566,
+    "linhas_comuns_px": 9.38
+   },
+   "R–E": {
+    "menor": 1.458,
+    "vao_medio": 3.889,
+    "linhas_comuns_px": 15.88
+   }
+  },
+  "margem_direita_E": 4.5,
+  "miolo": {
+   "massa_de_letra_px2": 229.8,
+   "px_brancos_no_icone": 200,
+   "px_brancos_no_cutin": 204
+  }
+ },
+ "retoques_do_Mike_aplicados": {
+  "A27m": {
+   "px": [
+    [
+     10,
+     60
+    ],
+    [
+     10,
+     61
+    ],
+    [
+     11,
+     63
+    ],
+    [
+     11,
+     64
+    ],
+    [
+     11,
+     65
+    ],
+    [
+     11,
+     66
+    ],
+    [
+     11,
+     67
+    ],
+    [
+     29,
+     54
+    ],
+    [
+     30,
+     54
+    ],
+    [
+     31,
+     54
+    ],
+    [
+     33,
+     54
+    ],
+    [
+     34,
+     54
+    ],
+    [
+     35,
+     54
+    ],
+    [
+     36,
+     54
+    ],
+    [
+     37,
+     54
+    ],
+    [
+     38,
+     54
+    ],
+    [
+     39,
+     54
+    ],
+    [
+     40,
+     54
+    ],
+    [
+     41,
+     54
+    ]
+   ],
+   "px_mudados": 19,
+   "erro_max_paleta": 3
+  },
+  "A27m2": [
+   {
+    "px": [
+     16,
+     93
+    ],
+    "onde": "topo do D",
+    "A27m": [
+     243,
+     0,
+     0,
+     192
+    ],
+    "referencia_rgb_sobre_preto": [
+     240.0,
+     0.0,
+     0.0
+    ],
+    "A27m2": [
+     239,
+     0,
+     0,
+     255
+    ],
+    "erro_paleta": 1.0
+   },
+   {
+    "px": [
+     43,
+     72
+    ],
+    "onde": "base do O",
+    "A27m": [
+     251,
+     173,
+     173,
+     255
+    ],
+    "referencia_rgb_sobre_preto": [
+     251.7,
+     191.7,
+     191.7
+    ],
+    "A27m2": [
+     252,
+     189,
+     189,
+     255
+    ],
+    "erro_paleta": 2.7
+   },
+   {
+    "px": [
+     43,
+     73
+    ],
+    "onde": "base do O",
+    "A27m": [
+     254,
+     243,
+     243,
+     255
+    ],
+    "referencia_rgb_sobre_preto": [
+     252.0,
+     201.0,
+     201.0
+    ],
+    "A27m2": [
+     252,
+     201,
+     201,
+     255
+    ],
+    "erro_paleta": 0.0
+   },
+   {
+    "px": [
+     43,
+     76
+    ],
+    "onde": "base do O",
+    "A27m": [
+     242,
+     14,
+     14,
+     255
+    ],
+    "referencia_rgb_sobre_preto": [
+     248.0,
+     107.0,
+     107.0
+    ],
+    "A27m2": [
+     248,
+     107,
+     107,
+     255
+    ],
+    "erro_paleta": 0.0
+   }
+  ]
+ },
+ "pequeno": {
+  "metodo": "records_pequenos.pequeno + na_paleta (base e paleta EN) + valores da redução linear BICUBIC só no miolo",
+  "caixa_letras": "[0:80, 50:128]",
+  "limiar_cobertura": 0.65,
+  "enquadramento": "48×48 em x 0; colunas 48–63 transparentes"
+ },
+ "cutin": {
+  "camada": "podre_pegou_limpo_02dez/camada_pegou.npz (sha256 3ea7cb81…)",
+  "composicao": "cut_pm = Pegou_pm + (1 − alfa)·matriz_pm",
+  "opacos": "bytes do cut aprovado (lote_final_c_30nov/D2/CUT_ORN149.png)",
+  "quantizacao": "paleta_refinada; cores dos opacos fixas",
+  "transparente": [
+   221,
+   0,
+   0,
+   0
+  ],
+  "B": {
+   "seis_px": [
+    [
+     127,
+     57,
+     58
+    ],
+    [
+     119,
+     125,
+     110
+    ],
+    [
+     117,
+     126,
+     110
+    ],
+    [
+     127,
+     67,
+     58
+    ],
+    [
+     127,
+     68,
+     19
+    ],
+    [
+     87,
+     127,
+     19
+    ]
+   ],
+   "quantizacao": "cinza-sombra (129,127,126,α) da paleta de A mais próximo; empate mantém"
+  }
+ }
+}

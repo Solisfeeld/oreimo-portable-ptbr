@@ -1,0 +1,70 @@
+{
+ "base": "podre_E_posicao_03dez/ORN149_ornament_E_posicao.png",
+ "base_sha256": "9d5f15b5245e30cfa5d6e37c75c9f75b620e21f3f8ae25e9ecd32c163531cd61",
+ "alvo_rgb": [
+  239,
+  0,
+  0
+ ],
+ "familia": {
+  "R": [
+   220,
+   232
+  ],
+  "G_max": 3,
+  "B_max": 3
+ },
+ "vermelho_de_fundo": {
+  "entradas_da_paleta": 73,
+  "px": 6321,
+  "alfa_igual": true
+ },
+ "misturas": {
+  "candidatos": 426,
+  "trocados_para_cor_existente": 116,
+  "na_borda_da_personagem": 0,
+  "na_caveira": 0
+ },
+ "px_alterados": 6437,
+ "alfa_max_dif": 0,
+ "personagem_interior_intacto": true,
+ "caveira_intacta": true,
+ "personagem_intacta": true,
+ "cores": [
+  256,
+  256
+ ],
+ "cores_novas_alem_de_239": 0,
+ "transparentes": [
+  3231,
+  3231
+ ],
+ "cor_transparente": [
+  [
+   255,
+   255,
+   255,
+   0
+  ]
+ ],
+ "ciclo_gim": {
+  "aviso": null,
+  "identico": true,
+  "formato": "5"
+ },
+ "contra_recomposicao_ideal": {
+  "nota": "|(cand − base) − (pipeline com cor 239 − pipeline com a cor da arte)|, pré-mult., máx. dos canais",
+  "media": 0.643,
+  "p99": 8.0,
+  "max": 11.06,
+  "antes_da_correcao": {
+   "media": 2.557,
+   "max": 13.0
+  }
+ },
+ "hashes": {
+  "sha256": "9147d7e1d7d662c0ae812e703331cfcf637a202cbeae2c0c42d7f374d3620d00",
+  "md5": "eea3cec2d0e37e13cb438ba47415de88",
+  "bytes": 20598
+ }
+}

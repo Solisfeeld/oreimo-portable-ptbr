@@ -1,0 +1,171 @@
+{
+ "peso": {
+  "R_px": 34.0,
+  "p": 4.0,
+  "W_r0_20_30_40_48": [
+   1.0,
+   0.887,
+   0.545,
+   0.147,
+   0.019
+  ]
+ },
+ "faixas_tonais_zona_20_40": {
+  "JP": {
+   "fraco": 0.377,
+   "medio": 0.312,
+   "intenso": 0.311
+  },
+  "base": {
+   "fraco": 0.205,
+   "medio": 0.445,
+   "intenso": 0.35
+  }
+ },
+ "faixas_tonais_zona_0_20": {
+  "JP": {
+   "fraco": 0.299,
+   "medio": 0.201,
+   "intenso": 0.5
+  },
+  "base": {
+   "fraco": 0.151,
+   "medio": 0.478,
+   "intenso": 0.371
+  }
+ },
+ "niveis": {
+  "leve": {
+   "reducao_a": 0.06,
+   "fundo_alfa": {
+    "r0": 118.2,
+    "r20": 102.5,
+    "r30": 88.3,
+    "r40": 68.4,
+    "r48": 48.9
+   },
+   "fundo_alfa_base": {
+    "r0": 125.7,
+    "r20": 108.4,
+    "r30": 91.4,
+    "r40": 69.1,
+    "r48": 49.0
+   },
+   "faixas_tonais_zona_20_40": {
+    "fraco": 0.226,
+    "medio": 0.435,
+    "intenso": 0.34
+   },
+   "faixas_tonais_zona_0_20": {
+    "fraco": 0.197,
+    "medio": 0.455,
+    "intenso": 0.348
+   },
+   "texto_branco_identico": true,
+   "camada_marca_identica": true,
+   "escurecimento_marca_identico": true,
+   "parametros_sombra_identicos": true,
+   "letras_com_alfa_zerado": 0,
+   "fora_da_zona_identico": true,
+   "px_alterados": {
+    "total": 2641,
+    "so_fundo": 307,
+    "sob_marca": 976,
+    "sob_sombra": 1358
+   },
+   "erro_p8": {
+    "medio": 2.18,
+    "max": 13.5
+   },
+   "cores": 256
+  },
+  "moderada": {
+   "reducao_a": 0.1,
+   "fundo_alfa": {
+    "r0": 113.2,
+    "r20": 98.6,
+    "r30": 86.2,
+    "r40": 68.0,
+    "r48": 48.9
+   },
+   "fundo_alfa_base": {
+    "r0": 125.7,
+    "r20": 108.4,
+    "r30": 91.4,
+    "r40": 69.1,
+    "r48": 49.0
+   },
+   "faixas_tonais_zona_20_40": {
+    "fraco": 0.226,
+    "medio": 0.464,
+    "intenso": 0.31
+   },
+   "faixas_tonais_zona_0_20": {
+    "fraco": 0.211,
+    "medio": 0.464,
+    "intenso": 0.326
+   },
+   "texto_branco_identico": true,
+   "camada_marca_identica": true,
+   "escurecimento_marca_identico": true,
+   "parametros_sombra_identicos": true,
+   "letras_com_alfa_zerado": 0,
+   "fora_da_zona_identico": true,
+   "px_alterados": {
+    "total": 3344,
+    "so_fundo": 571,
+    "sob_marca": 1101,
+    "sob_sombra": 1672
+   },
+   "erro_p8": {
+    "medio": 2.01,
+    "max": 14.0
+   },
+   "cores": 256
+  },
+  "forte": {
+   "reducao_a": 0.15,
+   "fundo_alfa": {
+    "r0": 106.9,
+    "r20": 93.8,
+    "r30": 83.6,
+    "r40": 67.4,
+    "r48": 48.8
+   },
+   "fundo_alfa_base": {
+    "r0": 125.7,
+    "r20": 108.4,
+    "r30": 91.4,
+    "r40": 69.1,
+    "r48": 49.0
+   },
+   "faixas_tonais_zona_20_40": {
+    "fraco": 0.245,
+    "medio": 0.485,
+    "intenso": 0.27
+   },
+   "faixas_tonais_zona_0_20": {
+    "fraco": 0.327,
+    "medio": 0.382,
+    "intenso": 0.291
+   },
+   "texto_branco_identico": true,
+   "camada_marca_identica": true,
+   "escurecimento_marca_identico": true,
+   "parametros_sombra_identicos": true,
+   "letras_com_alfa_zerado": 0,
+   "fora_da_zona_identico": true,
+   "px_alterados": {
+    "total": 3804,
+    "so_fundo": 761,
+    "sob_marca": 1191,
+    "sob_sombra": 1852
+   },
+   "erro_p8": {
+    "medio": 1.92,
+    "max": 14.0
+   },
+   "cores": 256
+  }
+ }
+}

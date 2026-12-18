@@ -1,0 +1,531 @@
+{
+ "variante": "V2",
+ "vaos_novos": {
+  "Al": 0,
+  "Pe": 0
+ },
+ "aprovada_base": "CG302A_pt_APROVADA_sup_ud_de_21nov.png",
+ "md5": "b504d168b0873ea0f967696db186c180",
+ "sha256": "a8a16e09e5edc3e608c1cf87cb8d5204bed6272313c91aac1503e31dfab685f2",
+ "px_alterados": 732,
+ "regiao": [
+  176,
+  217,
+  452,
+  245
+ ],
+ "alfa_identico": true,
+ "cores": 253,
+ "cores_aprovada": 253,
+ "cores_novas": 0,
+ "ciclo_gim_px": 0,
+ "aviso_gim": false,
+ "trocas": {
+  "inferior": {
+   "letra_antiga": [
+    "a",
+    379
+   ],
+   "letra_nova": [
+    "A",
+    378
+   ],
+   "par_novo": "Al",
+   "par_ref": "An",
+   "vao_par": 0,
+   "deslocamento_bloco": 1,
+   "x_inicio_antigo": 321,
+   "x_inicio_novo": 321,
+   "x_fim_antigo": 444,
+   "x_fim_novo": 445,
+   "quantizacao_max": 11.2
+  },
+  "superior": {
+   "letra_antiga": [
+    "p",
+    177
+   ],
+   "letra_nova": [
+    "P",
+    176
+   ],
+   "par_novo": "Pe",
+   "par_ref": "Pe",
+   "vao_par": 0,
+   "deslocamento_bloco": 0,
+   "x_inicio_antigo": 89,
+   "x_inicio_novo": 89,
+   "x_fim_antigo": 249,
+   "x_fim_novo": 249,
+   "quantizacao_max": 8.9
+  }
+ },
+ "pares_pt": {
+  "inferior": {
+   "a␣a→a␣A": {
+    "antes": {
+     "vao_nucleo": 6,
+     "min_por_linha": 6,
+     "efetivo": 6.47,
+     "vao_visual_tinta015": 5,
+     "compartilhados": 0,
+     "encostados": 0,
+     "pontes": 0
+    },
+    "depois": {
+     "vao_nucleo": 5,
+     "min_por_linha": 5,
+     "efetivo": 6.98,
+     "vao_visual_tinta015": 5,
+     "compartilhados": 0,
+     "encostados": 0,
+     "pontes": 0
+    }
+   },
+   "al→Al": {
+    "antes": {
+     "vao_nucleo": 1,
+     "min_por_linha": 1,
+     "efetivo": 1.69,
+     "vao_visual_tinta015": 1,
+     "compartilhados": 0,
+     "encostados": 0,
+     "pontes": 0
+    },
+    "depois": {
+     "vao_nucleo": 0,
+     "min_por_linha": 1,
+     "efetivo": 1.99,
+     "vao_visual_tinta015": 0,
+     "compartilhados": 0,
+     "encostados": 4,
+     "pontes": 0
+    }
+   }
+  },
+  "superior": {
+   "e␣p→e␣P": {
+    "antes": {
+     "vao_nucleo": 6,
+     "min_por_linha": 6,
+     "efetivo": 6.95,
+     "vao_visual_tinta015": 5,
+     "compartilhados": 0,
+     "encostados": 0,
+     "pontes": 0
+    },
+    "depois": {
+     "vao_nucleo": 5,
+     "min_por_linha": 5,
+     "efetivo": 6.17,
+     "vao_visual_tinta015": 5,
+     "compartilhados": 0,
+     "encostados": 0,
+     "pontes": 0
+    }
+   },
+   "pe→Pe": {
+    "antes": {
+     "vao_nucleo": 1,
+     "min_por_linha": 1,
+     "efetivo": 1.57,
+     "vao_visual_tinta015": 0,
+     "compartilhados": 0,
+     "encostados": 4,
+     "pontes": 0
+    },
+    "depois": {
+     "vao_nucleo": 0,
+     "min_por_linha": 0,
+     "efetivo": 3.73,
+     "vao_visual_tinta015": -1,
+     "compartilhados": 1,
+     "encostados": 6,
+     "pontes": 0
+    }
+   }
+  }
+ },
+ "pares_originais": {
+  "g␣P (CP)": {
+   "vao_nucleo": 6,
+   "min_por_linha": 6,
+   "efetivo": 6.45,
+   "vao_visual_tinta015": 5,
+   "compartilhados": 0,
+   "encostados": 0,
+   "pontes": 0
+  },
+  "Pe (CP)": {
+   "vao_nucleo": -1,
+   "min_por_linha": -1,
+   "efetivo": 3.89,
+   "vao_visual_tinta015": -1,
+   "compartilhados": 4,
+   "encostados": 7,
+   "pontes": 0
+  },
+  "pe (CP)": {
+   "vao_nucleo": 1,
+   "min_por_linha": 1,
+   "efetivo": 1.39,
+   "vao_visual_tinta015": -1,
+   "compartilhados": 6,
+   "encostados": 14,
+   "pontes": 4
+  },
+  "r␣S (AS)": {
+   "vao_nucleo": 5,
+   "min_por_linha": 5,
+   "efetivo": 8.7,
+   "vao_visual_tinta015": 5,
+   "compartilhados": 0,
+   "encostados": 0,
+   "pontes": 0
+  },
+  "y␣i (AS)": {
+   "vao_nucleo": 6,
+   "min_por_linha": 6,
+   "efetivo": 6.74,
+   "vao_visual_tinta015": 5,
+   "compartilhados": 0,
+   "encostados": 0,
+   "pontes": 0
+  },
+  "An (AS)": {
+   "vao_nucleo": 1,
+   "min_por_linha": 1,
+   "efetivo": 2.23,
+   "vao_visual_tinta015": 1,
+   "compartilhados": 1,
+   "encostados": 3,
+   "pontes": 0
+  }
+ },
+ "letras": {
+  "inferior": {
+   "antes": [
+    [
+     "H",
+     321
+    ],
+    [
+     "i",
+     330
+    ],
+    [
+     "s",
+     333
+    ],
+    [
+     "t",
+     341
+    ],
+    [
+     "ó",
+     347
+    ],
+    [
+     "r",
+     356
+    ],
+    [
+     "i",
+     362
+    ],
+    [
+     "a",
+     366
+    ],
+    [
+     "a",
+     379
+    ],
+    [
+     "l",
+     387
+    ],
+    [
+     "t",
+     390
+    ],
+    [
+     "e",
+     396
+    ],
+    [
+     "r",
+     404
+    ],
+    [
+     "n",
+     410
+    ],
+    [
+     "a",
+     419
+    ],
+    [
+     "t",
+     427
+    ],
+    [
+     "i",
+     433
+    ],
+    [
+     "v",
+     436
+    ],
+    [
+     "a",
+     444
+    ]
+   ],
+   "depois": [
+    [
+     "H",
+     321
+    ],
+    [
+     "i",
+     330
+    ],
+    [
+     "s",
+     333
+    ],
+    [
+     "t",
+     341
+    ],
+    [
+     "ó",
+     347
+    ],
+    [
+     "r",
+     356
+    ],
+    [
+     "i",
+     362
+    ],
+    [
+     "a",
+     366
+    ],
+    [
+     "A",
+     378
+    ],
+    [
+     "l",
+     388
+    ],
+    [
+     "t",
+     391
+    ],
+    [
+     "e",
+     397
+    ],
+    [
+     "r",
+     405
+    ],
+    [
+     "n",
+     411
+    ],
+    [
+     "a",
+     420
+    ],
+    [
+     "t",
+     428
+    ],
+    [
+     "i",
+     434
+    ],
+    [
+     "v",
+     437
+    ],
+    [
+     "a",
+     445
+    ]
+   ]
+  },
+  "superior": {
+   "antes": [
+    [
+     "M",
+     89
+    ],
+    [
+     "u",
+     101
+    ],
+    [
+     "d",
+     109
+    ],
+    [
+     "a",
+     118
+    ],
+    [
+     "n",
+     126
+    ],
+    [
+     "ç",
+     134
+    ],
+    [
+     "a",
+     142
+    ],
+    [
+     "d",
+     154
+    ],
+    [
+     "e",
+     164
+    ],
+    [
+     "p",
+     177
+    ],
+    [
+     "e",
+     185
+    ],
+    [
+     "r",
+     193
+    ],
+    [
+     "s",
+     199
+    ],
+    [
+     "p",
+     208
+    ],
+    [
+     "e",
+     216
+    ],
+    [
+     "c",
+     224
+    ],
+    [
+     "t",
+     232
+    ],
+    [
+     "i",
+     238
+    ],
+    [
+     "v",
+     241
+    ],
+    [
+     "a",
+     249
+    ]
+   ],
+   "depois": [
+    [
+     "M",
+     89
+    ],
+    [
+     "u",
+     101
+    ],
+    [
+     "d",
+     109
+    ],
+    [
+     "a",
+     118
+    ],
+    [
+     "n",
+     126
+    ],
+    [
+     "ç",
+     134
+    ],
+    [
+     "a",
+     142
+    ],
+    [
+     "d",
+     154
+    ],
+    [
+     "e",
+     164
+    ],
+    [
+     "P",
+     176
+    ],
+    [
+     "e",
+     185
+    ],
+    [
+     "r",
+     193
+    ],
+    [
+     "s",
+     199
+    ],
+    [
+     "p",
+     208
+    ],
+    [
+     "e",
+     216
+    ],
+    [
+     "c",
+     224
+    ],
+    [
+     "t",
+     232
+    ],
+    [
+     "i",
+     238
+    ],
+    [
+     "v",
+     241
+    ],
+    [
+     "a",
+     249
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,366 @@
+{
+ "base": "podre_vermelho_03dez/ORN149_ornament_vermelho.png",
+ "base_sha256": "9147d7e1d7d662c0ae812e703331cfcf637a202cbeae2c0c42d7f374d3620d00",
+ "anexo": "referencias_mike/ORN149_ref_P_pe_e_lado_esquerdo_anexo21_03dez.png",
+ "registro_anexo": {
+  "sx": 3.024381,
+  "sy": 3.023417,
+  "tx": 1.104385,
+  "ty": 3.316995
+ },
+ "linha_azul": {
+  "a": 0.018166,
+  "b": 49.056512
+ },
+ "original_copiado": "EN (build/imagens/disco2/en/image_ornament__ORN149.gim.png)",
+ "parametros": {
+  "ZONA_PE": {
+   "y_min": 36.0,
+   "x_min": 52.5,
+   "x_max": 59.5
+  },
+  "PE_P": [
+   [
+    53.5,
+    35.4
+   ],
+   [
+    53.5,
+    38.4
+   ],
+   [
+    53.56,
+    38.72
+   ],
+   [
+    53.72,
+    38.98
+   ],
+   [
+    53.98,
+    39.14
+   ],
+   [
+    54.35,
+    39.18
+   ],
+   [
+    57.15,
+    39.18
+   ],
+   [
+    57.5,
+    39.08
+   ],
+   [
+    57.74,
+    38.86
+   ],
+   [
+    57.88,
+    38.55
+   ],
+   [
+    57.88,
+    38.0
+   ],
+   [
+    57.83,
+    37.0
+   ],
+   [
+    57.8,
+    36.0
+   ],
+   [
+    57.86,
+    35.4
+   ]
+  ],
+  "R_ROTTEN": 4.5,
+  "PEN_RECUO": 3.0,
+  "FRANJA": 2,
+  "ENCAIXE": 4,
+  "JUNCAO": 3,
+  "LIM_JUNCAO": 12.0,
+  "PESO_PRIOR": 3.0,
+  "DALFA_MAX": 8,
+  "VAGAS": 6
+ },
+ "pe_P": {
+  "px_alterados": 16,
+  "caixa": [
+   36,
+   41,
+   54,
+   59
+  ],
+  "perfil_antes": {
+   "36.0": [
+    53.562,
+    57.812
+   ],
+   "37.0": [
+    53.562,
+    57.688
+   ],
+   "38.0": [
+    53.688,
+    57.438
+   ],
+   "38.5": [
+    53.812,
+    56.938
+   ],
+   "39.0": [
+    54.062,
+    56.312
+   ],
+   "base_y": 39.438
+  },
+  "perfil_novo": {
+   "36.0": [
+    53.562,
+    57.812
+   ],
+   "37.0": [
+    53.562,
+    57.812
+   ],
+   "38.0": [
+    53.562,
+    57.938
+   ],
+   "38.5": [
+    53.562,
+    57.938
+   ],
+   "39.0": [
+    53.812,
+    57.562
+   ],
+   "base_y": 39.188
+  },
+  "perfil_anexo": {
+   "36.0": [
+    53.562,
+    57.688
+   ],
+   "37.0": [
+    53.562,
+    57.688
+   ],
+   "38.0": [
+    53.562,
+    57.938
+   ],
+   "38.5": [
+    53.688,
+    57.938
+   ],
+   "39.0": [
+    53.812,
+    57.438
+   ],
+   "base_y": 39.062
+  },
+  "mascara_P_fora_da_zona_identica": true,
+  "outras_letras_identicas": true,
+  "area_8x": [
+   22045,
+   22140
+  ],
+  "iou_com_anexo_na_zona": 0.9558,
+  "iou_antigo_com_anexo_na_zona": 0.8568
+ },
+ "copia": {
+  "px_copiados": 7217,
+  "ja_iguais_ao_PT": 13,
+  "copiados_sem_alteracao": 5110,
+  "alterados_pela_paleta": 2107,
+  "dif_pre_mult": {
+   "media": 0.311,
+   "max": 10.0,
+   "na_personagem_max": 10.0
+  },
+  "alfa_igual_ao_EN": false,
+  "alfa_max_dif": 7,
+  "personagem_px": 4543,
+  "costura_x_por_8_linhas": [
+   48,
+   47,
+   47,
+   49,
+   50,
+   50,
+   50,
+   51,
+   51,
+   51,
+   51,
+   48,
+   48,
+   51,
+   52,
+   52
+  ],
+  "excluidos": {
+   "letras_PT": 0,
+   "rotten": 0,
+   "caveira": 328,
+   "encaixe_P_cabeca": 59
+  }
+ },
+ "juncao": {
+  "px": 152,
+  "dif_ao_alvo_max": 5.0,
+  "saltos_na_costura": {
+   "pares": 334,
+   "excesso_sobre_degrau_natural_media": 9.84,
+   "p90": 29.0,
+   "max": 147.0,
+   "maior_que_30": 33
+  }
+ },
+ "pe_quantizacao": {
+  "dif_ao_compositor_media": 1.19,
+  "max": 3.0
+ },
+ "paleta": {
+  "cores_exatas_necessarias": 366,
+  "apos_fusao": 250,
+  "vagas_px_novos": 6,
+  "cores_final": 256,
+  "PT_que_fica": {
+   "px": 8999,
+   "alterados": 289,
+   "alterados_nas_letras_contorno": 0,
+   "dif_pre_mult_media": 0.07,
+   "max": 9.6
+  }
+ },
+ "cores_personagem": {
+  "rosto/cabeça (y 10–40, x 15–45)": {
+   "px": 661,
+   "EN": [
+    57.4,
+    30.6,
+    33.3
+   ],
+   "JP": [
+    57.2,
+    30.5,
+    33.3
+   ],
+   "PT_vermelho": [
+    51.3,
+    26.4,
+    26.3
+   ],
+   "nova": [
+    57.3,
+    30.6,
+    33.3
+   ]
+  },
+  "tronco (y 50–95, x 20–50)": {
+   "px": 1202,
+   "EN": [
+    84.3,
+    58.5,
+    60.4
+   ],
+   "JP": [
+    84.3,
+    58.5,
+    60.4
+   ],
+   "PT_vermelho": [
+    72.8,
+    51.1,
+    50.9
+   ],
+   "nova": [
+    84.3,
+    58.5,
+    60.4
+   ]
+  },
+  "braço/mão (y 55–95, x 55–95)": {
+   "px": 443,
+   "EN": [
+    106.8,
+    73.1,
+    74.7
+   ],
+   "JP": [
+    105.3,
+    77.8,
+    79.4
+   ],
+   "PT_vermelho": [
+    88.2,
+    59.2,
+    59.1
+   ],
+   "nova": [
+    106.5,
+    72.5,
+    74.1
+   ]
+  },
+  "camisa (y 95–128, x 15–50)": {
+   "px": 1124,
+   "EN": [
+    174.0,
+    145.1,
+    144.6
+   ],
+   "JP": [
+    173.9,
+    145.0,
+    144.5
+   ],
+   "PT_vermelho": [
+    165.7,
+    138.4,
+    136.6
+   ],
+   "nova": [
+    174.1,
+    145.1,
+    144.7
+   ]
+  }
+ },
+ "lado_direito": {
+  "caveira_intacta": true,
+  "letras_E_intactas": true,
+  "fora_de_copia_pe_juncao_px_alterados": 289
+ },
+ "dimensoes": [
+  128,
+  128
+ ],
+ "cores": 256,
+ "paleta_ate_256": true,
+ "transparentes": 2920,
+ "cor_transparente": [
+  [
+   255,
+   255,
+   255,
+   0
+  ]
+ ],
+ "ciclo_gim": {
+  "aviso": null,
+  "identico": true,
+  "formato": "5"
+ },
+ "hashes": {
+  "sha256": "608488532671e1fc2d779f07c62cac6379cf62207ad40a46f229055fb21ba0f1",
+  "md5": "2bd3d8a3e86dd8ff92fb97fb88769d0d",
+  "bytes": 22887
+ }
+}

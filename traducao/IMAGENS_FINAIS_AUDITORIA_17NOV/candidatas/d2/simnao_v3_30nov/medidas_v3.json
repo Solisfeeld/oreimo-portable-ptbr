@@ -1,0 +1,107 @@
+{
+ "SIM_v3_I-1px": {
+  "geometria": {
+   "dI": 1.0,
+   "altura_I": 21.71,
+   "altura_I_v2": 22.71,
+   "dx_I": 2.6,
+   "vao_min_borda_SI_IM_v2": [
+    6.68,
+    12.17
+   ],
+   "vao_min_borda_SI_IM_v3": [
+    9.66,
+    9.67
+   ],
+   "vaos_pixels_v2_medio_SI_IM_min_SI_IM": [
+    12.83,
+    12.3,
+    7,
+    12
+   ],
+   "vaos_pixels_v3_medio_SI_IM_min_SI_IM": [
+    15.59,
+    9.8,
+    9,
+    9
+   ],
+   "alturas_S_I_M": [
+    26.5,
+    21.71,
+    18.69
+   ],
+   "topo_I": 47.65,
+   "pe_I": 69.37
+  },
+  "grande": {
+   "cores": 195,
+   "px_fora_da_faixa": 0,
+   "erro_quant_max": 0.009,
+   "alfa_igual_EN": true,
+   "px_sobre_borda_da_faixa": 0
+  },
+  "pequeno_cores": 161
+ },
+ "SIM_v3_I-2px": {
+  "geometria": {
+   "dI": 2.0,
+   "altura_I": 20.72,
+   "altura_I_v2": 22.71,
+   "dx_I": 2.59,
+   "vao_min_borda_SI_IM_v2": [
+    6.68,
+    12.17
+   ],
+   "vao_min_borda_SI_IM_v3": [
+    9.66,
+    9.66
+   ],
+   "vaos_pixels_v2_medio_SI_IM_min_SI_IM": [
+    12.83,
+    12.3,
+    7,
+    12
+   ],
+   "vaos_pixels_v3_medio_SI_IM_min_SI_IM": [
+    15.59,
+    9.79,
+    9,
+    9
+   ],
+   "alturas_S_I_M": [
+    26.5,
+    20.72,
+    18.69
+   ],
+   "topo_I": 48.65,
+   "pe_I": 69.37
+  },
+  "grande": {
+   "cores": 195,
+   "px_fora_da_faixa": 0,
+   "erro_quant_max": 0.009,
+   "alfa_igual_EN": true,
+   "px_sobre_borda_da_faixa": 0
+  },
+  "pequeno_cores": 159
+ },
+ "NAO_figma": {
+  "geometria": {
+   "traco": 3.72,
+   "traco_til": 3.49,
+   "fidelidade_figma": {
+    "erro_medio": 0.0453,
+    "px_dif_025": 39,
+    "px_letra": 995
+   }
+  },
+  "grande": {
+   "cores": 216,
+   "px_fora_da_faixa": 47,
+   "erro_quant_max": 0.0115,
+   "alfa_igual_EN": false,
+   "px_sobre_borda_da_faixa": 41
+  },
+  "pequeno_cores": 158
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "prova_recomposicao_candidata_atual_px_diferentes": 0,
+ "fase_vertical": {
+  "alvo_topo_linha64": 0.511,
+  "deslocamento_subpx": 5,
+  "topo_V_linha64": 0.516,
+  "topo_antes": 0.754
+ },
+ "fase_subpixel": 15,
+ "simetria_V": 0.9877,
+ "fator_x": 0.8834,
+ "fator_y": 0.9816,
+ "vaos_referencia_apos_escala": {
+  "L-V": {
+   "min": 1.71,
+   "medio": 3.8
+  },
+  "V-A": {
+   "min": 1.49,
+   "medio": 1.78
+  }
+ },
+ "vaos_antes": {
+  "LV": {
+   "min_por_linha": 1,
+   "medio": 2.8,
+   "pontes": 0,
+   "encostados": 2
+  },
+  "VA": {
+   "min_por_linha": 3,
+   "medio": 3.2,
+   "pontes": 0,
+   "encostados": 4
+  }
+ },
+ "opcoes_posicao": [
+  {
+   "x": 83,
+   "LV": {
+    "min_por_linha": -1,
+    "medio": 1.2,
+    "pontes": 3,
+    "encostados": 22
+   },
+   "VA": {
+    "min_por_linha": 4,
+    "medio": 4.6,
+    "pontes": 0,
+    "encostados": 0
+   },
+   "desvio": 5.42,
+   "ok": false
+  },
+  {
+   "x": 84,
+   "LV": {
+    "min_por_linha": 0,
+    "medio": 2.2,
+    "pontes": 1,
+    "encostados": 11
+   },
+   "VA": {
+    "min_por_linha": 3,
+    "medio": 3.6,
+    "pontes": 0,
+    "encostados": 2
+   },
+   "desvio": 3.42,
+   "ok": false
+  },
+  {
+   "x": 85,
+   "LV": {
+    "min_por_linha": 1,
+    "medio": 3.2,
+    "pontes": 0,
+    "encostados": 3
+   },
+   "VA": {
+    "min_por_linha": 2,
+    "medio": 2.6,
+    "pontes": 0,
+    "encostados": 9
+   },
+   "desvio": 1.42,
+   "ok": true
+  },
+  {
+   "x": 86,
+   "LV": {
+    "min_por_linha": 2,
+    "medio": 4.2,
+    "pontes": 0,
+    "encostados": 0
+   },
+   "VA": {
+    "min_por_linha": 1,
+    "medio": 1.6,
+    "pontes": 0,
+    "encostados": 19
+   },
+   "desvio": 0.58,
+   "ok": true
+  },
+  {
+   "x": 87,
+   "LV": {
+    "min_por_linha": 3,
+    "medio": 5.2,
+    "pontes": 0,
+    "encostados": 0
+   },
+   "VA": {
+    "min_por_linha": 0,
+    "medio": 0.6,
+    "pontes": 0,
+    "encostados": 28
+   },
+   "desvio": 2.58,
+   "ok": false
+  }
+ ],
+ "posicao_escolhida": 86,
+ "posicao_antiga": 85,
+ "outras_letras_inalteradas_px": 0,
+ "D1_save_ICON0_DADOS_DE_SALVAMENTO": {
+  "arquivo": "D1_save_ICON0_DADOS_DE_SALVAMENTO_Vcorrigido_22nov.png",
+  "md5": "61f529381ec253a1121b15dba81ee040",
+  "px_diferentes_da_candidata_anterior": 73,
+  "colunas_alteradas": [
+   85,
+   93
+  ],
+  "fora_da_faixa_JP": 0
+ },
+ "D2_save_ICON0_DADOS_DE_SALVAMENTO": {
+  "arquivo": "D2_save_ICON0_DADOS_DE_SALVAMENTO_Vcorrigido_22nov.png",
+  "md5": "206b8181d56bc97bc38699a54b196683",
+  "px_diferentes_da_candidata_anterior": 73,
+  "colunas_alteradas": [
+   85,
+   93
+  ],
+  "fora_da_faixa_JP": 0
+ }
+}

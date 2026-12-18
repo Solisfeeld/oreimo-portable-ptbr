@@ -1,0 +1,28 @@
+{
+ "superior_JP": {
+  "mediana": 0.481,
+  "q1": 0.171,
+  "q3": 0.502,
+  "n": 113
+ },
+ "inferior_JP_View_inteiro": {
+  "mediana": 0.499,
+  "q1": 0.394,
+  "q3": 0.505,
+  "n": 21
+ },
+ "inferior_EN": {
+  "mediana": 0.255,
+  "q1": 0.255,
+  "q3": 0.347,
+  "n": 32
+ },
+ "superior_JP_nucleo": {
+  "mediana": 0.496,
+  "q1": 0.486,
+  "q3": 0.502,
+  "n": 62,
+  "criterio": "só valores >= 0,44: os 51 abaixo (0,13–0,43) são antisserrilhado da própria letra JP sob o pixel branco (mesmas 51 posições no CG309A), não sombra"
+ },
+ "superior_usada": 0.496
+}

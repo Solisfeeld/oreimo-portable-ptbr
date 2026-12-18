@@ -1,0 +1,10 @@
+{
+ "descricao": "Pequeno 64x48 do ORN149 com refino localizado (02/12; aprovado pelo Mike 03/12). Script: scripts/podre_pequeno_refino_02dez.py",
+ "base": "pequeno pelo método dos Records (records_pequenos.pequeno + na_paleta, base EN): dif. < 2 -> px do pequeno EN; 2–8 -> EN + dif.; >= 8 -> redução PT; paleta do pequeno EN",
+ "medicao_EN": "pequeno EN × redução do próprio ícone EN: sRGB LANCZOS erro médio 10,55 (letras 14,41); luz linear LANCZOS 9,24 (10,20); luz linear BICUBIC 6,44 (6,90). JP: sRGB 3,52",
+ "reducao_linear": "pré-multiplicado, sRGB -> linear (IEC 61966-2-1), BICUBIC 128 -> 48, linear -> sRGB",
+ "refino": "px com cobertura do branco das letras >= 0,65 recebem o valor da redução linear (mesmo método/paleta); demais = pequeno atual",
+ "cobertura": "G/255 dos px opacos (alfa > 128) da matriz na caixa das letras y 0–79, x 50–127; média por área (Image.BOX) 128 -> 48",
+ "limiar": 0.65, "px_trocados": 113,
+ "descartada": "redução linear em todo o pequeno (fecha O/D, engrossa) -> _RASCUNHO_podre_pequeno_refino_02dez_so_linear/ e ORN149_main_linear.png"
+}

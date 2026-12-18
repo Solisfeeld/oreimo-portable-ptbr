@@ -1,0 +1,77 @@
+{
+ "base": "candidatas/d2/records/podre_hibrida_02dez/ORN149_ornament_hibrida.png",
+ "base_sha256": "d5afb946d89eaa0218a92cee397824af9b74cfdb61c8d5d321083b140c09642d",
+ "referencia_rabinho": "candidatas/d2/records/podre_borda_en_02dez/ORN149_ornament_borda_en.png",
+ "centro": [
+  105.0,
+  44.5
+ ],
+ "raio_pleno": 2.0,
+ "raio_transicao": 4.0,
+ "px_janela": 48,
+ "px_alterados": 25,
+ "px_alterados_fora_da_janela": 0,
+ "P_O_D_E_identicas_a_hibrida": true,
+ "branco_no_nucleo_vs_refinada_max": 0.004,
+ "rabinho_branco_x103_107_y44": {
+  "refinada": [
+   0.68,
+   0.43,
+   0.54,
+   0.2,
+   0.02
+  ],
+  "hibrida": [
+   0.79,
+   0.5,
+   0.74,
+   0.6,
+   0.2
+  ],
+  "corrigida": [
+   0.68,
+   0.43,
+   0.54,
+   0.2,
+   0.02
+  ]
+ },
+ "aneis_sobre_escuro": {
+  "EN": [
+   0.88,
+   0.39,
+   0.15,
+   0.09,
+   0.11
+  ],
+  "corrigida": [
+   0.85,
+   0.33,
+   0.12,
+   0.05,
+   0.04
+  ]
+ },
+ "contraformas": [
+  12,
+  43,
+  49,
+  61
+ ],
+ "personagem_intacta": true,
+ "caveira_intacta": true,
+ "transparentes": {
+  "hibrida": 3753,
+  "corrigida": 3753
+ },
+ "cores": 256,
+ "erro_p8": {
+  "medio": 1.58,
+  "max": 5.2
+ },
+ "ciclo_gim": {
+  "aviso": null,
+  "identico": true,
+  "formato": "5"
+ }
+}

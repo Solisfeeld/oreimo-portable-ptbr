@@ -1,0 +1,88 @@
+{
+ "102": {
+  "icone": "candidatas/d2/records/aluna_en/orn102_distribuicao_02dez/leve/ORN102_ornament_dist_leve.png",
+  "px_trocados": 12016,
+  "px_mantidos_do_cut_aprovado": 4368,
+  "pegou_opaco_identico": true,
+  "residuo_fundo_anterior": {
+   "px_pegou_translucido": 3107,
+   "dif_ao_fundo_NOVO_p99": 12.07,
+   "dif_ao_fundo_ANTIGO_p50": 0.0
+  },
+  "emenda_borda_zona": {
+   "p99": 6.0,
+   "max": 9.7
+  },
+  "halo_anel_1_5px": {
+   "p99": 9.0,
+   "max": 11.7
+  },
+  "antisserrilhado_alfa_parcial": {
+   "px": 4021,
+   "erro_p99": 11.5
+  },
+  "transparencia": {
+   "alfa_min_max_zona": [
+    0,
+    255
+   ],
+   "alfa_min_max_zona_aprovado": [
+    5,
+    255
+   ],
+   "transparentes_canonicos": true
+  },
+  "paleta": {
+   "cores": 256,
+   "cores_do_pegou_opaco_presentes": true,
+   "erro_quant": {
+    "medio": 0.68,
+    "max": 19.8
+   }
+  }
+ },
+ "103": {
+  "icone": "candidatas/d2/records/aluna_en/orn103_distribuicao_02dez/moderada/ORN103_ornament_dist_moderada.png",
+  "px_trocados": 12046,
+  "px_mantidos_do_cut_aprovado": 4338,
+  "pegou_opaco_identico": true,
+  "residuo_fundo_anterior": {
+   "px_pegou_translucido": 2983,
+   "dif_ao_fundo_NOVO_p99": 11.96,
+   "dif_ao_fundo_ANTIGO_p50": 0.0
+  },
+  "emenda_borda_zona": {
+   "p99": 5.0,
+   "max": 10.0
+  },
+  "halo_anel_1_5px": {
+   "p99": 8.5,
+   "max": 13.4
+  },
+  "antisserrilhado_alfa_parcial": {
+   "px": 3876,
+   "erro_p99": 11.0
+  },
+  "transparencia": {
+   "alfa_min_max_zona": [
+    0,
+    255
+   ],
+   "alfa_min_max_zona_aprovado": [
+    1,
+    255
+   ],
+   "transparentes_canonicos": true
+  },
+  "paleta": {
+   "cores": 256,
+   "cores_do_pegou_opaco_presentes": true,
+   "erro_quant": {
+    "medio": 0.65,
+    "max": 21.3
+   }
+  },
+  "arquivo_existente_corresponde_byte_a_byte": true,
+  "arquivo": "candidatas/d2/records/aluna_en/records_102_103_conferencia_02dez/CUT_ORN103.png"
+ }
+}

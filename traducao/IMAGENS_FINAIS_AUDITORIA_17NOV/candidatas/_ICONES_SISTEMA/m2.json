@@ -1,0 +1,284 @@
+{
+ "prova_recomposicao_candidata_anterior_px": 0,
+ "fase": {
+  "fase_h": 1,
+  "desloc_v_subpx": 6,
+  "simetria": 0.9909,
+  "fy": 0.9816,
+  "alvo64": 0.511,
+  "alvo74": 0.306
+ },
+ "M_referencia_bruto": {
+  "max_64": 0.54,
+  "max_74": 0.31,
+  "soma_linhas_64_74": [
+   2.08,
+   4.31,
+   5.2,
+   5.77,
+   6.48,
+   7.0,
+   6.27,
+   5.61,
+   4.79,
+   4.09,
+   1.23
+  ],
+  "largura_colunas": 8,
+  "haste_base": 1.4,
+  "haste_topo": 1.7,
+  "tinta": 52.83
+ },
+ "M_anterior": {
+  "max_64": 0.48,
+  "max_74": 0.42,
+  "soma_linhas_64_74": [
+   1.66,
+   3.81,
+   4.32,
+   5.31,
+   5.67,
+   6.52,
+   5.44,
+   4.88,
+   3.87,
+   3.5,
+   1.14
+  ],
+  "largura_colunas": 9,
+  "haste_base": 1.0,
+  "haste_topo": 1.0,
+  "tinta": 46.11
+ },
+ "vaos_M_anterior": {
+  "AM": {
+   "min_por_linha": 1,
+   "medio": 2.22,
+   "pontes": 0,
+   "encostados": 11
+  },
+  "ME": {
+   "min_por_linha": 1,
+   "medio": 1.0,
+   "pontes": 0,
+   "encostados": 22
+  }
+ },
+ "aprovadas_N": {
+  "max_64": 0.41,
+  "max_74": 0.33,
+  "soma_linhas_64_74": [
+   1.54,
+   3.82,
+   4.39,
+   4.39,
+   5.15,
+   5.82,
+   5.79,
+   4.97,
+   4.5,
+   3.76,
+   1.08
+  ],
+  "largura_colunas": 8,
+  "haste_base": 1.09,
+  "haste_topo": 1.08,
+  "tinta": 45.22
+ },
+ "M2A": {
+  "medidas": {
+   "max_64": 0.53,
+   "max_74": 0.27,
+   "soma_linhas_64_74": [
+    2.08,
+    4.34,
+    5.2,
+    5.78,
+    6.48,
+    7.06,
+    6.56,
+    6.03,
+    5.31,
+    4.59,
+    1.38
+   ],
+   "largura_colunas": 8,
+   "haste_base": 1.64,
+   "haste_topo": 1.65,
+   "tinta": 54.79
+  },
+  "opcoes_posicao": [
+   {
+    "x": 99,
+    "AM": {
+     "min_por_linha": 0,
+     "medio": 1.5,
+     "pontes": 0,
+     "encostados": 16
+    },
+    "ME": {
+     "min_por_linha": 1,
+     "medio": 1.1,
+     "pontes": 0,
+     "encostados": 11
+    },
+    "ok": false,
+    "equilibrio": 0.4
+   },
+   {
+    "x": 100,
+    "AM": {
+     "min_por_linha": 1,
+     "medio": 2.5,
+     "pontes": 0,
+     "encostados": 11
+    },
+    "ME": {
+     "min_por_linha": 0,
+     "medio": 0.1,
+     "pontes": 0,
+     "encostados": 22
+    },
+    "ok": false,
+    "equilibrio": 2.4
+   },
+   {
+    "x": 101,
+    "AM": {
+     "min_por_linha": 2,
+     "medio": 3.5,
+     "pontes": 0,
+     "encostados": 0
+    },
+    "ME": {
+     "min_por_linha": -1,
+     "medio": -0.9,
+     "pontes": 0,
+     "encostados": 31
+    },
+    "ok": false,
+    "equilibrio": 4.4
+   }
+  ],
+  "posicao": 99,
+  "outras_letras_inalteradas_px": 0,
+  "D1": {
+   "arquivo": "D1_save_ICON0_DADOS_DE_SALVAMENTO_M2A_22nov.png",
+   "md5": "5ed9298409daaff7b6ecfbba32a62ab0",
+   "px_dif_da_anterior": 81,
+   "colunas": [
+    99,
+    107
+   ],
+   "fora_da_legenda": 0
+  },
+  "D2": {
+   "arquivo": "D2_save_ICON0_DADOS_DE_SALVAMENTO_M2A_22nov.png",
+   "md5": "403607575f7aa817651aa3a1e4f41f38",
+   "px_dif_da_anterior": 82,
+   "colunas": [
+    99,
+    107
+   ],
+   "fora_da_legenda": 0
+  }
+ },
+ "M2B": {
+  "medidas": {
+   "max_64": 0.5,
+   "max_74": 0.3,
+   "soma_linhas_64_74": [
+    2.02,
+    4.71,
+    5.77,
+    6.46,
+    7.18,
+    7.72,
+    7.0,
+    6.25,
+    5.32,
+    4.52,
+    1.4
+   ],
+   "largura_colunas": 8,
+   "haste_base": 1.65,
+   "haste_topo": 1.93,
+   "tinta": 58.36
+  },
+  "opcoes_posicao": [
+   {
+    "x": 99,
+    "AM": {
+     "min_por_linha": 0,
+     "medio": 1.22,
+     "pontes": 0,
+     "encostados": 16
+    },
+    "ME": {
+     "min_por_linha": 1,
+     "medio": 1.0,
+     "pontes": 0,
+     "encostados": 11
+    },
+    "ok": false,
+    "equilibrio": 0.22
+   },
+   {
+    "x": 100,
+    "AM": {
+     "min_por_linha": 1,
+     "medio": 2.22,
+     "pontes": 0,
+     "encostados": 11
+    },
+    "ME": {
+     "min_por_linha": 0,
+     "medio": 0.0,
+     "pontes": 0,
+     "encostados": 22
+    },
+    "ok": false,
+    "equilibrio": 2.22
+   },
+   {
+    "x": 101,
+    "AM": {
+     "min_por_linha": 2,
+     "medio": 3.22,
+     "pontes": 0,
+     "encostados": 0
+    },
+    "ME": {
+     "min_por_linha": -1,
+     "medio": -1.0,
+     "pontes": 0,
+     "encostados": 31
+    },
+    "ok": false,
+    "equilibrio": 4.22
+   }
+  ],
+  "posicao": 99,
+  "outras_letras_inalteradas_px": 0,
+  "D1": {
+   "arquivo": "D1_save_ICON0_DADOS_DE_SALVAMENTO_M2B_22nov.png",
+   "md5": "e62a672a2c9e657d7da563092081bfe8",
+   "px_dif_da_anterior": 80,
+   "colunas": [
+    99,
+    107
+   ],
+   "fora_da_legenda": 0
+  },
+  "D2": {
+   "arquivo": "D2_save_ICON0_DADOS_DE_SALVAMENTO_M2B_22nov.png",
+   "md5": "09e8195daaff7aa22445f074da04e5ea",
+   "px_dif_da_anterior": 81,
+   "colunas": [
+    99,
+    107
+   ],
+   "fora_da_legenda": 0
+  }
+ }
+}

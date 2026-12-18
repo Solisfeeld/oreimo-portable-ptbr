@@ -1,0 +1,151 @@
+{
+ "1_tipografia": {
+  "fonte_glifos": "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/candidatas/_testes_CG30x/CG302A_pt_manual_glifos.npz",
+  "posicoes": "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/candidatas/_variantes_CG30x_capitalizacao/CG302A_maiusculas_V1.json",
+  "letras_por_faixa": {
+   "superior": 20,
+   "inferior": 19
+  },
+  "texto_sem_espacos": {
+   "superior": "MudançadePerspectiva",
+   "inferior": "HistóriaAlternativa"
+  },
+  "superior_fim_tinta_x": 255,
+  "inferior_inicio_nucleo_x": 321,
+  "prova_reproducao_CG302A_V1": {
+   "px_diferentes": 40,
+   "dif_max": 5,
+   "nota": "recomposição da V1 aprovada a partir do fundo limpo aprovado + estas camadas/posições + K do arquivo"
+  }
+ },
+ "2_fundo": {
+  "D1": {
+   "superior": {
+    "pegada_px": 1721,
+    "exatos": 1721,
+    "modelo": 0,
+    "incertos": 0
+   },
+   "inferior": {
+    "pegada_px": 1114,
+    "exatos": 1114,
+    "modelo": 0,
+    "incertos": 0
+   }
+  },
+  "cores_novas": 0,
+  "px_alterados": 2372,
+  "fora_da_pegada_alterados": 0,
+  "conferencia_metodo_CG302A": {
+   "px_diferentes_do_fundo_limpo_aprovado": 0
+  },
+  "cores_laranja_do_D2": 0
+ },
+ "3_sombra": {
+  "K_D1_medido": {
+   "superior": 0.5007610350076104,
+   "inferior": 0.4956777039555774
+  },
+  "K_CG302A_medido_mesmo_metodo": {
+   "superior": 0.5017317147456817,
+   "inferior": 0.5003523512671093
+  },
+  "K_CG302A_tabela_aprovada": {
+   "superior": 0.502,
+   "inferior": 0.5
+  },
+  "K_cabecalho_cg30x_pt": 0.465,
+  "geometria": "(+1,+1)"
+ },
+ "5_conferencias": {
+  "dimensoes": [
+   512,
+   272
+  ],
+  "alfa_identico_JP": true,
+  "cores": 240,
+  "cores_fora_da_paleta_JP": 0,
+  "px_alterados": 2705,
+  "regiao_alterada": [
+   88,
+   217,
+   472,
+   247
+  ],
+  "alterados_fora_de_texto_PT_e_pegada_EN": 0,
+  "residuo_EN_px": 0,
+  "quantizacao": {
+   "max": 9.6,
+   "media": 1.0,
+   "p99": 4.5
+  },
+  "formato_gim_JP": 5,
+  "ciclo_png_gim_png_px": 0,
+  "aviso_quantizacao_gim": false,
+  "integridade_glifos": {
+   "superior": {
+    "correlacao_w_candidata_x_CG302A_V1": 0.9995,
+    "dif_media": 0.0025,
+    "px_dif_maior_0_2": 0,
+    "nucleo_px": {
+     "candidata": 579,
+     "aprovada": 589
+    }
+   },
+   "inferior": {
+    "correlacao_w_candidata_x_CG302A_V1": 0.9995,
+    "dif_media": 0.0024,
+    "px_dif_maior_0_2": 0,
+    "nucleo_px": {
+     "candidata": 452,
+     "aprovada": 465
+    }
+   }
+  },
+  "md5": "3579feeece26ea3f919014c94ad7a6f8",
+  "sha256": "60cb07e4667e6752036f8ef2cf4dc76c5d33f6b07a81c242ac4a19a90f4c235e",
+  "destinos_CG201A": [
+   {
+    "caminho": "image_event/CG201A.gim",
+    "md5_gim": "86a4a226a4afcfbeb2b4f44fa81f22ec",
+    "px": "3ad9fafa38fabb7bf2b037b1fe8e437d"
+   },
+   {
+    "caminho": "script/GIFG_0000A/002image_event/CG201A.gim",
+    "md5_gim": "86a4a226a4afcfbeb2b4f44fa81f22ec",
+    "px": "3ad9fafa38fabb7bf2b037b1fe8e437d"
+   },
+   {
+    "caminho": "script/HKYM_0000E/002image_event/CG201A.gim",
+    "md5_gim": "86a4a226a4afcfbeb2b4f44fa81f22ec",
+    "px": "3ad9fafa38fabb7bf2b037b1fe8e437d"
+   },
+   {
+    "caminho": "script/IYAN_0000E/002image_event/CG201A.gim",
+    "md5_gim": "86a4a226a4afcfbeb2b4f44fa81f22ec",
+    "px": "3ad9fafa38fabb7bf2b037b1fe8e437d"
+   },
+   {
+    "caminho": "script/JROC_0000E/002image_event/CG201A.gim",
+    "md5_gim": "86a4a226a4afcfbeb2b4f44fa81f22ec",
+    "px": "3ad9fafa38fabb7bf2b037b1fe8e437d"
+   },
+   {
+    "caminho": "script/KIFK_0000A/002image_event/CG201A.gim",
+    "md5_gim": "86a4a226a4afcfbeb2b4f44fa81f22ec",
+    "px": "3ad9fafa38fabb7bf2b037b1fe8e437d"
+   },
+   {
+    "caminho": "script/LAKA_0000/002image_event/CG201A.gim",
+    "md5_gim": "86a4a226a4afcfbeb2b4f44fa81f22ec",
+    "px": "3ad9fafa38fabb7bf2b037b1fe8e437d"
+   },
+   {
+    "caminho": "script/MGIM_0000/002image_event/CG201A.gim",
+    "md5_gim": "86a4a226a4afcfbeb2b4f44fa81f22ec",
+    "px": "3ad9fafa38fabb7bf2b037b1fe8e437d"
+   }
+  ],
+  "destinos_nota": "8 destinos (1 global + 7 cópias por cena), todos com o mesmo GIM JP; NENHUM substituído"
+ }
+}

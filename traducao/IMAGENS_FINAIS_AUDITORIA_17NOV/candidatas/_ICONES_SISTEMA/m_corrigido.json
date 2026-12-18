@@ -1,0 +1,262 @@
+{
+ "prova_recomposicao_candidata_Vcorrigido_px_diferentes": 0,
+ "leitura_escolhida": "afinamento_original",
+ "fase": {
+  "fase_h": 11,
+  "desloc_v_subpx": 7,
+  "topo_linha64": 0.484,
+  "alvo": 0.511,
+  "correl_perfil_com_M_atual": 0.9963,
+  "fy": 0.9816
+ },
+ "medidas_M_atual": {
+  "max_por_linha_63_75": [
+   0.0,
+   0.96,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.93,
+   0.0,
+   0.0
+  ],
+  "soma_por_linha_64_74": [
+   3.44,
+   4.0,
+   5.09,
+   5.54,
+   6.38,
+   5.35,
+   4.62,
+   4.62,
+   3.69,
+   2.99,
+   0.0
+  ],
+  "largura_nucleo": 7,
+  "tinta_total": 45.72
+ },
+ "hastes_M_atual": [
+  1.6,
+  1.67
+ ],
+ "hastes_aprovadas": {
+  "N": [
+   1.85,
+   1.68
+  ],
+  "D": [
+   1.79,
+   1.79
+  ],
+  "E": [
+   1.78,
+   0.64
+  ],
+  "L": [
+   1.6,
+   0.57
+  ],
+  "T": [
+   0.25,
+   1.59
+  ]
+ },
+ "leituras": {
+  "sem_afinamento": {
+   "fase": {
+    "fase_h": 11,
+    "desloc_v_subpx": 6,
+    "topo_linha64": 0.537,
+    "alvo": 0.511,
+    "correl_perfil_com_M_atual": 0.9792,
+    "fy": 0.9816
+   },
+   "medidas": {
+    "max_por_linha_63_75": [
+     0.0,
+     0.54,
+     0.98,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.99,
+     0.98,
+     0.35,
+     0.0
+    ],
+    "soma_por_linha_64_74": [
+     2.08,
+     4.31,
+     5.2,
+     5.77,
+     6.48,
+     7.0,
+     6.27,
+     5.61,
+     4.79,
+     4.09,
+     1.23
+    ],
+    "largura_nucleo": 7,
+    "tinta_total": 52.83
+   },
+   "hastes": [
+    1.7,
+    1.74
+   ]
+  },
+  "afinamento_original": {
+   "fase": {
+    "fase_h": 11,
+    "desloc_v_subpx": 7,
+    "topo_linha64": 0.484,
+    "alvo": 0.511,
+    "correl_perfil_com_M_atual": 0.9963,
+    "fy": 0.9816
+   },
+   "medidas": {
+    "max_por_linha_63_75": [
+     0.0,
+     0.48,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.42,
+     0.0
+    ],
+    "soma_por_linha_64_74": [
+     1.66,
+     3.81,
+     4.32,
+     5.31,
+     5.67,
+     6.52,
+     5.44,
+     4.88,
+     3.87,
+     3.5,
+     1.14
+    ],
+    "largura_nucleo": 7,
+    "tinta_total": 46.11
+   },
+   "hastes": [
+    1.66,
+    1.6
+   ]
+  }
+ },
+ "vaos_antes": {
+  "AM": {
+   "min_por_linha": 1,
+   "medio": 2.4,
+   "pontes": 0,
+   "encostados": 10
+  },
+  "ME": {
+   "min_por_linha": 1,
+   "medio": 1.0,
+   "pontes": 0,
+   "encostados": 20
+  }
+ },
+ "opcoes_posicao": [
+  {
+   "x": 99,
+   "AM": {
+    "min_por_linha": 0,
+    "medio": 1.22,
+    "pontes": 0,
+    "encostados": 16
+   },
+   "ME": {
+    "min_por_linha": 2,
+    "medio": 2.0,
+    "pontes": 0,
+    "encostados": 11
+   },
+   "desvio_dos_vaos_atuais": 2.18,
+   "ok": false
+  },
+  {
+   "x": 100,
+   "AM": {
+    "min_por_linha": 1,
+    "medio": 2.22,
+    "pontes": 0,
+    "encostados": 11
+   },
+   "ME": {
+    "min_por_linha": 1,
+    "medio": 1.0,
+    "pontes": 0,
+    "encostados": 22
+   },
+   "desvio_dos_vaos_atuais": 0.18,
+   "ok": true
+  },
+  {
+   "x": 101,
+   "AM": {
+    "min_por_linha": 2,
+    "medio": 3.22,
+    "pontes": 0,
+    "encostados": 0
+   },
+   "ME": {
+    "min_por_linha": 0,
+    "medio": 0.0,
+    "pontes": 0,
+    "encostados": 33
+   },
+   "desvio_dos_vaos_atuais": 1.82,
+   "ok": false
+  }
+ ],
+ "posicao_escolhida": 100,
+ "posicao_antiga": 100,
+ "outras_letras_inalteradas_px": 0,
+ "D1_save_ICON0_DADOS_DE_SALVAMENTO": {
+  "arquivo": "D1_save_ICON0_DADOS_DE_SALVAMENTO_Mcorrigido_22nov.png",
+  "md5": "f0023a72b8ab69094abc884bcf37e8bd",
+  "px_diferentes_da_candidata_Vcorrigido": 48,
+  "colunas_alteradas": [
+   100,
+   107
+  ],
+  "linhas_alteradas": [
+   64,
+   74
+  ],
+  "fora_da_faixa_JP": 0
+ },
+ "D2_save_ICON0_DADOS_DE_SALVAMENTO": {
+  "arquivo": "D2_save_ICON0_DADOS_DE_SALVAMENTO_Mcorrigido_22nov.png",
+  "md5": "dbe4cc6e3464a8399a9a71d0fc62fb3e",
+  "px_diferentes_da_candidata_Vcorrigido": 48,
+  "colunas_alteradas": [
+   100,
+   107
+  ],
+  "linhas_alteradas": [
+   64,
+   74
+  ],
+  "fora_da_faixa_JP": 0
+ }
+}

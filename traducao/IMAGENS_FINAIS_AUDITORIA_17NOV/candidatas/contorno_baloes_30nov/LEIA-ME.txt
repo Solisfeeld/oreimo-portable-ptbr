@@ -1,0 +1,19 @@
+CONTORNO DOS BALÕES — CANDIDATAS (30/11) — NÃO INTEGRADAS; manifesto 22NOV_u (sha256 eedd7ee5…) intacto; aprovados intactos.
+
+Pedido do Mike: completar a borda laranja do KIFK_0028TD abaixo do "un" de "assunto" e conferir todos os balões traduzidos
+(D1 242 + D2 81 do manifesto + KIFK_0028TD + 9 reservados).
+
+Causa (D1 e D2): tukkomi.anel_verde() preserva todo pixel do balão com α ≥ 128, inclusive a sombra escura dos espinhos; onde o
+texto PT sai do balão, o branco do contorno do texto encostava direto na sombra cinza (ou na transparência), sem o anel colorido.
+No JP é sempre branco → anel → sombra.
+
+Auditoria: scripts/auditar_contorno_baloes_30nov.py -> auditoria_contorno_baloes_30nov/auditoria.{json,tsv}
+  D1: 119 de 242 com interrupção; D2: 47 de 91 (42 do manifesto, incl. KIFK_0028TD, + 5 reservados: CKUR_0016TA, CKUR_0016TC,
+  FAYA_0005TC, GSEN_0001TC, GSEN_0005TA). Cor indevida: 0 em todos. Pontos iguais ao JP (arte original) descartados.
+Correção: scripts/corrigir_contorno_baloes_30nov.py -> d1/ (119), d2/ (47) + mapa_*.npy + medidas.json
+  Só os pixels da falha (+ anel escurecido pela sombra contíguo) recebem a cor do anel adjacente do mesmo balão (1 px cheio).
+  D1 821 px, D2 314 px. Nenhuma cor nova (paleta P8), nada fora do mapa alterado. Reauditoria das saídas: 0 interrupções.
+  KIFK_0028TD: 18 px (abaixo do "un": y 74, x 345–354, cinza 6b6b6b → e5a302 α 254) + 3 quinas de espinho. md5 dac6c37c….
+Folhas: folhas/KIFK_0028TD_contorno_antes_depois_30nov.png (1×, 6×, 12×, 24×);
+        folhas/CONTORNO_BALOES_D1_localizadas_30nov_01..07.png, folhas/CONTORNO_BALOES_D2_localizadas_30nov_01..02.png (6×).
+Ainda não feito (só após avaliação do Mike): manifesto novo, A3, testes/simulações e conversão para o GIM.

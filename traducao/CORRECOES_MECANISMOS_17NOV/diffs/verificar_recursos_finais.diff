@@ -1,0 +1,36 @@
+--- build/correcoes_mecanismos_17nov/antigo/verificar_recursos_finais.py	2026-11-17 19:03:22.661224504 -0300
++++ testes/verificar_recursos_finais.py	2026-11-17 19:03:22.670862597 -0300
+@@ -98,11 +98,20 @@
+     if b.type in osc.TEXT_LAYOUT:
+         return (b.type, b.msg_id, bytes(b.raw[4:osc.TEXT_LAYOUT[b.type][0]]) if b.type not in (100, 104) else None)
+     raw = bytearray(b.raw)
+-    for f in osc.INDEX_FIELDS.get(b.type, ()) + osc.RANGE_FIELDS.get(b.type, ()):
++    for f in osc.INDEX_FIELDS.get(b.type, ()) + osc.RANGE_FIELDS.get(b.type, ()) + _campos_1301(b):
+         struct.pack_into("<I", raw, f, 0)
+     return (b.type, bytes(raw))
+ 
+ 
++def _campos_1301(b):
++    """(17/11) janela de Record: TODAS as opções (destino @+14+12k e contagem @+18+12k) — antes só a 1ª era zerada e o
++    construtor corrigido (que remapeia todas) aparecia como erro falso em C1."""
++    if b.type != 1301 or len(b.raw) < 10:
++        return ()
++    n = struct.unpack_from("<I", b.raw, 6)[0]
++    return tuple(x for k in range(n) for x in (14 + 12 * k, 18 + 12 * k) if x + 4 <= len(b.raw))
++
++
+ def conferir_cena(pt_obj, ref_obj):
+     """-> (erros, nº de caixas inseridas, nº de ids de voz). A referência é o OBJ JP."""
+     pt, ref = osc.parse_obj(pt_obj), osc.parse_obj(ref_obj)
+@@ -137,6 +146,11 @@
+                 vr, vp = struct.unpack_from("<I", br.raw, fs)[0], struct.unpack_from("<I", bp.raw, fs)[0]
+                 if alvo(ref.blocks, vr) != alvo(pt.blocks, vp):
+                     erros.append(f"bloco {jj} tipo {br.type}: início de janela aponta para outro bloco ({vr} → {vp})")
++            if br.type == 1301:                          # (17/11) destino de TODAS as opções aponta para o mesmo bloco do JP
++                for fd in _campos_1301(br)[0::2]:
++                    vr, vp = struct.unpack_from("<I", br.raw, fd)[0], struct.unpack_from("<I", bp.raw, fd)[0]
++                    if alvo(ref.blocks, vr) != alvo(pt.blocks, vp):
++                        erros.append(f"bloco {jj} 1301: destino da opção @+{fd} aponta para outro bloco ({vr} → {vp})")
+     return erros, len(kp) - len(kr), len(voz(ref))
+ 
+ 

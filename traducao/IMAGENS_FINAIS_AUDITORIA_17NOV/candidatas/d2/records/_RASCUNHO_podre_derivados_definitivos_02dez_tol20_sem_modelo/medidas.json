@@ -1,0 +1,153 @@
+{
+ "matriz": "candidatas/d2/records/podre_R_retoque_02dez/ORN149_ornament_R_retoque.png",
+ "matriz_sha256": "7bb141d7b10439ab521dc7452e10b001a69c1f45860500bba1c52f4ae037d85d",
+ "ORN149_ornament": {
+  "sha256_igual_a_matriz": true,
+  "pixel_a_pixel_igual": true,
+  "dimensoes": [
+   128,
+   128
+  ],
+  "cores": 256,
+  "transparentes": 3211,
+  "cor_transparente": [
+   [
+    255,
+    255,
+    255,
+    0
+   ]
+  ],
+  "modo_png": "RGBA",
+  "ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  }
+ },
+ "ORN149_main": {
+  "dimensoes": [
+   64,
+   48
+  ],
+  "cores": 225,
+  "colunas_48_63_transparentes": true,
+  "transparentes": 1103,
+  "cor_transparente": [
+   [
+    238,
+    0,
+    0,
+    0
+   ]
+  ],
+  "px_pequeno_EN_mantidos": 367,
+  "px_EN_mais_diferenca": 325,
+  "px_reducao_PT": 1612,
+  "erro_paleta_EN": {
+   "medio": 3.06,
+   "p99": 18.2,
+   "max": 36.0
+  },
+  "ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  }
+ },
+ "CUT_ORN149": {
+  "sombra_ajustada": {
+   "dx": 2,
+   "dy": 2,
+   "sigma": 0.4,
+   "intensidade": 0.5292,
+   "erro_medio_alfa_px_exatos": 0.0122,
+   "px": 1094
+  },
+  "px_trocados": 12341,
+  "px_mantidos_do_cut_aprovado": 4043,
+  "pegou_opaco_identico": true,
+  "px_pegou_parcial": {
+   "total": 980,
+   "sobre_icone_antigo_opaco": 352
+  },
+  "residuo_fundo_anterior": {
+   "dif_ao_fundo_NOVO_p99": 18.06,
+   "dif_ao_fundo_ANTIGO_p50": 5.96
+  },
+  "fora_da_zona_dif_ao_icone": {
+   "p99": 6.3,
+   "max": 18.5
+  },
+  "emenda_borda_zona": {
+   "p99": 7.0,
+   "max": 12.4
+  },
+  "halo_anel_1_5px": {
+   "p99": 9.5,
+   "max": 18.1
+  },
+  "transparentes": {
+   "cut": 2505,
+   "icone": 3211,
+   "canonicos": true,
+   "cor": [
+    221,
+    0,
+    0,
+    0
+   ]
+  },
+  "paleta": {
+   "cores": 256,
+   "vagas_usadas": 175,
+   "cores_do_pegou_opaco_presentes": true,
+   "erro_quant": {
+    "medio": 0.72,
+    "p99": 11.1,
+    "max": 21.0
+   },
+   "metodo": "gulosa + trocas (paleta_refinada)"
+  },
+  "tolerancia_ruido_limite": 20.0,
+  "dimensoes": [
+   128,
+   128
+  ],
+  "ciclo_gim": {
+   "aviso": null,
+   "identico": true,
+   "formato": "5"
+  },
+  "residuo_fundo_antigo": {
+   "fora_da_zona_mais_perto_do_icone_antigo_que_do_novo": 1,
+   "pegou_parcial_mais_perto_do_fundo_antigo": 85,
+   "vermelho_antigo_fora_da_forma": {
+    "px": 1,
+    "posicoes_yx": [
+     [
+      120,
+      6
+     ]
+    ]
+   }
+  }
+ },
+ "hashes": {
+  "ORN149_ornament.png": {
+   "sha256": "7bb141d7b10439ab521dc7452e10b001a69c1f45860500bba1c52f4ae037d85d",
+   "md5": "ae2d726b18eab6ad85da5d0a5d756275",
+   "bytes": 22471
+  },
+  "ORN149_main.png": {
+   "sha256": "861d574db4141c6ce968c25a1ff338ad183300d74adbb3a52739ad4e895bf560",
+   "md5": "f0b5b215eab8c73521b194dafd75339d",
+   "bytes": 5617
+  },
+  "CUT_ORN149.png": {
+   "sha256": "0fd722ccd5830bbfa2964819e4d168e1636de54f8a5f1e03c2dbcbe2ff2b03df",
+   "md5": "87d8772c4f8abb0fbe96809eda68d68d",
+   "bytes": 22180
+  }
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "dy": 2,
+ "letras": {
+  "P": {
+   "topo": 9.25,
+   "base": 42.0
+  },
+  "O": {
+   "topo": 22.88,
+   "base": 43.5
+  },
+  "D": {
+   "topo": 15.62,
+   "base": 43.62
+  },
+  "R": {
+   "topo": 34.25,
+   "base": 56.0
+  },
+  "E": {
+   "topo": 40.12,
+   "base": 66.62
+  }
+ },
+ "vaos": {
+  "P–O": {
+   "menor": 1.7,
+   "vao_medio": 4.571,
+   "linhas_comuns_px": 19.12
+  },
+  "O–D": {
+   "menor": 1.976,
+   "vao_medio": 3.41,
+   "linhas_comuns_px": 20.62
+  },
+  "D–R": {
+   "menor": 1.668,
+   "vao_medio": 3.566,
+   "linhas_comuns_px": 9.38
+  },
+  "R–E": {
+   "menor": 1.458,
+   "vao_medio": 3.889,
+   "linhas_comuns_px": 15.88
+  }
+ },
+ "forma_identica_a_J": true,
+ "P": {
+  "sobreposicao_personagem_px2": 0.0,
+  "folga_personagem": 0.88,
+  "folga_copia_EN": 1.12
+ },
+ "proximidade_px": {
+  "P": {
+   "personagem": 0.88,
+   "caveira": 12.48
+  },
+  "O": {
+   "personagem": 11.0,
+   "caveira": 3.62
+  },
+  "D": {
+   "personagem": 14.5,
+   "caveira": 6.82
+  },
+  "R": {
+   "personagem": 6.84,
+   "caveira": 11.77
+  },
+  "E": {
+   "personagem": 11.03,
+   "caveira": 22.32
+  }
+ },
+ "caveira": {
+  "topo": 47,
+  "base": 66,
+  "distancia_a_personagem_px": 2.83
+ },
+ "miolo": {
+  "massa_de_letra_px2": 228.3,
+  "px_brancos_no_icone": 199,
+  "px_brancos_no_cutin": 202
+ },
+ "E_base": 66.62,
+ "pegou_topo_sob_o_E": 79,
+ "folga_E_pegou_px": 12.38,
+ "pequeno_brancura_nos_vaos": {
+  "P–O": 88.1,
+  "O–D": 120.3,
+  "D–R": 117.9,
+  "R–E": 134.6
+ },
+ "personagem_identica_a_J": true,
+ "copia_EN_identica_a_J": true,
+ "juncao_identica_a_J": true,
+ "px_diferentes_da_J": 2234,
+ "fora_do_lettering_e_caveira_identico_a_J": false,
+ "px_diferentes_fora": 14,
+ "paleta": 256,
+ "transparentes": 2913,
+ "cor_transparente": [
+  [
+   255,
+   255,
+   255,
+   0
+  ]
+ ],
+ "defeitos": {
+  "brancos_soltos": 0,
+  "buracos_1px": 0,
+  "picos_luminancia": [
+   [
+    62,
+    70
+   ]
+  ],
+  "alfa_parcial_cercado_de_opacos": {
+   "total": 26,
+   "brancos_alfa_ge_242": 25,
+   "outros": [
+    [
+     39,
+     79,
+     239,
+     0,
+     0,
+     221
+    ]
+   ]
+  },
+  "componentes_brancos_menores_que_6px": [],
+  "massa_branca_px": 1091
+ },
+ "auditoria_estrita_canais": {
+  "n": 52,
+  "alfa_min": 142,
+  "alfa_p10": 197.1,
+  "alfa_p50": 255.0,
+  "abaixo_de_128": 0,
+  "px_abaixo_de_128": []
+ },
+ "geracao": {
+  "regioes_do_P_transladadas_px": 90,
+  "regiao_antiga_liberada_px": 36,
+  "furos_tapados": [
+   {
+    "y": 32,
+    "x": 99,
+    "antes": [
+     239,
+     0,
+     0,
+     61
+    ],
+    "depois": [
+     243,
+     28,
+     28,
+     216
+    ]
+   }
+  ],
+  "paleta_render": {
+   "cores_fixas": 231,
+   "vagas_usadas": 25,
+   "erro_medio": 1.61,
+   "erro_max": 20.0,
+   "trocas_por_alfa": 150
+  },
+  "caveira": {
+   "bloco_px": 299,
+   "px_liberados": 36,
+   "zona_J_transladada_px": 421,
+   "raio_px": 3,
+   "px_da_zona_diferentes_do_render": 268,
+   "ajuste_paleta": [],
+   "identica_a_J_transladada": true,
+   "borda_na_copia_EN_mantida_px": 3
+  }
+ },
+ "ciclo_gim": {
+  "aviso": null,
+  "identico": true,
+  "formato": "5"
+ },
+ "pequeno_ciclo_gim": {
+  "aviso": null,
+  "identico": true,
+  "formato": "5"
+ },
+ "cutin_ciclo_gim": {
+  "aviso": null,
+  "identico": true,
+  "formato": "5"
+ },
+ "cutin_pegou_opaco_identico_ao_CUT_J": true,
+ "hashes": {
+  "sha256": "d79279cdcb5bf51500bc75956540bc3eade83b48789105c0e20e6ea1a8e28449",
+  "md5": "5029200ca2ebd37bc3f698c30e02bcb2",
+  "bytes": 23224
+ }
+}

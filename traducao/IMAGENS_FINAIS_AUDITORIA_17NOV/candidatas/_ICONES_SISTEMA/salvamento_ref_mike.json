@@ -1,0 +1,261 @@
+{
+ "registro": {
+  "sx": 3.1775,
+  "sy": 3.065,
+  "tx": 10.982,
+  "ty": 31.161,
+  "erro_medio": 14.02
+ },
+ "cor_texto_ref": [
+  146.0,
+  5.0,
+  35.0
+ ],
+ "letras_ref_detectadas": 17,
+ "limiar_componentes": 0.45,
+ "largura_razao_mediana_medida": 0.8,
+ "largura": {
+  "nucleo_aprovado": {
+   "D": [
+    6,
+    6,
+    6
+   ],
+   "A": [
+    7,
+    5,
+    6
+   ],
+   "O": [
+    7,
+    6
+   ],
+   "S": [
+    6,
+    6
+   ],
+   "E": [
+    5
+   ],
+   "N": [
+    6
+   ],
+   "T": [
+    5
+   ],
+   "L": [
+    5
+   ]
+  },
+  "nucleo_ref": {
+   "D": [
+    8.062,
+    7.375,
+    6.812
+   ],
+   "A": [
+    7.625,
+    7.875,
+    7.438
+   ],
+   "O": [
+    7.438,
+    6.562
+   ],
+   "S": [
+    7.188,
+    6.562
+   ],
+   "E": [
+    6.312,
+    6.438
+   ],
+   "N": [
+    7.688
+   ],
+   "T": [
+    7.25
+   ],
+   "L": [
+    5.562
+   ]
+  },
+  "razoes": {
+   "D": 0.814,
+   "A": 0.787,
+   "O": 0.929,
+   "S": 0.873,
+   "E": 0.784,
+   "N": 0.78,
+   "T": 0.69,
+   "L": 0.899
+  },
+  "kx": 1.0
+ },
+ "altura": {
+  "corpo_ref_px": 10.188,
+  "corpo_aprovado_antes_do_mais1": 9,
+  "fator_uniforme": 0.8834
+ },
+ "validacao_letras_comuns": {
+  "D": {
+   "correlacao": 0.74,
+   "dif_media": 0.173,
+   "nucleo_aprov": 6,
+   "nucleo_ref_proc": 7
+  },
+  "A": {
+   "correlacao": 0.876,
+   "dif_media": 0.106,
+   "nucleo_aprov": 7,
+   "nucleo_ref_proc": 7
+  },
+  "O": {
+   "correlacao": 0.74,
+   "dif_media": 0.184,
+   "nucleo_aprov": 7,
+   "nucleo_ref_proc": 6
+  },
+  "S": {
+   "correlacao": 0.765,
+   "dif_media": 0.157,
+   "nucleo_aprov": 6,
+   "nucleo_ref_proc": 6
+  },
+  "E": {
+   "correlacao": 0.843,
+   "dif_media": 0.133,
+   "nucleo_aprov": 5,
+   "nucleo_ref_proc": 5
+  },
+  "N": {
+   "correlacao": 0.783,
+   "dif_media": 0.171,
+   "nucleo_aprov": 6,
+   "nucleo_ref_proc": 6
+  },
+  "T": {
+   "correlacao": 0.865,
+   "dif_media": 0.089,
+   "nucleo_aprov": 6,
+   "nucleo_ref_proc": 6
+  },
+  "L": {
+   "correlacao": 0.657,
+   "dif_media": 0.178,
+   "nucleo_aprov": 5,
+   "nucleo_ref_proc": 5
+  }
+ },
+ "composicao": {
+  "letras": [
+   [
+    "D",
+    8
+   ],
+   [
+    "A",
+    15
+   ],
+   [
+    "D",
+    23
+   ],
+   [
+    "O",
+    30
+   ],
+   [
+    "S",
+    38
+   ],
+   [
+    "D",
+    48
+   ],
+   [
+    "E",
+    56
+   ],
+   [
+    "S",
+    66
+   ],
+   [
+    "A",
+    73
+   ],
+   [
+    "L",
+    81
+   ],
+   [
+    "V",
+    85
+   ],
+   [
+    "A",
+    92
+   ],
+   [
+    "M",
+    100
+   ],
+   [
+    "E",
+    108
+   ],
+   [
+    "N",
+    114
+   ],
+   [
+    "T",
+    121
+   ],
+   [
+    "O",
+    128
+   ]
+  ],
+  "vaos": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   4,
+   2,
+   5,
+   1,
+   1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "tinta_x": [
+   8,
+   135
+  ],
+  "tinta_x_aprovada": [
+   11,
+   133
+  ]
+ },
+ "D1_save_ICON0_DADOS_DE_SALVAMENTO": {
+  "arquivo": "D1_save_ICON0_DADOS_DE_SALVAMENTO_ref_mike_22nov.png",
+  "md5": "4ae563a5a331990d6c2af03486df67df",
+  "px_alterados": 1290,
+  "fora_da_faixa": 0
+ },
+ "D2_save_ICON0_DADOS_DE_SALVAMENTO": {
+  "arquivo": "D2_save_ICON0_DADOS_DE_SALVAMENTO_ref_mike_22nov.png",
+  "md5": "70021dc20d8d80b7d4bc3c8f8e42aed1",
+  "px_alterados": 1284,
+  "fora_da_faixa": 0
+ }
+}

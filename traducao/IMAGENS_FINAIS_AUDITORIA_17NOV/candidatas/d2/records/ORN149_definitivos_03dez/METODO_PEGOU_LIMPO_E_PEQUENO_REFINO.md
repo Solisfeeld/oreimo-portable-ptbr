@@ -1,0 +1,77 @@
+# Métodos reutilizáveis — "Pegou!" limpo e refino localizado do pequeno (ORN149, 02–03/12)
+
+Documentado para reuso nos demais Records **sem aplicação retroativa**: nenhum outro ORN foi alterado. Aplicar a outro Record só com
+pedido e aprovação do Mike, Record a Record, gerando candidata própria.
+
+## 1. Composição limpa do "Pegou!" no cut-in
+
+### Problema que resolve
+O cut-in aprovado de cada Record (`PROPAGACAO_PEGOU_V12_17NOV/correcao_cor_29nov/lote_final_c_30nov/D2/CUT_ORNk.png`) foi composto
+sobre o ícone ANTIGO. Quando o ícone muda, "tirar" o fundo antigo do cut aprovado (operador "sobre" invertido, pixel a pixel) deixa
+resíduos nos pixels semitransparentes: pontos rosados ou vermelhos do fundo antigo, cinzas soltos e sombra irregular. O ruído de
+quantização do cut aprovado chega a 20 por canal e é amplificado. Foi o que aconteceu com o ORN149 (rascunhos
+`_RASCUNHO_podre_derivados_definitivos_02dez_*` e a folha `ORN149_PODRE_pegou_limpo_E_isolado_02dez.png`).
+
+### Princípio
+A camada do "Pegou!" é **a mesma em todos os Records do D2**: as `camadas_polidas_k.npz` (forma, letra) são idênticas nos 54. Ela
+pode ser reconstruída **sem olhar o fundo antigo**:
+
+| Região | Origem |
+|---|---|
+| Opacos (`forma ≥ 0,999`: miolo laranja + núcleo do contorno) | bytes do cut aprovado do próprio Record (tipografia e degradê intactos) |
+| Contorno parcial + sombra | compositor do disco `ferramentas/disco2_imagens._compor_get_d2`, parâmetros exatos de `_referencia()` |
+| Contraformas estreitas (fenda do "u", olho do "e") | mediana px a px dos 56 cut-ins do D2 (opacas → o fundo não entra), tom neutralizado |
+
+Fórmulas (pré-multiplicado, 0–255):
+```
+s        = 0,51228 · GaussianBlur(roll(forma, dy=2, dx=2), σ=0,4) · (1 − forma)
+Pegou_pm = forma · C + (1 − forma) · s · S        C = (255,254,254)   S = (128,8; 126,6; 126,1)
+alfa     = forma + (1 − forma) · s
+cut_pm   = Pegou_pm + (1 − alfa) · ícone_novo_pm  (opacos = bytes do cut aprovado)
+```
+Contraformas: componentes (8-vizinhança) em que o modelo fica > 25 acima do **limite superior** dado pelos 56 cut-ins, com 3 px ou
+mais e alfa mediano ≥ 250. O limite é o mínimo pré-multiplicado entre os cut-ins de alfa mínimo: o Pegou nunca passa do cut em
+nenhum fundo. Conferência: modelo × 56 cut-ins, mediana 0,3 a 1,4 na região parcial.
+
+Quantização: `paleta_refinada` (`podre_derivados_definitivos_02dez.py`). As cores dos opacos ficam fixas; as vagas são escolhidas de
+forma gulosa e depois trocadas para minimizar Σ n·erro², o que corta o erro máximo. O transparente fica no do cut aprovado
+(221,0,0,0).
+
+### Como reutilizar em outro Record k
+1. Trocar em `podre_pegou_limpo_02dez.py`: `MATRIZ` (ícone aprovado de k), `DF.CUT_APROVADO`/`DF.CAMADAS` (do Record k), a chave
+   GIM e a pasta de saída. As camadas são as mesmas; conferir com sha256.
+2. Rodar e conferir `auditoria_camada`: 1 componente, 0 px rosados, tom neutro. Conferir também `vermelho_do_fundo_antigo_px = 0`.
+3. Folha "Pegou!" isolado sobre xadrez, branco e preto (`folha_podre_pegou_limpo_02dez.py`) e cut-in JP × EN × PT.
+4. Só candidata. Formalização só com aprovação do Mike.
+
+**Atenção:**
+- Nas bordas inferior e direita (y ≥ 124, x ≥ 124), o modelo deixa a sombra até 23 níveis de alfa mais escura que o lettering
+  aprovado em cerca de 6 px confiáveis. Ver `RELATORIO_TECNICO.md` §4.
+- No ORN149 as fendas do "u" e do "e" estavam rosadas no cut aprovado (158,143,141). O método as deixa cinza neutro.
+
+## 2. Refino localizado do pequeno 64×48
+
+### Medição (vale para os Records com pequeno EN retocado)
+Comparado ao próprio ícone, o pequeno EN do ORN149 é explicado bem melhor por uma **redução bicúbica em luz linear** do que pela
+redução sRGB comum. O pequeno JP é a redução sRGB comum.
+
+| Redução | Erro médio contra o pequeno EN | Só nas letras |
+|---|---|---|
+| luz linear BICUBIC | 6,44 | 6,90 |
+| luz linear LANCZOS | 9,24 | 10,20 |
+| sRGB LANCZOS | 10,55 | 14,41 |
+
+Nas letras, isso mantém os traços brancos finos claros: o meio-tom 128 vira 170–180. Antes de reutilizar, medir o mesmo para o Record
+em questão. O EN de outro Record pode ter sido feito de outro jeito.
+
+### Método
+1. Pequeno base = método dos Records (`records_pequenos.pequeno` + `na_paleta`, base EN), sem mudança.
+2. Redução linear: pré-multiplicada, sRGB → linear, BICUBIC 128→48, linear → sRGB. Mesmo método e mesma paleta do EN
+   (`pequeno_linear`).
+3. **Só no miolo dos traços das letras**: cobertura do branco das letras ≥ 0,65. A cobertura é G/255 dos px opacos da matriz na
+   caixa das letras, reduzida por média de área. Nesses px entra o valor da redução linear; o resto fica igual ao pequeno base.
+   No ORN149 foram 113 px.
+4. Não aplicar a redução linear no pequeno inteiro. Ela fecha contraformas (O, D) e engrossa as letras; foi descartada no ORN149.
+
+Para reutilizar: trocar `MATRIZ`, as referências EN e a caixa das letras (`caixa[0:80, 50:128]` no ORN149) em
+`podre_pequeno_refino_02dez.py`. Avaliar a folha e só aceitar se houver melhora visual real; senão manter o pequeno base.

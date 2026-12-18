@@ -1,0 +1,458 @@
+{
+ "fundo": "candidatas/_fundos_limpos_CG30x/CG309A_fundo_limpo_v2.png",
+ "sombra": {
+  "superior": 0.497,
+  "inferior": 0.498
+ },
+ "superior": {
+  "texto": "Mudança de perspectiva",
+  "x": [
+   89,
+   255
+  ],
+  "letras": [
+   [
+    "M",
+    89
+   ],
+   [
+    "u",
+    101
+   ],
+   [
+    "d",
+    110
+   ],
+   [
+    "a",
+    119
+   ],
+   [
+    "n",
+    127
+   ],
+   [
+    "ç",
+    135
+   ],
+   [
+    "a",
+    143
+   ],
+   [
+    "d",
+    155
+   ],
+   [
+    "e",
+    164
+   ],
+   [
+    "p",
+    177
+   ],
+   [
+    "e",
+    185
+   ],
+   [
+    "r",
+    193
+   ],
+   [
+    "s",
+    199
+   ],
+   [
+    "p",
+    208
+   ],
+   [
+    "e",
+    216
+   ],
+   [
+    "c",
+    224
+   ],
+   [
+    "t",
+    232
+   ],
+   [
+    "i",
+    238
+   ],
+   [
+    "v",
+    241
+   ],
+   [
+    "a",
+    249
+   ]
+  ],
+  "vaos_visuais": [
+   1,
+   1,
+   1,
+   5,
+   5,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "inferior": {
+  "texto": "Visão da Ayase",
+  "x": [
+   321,
+   425
+  ],
+  "letras": [
+   [
+    "V",
+    321
+   ],
+   [
+    "i",
+    331
+   ],
+   [
+    "s",
+    334
+   ],
+   [
+    "ã",
+    342
+   ],
+   [
+    "o",
+    350
+   ],
+   [
+    "d",
+    363
+   ],
+   [
+    "a",
+    372
+   ],
+   [
+    "A",
+    384
+   ],
+   [
+    "y",
+    393
+   ],
+   [
+    "a",
+    402
+   ],
+   [
+    "s",
+    410
+   ],
+   [
+    "e",
+    419
+   ]
+  ],
+  "vaos_visuais": [
+   1,
+   1,
+   1,
+   5,
+   5,
+   1
+  ],
+  "vaos_por_par": {
+   "Vi": 1,
+   "is": 1,
+   "sã": 1,
+   "ão": 1,
+   "da": 1,
+   "Ay": -1,
+   "ya": 2,
+   "as": 1,
+   "se": 2
+  }
+ },
+ "glifos": {
+  "a": "AI 'an intermission' col 4–10",
+  "n": "AS 'Another Story if route' col 14–20",
+  "e": "AS 'Another Story if route' col 45–51",
+  "r": "AS 'Another Story if route' col 117–121",
+  "s": "CP 'Changing Perspective' col 98–104",
+  "p": "CP 'Changing Perspective' col 107–113",
+  "c": "CP 'Changing Perspective' col 123–129",
+  "t": "CP 'Changing Perspective' col 131–135",
+  "i": "CP 'Changing Perspective' col 137–138",
+  "v": "CP 'Changing Perspective' col 140–146",
+  "o": "AS 'Another Story if route' col 22–28",
+  "u": "AS 'Another Story if route' col 131–137",
+  "h": "AS 'Another Story if route' col 37–42",
+  "P": "CP 'Changing Perspective' col 75–82",
+  "M": "hastes do P (CP) + diagonais do M do EN (Manami), linhas −9…0",
+  "H": "haste do P (cheia + antisserrilhado) ×2 + barra do meio do P",
+  "l": "haste do h",
+  "ç": "c (CP) + cedilha nas linhas +1/+2",
+  "ó": "o (AS) + agudo nas linhas −10/−9",
+  "d": "barriga do o (AS) + haste do h (AS), espelhada",
+  "y": "AS 'Another Story if route' (composição JP)",
+  "K": "haste do P (JP) + diagonais do K do EN 'Kirino'",
+  "k": "haste do h (JP) + diagonais do k do EN 'Kanako'",
+  "V": "V do EN 'Kirino' (linha −10 = antisserrilhado das maiúsculas JP)",
+  "ã": "a (JP 'an intermission') + til nas linhas −10/−9",
+  "A": "AS 'Another Story if route' col 3–12 (composição JP)"
+ },
+ "cores": 256,
+ "fora_do_texto_igual_ao_fundo": true,
+ "quantizacao_texto_max": 7,
+ "px_preservados_da_versao_anterior": 1724,
+ "ciclo_gim_px": 0,
+ "aviso_gim": false,
+ "alfa_igual_JP": true,
+ "md5_png": "4199286f25a9c4dae9830cda3e8a2aa1",
+ "base": "variante V4 (escolha visual do Mike): A-y −1, y-a 2, a-s 1, s-e 2",
+ "v4": "candidatas/_testes_CG30x/ayase_variantes/CG309A_V4.png",
+ "md5_v4": "31842f1612556e884fdafef4300c2d10",
+ "anterior": "candidatas/_HISTORICO_CG30x/CG309A_pt_manual_v1_Ay-2_REVOGADA.png",
+ "zona_Ayase": {
+  "y": [
+   228,
+   252
+  ],
+  "x": [
+   380,
+   439
+  ]
+ },
+ "fora_da_zona_igual_a_anterior": true,
+ "zona_igual_a_V4_px_diferentes": 8,
+ "cores_antes_da_fusao": 259,
+ "cores_fundidas": [
+  {
+   "cor": [
+    99,
+    108,
+    138,
+    255
+   ],
+   "para": [
+    98,
+    105,
+    136,
+    255
+   ],
+   "distancia": 3,
+   "px": 2
+  },
+  {
+   "cor": [
+    83,
+    93,
+    132,
+    255
+   ],
+   "para": [
+    78,
+    88,
+    125,
+    255
+   ],
+   "distancia": 7,
+   "px": 2
+  },
+  {
+   "cor": [
+    71,
+    80,
+    114,
+    255
+   ],
+   "para": [
+    74,
+    82,
+    119,
+    255
+   ],
+   "distancia": 5,
+   "px": 4
+  }
+ ],
+ "px_alterados_pela_paleta": [
+  {
+   "x": 426,
+   "y": 239,
+   "V4": [
+    99,
+    108,
+    138
+   ],
+   "candidata": [
+    98,
+    105,
+    136
+   ],
+   "delta": 3
+  },
+  {
+   "x": 418,
+   "y": 244,
+   "V4": [
+    99,
+    108,
+    138
+   ],
+   "candidata": [
+    98,
+    105,
+    136
+   ],
+   "delta": 3
+  },
+  {
+   "x": 393,
+   "y": 240,
+   "V4": [
+    83,
+    93,
+    132
+   ],
+   "candidata": [
+    78,
+    88,
+    125
+   ],
+   "delta": 7
+  },
+  {
+   "x": 394,
+   "y": 247,
+   "V4": [
+    83,
+    93,
+    132
+   ],
+   "candidata": [
+    78,
+    88,
+    125
+   ],
+   "delta": 7
+  },
+  {
+   "x": 389,
+   "y": 239,
+   "V4": [
+    71,
+    80,
+    114
+   ],
+   "candidata": [
+    74,
+    82,
+    119
+   ],
+   "delta": 5
+  },
+  {
+   "x": 400,
+   "y": 241,
+   "V4": [
+    71,
+    80,
+    114
+   ],
+   "candidata": [
+    74,
+    82,
+    119
+   ],
+   "delta": 5
+  },
+  {
+   "x": 412,
+   "y": 242,
+   "V4": [
+    71,
+    80,
+    114
+   ],
+   "candidata": [
+    74,
+    82,
+    119
+   ],
+   "delta": 5
+  },
+  {
+   "x": 397,
+   "y": 247,
+   "V4": [
+    71,
+    80,
+    114
+   ],
+   "candidata": [
+    74,
+    82,
+    119
+   ],
+   "delta": 5
+  }
+ ],
+ "letras_inferior": [
+  [
+   "V",
+   321
+  ],
+  [
+   "i",
+   331
+  ],
+  [
+   "s",
+   334
+  ],
+  [
+   "ã",
+   342
+  ],
+  [
+   "o",
+   350
+  ],
+  [
+   "d",
+   363
+  ],
+  [
+   "a",
+   372
+  ],
+  [
+   "A",
+   384
+  ],
+  [
+   "y",
+   393
+  ],
+  [
+   "a",
+   402
+  ],
+  [
+   "s",
+   410
+  ],
+  [
+   "e",
+   419
+  ]
+ ]
+}

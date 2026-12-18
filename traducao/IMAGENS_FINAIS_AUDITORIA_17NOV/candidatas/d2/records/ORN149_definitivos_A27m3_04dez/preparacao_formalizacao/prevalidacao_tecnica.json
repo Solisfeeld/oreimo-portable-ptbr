@@ -1,0 +1,998 @@
+{
+ "aviso": "Pré-validação SÓ LEITURA. Nada foi escrito no VALIDACAO_TECNICA.tsv, no manifesto ou na A3. A27m3 (A27m2 + 5 px de canal corrigidos), pequeno e cut-in = CANDIDATOS (aguardam a aprovação final do Mike).",
+ "A27m3": {
+  "image_ornament/ORN149.gim": {
+   "arquivo": "candidatas/d2/records/ORN149_definitivos_A27m3_04dez/ORN149_ornament.png",
+   "md5": "871a5a95e091a44653685500787c518a",
+   "sha256": "84d36b9ca4f5590c2b1ca51006a4f4401eb1bc419bc54bb02f19eeafee91cf90",
+   "dimensoes": "128×128",
+   "tamanho_igual_jp": true,
+   "alfa": "0–255",
+   "cores": 255,
+   "formato_gim_jp": "5",
+   "ciclo_gim_px": 0,
+   "aviso_quantizacao": false,
+   "gim_sha256": "f486bc73a8f0edddea0f4edfa66dead2fecda0ff9c54cbc3650266f7d39bd5f4",
+   "px_diferentes_do_jp": 10159,
+   "isolados": 2,
+   "isolados_detalhe": [
+    {
+     "yx": [
+      15,
+      60
+     ],
+     "rgba": [
+      255,
+      252,
+      252,
+      255
+     ],
+     "jp": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "vizinhos_iguais_rgba": [
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ]
+     ]
+    },
+    {
+     "yx": [
+      28,
+      89
+     ],
+     "rgba": [
+      255,
+      246,
+      246,
+      255
+     ],
+     "jp": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "vizinhos_iguais_rgba": [
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ]
+     ]
+    }
+   ],
+   "verdes": 0,
+   "verdes_base_jp": 0,
+   "tecnico": "OK"
+  },
+  "image_main/ORN149.gim": {
+   "arquivo": "candidatas/d2/records/ORN149_definitivos_A27m3_04dez/ORN149_main.png",
+   "md5": "5bbe0aee9d0e78a39611ff0e05883b94",
+   "sha256": "48324bca3b1669b33954178ae9e244310cf9a872df0e7b7bbe3099ed26566991",
+   "dimensoes": "64×48",
+   "tamanho_igual_jp": true,
+   "alfa": "0–255",
+   "cores": 238,
+   "formato_gim_jp": "5",
+   "ciclo_gim_px": 0,
+   "aviso_quantizacao": false,
+   "gim_sha256": "8167c8889ce62ef75a94873f061d5413ce98da777dbeff8ffa3bce7a46117bf5",
+   "px_diferentes_do_jp": 3020,
+   "isolados": 0,
+   "isolados_detalhe": [],
+   "verdes": 0,
+   "verdes_base_jp": 0,
+   "tecnico": "OK"
+  },
+  "CUT_ORN149.gim": {
+   "arquivo": "candidatas/d2/records/ORN149_definitivos_A27m3_04dez/CUT_ORN149.png",
+   "md5": "80d7905ca887d24e0d7463d2bba1d70b",
+   "sha256": "881069bf7bbd2904bd00975f36258e4d662212bf7cd8e3168d7bc45d603b3c60",
+   "dimensoes": "128×128",
+   "tamanho_igual_jp": true,
+   "alfa": "0–255",
+   "cores": 256,
+   "formato_gim_jp": "5",
+   "ciclo_gim_px": 0,
+   "aviso_quantizacao": false,
+   "gim_sha256": "11afcfffc288bbf07916027b3287cae65e2bb68a8d3d76f7d37124d38febdb93",
+   "px_diferentes_do_jp": 15111,
+   "isolados": 3,
+   "isolados_detalhe": [
+    {
+     "yx": [
+      15,
+      60
+     ],
+     "rgba": [
+      255,
+      252,
+      252,
+      255
+     ],
+     "jp": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "vizinhos_iguais_rgba": [
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ]
+     ]
+    },
+    {
+     "yx": [
+      28,
+      89
+     ],
+     "rgba": [
+      253,
+      248,
+      246,
+      255
+     ],
+     "jp": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "vizinhos_iguais_rgba": [
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ]
+     ]
+    },
+    {
+     "yx": [
+      37,
+      17
+     ],
+     "rgba": [
+      41,
+      26,
+      29,
+      255
+     ],
+     "jp": [
+      50,
+      26,
+      29,
+      255
+     ],
+     "vizinhos_iguais_rgba": [
+      [
+       41,
+       26,
+       29,
+       255
+      ],
+      [
+       41,
+       26,
+       29,
+       255
+      ],
+      [
+       41,
+       26,
+       29,
+       255
+      ],
+      [
+       41,
+       26,
+       29,
+       255
+      ]
+     ]
+    }
+   ],
+   "verdes": 0,
+   "verdes_base_jp": 0,
+   "tecnico": "OK"
+  }
+ },
+ "J_22NOV_ao": {
+  "image_ornament/ORN149.gim": {
+   "arquivo": "candidatas/d2/records/ORN149_definitivos_J_03dez/ORN149_ornament.png",
+   "md5": "8582ff1100e9c6888ec4dfb19e163815",
+   "sha256": "cb832959609bc12658399c0a4728589d3b0e64f4bde45fc55cc0f3c9bbe6cb40",
+   "dimensoes": "128×128",
+   "tamanho_igual_jp": true,
+   "alfa": "0–255",
+   "cores": 256,
+   "formato_gim_jp": "5",
+   "ciclo_gim_px": 0,
+   "aviso_quantizacao": false,
+   "gim_sha256": "7ee5b99c65601b7ba75957f457198794cfe2c14c5c30a94c36751e535dedf166",
+   "px_diferentes_do_jp": 10111,
+   "isolados": 2,
+   "isolados_detalhe": [
+    {
+     "yx": [
+      15,
+      60
+     ],
+     "rgba": [
+      255,
+      252,
+      252,
+      255
+     ],
+     "jp": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "vizinhos_iguais_rgba": [
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ]
+     ]
+    },
+    {
+     "yx": [
+      50,
+      75
+     ],
+     "rgba": [
+      255,
+      252,
+      252,
+      255
+     ],
+     "jp": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "vizinhos_iguais_rgba": [
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ]
+     ]
+    }
+   ],
+   "verdes": 0,
+   "verdes_base_jp": 0,
+   "tecnico": "OK"
+  },
+  "image_main/ORN149.gim": {
+   "arquivo": "candidatas/d2/records/ORN149_definitivos_J_03dez/ORN149_main.png",
+   "md5": "f033d37106bf91d52a93c9bdf23d1ef1",
+   "sha256": "b29dd4ae75d28205fbe68a0dbcfb4433a2e4d3c81517303a4c0652dbcad64739",
+   "dimensoes": "64×48",
+   "tamanho_igual_jp": true,
+   "alfa": "0–255",
+   "cores": 235,
+   "formato_gim_jp": "5",
+   "ciclo_gim_px": 0,
+   "aviso_quantizacao": false,
+   "gim_sha256": "89ea2755636011d925b6432ef4a89d1a59dcb7bc60361d2fbef5ca28bd16b8e2",
+   "px_diferentes_do_jp": 3024,
+   "isolados": 0,
+   "isolados_detalhe": [],
+   "verdes": 0,
+   "verdes_base_jp": 0,
+   "tecnico": "OK"
+  },
+  "CUT_ORN149.gim": {
+   "arquivo": "candidatas/d2/records/ORN149_definitivos_J_03dez/CUT_ORN149.png",
+   "md5": "ea513fb45f0d530cb6281b604c6bfa51",
+   "sha256": "9bc76ba4729568f31a99e9fe59fc4f715abf838e015f5119a9bf30da8eabb04a",
+   "dimensoes": "128×128",
+   "tamanho_igual_jp": true,
+   "alfa": "0–255",
+   "cores": 256,
+   "formato_gim_jp": "5",
+   "ciclo_gim_px": 0,
+   "aviso_quantizacao": false,
+   "gim_sha256": "129b0cbe293e7c90229eb96a56f29ac1cd4ab93885b3e78b51a507b1d20a0891",
+   "px_diferentes_do_jp": 15064,
+   "isolados": 3,
+   "isolados_detalhe": [
+    {
+     "yx": [
+      15,
+      60
+     ],
+     "rgba": [
+      255,
+      254,
+      254,
+      255
+     ],
+     "jp": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "vizinhos_iguais_rgba": [
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ]
+     ]
+    },
+    {
+     "yx": [
+      37,
+      17
+     ],
+     "rgba": [
+      41,
+      26,
+      29,
+      255
+     ],
+     "jp": [
+      50,
+      26,
+      29,
+      255
+     ],
+     "vizinhos_iguais_rgba": [
+      [
+       41,
+       26,
+       29,
+       255
+      ],
+      [
+       41,
+       26,
+       29,
+       255
+      ],
+      [
+       41,
+       26,
+       29,
+       255
+      ],
+      [
+       41,
+       26,
+       29,
+       255
+      ]
+     ]
+    },
+    {
+     "yx": [
+      50,
+      75
+     ],
+     "rgba": [
+      255,
+      254,
+      254,
+      255
+     ],
+     "jp": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "vizinhos_iguais_rgba": [
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ]
+     ]
+    }
+   ],
+   "verdes": 0,
+   "verdes_base_jp": 0,
+   "tecnico": "OK"
+  }
+ },
+ "A27m2": {
+  "image_ornament/ORN149.gim": {
+   "arquivo": "candidatas/d2/records/ORN149_definitivos_A27m2_04dez/ORN149_ornament.png",
+   "md5": "af4c623f9fef0055314d02c35f377d48",
+   "sha256": "cbe8a72b81a359bec24cf04887d949ba44da742eec7894da1d94009255bb88ca",
+   "dimensoes": "128×128",
+   "tamanho_igual_jp": true,
+   "alfa": "0–255",
+   "cores": 255,
+   "formato_gim_jp": "5",
+   "ciclo_gim_px": 0,
+   "aviso_quantizacao": false,
+   "gim_sha256": "43970d3733f871646b41670ab342066ca5cc4e968c46951f0ae587e0c724fa0c",
+   "px_diferentes_do_jp": 10159,
+   "isolados": 2,
+   "isolados_detalhe": [
+    {
+     "yx": [
+      15,
+      60
+     ],
+     "rgba": [
+      255,
+      252,
+      252,
+      255
+     ],
+     "jp": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "vizinhos_iguais_rgba": [
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ]
+     ]
+    },
+    {
+     "yx": [
+      28,
+      89
+     ],
+     "rgba": [
+      255,
+      246,
+      246,
+      255
+     ],
+     "jp": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "vizinhos_iguais_rgba": [
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ]
+     ]
+    }
+   ],
+   "verdes": 0,
+   "verdes_base_jp": 0,
+   "tecnico": "OK"
+  },
+  "image_main/ORN149.gim": {
+   "arquivo": "candidatas/d2/records/ORN149_definitivos_A27m2_04dez/ORN149_main.png",
+   "md5": "547aef705a8816974e738659ace3f34f",
+   "sha256": "0a6eb7405e11c754a7f8e13cdbc488e8d9502277c84e87a296987b52a1d06785",
+   "dimensoes": "64×48",
+   "tamanho_igual_jp": true,
+   "alfa": "0–255",
+   "cores": 239,
+   "formato_gim_jp": "5",
+   "ciclo_gim_px": 0,
+   "aviso_quantizacao": false,
+   "gim_sha256": "f4b8765facd16b910901f6fb7b48fd775d623629ba2a6d0b9573ea1cc58941e1",
+   "px_diferentes_do_jp": 3020,
+   "isolados": 0,
+   "isolados_detalhe": [],
+   "verdes": 0,
+   "verdes_base_jp": 0,
+   "tecnico": "OK"
+  },
+  "CUT_ORN149.gim": {
+   "arquivo": "candidatas/d2/records/ORN149_definitivos_A27m2_04dez/CUT_ORN149.png",
+   "md5": "72e1a97b2b308a6f539980f3c6936b22",
+   "sha256": "d3702c0beb4c61491338b819c25847182431e3a79c269d55cfa9c7ecc976fd04",
+   "dimensoes": "128×128",
+   "tamanho_igual_jp": true,
+   "alfa": "0–255",
+   "cores": 256,
+   "formato_gim_jp": "5",
+   "ciclo_gim_px": 0,
+   "aviso_quantizacao": false,
+   "gim_sha256": "c887fff9505b12f88bfe9b87fd0b73e710afa5ac989d052e1a22de618e577681",
+   "px_diferentes_do_jp": 15111,
+   "isolados": 3,
+   "isolados_detalhe": [
+    {
+     "yx": [
+      15,
+      60
+     ],
+     "rgba": [
+      255,
+      252,
+      252,
+      255
+     ],
+     "jp": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "vizinhos_iguais_rgba": [
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ]
+     ]
+    },
+    {
+     "yx": [
+      28,
+      89
+     ],
+     "rgba": [
+      253,
+      248,
+      246,
+      255
+     ],
+     "jp": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "vizinhos_iguais_rgba": [
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255,
+       255
+      ]
+     ]
+    },
+    {
+     "yx": [
+      37,
+      17
+     ],
+     "rgba": [
+      41,
+      26,
+      29,
+      255
+     ],
+     "jp": [
+      50,
+      26,
+      29,
+      255
+     ],
+     "vizinhos_iguais_rgba": [
+      [
+       41,
+       26,
+       29,
+       255
+      ],
+      [
+       41,
+       26,
+       29,
+       255
+      ],
+      [
+       41,
+       26,
+       29,
+       255
+      ],
+      [
+       41,
+       26,
+       29,
+       255
+      ]
+     ]
+    }
+   ],
+   "verdes": 0,
+   "verdes_base_jp": 0,
+   "tecnico": "OK"
+  }
+ },
+ "CUT_B_alternativa": {
+  "arquivo": "candidatas/d2/records/ORN149_definitivos_A27m3_04dez/alternativa_B/CUT_ORN149.png",
+  "md5": "5e1a4da69435fd60f8e70a9ccf879ea0",
+  "sha256": "d20faf1a3868092752f31eee6548737e2118177708fb138ff8718c151ce91724",
+  "dimensoes": "128×128",
+  "tamanho_igual_jp": true,
+  "alfa": "0–255",
+  "cores": 256,
+  "formato_gim_jp": "5",
+  "ciclo_gim_px": 0,
+  "aviso_quantizacao": false,
+  "gim_sha256": "ba201e1a0c87ec85adfed7573214e7f79133178dc22b1abee8406ced49e7fb74",
+  "px_diferentes_do_jp": 15111,
+  "isolados": 3,
+  "isolados_detalhe": [
+   {
+    "yx": [
+     15,
+     60
+    ],
+    "rgba": [
+     255,
+     252,
+     252,
+     255
+    ],
+    "jp": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "vizinhos_iguais_rgba": [
+     [
+      255,
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255,
+      255
+     ]
+    ]
+   },
+   {
+    "yx": [
+     28,
+     89
+    ],
+    "rgba": [
+     253,
+     248,
+     246,
+     255
+    ],
+    "jp": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "vizinhos_iguais_rgba": [
+     [
+      255,
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255,
+      255
+     ]
+    ]
+   },
+   {
+    "yx": [
+     37,
+     17
+    ],
+    "rgba": [
+     41,
+     26,
+     29,
+     255
+    ],
+    "jp": [
+     50,
+     26,
+     29,
+     255
+    ],
+    "vizinhos_iguais_rgba": [
+     [
+      41,
+      26,
+      29,
+      255
+     ],
+     [
+      41,
+      26,
+      29,
+      255
+     ],
+     [
+      41,
+      26,
+      29,
+      255
+     ],
+     [
+      41,
+      26,
+      29,
+      255
+     ]
+    ]
+   }
+  ],
+  "verdes": 0,
+  "verdes_base_jp": 0,
+  "tecnico": "OK"
+ }
+}

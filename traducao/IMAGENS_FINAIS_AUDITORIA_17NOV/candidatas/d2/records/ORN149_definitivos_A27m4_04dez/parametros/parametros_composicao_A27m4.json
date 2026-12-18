@@ -1,0 +1,1342 @@
+{
+ "matriz": {
+  "arquivo": "podre_lettering_J_A27m4_04dez/A27m4/ORN149_ornament_J_A27m4.png",
+  "sha256": "4ea60f653f76b31c542976b70b540f8c46457d66a11ff7eb023d452d8c0d25a6",
+  "md5": "cf1c4e668e03bc4a5ce8369c4915a6d1",
+  "bytes": 23217,
+  "estado": "CANDIDATA — A27m3 com o px (39,98) do canal D–R corrigido (autorizado pelo Mike em 04/12); aguarda a aprovação final do Mike"
+ },
+ "cadeia_da_matriz": [
+  "… cadeia até a J: ver parametros/K3.2/J/parametros_composicao_J.json",
+  "podre_lettering_desenho_03dez/J (cb832959…; aprovada e formalizada no 22NOV_ao)",
+  "[ramo K: K1/K2/K3 → K3.1 → K3.1.1 → K3.2 (ae50a9f4…, aprovada 03/12, consolidada, NUNCA formalizada; substituída pela A27m2)]",
+  "podre_lettering_J_desce_04dez J_d2/J_d3/J_d4 (J descida 2/3/4 px com a caveira; retorno à composição da J)",
+  "podre_lettering_J_refino_04dez R1/R2/R3 (descida + deslocamento horizontal para não morder o P)",
+  "podre_lettering_J_anexo27_04dez A27 (29b63e90…) / A27b — posição medida no Paint do Mike (anexo 27): letras (3, 1), caveira (1, −1)",
+  "podre_lettering_J_A27_peP_04dez A27_peP (03e90f80…) — pé do P refeito pelo pé do R do EN",
+  "podre_lettering_J_A27r_04dez A27r (f00effbb…) — O regularizado (elipse própria, área mantida); pé em U e faixa J (NÃO adotados)",
+  "podre_lettering_J_A27m_04dez A27m (cc82f7d1…) — A27_peP + O da A27r + 19 px do Mike + fundo limpo acima do P + contorno cabeça×P",
+  "podre_lettering_J_A27m2_04dez A27m2 (cbe8a72b…) — A27m + 4 px do Mike (topo do D, base do O) — APROVADA artisticamente (04/12)",
+  "podre_lettering_J_A27m3_04dez A27m3 (84d36b9c…) — A27m2 + 5 px de canal vermelho (critério K3.2, régua do ROTTEN)",
+  "podre_lettering_J_A27m4_04dez A27m4 (4ea60f65…) — A27m3 + px (39,98) do canal D–R (mesmo critério; autorização do Mike) — CANDIDATA"
+ ],
+ "posicao": {
+  "letras_dy_dx_em_relacao_a_J": [
+   3,
+   1
+  ],
+  "caveira_dy_dx_em_relacao_a_J": [
+   1,
+   -1
+  ],
+  "letras": {
+   "P": {
+    "topo": 10.25,
+    "base": 43.12,
+    "esq": 53.75,
+    "dir": 72.75
+   },
+   "O": {
+    "topo": 24.0,
+    "base": 44.0,
+    "esq": 68.38,
+    "dir": 83.38
+   },
+   "D": {
+    "topo": 16.62,
+    "base": 44.62,
+    "esq": 81.25,
+    "dir": 101.25
+   },
+   "R": {
+    "topo": 35.25,
+    "base": 57.0,
+    "esq": 94.62,
+    "dir": 110.25
+   },
+   "E": {
+    "topo": 41.12,
+    "base": 67.62,
+    "esq": 104.88,
+    "dir": 123.5
+   }
+  },
+  "caveira": {
+   "topo": 46,
+   "base": 65,
+   "esq": 65,
+   "dir": 80,
+   "distancia_personagem": 4.12,
+   "distancia_copia_EN": 2.24,
+   "distancia_letras": {
+    "O": 2.12,
+    "D": 6.45,
+    "R": 13.75
+   }
+  },
+  "vaos": {
+   "P–O": {
+    "menor": 1.858,
+    "vao_medio": 4.56,
+    "linhas_comuns_px": 19.12
+   },
+   "O–D": {
+    "menor": 1.953,
+    "vao_medio": 3.322,
+    "linhas_comuns_px": 20.0
+   },
+   "D–R": {
+    "menor": 1.668,
+    "vao_medio": 3.566,
+    "linhas_comuns_px": 9.38
+   },
+   "R–E": {
+    "menor": 1.458,
+    "vao_medio": 3.889,
+    "linhas_comuns_px": 15.88
+   }
+  },
+  "margem_direita_E": 4.5,
+  "miolo": {
+   "massa_de_letra_px2": 229.8,
+   "px_brancos_no_icone": 200,
+   "px_brancos_no_cutin": 204
+  }
+ },
+ "retoques_do_Mike_aplicados": {
+  "A27m": {
+   "px": [
+    [
+     10,
+     60
+    ],
+    [
+     10,
+     61
+    ],
+    [
+     11,
+     63
+    ],
+    [
+     11,
+     64
+    ],
+    [
+     11,
+     65
+    ],
+    [
+     11,
+     66
+    ],
+    [
+     11,
+     67
+    ],
+    [
+     29,
+     54
+    ],
+    [
+     30,
+     54
+    ],
+    [
+     31,
+     54
+    ],
+    [
+     33,
+     54
+    ],
+    [
+     34,
+     54
+    ],
+    [
+     35,
+     54
+    ],
+    [
+     36,
+     54
+    ],
+    [
+     37,
+     54
+    ],
+    [
+     38,
+     54
+    ],
+    [
+     39,
+     54
+    ],
+    [
+     40,
+     54
+    ],
+    [
+     41,
+     54
+    ]
+   ],
+   "px_mudados": 19,
+   "erro_max_paleta": 3
+  },
+  "A27m2": [
+   {
+    "px": [
+     16,
+     93
+    ],
+    "onde": "topo do D",
+    "A27m": [
+     243,
+     0,
+     0,
+     192
+    ],
+    "referencia_rgb_sobre_preto": [
+     240.0,
+     0.0,
+     0.0
+    ],
+    "A27m2": [
+     239,
+     0,
+     0,
+     255
+    ],
+    "erro_paleta": 1.0
+   },
+   {
+    "px": [
+     43,
+     72
+    ],
+    "onde": "base do O",
+    "A27m": [
+     251,
+     173,
+     173,
+     255
+    ],
+    "referencia_rgb_sobre_preto": [
+     251.7,
+     191.7,
+     191.7
+    ],
+    "A27m2": [
+     252,
+     189,
+     189,
+     255
+    ],
+    "erro_paleta": 2.7
+   },
+   {
+    "px": [
+     43,
+     73
+    ],
+    "onde": "base do O",
+    "A27m": [
+     254,
+     243,
+     243,
+     255
+    ],
+    "referencia_rgb_sobre_preto": [
+     252.0,
+     201.0,
+     201.0
+    ],
+    "A27m2": [
+     252,
+     201,
+     201,
+     255
+    ],
+    "erro_paleta": 0.0
+   },
+   {
+    "px": [
+     43,
+     76
+    ],
+    "onde": "base do O",
+    "A27m": [
+     242,
+     14,
+     14,
+     255
+    ],
+    "referencia_rgb_sobre_preto": [
+     248.0,
+     107.0,
+     107.0
+    ],
+    "A27m2": [
+     248,
+     107,
+     107,
+     255
+    ],
+    "erro_paleta": 0.0
+   }
+  ]
+ },
+ "pequeno": {
+  "metodo": "records_pequenos.pequeno + na_paleta (base e paleta EN) + valores da redução linear BICUBIC só no miolo",
+  "caixa_letras": "[0:80, 50:128]",
+  "limiar_cobertura": 0.65,
+  "enquadramento": "48×48 em x 0; colunas 48–63 transparentes"
+ },
+ "cutin": {
+  "camada": "podre_pegou_limpo_02dez/camada_pegou.npz (sha256 3ea7cb81…)",
+  "composicao": "cut_pm = Pegou_pm + (1 − alfa)·matriz_pm",
+  "opacos": "bytes do cut aprovado (lote_final_c_30nov/D2/CUT_ORN149.png)",
+  "quantizacao": "paleta_refinada; cores dos opacos fixas",
+  "transparente": [
+   221,
+   0,
+   0,
+   0
+  ],
+  "B": {
+   "seis_px": [
+    [
+     127,
+     57,
+     58
+    ],
+    [
+     119,
+     125,
+     110
+    ],
+    [
+     117,
+     126,
+     110
+    ],
+    [
+     127,
+     67,
+     58
+    ],
+    [
+     127,
+     68,
+     19
+    ],
+    [
+     87,
+     127,
+     19
+    ]
+   ],
+   "quantizacao": "cinza-sombra (129,127,126,α) da paleta de A mais próximo; empate mantém"
+  }
+ },
+ "matriz_aprovada_artisticamente": {
+  "arquivo": "podre_lettering_J_A27m2_04dez/A27m2/ORN149_ornament_J_A27m2.png",
+  "sha256": "cbe8a72b81a359bec24cf04887d949ba44da742eec7894da1d94009255bb88ca",
+  "md5": "af4c623f9fef0055314d02c35f377d48"
+ },
+ "matriz_base_A27m3": {
+  "arquivo": "podre_lettering_J_A27m3_04dez/A27m3/ORN149_ornament_J_A27m3.png",
+  "sha256": "84d36b9ca4f5590c2b1ca51006a4f4401eb1bc419bc54bb02f19eeafee91cf90",
+  "md5": "871a5a95e091a44653685500787c518a"
+ },
+ "correcao_canais_A27m3": {
+  "criterio": "canais_podre_03dez.corrige (o da K3.2, sem alteração): média ponderada por alfa dos vizinhos 8-conexos de contorno vermelho puro (R ≥ 200, G e B ≤ 16, α ≥ 128), fora das letras e dos outros defeitos; cor existente mais próxima",
+  "regua_ROTTEN": {
+   "w < 3": 191,
+   "3 ≤ w < 4": 104,
+   "margem": 24
+  },
+  "px": [
+   {
+    "px": [
+     25,
+     72
+    ],
+    "onde": "canal P–O",
+    "classe_antes": "descontinuidade",
+    "largura_canal_px": 2.13,
+    "alfa_minimo_ROTTEN": 191,
+    "A27m2": [
+     242,
+     0,
+     0,
+     109
+    ],
+    "A27m3": [
+     239,
+     0,
+     0,
+     228
+    ],
+    "alvo_media_vizinhos": [
+     240.3,
+     0.0,
+     0.0,
+     227.5
+    ],
+    "erro_paleta": 1.3,
+    "vizinhos_de_contorno_vermelho_usados": [
+     {
+      "px": [
+       24,
+       72
+      ],
+      "rgba": [
+       243,
+       0,
+       0,
+       236
+      ]
+     },
+     {
+      "px": [
+       24,
+       73
+      ],
+      "rgba": [
+       239,
+       0,
+       0,
+       221
+      ]
+     },
+     {
+      "px": [
+       25,
+       73
+      ],
+      "rgba": [
+       239,
+       0,
+       0,
+       221
+      ]
+     },
+     {
+      "px": [
+       26,
+       71
+      ],
+      "rgba": [
+       240,
+       0,
+       0,
+       232
+      ]
+     }
+    ],
+    "J_transladada": [
+     239,
+     0,
+     0,
+     202
+    ],
+    "classe_depois": "fora dos canais (α ≥ limiar)"
+   },
+   {
+    "px": [
+     28,
+     69
+    ],
+    "onde": "canal P–O",
+    "classe_antes": "descontinuidade",
+    "largura_canal_px": 2.36,
+    "alfa_minimo_ROTTEN": 191,
+    "A27m2": [
+     239,
+     0,
+     0,
+     111
+    ],
+    "A27m3": [
+     239,
+     1,
+     0,
+     243
+    ],
+    "alvo_media_vizinhos": [
+     241.5,
+     2.5,
+     2.5,
+     244.4
+    ],
+    "erro_paleta": 2.5,
+    "vizinhos_de_contorno_vermelho_usados": [
+     {
+      "px": [
+       27,
+       70
+      ],
+      "rgba": [
+       239,
+       0,
+       0,
+       211
+      ]
+     },
+     {
+      "px": [
+       28,
+       68
+      ],
+      "rgba": [
+       243,
+       8,
+       8,
+       255
+      ]
+     },
+     {
+      "px": [
+       28,
+       70
+      ],
+      "rgba": [
+       243,
+       4,
+       4,
+       255
+      ]
+     },
+     {
+      "px": [
+       29,
+       68
+      ],
+      "rgba": [
+       239,
+       0,
+       0,
+       246
+      ]
+     },
+     {
+      "px": [
+       29,
+       69
+      ],
+      "rgba": [
+       243,
+       0,
+       0,
+       255
+      ]
+     }
+    ],
+    "J_transladada": [
+     240,
+     0,
+     0,
+     193
+    ],
+    "classe_depois": "fora dos canais (α ≥ limiar)"
+   },
+   {
+    "px": [
+     32,
+     84
+    ],
+    "onde": "canal O–D",
+    "classe_antes": "descontinuidade",
+    "largura_canal_px": 2.53,
+    "alfa_minimo_ROTTEN": 191,
+    "A27m2": [
+     241,
+     1,
+     1,
+     162
+    ],
+    "A27m3": [
+     243,
+     4,
+     4,
+     255
+    ],
+    "alvo_media_vizinhos": [
+     242.3,
+     4.7,
+     4.7,
+     255.0
+    ],
+    "erro_paleta": 0.7,
+    "vizinhos_de_contorno_vermelho_usados": [
+     {
+      "px": [
+       31,
+       85
+      ],
+      "rgba": [
+       242,
+       0,
+       0,
+       255
+      ]
+     },
+     {
+      "px": [
+       33,
+       83
+      ],
+      "rgba": [
+       242,
+       14,
+       14,
+       255
+      ]
+     },
+     {
+      "px": [
+       33,
+       84
+      ],
+      "rgba": [
+       243,
+       0,
+       0,
+       255
+      ]
+     }
+    ],
+    "J_transladada": [
+     241,
+     1,
+     1,
+     149
+    ],
+    "classe_depois": "fora dos canais (α ≥ limiar)"
+   },
+   {
+    "px": [
+     37,
+     98
+    ],
+    "onde": "canal D–R",
+    "classe_antes": "descontinuidade",
+    "largura_canal_px": 2.66,
+    "alfa_minimo_ROTTEN": 191,
+    "A27m2": [
+     239,
+     0,
+     0,
+     111
+    ],
+    "A27m3": [
+     244,
+     0,
+     1,
+     255
+    ],
+    "alvo_media_vizinhos": [
+     243.0,
+     2.0,
+     2.0,
+     255.0
+    ],
+    "erro_paleta": 2.0,
+    "vizinhos_de_contorno_vermelho_usados": [
+     {
+      "px": [
+       36,
+       98
+      ],
+      "rgba": [
+       243,
+       0,
+       0,
+       255
+      ]
+     },
+     {
+      "px": [
+       37,
+       99
+      ],
+      "rgba": [
+       243,
+       4,
+       4,
+       255
+      ]
+     },
+     {
+      "px": [
+       38,
+       97
+      ],
+      "rgba": [
+       243,
+       4,
+       4,
+       255
+      ]
+     },
+     {
+      "px": [
+       38,
+       99
+      ],
+      "rgba": [
+       243,
+       0,
+       0,
+       255
+      ]
+     }
+    ],
+    "J_transladada": [
+     239,
+     0,
+     0,
+     202
+    ],
+    "classe_depois": "fora dos canais (α ≥ limiar)"
+   },
+   {
+    "px": [
+     38,
+     98
+    ],
+    "onde": "canal D–R",
+    "classe_antes": "furo",
+    "largura_canal_px": 3.03,
+    "alfa_minimo_ROTTEN": 104,
+    "A27m2": [
+     239,
+     0,
+     0,
+     11
+    ],
+    "A27m3": [
+     242,
+     4,
+     5,
+     252
+    ],
+    "alvo_media_vizinhos": [
+     242.1,
+     2.0,
+     2.0,
+     250.8
+    ],
+    "erro_paleta": 3.0,
+    "vizinhos_de_contorno_vermelho_usados": [
+     {
+      "px": [
+       37,
+       99
+      ],
+      "rgba": [
+       243,
+       4,
+       4,
+       255
+      ]
+     },
+     {
+      "px": [
+       38,
+       97
+      ],
+      "rgba": [
+       243,
+       4,
+       4,
+       255
+      ]
+     },
+     {
+      "px": [
+       38,
+       99
+      ],
+      "rgba": [
+       243,
+       0,
+       0,
+       255
+      ]
+     },
+     {
+      "px": [
+       39,
+       97
+      ],
+      "rgba": [
+       239,
+       0,
+       0,
+       238
+      ]
+     }
+    ],
+    "J_transladada": [
+     235,
+     0,
+     0,
+     190
+    ],
+    "classe_depois": "fora dos canais (α ≥ limiar)"
+   }
+  ],
+  "canais": {
+   "resumo_A27m2": {
+    "boca_do_canal": 36,
+    "fio_largo": 20,
+    "descontinuidade": 4,
+    "transicao_contorno": 4,
+    "furo": 1
+   },
+   "resumo_A27m3": {
+    "boca_do_canal": 36,
+    "fio_largo": 20,
+    "transicao_contorno": 4
+   },
+   "defeitos_A27m3": [],
+   "px_isolados_alfa_lt_200_A27m2": [
+    {
+     "px": [
+      25,
+      72
+     ],
+     "rgba": [
+      242,
+      0,
+      0,
+      109
+     ],
+     "classe": "descontinuidade"
+    },
+    {
+     "px": [
+      28,
+      69
+     ],
+     "rgba": [
+      239,
+      0,
+      0,
+      111
+     ],
+     "classe": "descontinuidade"
+    },
+    {
+     "px": [
+      52,
+      108
+     ],
+     "rgba": [
+      239,
+      0,
+      0,
+      187
+     ],
+     "classe": "transicao_contorno"
+    },
+    {
+     "px": [
+      59,
+      105
+     ],
+     "rgba": [
+      243,
+      0,
+      0,
+      139
+     ],
+     "classe": "transicao_contorno"
+    }
+   ],
+   "px_isolados_alfa_lt_200_A27m3": [
+    {
+     "px": [
+      39,
+      98
+     ],
+     "rgba": [
+      241,
+      0,
+      0,
+      112
+     ],
+     "classe": "transicao_contorno"
+    },
+    {
+     "px": [
+      52,
+      108
+     ],
+     "rgba": [
+      239,
+      0,
+      0,
+      187
+     ],
+     "classe": "transicao_contorno"
+    },
+    {
+     "px": [
+      59,
+      105
+     ],
+     "rgba": [
+      243,
+      0,
+      0,
+      139
+     ],
+     "classe": "transicao_contorno"
+    }
+   ],
+   "ocorrencias_preservadas_identicas": true
+  }
+ },
+ "correcao_px_39_98": {
+  "criterio": "o mesmo da A27m3 (canais_podre_03dez.corrige, sem alteração): média ponderada por alfa dos vizinhos 8-conexos de contorno vermelho puro (R ≥ 200, G e B ≤ 16, α ≥ 128), fora das letras; cor existente mais próxima. O px entra na lista por autorização do Mike (pela régua ele é transição de contorno, não defeito)",
+  "px": [
+   {
+    "px": [
+     39,
+     98
+    ],
+    "onde": "canal D–R",
+    "classe_pela_regua": "transicao_contorno",
+    "largura_canal_px": 3.13,
+    "alfa_minimo_ROTTEN": 104,
+    "A27m3": [
+     241,
+     0,
+     0,
+     112
+    ],
+    "A27m4": [
+     239,
+     0,
+     0,
+     246
+    ],
+    "alvo_media_vizinhos": [
+     241.6,
+     1.4,
+     1.5,
+     245.2
+    ],
+    "erro_paleta": 2.6,
+    "vizinhos_de_contorno_vermelho_usados": [
+     {
+      "px": [
+       38,
+       97
+      ],
+      "rgba": [
+       243,
+       4,
+       4,
+       255
+      ]
+     },
+     {
+      "px": [
+       38,
+       98
+      ],
+      "rgba": [
+       242,
+       4,
+       5,
+       252
+      ]
+     },
+     {
+      "px": [
+       38,
+       99
+      ],
+      "rgba": [
+       243,
+       0,
+       0,
+       255
+      ]
+     },
+     {
+      "px": [
+       39,
+       97
+      ],
+      "rgba": [
+       239,
+       0,
+       0,
+       238
+      ]
+     },
+     {
+      "px": [
+       40,
+       97
+      ],
+      "rgba": [
+       239,
+       0,
+       0,
+       216
+      ]
+     },
+     {
+      "px": [
+       40,
+       98
+      ],
+      "rgba": [
+       243,
+       0,
+       0,
+       255
+      ]
+     }
+    ],
+    "J_transladada": [
+     239,
+     0,
+     0,
+     228
+    ],
+    "A27m2": [
+     241,
+     0,
+     0,
+     112
+    ],
+    "vizinhanca_3x3_A27m3": [
+     [
+      [
+       243,
+       4,
+       4,
+       255
+      ],
+      [
+       242,
+       4,
+       5,
+       252
+      ],
+      [
+       243,
+       0,
+       0,
+       255
+      ]
+     ],
+     [
+      [
+       239,
+       0,
+       0,
+       238
+      ],
+      [
+       241,
+       0,
+       0,
+       112
+      ],
+      [
+       246,
+       62,
+       62,
+       255
+      ]
+     ],
+     [
+      [
+       239,
+       0,
+       0,
+       216
+      ],
+      [
+       243,
+       0,
+       0,
+       255
+      ],
+      [
+       251,
+       164,
+       164,
+       255
+      ]
+     ]
+    ],
+    "vizinhanca_3x3_A27m4": [
+     [
+      [
+       243,
+       4,
+       4,
+       255
+      ],
+      [
+       242,
+       4,
+       5,
+       252
+      ],
+      [
+       243,
+       0,
+       0,
+       255
+      ]
+     ],
+     [
+      [
+       239,
+       0,
+       0,
+       238
+      ],
+      [
+       239,
+       0,
+       0,
+       246
+      ],
+      [
+       246,
+       62,
+       62,
+       255
+      ]
+     ],
+     [
+      [
+       239,
+       0,
+       0,
+       216
+      ],
+      [
+       243,
+       0,
+       0,
+       255
+      ],
+      [
+       251,
+       164,
+       164,
+       255
+      ]
+     ]
+    ],
+    "coluna_x98_alfa_y35_43_A27m4": [
+     255,
+     255,
+     255,
+     252,
+     246,
+     255,
+     255,
+     255,
+     255
+    ],
+    "linha_y39_alfa_x95_101_A27m4": [
+     255,
+     255,
+     238,
+     246,
+     255,
+     255,
+     255
+    ],
+    "alternativas": {
+     "escolhido (média dos vizinhos → cor existente)": {
+      "rgba": [
+       239,
+       0,
+       0,
+       246
+      ],
+      "dif_alfa_para_a_media_dos_vizinhos": 0.8,
+      "cor_existente": true
+     },
+     "alfa da J transladada": {
+      "rgba": [
+       239,
+       0,
+       0,
+       228
+      ],
+      "dif_alfa_para_a_media_dos_vizinhos": 17.2,
+      "cor_existente": true
+     },
+     "opaco (239,0,0,255)": {
+      "rgba": [
+       239,
+       0,
+       0,
+       255
+      ],
+      "dif_alfa_para_a_media_dos_vizinhos": 9.8,
+      "cor_existente": true
+     }
+    },
+    "ROTTEN_canais_mesma_largura": {
+     "largura": "3.0–3.5 px",
+     "px": 47,
+     "alfa_percentis": {
+      "0": 110.0,
+      "10": 177.4,
+      "25": 226.0,
+      "50": 247.0,
+      "75": 254.0
+     },
+     "opacos_255": 6,
+     "alfas_abaixo_de_255": [
+      110,
+      118,
+      149,
+      157,
+      172,
+      181,
+      181,
+      206,
+      206,
+      206,
+      225,
+      225,
+      227,
+      233,
+      233,
+      233,
+      233,
+      242,
+      242,
+      242,
+      242,
+      242,
+      245,
+      247,
+      251,
+      251,
+      251,
+      251,
+      251,
+      251,
+      251,
+      251,
+      252,
+      253,
+      254,
+      254,
+      254,
+      254,
+      254,
+      254,
+      254
+     ]
+    },
+    "motivo": "isolado na A27m3 (único alfa < 200 cercado de alfa ≥ 200 na região) depois do fechamento de (38,98) e (37,98); correção pedida pelo Mike",
+    "classe_depois": "fora dos canais (α ≥ 191)"
+   }
+  ],
+  "canais": {
+   "resumo_A27m3": {
+    "boca_do_canal": 36,
+    "fio_largo": 20,
+    "transicao_contorno": 4
+   },
+   "resumo_A27m4": {
+    "boca_do_canal": 36,
+    "fio_largo": 20,
+    "transicao_contorno": 3
+   },
+   "defeitos_A27m4": [],
+   "px_isolados_alfa_lt_200_A27m3": [
+    {
+     "px": [
+      39,
+      98
+     ],
+     "rgba": [
+      241,
+      0,
+      0,
+      112
+     ],
+     "classe": "transicao_contorno"
+    },
+    {
+     "px": [
+      52,
+      108
+     ],
+     "rgba": [
+      239,
+      0,
+      0,
+      187
+     ],
+     "classe": "transicao_contorno"
+    },
+    {
+     "px": [
+      59,
+      105
+     ],
+     "rgba": [
+      243,
+      0,
+      0,
+      139
+     ],
+     "classe": "transicao_contorno"
+    }
+   ],
+   "px_isolados_alfa_lt_200_A27m4": [
+    {
+     "px": [
+      52,
+      108
+     ],
+     "rgba": [
+      239,
+      0,
+      0,
+      187
+     ],
+     "classe": "transicao_contorno"
+    },
+    {
+     "px": [
+      59,
+      105
+     ],
+     "rgba": [
+      243,
+      0,
+      0,
+      139
+     ],
+     "classe": "transicao_contorno"
+    }
+   ],
+   "ocorrencias_preservadas_identicas": true
+  }
+ }
+}
