@@ -1,0 +1,145 @@
+CONTINUIDADE DO TRABALHO — APÓS A AUDITORIA DE 06/12
+(mensagem do Mike recebida em 06/12/2026, depois do relatório A–M da etapa D; cópia fiel para continuidade em outra conta)
+
+Este é um complemento ao trabalho anterior. Continue o que estiver fazendo, preserve todo o progresso e não reinicie nenhuma etapa já concluída.
+Li seu relatório completo. Os problemas encontrados demonstram que ainda precisamos avançar significativamente na auditoria, na integração e na conclusão dos dois discos.
+Não quero que o trabalho fique paralisado enquanto aguarda minhas decisões sobre candidatas gráficas.
+
+1. ESCOLHER e USAR?
+Mantenha ESCOLHER como minha preferência terminológica, em conjunto com USAR?.
+Antes de escolher entre N1, N2 e N4, quero receber as folhas comparativas completas.
+Compare especialmente: Altura das letras em relação ao original. Peso e espessura dos traços. Efeito de embaçado e suavização. Vazados internos. Borda de 1 px. Sombra. Meios-tons. Legibilidade em resolução nativa. Coerência entre D1 e D2. Consistência entre ESCOLHER e USAR?.
+Não quero que o C pareça um G, que o S pareça um cifrão ou que a interrogação pareça um 7.
+Mesmo quando uma ambiguidade existe no original, tente encontrar uma solução que preserve seu estilo gráfico sem prejudicar a leitura em português.
+Você tem liberdade para refinar a construção das letras, desde que não descarte as candidatas anteriores.
+Investigue também o reaproveitamento dos círculos originais do JP no D2 para eliminar o miolo rosado do botão quadrado, preservando as particularidades dos ícones e seus estados de animação.
+
+2. PRIORIDADE ALTA — AG11 e as 2.567 unidades ausentes
+Esse achado é especialmente preocupante.
+Não quero que a tradução dependa permanentemente de textos já integrados em uma ISO anterior.
+O projeto precisa ser reproduzível a partir dos arquivos-fonte, das traduções documentadas e das ferramentas de construção.
+Investigue integralmente: A pendência A6. As reservas revisadas na F13. As 137 cenas afetadas. As 2.567 unidades ausentes. A correspondência entre as reservas, os arquivos de cena e o conteúdo efetivamente integrado na F14. As diferenças entre F13, F14 e a ISO atual. O comportamento de construir.py diante de unidades sem PT. O mecanismo de fallback para o inglês.
+Prepare uma importação experimental em uma cópia isolada dos arquivos de cena.
+Garanta que cada unidade seja associada ao identificador, bloco, personagem e contexto corretos.
+Não sobrescreva traduções existentes ou revisadas.
+Preserve integralmente: Quebras de linha. Códigos de controle. Identificadores. Referências. Nomes. Comandos de cena. Ramificações. Decisões linguísticas anteriores.
+Prepare uma validação que demonstre se uma construção independente da F14 consegue recuperar as 2.567 traduções corretamente.
+Não formalize a importação nem substitua os arquivos-fonte vigentes antes da minha aprovação.
+
+3. PRIORIDADE ALTA — Blocos 104 e falas japonesas
+A descoberta de que o extrator ignorava um tipo inteiro de bloco precisa ser investigada além das 18 falas identificadas.
+Não quero corrigir somente as falas que apareceram na minha captura.
+Audite todos os tipos de blocos existentes nos dois discos e compare com os tipos efetivamente tratados pelo extrator.
+Verifique: Todas as ocorrências do tipo 104. Outros tipos eventualmente ignorados. Falas condicionais. Ramificações alternativas. Nomes de personagens. Mensagens do sistema. Textos associados a saves. Histórico de diálogos. Falas não acessíveis no percurso principal. Conteúdo exclusivo de determinadas escolhas, Records ou rotas.
+Prepare uma versão experimental do extrator que trate corretamente os blocos identificados.
+Execute testes de regressão e verificações de ida e volta para garantir que a nova extração não prejudique cenas anteriormente traduzidas.
+Revise as 18 traduções propostas e confirme os nomes e a terminologia pelo glossário.
+Teste os ramos A, B e C no PPSSPP, utilizando ambientes e cartões de memória isolados, sem modificar meus saves pessoais.
+Não substitua os scripts vigentes antes de apresentar as evidências e receber minha aprovação.
+
+4. Sim/Não no executável
+Quero resolver definitivamente as opções japonesas.
+Prepare uma solução experimental em cópia isolada do EBOOT para: はい → Sim. いいえ → Não.
+Confira os dois discos.
+Investigue codificação, tamanho em bytes, espaço disponível, terminadores, referências e eventuais compartilhamentos das mesmas strings.
+Não faça uma substituição indiscriminada de bytes.
+Confira todas as janelas que utilizam essas opções e os diferentes estados de seleção.
+Preserve a lógica dos comandos e o comportamento da interface.
+Você está autorizado a investigar e preparar cópias experimentais, mas não a substituir os executáveis vigentes.
+Investigue também o formato das datas dos saves. Avalie a possibilidade de utilizar DD/MM/AAAA sem comprometer a largura disponível ou o funcionamento do sistema.
+
+5. Dicas sobrepondo os ícones — AG06
+A sobreposição em praticamente todas as páginas dos dois discos precisa ser corrigida.
+Prepare uma revisão sistemática das 80 páginas do D1 e das 77 páginas do D2.
+Respeite a área reservada ao ícone, conforme o original japonês.
+Não permita que nenhuma linha invada essa área.
+Utilize a régua de largura calibrada e as capturas reais do jogo.
+A requebra precisa preservar: Sentido original. Naturalidade em português. Terminologia. Informações importantes. Pontuação. Legibilidade. Hierarquia. Limites horizontais e verticais. Quantidade de linhas comportada pela tela.
+Nas cinco páginas que exigem compactação, trabalhe cuidadosamente a redação.
+Não simplesmente apague informações para fazer o texto caber.
+Prepare uma tabela completa com texto anterior, texto revisado, medidas, motivo da alteração e simulação visual.
+
+6. Problema de transparência nas outras 90 texturas
+Quero investigar o alcance completo do problema dos pixels transparentes com RGB preto.
+Não aplique uma substituição global indiscriminada.
+O fato de uma textura possuir pixels transparentes pretos não significa automaticamente que apresente um defeito visível.
+Classifique cada ocorrência: Artefato confirmado no jogo. Artefato confirmado em simulação. Risco potencial. Característica original. Transparência sem impacto visual. Caso que exige investigação adicional.
+Compare com JP e EN.
+Investigue a filtragem bilinear, as bordas e a interação dos texels transparentes com os pixels visíveis.
+Prepare correções experimentais somente onde houver justificativa.
+Garanta que a correção não substitua uma linha escura por uma linha branca indevida sobre fundos escuros.
+Inclua o NOVO e os dois estados do USOU!! nessa investigação.
+
+7. Riscos abaixo de "pressione start" e "Ir"
+Entendi que esses riscos também existem no original japonês.
+Entretanto, não quero preservá-los automaticamente apenas por serem defeitos herdados.
+Investigue uma solução segura que elimine esses riscos sem alterar: Lettering. Ícones. Dimensões. Posicionamento. Animações. Composição. Funcionamento da interface.
+Confira possíveis efeitos da diferença entre as 40 linhas efetivas e as 64 declaradas.
+Prepare candidatas experimentais, se houver uma solução tecnicamente segura.
+
+8. USOU!! grande e pequeno
+A confirmação de que a pulsação corresponde ao original é importante, mas não encerra a avaliação artística.
+Minha observação também dizia respeito ao refinamento do lettering.
+Quero que os dois estados sejam parelhados, assim como SET!! grande e pequeno.
+Avalie: Desenho dos glifos. Peso. Proporções. Suavização. Espaçamentos. Contornos. Integração com a explosão vermelha. Pontos de exclamação. Linha escura à direita. Coerência durante a pulsação de 250 ms.
+Prepare comparações quadro a quadro e em velocidade normal.
+Preserve minha versão anterior como controle.
+
+9. Indicadores de modo e faixa do Histórico
+Continue com as candidatas de alinhamento dos indicadores de modo nos dois discos.
+A base do texto deve acompanhar a referência original do quadrado amarelo.
+Confira novamente todas as variantes em resolução nativa e no jogo quando houver uma ISO experimental apropriada.
+Quanto ao Histórico, prepare a solução do D2 utilizando o padrão já corrigido no D1, incluindo "Trocar exibição".
+Verifique os quatro textos envolvidos e suas margens reais.
+Não quero elementos escapando da faixa amarela.
+
+10. ORN149
+Preserve integralmente a A27m4.
+O trabalho artístico está encerrado e os testes dentro do PPSSPP já foram realizados.
+Mantenha as capturas, vídeos, relatórios e save states dos três formatos.
+Quero receber as evidências visuais para minha conferência final.
+Não reabra a arte do PODRE sem uma solicitação minha.
+
+11. Auditoria global e conclusão de 100% do jogo
+A matriz de cobertura é um bom começo, mas ainda estamos longe de uma cobertura completa dentro do jogo.
+Continue jogando autonomamente e ampliando a auditoria dos dois discos.
+Explore: Todas as rotas. Todos os finais. Todas as escolhas. Ramificações condicionais. Records e Réplicas. Dicas. Galerias. Extras. Opções. Conexão. Instalação. Histórico. Menus de sistema. Telas de save e load. Créditos. Conteúdo desbloqueável. Conteúdo dependente de saves anteriores. Telas e funções ainda não visitadas.
+Cruze a exploração no PPSSPP com a análise estrutural dos arquivos do jogo.
+Não considere uma cena integralmente validada apenas porque seu identificador aparece em um registro de teste.
+Separe na matriz: Conteúdo inventariado. Conteúdo extraído. Conteúdo traduzido. Conteúdo revisado. Conteúdo integrado. Conteúdo tecnicamente validado. Conteúdo efetivamente visitado. Conteúdo integralmente validado no jogo.
+Quero descobrir problemas que ainda não encontrei pessoalmente.
+Não se limite às minhas capturas ou às 23 ocorrências já registradas.
+
+12. Pendências antigas
+Não abandone: ORN120. ORN126. bd_thelp01. As 14 candidatas de degraus nos balões. A6. Demais pendências registradas.
+Continue avançando em todas as etapas que não dependam de uma decisão minha.
+
+13. Disco 1
+A auditoria demonstrou que o D1 entregue ainda possui problemas.
+Não considero que ele deva ser ignorado apenas por ter sido anteriormente considerado concluído.
+Você está autorizado a investigar, preparar candidatas e planejar correções experimentais para o D1.
+Preserve integralmente a entrega atual, as ISOs e os recursos vigentes.
+Quero que os dois discos alcancem o mesmo padrão final de qualidade.
+
+14. Autonomia e continuidade
+Não pare todo o trabalho porque alguma candidata depende da minha aprovação.
+Registre a decisão pendente e avance nas demais tarefas autorizadas.
+Priorize problemas estruturais, riscos de perda de traduções, japonês remanescente e defeitos comprovados.
+Agrupe as decisões para minha avaliação, evitando interrupções constantes.
+Continue documentando imediatamente cada avanço em: CLAUDE.md. STATUS. HANDOFF. CHECKPOINT. PROMPT_RETOMADA. REPASSE_COMPLETO. INDICE_PENDENCIAS. OCORRENCIAS. Matriz de cobertura. Relatórios técnicos específicos.
+Preserve todas as referências, scripts, candidatas, capturas e save states necessários à continuidade em outra conta.
+Atualize o checkpoint durante operações longas, e não somente quando terminar tudo.
+
+15. Espaço em disco e próximas ISOs
+O espaço livre informado é de apenas 3,5 GB.
+Evite duplicações desnecessárias.
+Antes de gerar novas ISOs, verifique o espaço necessário, incluindo os arquivos temporários da construção.
+Não apague meus downloads, arquivos pessoais, ISOs anteriores, referências ou históricos.
+Planeje agrupar correções compatíveis em uma mesma ISO experimental para evitar gerar sucessivas imagens completas sem necessidade.
+A geração de novas ISOs e a integração definitiva continuam dependendo da minha autorização.
+
+16. Objetivo final
+Quero alcançar: 100% da tradução textual. 100% da tradução gráfica. 100% da integração. 100% da reprodutibilidade da construção. 100% da cobertura do conteúdo jogável. Validação efetiva dos dois discos dentro do PPSSPP.
+Não confunda percentuais de recursos concluídos com a conclusão integral do projeto.
+Continue trabalhando. Não reinicie etapas concluídas, não negligencie nenhuma pendência e não interrompa o projeto inteiro enquanto espera minhas escolhas gráficas. Prepare soluções experimentais, amplie a cobertura, investigue os problemas estruturais e mantenha toda a documentação atualizada.
+Não formalize correções, substitua arquivos vigentes ou altere ISOs e executáveis definitivos sem minha autorização.

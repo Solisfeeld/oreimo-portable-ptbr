@@ -1,0 +1,281 @@
+{
+ "alinhar_base_d1": {
+  "rc": 0,
+  "fim": [
+   "  sem_EN       36  (0.2%)",
+   "  realocado?      2  (0.0%)",
+   "Nomes aprendidos: 38 -> /home/mike/Documentos/Oreimo/build/e2_extrator_104/base/traducao/disco1/nomes_aprendidos.tsv"
+  ]
+ },
+ "alinhar_t104_d1": {
+  "rc": 0,
+  "fim": [
+   "  sem_EN       36  (0.2%)",
+   "  realocado?      2  (0.0%)",
+   "Nomes aprendidos: 38 -> /home/mike/Documentos/Oreimo/build/e2_extrator_104/t104/traducao/disco1/nomes_aprendidos.tsv"
+  ]
+ },
+ "R1_d1_base_x_t104": {
+  "unidades_novas": 0,
+  "novas": [],
+  "mudadas": [],
+  "n_mudadas": 0,
+  "sumidas": []
+ },
+ "R2_d1_oficial_x_base": {
+  "novas": 0,
+  "n_mudadas": 0,
+  "mudadas_exemplos": [],
+  "sumidas": []
+ },
+ "alinhar_base_d2": {
+  "rc": 0,
+  "fim": [
+   "  id        13519  (71.2%)",
+   "  seq        5467  (28.8%)",
+   "Nomes aprendidos: 75 -> /home/mike/Documentos/Oreimo/build/e2_extrator_104/base/traducao/disco2/nomes_aprendidos.tsv"
+  ]
+ },
+ "alinhar_t104_d2": {
+  "rc": 0,
+  "fim": [
+   "  id        13537  (71.2%)",
+   "  seq        5469  (28.8%)",
+   "Nomes aprendidos: 75 -> /home/mike/Documentos/Oreimo/build/e2_extrator_104/t104/traducao/disco2/nomes_aprendidos.tsv"
+  ]
+ },
+ "R1_d2_base_x_t104": {
+  "unidades_novas": 20,
+  "novas": [
+   [
+    "_AASTARTPOINT",
+    8,
+    104
+   ],
+   [
+    "_AASTARTPOINT",
+    19,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    240,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    242,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    248,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    249,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    251,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    258,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    261,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    263,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    266,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    271,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    277,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    279,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    281,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    287,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    289,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    295,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    302,
+    104
+   ],
+   [
+    "_AKYO_0000A",
+    304,
+    104
+   ]
+  ],
+  "mudadas": [],
+  "n_mudadas": 0,
+  "sumidas": []
+ },
+ "R2_d2_oficial_x_base": {
+  "novas": 0,
+  "n_mudadas": 0,
+  "mudadas_exemplos": [],
+  "sumidas": []
+ },
+ "traducoes_postas_t104": [
+  240,
+  242,
+  248,
+  249,
+  251,
+  258,
+  261,
+  263,
+  266,
+  271,
+  277,
+  279,
+  281,
+  287,
+  289,
+  295,
+  302,
+  304
+ ],
+ "R3_d1_obj_t104_diferente_da_base": [],
+ "R5_d1_obj_base_igual_ref": {
+  "iguais": 295,
+  "total": 299,
+  "diferentes": [
+   "BKIR_0107A",
+   "CKUR_0178A",
+   "EMAN_0015A",
+   "EMAN_0041A"
+  ],
+  "fallback_jp_base": 0,
+  "fallback_jp_t104": 0
+ },
+ "R3_d2_obj_t104_diferente_da_base": [
+  "_AKYO_0000A"
+ ],
+ "R5_d2_obj_base_igual_ref": {
+  "iguais": 131,
+  "total": 269,
+  "diferentes": [
+   "_BKIR_0026A",
+   "_BKIR_0027A",
+   "_BKIR_0028A",
+   "_BKIR_0029A",
+   "_BKIR_0030T",
+   "_BKIR_0031A",
+   "_BKIR_0040B",
+   "_CKUR_0000A",
+   "_CKUR_0003A",
+   "_CKUR_0013A",
+   "_CKUR_0014A",
+   "_CKUR_0015A",
+   "_CKUR_0016T",
+   "_CKUR_0017A",
+   "_CKUR_0017B",
+   "_CKUR_0018A",
+   "_CKUR_0018B",
+   "_CKUR_0020T",
+   "_DSAO_0008A",
+   "_DSAO_0009A",
+   "_DSAO_0012A",
+   "_DSAO_0017A",
+   "_DSAO_0019A",
+   "_DSAO_0030A",
+   "_DSAO_0031A",
+   "_EMAN_0027A",
+   "_FAYA_0000A",
+   "_FAYA_0001A",
+   "_FAYA_0002A",
+   "_FAYA_0003A"
+  ],
+  "fallback_jp_base": 2567,
+  "fallback_jp_t104": 2569
+ },
+ "R4_AKYO_0000A": {
+  "blocos_base": 1128,
+  "blocos_t104": 1128,
+  "tipos_iguais": true,
+  "blocos_mudados": [
+   240,
+   242,
+   248,
+   249,
+   251,
+   258,
+   261,
+   263,
+   266,
+   271,
+   277,
+   279,
+   281,
+   287,
+   289,
+   295,
+   302,
+   304
+  ],
+  "iguais_aos_18": true,
+  "textos": [
+   "Kiririn「Ei～, acabei de dar uma olhada, mas não achei＿os dados salvos do anterior, hein?」",
+   "Kiririn「Você... jogou mesmo, né?」",
+   "Kuronyan「Concluir que ele não jogou só porque os dados＿salvos não foram encontrados é precipitado.」",
+   "Kuronyan「Se ele diz que já jogou, acredite nele.」",
+   "Kiririn「Tá bom～.」",
+   "Kiririn「Então tá, é isso aí.」",
+   "Kiririn「......Opa, é verdade. Os dados salvos do anterior＿tão aqui, ó～.」",
+   "Kuronyan「Então você também jogou o anterior＿direitinho. Obrigada.」",
+   "Kiririn「Então tá, é isso aí.」",
+   "Kiririn「Caramba!? Você completou tudo!!」",
+   "Kuronyan「......Ora, é mesmo?」",
+   "Kiririn「Sério, sério. Olha só, ó.」",
+   "Kuronyan「......Impressionante.」",
+   "Kuronyan「Você se esforçou muito. Você, sim, é um verdadeiro＿mestre das irmãzinhas.」",
+   "Kiririn「Hum... Só vou falar uma vez, então escuta bem, viu?」",
+   "Kiririn「Valeu, Aniki.」",
+   "Kuronyan「Não deixe de tentar completar este aqui também.」",
+   "Kiririn「Então tá, é isso aí.」"
+  ]
+ }
+}

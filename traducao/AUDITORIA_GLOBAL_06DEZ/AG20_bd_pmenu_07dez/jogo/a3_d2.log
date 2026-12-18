@@ -1,0 +1,21 @@
+[a3_exp] manifesto experimental EXP_AG20_D2 = /home/mike/Documentos/Oreimo/traducao/AUDITORIA_GLOBAL_06DEZ/AG20_bd_pmenu_07dez/MANIFESTO_TESTE_AG20_D2.tsv sha256 57b7db09be492bcf…
+{
+ "modo": "aplicacao",
+ "disco": "2",
+ "iso_base": "build/iso_teste/Oreimo_D2_TESTE_EXP_posA6_E5_07dez.iso",
+ "manifesto": "traducao/AUDITORIA_GLOBAL_06DEZ/AG20_bd_pmenu_07dez/MANIFESTO_TESTE_AG20_D2.tsv",
+ "filtro": "bd_pmenu",
+ "linhas_do_disco": 1,
+ "entram": 1,
+ "fora_por_estado": 0,
+ "chaves_prontas": 1,
+ "entradas_resdat": 1,
+ "entradas_first": 0,
+ "entradas_ja_iguais": 0,
+ "arquivos_iso_alterados": [
+  "/PSP_GAME/INSDIR/RES.DAT",
+  "/PSP_GAME/USRDIR/first.dat"
+ ],
+ "resultado": "OK"
+}
+ISO de teste: build/iso_teste/Oreimo_D2_teste_AG20_07dez.iso · recuperação: build/iso_teste/Oreimo_D2_teste_AG20_07dez_recuperacao

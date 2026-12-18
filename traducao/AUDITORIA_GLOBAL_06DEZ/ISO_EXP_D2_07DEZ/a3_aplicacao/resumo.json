@@ -1,0 +1,26 @@
+{
+ "modo": "aplicacao",
+ "disco": "2",
+ "iso_base": "build/iso_teste/Oreimo_D2_posA6_base_07dez.iso",
+ "manifesto": "traducao/AUDITORIA_GLOBAL_06DEZ/ISO_EXP_D2_07DEZ/MANIFESTO_EXP_E5_D2_07DEZ.tsv",
+ "filtro": null,
+ "linhas_do_disco": 239,
+ "entram": 234,
+ "fora_por_estado": 5,
+ "chaves_prontas": 239,
+ "entradas_resdat": 374,
+ "entradas_first": 4,
+ "entradas_ja_iguais": 0,
+ "arquivos_iso_alterados": [
+  "/PSP_GAME/ICON0.PNG",
+  "/PSP_GAME/INSDIR/FONTE.PGF",
+  "/PSP_GAME/INSDIR/ICON0.PNG",
+  "/PSP_GAME/INSDIR/PIC1.PNG",
+  "/PSP_GAME/INSDIR/RES.DAT",
+  "/PSP_GAME/PIC1.PNG",
+  "/PSP_GAME/USRDIR/envpsp.dat",
+  "/PSP_GAME/USRDIR/first.dat"
+ ],
+ "divergencias": [],
+ "resultado": "OK"
+}

@@ -1,0 +1,14 @@
+102 {"main_regerado_px_dif": 0, "main_base": "en", "main_cores_fora_paleta_base": 0, "main_cores": 182, "cut_topo_vs_ornamento_px_dif": 7996, "cut_topo_dif_max": 31, "cut_vs_18nov_px_mudados": 1286, "cut_vs_18nov_linhas": [78, 123], "JP_cut_topo_vs_orn_px_dif": 5713, "cut_cores": 256, "dims": [[128, 128], [48, 64], [128, 128]]}
+103 {"main_regerado_px_dif": 0, "main_base": "en", "main_cores_fora_paleta_base": 0, "main_cores": 181, "cut_topo_vs_ornamento_px_dif": 7804, "cut_topo_dif_max": 91, "cut_vs_18nov_px_mudados": 1294, "cut_vs_18nov_linhas": [78, 123], "JP_cut_topo_vs_orn_px_dif": 3310, "cut_cores": 256, "dims": [[128, 128], [48, 64], [128, 128]]}
+120 {"main_regerado_px_dif": 0, "main_base": "en", "main_cores_fora_paleta_base": 0, "main_cores": 220, "cut_topo_vs_ornamento_px_dif": 4743, "cut_topo_dif_max": 89, "cut_vs_18nov_px_mudados": 1263, "cut_vs_18nov_linhas": [78, 123], "JP_cut_topo_vs_orn_px_dif": 5350, "cut_cores": 256, "dims": [[128, 128], [48, 64], [128, 128]]}
+149 {"main_base": "arte do Mike (script próprio)", "main_cores": 256, "cut_topo_vs_ornamento_px_dif": 4811, "cut_topo_dif_max": 48, "cut_vs_18nov_px_mudados": 1259, "cut_vs_18nov_linhas": [78, 123], "JP_cut_topo_vs_orn_px_dif": 3780, "cut_cores": 256, "dims": [[128, 128], [48, 64], [128, 128]]}
+---- topo (linhas 0-65): diferença pré-mult. cut-in × ícone (PT final vs JP original)
+102 PT: média 0.92 p99 5.0 máx 19 >8: 32 | JP: média 1.29 p99 10.0 máx 34 >8: 135 | EN: média 1.09 p99 9.0 máx 25 >8: 101
+103 PT: média 1.07 p99 6.0 máx 13 >8: 41 | JP: média 0.90 p99 10.9 máx 34 >8: 135 | EN: média 0.89 p99 10.0 máx 35 >8: 109
+120 PT: média 0.55 p99 8.3 máx 31 >8: 88 | JP: média 2.31 p99 18.7 máx 65 >8: 345 | EN: média 1.35 p99 22.2 máx 63 >8: 352
+149 PT: média 1.34 p99 9.0 máx 18 >8: 211 | JP: média 1.53 p99 11.2 máx 24 >8: 210 | EN: média 1.39 p99 11.7 máx 76 >8: 254
+---- pequeno 48×48 × redução LANCZOS do ícone (pré-mult.)
+102 PT: média 4.08 p99 26.0 | JP: média 2.61 p99 25.0 | EN: média 5.86 p99 42.0
+103 PT: média 4.42 p99 29.0 | JP: média 2.47 p99 22.0 | EN: média 4.66 p99 37.0
+120 PT: média 8.61 p99 45.0 | JP: média 7.12 p99 32.0 | EN: média 13.91 p99 71.0
+149 PT: média 1.93 p99 10.0 | JP: média 3.62 p99 18.0 | EN: média 10.57 p99 55.0

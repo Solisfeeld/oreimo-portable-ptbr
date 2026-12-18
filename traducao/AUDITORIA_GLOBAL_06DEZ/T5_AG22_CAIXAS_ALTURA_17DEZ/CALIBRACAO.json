@@ -1,0 +1,636 @@
+{
+ "pe_caixa_normal_3_linhas": 272,
+ "modelo": {
+  "K": 0.78,
+  "linhas_de_base": [
+   226.0,
+   247.0,
+   268.0
+  ],
+  "desce_por_escala": 13.0,
+  "x_1a_linha": 57.0,
+  "x_continuacao": "71.0 - 11.0*(N/100-1)",
+  "fator_ampliado": 0.97,
+  "incerteza": "posição ±3 px e tamanho ±2 % por trecho (medição por correlação nas 4 capturas)"
+ },
+ "casos": {
+  "GSEN_0025A_20": {
+   "captura": "traducao/AUDITORIA_GLOBAL_06DEZ/AG22_altura_escala_07dez/AG22_GSEN0025A_bloco20_cortada_EXP_sw1x.png",
+   "jp": "誰にも……＿｛150：瀬菜ちゃんをやれるわけがあるかあああ！！｝  (Akagi; 2 linhas: 100+150 = 250)",
+   "validacao": {
+    "erro_medio_px": 17.01,
+    "px_dif_maior_48": 21.19,
+    "estilo": {
+     "sombra_desloc": [
+      1,
+      1
+     ],
+     "fill": [
+      246.0,
+      244.0,
+      238.0
+     ],
+     "sombra": [
+      62.0,
+      56.0,
+      54.0
+     ],
+     "a_sombra": 0.85
+    },
+    "geometria_real_x_sim": [
+     {
+      "linha": 1,
+      "topo": [
+       213,
+       214
+      ],
+      "pe": [
+       235,
+       237
+      ],
+      "esq": [
+       66,
+       66
+      ],
+      "dir": [
+       372,
+       370
+      ]
+     },
+     {
+      "linha": 2,
+      "topo": [
+       236,
+       237
+      ],
+      "pe": [
+       261,
+       258
+      ],
+      "esq": [
+       67,
+       66
+      ],
+      "dir": [
+       274,
+       271
+      ]
+     },
+     {
+      "linha": 3,
+      "topo": [
+       255,
+       256
+      ],
+      "pe": [
+       271,
+       271
+      ],
+      "esq": [
+       64,
+       67
+      ],
+      "dir": [
+       227,
+       224
+      ]
+     }
+    ],
+    "maior_desvio_geometrico_px": 3
+   },
+   "pe_tinta_atual_sim": 280,
+   "pe_caixa_normal": 272,
+   "variantes": {
+    "A": {
+     "rotulo": "A: ¶ antes do trecho ampliado (escala 150 mantida)",
+     "caixas": [
+      {
+       "linhas": [
+        "Pra ninguém......"
+       ],
+       "alturas": [
+        100
+       ],
+       "total": 100,
+       "pe_tinta_sim": 230,
+       "margem_px_sim": 42,
+       "juizo": "folga"
+      },
+      {
+       "linhas": [
+        "｛150：como é que eu vou entregar｝",
+        "｛150：a Sena-chan pra alguéééém!!｝"
+       ],
+       "alturas": [
+        150,
+        150
+       ],
+       "total": 300,
+       "pe_tinta_sim": 259,
+       "margem_px_sim": 13,
+       "juizo": "folga"
+      }
+     ]
+    },
+    "B": {
+     "rotulo": "B: trecho ampliado a 110 (1 caixa)",
+     "caixas": [
+      {
+       "linhas": [
+        "Pra ninguém...... ｛110：como é que eu vou entregar｝",
+        "｛110：a Sena-chan pra alguéééém!!｝"
+       ],
+       "alturas": [
+        110,
+        110
+       ],
+       "total": 220,
+       "pe_tinta_sim": 252,
+       "margem_px_sim": 20,
+       "juizo": "folga"
+      }
+     ]
+    },
+    "X": {
+     "rotulo": "não resolve: ＿ como no JP (1 caixa, 400)",
+     "caixas": [
+      {
+       "linhas": [
+        "Pra ninguém......",
+        "｛150：como é que eu vou entregar｝",
+        "｛150：a Sena-chan pra alguéééém!!｝"
+       ],
+       "alturas": [
+        100,
+        150,
+        150
+       ],
+       "total": 400,
+       "pe_tinta_sim": 280,
+       "margem_px_sim": -8,
+       "juizo": "PASSA 8 px do padrão (corta)"
+      }
+     ]
+    }
+   }
+  },
+  "JDAI_0003A_254": {
+   "captura": "testes/visuais/etapaE_09dez/s102_d2_jdair1/capturas/f__JDAI_0003A_0254_a.png",
+   "jp": "｛135：嫌なものは嫌だと言え。＿大事なことは、必ず言葉で伝えるのだ！｝  (Daisuke; 2 linhas: 135+135 = 270; @528 é igual)",
+   "validacao": {
+    "erro_medio_px": 19.95,
+    "px_dif_maior_48": 20.6,
+    "estilo": {
+     "sombra_desloc": [
+      1,
+      1
+     ],
+     "fill": [
+      246.0,
+      244.0,
+      238.0
+     ],
+     "sombra": [
+      62.0,
+      56.0,
+      54.0
+     ],
+     "a_sombra": 0.85
+    },
+    "geometria_real_x_sim": [
+     {
+      "linha": 1,
+      "topo": [
+       214,
+       214
+      ],
+      "pe": [
+       237,
+       235
+      ],
+      "esq": [
+       66,
+       66
+      ],
+      "dir": [
+       334,
+       342
+      ]
+     },
+     {
+      "linha": 2,
+      "topo": [
+       234,
+       236
+      ],
+      "pe": [
+       258,
+       256
+      ],
+      "esq": [
+       72,
+       68
+      ],
+      "dir": [
+       361,
+       359
+      ]
+     },
+     {
+      "linha": 3,
+      "topo": [
+       254,
+       256
+      ],
+      "pe": [
+       271,
+       271
+      ],
+      "esq": [
+       72,
+       68
+      ],
+      "dir": [
+       193,
+       191
+      ]
+     }
+    ],
+    "maior_desvio_geometrico_px": 8
+   },
+   "pe_tinta_atual_sim": 277,
+   "pe_caixa_normal": 272,
+   "variantes": {
+    "A": {
+     "rotulo": "A: ¶ na quebra do JP (escala 135 mantida)",
+     "caixas": [
+      {
+       "linhas": [
+        "｛135：O que é ruim, diga que é ruim.｝"
+       ],
+       "alturas": [
+        135
+       ],
+       "total": 135,
+       "pe_tinta_sim": 236,
+       "margem_px_sim": 36,
+       "juizo": "folga"
+      },
+      {
+       "linhas": [
+        "｛135：O que é importante, diga sempre｝",
+        "｛135：com palavras!｝"
+       ],
+       "alturas": [
+        135,
+        135
+       ],
+       "total": 270,
+       "pe_tinta_sim": 256,
+       "margem_px_sim": 16,
+       "juizo": "folga"
+      }
+     ]
+    },
+    "B": {
+     "rotulo": "B: escala 110 (1 caixa)",
+     "caixas": [
+      {
+       "linhas": [
+        "｛110：O que é ruim, diga que é ruim.｝",
+        "｛110：O que é importante, diga sempre com palavras!｝"
+       ],
+       "alturas": [
+        110,
+        110
+       ],
+       "total": 220,
+       "pe_tinta_sim": 252,
+       "margem_px_sim": 20,
+       "juizo": "folga"
+      }
+     ]
+    }
+   }
+  },
+  "GSEN_0016A_57": {
+   "captura": "testes/visuais/etapaE_08dez/s120_d2cobr11/capturas/alvo__GSEN_0016A_0058_a.png",
+   "jp": "｛150：なんだって！？｝　サッカーゲーム界のクソゲー金字塔と呼ばれたこのゲームで、そこまでの成果を……っ？　＿なにが君をそこまで駆り立てるのだ……！？  (Presidente)",
+   "validacao": {
+    "erro_medio_px": 25.12,
+    "px_dif_maior_48": 25.55,
+    "estilo": {
+     "sombra_desloc": [
+      1,
+      1
+     ],
+     "fill": [
+      246.0,
+      244.0,
+      238.0
+     ],
+     "sombra": [
+      62.0,
+      56.0,
+      54.0
+     ],
+     "a_sombra": 0.85
+    },
+    "geometria_real_x_sim": [
+     {
+      "linha": 1,
+      "topo": [
+       212,
+       214
+      ],
+      "pe": [
+       235,
+       232
+      ],
+      "esq": [
+       66,
+       66
+      ],
+      "dir": [
+       418,
+       418
+      ]
+     },
+     {
+      "linha": 2,
+      "topo": [
+       233,
+       235
+      ],
+      "pe": [
+       252,
+       250
+      ],
+      "esq": [
+       71,
+       72
+      ],
+      "dir": [
+       341,
+       339
+      ]
+     },
+     {
+      "linha": 3,
+      "topo": [
+       254,
+       256
+      ],
+      "pe": [
+       271,
+       271
+      ],
+      "esq": [
+       70,
+       72
+      ],
+      "dir": [
+       383,
+       382
+      ]
+     }
+    ],
+    "maior_desvio_geometrico_px": 3
+   },
+   "pe_tinta_atual_sim": 272,
+   "pe_caixa_normal": 272,
+   "variantes": {
+    "A": {
+     "rotulo": "A: ¶ depois de \"Como é!?\" (escala 150 mantida)",
+     "caixas": [
+      {
+       "linhas": [
+        "｛150：Como é!?｝"
+       ],
+       "alturas": [
+        150
+       ],
+       "total": 150,
+       "pe_tinta_sim": 233,
+       "margem_px_sim": 39,
+       "juizo": "folga"
+      },
+      {
+       "linhas": [
+        "Nesse jogo, chamado de monumento dos jogos",
+        "ruins de futebol, você chegou a esse ponto......?",
+        "O que te leva tão longe......!?"
+       ],
+       "alturas": [
+        100,
+        100,
+        100
+       ],
+       "total": 300,
+       "pe_tinta_sim": 272,
+       "margem_px_sim": 0,
+       "juizo": "como as caixas normais"
+      }
+     ]
+    },
+    "B": {
+     "rotulo": "B: \"Como é!?\" a 130 (1 caixa; 330 = limite)",
+     "caixas": [
+      {
+       "linhas": [
+        "｛130：Como é!?｝ Nesse jogo, chamado de monumento",
+        "dos jogos ruins de futebol, você chegou",
+        "a esse ponto......? O que te leva tão longe......!?"
+       ],
+       "alturas": [
+        130,
+        100,
+        100
+       ],
+       "total": 330,
+       "pe_tinta_sim": 272,
+       "margem_px_sim": 0,
+       "juizo": "como as caixas normais"
+      }
+     ]
+    },
+    "C": {
+     "rotulo": "C: ¶ na quebra do JP + \"Como é!?\" a 130",
+     "caixas": [
+      {
+       "linhas": [
+        "｛130：Como é!?｝ Nesse jogo, chamado de monumento",
+        "dos jogos ruins de futebol, você chegou",
+        "a esse ponto......?"
+       ],
+       "alturas": [
+        130,
+        100,
+        100
+       ],
+       "total": 330,
+       "pe_tinta_sim": 272,
+       "margem_px_sim": 0,
+       "juizo": "como as caixas normais"
+      },
+      {
+       "linhas": [
+        "O que te leva tão longe......!?"
+       ],
+       "alturas": [
+        100
+       ],
+       "total": 100,
+       "pe_tinta_sim": 230,
+       "margem_px_sim": 42,
+       "juizo": "folga"
+      }
+     ]
+    }
+   }
+  },
+  "FAYA_0030A_130": {
+   "captura": "testes/visuais/etapaE_08dez/s120_d2cobr8/capturas/alvo__FAYA_0030A_0130_a.png",
+   "jp": "俺はあやせが好きだ！　あやせのことはなんでも知りたい！＿｛120：でもって、他のやつには水着姿も見られたくねえ！｝  (Kyousuke; 2 linhas: 100+120)",
+   "validacao": {
+    "erro_medio_px": 23.01,
+    "px_dif_maior_48": 23.87,
+    "estilo": {
+     "sombra_desloc": [
+      1,
+      1
+     ],
+     "fill": [
+      246.0,
+      244.0,
+      238.0
+     ],
+     "sombra": [
+      62.0,
+      56.0,
+      54.0
+     ],
+     "a_sombra": 0.85
+    },
+    "geometria_real_x_sim": [
+     {
+      "linha": 1,
+      "topo": [
+       213,
+       214
+      ],
+      "pe": [
+       231,
+       229
+      ],
+      "esq": [
+       66,
+       66
+      ],
+      "dir": [
+       323,
+       320
+      ]
+     },
+     {
+      "linha": 2,
+      "topo": [
+       234,
+       236
+      ],
+      "pe": [
+       256,
+       253
+      ],
+      "esq": [
+       71,
+       72
+      ],
+      "dir": [
+       370,
+       370
+      ]
+     },
+     {
+      "linha": 3,
+      "topo": [
+       256,
+       256
+      ],
+      "pe": [
+       271,
+       271
+      ],
+      "esq": [
+       71,
+       69
+      ],
+      "dir": [
+       371,
+       369
+      ]
+     }
+    ],
+    "maior_desvio_geometrico_px": 3
+   },
+   "pe_tinta_atual_sim": 275,
+   "pe_caixa_normal": 272,
+   "variantes": {
+    "A": {
+     "rotulo": "A: ¶ na quebra do JP (escala 120 mantida)",
+     "caixas": [
+      {
+       "linhas": [
+        "Eu gosto da Ayase!",
+        "Quero saber tudo sobre a Ayase!"
+       ],
+       "alturas": [
+        100,
+        100
+       ],
+       "total": 200,
+       "pe_tinta_sim": 251,
+       "margem_px_sim": 21,
+       "juizo": "folga"
+      },
+      {
+       "linhas": [
+        "｛120：E não quero que nenhum outro cara te veja｝",
+        "｛120：de roupa de banho!｝"
+       ],
+       "alturas": [
+        120,
+        120
+       ],
+       "total": 240,
+       "pe_tinta_sim": 254,
+       "margem_px_sim": 18,
+       "juizo": "folga"
+      }
+     ]
+    },
+    "B": {
+     "rotulo": "B: trecho ampliado a 110 (1 caixa)",
+     "caixas": [
+      {
+       "linhas": [
+        "Eu gosto da Ayase! Quero saber tudo",
+        "sobre a Ayase! ｛110：E não quero que nenhum｝",
+        "｛110：outro cara te veja de roupa de banho!｝"
+       ],
+       "alturas": [
+        100,
+        110,
+        110
+       ],
+       "total": 320,
+       "pe_tinta_sim": 273,
+       "margem_px_sim": -1,
+       "juizo": "PASSA 1 px do padrão (corta)"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

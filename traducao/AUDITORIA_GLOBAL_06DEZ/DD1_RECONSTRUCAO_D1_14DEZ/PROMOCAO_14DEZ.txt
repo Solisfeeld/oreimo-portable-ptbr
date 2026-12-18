@@ -1,0 +1,20 @@
+# Promoção do D1 (autorização do Mike: PROMPT_MIKE_14DEZ_PROMOCAO_D1.md)
+seg 14 dez 2026 23:17:38 -03
+/dev/nvme0n1p3 148996362240 117764386816 29689921536  80% /home
+## 1. entrega anterior antes
+53eab2987b900657fc51d702f92518aa  entrega/Oreimo_Disco1_PTBR.iso
+7cfecbde7222111d3941952b8f04116589e80741788184733507f563348e4d89  entrega/Oreimo_Disco1_PTBR.iso
+## 1. backup
+53eab2987b900657fc51d702f92518aa  backups/disco1/Oreimo_Disco1_PTBR_ENTREGA_2026-11-01_md5-53eab298.iso
+7cfecbde7222111d3941952b8f04116589e80741788184733507f563348e4d89  backups/disco1/Oreimo_Disco1_PTBR_ENTREGA_2026-11-01_md5-53eab298.iso
+1494616064 2026-11-01 04:07:42.471444312 -0300 backups/disco1/Oreimo_Disco1_PTBR_ENTREGA_2026-11-01_md5-53eab298.iso
+backup OK: md5 53eab298 e sha256 7cfecbde conferidos; cmp = entrega anterior
+## 2. promoção
+## 3. nova entrega
+1ea0b2ba2f9c3f636a0a50b812b26380  entrega/Oreimo_Disco1_PTBR.iso
+9b67a1f8851ae2fad5532aaabd50a267b5bdb985a25896ae2dd7c09dd7a25871  entrega/Oreimo_Disco1_PTBR.iso
+1696772096 2026-12-14 23:17:53.830272072 -0300 entrega/Oreimo_Disco1_PTBR.iso
+hashes OK
+cmp: nova entrega = EXP de 07/12, byte a byte
+cmp: nova entrega = ISO de teste D-D1
+/dev/nvme0n1p3 148996362240 119461163008 27993145344  82% /home

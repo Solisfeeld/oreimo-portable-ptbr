@@ -1,0 +1,42 @@
+== JP: RES.DAT 203,726,848 bytes sha=7577e395fbc493b3
+[OK ] T1 JP RES.DAT GPDA identidade
+[OK ] T1 JP first.dat GPDA identidade
+[OK ] T2 JP OBJ parse/build identidade (300 cenas)
+[OK ] T2 JP re-codificação de texto — 19047 blocos de texto re-codificados; 0 com preenchimento diferente do original
+[OK ] T3 JP seekmap regenerado == original — 358,174 bytes
+[OK ] T3 JP first.dat reconstruído == original
+[OK ] T4 JP RES.DAT re-compactado: 300 OBJ idênticos — 203,726,848 -> 203,724,800 bytes
+[OK ] T4 JP demais seções preservadas
+== EN: RES.DAT 205,791,232 bytes sha=9ca6aea189375be1
+[OK ] T1 EN RES.DAT GPDA identidade
+[OK ] T1 EN first.dat GPDA identidade
+[OK ] T2 EN OBJ parse/build identidade (300 cenas)
+[OK ] T2 EN re-codificação de texto — 19078 blocos de texto re-codificados; 74 com preenchimento diferente do original (esperado: o patch inglês usou outra regra de preenchimento; texto idêntico)
+[OK ] T3 EN seekmap regenerado == original — 358,454 bytes
+[OK ] T3 EN first.dat reconstruído == original
+[OK ] T4 EN RES.DAT re-compactado: 300 OBJ idênticos — 205,791,232 -> 205,791,232 bytes
+[OK ] T4 EN demais seções preservadas
+== Inserção de blocos (estrutura JP)
+[OK ] T5 inserção+remapeamento BKIR_0103T — 6 blocos inseridos
+[OK ] T5 reversão BKIR_0103T == original
+[OK ] T5 inserção+remapeamento CKUR_0175T — 16 blocos inseridos
+[OK ] T5 reversão CKUR_0175T == original
+[OK ] T5 inserção+remapeamento BKIR_0000A — 3 blocos inseridos
+[OK ] T5 reversão BKIR_0000A == original
+[OK ] T5 inserção+remapeamento AKYO_0030A — 14 blocos inseridos
+[OK ] T5 reversão AKYO_0030A == original
+[OK ] T5 inserção+remapeamento EMAN_0056T — 7 blocos inseridos
+[OK ] T5 reversão EMAN_0056T == original
+== Ampliação + ISO
+[OK ] T6 RES.DAT ampliado: OBJ relidos == esperados — 205,791,232 -> 205,828,096 bytes (+36,864), 1s
+[OK ] T6 seekmap novo: folhas inalteradas apontam para os mesmos bytes — 5017 folhas: 4718 idênticas, 299 alteradas (só .obj.gz das cenas editadas: True)
+[OK ] T6 seekmap novo: .obj.gz editados descompactam para o OBJ esperado
+[OK ] T6 seekmap mantém a mesma árvore (nº de linhas)
+[OK ] T7 iso_grow gravou a ISO — movidos=[('/PSP_GAME/USRDIR/bgm.awb', 120043, 654675)] recuperado=['/PSP_GAME/INSDIR/DUMMY.DAT'] cresceu=0 bytes, 2s
+[OK ] T7 mesma lista de arquivos
+[OK ] T7 todos os arquivos da ISO conferidos byte a byte
+[OK ] T7 nenhum arquivo sobreposto na ISO — []
+[OK ] T7 tamanho do volume == tamanho do arquivo — 1,405,437,952 bytes
+(ISO temporária removida: /home/mike/Documentos/Oreimo/build/iso_teste/roundtrip_tmp.iso)
+
+RESUMO: 35/35 verificações OK

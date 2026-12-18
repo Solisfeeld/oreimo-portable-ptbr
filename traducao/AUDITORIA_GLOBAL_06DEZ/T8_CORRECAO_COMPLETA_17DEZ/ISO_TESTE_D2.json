@@ -1,0 +1,22 @@
+{
+ "disco": 2,
+ "base": "build/iso_teste/Oreimo_D2_TESTE_EXP_posA6_E5_07dez.iso",
+ "md5_base": "0f8c3adc4e7ff492e291af7c7ecb47aa",
+ "saida": "build/iso_teste/Oreimo_D2_TESTE_T8_DICAS_17dez.iso",
+ "md5_saida": "f3275816332aa5dbb3438d56ca61dfa4",
+ "envpsp_oficial_reproduz_base": true,
+ "trocados": {
+  "/PSP_GAME/USRDIR/envpsp.dat": {
+   "sha256_base": "984fd77b762838a70c0f41353b674db70b3a34f23041c7423dedea82bd194692",
+   "sha256_teste": "f12cb2f2c0779087941316c8a46125327e315dfae14790502329b1f4f9b4e0fd",
+   "bytes": 171294
+  }
+ },
+ "outros_arquivos_iguais": 26,
+ "iso_grow": {
+  "grown": [],
+  "moved": [],
+  "reclaimed": [],
+  "image_grew_by": 0
+ }
+}

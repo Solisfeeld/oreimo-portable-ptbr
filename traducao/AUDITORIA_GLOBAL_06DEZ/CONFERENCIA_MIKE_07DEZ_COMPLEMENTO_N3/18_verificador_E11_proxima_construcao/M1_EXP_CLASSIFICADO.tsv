@@ -1,0 +1,858 @@
+arquivo	situacao_m1	isento_base_jp	classe_validacao_iso_exp	detalhe
+/PSP_GAME/SYSDIR/EBOOT.BIN	conteudo_diferente	sim	SEM_REGISTRO	
+/PSP_GAME/USRDIR/envpsp.dat	conteudo_diferente	nao	SEM_REGISTRO	
+/image_block/game_sharing/bd_blno.gim	so_na_iso	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True ESCOLHIDA (encerramento 17/11): contador azul v1
+/image_block/game_sharing/bd_gbg.gim	so_na_iso	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True ESCOLHIDA (encerramento 17/11): v16
+/image_block/game_sharing/bd_mclear.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO DEFINITIVO (Mike, 01/12): letreiro de m
+/image_block/game_sharing/bd_mcomp.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO DEFINITIVO (Mike, 01/12): letreiro de m
+/image_block/game_sharing/bd_mlost.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO DEFINITIVO (Mike, 01/12): letreiro de m
+/image_block/game_sharing/bd_mstart.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO DEFINITIVO (Mike, 01/12): letreiro de m
+/image_block/game_sharing/bd_pmenu.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_block/game_sharing/bd_zano.gim	so_na_iso	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True ESCOLHIDA (encerramento 17/11): vidas v14
+/image_block/select/bd_smenu.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_block/title/bd_tmenu.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True ESCOLHIDA (16/11): v3 (não a v4); cópia congelad
+/image_cutin/CUT_ORN01.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN02.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/image_cutin/CUT_ORN03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN04.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN05.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN06.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/image_cutin/CUT_ORN07.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN08.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN09.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN10.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/image_cutin/CUT_ORN11.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN12.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/image_cutin/CUT_ORN13.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN14.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN15.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN16.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN17.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN18.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN19.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN20.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN21.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/image_cutin/CUT_ORN22.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/image_cutin/CUT_ORN23.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/image_cutin/CUT_ORN24.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN25.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN26.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN27.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN28.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/image_cutin/CUT_ORN29.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/image_cutin/CUT_ORN30.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN31.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN32.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/image_cutin/CUT_ORN33.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN34.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN35.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN36.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN37.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN38.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN39.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN40.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN41.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN42.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN43.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN44.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN45.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN46.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN48.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN49.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN50.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN51.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN52.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN53.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN54.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN55.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN56.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN57.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/image_cutin/CUT_ORN58.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN59.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN60.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN61.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN62.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN63.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_ORN64.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_event/CG201A.gim	so_na_iso	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADA DEFINITIVA (Mike, 22/11): 'Mudança de P
+/image_main/ORN99.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 29/11, definitivo) — 'CUIDADO!' 
+/image_main/os_icon.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_main/s2_t001.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_main/s2_t002.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_main/s2_t003.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_main/s2_t004.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_main/s2_t005.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_main/s2_t006.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_main/s2_t007.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_main/sg_new.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/image_main/sg_page.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_title/image_title/et_bg.gim.gz	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — lettering d
+/image_title/image_title/et_icon.gim.gz	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_title/image_title/sg_new.gim.gz	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/image_title/image_title/sg_page.gim.gz	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_title/image_title/sg_title_disc.gim.gz	so_na_iso	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — selo sg_tit
+/image_title/image_title/sg_title_select.gim.gz	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True ESCOLHIDA (17/11): menu principal v6 (6 opções; 
+/image_tukkomi/TKA0020A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKA0020B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0020C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0032A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0032B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0032C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0032D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0036A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0036B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0036C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0036D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0038A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0038B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0038C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0043A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0043B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0043C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0056A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0056B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0056C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0056D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0070A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0070B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0070C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0070D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0070E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0078A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0078B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0078C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0078D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0082A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0082B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0082C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0082D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0136A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0136B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0136C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0136D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0136E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0138A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0138B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0138C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0138D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0138E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0143A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0143B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0143C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0143D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKA0143E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0004A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0004B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0004C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0004D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0013A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0013B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0013C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0013D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0020A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0020B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0020C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0020D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0025A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0025B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0025C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0025D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0033A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0033B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0033C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0033D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0048A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0048B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0063A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKB0063B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0063C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0063D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0083A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0083B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0083C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0083D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0083E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0103A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0103B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0103C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0103D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0123A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKB0123B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0123C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKB0123D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0035A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKC0035B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0035C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0043A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0043B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0055A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0055B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0055C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0055D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0067A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0067B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0067C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0093A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0093B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0093C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0093D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0100A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0100B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0100C.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKC0100D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0105A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0105B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0105C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0105D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0108A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKC0108B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0108C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0108D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0125A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0125B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0125C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0125D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0175A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0175B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0175C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0175D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0175E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKC0175F.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0003A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0003B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0003C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0003D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0003E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0007A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0007B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0007C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0007D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0026A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0026B.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKD0026C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0026D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0026E.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKD0026F.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0038A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0038B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0038C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0038D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0053A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0053B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0053C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0053D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0053E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0058A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0058B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0058C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0058D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0063A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0063B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0072A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0072B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0072C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0072D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0072E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0072F.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0072G.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0075A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0075B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0075C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0080A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0080B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0080C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0080D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0080E.gim	conteudo_diferente	sim	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0080F.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0080G.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKD0080H.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0007A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0007B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0007C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0007D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0013A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0013B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0013C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0013D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0013E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0033A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0033B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0033C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0033D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0040A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0040B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0040C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0040D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0044A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0044B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0044C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0044D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0056A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0056B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0056C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0056D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0064A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0064B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0064C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0064D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKE0064E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKF0011A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKF0011B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKF0011C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKF0011D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKF0015A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKF0015B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKF0032A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKF0032B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKF0032C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKF0034A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKF0034B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKF0034C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKF0043D.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKF0043E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKG0005A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKG0005B.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKG0005C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKG0005D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKG0011A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKG0011B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKG0011C.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKG0011D.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKG0014A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKG0014B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKG0014C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKG0014D.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKG0017A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKG0017B.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKG0017C.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKG0017D.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKG0033A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKG0033B.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKG0033C.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKG0033D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/image_tukkomi/TKG0038A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKG0038B.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKG0038C.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/image_tukkomi/TKG0038D.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AASTARTPOINT/000/002image_cutin/CUT_ORN01.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AASTARTPOINT/000/003image_tukkomi/TKA0020A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0000A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/AKYO_0010A/000/000scriptAKYO_0010A.obj.gz	conteudo_diferente	sim	SEM_REGISTRO	
+/script/AKYO_0010A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/AKYO_0020T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/AKYO_0020T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/AKYO_0020T/000/003image_tukkomi/TKA0020A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0020T/000/003image_tukkomi/TKA0020B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0020T/000/003image_tukkomi/TKA0020C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0030A/000/002image_cutin/CUT_ORN01.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0030A/000/002image_cutin/CUT_ORN02.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/script/AKYO_0032T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/AKYO_0032T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/AKYO_0032T/000/003image_tukkomi/TKA0032A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0032T/000/003image_tukkomi/TKA0032B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0032T/000/003image_tukkomi/TKA0032C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0032T/000/003image_tukkomi/TKA0032D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0035A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/AKYO_0035A/000/002image_cutin/CUT_ORN03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0035A/000/002image_cutin/CUT_ORN04.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0036T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/AKYO_0036T/000/003image_tukkomi/TKA0036A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0036T/000/003image_tukkomi/TKA0036B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0036T/000/003image_tukkomi/TKA0036C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0036T/000/003image_tukkomi/TKA0036D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0038T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/AKYO_0038T/000/003image_tukkomi/TKA0038A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0038T/000/003image_tukkomi/TKA0038B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0038T/000/003image_tukkomi/TKA0038C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0038T/000/003image_tukkomi/TKC0067C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0043T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/AKYO_0043T/000/003image_tukkomi/TKA0043A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0043T/000/003image_tukkomi/TKA0043B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0043T/000/003image_tukkomi/TKA0043C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0045A/000/002image_cutin/CUT_ORN05.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0045A/000/002image_cutin/CUT_ORN06.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/script/AKYO_0045A/000/002image_cutin/CUT_ORN07.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0047A/000/002image_cutin/CUT_ORN08.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0048A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/AKYO_0054A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/AKYO_0056T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/AKYO_0056T/000/003image_tukkomi/TKA0056A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0056T/000/003image_tukkomi/TKA0056B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0056T/000/003image_tukkomi/TKA0056C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0056T/000/003image_tukkomi/TKA0056D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0066A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/AKYO_0066A/000/002image_cutin/CUT_ORN09.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0066A/000/002image_cutin/CUT_ORN10.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/script/AKYO_0066A/000/002image_cutin/CUT_ORN11.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0068A/000/002image_cutin/CUT_ORN12.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/script/AKYO_0070T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/AKYO_0070T/000/003image_tukkomi/TKA0070A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0070T/000/003image_tukkomi/TKA0070B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0070T/000/003image_tukkomi/TKA0070C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0070T/000/003image_tukkomi/TKA0070D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0070T/000/003image_tukkomi/TKA0070E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0072A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/AKYO_0072A/000/002image_cutin/CUT_ORN13.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0074A/000/002image_cutin/CUT_ORN14.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0078T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/AKYO_0078T/000/003image_tukkomi/TKA0078A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0078T/000/003image_tukkomi/TKA0078B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0078T/000/003image_tukkomi/TKA0078C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0078T/000/003image_tukkomi/TKA0078D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0080A/000/002image_cutin/CUT_ORN15.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0081A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/AKYO_0082T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/AKYO_0082T/000/003image_tukkomi/TKA0082A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0082T/000/003image_tukkomi/TKA0082B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0082T/000/003image_tukkomi/TKA0082C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0082T/000/003image_tukkomi/TKA0082D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0083A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/AKYO_0134A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/AKYO_0136T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/AKYO_0136T/000/003image_tukkomi/TKA0136A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0136T/000/003image_tukkomi/TKA0136B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0136T/000/003image_tukkomi/TKA0136C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0136T/000/003image_tukkomi/TKA0136D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0136T/000/003image_tukkomi/TKA0136E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0137A/000/002image_cutin/CUT_ORN16.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0137A/000/002image_cutin/CUT_ORN17.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0137A/000/002image_cutin/CUT_ORN18.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0138T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/AKYO_0138T/000/003image_tukkomi/TKA0138A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0138T/000/003image_tukkomi/TKA0138B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0138T/000/003image_tukkomi/TKA0138C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0138T/000/003image_tukkomi/TKA0138D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0138T/000/003image_tukkomi/TKA0138E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0143T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/AKYO_0143T/000/003image_tukkomi/TKA0143A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0143T/000/003image_tukkomi/TKA0143B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0143T/000/003image_tukkomi/TKA0143C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0143T/000/003image_tukkomi/TKA0143D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0143T/000/003image_tukkomi/TKA0143E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/AKYO_0145A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/AKYO_0145A/000/002image_cutin/CUT_ORN19.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/AKYO_0170A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/AKYO_0170A/000/002image_cutin/CUT_ORN20.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/BKIR_0000A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/BKIR_0000A/000/002image_cutin/CUT_ORN63.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/BKIR_0003A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/BKIR_0004T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/BKIR_0004T/000/003image_tukkomi/TKA0070D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0004T/000/003image_tukkomi/TKB0004A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0004T/000/003image_tukkomi/TKB0004B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0004T/000/003image_tukkomi/TKB0004C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0004T/000/003image_tukkomi/TKB0004D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0005A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/BKIR_0013T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/BKIR_0013T/000/003image_tukkomi/TKB0013A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0013T/000/003image_tukkomi/TKB0013B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0013T/000/003image_tukkomi/TKB0013C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0013T/000/003image_tukkomi/TKB0013D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0015A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/BKIR_0020T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/BKIR_0020T/000/003image_tukkomi/TKB0020A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0020T/000/003image_tukkomi/TKB0020B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0020T/000/003image_tukkomi/TKB0020C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0020T/000/003image_tukkomi/TKB0020D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0025T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/BKIR_0025T/000/003image_tukkomi/TKB0025A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0025T/000/003image_tukkomi/TKB0025B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0025T/000/003image_tukkomi/TKB0025C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0025T/000/003image_tukkomi/TKB0025D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0025T/000/003image_tukkomi/TKE0056C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0030A/000/002image_cutin/CUT_ORN21.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/script/BKIR_0031A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/BKIR_0033T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/BKIR_0033T/000/003image_tukkomi/TKB0033A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0033T/000/003image_tukkomi/TKB0033B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0033T/000/003image_tukkomi/TKB0033C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0033T/000/003image_tukkomi/TKB0033D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0033T/000/003image_tukkomi/TKE0013A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0045A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/BKIR_0045A/000/002image_cutin/CUT_ORN22.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/script/BKIR_0048T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/BKIR_0048T/000/003image_tukkomi/TKB0048A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0048T/000/003image_tukkomi/TKB0048B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0058A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/BKIR_0058A/000/002image_cutin/CUT_ORN23.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/script/BKIR_0058A/000/002image_cutin/CUT_ORN24.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/BKIR_0063T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/BKIR_0063T/000/003image_tukkomi/TKB0063A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/BKIR_0063T/000/003image_tukkomi/TKB0063B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0063T/000/003image_tukkomi/TKB0063C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0063T/000/003image_tukkomi/TKB0063D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0070A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/BKIR_0070A/000/002image_cutin/CUT_ORN25.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/BKIR_0070A/000/002image_cutin/CUT_ORN26.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/BKIR_0075A/000/002image_cutin/CUT_ORN27.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/BKIR_0083T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/BKIR_0083T/000/003image_tukkomi/TKB0083A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0083T/000/003image_tukkomi/TKB0083B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0083T/000/003image_tukkomi/TKB0083C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0083T/000/003image_tukkomi/TKB0083D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0083T/000/003image_tukkomi/TKB0083E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0090A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/BKIR_0090A/000/002image_cutin/CUT_ORN28.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/script/BKIR_0100A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/BKIR_0103T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/BKIR_0103T/000/003image_tukkomi/TKB0103A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0103T/000/003image_tukkomi/TKB0103B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0103T/000/003image_tukkomi/TKB0103C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0103T/000/003image_tukkomi/TKB0103D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0105A/000/002image_cutin/CUT_ORN29.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/script/BKIR_0106A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/BKIR_0107A/000/000scriptBKIR_0107A.obj.gz	conteudo_diferente	nao	OBJ_M7_CONHECIDO	
+/script/BKIR_0107A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/BKIR_0109E/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/BKIR_0109E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0123T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/BKIR_0123T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/BKIR_0123T/000/003image_tukkomi/TKB0123A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/BKIR_0123T/000/003image_tukkomi/TKB0123B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0123T/000/003image_tukkomi/TKB0123C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0123T/000/003image_tukkomi/TKB0123D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0125A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/BKIR_0140E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0150E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/BKIR_0160E/000/002image_cutin/CUT_ORN64.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/BKIR_0160E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0000A/000/002image_cutin/CUT_ORN30.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/CKUR_0010A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/CKUR_0035T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/CKUR_0035T/000/003image_tukkomi/TKC0035A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/CKUR_0035T/000/003image_tukkomi/TKC0035B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0035T/000/003image_tukkomi/TKC0035C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0038A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/CKUR_0043T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/CKUR_0043T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/CKUR_0043T/000/003image_tukkomi/TKC0043A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0043T/000/003image_tukkomi/TKC0043B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0045A/000/002image_cutin/CUT_ORN31.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/CKUR_0055T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/CKUR_0055T/000/003image_tukkomi/TKC0055A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0055T/000/003image_tukkomi/TKC0055B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0055T/000/003image_tukkomi/TKC0055C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0055T/000/003image_tukkomi/TKC0055D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0060A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/CKUR_0061A/000/002image_cutin/CUT_ORN32.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/script/CKUR_0067T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/CKUR_0067T/000/003image_tukkomi/TKC0067A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0067T/000/003image_tukkomi/TKC0067B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0067T/000/003image_tukkomi/TKC0067C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0080A/000/002image_cutin/CUT_ORN33.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/CKUR_0085G/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/CKUR_0090A/000/002image_cutin/CUT_ORN34.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/CKUR_0090A/000/002image_cutin/CUT_ORN35.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/CKUR_0093T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/CKUR_0093T/000/003image_tukkomi/TKC0093A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0093T/000/003image_tukkomi/TKC0093B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0093T/000/003image_tukkomi/TKC0093C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0093T/000/003image_tukkomi/TKC0093D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0093T/000/003image_tukkomi/TKE0013A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0100T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/CKUR_0100T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/CKUR_0100T/000/003image_tukkomi/TKC0100A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0100T/000/003image_tukkomi/TKC0100B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0100T/000/003image_tukkomi/TKC0100C.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/CKUR_0100T/000/003image_tukkomi/TKC0100D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0101A/000/002image_cutin/CUT_ORN36.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/CKUR_0102A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/CKUR_0102A/000/002image_cutin/CUT_ORN30.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/CKUR_0102A/000/002image_cutin/CUT_ORN37.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/CKUR_0103A/000/002image_cutin/CUT_ORN38.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/CKUR_0105T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/CKUR_0105T/000/003image_tukkomi/TKC0105A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0105T/000/003image_tukkomi/TKC0105B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0105T/000/003image_tukkomi/TKC0105C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0105T/000/003image_tukkomi/TKC0105D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0105T/000/003image_tukkomi/TKE0056C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0106G/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/CKUR_0108T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/CKUR_0108T/000/003image_tukkomi/TKC0108A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/CKUR_0108T/000/003image_tukkomi/TKC0108B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0108T/000/003image_tukkomi/TKC0108C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0108T/000/003image_tukkomi/TKC0108D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0109A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/CKUR_0109A/000/002image_cutin/CUT_ORN39.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/CKUR_0125T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/CKUR_0125T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/CKUR_0125T/000/003image_tukkomi/TKC0125A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0125T/000/003image_tukkomi/TKC0125B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0125T/000/003image_tukkomi/TKC0125C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0125T/000/003image_tukkomi/TKC0125D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0150A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/CKUR_0150A/000/002image_cutin/CUT_ORN40.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/CKUR_0168A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/CKUR_0170A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/CKUR_0175T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/CKUR_0175T/000/003image_tukkomi/TKA0020C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0175T/000/003image_tukkomi/TKC0175A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0175T/000/003image_tukkomi/TKC0175B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0175T/000/003image_tukkomi/TKC0175C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0175T/000/003image_tukkomi/TKC0175D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0175T/000/003image_tukkomi/TKC0175E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0175T/000/003image_tukkomi/TKC0175F.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0178A/000/000scriptCKUR_0178A.obj.gz	conteudo_diferente	nao	OBJ_M7_CONHECIDO	
+/script/CKUR_0190E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0195E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0200E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/CKUR_0210E/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/CKUR_0210E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0000A/000/002image_cutin/CUT_ORN41.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/DSAO_0000A/000/002image_cutin/CUT_ORN42.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/DSAO_0003T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/DSAO_0003T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/DSAO_0003T/000/003image_tukkomi/TKD0003A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0003T/000/003image_tukkomi/TKD0003B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0003T/000/003image_tukkomi/TKD0003C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0003T/000/003image_tukkomi/TKD0003D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0003T/000/003image_tukkomi/TKD0003E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0003T/000/003image_tukkomi/TKE0056C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0007T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/DSAO_0007T/000/003image_tukkomi/TKD0007A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0007T/000/003image_tukkomi/TKD0007B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0007T/000/003image_tukkomi/TKD0007C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0007T/000/003image_tukkomi/TKD0007D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0010A/000/002image_cutin/CUT_ORN43.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/DSAO_0015A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/DSAO_0015A/000/002image_cutin/CUT_ORN44.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/DSAO_0020A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/DSAO_0020A/000/002image_cutin/CUT_ORN45.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/DSAO_0023A/000/002image_cutin/CUT_ORN46.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/DSAO_0024A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/DSAO_0026T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/DSAO_0026T/000/003image_tukkomi/TKD0026A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0026T/000/003image_tukkomi/TKD0026B.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/DSAO_0026T/000/003image_tukkomi/TKD0026C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0026T/000/003image_tukkomi/TKD0026D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0026T/000/003image_tukkomi/TKD0026E.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/DSAO_0026T/000/003image_tukkomi/TKD0026F.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0030G/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/DSAO_0037A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/DSAO_0038T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/DSAO_0038T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/DSAO_0038T/000/003image_tukkomi/TKD0038A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0038T/000/003image_tukkomi/TKD0038B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0038T/000/003image_tukkomi/TKD0038C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0038T/000/003image_tukkomi/TKD0038D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0040A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/DSAO_0045A/000/002image_cutin/CUT_ORN48.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/DSAO_0053T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/DSAO_0053T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/DSAO_0053T/000/003image_tukkomi/TKD0053A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0053T/000/003image_tukkomi/TKD0053B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0053T/000/003image_tukkomi/TKD0053C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0053T/000/003image_tukkomi/TKD0053D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0053T/000/003image_tukkomi/TKD0053E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0055A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/DSAO_0058T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/DSAO_0058T/000/003image_tukkomi/TKD0058A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0058T/000/003image_tukkomi/TKD0058B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0058T/000/003image_tukkomi/TKD0058C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0058T/000/003image_tukkomi/TKD0058D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0063T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/DSAO_0063T/000/003image_tukkomi/TKD0063A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0063T/000/003image_tukkomi/TKD0063B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0064G/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/DSAO_0067A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/DSAO_0067A/000/002image_cutin/CUT_ORN49.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/DSAO_0072T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/DSAO_0072T/000/003image_tukkomi/TKD0072A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0072T/000/003image_tukkomi/TKD0072B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0072T/000/003image_tukkomi/TKD0072C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0072T/000/003image_tukkomi/TKD0072D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0072T/000/003image_tukkomi/TKD0072E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0072T/000/003image_tukkomi/TKD0072F.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0072T/000/003image_tukkomi/TKD0072G.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0073A/000/002image_cutin/CUT_ORN50.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/DSAO_0075T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/DSAO_0075T/000/003image_tukkomi/TKD0075A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0075T/000/003image_tukkomi/TKD0075B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0075T/000/003image_tukkomi/TKD0075C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0080T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/DSAO_0080T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/DSAO_0080T/000/003image_tukkomi/TKD0080A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0080T/000/003image_tukkomi/TKD0080B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0080T/000/003image_tukkomi/TKD0080C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0080T/000/003image_tukkomi/TKD0080D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0080T/000/003image_tukkomi/TKD0080E.gim	so_no_manifesto	sim	SEM_REGISTRO	
+/script/DSAO_0080T/000/003image_tukkomi/TKD0080F.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0080T/000/003image_tukkomi/TKD0080G.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0087A/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0090E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0100E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0102E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0105E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/DSAO_0110E/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/DSAO_0110E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0003A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/EMAN_0006A/000/002image_cutin/CUT_ORN51.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/EMAN_0007T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/EMAN_0007T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/EMAN_0007T/000/003image_tukkomi/TKE0007A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0007T/000/003image_tukkomi/TKE0007B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0007T/000/003image_tukkomi/TKE0007C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0007T/000/003image_tukkomi/TKE0007D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0009A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/EMAN_0009A/000/002image_cutin/CUT_ORN52.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/EMAN_0012G/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/EMAN_0013T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/EMAN_0013T/000/003image_tukkomi/TKE0013A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0013T/000/003image_tukkomi/TKE0013B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0013T/000/003image_tukkomi/TKE0013C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0013T/000/003image_tukkomi/TKE0013D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0013T/000/003image_tukkomi/TKE0013E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0015A/000/000scriptEMAN_0015A.obj.gz	conteudo_diferente	nao	OBJ_M7_CONHECIDO	
+/script/EMAN_0015A/000/002image_cutin/CUT_ORN53.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/EMAN_0030A/000/002image_cutin/CUT_ORN54.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/EMAN_0033T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/EMAN_0033T/000/003image_tukkomi/TKE0033A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0033T/000/003image_tukkomi/TKE0033B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0033T/000/003image_tukkomi/TKE0033C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0033T/000/003image_tukkomi/TKE0033D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0033T/000/003image_tukkomi/TKE0056C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0035A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/EMAN_0040T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/EMAN_0040T/000/003image_tukkomi/TKE0040A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0040T/000/003image_tukkomi/TKE0040B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0040T/000/003image_tukkomi/TKE0040C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0040T/000/003image_tukkomi/TKE0040D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0041A/000/000scriptEMAN_0041A.obj.gz	conteudo_diferente	nao	OBJ_M7_CONHECIDO	
+/script/EMAN_0041A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/EMAN_0044T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/EMAN_0044T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/EMAN_0044T/000/003image_tukkomi/TKE0044A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0044T/000/003image_tukkomi/TKE0044B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0044T/000/003image_tukkomi/TKE0044C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0044T/000/003image_tukkomi/TKE0044D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0048A/000/002image_cutin/CUT_ORN55.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/EMAN_0052A/000/002image_cutin/CUT_ORN56.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/EMAN_0056T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/EMAN_0056T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/EMAN_0056T/000/003image_tukkomi/TKE0056A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0056T/000/003image_tukkomi/TKE0056B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0056T/000/003image_tukkomi/TKE0056C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0056T/000/003image_tukkomi/TKE0056D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0058A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/EMAN_0064T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/EMAN_0064T/000/003image_tukkomi/TKE0064A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0064T/000/003image_tukkomi/TKE0064B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0064T/000/003image_tukkomi/TKE0064C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0064T/000/003image_tukkomi/TKE0064D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0064T/000/003image_tukkomi/TKE0064E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0070E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0080E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/EMAN_0090E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0001A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/FAYA_0001A/000/002image_cutin/CUT_ORN57.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADO (Mike, 30/11, definitivo) — 'Pegou!' LO
+/script/FAYA_0002A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/FAYA_0002A/000/002image_cutin/CUT_ORN58.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/FAYA_0003A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/FAYA_0003A/000/002image_cutin/CUT_ORN59.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/FAYA_0005A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/FAYA_0011T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/FAYA_0011T/000/003image_tukkomi/TKF0011A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0011T/000/003image_tukkomi/TKF0011B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0011T/000/003image_tukkomi/TKF0011C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0011T/000/003image_tukkomi/TKF0011D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0015T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/FAYA_0015T/000/003image_tukkomi/TKE0056C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0015T/000/003image_tukkomi/TKF0015A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0015T/000/003image_tukkomi/TKF0015B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0016A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/FAYA_0016A/000/002image_cutin/CUT_ORN60.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/FAYA_0031A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/FAYA_0032T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/FAYA_0032T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/FAYA_0032T/000/003image_tukkomi/TKF0032A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0032T/000/003image_tukkomi/TKF0032B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0032T/000/003image_tukkomi/TKF0032C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0033A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/FAYA_0034T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/FAYA_0034T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/FAYA_0034T/000/003image_tukkomi/TKF0034A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0034T/000/003image_tukkomi/TKF0034B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0034T/000/003image_tukkomi/TKF0034C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0035A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/FAYA_0040A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/FAYA_0041A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/FAYA_0042A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/FAYA_0043T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/FAYA_0043T/000/003image_tukkomi/TKF0043D.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/FAYA_0043T/000/003image_tukkomi/TKF0043E.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0044A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/FAYA_0044A/000/002image_cutin/CUT_ORN64.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/FAYA_0044A/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0100E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0110E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/FAYA_0120E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/GIFG_0000A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/GIFG_0000A/002image_event/CG201A.gim	so_na_iso	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADA DEFINITIVA (Mike, 22/11): 'Mudança de P
+/script/GIFG_0005T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/GIFG_0005T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/GIFG_0005T/000/003image_tukkomi/TKG0005A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0005T/000/003image_tukkomi/TKG0005B.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0005T/000/003image_tukkomi/TKG0005C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/GIFG_0005T/000/003image_tukkomi/TKG0005D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/GIFG_0009E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/GIFG_0010A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/GIFG_0011T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/GIFG_0011T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/GIFG_0011T/000/003image_tukkomi/TKG0011A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/GIFG_0011T/000/003image_tukkomi/TKG0011B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/GIFG_0011T/000/003image_tukkomi/TKG0011C.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0011T/000/003image_tukkomi/TKG0011D.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0013E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/GIFG_0014T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/GIFG_0014T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/GIFG_0014T/000/003image_tukkomi/TKG0014A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0014T/000/003image_tukkomi/TKG0014B.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/GIFG_0014T/000/003image_tukkomi/TKG0014C.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/GIFG_0014T/000/003image_tukkomi/TKG0014D.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0015E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/GIFG_0016A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/GIFG_0017T/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/GIFG_0017T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/GIFG_0017T/000/003image_tukkomi/TKG0017A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0017T/000/003image_tukkomi/TKG0017B.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0017T/000/003image_tukkomi/TKG0017C.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0017T/000/003image_tukkomi/TKG0017D.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0018E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/GIFG_0033T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/GIFG_0033T/000/003image_tukkomi/TKG0033A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0033T/000/003image_tukkomi/TKG0033B.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0033T/000/003image_tukkomi/TKG0033C.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0033T/000/003image_tukkomi/TKG0033D.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/GIFG_0035E/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/GIFG_0035E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/GIFG_0038T/000/002image_cutin/CUT_PCUT03.gim	conteudo_diferente	nao	GIM_E5_OK	ref=entrega igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_mu
+/script/GIFG_0038T/000/003image_tukkomi/TKG0038A.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0038T/000/003image_tukkomi/TKG0038B.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0038T/000/003image_tukkomi/TKG0038C.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0038T/000/003image_tukkomi/TKG0038D.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/GIFG_0039E/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/GIFG_0039E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/GIFG_0050E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/HKYM_0000E/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/HKYM_0000E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/HKYM_0000E/002image_event/CG201A.gim	so_na_iso	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADA DEFINITIVA (Mike, 22/11): 'Mudança de P
+/script/IYAN_0000E/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/IYAN_0000E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/IYAN_0000E/002image_event/CG201A.gim	so_na_iso	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADA DEFINITIVA (Mike, 22/11): 'Mudança de P
+/script/JROC_0000E/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/JROC_0000E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/JROC_0000E/002image_event/CG201A.gim	so_na_iso	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADA DEFINITIVA (Mike, 22/11): 'Mudança de P
+/script/KIFK_0000A/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/KIFK_0000A/002image_event/CG201A.gim	so_na_iso	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADA DEFINITIVA (Mike, 22/11): 'Mudança de P
+/script/KIFK_0003E/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/KIFK_0003E/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/LAKA_0000/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/LAKA_0000/000/002image_cutin/CUT_ORN61.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/LAKA_0000/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/LAKA_0000/002image_event/CG201A.gim	so_na_iso	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADA DEFINITIVA (Mike, 22/11): 'Mudança de P
+/script/MGIM_0000/000/001voicepack.gz	so_na_iso	sim	SEM_REGISTRO	
+/script/MGIM_0000/000/002image_cutin/CUT_ORN62.gim	conteudo_diferente	nao	GIM_E5_OK	ref=22NOV_ap igual_candidata=True alfa=ref:True visiveis=ref:True texels_alfa0_m
+/script/MGIM_0000/002image_event/CG200A.gim	conteudo_diferente	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVAÇÃO GERAL DO MIKE (17/11: 'todas as pendên
+/script/MGIM_0000/002image_event/CG201A.gim	so_na_iso	nao	GIM_MANIFESTO_APROVADO	linhas=1 nova=PNG aprovado:True APROVADA DEFINITIVA (Mike, 22/11): 'Mudança de P

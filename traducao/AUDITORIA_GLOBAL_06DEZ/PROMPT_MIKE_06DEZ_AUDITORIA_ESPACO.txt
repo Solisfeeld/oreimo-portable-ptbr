@@ -1,0 +1,145 @@
+Mensagem do Mike, 06/12/2026, recebida durante a continuidade pós-A6. Registro literal (a 1ª entrega veio cortada no item 6; o Mike
+reenviou completa em seguida — este é o texto completo).
+
+# COMPLEMENTO — AUDITORIA E OTIMIZAÇÃO DO ESPAÇO EM DISCO
+
+**Continue exatamente o que estiver fazendo. Este é um complemento ao trabalho atual. Não interrompa as tarefas em andamento nem reinicie nenhuma etapa.**
+
+O projeto está ocupando um volume muito grande de armazenamento devido à quantidade de imagens, candidatas, folhas comparativas, consolidações, backups, extrações e ISOs geradas ao longo do desenvolvimento.
+
+Quero que você realize também uma auditoria completa do espaço ocupado pelo projeto.
+
+## 1. Inventário de armazenamento
+
+Identifique:
+
+- Tamanho total do projeto.
+- Espaço livre atual.
+- Tamanho de cada diretório principal.
+- Os 50 maiores arquivos.
+- Todas as ISOs e suas respectivas finalidades.
+- Arquivos temporários.
+- Extrações intermediárias.
+- Backups redundantes.
+- Consolidações duplicadas.
+- Folhas comparativas repetidas.
+- Imagens idênticas em diferentes pastas.
+- Vídeos e capturas.
+- Ambientes virtuais e caches.
+- Arquivos compactados que duplicam conteúdos já existentes.
+
+Utilize hashes para identificar duplicatas efetivamente idênticas. Não considere arquivos duplicados apenas porque possuem o mesmo nome.
+
+Diferencie o tamanho aparente dos arquivos do espaço efetivamente ocupado no disco.
+
+## 2. Classificação dos arquivos
+
+Classifique os arquivos e diretórios em:
+
+- Essenciais e insubstituíveis.
+- Recursos definitivos aprovados.
+- Referências originais.
+- Histórico necessário.
+- Backups necessários para recuperação.
+- Arquivos reproduzíveis pelas ferramentas existentes.
+- Duplicatas exatas.
+- ISOs de teste superadas.
+- Arquivos temporários desnecessários.
+- Candidatos à compactação sem perdas.
+- Arquivos cuja finalidade ainda precisa ser investigada.
+
+Não presuma que uma ISO antiga seja desnecessária simplesmente por existir uma versão mais recente.
+
+Verifique se alguma fase, ferramenta ou procedimento ainda depende dela.
+
+## 3. Otimização das imagens
+
+Investigue especialmente as centenas ou milhares de imagens produzidas durante as rodadas gráficas.
+
+Avalie:
+
+- Duplicação de PNGs entre candidatas e consolidações.
+- Duplicação de folhas comparativas.
+- Imagens ampliadas que podem ser reproduzidas por scripts.
+- Cópias idênticas de referências.
+- Arquivos presentes simultaneamente em pastas e arquivos TAR ou ZIP.
+- Possibilidade de compactação sem perdas.
+- Possibilidade de deduplicação segura.
+- Possibilidade de preservar o histórico de maneira mais eficiente.
+
+Não aplique compressão com perdas às imagens originais, matrizes, máscaras, referências ou recursos aprovados.
+
+Não altere os hashes dos arquivos definitivos.
+
+## 4. Auditoria das ISOs
+
+Prepare uma tabela de todas as ISOs existentes, contendo:
+
+- Caminho.
+- Tamanho.
+- Hash.
+- Disco correspondente.
+- Fase ou manifesto.
+- Finalidade.
+- Estado de aprovação.
+- Dependências.
+- Possibilidade de reprodução.
+- Necessidade de preservação.
+- Possibilidade de arquivamento ou remoção futura.
+
+Preserve especialmente as ISOs originais, as entregas aprovadas, a F14 e a ISO de teste vigente, enquanto forem necessárias.
+
+Não apague nenhuma ISO sem minha autorização.
+
+## 5. Plano de economia
+
+Apresente propostas separadas:
+
+- Limpeza conservadora: somente arquivos comprovadamente dispensáveis.
+- Deduplicação: eliminação segura de armazenamento redundante, preservando os caminhos e a integridade dos arquivos quando necessário.
+- Arquivamento: compactação de históricos e materiais pouco utilizados.
+- Otimização mais abrangente: remoção futura de intermediários comprovadamente reproduzíveis.
+
+Informe quanto espaço cada proposta poderá recuperar, evitando contabilizar a mesma economia duas vezes.
+
+Considere a necessidade de espaço temporário para executar a própria compactação.
+
+## 6. Política de armazenamento daqui em diante
+
+Quero evitar que o projeto continue crescendo desnecessariamente.
+
+Estabeleça uma política permanente para:
+
+- Evitar cópias idênticas desnecessárias.
+- Reaproveitar referências existentes.
+- Gerar somente folhas comparativas úteis.
+- Preservar scripts capazes de reproduzir imagens intermediárias.
+- Agrupar correções em ISOs de teste, evitando gerar uma ISO completa para cada pequeno ajuste.
+- Identificar arquivos temporários.
+- Registrar dependências.
+- Manter backups suficientes, sem multiplicação desnecessária.
+- Preservar a continuidade entre contas e agentes.
+
+Não reduza a qualidade da auditoria ou da documentação para economizar espaço.
+
+## 7. Restrições
+
+Nesta etapa, realize exclusivamente o inventário, a análise e o planejamento da otimização.
+
+- Não apague arquivos.
+- Não apague ISOs.
+- Não apague históricos.
+- Não mova arquivos.
+- Não substitua arquivos por links.
+- Não compacte definitivamente nenhuma pasta.
+- Não altere recursos aprovados.
+- Não comprometa caminhos utilizados pelos scripts.
+- Não mexa nos meus arquivos pessoais ou downloads.
+
+Apresente primeiro o plano completo e aguarde minha autorização específica para executar a limpeza.
+
+Continue normalmente as etapas E5–E13, a auditoria geral, as correções autorizadas e o objetivo de concluir 100% dos dois discos.
+
+Registre também esta auditoria de armazenamento nos documentos de continuidade.
+
+**Quero reduzir significativamente o espaço ocupado pelo projeto, mas sem perder nenhum conhecimento, recurso importante, trabalho aprovado ou capacidade de reprodução.**

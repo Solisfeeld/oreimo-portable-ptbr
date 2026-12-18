@@ -1,0 +1,47 @@
+{
+ "tsv": "traducao/disco1/sistema/envpsp.tsv",
+ "backup": "traducao/PREPARACAO_FINAL_21NOV/_HISTORICO/T2_ENVPSP_D1_17DEZ/envpsp.tsv",
+ "sha256_antes": "8b699f836721c4f9603b30db75d860221f32ace6f8e812449ea9fc4acb07d357",
+ "sha256_depois": "35d2a55409b8d115f0bfb0c92dd9fa4c11915d3be67cd41f923feeacd1dfeb13",
+ "linhas_mudadas": 2,
+ "mesmas_n_linhas": true,
+ "envpsp_n_tokens": [
+  6302,
+  6302
+ ],
+ "envpsp_tokens_diferentes": [
+  3215,
+  4545
+ ],
+ "envpsp_textos_depois": [
+  "('s', 'Pressione um botão')",
+  "('s', 'Pressione um botão')"
+ ],
+ "envpsp_antes_igual_entrega_D1": false,
+ "envpsp_sha_antes": "e9f3f84cccb5be1af7231da47859bea30dee2cbb0911427a8c9b07199e3f8b88",
+ "envpsp_sha_depois": "64909651e06159def8178ab8bcbdc57f61e9253ee08a20c824cd2f23680ac0f1",
+ "t8_tokens_dicas": 151,
+ "t2_fora_das_dicas": true,
+ "t8_simulado_preserva_T2": true,
+ "t8_simulado_igual_v4_nos_285": true,
+ "resultado": "OK",
+ "nota_entrega": "o envpsp montado do TSV oficial (antes do T-2) difere da entrega do D1 só nos tokens numéricos 3133/3135: são os 2 registros do patch do HUD do quebra-blocos que a A3 aplica com --hud (PATCHES_BINARIOS 17/11); com o patch, o envpsp do T-2 difere da entrega só nos tokens 3215/4545",
+ "verificacao_hud": {
+  "hud_padrao_antes": 1,
+  "hud_padrao_depois": 0,
+  "envpsp_T2_mais_hud_vs_entrega_tokens_diferentes": [
+   3215,
+   4545
+  ],
+  "textos": [
+   [
+    "('s', 'Pressione um botão')",
+    "('s', 'Aperte um botão.')"
+   ],
+   [
+    "('s', 'Pressione um botão')",
+    "('s', 'Aperte um botão.')"
+   ]
+  ]
+ }
+}

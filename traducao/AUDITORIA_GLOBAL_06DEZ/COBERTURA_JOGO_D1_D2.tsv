@@ -1,0 +1,589 @@
+# PARTE 1 — cenas (automática; ver cabeçalho do script para o significado de visto_em_teste)
+disco	cena	rota	unidades	com_pt	st_ok	st_rev1	st_duvida	st_vazio	n_sessoes_teste	sessoes_teste
+1	AKYO_0000A	comum/prólogo (Kyousuke)	60	60	60	0	0	0	105	candidata_fumaca; entrega_fumaca; entrega_fumaca10; entrega_fumaca11; entrega_fumaca12; entrega_fumaca13 …
+1	AKYO_0010A	comum/prólogo (Kyousuke)	61	61	61	0	0	0	75	exp480_prologo; interface27; interface29; prologo_t3; prologo_t3_completo; prologo_t3b …
+1	AKYO_0020T	comum/prólogo (Kyousuke)	71	71	71	0	0	0	7	insp17_AKYO_0020T; insp18_AKYO_0020T; t4_cena2; t4_tres_cenas; v63_AKYO_0020T; v64_AKYO_0020T …
+1	AKYO_0025A	comum/prólogo (Kyousuke)	45	45	45	0	0	0	0	
+1	AKYO_0030A	comum/prólogo (Kyousuke)	100	100	100	0	0	0	8	jp_lista_ore; ore28_torneio; v31_AKYO_0030A; v32_AKYO_0030A; v33_AKYO_0030A; v34_AKYO_0030A …
+1	AKYO_0032T	comum/prólogo (Kyousuke)	58	58	58	0	0	0	0	
+1	AKYO_0033A	comum/prólogo (Kyousuke)	8	8	8	0	0	0	0	
+1	AKYO_0034A	comum/prólogo (Kyousuke)	8	8	8	0	0	0	0	
+1	AKYO_0035A	comum/prólogo (Kyousuke)	86	86	86	0	0	0	0	
+1	AKYO_0036T	comum/prólogo (Kyousuke)	56	56	56	0	0	0	0	
+1	AKYO_0037A	comum/prólogo (Kyousuke)	40	40	40	0	0	0	0	
+1	AKYO_0038T	comum/prólogo (Kyousuke)	57	57	57	0	0	0	1	v62_AKYO_0038T
+1	AKYO_0039A	comum/prólogo (Kyousuke)	108	108	108	0	0	0	19	busca_pcut05; ore28_fuga; ore28_fuga2; ore29_fuga; sondar_ore; sondar_ore2 …
+1	AKYO_0040A	comum/prólogo (Kyousuke)	38	38	38	0	0	0	0	
+1	AKYO_0043T	comum/prólogo (Kyousuke)	33	33	33	0	0	0	6	fim_conversa; v30_fim; v31_fim; v34_fim; v35_fim; v36_fim
+1	AKYO_0045A	comum/prólogo (Kyousuke)	93	93	93	0	0	0	0	
+1	AKYO_0047A	comum/prólogo (Kyousuke)	66	66	66	0	0	0	2	ore29_vitoria; v31_AKYO_0047A
+1	AKYO_0048A	comum/prólogo (Kyousuke)	110	110	110	0	0	0	0	
+1	AKYO_0051A	comum/prólogo (Kyousuke)	101	101	101	0	0	0	0	
+1	AKYO_0054A	comum/prólogo (Kyousuke)	66	66	66	0	0	0	0	
+1	AKYO_0056T	comum/prólogo (Kyousuke)	57	57	57	0	0	0	4	v62_AKYO_0056T; v63_AKYO_0056T; v64_AKYO_0056T; v65_AKYO_0056T
+1	AKYO_0058A	comum/prólogo (Kyousuke)	40	40	40	0	0	0	0	
+1	AKYO_0061A	comum/prólogo (Kyousuke)	21	21	21	0	0	0	0	
+1	AKYO_0062A	comum/prólogo (Kyousuke)	73	73	73	0	0	0	0	
+1	AKYO_0066A	comum/prólogo (Kyousuke)	100	100	100	0	0	0	0	
+1	AKYO_0068A	comum/prólogo (Kyousuke)	61	61	61	0	0	0	0	
+1	AKYO_0070T	comum/prólogo (Kyousuke)	44	44	44	0	0	0	0	
+1	AKYO_0072A	comum/prólogo (Kyousuke)	60	60	60	0	0	0	0	
+1	AKYO_0074A	comum/prólogo (Kyousuke)	17	17	17	0	0	0	0	
+1	AKYO_0078T	comum/prólogo (Kyousuke)	47	47	47	0	0	0	0	
+1	AKYO_0080A	comum/prólogo (Kyousuke)	32	32	32	0	0	0	0	
+1	AKYO_0081A	comum/prólogo (Kyousuke)	52	52	52	0	0	0	0	
+1	AKYO_0082T	comum/prólogo (Kyousuke)	44	44	44	0	0	0	2	v60_AKYO_0082T; v61_AKYO_0082T
+1	AKYO_0083A	comum/prólogo (Kyousuke)	51	51	51	0	0	0	0	
+1	AKYO_0084A	comum/prólogo (Kyousuke)	14	14	14	0	0	0	0	
+1	AKYO_0086A	comum/prólogo (Kyousuke)	31	31	31	0	0	0	0	
+1	AKYO_0088A	comum/prólogo (Kyousuke)	21	21	21	0	0	0	0	
+1	AKYO_0090A	comum/prólogo (Kyousuke)	38	38	38	0	0	0	0	
+1	AKYO_0134A	comum/prólogo (Kyousuke)	73	73	73	0	0	0	0	
+1	AKYO_0135A	comum/prólogo (Kyousuke)	8	8	8	0	0	0	0	
+1	AKYO_0136T	comum/prólogo (Kyousuke)	56	56	56	0	0	0	0	
+1	AKYO_0137A	comum/prólogo (Kyousuke)	77	77	77	0	0	0	0	
+1	AKYO_0138T	comum/prólogo (Kyousuke)	49	49	49	0	0	0	0	
+1	AKYO_0139A	comum/prólogo (Kyousuke)	26	26	26	0	0	0	0	
+1	AKYO_0140A	comum/prólogo (Kyousuke)	30	30	30	0	0	0	0	
+1	AKYO_0143T	comum/prólogo (Kyousuke)	64	64	64	0	0	0	0	
+1	AKYO_0145A	comum/prólogo (Kyousuke)	258	258	258	0	0	0	1	v31_AKYO_0145A
+1	AKYO_0160A	comum/prólogo (Kyousuke)	25	25	25	0	0	0	0	
+1	AKYO_0170A	comum/prólogo (Kyousuke)	54	54	54	0	0	0	0	
+1	AKYO_0183A	comum/prólogo (Kyousuke)	36	36	36	0	0	0	0	
+1	AKYO_0200A	comum/prólogo (Kyousuke)	13	13	13	0	0	0	0	
+1	BKIR_0000A	Kirino	25	25	25	0	0	0	0	
+1	BKIR_0002G	Kirino	29	29	29	0	0	0	0	
+1	BKIR_0003A	Kirino	8	8	8	0	0	0	0	
+1	BKIR_0004T	Kirino	59	59	59	0	0	0	0	
+1	BKIR_0005A	Kirino	27	27	27	0	0	0	0	
+1	BKIR_0008A	Kirino	10	10	10	0	0	0	0	
+1	BKIR_0010A	Kirino	40	40	40	0	0	0	0	
+1	BKIR_0013T	Kirino	51	51	51	0	0	0	0	
+1	BKIR_0015A	Kirino	54	54	54	0	0	0	2	hist21_BKIR_0015A; hist22_BKIR_0015A
+1	BKIR_0020T	Kirino	46	46	46	0	0	0	0	
+1	BKIR_0023A	Kirino	22	22	22	0	0	0	0	
+1	BKIR_0025T	Kirino	51	51	51	0	0	0	0	
+1	BKIR_0027A	Kirino	36	36	36	0	0	0	0	
+1	BKIR_0028G	Kirino	20	20	20	0	0	0	0	
+1	BKIR_0029A	Kirino	56	56	56	0	0	0	0	
+1	BKIR_0030A	Kirino	30	30	30	0	0	0	0	
+1	BKIR_0031A	Kirino	34	34	34	0	0	0	0	
+1	BKIR_0033T	Kirino	55	55	55	0	0	0	0	
+1	BKIR_0035A	Kirino	20	20	20	0	0	0	0	
+1	BKIR_0045A	Kirino	39	39	39	0	0	0	1	v31_BKIR_0045A
+1	BKIR_0048T	Kirino	41	41	41	0	0	0	0	
+1	BKIR_0050A	Kirino	14	14	14	0	0	0	0	
+1	BKIR_0053G	Kirino	20	20	20	0	0	0	0	
+1	BKIR_0055A	Kirino	34	34	34	0	0	0	0	
+1	BKIR_0058A	Kirino	87	87	87	0	0	0	0	
+1	BKIR_0060A	Kirino	20	20	20	0	0	0	0	
+1	BKIR_0063T	Kirino	56	56	56	0	0	0	0	
+1	BKIR_0065A	Kirino	16	16	16	0	0	0	0	
+1	BKIR_0070A	Kirino	136	136	136	0	0	0	0	
+1	BKIR_0071G	Kirino	14	14	14	0	0	0	0	
+1	BKIR_0072A	Kirino	15	15	15	0	0	0	0	
+1	BKIR_0075A	Kirino	20	20	20	0	0	0	0	
+1	BKIR_0083T	Kirino	61	61	61	0	0	0	6	cutin18; cutin19; fim_cutin23; init_teste_1; init_teste_2; init_teste_3
+1	BKIR_0085G	Kirino	29	29	29	0	0	0	0	
+1	BKIR_0090A	Kirino	50	50	50	0	0	0	1	v31_BKIR_0090A
+1	BKIR_0100A	Kirino	32	32	32	0	0	0	0	
+1	BKIR_0101G	Kirino	38	38	38	0	0	0	0	
+1	BKIR_0102A	Kirino	32	32	32	0	0	0	0	
+1	BKIR_0103T	Kirino	49	49	49	0	0	0	0	
+1	BKIR_0105A	Kirino	17	17	17	0	0	0	1	v31_BKIR_0105A
+1	BKIR_0106A	Kirino	59	59	59	0	0	0	0	
+1	BKIR_0107A	Kirino	167	167	167	0	0	0	0	
+1	BKIR_0109E	Kirino	25	25	25	0	0	0	2	titulo23_hist; titulo23_inicio
+1	BKIR_0110A	Kirino	39	39	39	0	0	0	0	
+1	BKIR_0113G	Kirino	18	18	18	0	0	0	0	
+1	BKIR_0115A	Kirino	11	11	11	0	0	0	0	
+1	BKIR_0120A	Kirino	75	75	75	0	0	0	0	
+1	BKIR_0123T	Kirino	53	53	53	0	0	0	0	
+1	BKIR_0125A	Kirino	260	260	260	0	0	0	1	hist22_BKIR_0125A
+1	BKIR_0130G	Kirino	30	30	30	0	0	0	0	
+1	BKIR_0140E	Kirino	52	52	52	0	0	0	0	
+1	BKIR_0150E	Kirino	53	53	53	0	0	0	0	
+1	BKIR_0160E	Kirino	106	106	106	0	0	0	1	insp17_BKIR_0160E
+1	CKUR_0000A	Kuroneko	34	34	34	0	0	0	0	
+1	CKUR_0001A	Kuroneko	30	30	30	0	0	0	0	
+1	CKUR_0010A	Kuroneko	45	45	45	0	0	0	0	
+1	CKUR_0020A	Kuroneko	23	23	23	0	0	0	0	
+1	CKUR_0030A	Kuroneko	18	18	18	0	0	0	0	
+1	CKUR_0035T	Kuroneko	90	90	90	0	0	0	0	
+1	CKUR_0038A	Kuroneko	37	37	37	0	0	0	0	
+1	CKUR_0040A	Kuroneko	14	14	14	0	0	0	0	
+1	CKUR_0043T	Kuroneko	40	40	40	0	0	0	0	
+1	CKUR_0045A	Kuroneko	44	44	44	0	0	0	0	
+1	CKUR_0050A	Kuroneko	74	74	74	0	0	0	0	
+1	CKUR_0053A	Kuroneko	75	75	75	0	0	0	0	
+1	CKUR_0055T	Kuroneko	86	86	86	0	0	0	0	
+1	CKUR_0058A	Kuroneko	47	47	47	0	0	0	0	
+1	CKUR_0060A	Kuroneko	19	19	19	0	0	0	0	
+1	CKUR_0061A	Kuroneko	49	49	49	0	0	0	0	
+1	CKUR_0065G	Kuroneko	13	13	13	0	0	0	0	
+1	CKUR_0067T	Kuroneko	53	53	53	0	0	0	0	
+1	CKUR_0080A	Kuroneko	34	34	34	0	0	0	0	
+1	CKUR_0085G	Kuroneko	41	41	41	0	0	0	0	
+1	CKUR_0090A	Kuroneko	21	21	21	0	0	0	0	
+1	CKUR_0093T	Kuroneko	81	81	81	0	0	0	0	
+1	CKUR_0095A	Kuroneko	7	7	7	0	0	0	0	
+1	CKUR_0098A	Kuroneko	5	5	5	0	0	0	0	
+1	CKUR_0100T	Kuroneko	86	86	86	0	0	0	0	
+1	CKUR_0101A	Kuroneko	80	80	80	0	0	0	0	
+1	CKUR_0102A	Kuroneko	69	69	69	0	0	0	1	v31_CKUR_0102A
+1	CKUR_0103A	Kuroneko	69	69	69	0	0	0	0	
+1	CKUR_0104A	Kuroneko	38	38	38	0	0	0	0	
+1	CKUR_0105T	Kuroneko	92	92	92	0	0	0	0	
+1	CKUR_0106G	Kuroneko	26	26	26	0	0	0	0	
+1	CKUR_0107A	Kuroneko	36	36	36	0	0	0	0	
+1	CKUR_0108T	Kuroneko	82	82	82	0	0	0	7	v58_CKUR_0108T; v59_CKUR_0108T; v60_CKUR_0108T; v61_CKUR_0108T; v63_CKUR_0108T; v64_CKUR_0108T …
+1	CKUR_0109A	Kuroneko	68	68	68	0	0	0	0	
+1	CKUR_0110A	Kuroneko	85	85	85	0	0	0	0	
+1	CKUR_0120A	Kuroneko	19	19	19	0	0	0	0	
+1	CKUR_0125T	Kuroneko	57	57	57	0	0	0	0	
+1	CKUR_0130A	Kuroneko	82	82	82	0	0	0	0	
+1	CKUR_0135A	Kuroneko	21	21	21	0	0	0	0	
+1	CKUR_0140A	Kuroneko	31	31	31	0	0	0	0	
+1	CKUR_0150A	Kuroneko	55	55	55	0	0	0	0	
+1	CKUR_0160A	Kuroneko	18	18	18	0	0	0	0	
+1	CKUR_0165G	Kuroneko	45	45	45	0	0	0	0	
+1	CKUR_0168A	Kuroneko	98	98	98	0	0	0	0	
+1	CKUR_0170A	Kuroneko	123	123	123	0	0	0	0	
+1	CKUR_0175T	Kuroneko	118	118	118	0	0	0	3	conv19_CKUR_0175T; insp17_CKUR_0175T; insp18_CKUR_0175T
+1	CKUR_0178A	Kuroneko	72	72	72	0	0	0	0	
+1	CKUR_0179G	Kuroneko	36	36	36	0	0	0	0	
+1	CKUR_0180A	Kuroneko	47	47	47	0	0	0	0	
+1	CKUR_0190E	Kuroneko	30	30	30	0	0	0	0	
+1	CKUR_0195E	Kuroneko	27	27	27	0	0	0	0	
+1	CKUR_0200E	Kuroneko	51	51	51	0	0	0	0	
+1	CKUR_0210E	Kuroneko	53	53	53	0	0	0	1	insp17_CKUR_0210E
+1	DSAO_0000A	Saori	92	92	92	0	0	0	0	
+1	DSAO_0003T	Saori	78	78	78	0	0	0	0	
+1	DSAO_0005A	Saori	92	92	92	0	0	0	0	
+1	DSAO_0007T	Saori	74	74	74	0	0	0	0	
+1	DSAO_0008A	Saori	55	55	55	0	0	0	0	
+1	DSAO_0009G	Saori	18	18	18	0	0	0	0	
+1	DSAO_0010A	Saori	108	108	108	0	0	0	0	
+1	DSAO_0015A	Saori	92	92	92	0	0	0	0	
+1	DSAO_0020A	Saori	50	50	50	0	0	0	0	
+1	DSAO_0023A	Saori	77	77	77	0	0	0	0	
+1	DSAO_0024A	Saori	107	107	107	0	0	0	0	
+1	DSAO_0025G	Saori	20	20	20	0	0	0	0	
+1	DSAO_0026T	Saori	133	133	133	0	0	0	0	
+1	DSAO_0029A	Saori	153	153	153	0	0	0	0	
+1	DSAO_0030G	Saori	35	35	35	0	0	0	0	
+1	DSAO_0037A	Saori	48	48	48	0	0	0	0	
+1	DSAO_0038T	Saori	85	85	85	0	0	0	0	
+1	DSAO_0039A	Saori	42	42	42	0	0	0	0	
+1	DSAO_0040A	Saori	104	104	104	0	0	0	0	
+1	DSAO_0045A	Saori	112	112	112	0	0	0	0	
+1	DSAO_0053T	Saori	94	94	94	0	0	0	0	
+1	DSAO_0055A	Saori	60	60	60	0	0	0	0	
+1	DSAO_0058T	Saori	136	136	136	0	0	0	0	
+1	DSAO_0060A	Saori	43	43	43	0	0	0	0	
+1	DSAO_0063T	Saori	49	49	49	0	0	0	0	
+1	DSAO_0064G	Saori	58	58	58	0	0	0	0	
+1	DSAO_0065A	Saori	51	51	51	0	0	0	0	
+1	DSAO_0067A	Saori	73	73	73	0	0	0	0	
+1	DSAO_0070A	Saori	64	64	64	0	0	0	0	
+1	DSAO_0072T	Saori	132	132	132	0	0	0	0	
+1	DSAO_0073A	Saori	29	29	29	0	0	0	0	
+1	DSAO_0075T	Saori	58	58	58	0	0	0	0	
+1	DSAO_0078A	Saori	44	44	44	0	0	0	0	
+1	DSAO_0080T	Saori	168	168	168	0	0	0	2	conv19_DSAO_0080T; insp18_DSAO_0080T
+1	DSAO_0087A	Saori	229	229	229	0	0	0	0	
+1	DSAO_0088G	Saori	38	38	38	0	0	0	0	
+1	DSAO_0090E	Saori	126	126	126	0	0	0	0	
+1	DSAO_0100E	Saori	28	28	28	0	0	0	0	
+1	DSAO_0102E	Saori	5	5	5	0	0	0	0	
+1	DSAO_0105E	Saori	8	8	8	0	0	0	0	
+1	DSAO_0110E	Saori	46	46	46	0	0	0	1	insp17_DSAO_0110E
+1	EMAN_0000A	Manami	43	43	43	0	0	0	0	
+1	EMAN_0003A	Manami	105	105	105	0	0	0	0	
+1	EMAN_0005G	Manami	16	16	16	0	0	0	0	
+1	EMAN_0006A	Manami	8	8	8	0	0	0	0	
+1	EMAN_0007T	Manami	39	39	39	0	0	0	0	
+1	EMAN_0008G	Manami	26	26	26	0	0	0	0	
+1	EMAN_0009A	Manami	157	157	157	0	0	0	0	
+1	EMAN_0010A	Manami	7	7	7	0	0	0	0	
+1	EMAN_0012G	Manami	33	33	33	0	0	0	0	
+1	EMAN_0013T	Manami	42	42	42	0	0	0	0	
+1	EMAN_0015A	Manami	97	97	97	0	0	0	0	
+1	EMAN_0020A	Manami	53	53	53	0	0	0	0	
+1	EMAN_0030A	Manami	104	104	104	0	0	0	0	
+1	EMAN_0033T	Manami	79	79	79	0	0	0	0	
+1	EMAN_0035A	Manami	44	44	44	0	0	0	0	
+1	EMAN_0039A	Manami	11	11	11	0	0	0	0	
+1	EMAN_0040T	Manami	65	65	65	0	0	0	0	
+1	EMAN_0041A	Manami	79	79	79	0	0	0	0	
+1	EMAN_0042G	Manami	37	37	37	0	0	0	0	
+1	EMAN_0043A	Manami	53	53	53	0	0	0	0	
+1	EMAN_0044T	Manami	69	69	69	0	0	0	0	
+1	EMAN_0045A	Manami	71	71	71	0	0	0	0	
+1	EMAN_0046A	Manami	44	44	44	0	0	0	0	
+1	EMAN_0047A	Manami	27	27	27	0	0	0	0	
+1	EMAN_0048A	Manami	15	15	15	0	0	0	0	
+1	EMAN_0049A	Manami	14	14	14	0	0	0	0	
+1	EMAN_0050G	Manami	66	66	66	0	0	0	0	
+1	EMAN_0052A	Manami	187	187	187	0	0	0	0	
+1	EMAN_0054A	Manami	76	76	76	0	0	0	0	
+1	EMAN_0056T	Manami	55	55	55	0	0	0	2	conv19_EMAN_0056T; insp18_EMAN_0056T
+1	EMAN_0058A	Manami	190	190	190	0	0	0	0	
+1	EMAN_0060A	Manami	11	11	11	0	0	0	0	
+1	EMAN_0062A	Manami	62	62	62	0	0	0	0	
+1	EMAN_0064T	Manami	68	68	68	0	0	0	2	hist21_EMAN_0064T; hist22_EMAN_0064T
+1	EMAN_0066A	Manami	91	91	91	0	0	0	0	
+1	EMAN_0070E	Manami	91	91	91	0	0	0	0	
+1	EMAN_0080E	Manami	103	103	103	0	0	0	0	
+1	EMAN_0090E	Manami	50	50	50	0	0	0	1	insp17_EMAN_0090E
+1	FAYA_0000A	Ayase	80	80	80	0	0	0	0	
+1	FAYA_0001A	Ayase	36	36	36	0	0	0	0	
+1	FAYA_0002A	Ayase	95	95	95	0	0	0	0	
+1	FAYA_0003A	Ayase	91	91	91	0	0	0	0	
+1	FAYA_0004A	Ayase	80	80	80	0	0	0	0	
+1	FAYA_0005A	Ayase	181	181	181	0	0	0	0	
+1	FAYA_0010A	Ayase	31	31	31	0	0	0	0	
+1	FAYA_0011T	Ayase	47	47	47	0	0	0	0	
+1	FAYA_0012A	Ayase	23	23	23	0	0	0	0	
+1	FAYA_0013A	Ayase	109	109	109	0	0	0	0	
+1	FAYA_0014A	Ayase	75	75	75	0	0	0	0	
+1	FAYA_0015T	Ayase	55	55	55	0	0	0	0	
+1	FAYA_0016A	Ayase	87	87	87	0	0	0	0	
+1	FAYA_0020A	Ayase	120	120	120	0	0	0	0	
+1	FAYA_0030A	Ayase	107	107	107	0	0	0	0	
+1	FAYA_0031A	Ayase	78	78	78	0	0	0	0	
+1	FAYA_0032T	Ayase	67	67	67	0	0	0	0	
+1	FAYA_0033A	Ayase	115	115	115	0	0	0	0	
+1	FAYA_0034T	Ayase	35	35	35	0	0	0	0	
+1	FAYA_0035A	Ayase	158	158	158	0	0	0	0	
+1	FAYA_0040A	Ayase	72	72	72	0	0	0	0	
+1	FAYA_0041A	Ayase	47	47	47	0	0	0	0	
+1	FAYA_0042A	Ayase	76	76	76	0	0	0	0	
+1	FAYA_0043T	Ayase	44	44	44	0	0	0	2	conv19_FAYA_0043T; insp18_FAYA_0043T
+1	FAYA_0044A	Ayase	124	124	124	0	0	0	0	
+1	FAYA_0045A	Ayase	42	42	42	0	0	0	0	
+1	FAYA_0100E	Ayase	24	24	24	0	0	0	0	
+1	FAYA_0110E	Ayase	27	27	27	0	0	0	0	
+1	FAYA_0120E	Ayase	64	64	64	0	0	0	1	insp17_FAYA_0120E
+1	GIFG_0000A	Conversa a Dois / extra	99	99	99	0	0	0	0	
+1	GIFG_0005T	Conversa a Dois / extra	26	26	26	0	0	0	0	
+1	GIFG_0008A	Conversa a Dois / extra	5	5	5	0	0	0	0	
+1	GIFG_0009E	Conversa a Dois / extra	19	19	19	0	0	0	0	
+1	GIFG_0010A	Conversa a Dois / extra	97	97	97	0	0	0	0	
+1	GIFG_0011T	Conversa a Dois / extra	46	46	46	0	0	0	0	
+1	GIFG_0012A	Conversa a Dois / extra	5	5	5	0	0	0	0	
+1	GIFG_0013E	Conversa a Dois / extra	20	20	20	0	0	0	0	
+1	GIFG_0014A	Conversa a Dois / extra	39	39	39	0	0	0	0	
+1	GIFG_0014T	Conversa a Dois / extra	40	40	40	0	0	0	0	
+1	GIFG_0015E	Conversa a Dois / extra	41	41	41	0	0	0	0	
+1	GIFG_0016A	Conversa a Dois / extra	95	95	95	0	0	0	0	
+1	GIFG_0017T	Conversa a Dois / extra	42	42	42	0	0	0	0	
+1	GIFG_0018E	Conversa a Dois / extra	29	29	29	0	0	0	0	
+1	GIFG_0019A	Conversa a Dois / extra	10	10	10	0	0	0	0	
+1	GIFG_0020A	Conversa a Dois / extra	66	66	66	0	0	0	0	
+1	GIFG_0030A	Conversa a Dois / extra	44	44	44	0	0	0	0	
+1	GIFG_0033T	Conversa a Dois / extra	55	55	55	0	0	0	0	
+1	GIFG_0035E	Conversa a Dois / extra	48	48	48	0	0	0	0	
+1	GIFG_0037A	Conversa a Dois / extra	39	39	39	0	0	0	0	
+1	GIFG_0038T	Conversa a Dois / extra	38	38	38	0	0	0	2	conv19_GIFG_0038T; insp18_GIFG_0038T
+1	GIFG_0039E	Conversa a Dois / extra	37	37	37	0	0	0	0	
+1	GIFG_0040A	Conversa a Dois / extra	26	26	26	0	0	0	0	
+1	GIFG_0042A	Conversa a Dois / extra	38	38	38	0	0	0	0	
+1	GIFG_0050E	Conversa a Dois / extra	9	9	9	0	0	0	7	ficcao29; ficcao29b; insp17_GIFG_0050E; v31_ficcao; v32_ficcao; v33_ficcao …
+1	HKYM_0000E	extra	338	338	338	0	0	0	0	
+1	IYAN_0000E	extra	518	518	518	0	0	0	5	insp17_IYAN_0000E; insp18_IYAN_0000E; insp19_IYAN_0000E; insp21_IYAN_0000E; insp23_IYAN_0000E
+1	JROC_0000E	extra	115	115	115	0	0	0	0	
+1	KIFK_0000A	Kanako/extra	133	133	133	0	0	0	0	
+1	KIFK_0001A	Kanako/extra	163	163	163	0	0	0	0	
+1	KIFK_0002A	Kanako/extra	90	90	90	0	0	0	0	
+1	KIFK_0003E	Kanako/extra	143	143	143	0	0	0	1	insp17_KIFK_0003E
+1	LAKA_0000	extra	303	303	303	0	0	0	0	
+1	MGIM_0000	extra	372	372	372	0	0	0	0	
+2	_AASTARTPOINT	depuração (inacessível)	1	1	0	1	0	0	0	
+2	_AKYO_0000A	comum/prólogo (Kyousuke)	187	187	0	187	0	0	14	checkpoint:D2_22NOV_ap_slot01_AKYO0000A_p910; checkpoint:D2_22NOV_ap_slot05_AKYO0000A_p175_tutorial_SIM_antes_janela215; disco2/d2_02_abertura; disco2/d2_03_insp_BKIR_0006A; disco2/d2_04_oraculo; disco2/d2_05_abertura_oraculo …
+2	_BKIR_0000A	Kirino	71	71	0	71	0	0	0	
+2	_BKIR_0001A	Kirino	91	91	0	91	0	0	0	
+2	_BKIR_0002A	Kirino	115	115	0	115	0	0	0	
+2	_BKIR_0003A	Kirino	15	15	0	15	0	0	0	
+2	_BKIR_0004T	Kirino	75	75	0	75	0	0	0	
+2	_BKIR_0005A	Kirino	44	44	0	44	0	0	0	
+2	_BKIR_0006A	Kirino	44	44	0	44	0	0	1	disco2/d2_03_insp_BKIR_0006A
+2	_BKIR_0007A	Kirino	105	105	0	105	0	0	0	
+2	_BKIR_0008A	Kirino	144	144	0	144	0	0	0	
+2	_BKIR_0009A	Kirino	48	48	0	48	0	0	0	
+2	_BKIR_0010A	Kirino	158	158	0	158	0	0	0	
+2	_BKIR_0011A	Kirino	42	42	0	42	0	0	0	
+2	_BKIR_0012A	Kirino	39	39	0	39	0	0	0	
+2	_BKIR_0013T	Kirino	47	47	0	47	0	0	0	
+2	_BKIR_0014A	Kirino	110	110	0	110	0	0	0	
+2	_BKIR_0015A	Kirino	88	88	0	88	0	0	0	
+2	_BKIR_0016A	Kirino	54	54	0	54	0	0	0	
+2	_BKIR_0017A	Kirino	33	33	0	33	0	0	0	
+2	_BKIR_0018A	Kirino	106	106	0	106	0	0	0	
+2	_BKIR_0019A	Kirino	138	138	0	138	0	0	0	
+2	_BKIR_0020T	Kirino	38	38	0	38	0	0	0	
+2	_BKIR_0021A	Kirino	79	79	0	79	0	0	0	
+2	_BKIR_0022A	Kirino	32	32	0	32	0	0	0	
+2	_BKIR_0023T	Kirino	33	33	0	33	0	0	0	
+2	_BKIR_0024A	Kirino	26	26	0	26	0	0	0	
+2	_BKIR_0025A	Kirino	148	148	0	148	0	0	0	
+2	_BKIR_0026A	Kirino	89	18	0	18	0	71	0	
+2	_BKIR_0027A	Kirino	87	57	0	57	0	30	0	
+2	_BKIR_0028A	Kirino	37	30	0	30	0	7	0	
+2	_BKIR_0029A	Kirino	211	179	0	179	0	32	0	
+2	_BKIR_0030T	Kirino	72	15	0	15	0	57	0	
+2	_BKIR_0031A	Kirino	68	41	0	41	0	27	0	
+2	_BKIR_0032A	Kirino	97	97	0	97	0	0	0	
+2	_BKIR_0033A	Kirino	77	77	0	77	0	0	0	
+2	_BKIR_0034A	Kirino	31	31	0	31	0	0	0	
+2	_BKIR_0035A	Kirino	97	97	0	97	0	0	0	
+2	_BKIR_0040B	Kirino	16	14	0	14	0	2	0	
+2	_CKUR_0000A	Kuroneko	157	112	0	112	0	45	0	
+2	_CKUR_0001T	Kuroneko	82	82	0	82	0	0	0	
+2	_CKUR_0002A	Kuroneko	21	21	0	21	0	0	0	
+2	_CKUR_0003A	Kuroneko	101	101	0	101	0	0	0	
+2	_CKUR_0004A	Kuroneko	49	49	0	49	0	0	0	
+2	_CKUR_0005T	Kuroneko	55	55	0	55	0	0	0	
+2	_CKUR_0006A	Kuroneko	11	11	0	11	0	0	0	
+2	_CKUR_0007A	Kuroneko	78	78	0	78	0	0	0	
+2	_CKUR_0008A	Kuroneko	86	86	0	86	0	0	0	
+2	_CKUR_0009T	Kuroneko	59	59	0	59	0	0	0	
+2	_CKUR_0010A	Kuroneko	49	49	0	49	0	0	0	
+2	_CKUR_0011A	Kuroneko	45	45	0	45	0	0	0	
+2	_CKUR_0012A	Kuroneko	72	72	0	72	0	0	0	
+2	_CKUR_0013A	Kuroneko	66	66	0	66	0	0	0	
+2	_CKUR_0014A	Kuroneko	102	100	0	100	0	2	0	
+2	_CKUR_0015A	Kuroneko	32	16	0	16	0	16	0	
+2	_CKUR_0016T	Kuroneko	50	5	0	5	0	45	0	
+2	_CKUR_0017A	Kuroneko	24	2	0	2	0	22	0	
+2	_CKUR_0017B	Kuroneko	56	3	0	1	0	55	0	
+2	_CKUR_0018A	Kuroneko	52	6	0	0	0	52	1	v4_insp_ckur0018a
+2	_CKUR_0018B	Kuroneko	49	3	0	0	0	49	0	
+2	_CKUR_0019A	Kuroneko	29	29	0	29	0	0	0	
+2	_CKUR_0020T	Kuroneko	46	24	0	23	0	23	0	
+2	_CKUR_0021A	Kuroneko	12	12	0	12	0	0	0	
+2	_CKUR_0022A	Kuroneko	7	7	0	7	0	0	0	
+2	_CKUR_0023A	Kuroneko	22	22	0	22	0	0	0	
+2	_CKUR_0024E	Kuroneko	45	45	0	45	0	0	0	
+2	_CKUR_0024F	Kuroneko	80	80	0	80	0	0	0	
+2	_CKUR_0025B	Kuroneko	15	15	0	15	0	0	0	
+2	_CKUR_0025E	Kuroneko	64	64	0	64	0	0	0	
+2	_DSAO_0000A	Saori	55	55	0	55	0	0	0	
+2	_DSAO_0001A	Saori	32	32	0	32	0	0	0	
+2	_DSAO_0002A	Saori	43	43	0	43	0	0	0	
+2	_DSAO_0003T	Saori	57	57	0	57	0	0	0	
+2	_DSAO_0004A	Saori	41	41	0	41	0	0	0	
+2	_DSAO_0005A	Saori	46	46	0	46	0	0	0	
+2	_DSAO_0006A	Saori	140	140	0	140	0	0	0	
+2	_DSAO_0007A	Saori	44	44	0	44	0	0	0	
+2	_DSAO_0008A	Saori	120	111	0	111	0	9	0	
+2	_DSAO_0009A	Saori	26	23	0	23	0	3	0	
+2	_DSAO_0010A	Saori	54	54	0	54	0	0	0	
+2	_DSAO_0011A	Saori	35	35	0	35	0	0	0	
+2	_DSAO_0012A	Saori	80	77	0	77	0	3	0	
+2	_DSAO_0013A	Saori	31	31	0	31	0	0	0	
+2	_DSAO_0014A	Saori	117	117	0	117	0	0	0	
+2	_DSAO_0015A	Saori	154	154	0	154	0	0	0	
+2	_DSAO_0016A	Saori	84	84	0	84	0	0	0	
+2	_DSAO_0017A	Saori	117	114	0	114	0	3	0	
+2	_DSAO_0018A	Saori	99	99	0	99	0	0	0	
+2	_DSAO_0019A	Saori	100	100	0	100	0	0	0	
+2	_DSAO_0020A	Saori	104	104	0	104	0	0	0	
+2	_DSAO_0021A	Saori	46	46	0	46	0	0	0	
+2	_DSAO_0022A	Saori	44	44	0	44	0	0	0	
+2	_DSAO_0023A	Saori	21	21	0	21	0	0	0	
+2	_DSAO_0024A	Saori	5	5	0	5	0	0	0	
+2	_DSAO_0025T	Saori	37	37	0	37	0	0	0	
+2	_DSAO_0026A	Saori	21	21	0	21	0	0	0	
+2	_DSAO_0027A	Saori	82	82	0	82	0	0	0	
+2	_DSAO_0028A	Saori	38	38	0	38	0	0	0	
+2	_DSAO_0029A	Saori	42	42	0	42	0	0	0	
+2	_DSAO_0030A	Saori	91	91	0	91	0	0	0	
+2	_DSAO_0031A	Saori	129	114	0	113	0	16	0	
+2	_DSAO_0032A	Saori	86	86	0	86	0	0	0	
+2	_DSAO_0033A	Saori	40	40	0	40	0	0	0	
+2	_DSAO_0034A	Saori	97	97	0	97	0	0	0	
+2	_DSAO_0060B	Saori	13	13	0	13	0	0	0	
+2	_EMAN_0001A	Manami	72	72	0	72	0	0	0	
+2	_EMAN_0002T	Manami	76	76	0	76	0	0	0	
+2	_EMAN_0003A	Manami	121	121	0	121	0	0	0	
+2	_EMAN_0004A	Manami	126	126	0	126	0	0	0	
+2	_EMAN_0005A	Manami	179	179	0	179	0	0	0	
+2	_EMAN_0006A	Manami	215	215	0	215	0	0	0	
+2	_EMAN_0007A	Manami	103	103	0	103	0	0	0	
+2	_EMAN_0008T	Manami	113	113	0	113	0	0	0	
+2	_EMAN_0009A	Manami	93	93	0	93	0	0	0	
+2	_EMAN_0010A	Manami	139	139	0	139	0	0	0	
+2	_EMAN_0011A	Manami	149	149	0	149	0	0	0	
+2	_EMAN_0012A	Manami	13	13	0	13	0	0	0	
+2	_EMAN_0013A	Manami	145	145	0	145	0	0	0	
+2	_EMAN_0014A	Manami	23	23	0	23	0	0	0	
+2	_EMAN_0015T	Manami	161	161	0	161	0	0	0	
+2	_EMAN_0016A	Manami	155	155	0	155	0	0	0	
+2	_EMAN_0017A	Manami	35	35	0	35	0	0	0	
+2	_EMAN_0018T	Manami	127	127	0	127	0	0	0	
+2	_EMAN_0019A	Manami	61	61	0	61	0	0	0	
+2	_EMAN_0020A	Manami	91	91	0	91	0	0	0	
+2	_EMAN_0021A	Manami	59	59	0	59	0	0	0	
+2	_EMAN_0022A	Manami	95	95	0	95	0	0	0	
+2	_EMAN_0023T	Manami	159	159	0	159	0	0	0	
+2	_EMAN_0024A	Manami	50	50	0	50	0	0	0	
+2	_EMAN_0025A	Manami	263	263	0	263	0	0	0	
+2	_EMAN_0026B	Manami	16	16	0	16	0	0	0	
+2	_EMAN_0026E	Manami	49	49	0	49	0	0	0	
+2	_EMAN_0027A	Manami	143	129	0	129	0	14	0	
+2	_EMAN_0028A	Manami	131	131	0	131	0	0	0	
+2	_EMAN_0029E	Manami	48	48	0	48	0	0	0	
+2	_EMAN_0030B	Manami	17	17	0	17	0	0	0	
+2	_EMAN_0030E	Manami	155	155	0	155	0	0	0	
+2	_FAYA_0000A	Ayase	164	118	0	119	0	45	0	
+2	_FAYA_0001A	Ayase	79	71	0	71	0	8	0	
+2	_FAYA_0002A	Ayase	71	57	0	56	0	15	0	
+2	_FAYA_0003A	Ayase	26	23	0	23	0	3	0	
+2	_FAYA_0004B	Ayase	20	17	0	17	0	3	0	
+2	_FAYA_0004E	Ayase	16	16	0	16	0	0	0	
+2	_FAYA_0005T	Ayase	55	48	0	48	0	7	0	
+2	_FAYA_0006G	Ayase	40	15	0	15	0	25	0	
+2	_FAYA_0007A	Ayase	48	46	0	46	0	2	0	
+2	_FAYA_0008B	Ayase	18	14	0	14	0	4	0	
+2	_FAYA_0008E	Ayase	30	30	0	30	0	0	0	
+2	_FAYA_0009T	Ayase	58	10	0	10	0	48	0	
+2	_FAYA_0010A	Ayase	36	22	0	22	0	14	0	
+2	_FAYA_0011A	Ayase	110	59	0	59	0	51	0	
+2	_FAYA_0012A	Ayase	61	41	0	41	0	20	0	
+2	_FAYA_0013T	Ayase	45	1	0	1	0	44	0	
+2	_FAYA_0014A	Ayase	65	3	0	3	0	62	0	
+2	_FAYA_0015A	Ayase	72	50	0	50	0	22	0	
+2	_FAYA_0016A	Ayase	12	12	0	12	0	0	0	
+2	_FAYA_0017T	Ayase	64	34	0	34	0	30	0	
+2	_FAYA_0018A	Ayase	36	31	0	31	0	5	0	
+2	_FAYA_0019A	Ayase	51	49	0	49	0	2	0	
+2	_FAYA_0020B	Ayase	21	20	0	20	0	1	0	
+2	_FAYA_0020E	Ayase	26	26	0	26	0	0	0	
+2	_FAYA_0021A	Ayase	25	20	0	20	0	5	0	
+2	_FAYA_0021B	Ayase	65	39	0	39	0	26	0	
+2	_FAYA_0022A	Ayase	66	37	0	37	0	29	0	
+2	_FAYA_0023A	Ayase	63	50	0	50	0	13	0	
+2	_FAYA_0024A	Ayase	69	64	0	64	0	5	0	
+2	_FAYA_0025T	Ayase	55	15	0	15	0	40	0	
+2	_FAYA_0026B	Ayase	21	18	0	18	0	3	0	
+2	_FAYA_0026E	Ayase	18	16	0	16	0	2	0	
+2	_FAYA_0027A	Ayase	64	16	0	11	0	53	1	v4_insp_faya0027a
+2	_FAYA_0028A	Ayase	55	28	0	28	0	27	0	
+2	_FAYA_0029A	Ayase	90	56	0	56	0	34	0	
+2	_FAYA_0030A	Ayase	55	35	0	35	0	20	0	
+2	_FAYA_0031B	Ayase	17	14	0	14	0	3	0	
+2	_FAYA_0031E	Ayase	38	23	0	23	0	15	0	
+2	_FAYA_0032A	Ayase	60	1	0	0	0	60	0	
+2	_FAYA_0033E	Ayase	68	53	0	53	0	15	0	
+2	_GSEN_0000A	Sena	24	13	0	13	0	11	1	checkpoint:D2_22NOV_ap_slot02_GSEN0011A_inicio
+2	_GSEN_0001T	Sena	35	25	0	24	0	11	0	
+2	_GSEN_0002A	Sena	65	57	0	56	0	9	0	
+2	_GSEN_0003A	Sena	78	39	0	36	0	42	0	
+2	_GSEN_0004A	Sena	53	53	0	53	0	0	0	
+2	_GSEN_0005T	Sena	63	49	0	48	0	15	0	
+2	_GSEN_0006A	Sena	46	42	0	41	0	5	0	
+2	_GSEN_0007A	Sena	103	96	0	96	0	7	0	
+2	_GSEN_0008A	Sena	56	55	0	55	0	1	0	
+2	_GSEN_0009T	Sena	68	64	0	63	0	5	0	
+2	_GSEN_0010A	Sena	41	39	0	39	0	2	0	
+2	_GSEN_0011A	Sena	135	119	0	119	0	16	3	checkpoint:D2_22NOV_ap_slot02_GSEN0011A_inicio; checkpoint:D2_22NOV_ap_slot03_GSEN0011A_p139_antes_cutin; checkpoint:D2_22NOV_ap_slot04_GSEN0011A_p198_PODRE_obtido
+2	_GSEN_0012A	Sena	68	65	0	65	0	3	0	
+2	_GSEN_0013T	Sena	69	65	0	64	0	5	0	
+2	_GSEN_0014G	Sena	16	16	0	15	0	1	0	
+2	_GSEN_0015A	Sena	62	61	0	61	0	1	0	
+2	_GSEN_0016A	Sena	130	118	0	118	0	12	0	
+2	_GSEN_0017T	Sena	55	55	0	55	0	0	0	
+2	_GSEN_0018A	Sena	112	107	0	107	0	5	0	
+2	_GSEN_0019A	Sena	75	73	0	73	0	2	0	
+2	_GSEN_0020T	Sena	60	56	0	56	0	4	0	
+2	_GSEN_0021G	Sena	29	26	0	26	0	3	0	
+2	_GSEN_0022A	Sena	31	31	0	30	0	1	0	
+2	_GSEN_0023A	Sena	82	79	0	78	0	4	0	
+2	_GSEN_0024A	Sena	192	191	0	191	0	1	0	
+2	_GSEN_0025A	Sena	157	142	0	141	0	16	0	
+2	_GSEN_0027B	Sena	15	15	0	15	0	0	0	
+2	_GSEN_0027E	Sena	46	46	0	44	0	2	0	
+2	_GSEN_0028A	Sena	119	115	0	113	0	6	1	v4_insp_gsen0028a
+2	_GSEN_0029E	Sena	101	101	0	101	0	0	0	
+2	_IYAM_0000A	Yamato/extra	79	79	0	79	0	0	0	
+2	_IYAM_0001A	Yamato/extra	23	23	0	23	0	0	0	
+2	_IYAM_0002A	Yamato/extra	81	80	0	81	0	0	0	
+2	_IYAM_0003T	Yamato/extra	41	23	0	23	0	18	0	
+2	_IYAM_0004A	Yamato/extra	19	10	0	10	0	9	0	
+2	_IYAM_0005A	Yamato/extra	82	61	0	61	0	21	0	
+2	_IYAM_0006A	Yamato/extra	70	69	0	69	0	1	0	
+2	_IYAM_0007B	Yamato/extra	18	14	0	14	0	4	0	
+2	_IYAM_0007E	Yamato/extra	43	21	0	21	0	22	0	
+2	_IYAM_0008E	Yamato/extra	92	68	0	68	0	24	0	
+2	_JDAI_0000A	Daisuke/extra	115	77	0	77	0	38	0	
+2	_JDAI_0001A	Daisuke/extra	117	117	0	117	0	0	0	
+2	_JDAI_0002A	Daisuke/extra	108	108	0	108	0	0	0	
+2	_JDAI_0003A	Daisuke/extra	241	241	0	241	0	0	0	
+2	_JDAI_0004A	Daisuke/extra	153	137	0	137	0	16	0	
+2	_JDAI_0006A	Daisuke/extra	124	123	0	123	0	1	0	
+2	_JDAI_0007A	Daisuke/extra	147	147	0	147	0	0	0	
+2	_KIFK_0000A	Kanako/extra	63	42	0	42	0	21	0	
+2	_KIFK_0001T	Kanako/extra	73	16	0	16	0	57	0	
+2	_KIFK_0002A	Kanako/extra	79	44	0	44	0	35	0	
+2	_KIFK_0003A	Kanako/extra	91	39	0	38	0	53	0	
+2	_KIFK_0004A	Kanako/extra	43	21	0	21	0	22	0	
+2	_KIFK_0005A	Kanako/extra	131	101	0	101	0	30	0	
+2	_KIFK_0006T	Kanako/extra	34	16	0	16	0	18	0	
+2	_KIFK_0007A	Kanako/extra	54	7	0	6	0	48	0	
+2	_KIFK_0008A	Kanako/extra	89	68	0	68	0	21	0	
+2	_KIFK_0009A	Kanako/extra	107	87	0	87	0	20	0	
+2	_KIFK_0010A	Kanako/extra	29	14	0	14	0	15	0	
+2	_KIFK_0011A	Kanako/extra	41	40	0	40	0	1	0	
+2	_KIFK_0012A	Kanako/extra	76	66	0	66	0	10	0	
+2	_KIFK_0013A	Kanako/extra	36	5	0	5	0	31	0	
+2	_KIFK_0014A	Kanako/extra	53	44	0	44	0	9	0	
+2	_KIFK_0015A	Kanako/extra	50	28	0	28	0	22	0	
+2	_KIFK_0016A	Kanako/extra	51	32	0	32	0	19	0	
+2	_KIFK_0017A	Kanako/extra	113	84	0	84	0	29	0	
+2	_KIFK_0018A	Kanako/extra	27	27	0	27	0	0	0	
+2	_KIFK_0019T	Kanako/extra	83	76	0	76	0	7	0	
+2	_KIFK_0020A	Kanako/extra	10	10	0	10	0	0	0	
+2	_KIFK_0021A	Kanako/extra	28	5	0	5	0	23	0	
+2	_KIFK_0022A	Kanako/extra	66	40	0	40	0	26	0	
+2	_KIFK_0023A	Kanako/extra	55	3	0	3	0	52	0	
+2	_KIFK_0024A	Kanako/extra	56	56	0	56	0	0	0	
+2	_KIFK_0025A	Kanako/extra	43	43	0	43	0	0	0	
+2	_KIFK_0026A	Kanako/extra	41	11	0	11	0	30	0	
+2	_KIFK_0027A	Kanako/extra	53	32	0	32	0	21	0	
+2	_KIFK_0028T	Kanako/extra	41	41	0	41	0	0	0	
+2	_KIFK_0029A	Kanako/extra	51	50	0	50	0	1	0	
+2	_KIFK_0030T	Kanako/extra	53	18	0	18	0	35	0	
+2	_KIFK_0031A	Kanako/extra	76	9	0	9	0	67	0	
+2	_KIFK_0032A	Kanako/extra	89	88	0	88	0	1	0	
+2	_KIFK_0033T	Kanako/extra	71	51	0	51	0	20	0	
+2	_KIFK_0034A	Kanako/extra	54	41	0	41	0	13	0	
+2	_KIFK_0035A	Kanako/extra	26	18	0	18	0	8	0	
+2	_KIFK_0036A	Kanako/extra	27	27	0	27	0	0	0	
+2	_KIFK_0037A	Kanako/extra	30	30	0	30	0	0	0	
+2	_KIFK_0038B	Kanako/extra	22	21	0	21	0	1	0	
+2	_KIFK_0038E	Kanako/extra	45	30	0	30	0	15	0	
+2	_KIFK_0039E	Kanako/extra	80	66	0	66	0	14	0	
+2	_LTAM_0000A	Tamura/extra	74	68	0	66	0	8	0	
+2	_LTAM_0001A	Tamura/extra	166	122	0	121	0	45	0	
+2	_LTAM_0002A	Tamura/extra	161	108	0	108	0	53	0	
+2	_LTAM_0003A	Tamura/extra	91	73	0	72	0	19	0	
+# PARTE 2 — telas e funções (manual, etapa D)
+disco	tela_funcao	como_chegar	evidencia	estado
+2	Título / menu inicial	boot	s12–s19 (sw1x e OpenGL 2×)	visto
+2	Carregar (lista de slots, Carregar?)	Continuar	s16 (OpenGL 2×), s19 (JP)	visto
+2	Sistema › Salvar (Salvar?, Dados salvos.)	START no jogo	s18 (software 1×), slot 05	visto
+2	Diálogo + caixa de texto	jogo	s12–s18	visto
+2	Janela de Record (ESCOLHA/USAR?/USOU!!)	janelas 175, 215, 946, 172	s12, s13, s16, s18	visto
+2	Histórico (△)	△ no jogo	s18 (ramo B do P07)	visto
+2	Lista O.R.E. (L) e Dicas	L › ○	s12 (PT), s19 (JP)	visto
+2	Cut-in de Record obtido	obter Record	s12/s13 (ORN149)	visto
+2	Indicadores modo pular/auto (sg_auto_skip)	R / modo auto	P11 por medida; PPSSPP não	NÃO VISTO nesta etapa
+2	Avisos Autossalvar/Pular/Auto (sg_systex)	sistema	medida (P11 §6); PPSSPP não	NÃO VISTO nesta etapa
+2	Mensagens de leitura de saves de jogos anteriores	Novo jogo › janela 215 SIM	s18	visto
+2	Opções	título › Opções	—	NÃO VISTO nesta etapa
+2	Extras (álbum, Records, fluxograma)	título › Extras	—	NÃO VISTO nesta etapa
+2	Conexão de dados	título	—	NÃO VISTO nesta etapa
+2	Instalar	título	—	NÃO VISTO nesta etapa
+2	Finais / créditos	fim de rota	—	NÃO VISTO (exige percorrer rotas)
+1	Disco 1 (entregue)	—	sem sessão nesta etapa; auditoria por arquivo (os_icon, sg_auto_skip, Dicas)	registro

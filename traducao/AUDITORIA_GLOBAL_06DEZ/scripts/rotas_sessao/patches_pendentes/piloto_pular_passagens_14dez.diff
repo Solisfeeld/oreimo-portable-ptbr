@@ -1,0 +1,32 @@
+--- ferramentas/ppsspp/piloto.py	2026-12-13 03:28:13.801299550 -0300
++++ /tmp/claude-1000/s/122299682802/scratchpad/piloto_novo.py	2026-12-13 17:49:07.661283924 -0300
+@@ -25,6 +25,8 @@
+   parar_titulo true (padrão) = para ao entrar no título (_AASTARTPOINT) depois de outra cena: depois de um fim de jogo o
+                modo pular/○ iniciaria um Novo jogo. Também para se existir o arquivo PARAR_PILOTO na pasta de saída.
+   shot_cena    true = captura no início de cada cena
++  (14/12) uma ação "record" pode ter "pular_passagens": N = deixa as N primeiras passagens da janela correrem sem escolher
++               (ex. _AKYO_0000A@166 do D2: a explicação @173–183 só aparece se o jogador não usar Record na 1ª passagem)
+   shot_blocos  {cena: [blocos do OBJ em execução]} (12/12): captura essas caixas mesmo em modo pular (solta o pular perto do alvo,
+                espera "espera_alvo" s = 2,5 e captura alvo_<cena>_<bloco>.png); alvo de ramo não percorrido é ignorado
+   shot_falas   true (só com pular false) = uma captura por bloco/caixa antes de cada ○ (11/12: Cenários extras do D2); usar
+@@ -58,6 +60,7 @@
+         self.janela_usada = {}   # 13/12 (s123): (cena, bloco) -> janela_ate da ação recém-feita; outra ação na MESMA janela só depois
+                                  # que o oráculo sair dela (o salto do Record vem um instante depois do □; sem isso a 2ª escolha do
+                                  # laço _AKYO_0000A@166 era gasta na mesma passagem)
++        self.passagens = {}   # 14/12: id() da ação -> passagens da janela deixadas correr sem escolher ("pular_passagens")
+         self.feitas = set()   # 13/12: id() de cada ação feita (antes (cena, bloco): a 2ª escolha na mesma janela, numa volta de laço
+                               # como o _AKYO_0000A@166 do D2, ficava dada como feita — s120 cob_d2_01, laço 173→190 até o prazo)
+         self.videos = {k: list(v) for k, v in plano.get("videos", {}).items()}   # cena -> blocos 706 (índice PT)
+@@ -100,6 +103,12 @@
+             if id(a) in self.feitas or (a["cena"], a["bloco"]) in self.janela_usada:
+                 continue
+             if a["cena"] == cena and b <= a.get("janela_ate", a["bloco"] + 1):
++                n = self.passagens.get(id(a), 0)
++                if n < int(a.get("pular_passagens", 0)):   # deixa ESTA passagem da janela correr sem escolher (o jogador que
++                    self.passagens[id(a)] = n + 1          # só lê a explicação); a ação vale na passagem seguinte do laço
++                    self.janela_usada[(a["cena"], a["bloco"])] = a.get("janela_ate", a["bloco"] + 1)
++                    self.log("passagem_sem_escolha", a["cena"], a["bloco"], n + 1)
++                    continue
+                 return a
+         return None
+ 

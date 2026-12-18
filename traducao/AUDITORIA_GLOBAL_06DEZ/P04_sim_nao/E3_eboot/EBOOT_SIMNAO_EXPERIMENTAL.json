@@ -1,0 +1,36 @@
+{
+ "2": {
+  "iso": "build/iso_teste/Oreimo_D2_teste_ORN149_22NOV_ap.iso",
+  "offset": "0x209e80",
+  "bytes_jp": 12,
+  "espaco_ate_proxima_string": 16,
+  "bytes_pt": 8,
+  "bytes_alterados": 12,
+  "faixa": [
+   "0x209e80",
+   "0x209e8b"
+  ],
+  "tamanho_igual": true,
+  "md5_orig": "41f4c04de98573bf5fb59be156178278",
+  "md5_novo": "3114aa59cd58f210bd92f009777b4147",
+  "elf_magic_ok": true,
+  "magic": "7f454c46"
+ },
+ "1": {
+  "iso": "entrega/Oreimo_Disco1_PTBR.iso",
+  "offset": "0x20c530",
+  "bytes_jp": 12,
+  "espaco_ate_proxima_string": 16,
+  "bytes_pt": 8,
+  "bytes_alterados": 12,
+  "faixa": [
+   "0x20c530",
+   "0x20c53b"
+  ],
+  "tamanho_igual": true,
+  "md5_orig": "15b9e0269a2167a169cbd15e58b193fa",
+  "md5_novo": "de5471097a98f27068f1dc870b4278d3",
+  "elf_magic_ok": true,
+  "magic": "7f454c46"
+ }
+}

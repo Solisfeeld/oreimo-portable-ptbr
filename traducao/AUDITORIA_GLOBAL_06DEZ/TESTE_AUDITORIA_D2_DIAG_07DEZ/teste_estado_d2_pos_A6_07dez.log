@@ -1,0 +1,27 @@
+registros: S0 269 cenas, A6 2567 linhas, E2B 18 falas, REG 43, AG19 3, base 07/11 2610; aprovações humanas registradas no D2: 0
+
+# 1. verificações sobre o estado ATUAL
+OK    cadeia de hashes S0 → A6 → E2B → REG → AG19 → atual
+OK    A6: S0 → S1 só com as 2.567 importadas e as 24 alterações previstas
+OK    estado atual = esperado (S1 + 18/2 do E2B + 43 REG + 3 AG19), unidade a unidade
+OK    relações com a linha de base de 07/11 (2.610 = A6 ∪ 43; 438 ∩ previstas = 4 trocas F13)
+OK    chaves, tipo, locutor e JP = OBJ JP original
+OK    códigos de escala, ST e aprovações; sem PT só as 2 de depuração
+      estados editoriais reais: {'rev1': 19004, '(sem ST, sem PT)': 2}
+OK    OBJs montados agora × ISO 22NOV_ap: 269 cenas, 4 com diferença, todas registradas
+
+# 2. testes NEGATIVOS controlados (cada mutação TEM de ser detectada)
+OK    detecta: PT apagado (perda de tradução) em ('_BKIR_0027A', 212) → _BKIR_0027A@212: pt atual ≠ esperado
+OK    detecta: PT preexistente alterado em ('_AASTARTPOINT', 1) → _AASTARTPOINT@1: pt atual ≠ esperado
+OK    detecta: troca F13 K13 revertida (_CKUR_0000A@330 → '...... só isso.') → _CKUR_0000A@330: pt atual ≠ esperado
+OK    detecta: código de escala removido em ('_BKIR_0000A', 174) → _BKIR_0000A@174: escalas ｛N：｝ JP ['110', '120'] ≠ PT []
+OK    detecta: ST promovido a ok sem registro em ('_BKIR_0027A', 212) → _BKIR_0027A@212: ST ok sem registro de aprovação humana
+OK    detecta: unidade apagada (_GSEN_0003A@52) → _GSEN_0003A: chaves diferentes [52]
+OK    detecta: JP alterado (_GSEN_0003A@52) → _GSEN_0003A@52: JP/tipo/locutor ≠ OBJ JP
+OK    detecta: AG19 revertido (_KIFK_0015A@108) → _KIFK_0015A@108: pt atual ≠ esperado
+OK    detecta: fala 104 alterada (_AKYO_0000A@240) → _AKYO_0000A@240: pt atual ≠ esperado
+OK    detecta: ST da regularização perdido → _CKUR_0017B@75: st atual ≠ esperado
+OK    detecta: arquivo de cena alterado fora do registro (hash) → cadeia: _BKIR_0000A.txt atual ≠ último registro (A6)
+OK    detecta: OBJ divergente da 22NOV_ap → OBJ _BKIR_0000A bloco 1: diferente da 22NOV_ap sem registro
+
+RESUMO: TUDO OK

@@ -1,0 +1,9 @@
+# Reprodutibilidade da ISO EXP D1 (07/12/2026)
+seg 07 dez 2026 18:19:18 -03
+Base reconstruída do zero (construir.py, mesmos parâmetros) e A3 reaplicada com o mesmo manifesto experimental:
+24ca10d725ef0c6cc8b951040a6b1d9f  /home/mike/Documentos/Oreimo/build/iso_teste/Oreimo_D1_exp_base_07dez.iso
+24ca10d725ef0c6cc8b951040a6b1d9f  Oreimo_D1_exp_base_REPRO_07dez.iso
+1ea0b2ba2f9c3f636a0a50b812b26380  Oreimo_D1_TESTE_EXP_E5_07dez.iso
+1ea0b2ba2f9c3f636a0a50b812b26380  Oreimo_D1_TESTE_EXP_E5_REPRO_07dez.iso
+Resultado: base 24ca10d7 = 24ca10d7; EXP 1ea0b2ba = 1ea0b2ba (bit a bit). Pasta _recuperacao: idêntica exceto o campo "iso_base" do indice.json (caminho da base usada, REPRO × original).
+As duas cópias REPRO (duplicatas idênticas criadas só para esta prova) foram removidas em seguida; a ISO EXP e a base intermediária ficam.

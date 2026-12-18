@@ -1,0 +1,108 @@
+{
+ "pequeno_reproduz_vigente_com_icone_anterior": true,
+ "pequeno": {
+  "arquivo": "ORN126_main_G7_recuo_JP.png",
+  "md5_sha256": [
+   "d3e8f95caf716bf1304f2490bf4637e7",
+   "6e3c2d43f20fea0461e6c1f40b921ec43ded859a6108ca020a2a30c47c74922e"
+  ],
+  "px_diferentes_do_vigente": 156,
+  "cores": 252,
+  "cores_fora_da_paleta_JP": 0
+ },
+ "cutin_30nov_igual_ao_icone_anterior_nos_px_que_mudam": {
+  "px": 768,
+  "max_dif_visiveis": 2
+ },
+ "cutin_sem_E5": {
+  "px_trocados": 768,
+  "linhas": [
+   31,
+   66
+  ],
+  "pegou_e_resto_identicos": true,
+  "cores": 256,
+  "cores_fixas": 254,
+  "vagas": 2,
+  "vagas_usadas": 2,
+  "erro_paleta_nos_trocados_pre_mult": {
+   "medio": 0.18,
+   "max": 2.0,
+   "px_com_erro_maior_que_2": 0
+  },
+  "px_trocados_identicos_ao_icone_novo": 642
+ },
+ "E5": {
+  "cor_transparentes_JP": "[((255, 255, 255), 1.0)]",
+  "sangramento": "paleta cheia (sem entradas livres)",
+  "regra": "menor excesso de franja sobre o JP; empate → A",
+  "franjas_esc_cla_pior_fundo": {
+   "JP": [
+    0,
+    736
+   ],
+   "PT_30nov": [
+    1303,
+    0
+   ],
+   "PT_novo_sem_E5": [
+    1299,
+    0
+   ],
+   "cand_A": [
+    0,
+    771
+   ]
+  },
+  "dL_min_max": {
+   "JP": [
+    -1.7,
+    31.0
+   ],
+   "PT_30nov": [
+    -39.2,
+    1.0
+   ],
+   "cand_A": [
+    -15.0,
+    31.1
+   ]
+  },
+  "escolhida": "A",
+  "visiveis_e_alfa_identicos": {
+   "A": true
+  },
+  "a3_identico": {
+   "A": true
+  }
+ },
+ "cutin": {
+  "arquivo": "CUT_ORN126_G7_recuo_JP_E5A.png",
+  "md5_sha256": [
+   "a055e53e3d638e5e7064887479900fad",
+   "fb738e496ad1105d2d0b6ae93c0fb7c7fa8331ce29594e2d65ecfba87d622b85"
+  ],
+  "cores": 256
+ },
+ "recuo": {
+  "JP_icone": 8.7,
+  "JP_cutin": 8.9,
+  "PT_icone_novo": 8.7,
+  "PT_cutin_novo": 8.7,
+  "PT_cutin_30nov": 2.2
+ },
+ "pequeno_franjas_esc_cla": {
+  "JP": [
+   0,
+   0
+  ],
+  "PT_vigente": [
+   0,
+   0
+  ],
+  "PT_novo": [
+   0,
+   0
+  ]
+ }
+}

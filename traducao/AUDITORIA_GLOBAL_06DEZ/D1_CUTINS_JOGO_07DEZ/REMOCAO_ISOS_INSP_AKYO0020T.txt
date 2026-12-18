@@ -1,0 +1,8 @@
+Remoção 07/12/2026 (autorizada no item 10 do pedido 'continuidade pós-ISO EXP do D1'):
+Testes sw1x (s62) e OpenGL 2x (s63) concluídos; evidências em AKYO0020T/ e texturas_insp/; vídeos em build/ppsspp/config/ppsspp/PSP/VIDEO/ (nomes nos VIDEO.txt das sessões s63).
+Reprodutibilidade: reconstrução da EXP pelo mesmo comando -> md5 dea024b5... idêntico (cópia REPRO apagada em seguida).
+Comando: build/venv/bin/python traducao/AUDITORIA_GLOBAL_06DEZ/scripts/iso_inspecao_pasta_07dez.py <ISO base> AKYO_0020T build/iso_teste/Oreimo_D1_INSP_PASTA_AKYO0020T_<X>_07dez.iso
+Bases: JP = ISO original JP Disc 1; ENTREGA = entrega/Oreimo_Disco1_PTBR.iso; EXP = build/iso_teste/Oreimo_D1_TESTE_EXP_E5_07dez.iso
+cc1c67e51d32bfb0b828c7881c10c81d  build/iso_teste/Oreimo_D1_INSP_PASTA_AKYO0020T_ENTREGA_07dez.iso
+dea024b572d843f57fb13da62658dec8  build/iso_teste/Oreimo_D1_INSP_PASTA_AKYO0020T_EXP_07dez.iso
+239f6a52a72424ebbe47840ed171ba9e  build/iso_teste/Oreimo_D1_INSP_PASTA_AKYO0020T_JP_07dez.iso

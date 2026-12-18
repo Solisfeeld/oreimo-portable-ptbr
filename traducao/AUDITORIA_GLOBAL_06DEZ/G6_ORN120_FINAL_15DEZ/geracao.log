@@ -1,0 +1,13 @@
+origem 30/11 md5 6aa646f26aecddcbd371857bb592eb86 (ok) · 128×128
+cor dos transparentes do JP: [((255, 255, 255), 1.0)] · alvo (255, 255, 255)
+RGB dos transparentes antes: [(71, 112, 76)] (1776 texels)
+texels visíveis: 14608 · visíveis RGBA e alfa idênticos à 30/11: True
+diferenças só em texels de alfa 0: True (1776 texels)
+A3 (encode_to_gim P8 → decodifica idêntico): True
+simulação 2× franja escura/clara (pior fundo): JP 7/74 · 30/11 85/104 · final 3/133
+cores RGBA: final 256
+CUT_ORN120_G6_FINAL_traduzido_30nov_E5A.png md5 fe450e7859a6fa1420278e2ebfa13322 sha256 410162893913d890f8cdd07ab6614683d7055dddd680b5bd3cd623cad203bfd9
+--- contexto da franja clara (simulação 2×; independe do fundo neste cut-in)
+JP: texels alfa 0 = 1879, transparentes na borda da arte = 1440, franja clara = 74 px (máx ΔL 28.0), franja clara por texel de borda = 0.051
+final: texels alfa 0 = 1776, transparentes na borda da arte = 1403, franja clara = 133 px (máx ΔL 30.5), franja clara por texel de borda = 0.095
+paleta: o PNG tem 256 cores RGBA (P8 cheio): a candidata B do E5 (sangramento) não cabe sem requantizar os visíveis; A é a única do E5 aplicável

@@ -1,0 +1,177 @@
+{
+ "base": {
+  "unidades": 18986,
+  "com_pt": 16419
+ },
+ "passo3_patch7": {
+  "rc": 0,
+  "saida": [
+   "_GSEN_0003A: OK para aplicar (@69)",
+   "_GSEN_0013T: OK para aplicar (@124)",
+   "_GSEN_0022A: OK para aplicar (@28)",
+   "_GSEN_0023A: OK para aplicar (@77)",
+   "_GSEN_0025A: OK para aplicar (@156)",
+   "_GSEN_0027E: OK para aplicar (@13, @15)",
+   "aplicado em /home/mike/Documentos/Oreimo/build/ag11_a6_ensaio_06dez/raiz/traducao/disco2/cenas: 6 arquivos, 7 unidades"
+  ]
+ },
+ "passo4_editoriais": {
+  "aplicadas": 17,
+  "ja_iguais": 0,
+  "vazias_vao_pelo_consolidado": 13,
+  "conflitos": [],
+  "lista": [
+   [
+    "_CKUR_0018A",
+    73,
+    "E04"
+   ],
+   [
+    "_DSAO_0030A",
+    153,
+    "S06+S11"
+   ],
+   [
+    "_GSEN_0029E",
+    38,
+    "S07"
+   ],
+   [
+    "_GSEN_0018A",
+    21,
+    "S10"
+   ],
+   [
+    "_DSAO_0019A",
+    124,
+    "M1"
+   ],
+   [
+    "_FAYA_0028A",
+    55,
+    "N1"
+   ],
+   [
+    "_GSEN_0016A",
+    15,
+    "M2"
+   ],
+   [
+    "_GSEN_0016A",
+    29,
+    "M2"
+   ],
+   [
+    "_GSEN_0016A",
+    47,
+    "M2"
+   ],
+   [
+    "_GSEN_0016A",
+    74,
+    "M2"
+   ],
+   [
+    "_GSEN_0016A",
+    119,
+    "M2"
+   ],
+   [
+    "_GSEN_0016A",
+    136,
+    "M2"
+   ],
+   [
+    "_GSEN_0017T",
+    17,
+    "M2"
+   ],
+   [
+    "_GSEN_0012A",
+    114,
+    "M2"
+   ],
+   [
+    "_CKUR_0000A",
+    330,
+    "K13"
+   ],
+   [
+    "_CKUR_0003A",
+    197,
+    "K14"
+   ],
+   [
+    "_CKUR_0013A",
+    137,
+    "K15"
+   ]
+  ]
+ },
+ "passo5_importacao": {
+  "rc": 0,
+  "linhas": 2567,
+  "ja_com_pt_na_cena": 43,
+  "fora_do_inventario": [],
+  "consolidado_diferente_da_cena_nas_ja_integradas": [],
+  "saida": [
+   "   _GSEN_0011A 279 caixas: REFORMULAR?(excede por 1 linha) → O presidente que vive no mundo da lua, mas é＿agressivo na cama, e o kouhai que é todo ácido, ¶ mas que no fundo é um fofinho que gosta＿de levar... ｛140：u｝｛130：hi｝｛120：hi｝｛110：hi｝｛100：hi｝hi｛100：hi｝｛110：hi｝｛120：hi｝｛130：hi｝｛140：hi｝｛130：hi｝｛120：hi｝｛110：hi｝｛100：hi｝hi｛100：hi｝｛110：hi｝",
+   "   _GSEN_0012A 92 caixas: REFORMULAR?(excede por 1 linha) → Uma história onde ele vem a um café de mordomos＿pela primeira vez, mas acaba sendo ｛125：treinado｝＿nos bastidores para aprender as etiquetas... ¶ acho que isso funcionaria...!",
+   "   _GSEN_0013T 126 caixas: REFORMULAR?(excede por 1 linha) → Um clássico: o garoto confundido com menina＿recebe a declaração de outro garoto e, ¶ confuso, decide aceitar o sentimento, até ser＿engolido por um amor proibido.",
+   "   _GSEN_0015A 11 caixas: REFORMULAR?(excede por 1 linha) → Os papéis para o jogo do festival cultural foram＿definidos, a reconciliação dos irmãos Akagi deu＿um passo adiante e, ¶ além disso, a contagem regressiva para os peitos está＿avançando a passos firmes.",
+   "   _GSEN_0025A 200 caixas: REFORMULAR?(excede por 1 linha) → Ah, é verdade! Eu ficava todo feliz só de pensar＿que, cada vez que eu me tornava＿mais próximo dela, ¶ o número da contagem regressiva＿dos peitos diminuía!",
+   "   _FAYA_0027A 52 caixas: REFORMULAR?(excede por 1 linha) → As costas brancas da Ayase pareciam brilhar,＿mesmo sob o sol forte da praia. ¶ A combinação daquela brancura com o calor＿escaldante me deixou levemente tonto."
+  ]
+ },
+ "passo5_marcas_nt": 2567,
+ "envpsp": {
+  "rc": 0,
+  "saida": [
+   "títulos: 232; termos O.R.E.: 0; conflitos (mesmo JP, PT diferente): 0"
+  ],
+  "alteracoes_F13": [
+   [
+    "2619",
+    "L2",
+    "trocado"
+   ],
+   [
+    "2619",
+    "L2",
+    "trocado"
+   ],
+   [
+    "6109",
+    "L3",
+    "já igual"
+   ]
+  ],
+  "igual_candidata_F14": false,
+  "linhas_diferentes_da_F14": [
+   [
+    "6109",
+    [
+     4
+    ]
+   ],
+   [
+    "",
+    []
+   ]
+  ]
+ },
+ "album": {
+  "oficial_sha": "1e9aee80065307ba",
+  "candidata_f14_sha": "06ace7ffbfea0589",
+  "oficial_citado_no_manifesto": true
+ },
+ "conferencia_F14": {
+  "unidades": 18986,
+  "com_pt": 18986,
+  "vazias": [],
+  "pt_diferente_da_F14": 0,
+  "lista_dif": [],
+  "inventario_igual_F14": 2567
+ },
+ "oficiais_intactos": true
+}

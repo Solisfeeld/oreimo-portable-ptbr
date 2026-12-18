@@ -1,0 +1,29 @@
+Imagens do Álbum com cena: 167; prêmio sem cena: ['166']
+Partidas escolhidas para cobrir as imagens: 21; imagens não cobertas: []
+Dependências de progresso usadas pelos roteiros escolhidos (fim que grava cada variável): BKIR_0000A (2ª rota Kirino), BKIR_0160E, CKUR_0210E, DSAO_0110E, EMAN_0070E, EMAN_0090E, FAYA_0110E, FAYA_0120E, LAKA_0000, MGIM_0000
+
+1ª fase — sem progresso (qualquer ordem)
+   1. BKIR_0160E passando por BKIR_0130G  [PASSAR_kirino]  ações=28  imagens novas=44
+   2. EMAN_0070E passando por EMAN_0050G  [PASSAR_manami]  ações=18  imagens novas=26
+   3. KIFK_0003E  [ayase]  ações=3  imagens novas=21
+   4. CKUR_0195E passando por CKUR_0165G  [PASSAR_kuroneko]  ações=21  imagens novas=20
+   5. DSAO_0110E  [saori]  ações=25  imagens novas=16
+   6. BKIR_0150E passando por BKIR_0085G  [PASSAR_kirino]  ações=8  imagens novas=5
+   7. CKUR_0210E  [kuroneko]  ações=22  imagens novas=4
+   8. EMAN_0090E  [manami]  ações=21  imagens novas=3
+   9. EMAN_0080E  [manami]  ações=7  imagens novas=2
+  10. BKIR_0140E  [kirino]  ações=12  imagens novas=2
+  11. DSAO_0102E passando por DSAO_0009G  [PASSAR_saori]  ações=6  imagens novas=1
+  12. BKIR_0150E passando por BKIR_0002G  [PASSAR_kirino]  ações=8  imagens novas=1
+  13. CKUR_0200E  [kuroneko]  ações=8  imagens novas=1
+  14. DSAO_0090E passando por DSAO_0088G  [PASSAR_saori]  ações=16  imagens novas=1
+  15. CKUR_0195E passando por CKUR_0106G  [PASSAR_kuroneko]  ações=17  imagens novas=1
+2ª fase — exige progresso
+  16. FAYA_0120E  [ayase_SIS_9-1_15-1]  ações=16  imagens novas=6  exige sis [9, 15]
+  17. MGIM_0000  [kirino_SIS_0-1_1-1_2-1_3-1_4-1_6-1_7-1_8-1_9-1_10-1_11-1]  ações=8  imagens novas=5  exige sis [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11]
+  18. JROC_0000E  [manami_SIS_0-1_1-1_2-1_3-1_4-1_6-1_7-1_8-1_9-1_10-1_11-1]  ações=6  imagens novas=3  exige sis [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11]
+  19. IYAN_0000E  [ayase_SIS_9-1_15-1]  ações=2  imagens novas=2  exige sis [9, 15]
+  20. GIFG_0050E  [ayase_SIS_0-1_1-1_2-1_3-1_4-1_6-1_7-1_8-1_9-1_10-1_11-1]  ações=3  imagens novas=2  exige sis [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11]
+  21. HKYM_0000E  [ayase_SIS_0-1_1-1_2-1_3-1_4-1_6-1_7-1_8-1_9-1_10-1_11-1]  ações=1  imagens novas=1  exige sis [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11]
+
+Fins que gravam progresso e ainda não estão entre as partidas acima (entram como partidas extras): BKIR_0000A (2ª rota Kirino), FAYA_0110E, LAKA_0000

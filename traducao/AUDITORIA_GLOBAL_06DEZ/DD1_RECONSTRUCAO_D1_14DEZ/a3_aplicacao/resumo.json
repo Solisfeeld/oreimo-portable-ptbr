@@ -1,0 +1,26 @@
+{
+ "modo": "aplicacao",
+ "disco": "1",
+ "iso_base": "build/iso_teste/Oreimo_D1_DD1_base_14dez.iso",
+ "manifesto": "traducao/AUDITORIA_GLOBAL_06DEZ/CANDIDATAS_D1_07DEZ/MANIFESTO_EXP_E5_D1_07DEZ.tsv",
+ "filtro": null,
+ "linhas_do_disco": 343,
+ "entram": 343,
+ "fora_por_estado": 0,
+ "chaves_prontas": 346,
+ "entradas_resdat": 755,
+ "entradas_first": 4,
+ "entradas_ja_iguais": 2,
+ "arquivos_iso_alterados": [
+  "/PSP_GAME/ICON0.PNG",
+  "/PSP_GAME/INSDIR/FONTE.PGF",
+  "/PSP_GAME/INSDIR/ICON0.PNG",
+  "/PSP_GAME/INSDIR/PIC1.PNG",
+  "/PSP_GAME/INSDIR/RES.DAT",
+  "/PSP_GAME/PIC1.PNG",
+  "/PSP_GAME/USRDIR/envpsp.dat",
+  "/PSP_GAME/USRDIR/first.dat"
+ ],
+ "divergencias": [],
+ "resultado": "OK"
+}

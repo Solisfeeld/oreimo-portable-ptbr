@@ -1,0 +1,92 @@
+{
+ "raiz": ".",
+ "cenas": {},
+ "resumo": {
+  "ensaio_A6": {
+   "cenas": 269,
+   "obj_igual": {
+    "F14": 268,
+    "22NOV_ap": 268
+   },
+   "obj_diferente": {
+    "F14": [
+     "_AKYO_0000A"
+    ],
+    "22NOV_ap": [
+     "_AKYO_0000A"
+    ]
+   },
+   "unidades_pt": 18681,
+   "fallback_en": 0,
+   "fallback_jp": 2,
+   "fallback_jp_lista": [
+    [
+     "_AASTARTPOINT",
+     [
+      8,
+      19
+     ]
+    ]
+   ]
+  },
+  "oficial_hoje": {
+   "cenas": 269,
+   "obj_igual": {
+    "F14": 268,
+    "22NOV_ap": 268
+   },
+   "obj_diferente": {
+    "F14": [
+     "_AKYO_0000A"
+    ],
+    "22NOV_ap": [
+     "_AKYO_0000A"
+    ]
+   },
+   "unidades_pt": 18681,
+   "fallback_en": 0,
+   "fallback_jp": 2,
+   "fallback_jp_lista": [
+    [
+     "_AASTARTPOINT",
+     [
+      8,
+      19
+     ]
+    ]
+   ]
+  }
+ },
+ "envpsp_ensaio": {
+  "F14": true,
+  "22NOV_ap": false
+ },
+ "envpsp_ensaio_rep": {
+  "pt": 2865,
+  "en": 0,
+  "jp": 584,
+  "jp_divergente": [],
+  "numeros": [
+   3029,
+   3033,
+   4061,
+   4068
+  ]
+ },
+ "envpsp_oficial_hoje": {
+  "F14": true,
+  "22NOV_ap": false
+ },
+ "envpsp_oficial_hoje_rep": {
+  "pt": 2865,
+  "en": 0,
+  "jp": 584,
+  "jp_divergente": [],
+  "numeros": [
+   3029,
+   3033,
+   4061,
+   4068
+  ]
+ }
+}

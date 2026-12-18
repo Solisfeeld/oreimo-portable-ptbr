@@ -1,0 +1,886 @@
+# RETOMADA DO PROJETO OREIMO — 04/12/2026 — V4 COMPLETA
+
+**Objetivo principal: concluir a tradução PT-BR dos dois discos com cobertura integral e qualidade de localização oficial, testar o jogo em profundidade e, tanto quanto a automação permitir, completar 100% do conteúdo jogável.** Não quero que o projeto fique parado em uma única pendência; avance nas tarefas independentes, documente o progresso e agrupe as decisões que dependem de mim.
+
+Estou continuando este projeto em outra conta do Claude porque o limite semanal da conta anterior acabou.
+
+O projeto é a tradução PT-BR de Oreimo Portable ga Tsuzuku, para PSP, composto por dois discos.
+
+Diretório do projeto:
+
+`/home/mike/Documentos/Oreimo`
+
+Responda em português do Brasil, sem emojis. Seja preciso, criterioso e objetivo.
+
+## 1. Recuperação obrigatória do contexto
+
+Antes de qualquer modificação, leia, nesta ordem:
+
+1. `CLAUDE.md`
+2. `PROMPT_RETOMADA_04DEZ.md`
+3. `traducao/PREPARACAO_FINAL_21NOV/REPASSE_COMPLETO_PROJETO_04DEZ.md`
+4. `traducao/PREPARACAO_FINAL_21NOV/CHECKPOINT_04DEZ.md`
+5. `STATUS.md`
+6. `FORMATOS.md`
+7. `GLOSSARIO.md`
+8. Índice de pendências vigente.
+9. Documentos técnicos e de decisões pertinentes às tarefas abaixo.
+
+Caso existam documentos ou checkpoints mais recentes, considere-os também.
+
+Não dependa do histórico de conversas da conta anterior. Todas as informações necessárias à continuidade devem estar registradas nos arquivos locais.
+
+Confira o estado real do projeto inicialmente apenas por leitura.
+
+### Estado esperado
+
+- Manifesto vigente: `22NOV_ap`, SHA-256 iniciado em `293772fa`.
+- A3: `PADRAO = "22NOV_ap"`.
+- ORN149 (PODRE): A27m4 definitivamente aprovada e formalizada.
+- Ícone, pequeno e cut-in A aprovados.
+- Trabalho artístico do ORN149 encerrado.
+- Auditoria técnica: 20/20 verificações gerais e 9/9 específicas.
+- Testes da A3: 32/32.
+- Regressões: 5/5.
+- ISO de teste do D2 gerada e tecnicamente validada.
+- Teste visual dentro do PPSSPP ainda não realizado.
+
+ISO de teste:
+
+`build/iso_teste/Oreimo_D2_teste_ORN149_22NOV_ap.iso`
+
+Tamanho: 1.705.205.760 bytes.
+
+MD5:
+
+`0bd94f1dc7af0ccd9188523ae30e639b`
+
+SHA-256:
+
+`a7e03d510409fdec897e9a9704b532838e0d377d053e38e3aeb6a396310a02f7`
+
+Confira esses dados, os hashes da consolidação A27m4 e a integridade dos arquivos relevantes.
+
+Caso encontre divergências, relate-as antes de modificar qualquer arquivo afetado.
+
+## 2. Novos problemas identificados por mim
+
+Quero investigar onze pontos específicos que identifiquei na interface e no texto traduzido. Registre-os imediatamente, investigue-os em paralelo com a validação do ORN149 e com a auditoria abrangente dos dois discos descrita adiante. As imagens são referências de diagnóstico, não autorização para substituir arquivos definitivos.
+
+Esses pontos ainda não foram avaliados pela conta anterior.
+
+Não presuma que uma imagem anteriormente aprovada esteja necessariamente livre de defeitos. Investigue os problemas específicos abaixo, sem reabrir indiscriminadamente trabalhos já concluídos.
+
+### 2.1. Risco horizontal abaixo de “pressione start”
+
+Observe a primeira imagem anexada.
+
+Existe um risco horizontal fino, escuro, abaixo do texto “pressione start”. Ele se estende pela região inferior do texto, destoando do fundo branco.
+
+Quero que você localize a textura responsável e investigue a origem desse risco.
+
+Compare:
+
+- Textura japonesa original.
+- Textura inglesa original.
+- Textura PT-BR atualmente formalizada.
+- Arquivos-fonte utilizados na tradução.
+- PNG antes da conversão.
+- GIM convertido.
+- Recurso efetivamente presente na ISO de teste.
+- Aparência dentro do PPSSPP.
+
+Investigue especialmente:
+
+- Resíduos da arte original.
+- Pixels escuros esquecidos.
+- Linhas semitransparentes.
+- Problemas no canal alfa.
+- Artefatos de recorte.
+- Limites da área da textura.
+- Resíduos de máscaras.
+- Quantização da paleta.
+- Interpolação.
+- Filtragem do emulador.
+- Possível vazamento de pixels de regiões adjacentes da textura.
+
+Determine se o risco já existe no PNG, se aparece durante a conversão GIM ou se surge somente na renderização dentro do jogo.
+
+Não esconda o problema simplesmente pintando uma área de branco. Preserve a transparência, o fundo e o comportamento original da textura.
+
+Caso seja um defeito efetivo da versão traduzida, prepare uma candidata corrigida.
+
+Preserve integralmente:
+
+- Texto “pressione start”.
+- Tipografia.
+- Tamanho.
+- Inclinação.
+- Posição.
+- Peso.
+- Antisserrilhado.
+- Quadrado preto à esquerda.
+- Composição original.
+
+A intervenção deve eliminar exclusivamente o risco e eventuais resíduos diretamente relacionados.
+
+Apresente comparações antes/depois e mapas de diferenças.
+
+### 2.2. Altura do “USAR” em relação ao “SET”
+
+Quero confirmar se o texto traduzido USAR respeita as características tipográficas do SET original.
+
+Localize os arquivos correspondentes e faça uma comparação objetiva.
+
+Meça:
+
+- Altura efetiva das letras.
+- Altura do núcleo opaco.
+- Altura incluindo antisserrilhado.
+- Largura.
+- Espessura dos traços.
+- Peso visual.
+- Linha de base.
+- Alinhamento vertical.
+- Posição dentro da textura.
+- Margens.
+- Espaçamento.
+- Proporções.
+- Dimensões totais da textura.
+
+Não confunda a altura do arquivo PNG com a altura efetivamente ocupada pelas letras.
+
+Quero saber especificamente se o USAR está com a mesma altura visual e tipográfica do SET.
+
+Compare também a aparência dos dois em resolução nativa e dentro do contexto da interface.
+
+Se o USAR estiver correto, mantenha-o.
+
+Se houver diferença injustificada, prepare uma candidata corrigida que respeite a altura, o peso e o padrão tipográfico do original.
+
+Não force a palavra USAR a ter a mesma largura do SET simplesmente por fidelidade numérica, pois são palavras com quantidades diferentes de letras. Preserve as proporções naturais e o padrão visual da interface.
+
+### 2.3. “ESCOLHA” ou “ESCOLHER” — tradução de SELECT
+
+Quero reavaliar tanto a tradução quanto o acabamento gráfico do comando SELECT.
+
+Atualmente, a tradução aparentemente utiliza ESCOLHA.
+
+Minha dúvida é se o correto para esse contexto seria ESCOLHER.
+
+Investigue:
+
+- A função exata do comando SELECT na interface.
+- O texto japonês correspondente.
+- O contexto da versão inglesa.
+- A ação executada pelo jogador.
+- Se o texto funciona como comando, instrução, título ou substantivo.
+- O padrão linguístico utilizado nos demais comandos.
+- A relação com USAR, tradução de SET.
+- O glossário e as decisões terminológicas anteriores.
+
+Considere que ESCOLHER e USAR mantêm ambos os comandos no infinitivo, o que pode ser mais coerente para rótulos de ações da interface.
+
+Não considere minha sugestão automaticamente correta. Avalie o contexto real e recomende a tradução mais natural, precisa e consistente em português brasileiro.
+
+Além da questão linguística, quero confirmar se o ESCOLHA atual respeita o tamanho visual do SELECT original.
+
+Meça:
+
+- Altura das letras.
+- Largura.
+- Peso.
+- Espessura.
+- Linha de base.
+- Alinhamento.
+- Espaçamento óptico.
+- Margens.
+- Enquadramento.
+- Antisserrilhado.
+
+Se ESCOLHER for a melhor tradução, prepare uma candidata utilizando essa palavra, respeitando o padrão tipográfico do SELECT original.
+
+Não comprima excessivamente as letras apenas para encaixar uma palavra maior. Procure uma solução tipograficamente natural, considerando o espaço real disponível na interface.
+
+Compare, conforme aplicável:
+
+- SELECT original.
+- ESCOLHA atual.
+- ESCOLHER candidato.
+- Demais comandos da mesma família gráfica, especialmente SET e USAR.
+
+Apresente as versões em resolução nativa, ampliadas e no contexto da interface.
+
+### 2.4. Opções “Sim” e “Não” ainda em japonês
+
+Observe a segunda imagem anexada.
+
+Na janela de confirmação que apresenta a pergunta:
+
+**“Voltar para esta fala?”**
+
+As duas opções de resposta continuam em japonês:
+
+- はい — Sim.
+- いいえ — Não.
+
+A pergunta está traduzida, mas os comandos de confirmação não estão.
+
+Quero que você investigue e prepare a tradução completa dessas opções.
+
+#### Localização dos recursos
+
+Identifique:
+
+- Qual arquivo ou conjunto de arquivos gera essa janela de confirmação.
+- Se as opções são texturas GIM, textos renderizados por fonte, sprites ou recursos controlados pelo executável.
+- Se os recursos já foram identificados anteriormente no projeto.
+- Se existem versões traduzidas que não estão sendo aplicadas.
+- Se há cópias duplicadas do mesmo recurso em diferentes arquivos.
+- Se existe alguma entrada correspondente no manifesto vigente.
+- Se o problema está presente nas versões inglesa e portuguesa.
+- Se o problema também afeta o outro disco.
+- Se essas opções são compartilhadas com outras janelas de confirmação.
+
+Compare as versões JP, EN e PT-BR e identifique a origem exata da ausência de tradução.
+
+Caso seja um recurso ainda não traduzido, registre-o como nova pendência.
+
+Caso já exista uma tradução, investigue por que ela não aparece dentro do jogo.
+
+#### Tradução desejada
+
+Utilize como referência:
+
+**Sim / Não**
+
+Confira se a capitalização deve ser “Sim / Não” ou “SIM / NÃO”, considerando a versão inglesa e o padrão gráfico da interface.
+
+Garanta que o til de “Não” apareça corretamente e não seja cortado, deformado ou substituído por outro caractere.
+
+Não altere desnecessariamente a pergunta “Voltar para esta fala?”.
+
+#### Acabamento gráfico
+
+Quero que a tradução mantenha o padrão visual original da janela.
+
+Preserve:
+
+- Família tipográfica.
+- Altura efetiva das letras.
+- Espessura dos traços.
+- Peso visual.
+- Cor branca.
+- Antisserrilhado.
+- Contornos e sombras, quando existentes.
+- Linha de base.
+- Alinhamento.
+- Margens.
+- Separador entre as duas opções.
+- Destaque laranja da opção selecionada.
+- Fundo semitransparente da janela.
+- Bordas laranjas.
+- Composição e enquadramento.
+
+Não quero textos simplesmente sobrepostos às opções japonesas. Se forem texturas, utilize o mesmo padrão de reconstrução e acabamento adotado nas demais traduções gráficas do projeto.
+
+#### Estados da interface
+
+Confira obrigatoriamente os dois estados:
+
+- Sim selecionado e Não desmarcado.
+- Não selecionado e Sim desmarcado.
+
+Investigue também possíveis estados adicionais, animações, pulsações ou alterações de opacidade.
+
+O destaque laranja deve continuar funcionando corretamente, com os textos traduzidos alinhados e integrados.
+
+Não altere o funcionamento dos comandos, a opção selecionada por padrão ou o comportamento da janela.
+
+#### Verificação de ocorrências relacionadas
+
+Investigue se os mesmos recursos japoneses de confirmação são utilizados em outras partes da interface, como:
+
+- Confirmação de retorno a uma fala.
+- Histórico de diálogos.
+- Confirmações de carregamento.
+- Confirmações de salvamento.
+- Retorno ao menu.
+- Outras caixas de diálogo com opções Sim e Não.
+
+Não modifique essas outras telas indiscriminadamente. Apenas identifique ocorrências compartilhadas e documente o alcance de uma eventual correção.
+
+O objetivo é evitar traduzir uma ocorrência e deixar outras em japonês por desconhecimento da estrutura dos recursos.
+
+Se a solução exigir modificar scripts de cena, executáveis ou componentes fora do pipeline gráfico autorizado, apresente o diagnóstico e o procedimento proposto antes de realizar essas alterações.
+
+#### Apresentação
+
+Apresente:
+
+- Captura original dentro do jogo.
+- Identificação dos arquivos responsáveis.
+- Comparação JP × EN × PT-BR atual.
+- Candidata traduzida.
+- Sim selecionado.
+- Não selecionado.
+- Comparações em resolução nativa e ampliada.
+- Medidas tipográficas.
+- Mapas de diferenças, quando aplicáveis.
+- Relação de outras telas que utilizam os mesmos recursos.
+- Validação técnica da candidata.
+
+Não formalize a correção antes da minha aprovação.
+
+### 2.5. Contorno do indicador “NOVO” — comparação com “NEW”
+
+Observe a terceira imagem anexada. O indicador vermelho NOVO parece apresentar uma borda ou um halo claro em volta das letras. Quero saber se esse acabamento também existe no NEW original ou se foi introduzido durante a tradução.
+
+Localize os recursos responsáveis e compare JP × EN × PT-BR, tanto nos arquivos nativos quanto dentro do PPSSPP, nas mesmas condições de renderização e, quando possível, sobre os mesmos fundos.
+
+Investigue:
+
+- Se o NEW original possui contorno, halo, sombra ou apenas antisserrilhado.
+- Cor, espessura, opacidade e extensão desse acabamento em pixels nativos.
+- Se o NOVO recebeu uma borda adicional, mais espessa ou mais clara que a original.
+- Se o efeito vem da máscara, da paleta, do canal alfa, da conversão GIM, da filtragem ou da composição com o fundo.
+- Altura efetiva, peso, espaçamento e alinhamento do NOVO em relação ao NEW.
+- Possíveis variantes, duplicatas, estados de seleção, animações ou pulsações do indicador, e recursos compartilhados entre telas ou discos.
+
+Não confunda antisserrilhado natural com contorno artificial. Analise o RGBA, os perfis de alfa e cor e a composição sobre fundos claros, escuros, cinza e xadrez.
+
+Se o original possuir a mesma borda, preserve-a. Se possuir uma borda mais discreta, reproduza fielmente sua cor, espessura e opacidade. Se não possuir borda, prepare uma candidata que elimine exclusivamente o contorno indevido, preservando o antisserrilhado natural, a cor vermelha, a tipografia, o tamanho, a posição, o peso e o comportamento do indicador.
+
+Não altere a linha horizontal vermelha ou quaisquer elementos vizinhos da interface. Não elimine transparências naturais nem modifique outras ocorrências indiscriminadamente.
+
+Apresente a comparação NEW original × NOVO atual × NOVO corrigido (se necessário), em resolução nativa, ampliações com grade de pixels e contexto da interface, acompanhada de medições, mapas de diferenças e validação técnica. Explique explicitamente se a borda existe no original e se o acabamento atual é fiel.
+
+Não formalize nenhuma correção antes da minha aprovação.
+
+### 2.6. Risco horizontal abaixo do botão “Ir”
+
+Observe a quarta imagem anexada. O botão circular vermelho “Ir” apresenta um traço fino, aparentemente escuro, abaixo dele. Quero investigar e eliminar esse risco se ele não fizer parte da arte original.
+
+Localize o recurso responsável pelo botão, incluindo eventuais variantes e estados, e compare JP × EN × PT-BR em resolução nativa e dentro do PPSSPP. Identifique o texto ou símbolo correspondente no original, sem presumir qual é.
+
+- Verifique se o traço pertence ao próprio botão, a uma textura vizinha, a uma linha separadora legítima do histórico de diálogos ou a um artefato de renderização.
+- Compare o PNG-fonte, o GIM convertido e o recurso efetivamente presente na ISO vigente. Examine os canais RGBA, o limite inferior do recorte, as margens transparentes, resíduos de máscaras, pixels de outras regiões da textura, coordenadas UV e efeitos de filtragem (Auto × Nearest).
+- Investigue se a origem é a mesma do risco abaixo de “pressione start” (§2.1). Caso seja, documente a causa comum e a solução localizada, sem aplicar alterações globais a recursos não autorizados.
+- Reproduza a ocorrência sobre os fundos e nos estados de interface em que o botão aparece. Compare com o original nas mesmas condições.
+
+Se for defeito da tradução, prepare uma candidata que remova exclusivamente o traço indevido. Preserve a palavra “Ir”, sua capitalização, altura, espessura, peso, alinhamento, antisserrilhado, cor branca, o círculo vermelho, seu degradê, sua ponta lateral, dimensões, posição, transparência e comportamento. Não pinte o fundo de branco nem elimine separadores legítimos da interface.
+
+Apresente diagnóstico, identificação dos arquivos, antes/depois, comparação com JP e EN, recortes ampliados com grade de pixels, mapa de diferenças e validação técnica. Se o traço for original ou pertencer a outra camada legítima, explique e preserve-o.
+
+Não formalize nenhuma correção antes da minha aprovação.
+
+### 2.7. Nomes e falas ainda em japonês no histórico de diálogos
+
+Observe a quinta imagem anexada. No histórico de diálogos, aparecem falas traduzidas em português seguidas de nomes de personagens e falas inteiras em japonês. Não é apenas um problema de textura: pode ser uma lacuna de tradução textual, uma ramificação não coberta ou um problema de aplicação dos recursos.
+
+A captura inclui, entre outros, os seguintes nomes e trechos que devem servir como âncoras de busca:
+
+- きりりん (Kiririn): 「……おお、マジだ。前作のセーブデータあるじゃーん」
+- くろにゃん (Kuronyan): 「ちゃんと前作もプレイしてくれたのね。有り難う」
+- Uma ocorrência seguinte de きりりん, cuja fala não está visível no recorte.
+
+Os diálogos mencionam dados de salvamento do jogo anterior. Investigue especialmente se pertencem a uma ramificação condicional de reconhecimento ou importação de save data do título anterior, sem assumir que essa seja a causa antes de conferir os scripts.
+
+#### Diagnóstico textual e de integração
+
+- Localize os trechos exatos em JP, EN e PT-BR, identificando disco, cena, arquivo, bloco, índice ou identificador de fala e condição de entrada na ramificação.
+- Confira os nomes de falantes e o texto das falas separadamente. Utilize as grafias já aprovadas no glossário; não altere os nomes por transliteração improvisada.
+- Determine se as falas estão em japonês também na cena em execução ou somente no histórico (backlog), e se o histórico lê uma tabela de texto independente, cache, dados persistidos, textos alternativos ou recursos que não passaram pelo pipeline de tradução.
+- Compare a fonte da tradução, o texto compilado e o conteúdo efetivamente incorporado à ISO de teste. Verifique se a tradução já existe mas não foi aplicada, se houve omissão de uma ramificação, diferença de índices, fallback para JP, problemas de codificação, ou outra causa demonstrável.
+- Faça uma auditoria somente de leitura das demais falas da mesma cena e de suas ramificações relacionadas, incluindo caminhos condicionais com e sem dados do jogo anterior. Identifique outras ocorrências não traduzidas, distinguindo texto japonês indevido de japonês intencional, nomes próprios e elementos legitimamente preservados.
+- Confira se o mesmo problema existe no outro disco apenas por leitura, sem modificá-lo.
+
+#### Preparação das correções
+
+Quero que os nomes e todas as falas japonesas indevidas identificadas nessa sequência sejam traduzidos para PT-BR, seguindo o glossário, o estilo dos diálogos já aprovados, a voz dos personagens, a versão JP e a referência EN. Respeite pontuação, pausas, reticências, honoríficos conforme as decisões existentes, quebras de linha, limites de exibição, identificadores, códigos de controle, associação de vozes e ordem das falas. Não invente traduções para trechos que não conseguiu localizar.
+
+Se a tradução já existir, priorize diagnosticar a falha de aplicação em vez de retraduzir. Se estiver faltando, prepare uma proposta completa para os trechos afetados em arquivo separado, com JP × EN × PT-BR atual × PT-BR proposto e os identificadores correspondentes. Não altere os scripts de cena vigentes, executáveis, manifestos, arquivos formalizados ou ISOs nesta etapa. Se for preciso modificar o pipeline textual ou os scripts para corrigir o problema, apresente a solução e o plano de testes para minha autorização posterior.
+
+#### Teste e apresentação
+
+Tente reproduzir a situação no PPSSPP com a ISO vigente, incluindo a fala em execução e seu registro no histórico. Caso dependa de save data do jogo anterior, preserve integralmente os saves pessoais; utilize apenas cópias em ambiente de teste separado, se disponíveis. Não fabrique, sobrescreva ou apague saves para alcançar a ramificação. Documente qualquer condição que não conseguiu reproduzir.
+
+Apresente as capturas, a causa comprovada (ou hipóteses ainda não confirmadas), os arquivos e blocos responsáveis, a lista de ocorrências relacionadas e as traduções candidatas. Registre a nova pendência textual e o procedimento necessário para validar a futura correção tanto na cena quanto no histórico, sem declarar como corrigido no jogo aquilo que ainda não foi integrado.
+
+A linha vermelha horizontal na captura do histórico não é o objeto desta correção; não altere separadores ou outros elementos gráficos dessa tela sem identificar um defeito específico e obter autorização.
+
+Não formalize nem aplique as traduções propostas antes da minha aprovação.
+
+### 2.8. Comandos do histórico escapando da faixa amarela/alaranjada
+
+Observe a sexta captura anexada: a barra de comandos do histórico contém “Voltar à fala”, “Alternar exibição”, “Ouvir” e “Voltar”, com os símbolos de controle. Parte do conjunto parece escapar da faixa amarela/alaranjada. No Disco 1, esse problema já havia sido corrigido, segundo minha lembrança.
+
+Localize os recursos exatos e a correção anteriormente aprovada no D1, incluindo seus arquivos, máscaras, parâmetros, documentação e método de composição. Compare JP, EN, PT-BR D1 e PT-BR D2, tanto as texturas quanto as capturas no contexto da interface. Confirme se os elementos têm o mesmo funcionamento e geometria nos dois discos antes de reaproveitar a solução.
+
+- Meça os limites reais da faixa, a área ocupada pelos textos e pelos ícones, margens laterais, altura, linha de base, alinhamento vertical e horizontal, distância entre grupos de comandos, sombra, antisserrilhado e recorte.
+- Determine se o problema vem da largura do conjunto, posição, dimensões da textura, escala em jogo, clipping, coordenadas UV, transparência ou outra causa.
+- Se a solução do D1 for adequada, reutilize o método aprovado, sem copiar coordenadas cegamente caso a geometria do D2 seja diferente.
+- Ajuste a candidata de modo que os comandos e ícones caibam corretamente na área prevista, com margens naturais e legibilidade compatível com o original. Preserve textos, símbolos, funções, ordem, cores e estilo, salvo se uma inconsistência concreta exigir uma proposta separada.
+- Confira a barra inteira, todos os estados e elementos adjacentes, sem recortar os ícones ou comprimir excessivamente a tipografia.
+
+Apresente a comparação JP × EN × D1 corrigido × D2 atual × D2 candidato, com medidas, evidências e mapas de diferenças. Não modifique o D1 nem os arquivos vigentes.
+
+### 2.9. Refinamento e pareamento do USOU grande e pequeno
+
+Observe a sétima captura, com o USOU sobre uma explosão vermelha. A versão grande parece precisar de refinamento. No original inglês, SET pequeno e SET grande têm semelhanças de desenho e acabamento e funcionam como um par. Quero que o USOU pequeno e o USOU grande também sejam tratados como uma família gráfica coerente.
+
+Localize os recursos correspondentes JP, EN e PT-BR, inclusive variantes, duplicatas, estados e ocorrências nos dois discos. Confirme quais recursos constituem efetivamente o par. Não confunda o USOU de evento com o USAR de comando investigado no §2.2.
+
+- Compare os SET pequeno e grande: desenho das letras, proporções, altura, peso, espessura, inclinação, espaçamento, cores, antisserrilhado, contornos, sombras, pontuação e integração com o fundo da explosão.
+- Compare os USOU pequeno e grande segundo os mesmos critérios, levando em conta suas resoluções nativas e as diferenças intencionais do original.
+- Avalie especificamente o desenho das letras, acabamento branco, contorno vermelho ou escuro, legibilidade, alinhamento interno e relação com as pontas da explosão.
+- Se necessário, prepare um refinamento coordenado dos dois tamanhos, com uma origem tipográfica comum ou outro método já aprovado que produza o mesmo parentesco visual do original. Preserve os detalhes específicos de cada resolução; não se limite a redimensionar automaticamente uma arte se isso prejudicar as contraformas, os traços ou o acabamento.
+- Mantenha o fundo, a silhueta da explosão, suas cores, transparências naturais, posicionamento e comportamento. Confira também a quantidade e o desenho dos sinais de pontuação em relação ao original.
+
+Mostre SET grande × SET pequeno e USOU grande × USOU pequeno, antes/depois, em escala nativa, ampliações com grade e no contexto das telas pertinentes. Apresente medições, mapas de diferenças, validação GIM e justificativa para cada refinamento. Se os dois já forem coerentes, não altere gratuitamente o que funciona.
+
+### 2.10. Linha preta à direita da exclamação do USOU
+
+Na mesma captura do USOU, parece haver uma linha preta ou escura do lado direito do sinal de pontuação final. Eu havia chamado esse sinal de interrogação, mas a imagem parece mostrar exclamações; confirme o sinal e sua quantidade no original. A preocupação é o artefato escuro junto ao lado direito, não a substituição da pontuação.
+
+- Verifique o ponto em JP, EN e PT-BR, no PNG-fonte, no GIM e no recurso da ISO, sobre os mesmos fundos e estados de renderização.
+- Identifique se é um contorno, sombra ou detalhe intencional do original, um resíduo de recorte, vazamento de textura, uma linha semitransparente, falha na máscara ou problema de filtragem.
+- Investigue se ocorre também no USOU pequeno e se tem relação com os riscos de “pressione start” e “Ir”.
+- Se for um artefato indevido, prepare uma correção localizada, integrada ao refinamento do par grande/pequeno. Preserve integralmente a pontuação legítima, o fundo, a forma da explosão e os demais pixels não afetados.
+
+Apresente o detalhe ampliado, valores de cor e alfa, comparação com o original, mapa de diferenças e resultado da validação. Não elimine uma sombra ou um contorno original legítimo.
+
+### 2.11. “modo pular” — posição vertical em relação ao inglês
+
+Observe a oitava captura. O “modo pular” parece estar alto demais na faixa, como se estivesse “voando”. Quero saber se o conjunto está na mesma posição visual que o correspondente inglês.
+
+Localize o recurso e o nome exato do indicador no original JP e EN. Consulte também o D1 e suas soluções aprovadas, se houver. Compare capturas nas mesmas condições e no mesmo estado do indicador, distinguindo a posição dentro da textura da posição efetiva na tela.
+
+- Meça altura efetiva do texto, núcleo e antisserrilhado, linha de base, centro óptico, posição vertical, distância até as bordas superior e inferior da faixa, posição e dimensões do quadrado amarelo à esquerda e seu espaçamento em relação ao texto.
+- Confira escala, recorte, margens, coordenadas de exibição, animação, estados de opacidade e diferenças de geometria entre os discos.
+- Se estiver alto demais em relação ao EN, prepare uma candidata com a translação ou o ajuste mínimo necessário para recuperar o alinhamento original. Não altere a fonte, tamanho, peso, cor, texto, ícone, faixa, fundo ou comportamento sem causa demonstrada.
+- Se o original estiver na mesma altura, mantenha a arte e explique com evidências. Não imponha centralização geométrica se o original usar alinhamento óptico diferente.
+
+Apresente JP × EN × PT-BR atual × candidata, se necessária, com sobreposição de guias, medidas em pixels nativos, antes/depois e capturas em jogo ou simulações identificadas como tais.
+
+Não formalize nenhuma das correções dos §§2.8–2.11 antes da minha aprovação.
+
+## 3. Auditoria conjunta dos elementos da interface e do texto
+
+Avalie os onze pontos de maneira integrada, distinguindo defeitos gráficos, problemas terminológicos e lacunas de tradução textual ou de integração.
+
+Quero consistência entre os comandos da interface, tanto no aspecto linguístico quanto no gráfico.
+
+Observe:
+
+- Uniformidade da família tipográfica dentro de cada grupo de recursos.
+- Altura das letras.
+- Espessura dos traços.
+- Peso.
+- Alinhamento.
+- Margens.
+- Antisserrilhado.
+- Espaçamento.
+- Coerência terminológica.
+- Fidelidade à direção artística original.
+- Legibilidade dentro do jogo.
+- Ausência de textos japoneses indevidamente preservados nos elementos investigados.
+- Funcionamento correto dos diferentes estados da interface.
+
+Considere as decisões anteriormente documentadas e as ferramentas já existentes no projeto.
+
+Não desenvolva outro pipeline desnecessariamente se houver um método aprovado e reproduzível.
+
+Você está autorizado a investigar os problemas e gerar candidatas experimentais para corrigi-los, sem substituir os arquivos formalizados.
+
+Não formalize nenhuma dessas novas correções antes da minha aprovação.
+
+### 3.1. Auditoria ampla: checar todos os cantos do jogo, nos dois discos
+
+Encontrei muitos problemas em uma sequência relativamente curta de jogo. Não quero uma auditoria limitada às oito capturas enviadas. Quero que você procure ativamente problemas semelhantes em todo o conteúdo acessível, D1 e D2, aproveitando o trabalho já feito e as ferramentas existentes.
+
+Faça uma combinação de inspeção estática dos recursos e testes reais no PPSSPP. Uma não substitui a outra. Priorize o D2, onde encontrei os problemas, e use o D1 também como referência de soluções já aprovadas. O D1 deve ser auditado sem modificar seus arquivos vigentes.
+
+**Cobertura de interface e recursos gráficos, quando existentes:**
+
+- Inicialização, telas de título, logos, telas de aviso, seleção de disco, menus principais e submenus.
+- Configurações, comandos e ajuda, telas de confirmação, salvamento e carregamento, importação/reconhecimento de dados anteriores, mensagens de erro e avisos do jogo.
+- HUD, indicadores, botões, textos inclinados, barras de comandos, margens, todos os quatro cantos da tela e bordas das áreas de recorte, estados normal/selecionado/desativado, animações, pulsações e transições.
+- Histórico de diálogos, retorno a falas, reprodução de voz, modos de avanço automático e pular, alternância de exibição, notificações NOVO e recursos relacionados.
+- Records/O.R.E., lista de Records, janelas de Réplica, aquisição, uso, cut-ins, ícones e versões pequenas e grandes, recursos duplicados e famílias gráficas que devem ser coerentes entre si.
+- Balões, diálogos, nomes dos falantes, escolhas, telas de rota e finais, galerias, extras, créditos e vídeos ou legendas que contenham texto traduzível, quando presentes.
+
+Procure principalmente: japonês ou inglês indevidamente remanescente, texto cortado ou escapando do fundo, sobreposição, alinhamento incorreto, letras fora de escala, inconsistências de altura/peso/linha de base, contornos indevidos, riscos de recorte, halos, pixels isolados, transparência incorreta, duplicatas não atualizadas, falhas de fonte e acentuação, controles trocados, problemas de legibilidade e falhas funcionais de navegação. Distinga japonês/inglês intencional e arte original legítima de texto que realmente deveria estar traduzido. Não altere conteúdo apenas porque ele é diferente do PT-BR.
+
+Compare as soluções com JP e EN e com os padrões documentados de ambos os discos. Identifique a causa raiz antes de propor a correção. Se detectar um problema comum de pipeline, faça o levantamento de todas as ocorrências afetadas e proponha uma solução reutilizável, sem aplicar alterações globais ou retroativas sem aprovação.
+
+Faça uma auditoria textual somente de leitura de todos os scripts, tabelas, mensagens alternativas, ramificações, textos de histórico, nomes e recursos com texto. Compare JP × EN × PT-BR e o que foi integrado à ISO. Investigue fallbacks, índices trocados, scripts omitidos, strings ausentes, problemas de fonte/codificação, quebras de linha e dados condicionais. Use detecção automatizada de caracteres japoneses, diferenças de cobertura e análise de recursos, seguida de revisão contextual: uma busca de caracteres não prova sozinha que uma fala está errada ou correta.
+
+Crie um inventário de cobertura e defeitos em arquivos persistentes (por exemplo, `AUDITORIA_GLOBAL_D1_D2_04DEZ.md` e um TSV de ocorrências), aproveitando os índices existentes quando possível. Para cada item, registre ID, disco, versão/ISO, arquivo e identificador, tela/cena, passos para reproduzir, evidência, gravidade, causa comprovada ou hipótese, ocorrência compartilhada, candidata, testes e estado. Classifique como confirmado, em investigação, original/intencional, corrigido em candidata, aprovado, integrado, validado em jogo ou não testado. Evite duplicar problemas de uma mesma causa; mantenha o rastreamento de todas as ocorrências.
+
+Prepare candidatas gráficas e propostas textuais para os defeitos concretos, incluindo os novos que encontrar, em pastas separadas. Não reabra indiscriminadamente artes aprovadas nem transforme esta auditoria em uma revisão estética infinita. Priorize tradução faltante, falhas funcionais, artefatos visíveis e inconsistências sistemáticas. Agrupe as correções para minha avaliação em vez de solicitar uma decisão para cada pixel.
+
+## 4. Automação do PPSSPP
+
+Autorizo a realização autônoma do teste do ORN149 e a exploração sistemática do jogo dentro do PPSSPP, visando cobertura integral dos dois discos e conclusão de 100% do conteúdo jogável, conforme o plano da seção 6.1.
+
+Não quero precisar percorrer manualmente toda a rota da Sena se você puder automatizar esse procedimento.
+
+Verifique quais ferramentas estão disponíveis no meu computador para:
+
+- Executar o PPSSPP.
+- Controlar sua interface gráfica.
+- Enviar comandos de teclado.
+- Capturar e analisar telas.
+- Navegar pelos menus.
+- Avançar diálogos.
+- Utilizar Records.
+- Criar e carregar save states.
+- Automatizar sequências reproduzíveis de ações.
+
+Utilize automação da interface gráfica, scripts ou outros recursos locais disponíveis, desde que sejam seguros e não modifiquem os arquivos do jogo.
+
+Não instale ferramentas, altere configurações globais ou modifique dados pessoais sem minha autorização.
+
+Preserve os saves existentes.
+
+Se possível, utilize um ambiente de teste separado para o PPSSPP.
+
+## 5. Teste real da ISO vigente
+
+Execute:
+
+`build/iso_teste/Oreimo_D2_teste_ORN149_22NOV_ap.iso`
+
+Utilize essa ISO já validada para a primeira fase. Não gere outra ISO nesta autorização inicial. Para auditar o D1, identifique nos documentos a ISO traduzida vigente, confirme seus hashes e utilize-a somente para teste, sem modificá-la. Registre separadamente qual ISO foi usada em cada execução.
+
+A investigação dos problemas da interface não deve impedir a validação do ORN149 na ISO vigente.
+
+Aproveite a execução do PPSSPP para capturar também os problemas de:
+
+- “pressione start”.
+- USAR.
+- ESCOLHA.
+- Opções japonesas na janela “Voltar para esta fala?”.
+- Contorno do indicador NOVO em relação ao NEW original.
+- Risco horizontal abaixo do botão “Ir”.
+- Nomes e falas em japonês no histórico de diálogos, incluindo a possível ramificação de reconhecimento do save data do jogo anterior.
+- Comandos escapando da faixa amarela/alaranjada.
+- USOU grande e pequeno, incluindo sua semelhança com o par SET original.
+- Linha escura junto à pontuação final do USOU.
+- Posição vertical do “modo pular”.
+- Demais problemas encontrados durante a exploração dos dois discos.
+
+Para a janela de confirmação, tente reproduzir os dois estados de seleção e documentar como chegar até ela. Para os riscos abaixo de “pressione start” e “Ir”, compare as condições de filtragem e a arte original. Para o histórico, documente a cena, a ramificação e se os nomes e falas também aparecem em japonês durante o diálogo normal.
+
+Siga o procedimento documentado em:
+
+`PROCEDIMENTO_PPSSPP_ORN149.md`
+
+Percorra autonomamente o prólogo, entre na rota da Sena e alcance a cena `_GSEN_0011A`.
+
+Informações já obtidas pela leitura dos scripts:
+
+- No prólogo, utilizar o Record nº 10 durante “Ou dou uma passada no clube de games?” (@946).
+- Entrar na rota da Sena.
+- Percorrer as cenas de `_GSEN_0000A` até `_GSEN_0011A`.
+- Após “Afinal, ela é fujoshi até o osso.” (@140), ocorre a obtenção do PODRE.
+- Bloco 143: exibição do cut-in.
+- Bloco 144: concessão do Record.
+- Bloco 172: janela de utilização de Records.
+- Pequeno disponível na janela de Réplica.
+- Ícone principal disponível no menu de Records, cujo caminho ainda precisa ser confirmado dentro do jogo.
+
+Consulte o procedimento completo para os detalhes.
+
+Não utilize save states de ISOs antigas, pois podem carregar texturas antigas que estavam na memória do emulador.
+
+Crie save states próprios dessa ISO e preserve os checkpoints para evitar repetir todo o percurso futuramente.
+
+## 6. Configuração e capturas
+
+Utilize inicialmente:
+
+- Resolução 1× PSP.
+- Upscaling de texturas desligado.
+- Shaders desligados.
+- Filtragem Auto.
+- Segunda avaliação com Nearest, quando útil.
+- Capturas originais em PNG.
+
+Documente as configurações efetivamente utilizadas.
+
+Capture os três formatos do ORN149 diretamente dentro do jogo:
+
+1. Cut-in com “Pegou!”.
+2. Pequeno na janela de Réplica.
+3. Ícone principal.
+
+Compare as capturas com os PNGs definitivos da A27m4, considerando as diferenças naturais da renderização do emulador.
+
+Confira:
+
+- Legibilidade.
+- Desenho das letras.
+- Espaçamento.
+- Tamanhos e inclinações.
+- Haste branco-clara do P.
+- Pé arredondado do P.
+- Junção entre o P e a cabeça.
+- Borda vermelha da personagem.
+- Posição da caveira.
+- Fundo.
+- Vórtice.
+- Fumaça.
+- Contornos.
+- Canais vermelhos entre as letras.
+- Transparências.
+- Integração do “Pegou!”.
+- Ausência de artefatos gráficos.
+
+O trabalho artístico do ORN149 já está encerrado.
+
+Não procure motivos para reabrir decisões estéticas aprovadas. O objetivo é verificar se os recursos aparecem corretamente dentro do jogo.
+
+Salve as capturas originais e prepare folhas de comparação para minha avaliação.
+
+Não confunda extração de texturas, conversão GIM ou validação da estrutura da ISO com um teste efetivamente realizado dentro do jogo.
+
+Da mesma maneira, não apresente simulações das candidatas da interface como se fossem capturas reais dentro do jogo.
+
+### 6.1. Objetivo de completar 100% do jogo e da tradução
+
+Além de resolver os problemas acima, quero que você trabalhe de forma contínua para concluir o projeto inteiro. Não basta chegar ao ORN149 e parar, nem basta alcançar o final de uma única rota. Quero cobertura real de ambos os discos e o máximo possível de conclusão legítima do jogo.
+
+**A. Mapeamento e execução do conteúdo jogável**
+
+1. Leia os scripts, os índices existentes, os guias locais e os dados de progressão para identificar todas as rotas, escolhas, ramificações, cenas, finais, condições de desbloqueio, Records e extras. Não invente a quantidade de rotas, finais ou itens: confirme pelo conteúdo real do jogo.
+2. Monte um mapa navegável de progressão, distinguindo o que foi inferido estaticamente do que foi reproduzido no PPSSPP. Registre condições de entrada, escolhas, Records utilizados, eventos e possíveis caminhos mutuamente exclusivos.
+3. Teste primeiro o ORN149 na rota da Sena conforme o roteiro existente. Em seguida, continue a explorar as demais rotas e os dois discos. Utilize checkpoints em bifurcações e save states próprios de cada ISO, preservando também os saves normais de teste. Aproveite avanço de texto e automação controlada quando isso não comprometer a detecção de problemas.
+4. Busque completar todas as rotas, todos os finais (incluindo finais alternativos, se existirem), todas as cenas/ramificações acessíveis, todos os Records e colecionáveis, galerias, extras e demais condições de conclusão que o próprio jogo possuir. Valide cada desbloqueio pelas telas e dados de progresso legítimos do jogo, quando disponíveis.
+5. Inclua condições especiais, como presença/ausência de save data do jogo anterior, escolhas condicionais, eventos opcionais e estados diferentes das interfaces. Use cópias de saves legítimos em ambientes isolados; se uma condição depender de um save indisponível, documente o bloqueio.
+6. Não modifique flags de progresso, executáveis, scripts, dados de desbloqueio nem saves para simular um jogo concluído. Não utilize cheats ou saves completos baixados para declarar 100% de cobertura. A análise estática é permitida para orientar o percurso; não substitui a execução real.
+7. Salve evidências úteis e pontos de retomada por rota/cena, vinculados ao hash da ISO. Evite repetir trechos já cobertos, mas não deixe de conferir ramificações inéditas. Se precisar trocar a ISO futuramente, não presuma que save states antigos carregam os novos recursos: reinicie ou use um save normal compatível em ambiente de teste e confirme a versão em execução.
+
+Crie uma matriz persistente de cobertura, como `COBERTURA_JOGO_D1_D2.tsv`, aproveitando o material existente. Inclua disco, rota, cena/bloco, ramificação, condição de desbloqueio, final/Record/extra relacionado, evidência, hash da ISO, checkpoint, defeitos associados e estado (não mapeado, mapeado, executado, validado, bloqueado). Mantenha denominadores comprovados e não conte a mesma ocorrência duas vezes.
+
+**B. Conclusão de 100% da tradução**
+
+Além dos onze pontos novos e de toda a auditoria global, avance nas pendências anteriores. Confira o índice atual e os arquivos reais antes de agir. As últimas pendências registradas incluíam:
+
+- ORN149: apenas o teste visual em jogo, sem reabrir a arte A27m4.
+- ORN120: pequeno e cut-in, já preparados para formalização conforme registros anteriores; confira o estado e prepare a próxima etapa.
+- ORN126: revisar o estado e preparar as versões ainda necessárias.
+- `bd_thelp01`.
+- 14 candidatas de correções pontuais nos balões do D2, aguardando avaliação.
+- Demais pendências do D1 e D2, inclusive as descobertas nesta auditoria e falhas de integração textual ou gráfica.
+
+Não considere essa lista exaustiva: confira os índices, manifestos, inventários de recursos, traduções, testes e ocorrências em jogo. Não se limite ao percentual histórico de imagens concluídas. O estado informado anteriormente era D1 99,7% / 99,7%, D2 97,6% / 98,4%, total 98,8% / 99,2% (feito/pronto); confira a metodologia e recalcule se a descoberta de novas pendências alterar a cobertura real. Não trate esses números como porcentagem de rotas concluídas nem como prova de tradução integral.
+
+Você está autorizado a investigar, testar, desenvolver ferramentas auxiliares locais, preparar novas candidatas e propostas textuais, fazer auditorias e preparar formalizações futuras. Preserve as decisões e recursos já aprovados; se precisar de aprovação para aplicar uma correção ou criar uma nova ISO, coloque-a num lote de decisões e continue as outras atividades independentes. Não aguarde minha intervenção para cada pequeno passo operacional autorizado.
+
+Após minha autorização para um lote, o fluxo de conclusão deverá ser: formalização em manifesto sucessor, integração controlada, testes/regressões, geração de nova ISO sem sobrescrever a anterior, verificação dos recursos reais e teste no PPSSPP das telas e ramificações afetadas. Atualize a documentação e os indicadores de progresso em cada etapa. Não faça essas alterações definitivas antecipadamente nesta autorização inicial.
+
+**C. Critérios para considerar o projeto realmente concluído**
+
+Mantenha separados: (1) cobertura de recursos gráficos, (2) cobertura textual e ramificações, (3) pendências e aprovações, (4) integração e testes técnicos, (5) cobertura de testes em jogo, (6) progresso real do jogador (rotas, finais, colecionáveis, extras e percentual interno, se existir).
+
+Só declare 100% quando houver base verificável para o respectivo indicador. Para a conclusão integral da tradução, quero ausência de pendências relevantes de tradução e integração, recursos aprovados e validados, builds de teste verificadas e evidências de funcionamento e legibilidade nos dois discos. Para a conclusão do jogo, quero evidência dos desbloqueios reais e da cobertura alcançada, sem manipulação de progresso. Se não for possível confirmar toda a cobertura, declare exatamente o que falta e por quê.
+
+Não prolongue indefinidamente o trabalho por diferenças artísticas mínimas que já foram aprovadas. Priorize falhas concretas, funcionais ou de localização. O objetivo é terminar de verdade, não apenas aumentar um percentual nem criar novas rodadas sem necessidade.
+
+## 7. Autonomia operacional
+
+Você está autorizado a investigar os onze problemas da interface e do texto, realizar a auditoria ampla dos dois discos, preparar candidatas gráficas e propostas textuais em arquivos separados, desenvolver scripts auxiliares seguros e realizar todo o percurso de validação e exploração no PPSSPP sem solicitar minha intervenção a cada etapa. Não aplique propostas textuais aos scripts vigentes nem formalize novas correções sem autorização. Continue as tarefas independentes quando uma decisão minha estiver pendente.
+
+Caso encontre dificuldades com o emulador, investigue alternativas seguras de automação antes de pedir que eu faça alguma coisa manualmente.
+
+Se alguma limitação técnica impedir o controle do PPSSPP, explique exatamente qual é o impedimento e preserve tudo que conseguiu concluir.
+
+Minha participação deverá se limitar, preferencialmente, à avaliação final das capturas e das eventuais candidatas corrigidas.
+
+## 8. Documentação contínua e transferência entre contas
+
+A conta anterior atingiu o limite semanal. Portanto, é fundamental que a continuidade do projeto nunca dependa exclusivamente da memória de uma conversa.
+
+Continue trabalhando normalmente e documentando simultaneamente.
+
+Mantenha atualizados:
+
+- CLAUDE.md.
+- STATUS.md.
+- HANDOFF.
+- CHECKPOINT.
+- PROMPT_RETOMADA.
+- REPASSE_COMPLETO.
+- INDICE_PENDENCIAS.
+- DECISOES_MIKE.
+- DECISOES_IMAGENS.
+- VALIDACAO_TECNICA.
+- Documentos específicos das tarefas em andamento.
+
+Registre cada etapa imediatamente após sua conclusão.
+
+Em operações longas, crie checkpoints persistentes durante a execução.
+
+Registre imediatamente os onze novos problemas da interface e do texto no índice de pendências, distinguindo problemas confirmados de questões ainda em investigação. Inclua novos defeitos descobertos na auditoria global, as ramificações, identificadores das falas, origem dos textos, propostas de tradução, inventário de recursos e matriz de cobertura de jogo. Mantenha checkpoints por tarefa, disco, rota e versão da ISO. Em operações interrompíveis, registre o último passo concluído, o que está em andamento, arquivos parciais e o próximo comando seguro, de forma que outro agente consiga continuar sem repetir o trabalho.
+
+Preserve:
+
+- Scripts de automação.
+- Comandos executados.
+- Capturas originais.
+- Save states.
+- Configurações do emulador.
+- Referências.
+- Máscaras.
+- Candidatas.
+- Medições.
+- Mapas de diferenças.
+- Resultados dos testes.
+- Descobertas técnicas.
+- Decisões terminológicas.
+- Identificação dos recursos compartilhados.
+- Procedimentos reproduzíveis.
+
+Guarde também as oito imagens de referência na pasta permanente do projeto: 01 “pressione start”, 02 janela Sim/Não em japonês, 03 NOVO, 04 botão “Ir”, 05 histórico com nomes e falas em japonês, 06 faixa amarela/alaranjada, 07 USOU e 08 “modo pular”. Se forem fornecidas em um ZIP, extraia apenas as referências para uma pasta nova e preserve os originais. Se alguma captura não estiver disponível, registre isso e tente reproduzir a ocorrência; não invente uma evidência.
+
+Outro agente deverá conseguir retomar o projeto, inclusive o percurso dentro do PPSSPP, sem começar novamente do prólogo.
+
+Não dependa de caminhos temporários do scratchpad para armazenar informações essenciais.
+
+## 9. Apresentação dos resultados
+
+Ao concluir, apresente separadamente:
+
+**A. Risco abaixo de “pressione start”**
+
+- Diagnóstico.
+- Origem do problema.
+- Comparação com JP e EN.
+- Candidata corrigida, se necessária.
+- Evidências.
+
+**B. USAR × SET**
+
+- Medidas comparativas.
+- Avaliação tipográfica.
+- Confirmação ou não da equivalência de altura.
+- Candidata corrigida, se necessária.
+
+**C. ESCOLHA × ESCOLHER × SELECT**
+
+- Avaliação linguística contextual.
+- Recomendação fundamentada.
+- Medidas tipográficas.
+- Comparações gráficas.
+- Candidata corrigida, se necessária.
+
+**D. Sim / Não na janela “Voltar para esta fala?”**
+
+- Origem das opções ainda em japonês.
+- Arquivos responsáveis.
+- Motivo de não estarem traduzidas.
+- Comparação JP × EN × PT-BR.
+- Candidata corrigida.
+- Comparação dos dois estados de seleção.
+- Identificação de possíveis ocorrências compartilhadas.
+- Validação técnica.
+
+**E. NOVO × NEW — contorno do indicador**
+
+- Identificação dos recursos responsáveis.
+- Confirmação da presença ou ausência de borda no original.
+- Comparação de cor, espessura, alfa, antisserrilhado e dimensões.
+- Diagnóstico da origem do efeito.
+- Candidata corrigida, somente se necessária.
+- Comparações nativas, ampliadas e no contexto da interface.
+- Validação técnica e ocorrências compartilhadas.
+
+**F. Risco abaixo do botão “Ir”**
+
+- Identificação dos recursos e origem do traço.
+- Comparação JP × EN × PT-BR.
+- Relação ou não com o risco abaixo de “pressione start”.
+- Verificação em PNG, GIM, ISO e PPSSPP.
+- Candidata corrigida, somente se necessária, com mapa de diferenças e validação técnica.
+
+**G. Nomes e falas em japonês no histórico de diálogos**
+
+- Identificação dos nomes, falas, arquivos, cenas, blocos e condições da ramificação.
+- Comparação JP × EN × PT-BR atual e propostas de tradução.
+- Verificação de texto em execução × histórico.
+- Investigação da possível ramificação do save data do jogo anterior.
+- Causa da ausência de tradução e ocorrências relacionadas.
+- Capturas, diagnóstico e plano de integração e validação futura.
+- Confirmação de que os scripts vigentes não foram alterados.
+
+**H. Faixa amarela/alaranjada do histórico**
+
+- Solução anterior do D1, causa do problema no D2, comparação de geometria, medidas, candidata e validação.
+
+**I. USOU grande × pequeno e artefato junto à pontuação**
+
+- Comparação dos pares SET e USOU, consistência tipográfica, diagnóstico do traço escuro, refinamentos propostos, mapas de diferenças e validação dos dois tamanhos.
+
+**J. “modo pular”**
+
+- Comparação da posição vertical com JP/EN e D1, medidas efetivas, diagnóstico e eventual candidata.
+
+**K. Auditoria global e conclusão de 100%**
+
+- Inventário de telas, recursos e textos investigados e dos novos defeitos, com prioridades e provas.
+- Progresso independente de cada disco, rota, final, ramificação, Record, extra e demais elementos verificáveis.
+- Matrizes de cobertura textual, gráfica e em jogo; denominadores, contagens, checkpoints e pendências.
+- Propostas e candidatas prontas para aprovação, separadas das já aprovadas ou integradas.
+- Lotes de decisões para continuar a integração até a conclusão efetiva do projeto.
+
+**L. ORN149 no PPSSPP**
+
+- Resultado do percurso.
+- Capturas dos três formatos.
+- Análise visual.
+- Save states disponíveis.
+- Eventuais limitações.
+- Evidências do teste efetivamente realizado.
+
+**M. Continuidade**
+
+- Estado atualizado do projeto.
+- Arquivos modificados ou criados.
+- Documentos atualizados.
+- Checkpoint vigente.
+- Pendências restantes.
+- Próximo passo recomendado.
+- Prompt atualizado para retomada em outra conta.
+
+## 10. Restrições gerais
+
+- Não altere os três PNGs definitivos da A27m4.
+- Não reabra o trabalho artístico do ORN149.
+- Não altere o manifesto 22NOV_ap.
+- Não altere a A3.
+- Não crie outro manifesto.
+- Não modifique nenhuma ISO existente.
+- Não gere nova ISO nesta etapa.
+- Não modifique scripts de cena ou executáveis.
+- Não altere arquivos vigentes do Disco 1; a auditoria, o teste e a preparação de candidatas separadas estão autorizados.
+- Não altere arquivos vigentes do ORN120, do ORN126 ou de outros Records; investigue as pendências e prepare propostas/candidatas separadas.
+- Não modifique saves pessoais, não manipule desbloqueios nem utilize cheats para forjar cobertura. Os saves e save states próprios do ambiente de teste estão autorizados.
+- Não aplique métodos retroativamente.
+- Não sobrescreva versões anteriores.
+- Não apague arquivos, referências ou documentação.
+- Não formalize as novas candidatas da interface nem aplique as propostas de tradução textual aos recursos vigentes.
+- Não registre minha aprovação antes de eu conferir os resultados.
+- Não declare testes não realizados como concluídos.
+
+## 11. Ordem de execução e continuidade até a conclusão
+
+1. Recuperar contexto, verificar o estado real, registrar imediatamente o checkpoint e os onze problemas.
+2. Preparar o ambiente de teste separado, reproduzir as ocorrências da interface e validar o ORN149 na ISO existente.
+3. Em paralelo, mapear o conteúdo dos dois discos, auditar recursos/textos e continuar o percurso real, aproveitando save states e checkpoints.
+4. Investigar causas, gerar candidatas e propostas para os onze problemas, novos defeitos concretos e pendências antigas. Continue as tarefas autorizadas sem parar por uma aprovação que não seja necessária para elas.
+5. Entregar lotes de evidências e decisões objetivas para aprovação, manter o mapa de cobertura e preparar os procedimentos de integração e testes subsequentes.
+6. Após minha autorização de cada lote definitivo, seguir o fluxo de formalização, geração de ISO, validação e regressões, atualizando a documentação e retomando o percurso de jogo. Repetir até a conclusão comprovada, sem reabrir desnecessariamente itens encerrados.
+
+**Recupere o contexto pelos documentos locais, investigue os onze pontos relatados, examine todos os cantos dos dois discos e realize autonomamente o máximo de testes e de progressão real possível. Quero que você foque tanto em corrigir os defeitos quanto em concluir 100% da tradução e do conteúdo jogável. Trabalhe e documente simultaneamente, preserve checkpoints persistentes e não pare em uma pendência quando houver outras tarefas autorizadas que possam avançar. Não confunda um objetivo de 100% com um resultado já comprovado.**

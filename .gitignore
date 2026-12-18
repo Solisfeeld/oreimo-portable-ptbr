@@ -1,0 +1,18 @@
+# Nunca versionar conteúdo do jogo
+*.iso
+*.ISO
+*.cso
+*.dat
+*.DAT
+*.BIN
+*.pmf
+*.awb
+*.pgf
+*.prx
+build/
+patches/*.xdelta
+Ore no Imouto*/
+# textos do jogo (direitos autorais) — versionar só localmente, se quiser
+*.csv
+traducao/**/alinhamento.csv
+__pycache__/

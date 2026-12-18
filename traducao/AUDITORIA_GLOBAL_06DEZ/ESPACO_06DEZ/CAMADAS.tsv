@@ -1,0 +1,19 @@
+camada	item	arquivos	alocado_bytes	alocado_GB	ganho_estimado_GB	obs
+1	__pycache__	5738	101011456	0.09	0.09	remoção
+1	build/saida_* experimentais (out–nov), regeneráveis	60	3066310656	2.86	2.86	remoção
+2	ISO de teste idêntica à entrega D1 (md5 53eab298)	1	1494622208	1.39	1.39	remoção
+2	cópias da ISO JP D2 nas raízes de fase (= original)	4	5993283584	5.58	5.58	remoção
+2	extrações das ISOs nas raízes de fase (idênticas a build/extraido)	242	4913295360	4.58	4.58	remoção
+2	gravações do PPSSPP já copiadas para testes/gravacao	1	170549248	0.16	0.16	remoção
+2	venv copiado nas raízes de fase (idêntico a outro venv)	11872	3783520256	3.52	3.52	remoção
+3	testes/inspecao_* e testes/gravacao	29589	5019361280	4.67	2.34	estimativa por amostragem (50 %)
+3	testes/visuais: execuções grandes (≥150 MB)	30841	4462415872	4.16	2.29	estimativa por amostragem (55 %)
+3	testes/visuais: execuções pequenas	42472	5318631424	4.95	1.04	estimativa por amostragem (21 %)
+4	ISOs de teste superadas (hash registrado)	25	37302853632	34.74	34.74	remoção
+4	gravações do PPSSPP sem cópia (conferir referências)	19	939499520	0.87	0.87	remoção
+4	modelos do Ollama (tradutor_contextual, sem uso desde 07/11; baixáveis de novo)	104	14648840192	13.64	13.64	remoção
+4	pastas de estudo de outubro sem referência	91	507543552	0.47	0.47	remoção
+1	TOTAL DA CAMADA				2.95	
+2	TOTAL DA CAMADA				15.23	
+3	TOTAL DA CAMADA				5.66	
+4	TOTAL DA CAMADA				49.73	

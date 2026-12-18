@@ -1,0 +1,851 @@
+{
+ "oraculo": "0x08B0D1E8",
+ "cena_addr": "0x08B0D1E4",
+ "indices": "PT build/iso_teste/Oreimo_D1_TESTE_EXP_E5_07dez.iso",
+ "nomes": [
+  "AASTARTPOINT",
+  "AKYO_0000A",
+  "AKYO_0010A",
+  "AKYO_0020T",
+  "AKYO_0025A",
+  "AKYO_0030A",
+  "AKYO_0032T",
+  "AKYO_0033A",
+  "AKYO_0034A",
+  "AKYO_0035A",
+  "AKYO_0036T",
+  "AKYO_0037A",
+  "AKYO_0038T",
+  "AKYO_0039A",
+  "AKYO_0040A",
+  "AKYO_0043T",
+  "AKYO_0045A",
+  "AKYO_0047A",
+  "AKYO_0048A",
+  "AKYO_0051A",
+  "AKYO_0054A",
+  "AKYO_0056T",
+  "AKYO_0058A",
+  "AKYO_0061A",
+  "AKYO_0062A",
+  "AKYO_0066A",
+  "AKYO_0068A",
+  "AKYO_0070T",
+  "AKYO_0072A",
+  "AKYO_0074A",
+  "AKYO_0078T",
+  "AKYO_0080A",
+  "AKYO_0081A",
+  "AKYO_0082T",
+  "AKYO_0083A",
+  "AKYO_0084A",
+  "AKYO_0086A",
+  "AKYO_0088A",
+  "AKYO_0090A",
+  "AKYO_0134A",
+  "AKYO_0135A",
+  "AKYO_0136T",
+  "AKYO_0137A",
+  "AKYO_0138T",
+  "AKYO_0139A",
+  "AKYO_0140A",
+  "AKYO_0143T",
+  "AKYO_0145A",
+  "AKYO_0160A",
+  "AKYO_0170A",
+  "AKYO_0183A",
+  "AKYO_0200A",
+  "BKIR_0000A",
+  "BKIR_0002G",
+  "BKIR_0003A",
+  "BKIR_0004T",
+  "BKIR_0005A",
+  "BKIR_0008A",
+  "BKIR_0010A",
+  "BKIR_0013T",
+  "BKIR_0015A",
+  "BKIR_0020T",
+  "BKIR_0023A",
+  "BKIR_0025T",
+  "BKIR_0027A",
+  "BKIR_0028G",
+  "BKIR_0029A",
+  "BKIR_0030A",
+  "BKIR_0031A",
+  "BKIR_0033T",
+  "BKIR_0035A",
+  "BKIR_0045A",
+  "BKIR_0048T",
+  "BKIR_0050A",
+  "BKIR_0053G",
+  "BKIR_0055A",
+  "BKIR_0058A",
+  "BKIR_0060A",
+  "BKIR_0063T",
+  "BKIR_0065A",
+  "BKIR_0070A",
+  "BKIR_0071G",
+  "BKIR_0072A",
+  "BKIR_0075A",
+  "BKIR_0083T",
+  "BKIR_0085G",
+  "BKIR_0090A",
+  "BKIR_0100A",
+  "BKIR_0101G",
+  "BKIR_0102A",
+  "BKIR_0103T",
+  "BKIR_0105A",
+  "BKIR_0106A",
+  "BKIR_0107A",
+  "BKIR_0109E",
+  "BKIR_0110A",
+  "BKIR_0113G",
+  "BKIR_0115A",
+  "BKIR_0120A",
+  "BKIR_0123T",
+  "BKIR_0125A",
+  "BKIR_0130G",
+  "BKIR_0140E",
+  "BKIR_0150E",
+  "BKIR_0160E",
+  "CKUR_0000A",
+  "CKUR_0001A",
+  "CKUR_0010A",
+  "CKUR_0020A",
+  "CKUR_0030A",
+  "CKUR_0035T",
+  "CKUR_0038A",
+  "CKUR_0040A",
+  "CKUR_0043T",
+  "CKUR_0045A",
+  "CKUR_0050A",
+  "CKUR_0053A",
+  "CKUR_0055T",
+  "CKUR_0058A",
+  "CKUR_0060A",
+  "CKUR_0061A",
+  "CKUR_0065G",
+  "CKUR_0067T",
+  "CKUR_0080A",
+  "CKUR_0085G",
+  "CKUR_0090A",
+  "CKUR_0093T",
+  "CKUR_0095A",
+  "CKUR_0098A",
+  "CKUR_0100T",
+  "CKUR_0101A",
+  "CKUR_0102A",
+  "CKUR_0103A",
+  "CKUR_0104A",
+  "CKUR_0105T",
+  "CKUR_0106G",
+  "CKUR_0107A",
+  "CKUR_0108T",
+  "CKUR_0109A",
+  "CKUR_0110A",
+  "CKUR_0120A",
+  "CKUR_0125T",
+  "CKUR_0130A",
+  "CKUR_0135A",
+  "CKUR_0140A",
+  "CKUR_0150A",
+  "CKUR_0160A",
+  "CKUR_0165G",
+  "CKUR_0168A",
+  "CKUR_0170A",
+  "CKUR_0175T",
+  "CKUR_0178A",
+  "CKUR_0179G",
+  "CKUR_0180A",
+  "CKUR_0190E",
+  "CKUR_0195E",
+  "CKUR_0200E",
+  "CKUR_0210E",
+  "DSAO_0000A",
+  "DSAO_0003T",
+  "DSAO_0005A",
+  "DSAO_0007T",
+  "DSAO_0008A",
+  "DSAO_0009G",
+  "DSAO_0010A",
+  "DSAO_0015A",
+  "DSAO_0020A",
+  "DSAO_0023A",
+  "DSAO_0024A",
+  "DSAO_0025G",
+  "DSAO_0026T",
+  "DSAO_0029A",
+  "DSAO_0030G",
+  "DSAO_0037A",
+  "DSAO_0038T",
+  "DSAO_0039A",
+  "DSAO_0040A",
+  "DSAO_0045A",
+  "DSAO_0053T",
+  "DSAO_0055A",
+  "DSAO_0058T",
+  "DSAO_0060A",
+  "DSAO_0063T",
+  "DSAO_0064G",
+  "DSAO_0065A",
+  "DSAO_0067A",
+  "DSAO_0070A",
+  "DSAO_0072T",
+  "DSAO_0073A",
+  "DSAO_0075T",
+  "DSAO_0078A",
+  "DSAO_0080T",
+  "DSAO_0087A",
+  "DSAO_0088G",
+  "DSAO_0090E",
+  "DSAO_0100E",
+  "DSAO_0102E",
+  "DSAO_0105E",
+  "DSAO_0110E",
+  "EMAN_0000A",
+  "EMAN_0003A",
+  "EMAN_0005G",
+  "EMAN_0006A",
+  "EMAN_0007T",
+  "EMAN_0008G",
+  "EMAN_0009A",
+  "EMAN_0010A",
+  "EMAN_0012G",
+  "EMAN_0013T",
+  "EMAN_0015A",
+  "EMAN_0020A",
+  "EMAN_0030A",
+  "EMAN_0033T",
+  "EMAN_0035A",
+  "EMAN_0039A",
+  "EMAN_0040T",
+  "EMAN_0041A",
+  "EMAN_0042G",
+  "EMAN_0043A",
+  "EMAN_0044T",
+  "EMAN_0045A",
+  "EMAN_0046A",
+  "EMAN_0047A",
+  "EMAN_0048A",
+  "EMAN_0049A",
+  "EMAN_0050G",
+  "EMAN_0052A",
+  "EMAN_0054A",
+  "EMAN_0056T",
+  "EMAN_0058A",
+  "EMAN_0060A",
+  "EMAN_0062A",
+  "EMAN_0064T",
+  "EMAN_0066A",
+  "EMAN_0070E",
+  "EMAN_0080E",
+  "EMAN_0090E",
+  "FAYA_0000A",
+  "FAYA_0001A",
+  "FAYA_0002A",
+  "FAYA_0003A",
+  "FAYA_0004A",
+  "FAYA_0005A",
+  "FAYA_0010A",
+  "FAYA_0011T",
+  "FAYA_0012A",
+  "FAYA_0013A",
+  "FAYA_0014A",
+  "FAYA_0015T",
+  "FAYA_0016A",
+  "FAYA_0020A",
+  "FAYA_0030A",
+  "FAYA_0031A",
+  "FAYA_0032T",
+  "FAYA_0033A",
+  "FAYA_0034T",
+  "FAYA_0035A",
+  "FAYA_0040A",
+  "FAYA_0041A",
+  "FAYA_0042A",
+  "FAYA_0043T",
+  "FAYA_0044A",
+  "FAYA_0045A",
+  "FAYA_0100E",
+  "FAYA_0110E",
+  "FAYA_0120E",
+  "GIFG_0000A",
+  "GIFG_0005T",
+  "GIFG_0008A",
+  "GIFG_0009E",
+  "GIFG_0010A",
+  "GIFG_0011T",
+  "GIFG_0012A",
+  "GIFG_0013E",
+  "GIFG_0014A",
+  "GIFG_0014T",
+  "GIFG_0015E",
+  "GIFG_0016A",
+  "GIFG_0017T",
+  "GIFG_0018E",
+  "GIFG_0019A",
+  "GIFG_0020A",
+  "GIFG_0030A",
+  "GIFG_0033T",
+  "GIFG_0035E",
+  "GIFG_0037A",
+  "GIFG_0038T",
+  "GIFG_0039E",
+  "GIFG_0040A",
+  "GIFG_0042A",
+  "GIFG_0050E",
+  "HKYM_0000E",
+  "IYAN_0000E",
+  "JROC_0000E",
+  "KIFK_0000A",
+  "KIFK_0001A",
+  "KIFK_0002A",
+  "KIFK_0003E",
+  "LAKA_0000",
+  "MGIM_0000"
+ ],
+ "acoes": [
+  {
+   "cena": "AKYO_0030A",
+   "bloco": 120,
+   "bloco_jp": 118,
+   "tipo": "record",
+   "record": 0,
+   "lado": "left",
+   "destino": 128,
+   "oferecidos": [
+    0
+   ],
+   "janela_ate": 126
+  },
+  {
+   "cena": "AKYO_0037A",
+   "bloco": 75,
+   "bloco_jp": 75,
+   "tipo": "record",
+   "record": 3,
+   "lado": "left",
+   "destino": 80,
+   "oferecidos": [
+    3
+   ],
+   "janela_ate": 78
+  },
+  {
+   "cena": "AKYO_0039A",
+   "bloco": 71,
+   "bloco_jp": 71,
+   "tipo": "record",
+   "record": 0,
+   "lado": "left",
+   "destino": 77,
+   "oferecidos": [
+    0
+   ],
+   "janela_ate": 75
+  },
+  {
+   "cena": "AKYO_0145A",
+   "bloco": 401,
+   "bloco_jp": 401,
+   "tipo": "record",
+   "record": 16,
+   "lado": "right",
+   "destino": 550,
+   "oferecidos": [
+    17,
+    16
+   ],
+   "janela_ate": 404
+  },
+  {
+   "cena": "DSAO_0000A",
+   "bloco": 215,
+   "bloco_jp": 215,
+   "tipo": "record",
+   "record": 1,
+   "lado": "left",
+   "destino": 224,
+   "oferecidos": [
+    1
+   ],
+   "janela_ate": 218
+  },
+  {
+   "cena": "DSAO_0015A",
+   "bloco": 130,
+   "bloco_jp": 130,
+   "tipo": "record",
+   "record": 41,
+   "lado": "left",
+   "destino": 166,
+   "oferecidos": [
+    41,
+    42
+   ],
+   "janela_ate": 147
+  },
+  {
+   "cena": "DSAO_0024A",
+   "bloco": 199,
+   "bloco_jp": 199,
+   "tipo": "record",
+   "record": 45,
+   "lado": "left",
+   "destino": 217,
+   "oferecidos": [
+    45
+   ],
+   "janela_ate": 206
+  },
+  {
+   "cena": "DSAO_0037A",
+   "bloco": 21,
+   "bloco_jp": 21,
+   "tipo": "record",
+   "record": 41,
+   "lado": "left",
+   "destino": 99,
+   "oferecidos": [
+    41
+   ],
+   "janela_ate": 27
+  },
+  {
+   "cena": "DSAO_0055A",
+   "bloco": 54,
+   "bloco_jp": 54,
+   "tipo": "record",
+   "record": 47,
+   "lado": "left",
+   "destino": 164,
+   "oferecidos": [
+    47
+   ],
+   "janela_ate": 58
+  },
+  {
+   "cena": "DSAO_0058T",
+   "bloco": 95,
+   "bloco_jp": 95,
+   "tipo": "replica",
+   "destino": 97,
+   "sem_replica": 138,
+   "janela_ate": 96
+  },
+  {
+   "cena": "DSAO_0058T",
+   "bloco": 176,
+   "bloco_jp": 176,
+   "tipo": "replica",
+   "destino": 178,
+   "sem_replica": 202,
+   "janela_ate": 177
+  },
+  {
+   "cena": "DSAO_0072T",
+   "bloco": 147,
+   "bloco_jp": 147,
+   "tipo": "replica",
+   "destino": 149,
+   "sem_replica": 176,
+   "janela_ate": 148
+  },
+  {
+   "cena": "DSAO_0072T",
+   "bloco": 252,
+   "bloco_jp": 252,
+   "tipo": "replica",
+   "destino": 208,
+   "sem_replica": 254,
+   "janela_ate": 253
+  },
+  {
+   "cena": "DSAO_0087A",
+   "bloco": 105,
+   "bloco_jp": 105,
+   "tipo": "record",
+   "record": 49,
+   "lado": "left",
+   "destino": 157,
+   "oferecidos": [
+    49
+   ],
+   "janela_ate": 115
+  },
+  {
+   "cena": "DSAO_0087A",
+   "bloco": 295,
+   "bloco_jp": 295,
+   "tipo": "record",
+   "record": 43,
+   "lado": "left",
+   "destino": 332,
+   "oferecidos": [
+    43
+   ],
+   "janela_ate": 308
+  },
+  {
+   "cena": "DSAO_0087A",
+   "bloco": 511,
+   "bloco_jp": 511,
+   "tipo": "record",
+   "record": 48,
+   "lado": "left",
+   "destino": 550,
+   "oferecidos": [
+    48
+   ],
+   "janela_ate": 524
+  }
+ ],
+ "parar": {},
+ "pular": true,
+ "margem": 12,
+ "max_seg": 5400,
+ "shot_cena": true,
+ "fim": "DSAO_0088G",
+ "cenas_esperadas": [
+  "AKYO_0000A",
+  "AKYO_0010A",
+  "AKYO_0020T",
+  "AKYO_0025A",
+  "AKYO_0030A",
+  "AKYO_0032T",
+  "AKYO_0033A",
+  "AKYO_0034A",
+  "AKYO_0035A",
+  "AKYO_0036T",
+  "AKYO_0037A",
+  "AKYO_0038T",
+  "AKYO_0039A",
+  "AKYO_0066A",
+  "AKYO_0068A",
+  "AKYO_0074A",
+  "AKYO_0080A",
+  "AKYO_0134A",
+  "AKYO_0135A",
+  "AKYO_0136T",
+  "AKYO_0137A",
+  "AKYO_0138T",
+  "AKYO_0139A",
+  "AKYO_0140A",
+  "AKYO_0143T",
+  "AKYO_0145A",
+  "AKYO_0160A",
+  "AKYO_0170A",
+  "AKYO_0183A",
+  "AKYO_0200A",
+  "DSAO_0000A",
+  "DSAO_0003T",
+  "DSAO_0005A",
+  "DSAO_0007T",
+  "DSAO_0008A",
+  "DSAO_0010A",
+  "DSAO_0015A",
+  "DSAO_0020A",
+  "DSAO_0023A",
+  "DSAO_0024A",
+  "DSAO_0025G",
+  "DSAO_0026T",
+  "DSAO_0029A",
+  "DSAO_0037A",
+  "DSAO_0038T",
+  "DSAO_0039A",
+  "DSAO_0040A",
+  "DSAO_0045A",
+  "DSAO_0053T",
+  "DSAO_0055A",
+  "DSAO_0058T",
+  "DSAO_0060A",
+  "DSAO_0063T",
+  "DSAO_0065A",
+  "DSAO_0067A",
+  "DSAO_0070A",
+  "DSAO_0072T",
+  "DSAO_0073A",
+  "DSAO_0075T",
+  "DSAO_0078A",
+  "DSAO_0080T",
+  "DSAO_0087A",
+  "DSAO_0088G",
+  "DSAO_0090E"
+ ],
+ "parar_titulo": true,
+ "parado_seg": 1.2,
+ "videos": {
+  "AKYO_0000A": [
+   20
+  ],
+  "AKYO_0010A": [
+   8,
+   11
+  ],
+  "BKIR_0109E": [
+   83,
+   86
+  ],
+  "BKIR_0130G": [
+   6,
+   9
+  ],
+  "BKIR_0140E": [
+   261,
+   264
+  ],
+  "BKIR_0150E": [
+   203,
+   206
+  ],
+  "BKIR_0160E": [
+   183,
+   186
+  ],
+  "CKUR_0190E": [
+   91,
+   94
+  ],
+  "CKUR_0195E": [
+   103,
+   106
+  ],
+  "CKUR_0200E": [
+   185,
+   188
+  ],
+  "CKUR_0210E": [
+   140,
+   143
+  ],
+  "DSAO_0087A": [
+   257,
+   260,
+   434,
+   437
+  ],
+  "DSAO_0090E": [
+   328,
+   331
+  ],
+  "DSAO_0100E": [
+   124,
+   127
+  ],
+  "DSAO_0102E": [
+   21,
+   24
+  ],
+  "DSAO_0105E": [
+   24,
+   27
+  ],
+  "DSAO_0110E": [
+   89,
+   92
+  ],
+  "EMAN_0070E": [
+   155,
+   158
+  ],
+  "EMAN_0080E": [
+   241,
+   244
+  ],
+  "EMAN_0090E": [
+   114,
+   117
+  ],
+  "FAYA_0044A": [
+   365,
+   368
+  ],
+  "FAYA_0100E": [
+   79,
+   82
+  ],
+  "FAYA_0110E": [
+   128,
+   131
+  ],
+  "FAYA_0120E": [
+   109,
+   112
+  ],
+  "GIFG_0009E": [
+   59,
+   62
+  ],
+  "GIFG_0013E": [
+   58,
+   61
+  ],
+  "GIFG_0015E": [
+   113,
+   116
+  ],
+  "GIFG_0018E": [
+   90,
+   93
+  ],
+  "GIFG_0035E": [
+   94,
+   97
+  ],
+  "GIFG_0039E": [
+   116,
+   119
+  ],
+  "GIFG_0050E": [
+   42,
+   45
+  ],
+  "HKYM_0000E": [
+   688,
+   691
+  ],
+  "IYAN_0000E": [
+   1415,
+   1418
+  ],
+  "JROC_0000E": [
+   298,
+   301
+  ],
+  "KIFK_0003E": [
+   344,
+   347
+  ],
+  "LAKA_0000": [
+   348,
+   351,
+   590,
+   593,
+   837,
+   840
+  ],
+  "MGIM_0000": [
+   837,
+   840
+  ]
+ },
+ "videos_fala": {
+  "AKYO_0000A": [
+   0,
+   1
+  ],
+  "AKYO_0010A": [
+   0,
+   1
+  ],
+  "BKIR_0109E": [
+   69
+  ],
+  "BKIR_0130G": [
+   0,
+   1
+  ],
+  "BKIR_0140E": [
+   248
+  ],
+  "BKIR_0150E": [
+   190
+  ],
+  "BKIR_0160E": [
+   170
+  ],
+  "CKUR_0190E": [
+   76
+  ],
+  "CKUR_0195E": [
+   90
+  ],
+  "CKUR_0200E": [
+   172
+  ],
+  "CKUR_0210E": [
+   126
+  ],
+  "DSAO_0087A": [
+   244,
+   421
+  ],
+  "DSAO_0090E": [
+   313
+  ],
+  "DSAO_0100E": [
+   111
+  ],
+  "DSAO_0102E": [
+   9
+  ],
+  "DSAO_0105E": [
+   12
+  ],
+  "DSAO_0110E": [
+   68
+  ],
+  "EMAN_0070E": [
+   133
+  ],
+  "EMAN_0080E": [
+   221
+  ],
+  "EMAN_0090E": [
+   92
+  ],
+  "FAYA_0044A": [
+   339
+  ],
+  "FAYA_0100E": [
+   64
+  ],
+  "FAYA_0110E": [
+   114
+  ],
+  "FAYA_0120E": [
+   92
+  ],
+  "GIFG_0009E": [
+   46
+  ],
+  "GIFG_0013E": [
+   42
+  ],
+  "GIFG_0015E": [
+   100
+  ],
+  "GIFG_0018E": [
+   77
+  ],
+  "GIFG_0035E": [
+   81
+  ],
+  "GIFG_0039E": [
+   103
+  ],
+  "GIFG_0050E": [
+   29
+  ],
+  "HKYM_0000E": [
+   674
+  ],
+  "IYAN_0000E": [
+   1402
+  ],
+  "JROC_0000E": [
+   285
+  ],
+  "KIFK_0003E": [
+   326
+  ],
+  "LAKA_0000": [
+   335,
+   571,
+   821
+  ],
+  "MGIM_0000": [
+   818
+  ]
+ }
+}

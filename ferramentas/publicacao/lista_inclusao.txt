@@ -1,0 +1,51 @@
+# Lista EXPLÍCITA do que vai para o repositório público. Só o que está aqui é copiado.
+# Formato: caminho no projeto [-> caminho público]. docs_publicos/ é copiado inteiro (documentos e ferramentas escritos só para a versão pública).
+
+# --- funcional: copiado do projeto; as importações de oreimo_core viram os módulos próprios públicos
+ferramentas/comparar_isos.py
+ferramentas/envpsp.py
+ferramentas/mipsdis.py
+ferramentas/oreimo_script.py
+ferramentas/quebra.py
+ferramentas/ppsspp/folha_contato.py
+ferramentas/ppsspp/ppsspp_api.py
+ferramentas/ppsspp/ppsspp_base.ini
+ferramentas/ppsspp/rodar_ppsspp.sh
+testes/comparar_vozes.py
+
+# --- referência: só para estudo; não executa sem componentes que não são publicados
+ferramentas/alinhar.py -> referencia/ferramentas/alinhar.py
+ferramentas/album.py -> referencia/ferramentas/album.py
+ferramentas/auditar_caixas.py -> referencia/ferramentas/auditar_caixas.py
+ferramentas/construir.py -> referencia/ferramentas/construir.py
+ferramentas/detectar_quebra_historico.py -> referencia/ferramentas/detectar_quebra_historico.py
+ferramentas/eboot_pt.py -> referencia/ferramentas/eboot_pt.py
+ferramentas/espanhol.py -> referencia/ferramentas/espanhol.py
+ferramentas/fluxograma.py -> referencia/ferramentas/fluxograma.py
+ferramentas/imagens.py -> referencia/ferramentas/imagens.py
+ferramentas/imagens_pt.py -> referencia/ferramentas/imagens_pt.py
+ferramentas/iso_gravacao_jp.py -> referencia/ferramentas/iso_gravacao_jp.py
+ferramentas/iso_troca_textura.py -> referencia/ferramentas/iso_troca_textura.py
+ferramentas/sincronizar_envpsp.py -> referencia/ferramentas/sincronizar_envpsp.py
+ferramentas/tradfile.py -> referencia/ferramentas/tradfile.py
+ferramentas/verificar.py -> referencia/ferramentas/verificar.py
+ferramentas/video_pmf.py -> referencia/ferramentas/video_pmf.py
+ferramentas/ppsspp/abrir_manual.sh -> referencia/ferramentas/ppsspp/abrir_manual.sh
+ferramentas/ppsspp/checkpoint.py -> referencia/ferramentas/ppsspp/checkpoint.py
+ferramentas/ppsspp/inicializacao.py -> referencia/ferramentas/ppsspp/inicializacao.py
+ferramentas/ppsspp/navegacao.py -> referencia/ferramentas/ppsspp/navegacao.py
+ferramentas/ppsspp/cenarios/explorar_extras.py -> referencia/ferramentas/ppsspp/cenarios/explorar_extras.py
+ferramentas/ppsspp/cenarios/gravar_cena.py -> referencia/ferramentas/ppsspp/cenarios/gravar_cena.py
+ferramentas/ppsspp/cenarios/gravar_vozes.py -> referencia/ferramentas/ppsspp/cenarios/gravar_vozes.py
+ferramentas/ppsspp/cenarios/teste_avisos.py -> referencia/ferramentas/ppsspp/cenarios/teste_avisos.py
+ferramentas/ppsspp/cenarios/teste_backlog.py -> referencia/ferramentas/ppsspp/cenarios/teste_backlog.py
+ferramentas/ppsspp/cenarios/teste_extras.py -> referencia/ferramentas/ppsspp/cenarios/teste_extras.py
+ferramentas/ppsspp/cenarios/teste_cena.py -> referencia/ferramentas/ppsspp/cenarios/teste_cena.py
+ferramentas/ppsspp/cenarios/teste_checkpoint.py -> referencia/ferramentas/ppsspp/cenarios/teste_checkpoint.py
+ferramentas/ppsspp/cenarios/teste_interface.py -> referencia/ferramentas/ppsspp/cenarios/teste_interface.py
+ferramentas/ppsspp/cenarios/teste_rodapes.py -> referencia/ferramentas/ppsspp/cenarios/teste_rodapes.py
+testes/bateria_encerramento.sh -> referencia/testes/bateria_encerramento.sh
+testes/bateria_ppsspp_encerramento.sh -> referencia/testes/bateria_ppsspp_encerramento.sh
+testes/teste_roundtrip_disco1.py -> referencia/testes/teste_roundtrip_disco1.py
+testes/verificar_iso_final.py -> referencia/testes/verificar_iso_final.py
+testes/verificar_recursos_finais.py -> referencia/testes/verificar_recursos_finais.py

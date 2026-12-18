@@ -1,0 +1,20 @@
+{
+ "nova": "build/iso_teste/Oreimo_D2_TESTE_EXP_posA6_E5_07dez.iso",
+ "ref": "build/iso_teste/Oreimo_D2_teste_ORN149_22NOV_ap.iso",
+ "arquivos": {
+  "/PSP_GAME/INSDIR/RES.DAT": "DIFERENTE (205412352 → 205416448 bytes)",
+  "/PSP_GAME/USRDIR/first.dat": "DIFERENTE (2060288 → 2060288 bytes)",
+  "/PSP_GAME/USRDIR/envpsp.dat": "IGUAL",
+  "/PSP_GAME/SYSDIR/EBOOT.BIN": "IGUAL",
+  "/PSP_GAME/PARAM.SFO": "IGUAL",
+  "/PSP_GAME/INSDIR/FONTE.PGF": "IGUAL",
+  "/PSP_GAME/ICON0.PNG": "IGUAL",
+  "/PSP_GAME/PIC1.PNG": "IGUAL",
+  "/UMD_DATA.BIN": "IGUAL"
+ },
+ "folhas_diferentes": {
+  "GIM_E5_OK": 98,
+  "OUTRA_INESPERADA": 3
+ },
+ "md5_nova": "0f8c3adc4e7ff492e291af7c7ecb47aa"
+}

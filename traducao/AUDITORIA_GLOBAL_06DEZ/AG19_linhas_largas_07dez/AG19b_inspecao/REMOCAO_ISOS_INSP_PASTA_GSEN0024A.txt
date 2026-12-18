@@ -1,0 +1,7 @@
+Remoção 07/12/2026 (item 10 do pedido 'continuidade pós-ISO EXP do D1'):
+Sessões concluídas: s64 (until; EXP parou em @28 / JP chegou a @50), s65 (série EXP e JP: cena inteira até o fim), s66 (uso do O.R.E. 55 na janela 299), s67 (@329 capturada). Evidências: capturas em testes/visuais/etapaE_07dez/s64–s67_*, AG19b_GSEN0024A_329_EXP_sw1x_x2.png, AG22_altura_escala_07dez/.
+Reprodutibilidade: reconstrução da EXP pelo mesmo comando -> md5 326e58d4... idêntico (cópia REPRO apagada).
+Comando: build/venv/bin/python traducao/AUDITORIA_GLOBAL_06DEZ/scripts/iso_inspecao_pasta_07dez.py <ISO base> _GSEN_0024A build/iso_teste/Oreimo_D2_INSP_PASTA_GSEN0024A_<X>_07dez.iso
+Bases: JP = ISO original JP Disc 2; EXP = build/iso_teste/Oreimo_D2_TESTE_EXP_posA6_E5_07dez.iso
+326e58d49951c7d4cab2356e0581a6af  build/iso_teste/Oreimo_D2_INSP_PASTA_GSEN0024A_EXP_07dez.iso
+dc08b077a6758f9f75de8e8660bf6b2c  build/iso_teste/Oreimo_D2_INSP_PASTA_GSEN0024A_JP_07dez.iso

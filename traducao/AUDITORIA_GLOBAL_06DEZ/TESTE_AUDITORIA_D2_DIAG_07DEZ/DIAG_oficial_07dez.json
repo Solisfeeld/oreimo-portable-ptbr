@@ -1,0 +1,82 @@
+{
+ "rotulo": "oficial_07dez",
+ "traducao": "/home/mike/Documentos/Oreimo/traducao",
+ "F1_ocorrencias": {
+  "base": 207,
+  "atual": 2821,
+  "so_atual_por_descricao": [
+   [
+    "a unidade já tem PT no arquivo de cena (não deveria: ainda não integrada)",
+    2610
+   ],
+   [
+    "pt_atual da planilha ≠ PT do arquivo de cena",
+    4
+   ]
+  ],
+  "so_base_por_descricao": []
+ },
+ "F2_cobertura": [
+  [
+   "validacao_estrutural",
+   "OK",
+   "ERRO: a unidade já tem PT no arquivo de cena (não ",
+   2604,
+   "_BKIR_0026A@1"
+  ],
+  [
+   "validacao_estrutural",
+   "ERRO: pt-br gravado com escape CSV (\"…\"\"…\"); lido ",
+   "ERRO: a unidade já tem PT no arquivo de cena (não ",
+   4,
+   "_DSAO_0012A@160"
+  ],
+  [
+   "validacao_estrutural",
+   "ERRO: glifos fora da fonte do jogo",
+   "ERRO: a unidade já tem PT no arquivo de cena (não ",
+   1,
+   "_GSEN_0009T@184"
+  ],
+  [
+   "validacao_estrutural",
+   "ERRO: pt-br do consolidado difere da devolução de ",
+   "ERRO: a unidade já tem PT no arquivo de cena (não ",
+   1,
+   "_FAYA_0014A@32"
+  ]
+ ],
+ "F3_438": [
+  [
+   "estrutural",
+   "OK",
+   "ALTA: pt_atual da planilha ≠ PT do arquivo de cena",
+   4,
+   "_CKUR_0000A@330"
+  ]
+ ],
+ "F4_GSEN_0009T_184": {
+  "esperado": "validacao_estrutural=OK (cópia) e estado=CORRECAO_PENDENTE",
+  "atual_validacao_copia": "ERRO: a unidade já tem PT no arquivo de cena (não deveria: ainda n",
+  "atual_estado": "CORRECAO_PENDENTE"
+ },
+ "F5_trabalho_bloqueante_alta": {
+  "n": 2610,
+  "por_descricao": [
+   [
+    "a unidade já tem PT no arquivo de cena (não deveria: ainda não integrada)",
+    2610
+   ]
+  ],
+  "exemplos": [
+   "_BKIR_0026A@1",
+   "_BKIR_0026A@12",
+   "_BKIR_0026A@23",
+   "_BKIR_0026A@43",
+   "_BKIR_0026A@49",
+   "_BKIR_0026A@51",
+   "_BKIR_0026A@52",
+   "_BKIR_0026A@61"
+  ]
+ }
+}

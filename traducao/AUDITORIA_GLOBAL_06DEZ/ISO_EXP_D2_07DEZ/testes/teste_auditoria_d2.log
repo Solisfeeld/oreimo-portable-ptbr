@@ -1,0 +1,39 @@
+OK    sem registro → SEM_REGISTRO (revisão não comprovada)
+OK    FIEL → REVISADA_FIEL
+OK    ERRO CORRIGIDO → correção pendente de confirmação
+OK    NÃO ANALISADA → NAO_ANALISADA
+OK    analisada × não analisada → CONFLITO
+OK    FIEL × DIVERGENCIA → CONFLITO
+OK    resultado desconhecido → REGISTRO_INVALIDO
+OK    nenhuma regex de palavras-chave no módulo (RESTRITO/GATILHO_RESTRITO/TRIAGEM)
+OK    auditoria não lê arquivos excluídos (ORIGEM_TRADUCOES_232, devolucoes_claude48*, LEIA_ME_RECUPERACAO_224)
+OK    relacao_excel_frescura: idêntica / nenhuma / só forma / diferente
+OK    técnica: 「」 no PT detectado
+OK    técnica: glifo fora da fonte ('=') detectado
+OK    técnica: ① ausente detectado
+OK    técnica: escala ｛N：｝ do JP ausente detectada
+OK    técnica: comando de escala malformado detectado
+OK    técnica: divisão em caixas calculada (texto longo → 4 caixas)
+OK    técnica: aspas tipográficas e '…' detectados
+Traceback (most recent call last):
+  File "/home/mike/Documentos/Oreimo/testes/teste_auditoria_d2.py", line 303, in <module>
+    main()
+    ~~~~^^
+  File "/home/mike/Documentos/Oreimo/testes/teste_auditoria_d2.py", line 104, in main
+    st = rodar(td / "f", "--lotes", str(td / "f" / "lotes"))
+  File "/home/mike/Documentos/Oreimo/testes/teste_auditoria_d2.py", line 48, in rodar
+    A.main()
+    ~~~~~~^^
+  File "/home/mike/Documentos/Oreimo/ferramentas/auditoria_pre_integracao_d2.py", line 525, in main
+    h0 = {str(p): sha(p) for p in protegidos}
+                  ~~~^^^
+  File "/home/mike/Documentos/Oreimo/ferramentas/auditoria_pre_integracao_d2.py", line 95, in sha
+    return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+                          ~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/pathlib/_abc.py", line 625, in read_bytes
+    with self.open(mode='rb') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "/usr/lib/python3.13/pathlib/_local.py", line 539, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/mike/Documentos/Oreimo/AS 232 FALAS/TRADUCAO_FINAL_COM_FRESCURA_ptbr.tsv'

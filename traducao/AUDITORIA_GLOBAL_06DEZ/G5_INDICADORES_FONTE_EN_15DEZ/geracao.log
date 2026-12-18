@@ -1,0 +1,35 @@
+bloco '& auto' da faixa 2: x 61-95; distância forte p->& no EN: 4
+d2: d2_sg_auto_skip_G5_CAND_glifos_EN_originais.png md5 8f6d2e6b03fc915846c6199aa1bed773 | x<38 e x>104 = JP: True | alfa fora do texto = JP: True | cores fora do JP: 0 | cores: 84 | sobreposições de AA: 0 | extensão da tinta por faixa: {0: (38, 101), 1: (38, 95), 2: (38, 104)}
+   JP/EN  (linha topo forte, linha base forte, x0, x1, massa) por faixa: [(4, 16, 38, 93, 170.6), (22, 31, 38, 96, 169.3), (40, 52, 38, 95, 166.8)]
+   nova   (linha topo forte, linha base forte, x0, x1, massa) por faixa: [(4, 16, 38, 101, 184.4), (22, 31, 38, 95, 166.9), (40, 52, 38, 104, 181.6)]
+   bloco '& auto' da faixa 2: x 61-95; distância forte p->& no EN: 3
+d1: d1_sg_auto_skip_G5_CAND_glifos_EN_originais.png md5 85c1567bda70860ff6ee7d5a937f6f38 | x<38 e x>104 = JP: True | alfa fora do texto = JP: True | cores fora do JP: 0 | cores: 84 | sobreposições de AA: 0 | extensão da tinta por faixa: {0: (38, 101), 1: (38, 95), 2: (38, 104)}
+   JP/EN  (linha topo forte, linha base forte, x0, x1, massa) por faixa: [(4, 16, 38, 92, 179.4), (22, 31, 38, 95, 178.7), (40, 52, 38, 95, 187.2)]
+   nova   (linha topo forte, linha base forte, x0, x1, massa) por faixa: [(4, 16, 38, 101, 194.9), (22, 31, 38, 95, 176.7), (40, 52, 38, 104, 203.2)]
+d2: A3 (encode_to_gim P8 -> decodifica) idêntico: True | md5 8f6d2e6b03fc915846c6199aa1bed773 sha256 231ac163bc786822dc1cc51e24e6fd209e97601d5f5762b33a9e61de81efbc8f
+d1: A3 (encode_to_gim P8 -> decodifica) idêntico: True | md5 85c1567bda70860ff6ee7d5a937f6f38 sha256 40fddb84acbf5121759c28d985d004ee9befb84623bcba1345fb150a89c8b83b
+disco	versao	faixa	topo_tinta	topo_altura_x	base	x0	x1	margem_dir	massa
+d2	JP/EN original	0	4	8	13	38	93	13	170.6
+d2	JP/EN original	1	22	26	31	38	96	10	169.3
+d2	JP/EN original	2	40	44	49	38	95	11	166.8
+d2	PT vigente v1 (22NOV_ap l.344)	0	4	6	12	38	101	5	237.7
+d2	PT vigente v1 (22NOV_ap l.344)	1	24	26	32	38	103	3	239.0
+d2	PT vigente v1 (22NOV_ap l.344)	2	40	42	48	38	103	3	236.4
+d2	candidata anterior (P11 v2)	0	5	7	13	38	101	5	237.9
+d2	candidata anterior (P11 v2)	1	23	25	31	38	103	3	238.8
+d2	candidata anterior (P11 v2)	2	41	43	49	38	103	3	236.6
+d2	NOVA: glifos do EN original	0	4	8	13	38	101	5	184.4
+d2	NOVA: glifos do EN original	1	22	26	31	38	95	11	166.9
+d2	NOVA: glifos do EN original	2	40	44	49	38	104	2	181.6
+d1	JP/EN original	0	4	8	13	38	92	14	179.4
+d1	JP/EN original	1	22	26	31	38	95	11	178.7
+d1	JP/EN original	2	40	44	49	38	95	11	187.2
+d1	PT vigente (entrega 1ea0b2ba)	0	4	6	12	38	101	5	234.0
+d1	PT vigente (entrega 1ea0b2ba)	1	24	26	32	38	103	3	236.1
+d1	PT vigente (entrega 1ea0b2ba)	2	40	42	48	38	103	3	236.9
+d1	candidata anterior (P11 recomposta)	0	5	7	13	38	101	5	234.0
+d1	candidata anterior (P11 recomposta)	1	23	25	31	38	103	3	236.1
+d1	candidata anterior (P11 recomposta)	2	41	43	49	38	103	3	236.9
+d1	NOVA: glifos do EN original	0	4	8	13	38	101	5	194.9
+d1	NOVA: glifos do EN original	1	22	26	31	38	95	11	176.7
+d1	NOVA: glifos do EN original	2	40	44	49	38	104	2	203.2

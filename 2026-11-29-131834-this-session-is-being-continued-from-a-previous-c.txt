@@ -1,0 +1,988 @@
+
+● A aprovada V1 vem em dois desenhos: o D1 já tem os três ícones iguais, e o D2
+  foi rasterizado com outro deslocamento e ainda tem um INSDIR diferente. Vou
+  aplicar a matriz do D1 V1 aos seis ícones e conferir primeiro se ela cabe nos
+  círculos do D2 sem encostar na borda ou no número. · summary
+
+● Write(traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/scripts/icones_disco_v1_unificad
+       o.py)
+  ⎿  Wrote 75 lines to traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/scripts/icon
+     es_disco_v1_unificado.py
+      1 #!/usr/bin/env python3
+      2 """Círculos 'Disco' dos 6 ícones 144×80 — V1 UNIFICADA (+ retoque
+         mínimo opcional), 22/11 (pedido do Mike; V3 REJEITADA).
+      3 Matriz ÚNICA = o lettering da V1 APROVADA do D1 (D1_INSDIR_ICON0:
+         linhas 47–50, colunas 131–140, cobertura do branco), reaplicada
+      4 SEM redimensionar em todos os 6 ícones, alinhada pelo centro do c
+        írculo (deslocamento inteiro = arredondamento da diferença de cen
+        tros;
+      5 se a palavra encostasse no número, sobe 1 linha). Retoque (só se
+        --retoque): vales de tom entre letras aprofundados (×0,6) nas col
+     … +71 lines (~5 KB) (ctrl+o to expand)
+  ⎿  Read icones_disco_v1_unificado.py (75 lines)
+  ⎿  Referenced file ../../PREPARACAO_FINAL_21NOV/HANDOFF_COMPLETO_22NOV.md
+  ⎿  Referenced file
+     ../../PREPARACAO_FINAL_21NOV/scripts_pacote/montar_zip_pendencias_22nov.py
+  ⎿  Read icones_disco_v3_manual.py (66 lines)
+  ⎿  Read pic1_disco_v2.py (70 lines)
+
+  Read 1 file, listed 1 directory, ran 3 shell commands · 1 failed (ctrl+o to expand)
+
+● Estou montando a candidata da matriz única a partir da V1 do D1, já cabendo
+  nos círculos do D2 com a mesma folga, só 1 px deslocada. Em seguida corrijo a
+  separação entre palavra e número no script e gero a folha. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Write(traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/scripts/icones_disco_v1_unificad
+       o.py)
+  ⎿  Couldn't write file
+
+  Read 1 file (ctrl+o to expand)
+
+● Write(traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/scripts/icones_disco_v1_unificad
+       o.py)
+  ⎿  Added 75 lines, removed 46 lines
+       1  #!/usr/bin/env python3
+       2 -"""Círculos 'Disco' dos 6 ícones 144×80 — V1 UNIFICADA (+ retoq
+         -ue mínimo opcional), 22/11 (pedido do Mike; V3 REJEITADA).     
+       3 -Matriz ÚNICA = o lettering da V1 APROVADA do D1 (D1_INSDIR_ICON
+         -0: linhas 47–50, colunas 131–140, cobertura do branco), reaplic
+         -ada                                                            
+       4 -SEM redimensionar em todos os 6 ícones, alinhada pelo centro do
+         - círculo (deslocamento inteiro = arredondamento da diferença de
+         - centros;                                                      
+       5 -se a palavra encostasse no número, sobe 1 linha). Retoque (só s
+         -e --retoque): vales de tom entre letras aprofundados (×0,6) nas
+         - colunas                                                       
+       6 -que já são vale nas duas linhas da altura de x — nada de redese
+         -nho, nada de engrossar, sem pingo forçado.                     
+       7 -Base = ícone FINAL aprovado (intacto); a linha que encosta no n
+         -úmero soma o antisserrilhado do número como na V1.             
+       8 -Saída: candidatas/_ICONES_DISCO_V1U/ (candidatas; nada promovid
+         -o)."""                                                         
+       2 +"""Círculos 'Disco' dos 6 ícones 144×80 — V1 UNIFICADA ('V1U'),
+         + 22/11 (pedido do Mike após REJEITAR a V3).                    
+       3 +Medição da V1 aprovada: a palavra desenhada ocupa 3 linhas × 10
+         + colunas logo acima da linha 'ys' (linha que a palavra divide c
+         +om o número;                                                   
+       4 +nela a V1 manteve os pixels JP = antisserrilhado do número). No
+         +s 3 ícones do D1 a matriz é idêntica; no D2 raiz/save ela é out
+         +ra e                                                           
+       5 +encosta na borda direita; no D2 INSDIR é uma terceira.         
+       6 +MATRIZ ÚNICA = as 3 linhas da palavra da V1 do D1 (D1_INSDIR_IC
+         +ON0, linhas 47–49, colunas 131–140, cobertura do branco), reapl
+         +icada SEM                                                      
+       7 +redimensionar nos 6 ícones; posição = deslocamento inteiro do c
+         +entro do círculo (round(cx−cx0), round(cy−cy0)); se a palavra f
+         +icasse                                                         
+       8 +sem a linha 'ys' livre entre ela e o número (D2 INSDIR: número 
+         +1 linha mais alto em relação ao centro), sobe 1 linha — mesma r
+         +elação                                                         
+       9 +com o contorno superior que no D1.                             
+      10 +--retoque: aprofunda (×0,6) só as colunas que já são vale de to
+         +m entre letras nas 2 linhas da altura de x (sem redesenho, sem 
+         +engrossar,                                                     
+      11 +sem pingo). Base = ícone FINAL aprovado (intacto fora das linha
+         +s da palavra); linhas do número e linha 'ys' = base.           
+      12 +Pixel só é regravado se a cobertura mudar (> 1/255): no D1 sem 
+         +retoque o resultado é a V1 bit a bit.                          
+      13 +Saída: candidatas/_ICONES_DISCO_V1U/ (candidata; nada promovido
+         +)."""                                                          
+      14  import argparse, hashlib, json, sys
+      15  from pathlib import Path
+      16  import numpy as np
+     ...
+       20  import circulos_disco as CD  # noqa: E402
+       21 
+       22  OUT = Path(__file__).resolve().parent.parent; FIN = OUT / "can
+           didatas/_ICONES_FINAIS_22nov"; SAI = OUT / "candidatas/_ICONES
+           _DISCO_V1U"
+       18 -MESTRE = ("D1_INSDIR_ICON0", 47, 131, 4, 10)          # ícone,
+          - linha, coluna, altura, largura da matriz                     
+       23 +MESTRE = ("D1_INSDIR_ICON0", 47, 131, 3, 10)          # ícone,
+          + linha, coluna, altura, largura da matriz                     
+       24 
+       25 
+       26  def cob(a, cc):
+       27      return np.clip(((a - cc) * (255 - cc)).sum(-1) / ((255 - c
+           c) ** 2).sum(), 0, 1)
+       28 
+       29 
+       25 -def main():                                                   
+       26 -    ap = argparse.ArgumentParser(); ap.add_argument("--retoque
+          -", action="store_true"); ap.add_argument("--simular", action="
+          -store_true"); a_ = ap.parse_args()                            
+       27 -    R = json.load(open(OUT / "candidatas/_DISCO_CIRCULOS/circu
+          -los.json")); occ = {f"{d}_{r}": (d, r, bp, jp, jan, de) for d,
+          - r, bp, jp, jan, de in CD.OCORR if r != "PIC1"}               
+       28 -    k0, ym, xm, h, w = MESTRE; i0 = R[k0]; cc0 = np.array(i0["
+          -cor_circulo"], float)                                         
+       30 +def ocorrencias():                                            
+       31 +    return {f"{d}_{r}": (d, r, bp, jp, jan, de) for d, r, bp, 
+          +jp, jan, de in CD.OCORR if r != "PIC1"}                       
+       32 +                                                              
+       33 +                                                              
+       34 +def geom(k, occ):                                             
+       35 +    d, rec, bp, jp_p, jan, dest = occ[k]                      
+       36 +    jp = np.array(Image.open(jp_p).convert("RGB")).astype(int)
+          +; _, disco, cx, cy, Rr = CD.circulo(jp, jan)                  
+       37 +    return disco, binary_erosion(disco, iterations=1), cx, cy 
+       38 +                                                              
+       39 +                                                              
+       40 +def matriz(retoque):                                          
+       41 +    R = json.load(open(OUT / "candidatas/_DISCO_CIRCULOS/circu
+          +los.json"))                                                   
+       42 +    k0, ym, xm, h, w = MESTRE; cc0 = np.array(R[k0]["cor_circu
+          +lo"], float)                                                  
+       43      M = cob(np.array(Image.open(FIN / f"{k0}_FINAL_APROVADO_22
+           nov.png").convert("RGB")).astype(float), cc0)[ym:ym + h, xm:xm
+            + w].copy()
+       30 -    jp0 = np.array(Image.open(occ[k0][3]).convert("RGB")).asty
+          -pe(int); _, _, cx0, cy0, _ = CD.circulo(jp0, occ[k0][4])      
+       44      ret = []
+       32 -    if a_.retoque:                                            
+       45 +    if retoque:                                               
+       46 +        M0 = M.copy()                                         
+       47          for c in range(1, w - 1):
+       34 -            if all(M[r, c] < min(M[r, c - 1], M[r, c + 1]) for
+          - r in (1, 2)):                                                
+       48 +            if all(M0[r, c] < min(M0[r, c - 1], M0[r, c + 1]) 
+          +for r in (1, 2)):                                             
+       49                  for r in (1, 2):
+       36 -                    ret.append((r, c, round(float(M[r, c]), 2)
+          -, round(float(M[r, c] * 0.6), 2))); M[r, c] *= 0.6            
+       37 -    print("matriz (×99):"); [print("   " + " ".join("%2d" % ro
+          -und(v * 99) for v in row)) for row in M]; print("retoques:", r
+          -et)                                                           
+       38 -    SAI.mkdir(exist_ok=True); res = dict(mestre=k0, matriz=M.r
+          -ound(4).tolist(), retoques=ret, icones={})                    
+       39 -    Hd = {d: CD.contornos(d)[0] for d in ("D1", "D2")}        
+       40 -    for k, (d, rec, bp, jp_p, jan, dest) in occ.items():      
+       41 -        info = R[k]; cc = np.array(info["cor_circulo"], float)
+          -; ys = info["linha_palavra_numero"]                           
+       42 -        jp = np.array(Image.open(jp_p).convert("RGB")).astype(
+          -int); _, disco, cx, cy, Rr = CD.circulo(jp, jan); inter = bina
+          -ry_erosion(disco, iterations=1)                               
+       43 -        base = np.array(Image.open(FIN / f"{k}_FINAL_APROVADO_
+          -22nov.png").convert("RGB")).astype(float)                     
+       44 -        dx, dy = int(round(cx - cx0)), int(round(cy - cy0)); x
+          -0, y0 = xm + dx, ym + dy                                      
+       45 -        # antisserrilhado do número na linha 'ys' (como na V1)
+          -: resíduo JP − modelo do 'Disc'                               
+       46 -        aj = info["ajuste_Disc_EN"]; mod = CD.rast(Hd[d], aj["
+          -escala"], aj["ox"], aj["oy"], jp.shape[:2]); wj = cob(jp.astyp
+          -e(float), cc)                                                 
+       47 -        num = np.zeros(wj.shape); num[ys] = np.clip((wj[ys] - 
+          -mod[ys]) / np.maximum(1e-6, 1 - mod[ys]), 0, 1) * inter[ys]   
+       48 -        subiu = False                                         
+       49 -        if (num[y0:y0 + h, x0:x0 + w] > 0.2).any() and (M[(num
+          -[y0:y0 + h, x0:x0 + w] > 0.2).any(1)] > 0.2).any():           
+       50 -            y0 -= 1; subiu = True                             
+          -      # encostaria no número: sobe 1 linha                    
+       51 -        W = np.zeros(wj.shape); W[y0:y0 + h, x0:x0 + w] = M   
+       52 -        dentro = bool(not ((W > 0.03) & ~inter).any())        
+       53 -        viz = np.zeros(W.shape, bool); t = W > 0.1; viz[1:] |=
+          - t[:-1]; viz[:-1] |= t[1:]; viz[:, 1:] |= t[:, :-1]; viz[:, :-
+          -1] |= t[:, 1:]                                                
+       54 -        toca_borda = bool((viz & ~inter).any())               
+       55 -        regiao = inter.copy(); regiao[ys + 1:] = False; regiao
+          -[:y0 - 1] &= False                                            
+       56 -        o = base.copy(); o[regiao] = cc; wt = 1 - (1 - W) * (1
+          - - num); wt[~regiao] = 0; m = wt > 0.01; o[m] = cc + wt[m][:, 
+          -None] * (255 - cc)                                            
+       57 -        o = np.clip(np.round(o), 0, 255).astype(np.uint8); dif
+          - = (o.astype(int) != base.astype(int)).any(-1)                
+       58 -        r = dict(desloc=[dx, dy], palavra_xy=[x0, y0], subiu_1
+          -_linha=subiu, dentro_do_interior=dentro, toca_borda=toca_borda
+          -,                                                             
+       59 -                 px_alterados_vs_V1=int(dif.sum()), fora_da_re
+          -giao=int((dif & ~regiao).sum()))                              
+       60 -        if not a_.simular:                                    
+       61 -            p = SAI / f"{k}_Disco_V1U{'r' if a_.retoque else '
+          -'}_22nov.png"                                                 
+       50 +                    ret.append(dict(linha=r, coluna=c, de=roun
+          +d(float(M0[r, c]), 3), para=round(float(M0[r, c] * 0.6), 3)));
+          + M[r, c] = M0[r, c] * 0.6                                     
+       51 +    return R, M, ret                                          
+       52 +                                                              
+       53 +                                                              
+       54 +def aplicar(retoque=False, gravar=True):                      
+       55 +    occ = ocorrencias(); R, M, ret = matriz(retoque); k0, ym, 
+          +xm, h, w = MESTRE; _, _, cx0, cy0 = geom(k0, occ)             
+       56 +    suf = "V1Ur" if retoque else "V1U"; res = dict(mestre=dict
+          +(icone=k0, linhas=[ym, ym + h - 1], colunas=[xm, xm + w - 1]),
+       57 +                                                 matriz=M.roun
+          +d(4).tolist(), retoques=ret, icones={}); saidas = {}          
+       58 +    for k in occ:                                             
+       59 +        info = R[k]; cc = np.array(info["cor_circulo"], float)
+          +; ys = info["linha_palavra_numero"]; disco, inter, cx, cy = ge
+          +om(k, occ)                                                    
+       60 +        base = np.array(Image.open(FIN / f"{k}_FINAL_APROVADO_
+          +22nov.png").convert("RGB")); wb = cob(base.astype(float), cc) 
+       61 +        dx, dy = int(round(cx - cx0)), int(round(cy - cy0)); x
+          +0, y0 = xm + dx, ym + dy; subiu = False                       
+       62 +        if y0 + h > ys:                        # sem a linha '
+          +ys' livre entre palavra e número → sobe                       
+       63 +            subiu = True; y0 = ys - h                         
+       64 +        # região regravada: linhas da palavra e, se sobrar, as
+          + linhas entre a palavra e 'ys' (só no D2 INSDIR) — só o interi
+          +or do círculo                                                 
+       65 +        reg = np.zeros(wb.shape, bool); reg[y0:ys] = inter[y0:
+          +ys]                                                           
+       66 +        W = np.zeros(wb.shape); W[y0:y0 + h, x0:x0 + w] = M   
+       67 +        assert not (W > 0.004)[~reg].any(), f"{k}: matriz sai 
+          +do interior"                                                  
+       68 +        alvo = wb.copy(); alvo[reg] = W[reg]; mud = reg & (np.
+          +abs(alvo - wb) > 1 / 255)                                     
+       69 +        o = base.copy(); o[mud] = np.clip(np.round(cc + alvo[m
+          +ud][:, None] * (255 - cc)), 0, 255).astype(np.uint8)          
+       70 +        dif = (o.astype(int) != base.astype(int)).any(-1)     
+       71 +        t = W > 0.1; viz = np.zeros_like(t); viz[1:] |= t[:-1]
+          +; viz[:-1] |= t[1:]; viz[:, 1:] |= t[:, :-1]; viz[:, :-1] |= t
+          +[:, 1:]                                                       
+       72 +        enc = [[int(x), int(y)] for y, x in zip(*np.where(viz 
+          +& ~inter))]                                                   
+       73 +        rec = cob(o.astype(float), cc)[y0:y0 + h, x0:x0 + w]  
+       74 +        r = dict(desloc_centro=[round(cx - cx0, 2), round(cy -
+          + cy0, 2)], palavra=dict(x=[x0, x0 + w - 1], y=[y0, y0 + h - 1]
+          +), linha_ys=ys,                                               
+       75 +                 subiu_1_linha=subiu, px_vizinhos_ao_contorno=
+          +enc, px_alterados_vs_V1=int(dif.sum()), fora_da_regiao=int((di
+          +f & ~reg).sum()),                                             
+       76 +                 erro_max_matriz_reconstruida=round(float(np.a
+          +bs(rec - M).max()), 4))                                       
+       77 +        saidas[k] = (o, (x0, y0))                             
+       78 +        if gravar:                                            
+       79 +            p = SAI / f"{k}_Disco_{suf}_22nov.png"            
+       80              if p.exists():
+       63 -                assert np.array_equal(np.array(Image.open(p).c
+          -onvert("RGB")), o)                                            
+       81 +                assert np.array_equal(np.array(Image.open(p).c
+          +onvert("RGB")), o), f"{p} já existe com outro conteúdo"       
+       82              else:
+       83                  Image.fromarray(o, "RGB").save(p)
+       66 -            r.update(arquivo=str(p.relative_to(OUT)), md5=hash
+          -lib.md5(p.read_bytes()).hexdigest(), sha256=hashlib.sha256(p.r
+          -ead_bytes()).hexdigest())                                     
+       67 -        res["icones"][k] = r; print(k, r)                     
+       68 -    if not a_.simular:                                        
+       69 -        json.dump(res, open(SAI / f"v1u{'r' if a_.retoque else
+          - ''}.json", "w"), ensure_ascii=False, indent=1)               
+       84 +            r.update(arquivo=str(p.relative_to(OUT)), md5=hash
+          +lib.md5(p.read_bytes()).hexdigest(), sha256=hashlib.sha256(p.r
+          +ead_bytes()).hexdigest(), destinos=occ[k][5])                 
+       85 +        res["icones"][k] = r                                  
+       86 +    if gravar:                                                
+       87 +        json.dump(res, open(SAI / f"{suf.lower()}.json", "w"),
+          + ensure_ascii=False, indent=1)                                
+       88 +    return res, saidas                                        
+       89 
+       90 
+       91 +def main():                                                   
+       92 +    ap = argparse.ArgumentParser(); ap.add_argument("--retoque
+          +", action="store_true"); ap.add_argument("--simular", action="
+          +store_true"); a = ap.parse_args()                             
+       93 +    if not a.simular:                                         
+       94 +        SAI.mkdir(exist_ok=True)                              
+       95 +    res, _ = aplicar(a.retoque, not a.simular)                
+       96 +    print("matriz (×99):"); [print("   " + " ".join("%2d" % ro
+          +und(v * 99) for v in row)) for row in res["matriz"]]; print("r
+          +etoques:", res["retoques"])                                   
+       97 +    for k, r in res["icones"].items():                        
+       98 +        print(k, {x: r[x] for x in r if x not in ("destinos", 
+          +"sha256")})                                                   
+       99 +                                                              
+      100 +                                                              
+      101  if __name__ == "__main__":
+      102      main()
+
+  Read 1 file, ran 2 shell commands (ctrl+o to expand)
+
+● Agora estou comparando a V1 com a V1 unificada (com e sem o retoque leve) para
+  decidir qual delas vai como candidata única.
+
+  Read 1 file, ran 5 shell commands · 1 failed (ctrl+o to expand)
+
+● Escolhi a posição horizontal que deixa a palavra mais afastada do contorno,
+  para a matriz ficar na mesma coluna (x131) nos 6 ícones. Agora atualizo o
+  script e gero a candidata. · summary
+
+  Searched for 1 pattern, ran 3 shell commands (ctrl+o to expand)
+
+● Write(traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/scripts/folha_icones_disco_v1u.p
+       y)
+  ⎿  Wrote 126 lines to traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/scripts/fol
+     ha_icones_disco_v1u.py
+       1 #!/usr/bin/env python3
+       2 """Folha de prova da candidata V1U (V1 unificada) dos círculos '
+         Disco' nos 6 ícones 144×80 — 22/11.
+       3 A: V1 aprovada × V3 rejeitada × V1U, ícones a 1×.  B/C: círculos
+          a 12× e 24× (vizinho mais próximo).  D: as 6 matrizes 3×10 extr
+         aídas
+       4 das saídas, ampliadas, + sobreposição (contornos de tinta > 0,1
+         das 6 + centros dos círculos) + diferença máxima entre elas."""
+       5 import json, sys
+       6 from pathlib import Path
+     … +120 lines (ctrl+o to expand)
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+● A candidata V1U e a folha de prova estão geradas. Vou conferir a folha antes
+  de atualizar o handoff.
+
+  Read 4 files, ran 3 shell commands (ctrl+o to expand)
+
+● O handoff já está atualizado. Falta uma nota no §10 sobre o ZIP e o registro
+  no DECISOES.
+
+  Ran 3 shell commands (ctrl+o to expand)
+
+● Fiz uma candidata nova para os círculos "Disco", a V1U (V1 unificada). A V3
+  ficou registrada como rejeitada e não foi integrada. Paro aqui para a sua
+  avaliação.
+
+  O que encontrei na V1 aprovada: ela não usava a mesma palavra nos 6 ícones. Os
+  3 do D1 são iguais entre si. No D2 havia duas versões diferentes: uma na raiz
+  e no save, onde o "o" encostava na borda direita, e outra no INSDIR.
+
+  A V1U
+  - Uma matriz só: é a palavra da V1 do D1 (3 linhas × 10 colunas), copiada sem
+    redimensionar e sem redesenhar nos 6 ícones.
+  - D1: os 3 ficam idênticos à V1 aprovada, com os mesmos md5.
+  - D2: só mudam as 3 linhas da palavra (20, 23 e 20 pixels). Número, círculo,
+    logotipo, legendas e fundo continuam como na V1.
+  - Prova de que é a mesma matriz: extraí a palavra de cada um dos 6 ícones
+    prontos e comparei. A diferença máxima é 0,0033, que vem só do
+    arredondamento da cor laranja em 8 bits.
+  - Retoque dos vãos entre as letras: testei e descartei, porque deixava as
+    letras com cara de blocos. O pingo do "i" não foi forçado.
+
+  Como a palavra foi alinhada ao círculo
+  - Na vertical: pelo centro do círculo. A exceção é o D2 INSDIR: ali o centro
+    levaria a palavra 1 linha para baixo, e ela encostaria no "2". Por isso ela
+    fica 1 linha acima, com a mesma linha de separação do número que o D1 tem.
+  - Na horizontal: entre as posições a menos de 1 px do centro, escolhi a que
+    menos encosta na borda. Deu a mesma coluna (x131) nos 6.
+    - No D2 raiz/save, o centro exato pediria 1 px à esquerda. Mas aí o canto do
+      D tocaria a borda clara do círculo, porque o círculo do D2 é 1 px menor
+      nesse canto.
+    - Na posição escolhida, a palavra fica 0,44 px à direita do centro. O único
+      contato é o "o" com um pixel da borda quase laranja.
+
+  Limite físico: a matriz cabe inteira dentro do círculo nos 6 ícones, mas
+  nenhum deles tem 1 px de folga em toda a volta. A V1 também não tinha: no D1,
+  o canto do D já encostava na borda.
+
+  Outras mudanças
+  - Handoff: atualizei o estado (V3 rejeitada, V1U aguardando, correção
+    pendente) e registrei a decisão no DECISOES_MIKE_22NOV.tsv. Guardei uma
+    cópia do handoff anterior em _HISTORICO/.
+  - ZIP: não foi regerado. Ele ainda contém a V3, e anotei isso no handoff.
+
+  Manifesto 22NOV_e, ISOs, aprovados, PIC1 V2 e selos V5b continuam como
+  estavam, e os percentuais não foram recalculados.
+
+  A folha que mandei mostra a V1, a V3 e a V1U a 1×, a 12× e a 24×, mais a
+  sobreposição das 6 matrizes. Se aprovar a V1U, o próximo passo é o manifesto
+  22NOV_f.
+
+  Arquivos (em traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/):
+  - candidatas/_ICONES_DISCO_V1U/ (6 PNG + v1u.json)
+  - folhas/ICONES_Disco_V1U_22nov.png
+  - scripts/icones_disco_v1_unificado.py
+  - scripts/folha_icones_disco_v1u.py
+
+❯ OREIMO — AJUSTE FINAL DA V1U DOS CÍRCULOS PEQUENOS
+  A V1U melhorou em relação à V3, mas ainda não está aprovada.
+  1. PROBLEMA A CORRIGIR
+     O “D” está tocando a borda do círculo.
+     Quero +1 px de distância visível entre o lettering e a borda,
+  especialmente no lado esquerdo do “D”.
+     Essa folga deve ser real na imagem final, não apenas “quase sem tocar”.
+  2. O QUE FAZER
+     Parta da V1U atual, não da V3.
+     Ajuste a posição do lettering “Disco” para garantir essa folga de 1 px.
+     Regras:
+
+  - Não redesenhar a palavra inteira.
+  - Não voltar para a V3.
+  - Não criar uma nova reconstrução agressiva.
+  - Não engrossar letras.
+  - Não transformar letras em blocos.
+  - Não mexer no número.
+  - Não mexer no círculo.
+  - Não mexer nas legendas de instalação/salvamento.
+  - Não mexer em logotipo, fundo, cores ou arte.
+
+  3. CONSISTÊNCIA ENTRE OS 6 ÍCONES
+     Continuo querendo o mesmo “Disco” nos 6 ícones:
+
+  - D1 raiz ICON0
+  - D1 instalação
+  - D1 salvamento
+  - D2 raiz ICON0
+  - D2 instalação
+  - D2 salvamento
+
+  A matriz do lettering deve continuar única e consistente entre os seis
+  arquivos.
+  Se for necessário deslocar a palavra para garantir a folga de 1 px, faça isso
+  de maneira coerente entre os seis ícones.
+  Se algum dos círculos do D2 impedir a aplicação direta da mesma posição,
+  explique a limitação, mas não deforme uma letra isoladamente.
+  4. PRIORIDADE VISUAL
+  A prioridade é:
+
+  1. Não encostar na borda
+  2. Manter o mesmo “Disco” nos seis ícones
+  3. Preservar o visual da V1
+  4. Não piorar a leitura em 1×
+
+  Se houver conflito entre centralização perfeita e folga da borda, prefira a
+  folga da borda.
+  5. ENTREGA
+  Apresente:
+
+  - V1
+  - V1U atual
+  - nova candidata corrigida
+
+  Mostrar:
+
+  - os 6 ícones completos em 1×
+  - os 6 círculos em 12× e 24× sem interpolação
+  - sobreposição das 6 matrizes alinhadas
+  - indicação clara da distância do “D” até a borda
+
+  Quero confirmação explícita de que agora existe 1 px de folga entre o “D” e a
+  borda.
+  6. PRESERVAÇÃO
+
+  - Não alterar PIC1 V2
+  - Não alterar selos V5b
+  - Não alterar manifestos
+  - Não alterar ISOs
+  - Não recalcular percentuais se o estado não mudar
+  - Manter V3 como rejeitada
+  - Atualizar handoff e decisões apenas para registrar que a V1U anterior foi
+  substituída por uma candidata corrigida
+
+  Faça apenas esse ajuste de folga do “D” e pare para minha avaliação.
+
+● Vou medir primeiro, para cada ícone, as posições possíveis da mesma matriz e a
+  distância real do D (e do resto da palavra) até a borda, incluindo as
+  diagonais.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Medi a folga em volta da palavra: com 1 px de desconto ela só cabe nos 6
+  ícones se descer 1 linha, e então a coluna x131 serve para todos. Vou gerar a
+  candidata assim e conferir a 1×. · summary
+
+● Write(traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/scripts/icones_disco_v1u_folga.p
+       y)
+  ⎿  Wrote 90 lines to traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/scripts/icon
+     es_disco_v1u_folga.py
+      1 #!/usr/bin/env python3
+      2 """Círculos 'Disco' dos 6 ícones 144×80 — V1U com FOLGA de 1 px d
+        a borda ('V1UF'), 22/11 (pedido do Mike: o D tocava a borda).
+      3 Parte da V1U (mesma matriz 3×10 = palavra da V1 do D1; nenhuma le
+        tra alterada). Só a POSIÇÃO muda.
+      4 Medição (todas as posições inteiras da mesma matriz): na linha da
+         V1U nenhuma coluna dá folga ortogonal — em x131 o D toca a borda
+         à
+      5 esquerda (D1 0,32; D2 INSDIR 0,26/0,27), em x132 o 'o' toca à dir
+        eita; o interior tem 12 px nas linhas da altura de x e 11 px na l
+     … +86 lines (~5 KB) (ctrl+o to expand)
+  Read 1 file, ran 2 shell commands (ctrl+o to expand)
+
+● Medição pronta, com uma consequência que preciso mostrar: descer 1 linha
+  encosta a palavra no número. Vou montar a folha com as marcações da distância
+  do D até a borda.
+
+● Write(traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/scripts/folha_icones_disco_v1uf.
+       py)
+  ⎿  Wrote 100 lines to traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/scripts/fol
+     ha_icones_disco_v1uf.py
+       1 #!/usr/bin/env python3
+       2 """Folha de prova da V1UF (V1U com folga de 1 px da borda) — 22/
+         11. V1 aprovada × V1U × V1UF.
+       3 A: 6 ícones a 1×.  B: círculos a 12×.  C: palavra a 24× com marc
+         ação: tinta do D (magenta), pixels de borda que tocam a tinta
+       4 (vermelho = lado, amarelo = só canto/diagonal), pixels livres en
+         tre o D e a borda (ciano).  D: 6 matrizes extraídas + sobreposiç
+         ão."""
+       5 import json, sys
+       6 from pathlib import Path
+     … +94 lines (ctrl+o to expand)
+
+  Read 1 file, ran 1 shell command (ctrl+o to expand)
+
+● Update(traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/scripts/folha_icones_disco_v1uf
+        .py)
+  ⎿  Added 2 lines, removed 1 line
+      19      d = ImageDraw.Draw(im); W = np.zeros(inter.shape); W[y0:y0
+          + 3, x0:x0 + 10] = M; t = W > 0.1
+      20      o4 = F.vizinhos(t, False) & ~inter; o8 = F.vizinhos(t, True
+          ) & ~inter & ~o4
+      21      D = np.zeros_like(t); D[y0:y0 + 3, x0:x0 + 2] = t[y0:y0 + 3
+          , x0:x0 + 2]
+      22 -    livre = F.vizinhos(D, False) & inter & ~t                  
+      22 +    livre = np.zeros_like(t); livre[y0:y0 + 3, x0 - 1] = True; 
+         +livre[y0 - 1, x0:x0 + 2] = True   # lado esquerdo e topo do D  
+      23 +    livre &= inter & ~t                                        
+      24 
+      25      def caixa(x, y, cor, lw):
+      26          X, Y = (x - box[0]) * e, (y - box[1]) * e
+
+  Read 3 files, ran 2 shell commands (ctrl+o to expand)
+
+● A folha está pronta. Falta registrar no handoff e no DECISOES que a V1U foi
+  substituída pela V1UF.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Gerei a nova candidata, a V1UF. O D agora tem 1 px de folga da borda pelo lado
+  e por cima nos 6 ícones, mas pelo canto (diagonal) ainda encosta em 4 deles.
+  E ela tem um custo visual que você precisa ver antes de decidir.
+
+  Por que precisei mover a palavra: testei todas as posições possíveis da mesma
+  palavra, sem alterar nenhuma letra. Na altura da V1U não existe coluna sem
+  contato com a borda: na coluna atual o D toca à esquerda; 1 px para a direita,
+  o "o" toca à direita. O círculo só é largo o bastante 1 linha abaixo.
+
+  O que é a V1UF
+  - Mesma palavra da V1U nos 6: a palavra extraída de cada um dos 6 arquivos é
+    igual pixel a pixel, salvo a sobra de arredondamento da cor laranja (até
+    0,003).
+  - Só a posição mudou: 1 linha abaixo, na mesma coluna nos 6 ícones.
+  - Preservado: número, círculo, legendas, logotipo e fundo. Conferi que as
+    linhas do número estão idênticas à V1 nos 6.
+
+  Folga do D até a borda
+
+  ┌────────────────────────┬────────────────┬───────────────────────────────┐
+  │         Ícone          │  Pelo lado e   │     Pelo canto (diagonal)     │
+  │                        │    por cima    │                               │
+  ├────────────────────────┼────────────────┼───────────────────────────────┤
+  │ D1 raiz, instalação e  │ 1 px livre     │ encosta num pixel de borda de │
+  │ salvamento             │                │  32 % de branco               │
+  ├────────────────────────┼────────────────┼───────────────────────────────┤
+  │ D2 instalação          │ 1 px livre     │ encosta num pixel de borda de │
+  │                        │                │  27 % de branco               │
+  ├────────────────────────┼────────────────┼───────────────────────────────┤
+  │ D2 raiz e salvamento   │ 2 px livres    │ 1 px livre                    │
+  └────────────────────────┴────────────────┴───────────────────────────────┘
+
+  Pelo lado e por cima, nenhum ponto da palavra encosta na borda em nenhum dos
+  6. O que resta é só o canto superior esquerdo do D, que toca na diagonal um
+  pixel mais claro da borda em 4 ícones. Para eliminar isso também seria preciso
+  mexer no desenho do D, e não fiz. A folha marca isso a 24×: o D em magenta, o
+  pixel livre em ciano e o contato pelo canto em amarelo.
+
+  O custo: ao descer, a palavra perdeu a linha que a separava do número e agora
+  fica colada no topo dele. No D1, o topo do "1" se junta à palavra e, na
+  ampliação, pode parecer um "T". Pela sua ordem de prioridades, a borda vem
+  antes; mas confira isso nas seções A (1×) e B (12×) da folha. Se preferir
+  manter a linha de separação, o único jeito é mudar o desenho do D, o que você
+  vetou. Nesse caso eu paro e você decide.
+
+  Registros
+  - O handoff e o DECISOES_MIKE_22NOV.tsv agora registram a V1U como substituída
+    pela V1UF; a V3 continua rejeitada.
+  - Fiz uma cópia do handoff anterior em _HISTORICO/.
+
+  Manifesto 22NOV_e, ISOs, ícones aprovados, PIC1 V2, selos V5b e os arquivos da
+  V1U continuam como estavam. O ZIP não foi regerado e os percentuais não foram
+  recalculados.
+
+  Arquivos (em traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/):
+  - candidatas/_ICONES_DISCO_V1UF/ (6 PNG + v1uf.json)
+  - folhas/ICONES_Disco_V1UF_folga_22nov.png
+  - scripts/icones_disco_v1u_folga.py
+  - scripts/folha_icones_disco_v1uf.py
+
+❯ OREIMO — ÚLTIMA TENTATIVA DE CORREÇÃO E REGISTRO DE EMERGÊNCIA (99% DO
+  LIMITE)
+  REJEITO A V1UF. Você interpretou incorretamente meu pedido.
+  Eu queria 1 pixel de distância HORIZONTAL entre o “D” e a borda esquerda do
+  círculo, não deslocar “Disco” para baixo.
+  1. CORREÇÃO
+  Volte à V1U, preservando rigorosamente a posição vertical, a linha de base e
+  a separação original entre “Disco” e o número 1/2.
+  Corrija exclusivamente o contato lateral do “D” com a borda esquerda.
+  Autorizo um retoque mínimo no extremo esquerdo do “D” ou um ajuste de até 1
+  pixel na largura, desde que não prejudique a letra nem aproxime o “o” da
+  borda direita.
+  Não reduza automaticamente a palavra inteira.
+  2. CONDIÇÃO DEFINITIVA: SE NÃO DER, MANTER EM INGLÊS
+  Se não for possível obter uma versão visualmente satisfatória, mantenha “Disc
+  1” e “Disc 2” originais em inglês nos seis ícones pequenos de 144×80.
+  Não quero mais reconstruções que produzam letras deformadas, borradas,
+  encostadas nas bordas ou no número.
+  A manutenção do inglês é preferível a uma tradução visualmente ruim.
+  Se essa alternativa for necessária:
+
+  * Preserve os círculos originais JP/EN exatamente, pixel a pixel.
+  * Preserve as legendas portuguesas “DADOS DE INSTALAÇÃO” e “DADOS DE
+  SALVAMENTO”.
+  * Não reverta o restante dos ícones à versão japonesa ou inglesa.
+  * Prepare as composições com somente o círculo original restaurado.
+  * Identifique essa solução como candidata alternativa, sem aprová-la
+  automaticamente.
+
+  Essa decisão vale especificamente para os círculos pequenos. Não reverta os
+  PIC1 V2 nem os selos V5b, que continuam aguardando minha avaliação
+  independente.
+  3. REGRAS OBRIGATÓRIAS
+
+  * Não subir nem descer “Disco”.
+  * Não encostar no número.
+  * Manter uma única matriz para os seis ícones, se optar pelo português.
+  * Preservar a aparência da V1U.
+  * Não utilizar V3 ou V1UF.
+  * Não modificar logotipos, números, legendas ou fundos.
+  * Não redesenhar a palavra inteira.
+  * Não iniciar novas rodadas intermináveis de variantes.
+
+  A folga solicitada é horizontal, não vertical.
+  4. ENTREGA VISUAL
+  Apresente somente:
+
+  1. V1U × candidata com retoque horizontal, caso viável.
+  2. Alternativa com “Disc” inglês original, caso o retoque não seja
+  satisfatório.
+  3. Os seis ícones completos em 1×.
+  4. Ampliação dos círculos em 12×.
+  5. Confirmação da distância horizontal do “D” à borda e da distância vertical
+  ao número.
+
+  Se a correção for inviável, pare de tentar reconstruir e recomende manter o
+  inglês.
+  Não aprove nem integre automaticamente nenhuma variante.
+  5. REGISTRO COMPLETO — PRIORIDADE MÁXIMA
+  Estamos em 99% do limite semanal. Antes de consumir mais recursos, garanta a
+  continuidade do projeto.
+  Atualize e salve imediatamente:
+  `traducao/PREPARACAO_FINAL_21NOV/HANDOFF_COMPLETO_22NOV.md`
+  Registre obrigatoriamente:
+
+  * V3 rejeitada por piora visual.
+  * V1U como referência da última tentativa.
+  * V1UF rejeitada por deslocamento vertical indevido.
+  * O pedido correto de folga horizontal de 1 pixel.
+  * A autorização para manter os círculos pequenos em inglês caso a correção
+  seja inviável.
+  * Estado e caminhos de todas as candidatas.
+  * Hashes relevantes e arquivos aprovados que devem permanecer intocados.
+  * PIC1 V2 e selos V5b ainda pendentes de aprovação.
+  * Manifesto vigente `22NOV_e`.
+  * A3: 32/32 testes, sem gravação real de ISO.
+  * ZIP `OREIMO_PENDENCIAS_GRAFICAS_22NOV.zip`, incluindo a observação de que
+  contém versões antigas da V3.
+  * Pendências gráficas, textuais, integração e QA.
+  * Próximas ações recomendadas para outra IA.
+
+  Atualize o `STATUS.md` para apontar ao handoff e registre a decisão no
+  `DECISOES_MIKE_22NOV.tsv`.
+  Se o limite de execução impedir terminar tudo, priorize salvar o handoff e o
+  estado atual antes de tentar produzir mais imagens.
+  6. PRESERVAÇÃO
+  Não alterar o manifesto, ISOs ou arquivos aprovados. Não executar builds, não
+  apagar arquivos e não recalcular porcentagens sem mudança efetiva de estado.
+  Objetivo: uma única tentativa de retoque horizontal. Se não ficar bom, manter
+  “Disc” original nos ícones pequenos. Acima de tudo, deixar o projeto
+  completamente documentado para outra IA continuar.
+
+● Prioridade 1 é salvar o estado. Primeiro vou coletar os hashes e atualizar o
+  handoff.
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+● O handoff de emergência, o STATUS e o DECISOES já estão salvos. Agora vem a
+  única tentativa: o retoque horizontal (V1UH) e, em paralelo, a alternativa com
+  o "Disc" original.
+
+  Read 1 file, ran 2 shell commands · 1 failed (ctrl+o to expand)
+
+● A V1UH removeu só o pixel do canto superior esquerdo do D (1 px por ícone). A
+  alternativa EN restaura o círculo original exatamente. Agora vou gerar a folha
+  final e registrar.
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+● Fiz a única tentativa de retoque horizontal (V1UH) e também a alternativa com
+  o "Disc" original em inglês. As duas são candidatas, nenhuma aprovada. Antes
+  disso, salvei o handoff, o STATUS e o DECISOES.
+
+  Registro de emergência (salvo primeiro)
+  - Handoff: o HANDOFF_COMPLETO_22NOV.md ganhou no topo a seção "★ ESTADO DE
+    EMERGÊNCIA", com tudo que você listou:
+    - V3 rejeitada, V1U como referência, V1UF rejeitada;
+    - o pedido correto de folga horizontal e a autorização para manter o inglês;
+    - pastas e md5 de todas as versões e dos aprovados que não podem mudar;
+    - PIC1 V2 e selos V5b pendentes, manifesto 22NOV_e, A3 em 32/32 só em
+      simulação;
+    - o ZIP, com o aviso de que ainda contém a V3 rejeitada;
+    - pendências gráficas, de texto, integração e QA, e as próximas ações para
+      outra IA.
+  - STATUS.md: aponta para essa seção.
+  - DECISOES: duas linhas novas, uma com o pedido e outra com o resultado.
+  - Cópia do handoff anterior: fica em _HISTORICO/.
+
+  V1UH (retoque horizontal)
+  - O que mudou: é a V1U com um único pixel a menos, o canto superior esquerdo
+    do D, que passa a ter a cor do círculo. O mesmo retoque vale nos 6, então a
+    palavra continua idêntica em todos.
+  - O que não mudou: posição, linha de base e separação do número são as da V1U.
+  - Distâncias:
+
+  ┌─────────────────┬───────────────────┬───────────────┬──────────────────┐
+  │                 │    D → borda      │ Até o número  │   "o" → borda    │
+  │                 │     esquerda      │               │     direita      │
+  ├─────────────────┼───────────────────┼───────────────┼──────────────────┤
+  │ D1 (os 3) e D2  │ 1 px livre em     │ 1 linha       │ 1 px, como na    │
+  │ instalação      │ todas as linhas   │ livre, como   │ V1U              │
+  │                 │ do D              │ na V1U        │                  │
+  ├─────────────────┼───────────────────┼───────────────┼──────────────────┤
+  │ D2 raiz e       │                   │ 1 linha       │ 0 px na linha do │
+  │ salvamento      │ 2 px livres       │ livre, como   │  meio, como na   │
+  │                 │                   │ na V1U        │ V1U              │
+  └─────────────────┴───────────────────┴───────────────┴──────────────────┘
+
+  - O "o" no D2 raiz/salvamento: o toque na linha do meio já existia na V1U e
+    não piorou. O pixel de borda que ele toca é quase da cor laranja do círculo.
+
+  Alternativa com "Disc 1/2" em inglês
+  - O círculo é igual ao original pixel a pixel nos 6.
+  - Todo o resto é idêntico ao ícone PT aprovado, inclusive "DADOS DE
+    INSTALAÇÃO" e "DADOS DE SALVAMENTO".
+
+  Recomendação: a V1UH cumpre o que você pediu sem redesenhar nada. Em 1× a
+  diferença para a V1U é imperceptível, e a 12× o D só fica com o canto superior
+  esquerdo arredondado. Se esse D não te agradar na folha, fique com o inglês
+  original. Não vou fazer mais variantes.
+
+  Manifesto 22NOV_e, ISOs, aprovados, PIC1 V2 e selos V5b continuam como
+  estavam. Não rodei build nem apaguei arquivos, e os percentuais não foram
+  recalculados.
+
+  Arquivos (em traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/):
+  - folhas/ICONES_V1U_V1UH_EN_22nov.png
+  - candidatas/_ICONES_DISCO_V1UH/ (6 PNG + v1uh_e_en.json)
+  - candidatas/_ICONES_DISC_EN_ORIGINAL/ (6 PNG)
+  - scripts/icones_disco_v1uh_e_en.py
+  - scripts/folha_icones_v1uh_en.py
+
+❯ OREIMO — DECISÃO DEFINITIVA: MANTER “DISC” NOS ÍCONES PEQUENOS
+  APROVO a alternativa com o círculo original em inglês nos seis ícones de
+  144×80.
+  Escolho os arquivos de candidatas/_ICONES_DISC_EN_ORIGINAL/.
+  1. DECISÃO FINAL
+     Manter exatamente o “Disc 1” e o “Disc 2” originais dentro dos círculos
+  pequenos.
+     Aplicar aos seis ícones:
+
+  - D1 e D2 — ICON0 da raiz.
+  - D1 e D2 — DADOS DE INSTALAÇÃO.
+  - D1 e D2 — DADOS DE SALVAMENTO.
+
+  Preservar integralmente as legendas portuguesas, números, círculos,
+  logotipos, fundos e cores.
+  Os círculos devem ser idênticos aos originais JP/EN, pixel a pixel.
+  Não quero mais nenhuma tentativa de reconstruir “Disco” nesses ícones.
+  2. REGISTRO E MANIFESTO
+  Confira os seis arquivos aprovados, registre MD5 e SHA-256 e proteja-os
+  contra escrita.
+  Registre como rejeitadas ou substituídas as variantes V1U, V1UF, V1UH e V3,
+  preservando o histórico.
+  Prepare uma nova revisão do manifesto 22NOV_e, apontando para os seis ícones
+  aprovados com o círculo inglês.
+  Preserve os manifestos anteriores.
+  3. NÃO CONFUNDIR COM PIC1 E SELOS
+  Esta decisão vale somente para os ícones pequenos de 144×80.
+
+  - PIC1 V2: continua candidato.
+  - Selos V5b: continuam candidatos.
+
+  Não reverta nem aprove automaticamente esses recursos.
+  4. HANDOFF — PRIORIDADE MÁXIMA
+  Atualize imediatamente o HANDOFF_COMPLETO_22NOV.md, o STATUS.md e o
+  DECISOES_MIKE_22NOV.tsv.
+  Registre a decisão definitiva, os seis arquivos aprovados, hashes, destinos,
+  nova revisão do manifesto e o fato de que as tentativas de traduzir os
+  círculos pequenos foram encerradas.
+  Atualize também o índice do ZIP de pendências para não apresentar versões
+  rejeitadas como candidatas vigentes. Não precisa reconstruir todo o ZIP se
+  isso consumir tempo; registre claramente a substituição.
+  5. RESTRIÇÕES
+  Não modificar ISOs, executar builds, apagar arquivos ou alterar recursos já
+  aprovados.
+  Não iniciar novos testes tipográficos.
+  Priorize salvar os registros e o handoff antes de qualquer teste adicional.
+  Depois, apresente apenas a confirmação dos arquivos aprovados e da revisão do
+  manifesto.
+
+  Ran 3 shell commands (ctrl+o to expand)
+
+● Arquivos protegidos e manifesto 22NOV_f gerado (troca só as 8 linhas dos
+  ícones). Agora vou atualizar os registros, o handoff, o STATUS, o DECISOES e o
+  índice do ZIP.
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+● Agora o STATUS, o DECISOES e o índice do ZIP (com cópia de segurança do ZIP
+  antes).
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Registrei a sua decisão: os seis ícones pequenos de 144×80 mantêm o círculo
+  "Disc 1"/"Disc 2" original em inglês. Também fiz a nova revisão do manifesto,
+  a 22NOV_f.
+
+  Os 6 ícones aprovados (em candidatas/_ICONES_DISC_EN_ORIGINAL/, agora
+  protegidos contra escrita):
+
+  ┌────────────┬──────────────────┬───────────────────────┬──────────────────┐
+  │   Ícone    │ Destino no jogo  │          MD5          │     SHA-256      │
+  ├────────────┼──────────────────┼───────────────────────┼──────────────────┤
+  │ D1 raiz    │ ICON0.PNG da     │ 2c657a2ecdc46ab611b9c │ 5b3b158c…f358b7  │
+  │            │ raiz da ISO      │ 8aa01de08eb           │                  │
+  ├────────────┼──────────────────┼───────────────────────┼──────────────────┤
+  │            │ INSDIR/ICON0.PNG │                       │                  │
+  │ D1         │  +               │ fe38ab6b7392c7d448113 │ a31f57f5…60cdb2c │
+  │ instalação │ save/ICON1.PNG   │ fd716c679ff           │                  │
+  │            │ do first.dat     │                       │                  │
+  ├────────────┼──────────────────┼───────────────────────┼──────────────────┤
+  │ D1         │ save/ICON0.PNG   │ 7cff1ae1300cfba8e9238 │ 969268df…6891e6  │
+  │ salvamento │ do first.dat     │ 3a5cb67af72           │                  │
+  ├────────────┼──────────────────┼───────────────────────┼──────────────────┤
+  │ D2 raiz    │ ICON0.PNG da     │ 7f7a65cebd9b2edd02242 │ 35bfb290…c7a80e  │
+  │            │ raiz da ISO      │ 7c21fbc1773           │                  │
+  ├────────────┼──────────────────┼───────────────────────┼──────────────────┤
+  │            │ INSDIR/ICON0.PNG │                       │                  │
+  │ D2         │  +               │ 284df15b6105560c0eec5 │ 5af2ccab…209a05  │
+  │ instalação │ save/ICON1.PNG   │ 40d975cd385           │                  │
+  │            │ do first.dat     │                       │                  │
+  ├────────────┼──────────────────┼───────────────────────┼──────────────────┤
+  │ D2         │ save/ICON0.PNG   │ a08480804340e2382edd8 │ 27c70521…c02265  │
+  │ salvamento │ do first.dat     │ cc25fea79da           │                  │
+  └────────────┴──────────────────┴───────────────────────┴──────────────────┘
+
+  Conferi que o círculo é idêntico ao original pixel a pixel e que todo o resto
+  (legendas PT, números, logotipo, fundo e cores) é idêntico ao ícone PT
+  aprovado. Os SHA-256 completos estão no registro de aprovações e no handoff.
+
+  Manifesto 22NOV_f
+  - O que muda: é o 22NOV_e com só as 8 linhas dos ícones trocadas. São 8 porque
+    o ícone de instalação vai para dois destinos.
+  - Proteção: está protegido contra escrita.
+  - SHA-256: 1d8c4218105756e6020e08392b71d8149d9279b751420c87c9ced2d083d6070a.
+  - Manifestos anteriores: do b ao e, continuam como estavam. Conferi que o
+    22NOV_e não mudou.
+
+  Variantes antigas: V3 e V1UF estão marcadas como rejeitadas; V1U e V1UH, como
+  substituídas. Os ícones com o círculo "Disco" ficam como histórico. Cada uma
+  dessas pastas ganhou um arquivo LEIA-ME_ESTADO_22NOV.md dizendo isso, e não
+  apaguei nada.
+
+  Handoff, STATUS e DECISOES: o handoff tem uma nova seção no topo, "★★ DECISÃO
+  DEFINITIVA", com tudo o que você pediu. O STATUS aponta para ela, e o DECISOES
+  ganhou a linha da decisão. Guardei uma cópia do handoff anterior em
+  _HISTORICO/.
+
+  ZIP de pendências: não o regerei. Atualizei o índice interno e acrescentei uma
+  nota de atualização (PENDENCIAS_ATUALIZACAO_22NOV.md) dizendo que os itens da
+  V3 estão encerrados. Guardei uma cópia do ZIP anterior em _HISTORICO/.
+
+  Pendente: a ferramenta A3 (que aplica o manifesto) ainda usa o 22NOV_e como
+  padrão. Não mexi nela nem rodei testes agora. O próximo passo, registrado no
+  handoff, é fazê-la usar o 22NOV_f e rodar os testes só em simulação. Alguns
+  testes podem precisar apontar para os novos arquivos dos ícones.
+
+  PIC1 V2 e selos V5b continuam candidatos. Não alterei ISOs, não rodei build
+  nem testes e não recalculei percentuais.
+
+❯ OREIMO — SINCRONIZAÇÃO FINAL DA A3 COM O MANIFESTO 22NOV_f
+  Os seis ícones pequenos estão aprovados definitivamente. Não os modifique
+  novamente.
+
+  1. Configure a ferramenta A3 para usar MANIFESTO_IMAGENS_FINAIS_22NOV_f.tsv
+  como revisão vigente, preservando o manifesto e os anteriores.
+  2. Confira que somente as 8 linhas dos ícones foram substituídas em relação
+  ao 22NOV_e, com destinos e hashes corretos.
+  3. Execute os 32 testes da A3 e uma simulação de substituição e recuperação
+  dos ícones dos dois discos. Não grave ISOs.
+  4. Registre o resultado no HANDOFF_COMPLETO_22NOV.md, no STATUS.md e no
+  histórico de decisões.
+  5. Mantenha PIC1 V2 e selos V5b como candidatos não aprovados. Não os promova
+  nem altere o manifesto para essas versões.
+  6. Não reabra imagens aprovadas, não refaça o ZIP e não recalcule percentuais
+  sem necessidade.
+
+  Estamos no limite semanal. Priorize preservar o estado e finalizar a
+  compatibilidade da A3. Entregue apenas o resultado dos testes e eventuais
+  falhas reais.
+
+  Ran 3 shell commands (ctrl+o to expand)
+
+● Conferência do manifesto: exatamente 8 linhas diferentes, com destinos iguais
+  e hashes corretos. Agora vou configurar a A3 (fazendo backup antes) e rodar os
+  testes.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● 32/32 com o 22NOV_f como padrão. Agora vem a simulação específica de
+  substituição e recuperação dos ícones nos dois discos.
+
+  Ran 6 shell commands (ctrl+o to expand)
+
+● Os testes e as simulações passaram. Agora vou registrar o resultado no
+  handoff, no STATUS e no DECISOES.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● A ferramenta A3 agora usa o manifesto 22NOV_f como padrão, e os 32 testes
+  passaram. A simulação dos ícones nos dois discos também deu certo, sem
+  divergências. Não houve falhas reais. Nenhuma ISO foi gravada.
+
+  Conferência do manifesto: só 8 das 562 linhas mudaram em relação ao 22NOV_e,
+  as linhas dos ícones (529, 551, 552 e 553 no D1; 555, 556, 557 e 558 no D2).
+  Nelas, os destinos são os mesmos do 22NOV_e. Mudaram só o arquivo, o caminho,
+  os hashes, a aprovação e a observação, e os hashes conferem com os seis
+  arquivos aprovados. Os manifestos do b ao f continuam protegidos contra
+  escrita.
+
+  Testes da A3: 32/32 OK com o 22NOV_f como padrão. Guardei uma cópia do script
+  anterior em execucoes/.
+
+  Simulação dos ícones (sem gravar nada)
+
+  ┌───────┬───────────────────────────────────┬───────────────┬────────────┐
+  │ Disco │            ISO de base            │   Resultado   │ Destinos   │
+  │       │                                   │               │  prontos   │
+  ├───────┼───────────────────────────────────┼───────────────┼────────────┤
+  │ D1    │ entrega/Oreimo_Disco1_PTBR.iso    │ OK, 0         │ 4/4        │
+  │       │                                   │ divergências  │            │
+  ├───────┼───────────────────────────────────┼───────────────┼────────────┤
+  │ D2    │ F14_candidata_recursos.iso (ISO   │ OK, 0         │ 4/4        │
+  │       │ de teste)                         │ divergências  │            │
+  └───────┴───────────────────────────────────┴───────────────┴────────────┘
+
+  - Destinos de cada disco: ICON0.PNG da raiz, INSDIR/ICON0.PNG, e
+    save/ICON1.PNG e save/ICON0.PNG dentro do first.dat.
+  - Conteúdo trocado: o que entra em cada destino é exatamente o arquivo
+    aprovado (mesmo SHA-256).
+  - first.dat: a releitura e a recuperação foram conferidas sem gravar nada.
+
+  O que ficou de fora: a recuperação dos arquivos da raiz da ISO só pode ser
+  testada aplicando de fato e restaurando, o que grava uma ISO de teste, e isso
+  não está autorizado. A ISO do Disco 1 continua intacta (md5 53eab298…).
+
+  Registros: o resultado está no handoff (seção "★★ DECISÃO DEFINITIVA"), no
+  STATUS, no DECISOES e no LEIA-ME da A3. Os relatórios da simulação ficaram em
+  ferramenta_a3/execucoes/simulacao_icones_D{1,2}_22NOV_f.json/.
+
+  PIC1 V2 e selos V5b continuam candidatos, sem aprovação e fora do manifesto.
+  Não mexi em imagens aprovadas nem no ZIP, e não recalculei percentuais.

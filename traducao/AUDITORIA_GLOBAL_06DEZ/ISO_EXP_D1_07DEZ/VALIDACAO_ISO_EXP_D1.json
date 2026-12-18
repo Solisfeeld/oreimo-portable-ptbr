@@ -1,0 +1,28 @@
+{
+ "nova": "build/iso_teste/Oreimo_D1_TESTE_EXP_E5_07dez.iso",
+ "ref": "entrega/Oreimo_Disco1_PTBR.iso",
+ "candidatas_E5_chaves": 86,
+ "chaves_22NOV_ap_D1": 337,
+ "arquivos": {
+  "/PSP_GAME": "DIFERENTE (2048 → 2048 bytes)",
+  "/PSP_GAME/ICON0.PNG": "DIFERENTE (14060 → 11539 bytes)",
+  "/PSP_GAME/INSDIR": "DIFERENTE (2048 → 2048 bytes)",
+  "/PSP_GAME/INSDIR/FONTE.PGF": "DIFERENTE (1476536 → 1476536 bytes)",
+  "/PSP_GAME/INSDIR/ICON0.PNG": "DIFERENTE (15756 → 14488 bytes)",
+  "/PSP_GAME/INSDIR/PIC1.PNG": "DIFERENTE (145806 → 150086 bytes)",
+  "/PSP_GAME/INSDIR/RES.DAT": "DIFERENTE (200425472 → 202156032 bytes)",
+  "/PSP_GAME/PIC1.PNG": "DIFERENTE (145806 → 150086 bytes)",
+  "/PSP_GAME/USRDIR": "DIFERENTE (2048 → 2048 bytes)",
+  "/PSP_GAME/USRDIR/envpsp.dat": "DIFERENTE (175876 → 175876 bytes)",
+  "/PSP_GAME/USRDIR/first.dat": "DIFERENTE (1742848 → 1744896 bytes)"
+ },
+ "arquivos_iguais": 22,
+ "folhas_diferentes": {
+  "GIM_MANIFESTO_APROVADO": 526,
+  "GIM_E5_OK": 228,
+  "OBJ_M7_CONHECIDO": 4,
+  "OUTRA_DIFERENTE": 4
+ },
+ "md5_nova": "1ea0b2ba2f9c3f636a0a50b812b26380",
+ "md5_entrega": "53eab2987b900657fc51d702f92518aa"
+}

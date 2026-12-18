@@ -1,0 +1,34 @@
+Mensagem do Mike, 07/12/2026, recebida após o relatório da auditoria de espaço e da continuidade pós-A6. Registro do conteúdo
+(resumo fiel por seção; os trechos entre aspas são literais).
+
+# OREIMO — OTIMIZAÇÃO DE ESPAÇO E CONTINUIDADE DAS ETAPAS E5–E13
+
+1. AUTORIZAÇÃO: "Autorizo a execução controlada das camadas 1 e 2 do PLANO_OTIMIZACAO_ESPACO.md."
+   Camada 1: remover saídas antigas de build comprovadamente regeneráveis e caches do Python; antes de remover cada diretório,
+   confirmar que não contém scripts exclusivos, traduções únicas, candidatas gráficas, intermediários necessários, resultados de
+   testes não preservados, referências usadas por ferramentas vigentes.
+   Camada 2: eliminar cópias comprovadamente idênticas sem perder conteúdo único. "Não basta conferir o hash." Conferir dependências
+   dos scripts, caminhos dos construtores, raízes isoladas das fases, testes de regressão, referências em documentos e manifestos,
+   possibilidade de reprodução das fases. "Se uma cópia for necessária em determinado caminho, preserve a compatibilidade desse
+   caminho." "Não utilize hard links indiscriminadamente para arquivos que possam ser modificados posteriormente." Registrar cada
+   remoção/substituição/deduplicação com caminho, tamanho, hash e localização da cópia preservada.
+   Protegidos: 4 ISOs originais, ISO de entrega do D1, 22NOV_ap, F14, D1_candidata_retomada, V4_INTEG_TESTE, backups das traduções,
+   histórico das decisões, imagens aprovadas, candidatas gráficas, referências do Figma, manifestos, A3, scripts oficiais, evidências
+   importantes do PPSSPP.
+   Camadas 3 e 4: NÃO autorizadas. Ollama: usado no projeto de tradução automática local (TranslateGemma, testes de revisão);
+   consultar ferramentas/tradutor_contextual/ e o histórico de novembro antes de classificá-lo; não remover modelos nem a ferramenta.
+2. VALIDAÇÃO: hashes dos protegidos; scripts encontram dependências; integridade dos backups; espaço recuperado; livre antes/depois;
+   economia prevista não realizada. "Não execute builds apenas para testar a limpeza."
+3. Depois, continuar imediatamente E5 (transparências) e as demais: paletas, franjas escuras, ESCOLHER/USAR?, NOVO, USOU!!,
+   indicadores de modo, Sim/Não, pendências gráficas, ORN120, ORN126, bd_thelp01, 14 degraus, cobertura dos dois discos.
+   "Preserve as decisões anteriores e não reconstrua recursos aprovados sem um defeito comprovado."
+4. TEXTO: A6 encerrada; 18 falas 104 aguardam revisão. Manter disponíveis para conferência: 18 falas, 2 linhas de depuração, 13
+   mudanças das Dicas, quebra manual, 6 títulos longos do D1, alterações do P08, 13 títulos do Álbum D2. As 43 unidades com PT sem
+   ST: investigar histórico e causa; "Não marque automaticamente essas unidades como aprovadas. Determine o estado editorial correto
+   com base nos registros existentes."
+5. ORN149: esclarecer a aparente contradição (visto no PPSSPP em software 1× e OpenGL 2× × "teste não feito"): falta novo teste
+   técnico, outra variante, confirmação em condição específica ou só a avaliação visual do Mike? Não repetir testes já comprovados.
+6. ISO: "Ainda não execute a construção da nova ISO." Preparar correções e reunir candidatas que dependem de aprovação; concentrar
+   numa construção de teste bem planejada, sem várias ISOs quase idênticas.
+7. DOCUMENTAÇÃO: STATUS, CHECKPOINT, HANDOFF, REPASSE, PROMPT_RETOMADA, índice, indicadores; progresso por disco e por área;
+   preparado ≠ integrado; simulação ≠ teste no PPSSPP. Trabalhar autonomamente; prioridade: conclusão integral dos dois discos.

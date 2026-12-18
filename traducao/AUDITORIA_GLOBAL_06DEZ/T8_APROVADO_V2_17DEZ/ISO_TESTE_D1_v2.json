@@ -1,0 +1,27 @@
+{
+ "disco": 1,
+ "base": "entrega/Oreimo_Disco1_PTBR.iso",
+ "md5_base": "1ea0b2ba2f9c3f636a0a50b812b26380",
+ "saida": "build/iso_teste/Oreimo_D1_TESTE_T8_DICAS_17dez_v2.iso",
+ "md5_saida": "b676d4c66c0b9c6225f20ae7e08831ac",
+ "envpsp_oficial_reproduz_base": true,
+ "trocados": {
+  "/PSP_GAME/USRDIR/envpsp.dat": {
+   "sha256_base": "c715eeb40d046ba30e73e8d1fe588b63225388f71bcd5667229e541c6f09cd4b",
+   "sha256_teste": "1fb9369402f222631402d85f8a149aeec99164dab9c1df08472e1740a5091d52",
+   "bytes": 175822
+  },
+  "/PSP_GAME/SYSDIR/EBOOT.BIN": {
+   "sha256_base": "6bbaae847c6b353b6341d2edc27e7beb4d317ef744703152d328953457f8613e",
+   "sha256_teste": "47b3286af815d73684a34dfb1cbe99e91d7d67707ecc74feac44031e5c0aea77",
+   "bytes": 3524608
+  }
+ },
+ "outros_arquivos_iguais": 26,
+ "iso_grow": {
+  "grown": [],
+  "moved": [],
+  "reclaimed": [],
+  "image_grew_by": 0
+ }
+}

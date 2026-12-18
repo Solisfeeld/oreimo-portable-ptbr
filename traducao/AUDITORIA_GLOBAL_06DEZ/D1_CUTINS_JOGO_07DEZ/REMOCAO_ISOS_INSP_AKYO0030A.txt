@@ -1,0 +1,11 @@
+Remoção 07/12/2026 (autorizada no item 10 do pedido 'continuidade pós-ISO EXP do D1'):
+Testes sw1x (s60) e OpenGL 2x (s61) concluídos; evidências em sw1x/, gl2x_AKYO0030A/, texturas_insp/; vídeos em build/ppsspp/config/ppsspp/PSP/VIDEO/ (nomes nos VIDEO.txt das sessões s61).
+Reprodutibilidade: reconstrução da EXP pelo mesmo comando -> md5 61cd33ea... idêntico (cópia REPRO apagada em seguida).
+Comando: build/venv/bin/python traducao/AUDITORIA_GLOBAL_06DEZ/scripts/iso_inspecao_pasta_07dez.py <ISO base> AKYO_0030A build/iso_teste/Oreimo_D1_INSP_PASTA_AKYO0030A_<X>_07dez.iso
+Bases: JP = ISO original JP Disc 1; ENTREGA = entrega/Oreimo_Disco1_PTBR.iso; EXP = build/iso_teste/Oreimo_D1_TESTE_EXP_E5_07dez.iso
+ecb962004e612ffff02d2d660d6d5ff2  build/iso_teste/Oreimo_D1_INSP_PASTA_AKYO0030A_ENTREGA_07dez.iso
+61cd33ea3dad871b3340fa9680caa006  build/iso_teste/Oreimo_D1_INSP_PASTA_AKYO0030A_EXP_07dez.iso
+cf77e64b9e836993a913a40d7d770887  build/iso_teste/Oreimo_D1_INSP_PASTA_AKYO0030A_JP_07dez.iso
+
+Acréscimo 07/12/2026 (noite 4): as 3 ISOs foram reconstruídas pelo mesmo comando para as sessões s72–s77 (janela de Record 118), com md5 idêntico ao acima.
+Testes concluídos, evidências em janela118/. Apagadas de novo no fim.
