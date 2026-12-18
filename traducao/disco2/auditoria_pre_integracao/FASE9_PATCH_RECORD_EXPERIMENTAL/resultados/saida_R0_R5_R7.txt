@@ -1,0 +1,59 @@
+== R0 identidade sem PT
+R0 disco 1 oficial     : build_obj 300/300, build_scene sem PT 300/300 idênticas à JP []
+R0 disco 1 experimental: build_obj 300/300, build_scene sem PT 300/300 idênticas à JP []
+R0 disco 2 oficial     : build_obj 269/269, build_scene sem PT 269/269 idênticas à JP []
+R0 disco 2 experimental: build_obj 269/269, build_scene sem PT 269/269 idênticas à JP []
+== R1 formato do 1301
+R1 disco 1: {'n=2': 28, 'tamanho=48': 28, 'contagem >0': 147, 'contagem 0': 7, 'n=1': 98, 'tamanho=32': 98}; problemas de formato: []
+R1 disco 2: {'n=2': 23, 'tamanho=48': 23, 'contagem >0': 81, 'n=1': 38, 'tamanho=32': 38, 'contagem 0': 3}; problemas de formato: []
+== R2 inserções sintéticas
+R2 oficial:
+    cenario=antes_da_janela      115/180 byte a byte · reversão 180/180
+    cenario=combinado            3/187 byte a byte · reversão 187/187
+    cenario=dentro_fim           0/187 byte a byte · reversão 187/187
+    cenario=dentro_inicio        0/187 byte a byte · reversão 187/187
+    cenario=logo_apos_janela     65/186 byte a byte · reversão 186/186
+    cenario=no_ramo              43/237 byte a byte · reversão 237/237
+    cenario=sobreposicao         0/5 byte a byte · reversão 5/5
+    contagem_zero                10/75 byte a byte · reversão 75/75
+    janela_sobreposta            4/40 byte a byte · reversão 40/40
+    n_opcoes=1                   188/809 byte a byte · reversão 809/809
+    n_opcoes=2                   38/360 byte a byte · reversão 360/360
+    record_repetido              4/14 byte a byte · reversão 14/14
+    todos                        226/1169 byte a byte · reversão 1169/1169
+R2 experimental:
+    cenario=antes_da_janela      180/180 byte a byte · reversão 180/180
+    cenario=combinado            187/187 byte a byte · reversão 187/187
+    cenario=dentro_fim           187/187 byte a byte · reversão 187/187
+    cenario=dentro_inicio        187/187 byte a byte · reversão 187/187
+    cenario=logo_apos_janela     186/186 byte a byte · reversão 186/186
+    cenario=no_ramo              237/237 byte a byte · reversão 237/237
+    cenario=sobreposicao         5/5 byte a byte · reversão 5/5
+    contagem_zero                75/75 byte a byte · reversão 75/75
+    janela_sobreposta            40/40 byte a byte · reversão 40/40
+    n_opcoes=1                   809/809 byte a byte · reversão 809/809
+    n_opcoes=2                   360/360 byte a byte · reversão 360/360
+    record_repetido              14/14 byte a byte · reversão 14/14
+    todos                        1169/1169 byte a byte · reversão 1169/1169
+R2 janelas sobrepostas (experimental): regra da soma 5/5
+== R3 gabarito EN
+R3 gabarito EN (Disco 1): 36 cenas em que o EN só inseriu continuações; 9 reestruturadas (fora)
+    oficial      702: 91/91 · 1301: 11/14 · 1400: 17/19
+    experimental 702: 91/91 · 1301: 14/14 · 1400: 17/19
+== R4/R5/R7 emitido, alcance e identidade com a Fase 8
+R4 disco 1: {'sem arquivo de cena': 1, 'reproduz o emitido com o oficial': 299, 'campos conferidos: 702': 1011, 'campos conferidos: 1400': 292, 'campos conferidos: 1301 opções': 148, 'cenas que mudam': 4}
+    oficial      inconsistências: 4 [('BKIR_0107A', 217, '1301 op2 destino', 465, 466), ('CKUR_0178A', 33, '1301 op1 contagem', 4, 3), ('EMAN_0015A', 161, '1301 op1 contagem', 5, 6), ('EMAN_0041A', 94, '1301 op1 contagem', 6, 7)]
+    experimental inconsistências: 0 []
+R4 disco 2: {'reproduz o emitido com o oficial': 269, 'campos conferidos: 702': 458, 'campos conferidos: 1301 opções': 84, 'campos conferidos: 1400': 103, 'cenas que mudam': 1}
+    oficial      inconsistências: 1 [('_GSEN_0024A', 184, '1301 op2 destino', 250, 251)]
+    experimental inconsistências: 0 []
+R5 campos alterados (experimental × emitido hoje):
+    disco 1 BKIR_0107A bloco emitido 217 (tipo 1301) opção 2 destino: 465 → 466 | offset no bloco +26, no OBJ 13146 | bytes d1010000 → d2010000 (1 byte(s) diferente(s))
+    disco 1 CKUR_0178A bloco emitido 33 (tipo 1301) opção 1 contagem: 4 → 3 | offset no bloco +18, no OBJ 2466 | bytes 04000000 → 03000000 (1 byte(s) diferente(s))
+    disco 1 EMAN_0015A bloco emitido 161 (tipo 1301) opção 1 contagem: 5 → 6 | offset no bloco +18, no OBJ 8834 | bytes 05000000 → 06000000 (1 byte(s) diferente(s))
+    disco 1 EMAN_0041A bloco emitido 94 (tipo 1301) opção 1 contagem: 6 → 7 | offset no bloco +18, no OBJ 5810 | bytes 06000000 → 07000000 (1 byte(s) diferente(s))
+    disco 2 _GSEN_0024A bloco emitido 185 (tipo 1301) opção 2 destino: 250 → 251 | offset no bloco +26, no OBJ 18122 | bytes fa000000 → fb000000 (1 byte(s) diferente(s))
+R5 previsto 5 campos; encontrados 5; não previstos: []; faltando: []
+R7 _GSEN_0024A experimental == OBJ da ISO experimental testada no PPSSPP (Fase 8): True
+
+FALHAS DO EXPERIMENTAL: 0 []

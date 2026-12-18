@@ -1,0 +1,340 @@
+{
+ "iso": "/home/mike/Documentos/Oreimo/build/iso_teste/Oreimo_D2_f7_inspecao__DSAO_0031A.iso",
+ "cenas": {
+  "_AKYO_0000A": {
+   "esperadas": 13,
+   "caixas": [
+    {
+     "ordem": 0,
+     "bloco": 19,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 19,
+     "largura_max": 408,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [],
+     "continuacao": false,
+     "texto": "Kaori「Primeira pergunta—diga o nome verdadeiro＿da sua namorada.」",
+     "captura": "000__AKYO_0000A_b019.png",
+     "t": 88.4
+    },
+    {
+     "ordem": 1,
+     "bloco": 20,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 20,
+     "largura_max": 88,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "é"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「Isso é—」",
+     "captura": "001__AKYO_0000A_b020.png",
+     "t": 91.0
+    },
+    {
+     "ordem": 2,
+     "bloco": 25,
+     "status": "PULADA"
+    },
+    {
+     "ordem": 3,
+     "bloco": 29,
+     "status": "PULADA"
+    },
+    {
+     "ordem": 4,
+     "bloco": 34,
+     "status": "PULADA"
+    },
+    {
+     "ordem": 5,
+     "bloco": 38,
+     "status": "PULADA"
+    },
+    {
+     "ordem": 6,
+     "bloco": 39,
+     "status": "PULADA"
+    },
+    {
+     "ordem": 7,
+     "bloco": 43,
+     "status": "PULADA"
+    },
+    {
+     "ordem": 8,
+     "bloco": 55,
+     "status": "ok_apos_pulo",
+     "estavel": true,
+     "oraculo": 55,
+     "largura_max": 265,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [],
+     "continuacao": false,
+     "texto": "Kaori「Que pena, acabou o tempo.」",
+     "captura": "008__AKYO_0000A_b055.png",
+     "t": 107.5
+    },
+    {
+     "ordem": 9,
+     "bloco": 56,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 56,
+     "largura_max": 191,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ã"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「Hã......? Pe-pera——」",
+     "captura": "009__AKYO_0000A_b056.png",
+     "t": 110.1
+    },
+    {
+     "ordem": 10,
+     "bloco": 57,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 57,
+     "largura_max": 142,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [],
+     "continuacao": false,
+     "texto": "Kaori「Tarde demais.」",
+     "captura": "010__AKYO_0000A_b057.png",
+     "t": 126.2
+    },
+    {
+     "ordem": 11,
+     "bloco": 70,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 22,
+     "largura_max": 479,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ê"
+     ],
+     "continuacao": false,
+     "texto": "Kaori「Segunda pergunta — diga as três medidas da Saori.」",
+     "captura": "011__AKYO_0000A_b070.png",
+     "t": 148.6
+    },
+    {
+     "ordem": 12,
+     "bloco": 71,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 28,
+     "largura_max": 234,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "だ",
+      "ど",
+      "な",
+      "よ",
+      "ん",
+      "イ",
+      "ク",
+      "ズ",
+      "セ",
+      "ハ",
+      "ラ"
+     ],
+     "continuacao": false,
+     "texto": "京介「どんなセクハラクイズだよ」",
+     "captura": "012__AKYO_0000A_b071.png",
+     "t": 155.2
+    }
+   ],
+   "divergencias": [
+    {
+     "esperado": 25,
+     "motor": 55
+    }
+   ],
+   "sem_oraculo": 2,
+   "sincronizacao": {
+    "oraculo": 19,
+    "ordem_inicial": 0,
+    "s": 0.0
+   },
+   "avancos_extras": [
+    {
+     "bloco": 25,
+     "extras": 1
+    },
+    {
+     "bloco": 57,
+     "extras": 1
+    },
+    {
+     "bloco": 70,
+     "extras": 1
+    }
+   ],
+   "resumo": "5/13 confirmadas pelo oráculo, 2 inconclusivas, problemas: [25, 29, 34, 38, 39, 43]",
+   "resultado": "REPROVADO"
+  }
+ },
+ "inicializacao": "OK",
+ "eventos": [
+  [
+   61.0,
+   "START (pular vídeo/logos)"
+  ],
+  [
+   76.1,
+   "START (pular vídeo/logos)"
+  ],
+  [
+   76.8,
+   "titulo_reconhecido",
+   0.0128
+  ],
+  [
+   76.8,
+   "○ (Initial start)"
+  ],
+  [
+   81.5,
+   "1a_fala_carregada_na_RAM"
+  ],
+  [
+   84.8,
+   "partida_iniciada"
+  ],
+  [
+   84.8,
+   "inicializacao",
+   "OK"
+  ],
+  [
+   104.8,
+   "circle_extra",
+   "_AKYO_0000A",
+   25,
+   20
+  ],
+  [
+   124.0,
+   "circle_extra",
+   "_AKYO_0000A",
+   57,
+   56
+  ],
+  [
+   140.0,
+   "circle_extra",
+   "_AKYO_0000A",
+   70,
+   57
+  ]
+ ],
+ "diferencas_px_amostra": [
+  162,
+  130,
+  175,
+  102,
+  0,
+  0,
+  0,
+  22,
+  20,
+  18,
+  14,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  287,
+  157,
+  51,
+  0,
+  24,
+  32,
+  87,
+  97,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  197,
+  26,
+  58,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  8616,
+  14180,
+  13342,
+  11886,
+  95,
+  129,
+  144,
+  118,
+  151,
+  114,
+  123,
+  128,
+  0,
+  0,
+  122,
+  156,
+  167,
+  163,
+  182,
+  130,
+  190,
+  189,
+  186,
+  136,
+  182,
+  118,
+  0
+ ],
+ "duracao_s": 155.9
+}

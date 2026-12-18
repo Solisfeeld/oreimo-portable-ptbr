@@ -1,0 +1,174 @@
+{
+ "execucao": "f13__DSAO_0019A_M1",
+ "iso_sha256": "33c7d77778a3ed5ebda650b33e7c3b43a5d7b90ca08b4a7931b5387c2781599e",
+ "fim": "ate",
+ "duracao_s": 83.1,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-10_09:44:07; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-10_09:46:54",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [],
+ "escolhas": [],
+ "replicas": [],
+ "trilha": {
+  "_DSAO_0019A": [
+   24,
+   30,
+   36,
+   38,
+   44,
+   46,
+   48,
+   54,
+   56,
+   62,
+   65,
+   68,
+   70,
+   72,
+   73,
+   74,
+   80,
+   81,
+   82,
+   83,
+   85,
+   86,
+   88,
+   92,
+   93,
+   95,
+   96,
+   97,
+   103,
+   105,
+   111,
+   112,
+   114,
+   116,
+   122,
+   124,
+   126
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_DSAO_0019A",
+   "bloco": 122,
+   "esq": 22,
+   "dir": 352,
+   "janela_1301": null
+  },
+  {
+   "cena": "_DSAO_0019A",
+   "bloco": 124,
+   "esq": 22,
+   "dir": 352,
+   "janela_1301": null
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_DSAO_0019A",
+   "idx_jp": 124,
+   "tipo": "alterada_f13",
+   "blocos": [
+    124
+   ],
+   "caixas": [
+    {
+     "bloco": 124,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "p/0001__DSAO_0019A_b0124.png",
+     "estavel": false,
+     "medida": {
+      "locutor": "Kaori",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 339,
+        "x_fim_previsto": 340.1,
+        "desvio_bruto_px": -1.1,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": -1.5,
+        "espacos_previstos": 6,
+        "espacos_alinhados": 6,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 189,
+        "x_fim_previsto": 189.6,
+        "desvio_bruto_px": -0.6,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -0.2,
+        "espacos_previstos": 2,
+        "espacos_alinhados": 2,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 34
+     },
+     "placa": {
+      "locutor_obj": "Kaori",
+      "dif_outra_caixa_da_mesma_fala": null,
+      "pixels_nome": 0,
+      "dif_min_mesmo_locutor": null,
+      "bloco_mais_parecido_mesmo_locutor": null,
+      "dif_min_outro_locutor": 34,
+      "confere": false
+     },
+     "ultimo_quadro": "u/0001__DSAO_0019A_b0124.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Kaori",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "erro": "linha sem tinta"
+       },
+       {
+        "linha": 2,
+        "erro": "linha sem tinta"
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 0
+     },
+     "captura_estavel_incompleta": {
+      "captura": "c/0001__DSAO_0019A_b0124.png",
+      "medida": {
+       "locutor": "Kaori",
+       "fala": true,
+       "linhas_previstas": 2,
+       "linhas": [
+        {
+         "linha": 1,
+         "erro": "linha sem tinta"
+        },
+        {
+         "linha": 2,
+         "erro": "linha sem tinta"
+        }
+       ],
+       "ok": false,
+       "assinatura_placa": 0
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

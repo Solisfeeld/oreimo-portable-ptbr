@@ -1,0 +1,488 @@
+# CENA DSAO_0055A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・作戦実行の成否報告でござる
+EN: Saori Route ・ Plan Execution Report
+HB: Rota Saori ・ Relatório de Execução do Plano
+ES: Ruta de Saori · Informe De Ejecución Del Plan
+PT: Rota Saori · Do relatório sobre o resultado da operação
+NT: reaproveitado de DSAO_0045A@1
+ST: ok
+
+@23 fala id=18107 locutor=沙織 alinh=id
+JP: そこまで仰るなら、京介氏の考えをお聞かせ願いましょうか？
+EN: Saori「If you're willing to go that far, shall I listen to what＿you have to say?」
+HB: Saori「Se você está disposto a ir tão longe, devo ouvir＿o que você tem a dizer?」
+ES: 「Si estás dispuesto a llegar tan lejos, ¿escucharé lo＿que tienes que decir?」
+PT: Se insiste tanto, poderia me contar o que Kyousuke-shi tem em mente?
+ST: ok
+
+@24 fala id=18108 locutor=沙織 alinh=id
+JP: 言っておきますが、今度ばかりはおふざけは許しませぬぞ
+EN: Saori「Though I'm warning you, I shan't forgive any joking＿around.」
+HB: Saori「Embora eu esteja avisando, não vou perdoar＿qualquer brincadeira.」
+ES: 「Aunque te advierto, no perdonaré ninguna broma.」
+PT: Mas já aviso: desta vez, não admitirei brincadeiras.
+ST: ok
+
+@25 fala id=15440 locutor=京介 alinh=id
+JP: も、もちろんだ
+EN: Kyousuke「I-I won't.」
+HB: Kyousuke「E-Eu não vou.」
+ES: 「N-No lo haré.」
+PT: C-claro.
+ST: ok
+
+@27 narracao id=8277 alinh=id
+JP: 沙織のやつ、マジになってやがる……
+EN: She's become serious...
+HB: Ela ficou séria...
+ES: Se ha puesto seria...
+PT: A Saori tá falando sério...
+ST: ok
+
+@28 narracao id=8278 alinh=id
+JP: ここは少しガス抜きをしておいた方がいいか？
+EN: Should I try to lighten the mood a bit?
+HB: Devo tentar aliviar um pouco o clima?
+ES: ¿Debería intentar aligerar el ambiente un poco?
+PT: Será que é melhor aliviar um pouco o clima?
+ST: ok
+
+@29 narracao id=8279 alinh=id
+JP: いや、せっかく真剣になってるのに、余計なことは言わない方がいいな
+EN: No, I finally managed to get focused, I shouldn't say＿anything unnecessary.
+HB: Não, finalmente consegui me concentrar, não devo＿dizer nada desnecessário.
+ES: No, finalmente logré concentrarme, no debería decir nada＿innecesario.
+PT: Não; agora que ela tá levando a sério, é melhor não falar besteira.
+ST: ok
+
+@31 fala id=15441 locutor=京介 alinh=id
+JP: 友達が困ってるんだから、ふざけるわけがないだろ？
+EN: Kyousuke「I have no reason to joke around when my friend is＿having troubles.」
+HB: Kyousuke「Não tenho motivos para brincar quando minha amiga＿está tendo problemas.」
+ES: 「No tengo razón para bromear cuando mi amiga está＿pasando por problemas.」
+PT: Uma amiga tá com problema; não tem como eu ficar de brincadeira, né?
+ST: ok
+
+@37 fala id=18109 locutor=沙織 alinh=id
+JP: はは、そう面と向かって言われると、照れ臭いでござるよ
+EN: Saori「Haha, the way you face me and say that, I'm feeling＿awkward!」
+HB: Saori「Haha, o jeito que você me encara e diz isso,＿estou me sentindo estranha!」
+ES: 「Jaja, la forma en que me miras y dices eso, ¡me hace sentir＿incómoda!」
+PT: Haha, ouvir isso assim, cara a cara, deixa a gente sem jeito.
+ST: ok
+
+@43 fala id=18110 locutor=沙織 alinh=id
+JP: ……それで策とは？
+EN: Saori「So, what's the plan?」
+HB: Saori「Então qual é o plano?」
+ES: 「Entonces, ¿cuál es el plan?」
+PT: ......E qual é o plano?
+ST: ok
+
+@46 fala id=13276 locutor=京介 alinh=id
+JP: 確かに、おまえから婚約解消はできないかもしれねえ
+EN: Kyousuke「You may indeed be unable to cancel the＿engagement.」
+HB: Kyousuke「Você pode realmente ser incapaz de cancelar o＿noivado.」
+ES: 「Puede que de hecho seas incapaz de cancelar＿el compromiso.」
+PT: É verdade, talvez você não possa desfazer o noivado.
+ST: ok
+
+@47 fala id=13277 locutor=京介 alinh=id
+JP: けど、向こうからだったら……？
+EN: Kyousuke「But, how about the other side?」
+HB: Kyousuke「Mas, e o outro lado?」
+ES: 「Pero, ¿qué tal el otro lado?」
+PT: Mas, se partir do outro lado...?
+ST: ok
+
+@53 fala id=17563 locutor=沙織 alinh=id
+JP: と、言いますと……？
+EN: Saori「Which means...?」
+HB: Saori「O que significa...?」
+ES: 「¿Lo que significa...?」
+PT: Como assim...?
+ST: ok
+
+@55 narracao id=8280 alinh=id
+JP: 俺は駅で聞いた通行人の会話を思い出していた
+EN: I remembered about those guys I heard at the＿station.
+HB: Eu me lembrei dos caras que ouvi na estação.
+ES: Recordé a esos tipos que escuché en la estación.
+PT: Lembrei da conversa dos pedestres que ouvi na estação.
+ST: ok
+
+@56 narracao id=8281 alinh=id
+JP: 最初に聞いたときは──
+EN: When I heard them, at first I was thinking...
+HB: Quando os ouvi, a princípio pensei...
+ES: Cuando los escuché, al principio estaba pensando...
+PT: Na primeira vez que ouvi,
+ST: ok
+
+@57 narracao id=8282 alinh=id
+JP: 『こいつら沙織の前で何言ってやがる！』と思ったものだ
+EN: "What are they saying in front of Saori!"
+HB: "O que eles estão dizendo na frente de Saori!"
+ES: «¡Qué están diciendo frente a Saori!»
+PT: pensei: "o que esses caras tão falando na frente da Saori!"
+ST: ok
+
+@58 narracao id=8283 alinh=id
+JP: しかし、今思うと神からの助言だったのかもしれねえ
+EN: But now that I think about it, it may have been a＿sign from God.
+HB: Mas agora que penso nisso, pode ter sido um sinal＿de Deus.
+ES: Pero ahora que lo pienso, puede haber sido una señal de Dios.
+PT: Mas, pensando agora, talvez tenha sido um conselho dos céus.
+ST: ok
+
+@60 fala id=13278 locutor=京介 alinh=id
+JP: 相手はリア充だ！
+EN: Kyousuke「Your fiance is a normal!」
+HB: Kyousuke「Seu noivo é normal!」
+ES: 「¡Tu prometido es un normal!」
+PT: O cara é de vida resolvida!
+NT: リア充 = 'de vida resolvida' (como em DSAO_0045A @34); lógica torta proposital do Kyousuke.
+ST: ok
+
+@66 fala id=17564 locutor=沙織 alinh=id
+JP: ……………………は？
+EN: Saori「......Huh?」
+HB: Saori「......Huh?」
+ES: 「......¿Huh?」
+PT: ........................Hã?
+ST: ok
+
+@67 fala id=13279 locutor=京介 alinh=id
+JP: その婚約者には、リア充がお似合いだ！
+EN: Kyousuke「Your fiance is matching for a normal!」
+HB: Kyousuke「Seu noivo está correspondendo a um normal!」
+ES: 「¡Tu prometido está igualando con un normal!」
+PT: Pra esse noivo, combina alguém de vida resolvida!
+ST: ok
+
+@68 fala id=13280 locutor=京介 alinh=id
+JP: そして、今の沙織はリアルを充実してねえ！
+EN: Kyousuke「And right now, Saori isn't behaving like one!」
+HB: Kyousuke「E agora, Saori não está se comportando como um!」
+ES: 「¡Y en este momento, Saori no se está comportando como＿uno!」
+PT: E a Saori, agora, não tá com a vida real nada resolvida!
+ST: ok
+
+@69 fala id=13281 locutor=京介 alinh=id
+JP: 婚約者には不釣り合いってことだ！
+EN: Kyousuke「You're mismatched for your fiance!」
+HB: Kyousuke「Você é incompatível com seu noivo!」
+ES: 「¡Estás desemparejada con tu prometido!」
+PT: Ou seja, não combina com o noivo!
+ST: ok
+
+@75 fala id=17565 locutor=沙織 alinh=id
+JP: えーと……京介氏……
+EN: Saori「Err... Kyousuke-shi...」
+HB: Saori「Err... Kyousuke-shi...」
+ES: 「Em... Kyousuke-shi...」
+PT: Hã... Kyousuke-shi...
+ST: ok
+
+@76 fala id=17566 locutor=沙織 alinh=id
+JP: ……それは違うのでござらんか……？
+EN: Saori「...Aren't you mistaken...?」
+HB: Saori「...Você não está enganado...?」
+ES: 「...¿No estás equivocado...?」
+PT: ......Isso não está errado...?
+ST: ok
+
+@77 fala id=13282 locutor=京介 alinh=id
+JP: そ、そうか……？
+EN: Kyousuke「A-Am I...?」
+HB: Kyousuke「E-Eu estou...?」
+ES: 「¿E-Estoy...?」
+PT: T-tá...?
+ST: ok
+
+@78 narracao id=8284 alinh=id
+JP: 言われてみれば、観点がズレてるかもしれない……か？
+EN: Maybe I failed to express my point with how I said＿it...
+HB: Talvez eu tenha falhado em expressar meu ponto de＿vista com a forma como o disse...
+ES: ¿Quizás fallé en expresar mi punto con la forma en que lo dije...
+PT: Pensando bem, talvez o ponto de vista esteja meio torto... será?
+ST: ok
+
+@79 narracao id=8286 alinh=id
+JP: フ……俺としたことが、少し言葉を選び間違えちまったようだぜ
+EN: Hm... Seems like the words I picked weren't＿appropriate.
+HB: Hm... Parece que as palavras que escolhi não eram＿apropriadas.
+ES: Hm... Parece que las palabras que elegí no fueron＿las apropiadas.
+PT: Hmph... logo eu, parece que escolhi as palavras um pouco errado.
+ST: ok
+
+@80 fala id=13283 locutor=京介 alinh=id
+JP: じゃあ、こういうのはどうだ？
+EN: Kyousuke「Then how about this?」
+HB: Kyousuke「Então que tal isso?」
+ES: 「Entonces, ¿qué tal esto?」
+PT: Então, que tal assim?
+ST: ok
+
+@81 fala id=13284 locutor=京介 alinh=id
+JP: おまえが真性オタだってこと、婚約者にわからせる
+EN: Kyousuke「You are an otaku through and through. Make your＿fiance understand that.」
+HB: Kyousuke「Você é uma otaku por completo. Faça seu noivo＿entender isso.」
+ES: 「Eres una otaku de pies a cabeza. Haz que tu prometido＿entienda eso.」
+PT: Fazer o noivo perceber que você é otaku de raiz.
+ST: ok
+
+@87 fala id=13285 locutor=京介 alinh=id
+JP: 相手はオタクに理解が無いんだから、沙織の言うことは半分もわかんねえはずだ
+EN: Kyousuke「He doesn't understand otaku, so he won't get half of＿what you say.」
+HB: Kyousuke「Ele não entende otaku, então não vai entender＿metade do que você diz.」
+ES: 「Él no entiende a los otakus, así que no entenderá ni＿la mitad de lo que dices.」
+PT: Como o cara não entende nada de otaku, não vai compreender nem metade do que a Saori disser.
+ST: ok
+
+@88 fala id=13286 locutor=京介 alinh=id
+JP: そうなれば、察しがついて向こうから婚約を撤回する可能性もあるんじゃねーの？
+EN: Kyousuke「If you do that, isn't there a chance that in light of it,＿your fiance will cancel the engagement on his side?」
+HB: Kyousuke「Se você fizer isso, não há chance de que, diante＿disso, seu noivo cancele o noivado do lado dele?」
+ES: 「Si haces eso, ¿no hay una posibilidad de que, a la luz＿de eso, tu prometido cancele el compromiso por su lado?」
+PT: Aí ele vai se tocar, e não tem uma chance de ele mesmo desistir do noivado?
+ST: ok
+
+@89 fala id=17567 locutor=沙織 alinh=id
+JP: ふむ……
+EN: Saori「Hm...」
+HB: Saori「Hm...」
+ES: 「Hm...」
+PT: Hum...
+ST: ok
+
+@95 fala id=17568 locutor=沙織 alinh=id
+JP: なるほど。京介氏もなかなか策士ですな
+EN: Saori「I see. Kyousuke-shi's quite the tactician.」
+HB: Saori「Entendo. Kyousuke-shi é um estrategista.」
+ES: 「Ya veo. Kyousuke-shi es todo un estratega.」
+PT: Entendo. Kyousuke-shi também é um belo estrategista.
+ST: ok
+
+@101 fala id=17569 locutor=沙織 alinh=id
+JP: しかし、うまくいくかどうか……
+EN: Saori「But I wonder if it'd go well...」
+HB: Saori「Mas pergunto-me se correria tudo bem...」
+ES: 「Pero me pregunto si saldría bien...」
+PT: Porém, se vai dar certo...
+ST: ok
+
+@102 fala id=13287 locutor=京介 alinh=id
+JP: 気持ちはよくわかる。もし次やって失敗したら、さすがにへこたれるわな
+EN: Kyousuke「I understand how you feel, should this fail, you＿would lose heart indeed.」
+HB: Kyousuke「Eu entendo como você se sente, se isso falhar,＿você realmente perderá o ânimo.」
+ES: 「Entiendo cómo te sientes, si esto fallara, de hecho perderías＿el ánimo.」
+PT: Entendo bem o que você sente. Se tentar de novo e falhar, aí é de desanimar mesmo.
+ST: ok
+
+@103 fala id=13288 locutor=京介 alinh=id
+JP: でも、俺は二回やって駄目だったけど三回目で成功したんだぜ？
+EN: Kyousuke「But, even if I myself failed twice, third time was the＿charm.」
+HB: Kyousuke「Mas, mesmo que eu mesmo tenha falhado duas vezes,＿a terceira vez foi o encanto.」
+ES: 「Pero, incluso si yo mismo fallé dos veces, a la tercera fue＿la vencida.」
+PT: Mas eu tentei duas vezes e não deu, e na terceira consegui, sabia?
+ST: ok
+
+@109 fala id=17570 locutor=沙織 alinh=id
+JP: 京介氏も？
+EN: Saori「You failed?」
+HB: Saori「Você falhou?」
+ES: 「¿Fallaste?」
+PT: Kyousuke-shi também?
+ST: ok
+
+@110 fala id=13289 locutor=京介 alinh=id
+JP: 一回目は電話、二回目はチャット
+EN: Kyousuke「The fist time was the phone call, the second time＿was the chat.」
+HB: Kyousuke「A primeira vez foi o telefonema, a segunda vez foi＿o chat.」
+ES: 「La primera vez fue la llamada telefónica, la segunda vez fue＿el chat.」
+PT: A primeira foi por telefone; a segunda, pelo chat.
+ST: ok
+
+@111 fala id=13290 locutor=京介 alinh=id
+JP: 三回目は黒猫のお使いを代わって、ようやく目的に辿りつけたんだ
+EN: Kyousuke「And on the third time, by taking Kuroneko's place, I＿managed to reach my goal at last.」
+HB: Kyousuke「E na terceira vez, tomando o lugar de Kuroneko,＿consegui finalmente atingir meu objetivo.」
+ES: 「Y a la tercera vez, tomando el lugar de Kuroneko, logré＿alcanzar mi objetivo al fin.」
+PT: Na terceira, fui fazer o favor no lugar da Kuroneko e, enfim, cheguei aonde queria.
+ST: ok
+
+@117 fala id=17571 locutor=沙織 alinh=id
+JP: あ……
+EN: Saori「Ah...」
+HB: Saori「Ah...」
+ES: 「Ah...」
+PT: Ah...
+ST: ok
+
+@118 narracao id=8287 alinh=id
+JP: 察しのいい沙織は気付いたようだな？
+EN: Seems like the smart Saori caught on.
+HB: Parece que a esperta Saori pegou o jeito.
+ES: Parece que la inteligente Saori se dio cuenta.
+PT: A Saori, esperta como é, parece que percebeu.
+ST: ok
+
+@119 narracao id=8288 alinh=id
+JP: 不審な沙織から悩みを聞き出すため、俺は三度の挑戦をした
+EN: To hear what was the cause of her awkwardness, I＿had to try three times.
+HB: Para saber qual foi a causa de seu desconforto,＿eu tive que tentar três vezes.
+ES: Para escuchar cuál era la causa de su incomodidad, tuve＿que intentar tres veces.
+PT: Pra arrancar da Saori, que andava estranha, o que a afligia, eu tentei três vezes.
+ST: ok
+
+@120 narracao id=8289 alinh=id
+JP: 仏の顔も三度までと、桐乃に奮起づけられてここまできたのだから……
+EN: I even went through Kirino's prying without＿flinching.
+HB: Cheguei até a bisbilhotar o Kirino sem vacilar.
+ES: Incluso pasé por las intromisiones de Kirino sin inmutarme.
+PT: Foi a Kirino que me botou pilha com aquele "nem Buda aguenta mais de três vezes", e assim cheguei até aqui...
+NT: Referência a DSAO_0023A @103 (仏の顔も三度まで).
+ST: ok
+
+@126 fala id=17572 locutor=沙織 alinh=id
+JP: ……わかりました
+EN: Saori「I understand.」
+HB: Saori「Eu entendo.」
+ES: 「Entiendo.」
+PT: ......Entendido.
+ST: ok
+
+@127 fala id=17573 locutor=沙織 alinh=id
+JP: 自分が嫌われるためのことだと思うと、若干気が引けたりもしますが──
+EN: Saori「I feel a bit awkward about acting in order to be＿disliked...」
+HB: Saori「Eu me sinto um pouco constrangida em agir para＿ser odiada...」
+ES: 「Me siento un poco incómoda actuando para ser＿desagradable...」
+PT: Fazer algo para ser detestada me deixa um pouco receosa, mas—
+ST: ok
+
+@133 fala id=17574 locutor=沙織 alinh=id
+JP: 自分が自分でいるため、拙者を貫いてくるでござる
+EN: Saori「But if I want to stay who I am, I'll stick with it.」
+HB: Saori「Mas se eu quiser continuar sendo quem sou,＿vou continuar.」
+ES: 「Pero si quiero seguir siendo quien soy, lo mantendré.」
+PT: para continuar sendo quem sou, vou até o fim sendo eu mesma.
+ST: ok
+
+@134 fala id=13291 locutor=京介 alinh=id
+JP: よし、よく言ったぞ沙織
+EN: Kyousuke「Good, well said Saori!」
+HB: Kyousuke「Ótimo, bem dito Saori!」
+ES: 「¡Bien, bien dicho Saori!」
+PT: Isso, falou bonito, Saori.
+ST: ok
+
+@135 narracao id=8290 alinh=id
+JP: 沙織の言葉に嬉しくなって、俺はいつぞやの桐乃にやったように沙織の頭を撫でようとした
+EN: Rejoiced at Saori's words, I patted her head just like＿I used to do with Kirino.
+HB: Feliz com as palavras de Saori, acariciei sua cabeça＿como costumava fazer com Kirino.
+ES: Regocijado por las palabras de Saori, le di una palmada en＿la cabeza tal como solía hacer con Kirino.
+PT: Feliz com as palavras da Saori, tentei fazer carinho na cabeça dela, como fiz com a Kirino outro dia.
+ST: ok
+
+@136 narracao id=8291 alinh=id
+JP: ……俺よりデカいけどな、沙織
+EN: Even though Saori's bigger than I am.
+HB: Mesmo que Saori seja maior do que eu.
+ES: Aunque Saori es más grande que yo.
+PT: ......Se bem que a Saori é mais alta que eu.
+ST: ok
+
+@138 fala id=17575 locutor=沙織 alinh=id
+JP: きょ、京介氏！？
+EN: Saori「K-Kyousuke-shi!?」
+HB: Saori「K-Kyousuke-shi!?」
+ES: 「¡¿K-Kyousuke-shi?!」
+PT: Kyo-Kyousuke-shi!?
+NT: reaproveitado de DSAO_0024A@214
+ST: ok
+
+@139 fala id=13292 locutor=京介 alinh=id
+JP: ──っと、わり！　嫌だよな、こんなの
+EN: Kyousuke「Oh! Sorry! That was bad of me.」
+HB: Kyousuke「Oh! Desculpe! Isso foi ruim da minha parte.」
+ES: 「¡Oh! ¡Lo siento! Eso fue malo de mi parte.」
+PT: —Opa, foi mal! Você não gosta disso, né?
+ST: ok
+
+@145 fala id=17576 locutor=沙織 alinh=id
+JP: いえ……少し驚いただけでござるから……
+EN: Saori「No... It just surprised me a little...」
+HB: Saori「Não... Só me surpreendeu um pouco...」
+ES: 「No... Solo me sorprendió un poco...」
+PT: Não... só me assustei um pouco...
+ST: ok
+
+@151 fala id=17577 locutor=沙織 alinh=id
+JP: い、嫌ではないのでござる、よ？
+EN: Saori「I-It wasn't bad... I guess?」
+HB: Saori「N-Não foi ruim... eu acho?」
+ES: 「N-No estuvo mal... ¿Supongo?」
+PT: N-não é que eu não goste, sabe?
+ST: ok
+
+@152 narracao id=8292 alinh=id
+JP: う……な、なんだよ……
+EN: *gulp* W-What's going on...
+HB: *gulp* O-O que está acontecendo...
+ES: *tragar* Q-¿Qué está pasando...
+PT: Ugh... q-que é isso...
+ST: ok
+
+@153 narracao id=8293 alinh=id
+JP: そんなふうに改まって言われっと……
+EN: The way she says it...
+HB: Do jeito que ela fala...
+ES: La forma en que lo dice...
+PT: Ouvindo ela dizer assim, toda séria...
+ST: ok
+
+@154 narracao id=8294 alinh=id
+JP: なんかちょっと……ドキドキ、すんな……
+EN: Kinda... makes my heart race...
+HB: Meio que... faz meu coração disparar...
+ES: Un poco... me hace latir el corazón...
+PT: o meu coração dá uma... acelerada...
+ST: ok
+
+@164 fala id=13293 locutor=京介 alinh=id
+JP: 相性が悪けりゃ、付き合い続けるのは無理だ
+EN: Kyousuke「Your compatibility is bad; it's impossible for you to＿stay together.」
+HB: Kyousuke「Sua compatibilidade é ruim, é impossível vocês＿ficarem juntos.」
+ES: 「Tu compatibilidad es mala; es imposible que se queden＿juntos.」
+PT: Sem afinidade, não dá pra continuar junto.
+NT: Eco do termo O.R.E. 相性が悪ければ無理 (DSAO_0045A @33).
+ST: ok
+
+@165 fala id=13294 locutor=京介 alinh=id
+JP: 婚約者はオタクを理解しようとしているかもしんねえ
+EN: Kyousuke「Your fiance may have said that he understands＿otaku.」
+HB: Kyousuke「Seu noivo pode ter dito que entende otaku.」
+ES: 「Tu prometido puede haber＿dicho que entiende a los otakus.」
+PT: Pode ser que o noivo esteja tentando entender os otakus.
+ST: ok
+
+@166 fala id=13295 locutor=京介 alinh=id
+JP: でも、合わないと思っちまったんだろ？
+EN: Kyousuke「But he doesn't condone them, right?」
+HB: Kyousuke「Mas ele não os tolera, certo?」
+ES: 「Pero no los aprueba, ¿verdad?」
+PT: Mas ele acabou achando que não combinam, né?
+NT: EN errou ('doesn't condone'); JP 合わないと思っちまった = achou que não combinam.
+ST: ok
+
+@172 fala id=17578 locutor=沙織 alinh=id
+JP: うぅ……た、確かに……。その言葉に否定はできません……
+EN: Saori「Ughhh... Indeed... I can't argue with that...」
+HB: Saori「Ughhh... De fato... Não posso argumentar contra＿isso...」
+ES: 「Ughhh... De hecho... No puedo discutir con eso...」
+PT: Uuu... d-de fato... Não posso negar essas palavras...
+ST: ok

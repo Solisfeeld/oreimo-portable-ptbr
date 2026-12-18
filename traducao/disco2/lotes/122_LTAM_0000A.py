@@ -1,0 +1,81 @@
+# _LTAM_0000A — rev1, do JP. Rota Tamaki: a Kirino pede ao Kyousuke que a leve à casa da Kuroneko para conhecer as irmãs.
+# Traduzido o não sugestivo; reservados a insinuação de romance com a Kuroneko e o "moe"/baba da Kirino pelas meninas do
+# primário (Hinata e Tamaki).
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "ferramentas"))
+from lote_util import espelhar  # noqa: E402
+
+RA = "romance envolvendo personagem menor de idade (Kuroneko, 1º ano do EM)"
+MC = "conteúdo sugestivo envolvendo crianças (Hinata e Tamaki, do primário, como objeto de 'moe'/baba)"
+RESERVADAS = {"_LTAM_0000A": {67: RA, **{i: MC for i in (121, 122, 123, 138, 139, 163, 164)}}}
+P = {
+    1: "Rumo à casa da Kuroneko",
+    18: "......Uaah.",
+    19: "Ah, sei lá, acho que tive um sonho absurdo.",
+    20: "Meu nome é Kousaka Kyousuke. Um estudante comum.",
+    21: "——Bom, talvez essa apresentação nem seja necessária.",
+    22: "Lá fora, um dia de verão quente pra caramba.",
+    23: "Hoje, como sempre, eu aproveitava as férias de verão do jeito de sempre.",
+    24: "Bom, a Comiket de Verão já acabou......",
+    25: "O que eu faço hoje?",
+    40: "Ah, finalmente acordou!",
+    41: "Uou.",
+    42: "Q-que foi?",
+    48: "Tenho um assunto importante pra falar com você; senta aí.",
+    49: "A minha irmã, um assunto importante comigo......?",
+    50: "Tô com um mau pressentimento danado......",
+    51: "Não vai me mandar comprar jogo de novo, né?",
+    57: "Não é isso.",
+    59: "......Você, hein,",
+    60: "parece que já foi na casa da de preto, né?",
+    61: "A-ah...... outro dia, rapidinho.",
+    68: "Não é nada disso. Foi só como parte das atividades do clube.",
+    74: "Tem certeza?",
+    75: "Juro. Não tem nada entre mim e a Kuroneko.",
+    77: "Hmm. Então tá.",
+    78: "Aliás, por que você fica conferindo essas coisas toda hora?",
+    81: "Hã...... hãã? Convencido demais!",
+    87: "Eu só fiquei preocupada se você não tava incomodando uma amiga minha.",
+    88: "Tá, tá. Ah, é.",
+    89: "Esse era o assunto importante?",
+    95: "Não. O principal é o que eu vou dizer agora.",
+    96: "Hum.",
+    98: "Você...... foi na casa da de preto, né?",
+    104: "Então...... é...... como foi?",
+    105: "C-como foi o quê?",
+    107: "É-é que......",
+    109: "as irmãs.",
+    110: "Irmãs?",
+    116: "｛150：As irmãs da de preto!｝",
+    118: "Ah.",
+    119: "Entendi.",
+    120: "Entendi tudo.",
+    124: "São fofas.",
+    128: "Sério!?",
+    129: "Que avidez.",
+    130: "A-ah...... a Hinata-chan e a Tamaki-chan.",
+    131: "As duas são boas meninas e——...... K-Kirino?",
+    145: "......Eu vou.",
+    146: "Hã?",
+    152: "Eu também vou na casa da de preto!!",
+    153: "Então vai, ué.",
+    155: "\"Então vai\"...... não fala como se fosse fácil.",
+    156: "......É só perguntar pra Kuroneko. Se pode ir na casa dela.",
+    162: "Nem pensar. Sei lá, parece que ela tá evitando que as irmãzinhas me encontrem.",
+    166: "Por isso, você me leva na casa dela.",
+    167: "............Então é isso.",
+    169: "Eu também quero conhecer a Hina-chan e a Tama-chan.",
+    170: "Não, mas olha......",
+    171: "Quando eu hesitei, a Kirino, quem diria, juntou as mãos e——",
+    177: "Por favor! Eu quero muito conhecer as duas!",
+    178: "Você perdeu toda a compostura, hein.",
+    179: "Esse jeito de falar dá nojo.",
+    185: "É o pedido da minha vida! Eu faço tudo o que você mandar, Onii-sama......!",
+    187: "Tá bom! Tá bom! Para já com esse jeito nojento de falar!",
+    193: "Pode!? Sério!?",
+    194: "......Fazer o quê.",
+}
+T = {"_LTAM_0000A": {"pt": espelhar("_LTAM_0000A", P), "nt": {
+    60: "黒いの → 'a de preto' (GLOSSARIO).",
+}}}

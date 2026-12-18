@@ -1,0 +1,52 @@
+{
+  "provedor": "ollama",
+  "modelo": "translategemma:12b",
+  "ollama": {
+    "url": "http://127.0.0.1:11434",
+    "num_ctx": 4096,
+    "temperatura": 0.0,
+    "seed": 42,
+    "max_tokens": 512
+  },
+  "deepl": {},
+  "libretranslate": {
+    "url": "http://127.0.0.1:5000",
+    "alvo": "pt"
+  },
+  "glossarios": [
+    "../../../traducao/disco2/humana/glossario_consolidado.tsv",
+    "../../../traducao/disco2/humana/personagens.tsv",
+    "../../../traducao/disco2/humana/relacoes.tsv"
+  ],
+  "estilos_md": "../../../GLOSSARIO.md",
+  "estilo": "estilo_oreimo.txt",
+  "cenas": null,
+  "vizinhos": 2,
+  "tamanho_lote": 10,
+  "tentativas_validacao": 2,
+  "estado_traduzida": "AGUARDANDO REVISÃO",
+  "marcar_observacoes": true,
+  "estilos_apelidos": {
+    "Kiririn": "Kirino",
+    "Kuronyan": "Kuroneko"
+  },
+  "blocos": "segmentar",
+  "verificar": [
+    "heuristicas"
+  ],
+  "receita": "completo_sem_estilo",
+  "segmento_com_linha": true,
+  "estrategia": "direta",
+  "revisao": "sempre",
+  "lote_etapas": 25,
+  "revisor": {
+    "provedor": "ollama",
+    "modelo": "qwen3:8b",
+    "url": "http://127.0.0.1:11434",
+    "num_ctx": 4096,
+    "temperatura": 0.0,
+    "seed": 42,
+    "max_tokens": 900,
+    "think": false
+  }
+}

@@ -1,0 +1,453 @@
+# CENA AKYO_0036T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: エクササイズ
+EN: Exercise
+HB: Exercício
+ES: Entrenamiento
+PT: Exercício
+ST: ok
+
+@31 fala id=1522 locutor=桐乃 alinh=id
+JP: なんなの？　邪魔するつもり？
+EN: Kirino「What is it? Trying to stop me?」
+HB: Kirino「O que é isso? Tentando me impedir?」
+ES: 「¿Qué pasa? ¿Tratando de detenerme?」
+PT: Que foi? Vai se meter?
+ST: ok
+
+@32 fala id=5251 locutor=京介 alinh=id
+JP: そんなつもりはねえけど、喧嘩なんかしてる時間はねーだろ！？
+EN: Kyousuke「I have no such intention, but is now the time to be＿quarreling!?」
+HB: Kyousuke「Não tenho essa intenção, mas agora é a hora de＿brigar!?」
+ES: 「No tengo esa intención, ¡¿pero es ahora＿el momento de pelear?!」
+PT: Não é essa a ideia, mas não é hora de ficar brigando, né?!
+ST: ok
+
+@36 fala id=1523 locutor=桐乃 alinh=id
+JP: この女には、ガツンと言ってやんなきゃダメなわけ。わかる？
+EN: Kirino「You have to give it straight to that girl. you know?」
+HB: Kirino「Você tem que falar direto para aquela garota.＿você sabe?」
+ES: 「Tienes que decírselo directamente a esa chica,＿¿sabes?」
+PT: Com essa garota, tem que dar uma bronca daquelas. Entendeu?
+ST: ok
+
+@39 fala id=5252 locutor=京介 alinh=id
+JP: だ～か～ら！　頭を冷やせって言ってんだろが！
+EN: Kyousuke「That - is - why I'm asking you to cool down your＿head!」
+HB: Kyousuke「É por isso que estou pedindo para você esfriar＿a cabeça!」
+ES: 「¡Por - eso - te pido que enfríes la cabeza!」
+PT: Já fa~lei! Tô mandando você esfriar a cabeça!
+NT: だ～か～ら！ repetido por Kirino em @45 -> mesmo início "Já fa~lei!".
+ST: ok
+
+@45 fala id=1524 locutor=桐乃 alinh=id
+JP: だ～か～ら！　余計な口を挟むなって言ってんでしょ
+EN: Kirino「That - is - why I'm telling you not to butt in this＿conversation!」
+HB: Kirino「É por isso que estou dizendo para você não se＿intrometer nessa conversa!」
+ES: 「¡Por - eso - te digo que no te metas en esta＿conversación!」
+PT: Já fa~lei! Tô mandando você não se meter!
+ST: ok
+
+@51 fala id=5253 locutor=京介 alinh=id
+JP: まーちょっと待て。あのな──
+EN: Kyousuke「Well, hold on. Listen...」
+HB: Kyousuke「Bem, espere aí. Escute...」
+ES: 「Bueno, espera. Escucha...」
+PT: Calma, espera um pouco. Olha—
+ST: ok
+
+@55 fala id=1525 locutor=桐乃 alinh=id
+JP: いいから、黙ってそこで見てなさいってば
+EN: Kirino「It's fine, so stay quiet and watch.」
+HB: Kirino「Está tudo bem, então fique quieto e observe.」
+ES: 「Está bien, así que quédate callado y observa.」
+PT: Tá, tá, só fica quieto aí e assiste.
+ST: ok
+
+@62 fala id=1526 locutor=桐乃 alinh=id
+JP: だいたい、あんたもあんたでおかしいから
+EN: Kirino「Anyway, you're quite peculiar as well.」
+HB: Kirino「De qualquer forma, você também é bastante＿peculiar.」
+ES: 「De todos modos, tú también eres bastante＿peculiar.」
+PT: Aliás, você também não bate bem.
+ST: ok
+
+@63 fala id=5254 locutor=京介 alinh=id
+JP: 俺！？
+EN: Kyousuke「Me?!」
+HB: Kyousuke「Eu?!」
+ES: 「¡¿Yo?!」
+PT: Eu?!
+ST: ok
+
+@67 fala id=1527 locutor=桐乃 alinh=id
+JP: チームワークって言葉の意味わかってんの？
+EN: Kirino「Do you even know the meaning of teamwork?」
+HB: Kirino「Você ao menos sabe o significado de trabalho＿em equipe?」
+ES: 「¿Siquiera sabes el significado de trabajo＿en equipo?」
+PT: Você sabe o que significa "trabalho em equipe"?
+ST: ok
+
+@70 fala id=5255 locutor=京介 alinh=id
+JP: バカにすんな！　それくらいわかるわ！
+EN: Kyousuke「Don't take me for a fool! I know that much!」
+HB: Kyousuke「Não me interprete como uma idiota! Eu sei disso!」
+ES: 「¡No me tomes por tonto! ¡Sé eso y más!」
+PT: Não me trata como idiota! Isso eu sei!
+ST: ok
+
+@74 fala id=1528 locutor=桐乃 alinh=id
+JP: それがわかってる人間のする態度？　チームワーク乱しまくってんだけど
+EN: Kirino「Is that the attitude of someone who understands＿teamwork? You're just disrupting it.」
+HB: Kirino「Essa é a atitude de quem entende de trabalho＿em equipe? Você está apenas atrapalhando.」
+ES: 「¿Esa es la actitud de alguien que entiende＿el trabajo en equipo? Solo lo estás perturbando.」
+PT: E isso é atitude de quem sabe? Você tá bagunçando todo o trabalho em equipe.
+ST: ok
+
+@75 narracao id=6166 alinh=id
+JP: おまえに言われたかねーよ！
+EN: Kyousuke「I don't want to hear that from you!」
+HB: Kyousuke「Não quero ouvir isso de você!」
+ES: 「¡No quiero oír eso de ti!」
+PT: Não quero ouvir isso de você!
+ST: ok
+
+@78 fala id=1529 locutor=桐乃 alinh=id
+JP: あたしが直々に教えてあげようって言うんだから感謝してほしいわけ
+EN: Kirino「I'm personally teaching you what teamwork is, so I'd＿like some gratitude.」
+HB: Kirino「Estou ensinando pessoalmente o que é trabalho＿em equipe, então gostaria de agradecer.」
+ES: 「Te estoy enseñando personalmente qué es＿el trabajo en equipo, así que me gustaría algo＿de gratitud.」
+PT: Eu tô me dando ao trabalho de te ensinar pessoalmente, então quero que agradeça.
+ST: ok
+
+@79 fala id=5256 locutor=京介 alinh=id
+JP: お、おまえなぁ……
+EN: Kyousuke「Y-You...」
+HB: Kyousuke「V-Você...」
+ES: 「T-Tú...」
+PT: V-você, hein...
+ST: ok
+
+@83 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「......」
+HB: Kyousuke「......」
+ES: 「......」
+PT: ............
+ST: ok
+
+@87 fala id=1530 locutor=桐乃 alinh=id
+JP: なに？　黙ってないでなんか言えば？
+EN: Kirino「What? Don't stay silent, say something.」
+HB: Kirino「Que? Não fique calado, diga alguma coisa.」
+ES: 「¿Qué? No te quedes callado, di algo.」
+PT: Que foi? Não fica calado, fala alguma coisa.
+ST: ok
+
+@88 fala id=5257 locutor=京介 alinh=id
+JP: 呆れてものも言えねーってことだ
+EN: Kyousuke「I can't say anything due to sheer disbelief.」
+HB: Kyousuke「Não posso dizer nada por pura descrença.」
+ES: 「No puedo decir nada por pura incredulidad.」
+PT: Tô tão pasmo que nem consigo falar.
+ST: ok
+
+@89 fala id=5258 locutor=京介 alinh=id
+JP: 今、チームワークを乱してんのは、他でも無いおまえ自身だろ
+EN: Kyousuke「Right now, no one else but you is disrupting our＿teamwork.」
+HB: Kyousuke「No momento, ninguém além de você está atrapalhando＿nosso trabalho em equipe.」
+ES: 「Ahora mismo, nadie más que tú está＿perturbando nuestro trabajo en equipo.」
+PT: Agora, quem tá bagunçando o trabalho em equipe é você mesma, ninguém mais.
+ST: ok
+
+@94 fala id=1531 locutor=桐乃 alinh=id
+JP: ……意味わかんない
+EN: Kirino「...I have no idea what you're talking about.」
+HB: Kirino「...Eu não tenho ideia do que você está falando.」
+ES: 「...No tengo idea de qué hablas.」
+PT: ......Não faz sentido.
+ST: ok
+
+@101 fala id=1532 locutor=桐乃 alinh=id
+JP: あんたにもわかるように言ってあげるけど──
+EN: Kirino「I'll explain it so that even YOU can understand...」
+HB: Kirino「Vou explicar para que até VOCÊ possa entender...」
+ES: 「Te lo explicaré para que incluso TÚ puedas＿entenderlo...」
+PT: Vou explicar de um jeito que até você entenda—
+ST: ok
+
+@104 fala id=1533 locutor=桐乃 alinh=id
+JP: 人という字は人と人が支えあって出来てるの
+EN: Kirino「The kanji "person" is written in such a way, where＿one person supports the other.」
+HB: Kirino「O kanji "pessoa" é escrito de tal forma, onde uma＿pessoa apóia a outra.」
+ES: 「El kanji «persona» se escribe de tal manera＿que una persona sostiene a la otra.」
+PT: O ideograma de "pessoa" é formado por duas pessoas se apoiando uma na outra.
+NT: Frase célebre do dorama 3年B組金八先生 (Kinpachi-sensei).
+ST: ok
+
+@107 fala id=5259 locutor=京介 alinh=id
+JP: それ、まんまドラマの受け売りだろ！
+EN: Kyousuke「That's straight from some drama!」
+HB: Kyousuke「Isso vem direto de algum drama!」
+ES: 「¡Eso es sacado de algún drama!」
+PT: Você copiou isso direto de uma série de TV!
+ST: ok
+
+@112 fala id=1534 locutor=桐乃 alinh=id
+JP: 人の話を遮らない
+EN: Kirino「Don't interrupt people.」
+HB: Kirino「Não interrompa as pessoas.」
+ES: 「No interrumpas a la gente.」
+PT: Não interrompa os outros.
+ST: ok
+
+@113 fala id=5260 locutor=京介 alinh=id
+JP: んぐっ！
+EN: Kyousuke「Augh!」
+HB: Kyousuke「Augh!」
+ES: 「¡Augh!」
+PT: Ngh!
+ST: ok
+
+@119 fala id=1535 locutor=桐乃 alinh=id
+JP: そういうとこがチームワークを乱す原因なんでしょ
+EN: Kirino「This is the reason why our teamwork is being＿disrupted.」
+HB: Kirino「Esta é a razão pela qual nosso trabalho em equipe＿está sendo prejudicado.」
+ES: 「Esta es la razón por la que nuestro trabajo＿en equipo está siendo perturbado.」
+PT: É esse tipo de coisa que bagunça o trabalho em equipe, viu?
+ST: ok
+
+@120 fala id=1536 locutor=桐乃 alinh=id
+JP: どうしてそれがわかんないわけ？
+EN: Kirino「Why can't you just understand that?」
+HB: Kirino「Por que você não consegue entender isso?」
+ES: 「¿Por qué no puedes simplemente entenderlo?」
+PT: Por que você não entende isso?
+ST: ok
+
+@124 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「......」
+HB: Kyousuke「......」
+ES: 「......」
+PT: ............
+ST: ok
+
+@125 narracao id=6167 alinh=id
+JP: てか、それってまんまドラマの受け売りじゃねーかよ……
+EN: Hey, isn't that straight from a drama...?
+HB: Ei, isso não veio direto de um drama...?
+ES: Oye, ¿no es eso sacado de un drama...?
+PT: Pô, mas isso aí é copiado direto de série de TV...
+ST: ok
+
+@131 fala id=1537 locutor=桐乃 alinh=id
+JP: ふふ～ん。知らなかったでしょ？
+EN: Kirino「Hehe, you didn't know.」
+HB: Kirino「Hehe, você não sabia.」
+ES: 「Jeje, no lo sabías.」
+PT: Hehehe~. Não sabia, né?
+ST: ok
+
+@132 narracao id=6168 alinh=id
+JP: こいつ、得意気になってるけど、それって超が付く有名フレーズだぞ
+EN: She looks so proud, but this is such a cliché line.
+HB: Ela parece tão orgulhosa, mas essa frase é tão＿clichê.
+ES: Se ve tan orgullosa, pero esta es una línea tan＿cliché.
+PT: Ela tá toda convencida, mas essa é uma frase famosíssima.
+ST: ok
+
+@139 fala id=1538 locutor=桐乃 alinh=id
+JP: そんなんだから『シスカリ』でもヘボイ動きしてすぐ死ぬの！
+EN: Kirino「Your moves in "Siscaly" are so poor that you＿instantly die!」
+HB: Kirino「Seus movimentos em "Siscaly" são tão ruins que＿você morre instantaneamente!」
+ES: 「¡Tus movimientos en «Siscaly» son tan pobres＿que mueres al instante!」
+PT: É por isso que no "Siscaly" você se mexe que nem um pato e morre rapidinho!
+ST: ok
+
+@140 fala id=5261 locutor=京介 alinh=id
+JP: そ、それとこれとは関係なくね？
+EN: Kyousuke「There's no link between those two things!」
+HB: Kyousuke「Não há ligação entre essas duas coisas!」
+ES: 「¡No hay relación entre esas dos cosas!」
+PT: U-uma coisa não tem nada a ver com a outra, né?
+ST: ok
+
+@144 fala id=1539 locutor=桐乃 alinh=id
+JP: まあ……あたしのプレイを百万回くらい見たら、ちょっとはましな人間になれるんじゃない？
+EN: Kirino「Well, if you were to watch me play about a million＿times, perhaps you would become a slightly better＿human being.」
+HB: Kirino「Bem, se você me visse jogar cerca de um milhão de＿vezes, talvez você se tornasse um ser humano um＿pouco melhor.」
+ES: 「Bueno, si me vieras jugar como un millón＿de veces, quizás te volverías un ser humano＿un poco mejor.」
+PT: Bom... se você assistir à minha jogatina umas um milhão de vezes, quem sabe vira uma pessoa um pouco melhor?
+ST: ok
+
+@147 fala id=5262 locutor=京介 alinh=id
+JP: おまえは時間泥棒か！
+EN: Kyousuke「Are you a Thief of Time?!」
+HB: Kyousuke「Você é um ladrã de tempo?!」
+ES: 「¡¿Eres una Ladrona del Tiempo?!」
+PT: Você é ladra de tempo, é?!
+ST: ok
+
+@151 fala id=1540 locutor=桐乃 alinh=id
+JP: は？　なにそれ
+EN: Kirino「Huh? What was that?」
+HB: Kirino「Hã? Como?」
+ES: 「¿Eh? ¿Qué fue eso?」
+PT: Hã? Como assim?
+ST: ok
+
+@152 fala id=5263 locutor=京介 alinh=id
+JP: 受験生の貴重な時間を割いてんだぜ？　早く本題に入ってくんね？
+EN: Kyousuke「You're taking precious time from my preparations＿for exams! Can you get to the point?」
+HB: Kyousuke「Você está tirando um tempo precioso dos meus＿preparativos para os exames! Você pode ir direto＿ao ponto?」
+ES: 「¡Estás quitando tiempo precioso de mis＿preparativos para los exámenes! ¿Puedes ir＿al grano?」
+PT: Você tá roubando o tempo precioso de um vestibulando, viu? Dá pra ir direto ao assunto?
+ST: ok
+
+@158 fala id=1541 locutor=桐乃 alinh=id
+JP: つーか、なんの話してたんだっけ？
+EN: Kirino「What were we talking about anyway?」
+HB: Kirino「Sobre o que estávamos falando afinal?」
+ES: 「¿De qué estábamos hablando de todos modos?」
+PT: Pera, do que a gente tava falando mesmo?
+ST: ok
+
+@163 fala id=1542 locutor=桐乃 alinh=id
+JP: あ！　そ、そうじゃん！　コイツ！　黒いの！
+EN: Kirino「Ah! T-That's right! Her! That black one!」
+HB: Kirino「Ah! É isso mesmo! Ela! Aquela obscura!」
+ES: 「¡Ah! ¡C-Cierto! ¡Ella! ¡La de negro!」
+PT: Ah! I-isso mesmo! Ela! A de preto!
+ST: ok
+
+@169 fala id=5264 locutor=京介 alinh=id
+JP: ……ひゃ、百万回って……
+EN: Kyousuke「A-A million times...」
+HB: Kyousuke「Um milhão de vezes...」
+ES: 「¿U-Un millón de veces...」
+PT: ......U-um milhão de vezes...
+ST: ok
+
+@172 fala id=1543 locutor=桐乃 alinh=id
+JP: あ、そうだ。それじゃついでにあたしのプレイ動画、ニコ動にアップしといて
+EN: Kirino「Ah, that's right. Also, upload my gameplay videos to＿Nico Douga.」
+HB: Kirino「Ah, é verdade. Além disso, upe meus vídeos de＿gameplay no Nico Douga.」
+ES: 「Ah, cierto. Además, sube mis videos de juego＿a Nico Douga.」
+PT: Ah, é. Então, já que tá nessa, sobe os vídeos das minhas partidas no Nico Nico Douga.
+NT: ニコ動 = Nico Nico Douga (site de vídeos).
+ST: ok
+
+@173 fala id=5265 locutor=京介 alinh=id
+JP: え？　い、いまなんて？
+EN: Kyousuke「Eh? What did you just say?」
+HB: Kyousuke「Eh? O que você acabou de dizer?」
+ES: 「¿Eh? ¿Qué acabas de decir?」
+PT: Hã? O-o que você disse agora?
+ST: ok
+
+@177 fala id=1544 locutor=桐乃 alinh=id
+JP: 撮影・編集・コメントも任せたから
+EN: Kirino「Recording, editing and commenting - I'll leave them＿up to you.」
+HB: Kirino「Gravando, editando e comentando - vou deixar＿isso com você.」
+ES: 「Grabar, editar y comentar - te los dejo a ti.」
+PT: Gravação, edição e comentários: tudo por sua conta.
+ST: ok
+
+@178 fala id=5266 locutor=京介 alinh=id
+JP: お、俺って一応受験生なんだけど……
+EN: Kyousuke「I'm taking the examinations afterwards...」
+HB: Kyousuke「Vou fazer os exames depois...」
+ES: 「Tengo los exámenes después...」
+PT: M-mas eu sou vestibulando, sabia...
+ST: ok
+
+@182 fala id=1545 locutor=桐乃 alinh=id
+JP: やるの？　やんないの？
+EN: Kirino「Are you going to do it? Or not?」
+HB: Kirino「Você vai fazer isso? Ou não?」
+ES: 「¿Lo vas a hacer? ¿O no?」
+PT: Vai fazer ou não vai?
+ST: ok
+
+@183 fala id=5267 locutor=京介 alinh=id
+JP: 殺気出しまくんなよ！　やりゃーいいんだろ！
+EN: Kyousuke「Don't give me that murderous look! I'll do it!」
+HB: Kyousuke「Não me venha com esse olhar assassino! Eu＿vou farei isso!」
+ES: 「¡No me mires con esa cara asesina! ¡Lo haré!」
+PT: Para de soltar essa aura assassina! Tá bom, eu faço!
+ST: ok
+
+@188 fala id=1546 locutor=桐乃 alinh=id
+JP: てか、再生数伸びなかったら……わかるわよね
+EN: Kirino「By the way, if the number of views doesn't＿increase... You know what'll happen...」
+HB: Kirino「A propósito, se o número de visualizações＿não aumentar... Você sabe o que vai acontecer...」
+ES: 「Por cierto, si el número de visitas no aumenta...＿Sabes lo que pasará...」
+PT: Ah, e se as visualizações não subirem... você sabe, né.
+ST: ok
+
+@189 fala id=5268 locutor=京介 alinh=id
+JP: ……がんばらせていただきます
+EN: Kyousuke「...I will do my best.」
+HB: Kyousuke「...Farei o meu melhor.」
+ES: 「...Haré mi mejor esfuerzo.」
+PT: ......Darei o meu melhor.
+ST: ok
+
+@194 fala id=1547 locutor=桐乃 alinh=id
+JP: とにかく、あんたはチームワークがわかってない。支え合わなきゃ意味ないじゃん
+EN: Kirino「Anyway, if you don't know what teamwork is, then＿there is no use helping one another.」
+HB: Kirino「De qualquer forma, se você não sabe o que é＿trabalho em equipe, não adianta ajudar uns aos＿outros.」
+ES: 「De todos modos, si no sabes qué es el trabajo＿en equipo, entonces no sirve de nada ayudarse＿mutuamente.」
+PT: Enfim, você não entende de trabalho em equipe. Se não houver apoio mútuo, não adianta nada.
+ST: ok
+
+@197 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「............」
+HB: Kyousuke「............」
+ES: 「............」
+PT: ............
+ST: ok
+
+@202 fala id=1548 locutor=桐乃 alinh=id
+JP: ちょっと！　聞いてんの！？
+EN: Kirino「Hey! Are you listening!」
+HB: Kirino「Ei! Você está ouvindo!」
+ES: 「¡Oye! ¡¿Estás escuchando?!」
+PT: Ei! Tá me ouvindo?!
+ST: ok
+
+@203 fala id=5269 locutor=京介 alinh=id
+JP: 聞いてる！　聞いてるから！
+EN: Kyousuke「I'm listening! I am!」
+HB: Kyousuke「Estou ouvindo! Estou ouvindo!」
+ES: 「¡Estoy escuchando! ¡Lo estoy!」
+PT: Tô ouvindo! Tô ouvindo, sim!
+ST: ok
+
+@204 fala id=5270 locutor=京介 alinh=id
+JP: とにかくその拳を下ろせ！
+EN: Kyousuke「Anyway, lower your fist!」
+HB: Kyousuke「De qualquer forma, abaixe o punho!」
+ES: 「De todos modos, ¡baja el puño!」
+PT: Enfim, abaixa esse punho!
+ST: ok
+
+@209 fala id=1549 locutor=桐乃 alinh=id
+JP: ホント馬鹿な兄貴を持つと疲れるんだけど……
+EN: Kirino「Really, I'm tired of having such a stupid elder＿brother...」
+HB: Kirino「Sério, estou cansado de ter um irmão mais velho＿tão estúpido...」
+ES: 「De verdad, estoy harta de tener un hermano＿mayor tan estúpido...」
+PT: Sério, ter um irmão idiota cansa...
+ST: ok
+
+@210 narracao id=6169 alinh=id
+JP: まったく……凶悪な妹を持った俺の方が疲れるわー……
+EN: Seriously... I'm the one who is tired of having such a＿horrible little sister...
+HB: Sério... Sou eu que estou cansado de ter uma＿irmãzinha horrível...
+ES: En serio... Soy yo quien está harto de tener＿una hermanita tan horrible...
+PT: Francamente... quem cansa sou eu, de ter uma irmã tão cruel...
+ST: ok

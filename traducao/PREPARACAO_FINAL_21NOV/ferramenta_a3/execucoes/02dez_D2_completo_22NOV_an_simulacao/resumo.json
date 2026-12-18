@@ -1,0 +1,27 @@
+{
+ "modo": "simulacao",
+ "disco": "2",
+ "iso_base": "/home/mike/Documentos/Oreimo/build/fase14/raiz/build/iso_teste/F14_candidata_recursos.iso",
+ "manifesto": "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/MANIFESTO_IMAGENS_FINAIS_22NOV_an.tsv",
+ "filtro": null,
+ "linhas_do_disco": 237,
+ "entram": 230,
+ "fora_por_estado": 7,
+ "chaves_prontas": 232,
+ "entradas_resdat": 367,
+ "entradas_first": 4,
+ "entradas_ja_iguais": 0,
+ "arquivos_iso_alterados": [
+  "/PSP_GAME/ICON0.PNG",
+  "/PSP_GAME/INSDIR/FONTE.PGF",
+  "/PSP_GAME/INSDIR/ICON0.PNG",
+  "/PSP_GAME/INSDIR/PIC1.PNG",
+  "/PSP_GAME/INSDIR/RES.DAT",
+  "/PSP_GAME/PIC1.PNG",
+  "/PSP_GAME/USRDIR/first.dat"
+ ],
+ "divergencias": [
+  "linha 367 bd_zano.gim: bd_zano.gim: dimensões 32x120 ≠ JP 16x120 (exceção documentada, mas exige --hud)"
+ ],
+ "resultado": "ABORTARIA"
+}

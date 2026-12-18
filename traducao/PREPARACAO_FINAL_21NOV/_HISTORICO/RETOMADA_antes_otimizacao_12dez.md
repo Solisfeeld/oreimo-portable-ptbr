@@ -1,0 +1,389 @@
+# RETOMADA PÓS-LIMITE SEMANAL — 08/12/2026 (20h45)
+
+Pedido do Mike de 08/12 (noite), "PRESERVAÇÃO DO PROGRESSO, LIMITE SEMANAL E OTIMIZAÇÃO DAS ROTAS COM GUIAS EXISTENTES":
+`AG/PROMPT_MIKE_08DEZ_PRESERVACAO_LIMITE_SEMANAL.txt`. Pedido anterior em execução: `AG/PROMPT_MIKE_08DEZ_ROTAS_FINAIS_DESBLOQUEAVEIS.txt`
+(itens 1–14). AG = `traducao/AUDITORIA_GLOBAL_06DEZ`, RT = `AG/ROTAS_08DEZ`, PF = `traducao/PREPARACAO_FINAL_21NOV`.
+Este documento basta para retomar; os detalhes técnicos estão em `RT/LEIA-ME.md` (§1 semântica, §6 método e lições 1–18, §7 D1).
+
+## 1. Estado exato do projeto
+- Nenhuma ISO oficial, manifesto (22NOV_ap), A3, executável ou tradução foi alterado em 08/12. Nada promovido, nada publicado.
+- 08/12 foi só **jogo normal** no PPSSPP isolado (piloto automático) sobre as ISOs EXPERIMENTAIS:
+  D2 `build/iso_teste/Oreimo_D2_TESTE_EXP_posA6_E5_07dez.iso`, D1 `build/iso_teste/Oreimo_D1_TESTE_EXP_E5_07dez.iso`.
+- Cobertura (jogo normal; matriz `AG/COBERTURA_JOGO_D1_D2_v4_08dez.tsv`, gerada por `AG/scripts/rotas_matriz_v4_08dez.py`; só
+  partidas que chegaram a um fim contam):
+
+| disco | cenas percorridas / existentes | fins (bloco 705) vistos / existentes | janelas de Record usadas / existentes | réplicas dadas / existentes |
+|---|---|---|---|---|
+| D2 | 242 / 268 | 15 / 23 | 27 / 61 | 16 / 103 |
+| D1 | 251 / 299 | 13 / 34 | 48 / 123 | 64 / 292 |
+
+  Imagens do Álbum do D1 em cenas percorridas: 148 / 168 (cálculo pela tabela `RT/ROTAS_CG_D1.tsv`, não é leitura do Álbum no jogo).
+- **Atenção à contagem de finais:** o pedido fala em 30 finais do D1 e 17 do D2. O mapa interno conta **blocos 705** (fim de partida):
+  34 no D1 e 23 no D2 (inclui maus finais e os 3 fins do `LAKA_0000`). Conciliar com os guias (classificação dos guias × 705) é tarefa
+  da próxima sessão (§10); não foi feito.
+
+## 2. Última sessão executada
+- Lote do D1 `s90` (log `testes/visuais/etapaE_08dez/lote_d1_s90.log`; executor `AG/scripts/rotas_sessao/d1_lote.sh` v3).
+- **s90r11**: 4ª tentativa do `d1_15_CKUR_0195E_via_0106G` — **CONCLUÍDA** às 20h26 em `CKUR_0195E`, 79/79 cenas do roteiro (o estado
+  `CKUR_0061A` citado no pedido era intermediário). Checkpoint `build/checkpoints/D1_ROTAS_08dez_d1_15_CKUR_0195E_via_0106G`.
+- Na mesma sessão começou às 20h26 o **`d1_17_FAYA_0110E`** (1º da 2ª fase); às 20h40 estava em `AKYO_0137A`.
+- **Parada segura programada:** às 20h40 foi criado `testes/visuais/etapaE_08dez/PARAR_LOTE`. O lote só lê esse arquivo entre partidas
+  e entre tentativas: termina o `d1_17` (se chegar ao fim, separa, registra e grava o checkpoint `D1_ROTAS_08dez_d1_17_FAYA_0110E`)
+  e então encerra o emulador e sai, sem iniciar o `d1_18`. Se o `d1_17` travar, o lote sai sem repetir. Nada é perdido: o cartão
+  só muda nos fins de partida (o jogo grava o sistema ao chegar ao título).
+
+## 3. Última cena confirmada / como conferir na retomada
+**Desfecho (21h04, conferido):** o `d1_17` travou em `FAYA_0031A`@1 (36 min de partida); o lote leu o `PARAR_LOTE` e saiu sem repetir;
+emulador fechado. **Cartão isolado = checkpoint `D1_ROTAS_08dez_d1_15_CKUR_0195E_via_0106G` (12/12 sha256).** A tentativa está no
+`PARTIDAS_JOGO_NORMAL.tsv` como INTERROMPIDA (17 no total). **Próximo plano: `d1_17_FAYA_0110E`** (pôr na frente da lista do §12).
+
+```bash
+cd /home/mike/Documentos/Oreimo
+tail -5 testes/visuais/etapaE_08dez/lote_d1_s90.log      # procurar "d1_17_FAYA_0110E checkpoint" ou "PARAR_LOTE"/"falhou"
+pgrep -x PPSSPPSDL || echo "emulador isolado fechado"     # se ainda rodar, esperar o fim do d1_17 (não matar)
+ls build/checkpoints | grep D1_ROTAS_08dez_d1_17          # existe = d1_17 concluído
+```
+- Se o checkpoint `d1_17` existe: o cartão isolado está no estado pós-`FAYA_0110E` (variável de sistema 15 = 1). Próximo plano: `d1_18`.
+- Se não existe: o cartão está no estado do checkpoint `d1_15` (conferir com
+  `cd build/ppsspp/config/ppsspp/PSP/SAVEDATA && sha256sum -c /home/mike/Documentos/Oreimo/build/checkpoints/D1_ROTAS_08dez_d1_15_CKUR_0195E_via_0106G/SHA256SUMS.txt`).
+  Próximo plano: `d1_17`. A tentativa interrompida é registrada como INTERROMPIDA no `PARTIDAS_JOGO_NORMAL.tsv` (modelo: linhas s90r5…s90r10).
+- Apagar `testes/visuais/etapaE_08dez/PARAR_LOTE` antes de relançar o lote.
+
+## 4. Saves e checkpoints
+- **Só saves legítimos do jogo** (pasta `SAVEDATA`, gravada pelo próprio jogo no PPSSPP isolado). **Não há save state do PPSSPP
+  (.ppst)** em uso: nenhum foi criado em 08/12 (busca em `build/` vazia). Save state não conta como progresso de jogo; se for usado no
+  futuro, só como atalho de inspeção, registrado como tal.
+- Cartão isolado em uso: `build/ppsspp/config/ppsspp/PSP/SAVEDATA` (D1 = `NPJH50568`, sistema + slots; o `SYSTEM.DAT` fica cifrado no
+  disco). Cada checkpoint = cópia do cartão + `SHA256SUMS.txt` + `META.md`.
+- D1 (ordem cronológica, todos de jogo normal na EXP do D1): `D1_CARTAO_ANTES_ROTAS_08dez` (antes de tudo; o NPJH50568 antigo de
+  out./2026 está guardado nele), `D1_ROTAS_08dez_01_pos_BKIR_0160E`, `D1_ROTAS_08dez_d1_02_EMAN_0070E_via_0050G`, `…d1_03_KIFK_0003E`,
+  `…d1_04_CKUR_0195E_via_0165G`, `…d1_05_DSAO_0110E`, `…d1_06_BKIR_0150E_via_0085G`, `…d1_07_CKUR_0210E`, `…d1_08_EMAN_0090E`,
+  `…d1_09_EMAN_0080E`, `…d1_10_BKIR_0140E`, `…d1_16_AG21_EXP_BKIR_0107A_rec28`, `…d1_11_DSAO_0102E_via_0009G`,
+  `…d1_12_BKIR_0150E_via_0002G`, `…d1_13_CKUR_0200E`, `…d1_14_DSAO_0090E_via_0088G`, `…d1_15_CKUR_0195E_via_0106G` (o mais recente).
+- D2 (jogo normal na EXP do D2): `D2_ROTAS_08dez_01_pos_BKIR_0040B` … `D2_ROTAS_08dez_09_pos_LTAM_0003A` (o mais recente); base dos
+  maus finais = slot No.05 do checkpoint `D2_22NOV_ap_slot05_*` (save do jogo, ponto anterior às escolhas de rota).
+- Capturas e registros de cada partida: `testes/visuais/etapaE_08dez/<sessão>_<plano>/` (plano, `piloto_log.tsv` da partida, ORIGEM)
+  e `testes/visuais/etapaE_08dez/<sessão>/capturas/`. Vídeos do PPSSPP isolado (`build/ppsspp/config/ppsspp/PSP/VIDEO/`) preservados.
+
+## 5. Rotas e finais concluídos em jogo normal (registro: `RT/PARTIDAS_JOGO_NORMAL.tsv`)
+- **D2 (15/23 fins):** bons — `BKIR_0035A`, `CKUR_0024E`, `CKUR_0024F`, `DSAO_0034A`, `EMAN_0029E`, `FAYA_0033E`, `GSEN_0029E`,
+  `IYAM_0008E`, `KIFK_0039E` (com Records 45/46), `LTAM_0003A` (exige Record 46 de partida anterior); maus — `BKIR_0040B`, `IYAM_0007B`,
+  `DSAO_0060B`, `EMAN_0026B`, `FAYA_0026B`.
+- **D1 (13/34 fins), todas as partidas iguais ao roteiro (0 cena fora):** `BKIR_0160E` (80 cenas), `EMAN_0070E` (52), `KIFK_0003E` (46),
+  `CKUR_0195E` (79, 2×: via 0165G e via 0106G), `DSAO_0110E` (63), `BKIR_0150E` (77/78/74: via 0085G, via 0002G e via o Record 28 do
+  AG21), `CKUR_0210E` (82), `EMAN_0090E` (56), `EMAN_0080E` (46), `BKIR_0140E` (74), `DSAO_0102E` (42), `CKUR_0200E` (74), `DSAO_0090E` (64).
+- Records usados e réplicas dadas: coluna `acoes_feitas` do mesmo TSV (cada partida lista `cena@bloco Record N` e `réplica cena@bloco`).
+- Progresso de sistema do D1 já gravado no cartão: finais verdadeiros de Kirino, Kuroneko, Saori e Manami (sis 0–3), `EMAN_0070E`
+  (sis 8), `BKIR_0160E` (sis 9). Falta a Ayase (`FAYA_0120E`, sis 4) para abrir GIFG/2ª rota Kirino.
+- **AG21 na EXP reproduzido** (s90r5): O.R.E. 28 em `BKIR_0107A`@217 → ramo JP @466 → `BKIR_0150E` (`AG/AG21_BKIR_0107A_08DEZ/LEIA-ME.md` §4).
+
+## 6. Roteiros já preparados (em `RT/planos_piloto/`, conferidos no simulador com as variáveis acumuladas)
+- D1 2ª fase, nesta ordem (cada um depende do progresso do anterior): `d1_17_FAYA_0110E` (sis 15) → `d1_18_FAYA_0120E` (sis 4) →
+  `d1_19_IYAN_0000E` → `d1_20_LAKA_0000` → `d1_20b_LAKA_0000` → `d1_20c_LAKA_0000` (3 fins em 3 partidas seguidas; a 2ª dá o Record 60
+  e a sis 11) → `d1_21_MGIM_0000` (sis 6, 7) → `d1_22_JROC_0000E` → `d1_23_GIFG_0050E` → `d1_24_HKYM_0000E`. Plano de CG
+  (`RT/ROTAS_D1_PLANO_CG.txt`): com isso as 167 imagens com cena ficam cobertas (a 166 é prêmio sem cena).
+- D1 entrega (AG21, só leitura): `d1_AG21_ENTREGA_BKIR_0107A_rec28.json` sobre `entrega/Oreimo_Disco1_PTBR.iso` (mesmo EBOOT da EXP,
+  md5 15b9e026…; esperado: salto ao `BKIR_0109E`). Rodar DEPOIS da 2ª fase e restaurar o cartão do último checkpoint (não misturar o
+  progresso da entrega com o da EXP).
+- D2 maus finais (a partir do slot No.05): `rota6__CKUR_0025B`, `rota6__EMAN_0030B`, `rota6__FAYA_0004B`, `rota6__FAYA_0008B`,
+  `rota6__FAYA_0020B`, `rota6__FAYA_0031B`, `rota6__GSEN_0027B`, `rota6__KIFK_0038B` (executor `AG/scripts/rotas_sessao/rodar_rotas.sh`).
+
+## 7. Problemas ainda abertos
+- **Travamentos do PPSSPP isolado** (o emulador para de responder ao depurador por 60 s, com a máquina ociosa): causa desconhecida;
+  hipótese da captura testada e inconclusiva (`RT/LEIA-ME.md` §6 lição 17). Contorno: o lote repete a partida (até 4×).
+- "CG completo" do D1 ainda não alcançado (falta a 2ª fase) → ramo C do tipo 104 e `_JDAI` (D2) continuam bloqueados.
+- AG21 na entrega: reprodução ainda não feita. AG20, AG22, texto 4623: documentados, aguardam o Mike.
+- Fluxograma e Álbum: conferência no jogo (Extras) ainda não feita para o D1 depois das partidas.
+- Conciliação 30/17 (guias) × 34/23 (blocos 705) — §1.
+
+## 8. Por que houve tentativas malsucedidas (inclusive as 4 do `d1_15`)
+- **Nenhuma foi caminho errado, Record ausente, escolha errada, condição não cumprida ou defeito da tradução/ISO:** toda partida
+  que chegou ao fim casou 100 % com o roteiro (cenas e ordem).
+- 16 tentativas interrompidas registradas no `PARTIDAS_JOGO_NORMAL.tsv` (fim = "interrompida…"): 3 paradas intencionais para corrigir
+  a automação (s85 no D2, s90r2, s90r4) e 13 travamentos do emulador no D1. Destes, 2 tinham causa na automação e foram **corrigidos**
+  (○ apertado durante vídeo: limiar do vídeo = min(2 s, 0,6 × `parado_seg`) — lição 17; vídeo antes da 1ª fala da cena — lição 18);
+  os demais (inclusive os 3 do `d1_15`: abertura do `AKYO_0000A` só esperando, `AKYO_0137A`@98, `CKUR_0110A`@64) não têm causa
+  conhecida. Não repetir indefinidamente: se a taxa continuar alta, investigar primeiro (§10, item 4).
+
+## 9. Guias a consultar (não feito — prioridade da próxima sessão)
+- Indicados pelo Mike: https://game-kouryaku.info/oreimo_tuduku/ · https://w.atwiki.jp/psp_oreimop2/ (páginas 38 e 17) ·
+  https://latilen.wordpress.com/2014/05/16/oreimo/
+- Termos: 俺の妹がこんなに可愛いわけがない ポータブルが続くわけがない 攻略 · 俺妹 ポータブル 続 攻略 / ルート / エンディング /
+  CG 回収 / ORE / フローチャート / 黒猫 攻略.
+- Distinguir rigorosamente: Portable de 2011 (ULJS00358) × Tsuzuku 2012 Disco 1 (NPJH50568, refaz o 1º jogo com rotas novas) ×
+  Tsuzuku 2012 Disco 2. Guia de uma edição não vale para outra sem conferir com o grafo.
+- Uso: os guias orientam; os OBJ/grafo (`RT/ROTAS_D*_CENAS.tsv`, `_JANELAS.tsv`, `_CONDICOES.tsv`, roteiros) confirmam; o PPSSPP comprova.
+
+## 10. Estratégia para otimizar a exploração
+1. Ler os guias (pouco texto: tabelas de finais e de CG) e montar `RT/FINAIS_GUIAS_x_GRAFO.tsv`: final do guia ↔ bloco 705/cena,
+   personagem, nome, requisitos, Records/escolhas do guia ↔ `cena@bloco` do roteiro, estado (catalogado / estruturalmente alcançável /
+   inspecionado / alcançado em jogo normal / validado), evidência. Conciliar 30/17 × 34/23.
+2. Concluir a 2ª fase do D1 com os planos prontos (§6) — eles já cobrem o CG completo segundo o grafo; o guia serve para conferir.
+3. **Checkpoints de ramificação** (para não refazer a rota comum, ~15–25 min por partida): salvar num slot do jogo, em jogo normal,
+   antes das grandes divisões (fim da rota comum do D1, por heroína) e começar as partidas seguintes carregando o slot (como no D2:
+   `rotas_sessao/carregar_slot.sh`). Precisa adaptar o `d1_lote.sh` (opção "carregar slot N" no lugar do Novo jogo). Atenção: no D1 o
+   Novo jogo concede Records conforme as variáveis de sistema (`RT/LEIA-ME.md` §7) — um slot salvo antes disso pode não ter o Record.
+4. Travamentos: antes de nova bateria longa, testar 1 hipótese barata por vez (ex.: capturas sem pausar a CPU; `shot_parado_seg` maior;
+   reiniciar o emulador a cada partida em vez de manter a sessão) e medir a taxa.
+5. Depois: Fluxograma/Álbum do D1 no jogo → Conexão de dados no D2 (ramo C, `_JDAI`) → AG21 na entrega → maus finais do D2.
+
+## 11. Próxima ação concreta
+Conferir o estado (§3). Depois, **com o limite renovado**: consultar os guias (§9, §10.1) e, em seguida, relançar a 2ª fase do D1 a
+partir do primeiro plano ainda não concluído.
+
+## 12. Comandos e caminhos
+```bash
+cd /home/mike/Documentos/Oreimo
+rm -f testes/visuais/etapaE_08dez/PARAR_LOTE
+P=traducao/AUDITORIA_GLOBAL_06DEZ/ROTAS_08DEZ/planos_piloto; L=""
+for n in d1_18_FAYA_0120E d1_19_IYAN_0000E d1_20_LAKA_0000 d1_20b_LAKA_0000 d1_20c_LAKA_0000 d1_21_MGIM_0000 d1_22_JROC_0000E d1_23_GIFG_0050E d1_24_HKYM_0000E; do L="$L $P/$n.json"; done
+# (pôr d1_17_FAYA_0110E na frente se o checkpoint d1_17 não existir)
+bash traducao/AUDITORIA_GLOBAL_06DEZ/scripts/rotas_sessao/d1_lote.sh "$(realpath build/iso_teste/Oreimo_D1_TESTE_EXP_E5_07dez.iso)" s91 \
+  "Novo jogo (com o progresso das partidas anteriores do D1 de 08/12)" $L > testes/visuais/etapaE_08dez/lote_d1_s91.log 2>&1
+# (rodar em segundo plano; um PPSSPP por vez; acompanhar o log: "checkpoint" = partida concluída, "falhou" = travamento)
+```
+- Conferência de cada partida concluída: a linha "registrada: … N cenas" do log + `PARTIDAS_JOGO_NORMAL.tsv`; matriz:
+  `python3 AG/scripts/rotas_matriz_v4_08dez.py AG/COBERTURA_JOGO_D1_D2_v4_08dez.tsv`.
+- Ferramentas: `ferramentas/ppsspp/piloto.py` (piloto; backups em PF/_HISTORICO), `AG/scripts/rotas_plano_piloto_08dez.py` (gera
+  planos), `rotas_d1_completar_planos_08dez.py`, `rotas_separar_partida_08dez.py`, `rotas_registrar_partidas_08dez.py`,
+  `rotas_testemunhas_d1_08dez.py` (roteiros do D1), `rotas_estatico_08dez.py` (grafo/simulador).
+
+## 13. Decisões que dependem do Mike
+- Revisão editorial das unidades A6 e das 18 falas do tipo 104 (ST rev1); aprovação da candidata AG20 (ISO
+  `build/iso_teste/Oreimo_D2_teste_AG20_07dez.iso` — **não apagar**); AG22 (`AG/AG22_altura_escala_07dez/LEIA-ME.md` §5); texto 4623
+  (`AG/TEXTO_4623_08DEZ/LEIA-ME.md`); correções E5; E4/AG06 Dicas; escopo de um build do D1 (inclui AG21 e as 119 correções do anel);
+  lista para as próximas ISOs consolidadas: `AG/PROXIMA_CONSTRUCAO_D2_07DEZ.md` (acréscimos de 08/12).
+
+## 14. Autorizações vigentes
+- Jogo normal no PPSSPP isolado sobre as ISOs EXP do D1 e do D2, com saves e checkpoints legítimos no cartão isolado.
+- Leitura (nunca escrita) da entrega do D1 para reproduzir o AG21.
+- Pesquisa externa como fonte complementar (CLAUDE.md, 19/10) — inclui os guias do §9.
+
+## 15. Restrições e arquivos protegidos
+- Não fabricar saves nem alterar indicadores de progresso; não tocar nos saves pessoais do Mike nem na config pessoal do PPSSPP.
+- Não alterar ISOs oficiais (`entrega/`), manifesto 22NOV_ap, A3, traduções aprovadas; não promover candidatas; não publicar nada.
+- Não executar as camadas 3 e 4 da limpeza; preservar ISOs EXP, ISO do AG20, vídeos do PPSSPP, Ollama, backups, checkpoints,
+  pacote de conferência (ZIP v2 + complementos N3/N4).
+- Não reabrir: A6, regularização das 43, AG19, AG19b, USOU!!, auditorias gerais de transparência, testes já comprovados.
+- Um PPSSPP por vez (trava `flock`); espaço livre ≈ 8,6 GiB (08/12 20h40; cada partida do D1 gera ~0,1–0,2 GB de capturas).
+
+## 16. Acréscimo 09/12/2026 (pedido "APROVEITAR OS 3% RESTANTES") — registro incremental
+- **Lote s91 LANÇADO** (log `testes/visuais/etapaE_08dez/lote_d1_s91.log`, sessões `s91r*`), cartão de partida = checkpoint d1_15
+  (12/12 sha256), planos d1_17 → d1_24 (2ª fase completa, na ordem do §6). Sem `PARAR_LOTE`. Ao retomar: `tail` do log; cada
+  "checkpoint" = partida concluída (registrada sozinha no `PARTIDAS_JOGO_NORMAL.tsv`); o 1º plano sem checkpoint é o próximo.
+- **Experimento contra os travamentos (só nos planos, sem mudar código):** `shot_parado_seg` = 300 (era 20) nos planos d1_17…d1_24 →
+  ~1 captura "parado" a cada 5 min em vez de 20 s (menos pausas da CPU pelo depurador). Medir: travamentos por hora no s91 × s90
+  (s90: 13 travamentos em ~12 h de partidas). As capturas de início de cena (`shot_cena`) e de Record continuam.
+- Espaço livre no lançamento: 6,4 GiB.
+- **Guias (item 2):** as 21 páginas do game-kouryaku foram baixadas e decodificadas para `AG/GUIAS_09DEZ/game-kouryaku/` (ver
+  `AG/GUIAS_09DEZ/LEIA-ME.md`; a leitura pela web veio com a codificação quebrada). Confirmado pelo guia: Álbum do D1 completo → "データ連動"
+  na tela de título do D2 → 「おまけシナリオ」 (`_JDAI`). Próximo: montar `ROTAS_08DEZ/FINAIS_GUIAS_x_GRAFO.tsv` a partir de
+  `disc*_scene.txt`/páginas de heroína × `ROTAS_D*_CENAS.tsv`; depois atwiki e latilen.
+- **Save states do PPSSPP (item 4) — avaliação, NÃO adotado:** um save state congela a emulação inteira (RAM + estado do jogo) no ponto
+  em que a partida normal estava; recarregá-lo depois de um travamento continua a mesma partida, sem criar progresso que não houve.
+  Riscos/limitações: (1) depende da mesma versão do PPSSPP e da mesma ISO (a EXP); (2) não grava o cartão — o progresso legítimo
+  continua sendo o save do jogo gravado nos fins; (3) se o estado foi salvo já num estado ruim (pouco antes de travar), pode travar de
+  novo; (4) o registro tem de marcar a partida como "retomada de save state em <cena@bloco>". Para adotar: criar o save state pelo
+  depurador a cada início de cena (ou a cada N min), guardar só o último, e o `d1_lote.sh` recarregá-lo em vez de refazer o Novo jogo.
+  Alternativa 100 % legítima: salvar num slot do jogo nos pontos de ramificação (§10.3). Decisão de adotar: depois de medir o s91.
+- **Travamentos (item 3) — investigação feita até aqui:** `RT/LEIA-ME.md` §6 lição 17 (pedido ao depurador sem resposta por 60 s com
+  carga baixa = emulador parado; hipótese da captura inconclusiva; experimento s91 acima). Ainda não feito: comparar com a ISO JP nas
+  mesmas condições e pesquisar problemas conhecidos do PPSSPP em sessões longas de depuração.
+- **09/12, 20h21 — 2ª FASE DO D1 CONCLUÍDA (lote s91, 13h43–20h21):** 10/10 partidas no fim previsto e **iguais ao roteiro** (cenas e
+  ordem): `FAYA_0110E` (48 cenas), `FAYA_0120E` (50), `IYAN_0000E` (30), `LAKA_0000` ×3 (24 cada; os 3 fins em 3 partidas seguidas),
+  `MGIM_0000` (42), `JROC_0000E` (47), `GIFG_0050E` (23), `HKYM_0000E` (21). Checkpoints `build/checkpoints/D1_ROTAS_08dez_d1_17…d1_24_*`
+  (o mais recente = `D1_ROTAS_08dez_d1_24_HKYM_0000E` = estado atual do cartão isolado). 4 tentativas interrompidas registradas
+  (s91r1 `FAYA_0013A`@1, s91r2 `FAYA_0120E`@92, s91r3 `EMAN_0045A`@83, s91r4 `EMAN_0041A`@80).
+- **Travamentos no s91:** 4 em ~6,6 h (≈ 0,6/h) × s90 13 em ~12 h (≈ 1,1/h) com `shot_parado_seg` 300 — melhora, mas amostra pequena:
+  **indício, não prova**. Manter 300 nos próximos lotes e continuar medindo.
+- **Matriz v4 atualizada** (`AG/COBERTURA_JOGO_D1_D2_v4_08dez.tsv`): D1 **284/299 cenas**, **21/34 fins (cenas 705)**, imagens do Álbum
+  em cenas percorridas **167/168** (a que falta é a 166, prêmio sem cena). D2 sem mudança (242/268, 15/23).
+- **Próxima ação concreta (atualizada):** (1) teste de função no D1 EXP com o cartão atual: Extras → Álbum (contagem, prêmio 166,
+  comentários "その２") e Fluxograma; procurar a mensagem 3213 「イベントＣＧをコンプリートしたので…」 (se não apareceu ao fim da
+  última partida, ver o Álbum) — é a prova de "CG completo"; (2) se completo: D2 EXP → título → "Conexão de dados" (lê o NPJH50568 do
+  mesmo cartão isolado) → ramo C do tipo 104 e `_JDAI` (registrar como jogo normal/teste de função, sem fabricar nada); (3) 8 maus finais
+  do D2 (`rota6_*`); (4) AG21 na entrega; (5) as 15 cenas do D1 ainda não percorridas e os 13 fins restantes (tabela guias × grafo).
+
+## 17. 09/12/2026 (noite) — pedido "RETOMADA APÓS SUSPENSÃO DO NOTEBOOK" — registro incremental
+- **Estado conferido às 21h45:** nenhum processo do PPSSPP/piloto/lote ativo; o lote s91 tinha terminado normalmente às 20h21
+  ("lote concluído") — a tampa fechada depois disso não interrompeu nada. Cartão isolado = checkpoint `D1_ROTAS_08dez_d1_24_HKYM_0000E`
+  (12/12 sha256, conferido antes e depois da sessão do Álbum). Espaço livre 5,7 GiB.
+- **Suspensão pela tampa (item 2):** ambiente Ubuntu GNOME; tampa → `suspend` (gsettings), suspensão por inatividade na tomada = 'nothing',
+  na bateria = 'suspend'; logind com o padrão `LidSwitchIgnoreInhibited=yes` (ignora inibidores "sleep" na tampa, mas SEMPRE respeita o
+  inibidor de baixo nível `handle-lid-switch`). Teste real: o usuário mike consegue tomar `--what=handle-lid-switch --mode=block` sem
+  senha (aparece em `systemd-inhibit --list` e some ao terminar). **Solução sem mudar configuração:**
+  `AG/scripts/rotas_sessao/lote_destacado.sh LOG comando…` — roda o lote em sessão própria (`setsid`, independente do Claude e do
+  terminal) segurando `handle-lid-switch:idle` só enquanto o lote roda; tela pode apagar; suspensão manual, desligamento e bateria
+  crítica não são bloqueados. Uso recomendado: notebook **na tomada**, tampa pode ser fechada durante o lote; conferir com
+  `systemd-inhibit --list | grep Oreimo`. (Comportamento da tampa fechada com o inibidor ainda não observado num lote real.)
+- **Álbum do D1 no jogo (s92, teste de função, `testes/visuais/etapaE_09dez/s92_d1_album/`; folha `grade/_folha.png`):** Extras → Álbum
+  abre; todas as entradas visíveis desbloqueadas (marcadas NOVO), **exceto a última (87ª) "-----", bloqueada** = 「こんぷりーと」, cuja
+  condição no guia é "他のＣＧを全回収（差分含む）" (`GUIAS_09DEZ/game-kouryaku/disc1_album.txt` l.107). **CG completo NÃO alcançado.**
+- **Causa achada (reexecução exata das 26 partidas, bloco a bloco: `AG/scripts/rotas_d1_cg_vistas_09dez.py` →
+  `RT/ROTAS_D1_CG_VISTAS_09DEZ.tsv`; as 26 reexecuções chegam ao mesmo fim do jogo):** 160/168 imagens exibidas; faltam **7 variações**
+  dentro de cenas já percorridas + o prêmio 166: 13 e 156 (`BKIR_0070A`, janela @38 com Record 1), 26 e 27 (`BKIR_0107A`@214 Record 27 →
+  ramo do `BKIR_0109E`), 63 (`CKUR_0170A`@190 Record 37), 72 (`BKIR_0120A`@42 Record 11), 83 (`DSAO_0087A`@105 Record 44, com parte[15]=1).
+  Onde se obtêm: Record 27 `BKIR_0090A`@28 (parte[15]=1), 11 `AKYO_0068A`@308 (parte[7]≠1), 37 `CKUR_0103A`@209 (Record 31 em @43),
+  44 `DSAO_0020A`@105. Roteiro já conferido para 13+156: `d1_01` + Record 1 em `BKIR_0070A`@38 (`rotas_d1_cg_faltantes_09dez.py`).
+  Busca dos outros em andamento: `rotas_d1_cg_busca_09dez.py` → `RT/ROTAS_D1_ROTEIROS_CG_BUSCA_09DEZ.tsv`.
+- **21h56 — lote s93 LANÇADO** pelo `lote_destacado.sh` (inibidor ativo, independente do Claude): plano novo
+  `planos_piloto/d1_25_cg_BKIR_0160E_0070A_rec1.json` (= d1_01 + Record 1 em `BKIR_0070A`@38; fim `BKIR_0160E`; imagens esperadas 13 e 156),
+  cartão de partida = checkpoint d1_24. Log `testes/visuais/etapaE_08dez/lote_d1_s93.log`; ao concluir grava o checkpoint
+  `D1_ROTAS_08dez_d1_25_cg_BKIR_0160E_0070A_rec1` e registra no TSV sozinho.
+- Espaço (item 10): a queda de 6,4 → 5,7 GiB veio de FORA do projeto (Downloads pessoais ~1,5 GB, extensões do VS Code, cache do
+  indexador do GNOME); capturas do s91 ≈ 60 MB (efeito do `shot_parado_seg` 300). Nada apagado. Margem: não lançar lote com < 3 GiB livres.
+
+## 18. 11/12/2026 — pedido "RETOMADA INTEGRAL, OTIMIZAÇÃO DE TOKENS, AUTOMAÇÃO E LIMPEZA PROFUNDA" — registro incremental
+- **Estado às 14h32:** nenhum processo ativo; inibidor liberado; cartão = checkpoint d1_24 (12/12). O s93 (d1_25) foi parado sem fim
+  (s93r1 parada intencional; s93r2 reaberta pelo lote apesar do PARAR_LOTE — corrigido no `d1_lote.sh` v4) — 2 linhas INTERROMPIDA no TSV.
+- **Método permanente** registrado no `CLAUDE.md` (seção "Método de trabalho: eficiência sem perda de rigor").
+- **Ferramentas:** `d1_lote.sh` v4 (PARAR_LOTE antes de reabrir; para com < 3 GiB livres); `rotas_sessao/d1_plano_novo.sh ROTEIROS FIM NOME`
+  (plano do D1 em 1 comando); `lote_destacado.sh` (sessão própria + inibidor da tampa).
+- **Limpeza (registro `AG/ESPACO_06DEZ/EXECUCAO_11DEZ/REGISTRO.tsv`, sha256 de cada arquivo):** G1 = 3 ISOs de teste do D2 de 08/11
+  (`cand_insp_CKUR0018A`, `CANDIDATA_TESTE`, `V4_TESTE`; 4,2 GB); G2 = 9 ISOs de teste gráfico de 13/11 (`build/grafica/T_*`; 12,9 GB).
+  Protegidas conferidas depois (md5): entrega D1 53eab298, EXP D1 1ea0b2ba, EXP D2 0f8c3adc, ORN149 0bd94f1d. **Livre: 6,2 → 24 GiB.**
+  Mantidas por decisão: `V4_INTEG_TESTE` (base das ferramentas de inspeção do D2), `TESTE_04` (testes_a3), `estavel_92831eb6`
+  (referência da `bateria_encerramento.sh`), `sem_ingles` + `base_jp_fonte_aprovada` (registro de decisão), e os 4 `estavel_*`
+  restantes = **versões anteriores da ENTREGA do D1** (histórico de lançamentos; decisão do Mike — 5,2 GB).
+- **CG do D1 — lote s94 em curso** (`lote_d1_s94.log`, desacoplado, inibidor ativo): `d1_26_cg_BKIR_0109E_rec27_0070A_rec1`
+  (fim novo `BKIR_0109E`; imagens 13, 156, 26, 27) e `d1_27_cg_CKUR_0195E_0170A_rec37` (imagem 63). Roteiros de
+  `RT/ROTAS_D1_ROTEIROS_CG_BUSCA_09DEZ.tsv` (reexecução exata ok). Faltarão 72 (Record 11 em `BKIR_0120A`@42) e 83 (Record 44 em
+  `DSAO_0087A`@105): busca com o progresso atual não achou (espaço de estados esgotado); busca sem progresso em curso para comparar.
+- **Imagens 72 e 83 — causa da busca vazia esclarecida (11/12, 14h50):** as janelas-alvo `BKIR_0120A`@42 e `DSAO_0087A`@105 têm o
+  Record-alvo com **contagem 0**; a janela SEGUINTE da mesma cena repete a entrada com contagem > 0 (`BKIR_0120A`@47
+  `[(10,112,2),(11,167,2)]`; `DSAO_0087A`@112 `[(49,157,2),(44,181,3)]`). A entrada de contagem 0 é só a opção exibida antes de
+  ficar ativa (as 6 entradas de contagem 0 do D1 têm par com contagem > 0: na janela seguinte em 4, na mesma janela em 2 — `BKIR_0107A`@217 = AG21 e `BKIR_0125A`@203; lição 19 do `RT/LEIA-ME.md`) — o guia ("電波ソング" na janela de しすしす) fala da janela de tela, que no script são os dois blocos. A semântica antiga
+  (contagem 0 nunca aceita) está certa; a hipótese "contagem 0 aceita" (flag provisória no `rotas_estatico_08dez.py`) foi **refutada e
+  retirada** (arquivo restaurado; cópia com a flag em `PF/_HISTORICO/rotas_estatico_08dez_com_flag_contagem0_refutada_11dez.py`;
+  saída `RT/ROTAS_D1_ROTEIROS_CG_CONTAGEM0_REFUTADA_11DEZ.tsv` só como registro). AG21: conclusão de §5 do `RT/LEIA-ME.md` mantida.
+- **Roteiros novos** (`RT/ROTAS_D1_ROTEIROS_CG_BUSCA_JANELA_SEGUINTE_11DEZ.tsv`, progresso atual, reexecução exata ok):
+  `d1_28_cg_BKIR_0150E_0120A_rec11` (8 ações, 77 cenas, imagem 72) e `d1_29_cg_DSAO_0087A_0087A_rec44` (8 ações, 60 cenas, imagem 83
+  e **fim novo `DSAO_0087A`** — 705 dentro da cena, @276). Planos gerados por `d1_plano_novo.sh`; rodam depois do s94, após reconferir
+  os roteiros com o progresso acumulado pelas partidas d1_26/d1_27.
+- **Conciliação dos finais (11/12)** — `RT/FINAIS_GUIAS_x_GRAFO.tsv` (script `scripts/rotas_finais_guias_x_grafo_11dez.py`; colunas: cena
+  com 705, blocos, título JP, nº na lista de cenas do guia, menção de final nas páginas do guia, partidas normais, contagem "47"):
+  - **Origem dos "47" (30 D1 + 17 D2):** é a contagem do próprio E11 de 07/12 (`E11_COBERTURA_07DEZ/LEIA-ME.md` §1), que tomou como
+    final toda cena com **sufixo E**. Ela deixa de fora 10 fins reais (com 705): D1 `DSAO_0087A` (2 maus finais dentro da cena),
+    `FAYA_0044A` (修羅場編), `LAKA_0000` (3 fins), `MGIM_0000`; D2 `_BKIR_0035A` (BEST Kirino), `_BKIR_0040B` (BAD 「一番の強敵、そして――」),
+    `_CKUR_0024F` (BEST 「新しい居場所？」), `_DSAO_0034A` (BEST Saori), `_DSAO_0060B` (BAD 「クイズクイズクイズ！」), `_LTAM_0003A`
+    (「ロリコン万歳！」). No D2, 11 das 17 cenas E só levam por 703 à cena B que tem o 705.
+  - **Universo adotado (completo):** D1 = **34 cenas / 37 blocos 705**; D2 = **23 cenas / 23 blocos** + 7 `_JDAI` (8 blocos, extras
+    da Conexão de dados). Os guias nomeiam 20 fins do D2 (8 BEST + 12 BAD; todos os maus finais do D2 têm o título de cena
+    「きりりん＆くろにゃん劇場」, nº 255 da lista) e poucos do D1 por nome (as páginas descrevem os passos).
+  - **Estado:** D1 21/34 cenas em jogo normal (+ `BKIR_0109E` no s94 em curso — o d1_27 repete `CKUR_0195E` só pela imagem 63; `DSAO_0087A` no plano d1_29); D2 15/23.
+- **Lote s94 concluído (16h14):** d1_26 → **`BKIR_0109E` (fim novo, 74 cenas)** e d1_27 → `CKUR_0195E` (76 cenas), ambos **IGUAIS** ao
+  roteiro; checkpoints `build/checkpoints/D1_ROTAS_08dez_d1_26_*` e `_d1_27_*`. 1 travamento (s94r1, 14h46, `AKYO_0136T`@66, ~11 min;
+  linha INTERROMPIDA) — o lote repetiu o plano sozinho em s94r2. Reexecução de todas as partidas (`RT/ROTAS_D1_CG_VISTAS_11DEZ.tsv`):
+  **165/168 imagens**; faltam 72, 83 e o prêmio 166. Variáveis de sistema acumuladas = `G_ATUAL` da busca, exceto sis 20 (1 → 6, gravada
+  por atribuição nos fins); busca repetida com o G acumulado → roteiros d1_28/d1_29 **idênticos** (`RT/ROTAS_D1_ROTEIROS_CG_BUSCA_POS_S94_11DEZ.tsv`).
+  `d1_lote.sh` v4.1 (só a contagem do `piloto_log` sem mensagem de erro; backup `PF/_HISTORICO/d1_lote_v4_11dez.sh`).
+- **Lote s95 lançado (16h20):** d1_28 (imagem 72) e d1_29 (imagem 83 + fim `DSAO_0087A`); log `testes/visuais/etapaE_08dez/lote_d1_s95.log`.
+  Depois: Álbum do D1 no jogo (entrada 87 / prêmio) → checkpoint → Conexão de dados no D2.
+- **Lote s95 concluído (17h42), 0 travamento:** d1_28 → `BKIR_0150E` (77 cenas, imagem 72) e d1_29 → **`DSAO_0087A` (fim novo, 60 cenas,
+  imagem 83)**, ambos **IGUAIS** ao roteiro; checkpoints `D1_ROTAS_08dez_d1_28_*`/`_d1_29_*`. Reexecução: **167/168** (falta só o prêmio).
+  D1 em jogo normal: **23/34 cenas de fim** (+`BKIR_0109E`, `DSAO_0087A`).
+- **ÁLBUM DO D1 COMPLETO NO JOGO (EXP, cartão isolado, jogo normal):**
+  - s96 (`testes/visuais/etapaE_09dez/s96_d1_album/`, só leitura, cartão inalterado): ao abrir o Álbum aparece a **mensagem 3213**
+    「イベントＣＧをコンプリートしたので『ＣＧコメンタリーその２』が開放されました。」 (PT: "Você completou as CGs de evento: 'Comentários
+    das CGs 2' foi liberado.").
+  - s97 (descoberta da sequência): depois da 3213 vem um 2º aviso ("Ao ver uma CG de evento, aperte □ para reproduzir. ※Fazendo a
+    'Conexão de dados' com o Disc 2 neste estado, o 'Bônus de Integração' é liberado."); ao sair, o jogo pergunta "Salvar os dados do
+    sistema?" — o s97 saiu sem responder (cartão inalterado).
+  - **s98** (`s98_d1_album_salvar/`, `d1_album.sh --confirmar`): avisos confirmados com ○, grade até o fim — **entrada 87 "Completo"
+    liberada e aberta** (ilustração do prêmio) —, × até o menu, "Salvar os dados do sistema?" **Sim** → "Jogo salvo.". O jogo regravou
+    `NPJH50568/{SYSTEM,SAVE0,SAVE1}.DAT` e `PARAM.SFO` (o D2 `NPJH50569` não mudou). **Checkpoint `build/checkpoints/D1_ROTAS_11dez_album_completo`.**
+    Nenhum save fabricado nem indicador alterado: tudo por 29 partidas normais + o próprio menu do jogo. (O byte 8 do `SYSTEM.DAT` não é
+    legível no disco — arquivo cifrado; a prova funcional é a Conexão de dados no D2.)
+  - Observações de texto para o Mike (nada alterado): o 2º aviso (msg 3214) diz "Disc 2" — o JP também escreve 「Ｄｉｓｃ２」, então pode ser escolha deliberada; os avisos usam "Aperte um botão." e o
+    "Jogo salvo." usa "Pressione um botão" — conferir a padronização.
+- `d1_album.sh` v2 (`--confirmar`; v1 em `PF/_HISTORICO/d1_album_v1_11dez.sh`).
+- **CONEXÃO DE DADOS NO D2 FEITA EM JOGO NORMAL (11/12, ~18h10; D2 EXP, cartão = checkpoint `D1_ROTAS_11dez_album_completo`; sessão
+  `testes/visuais/etapaE_09dez/s99_d2_conexao/`, capturas c0–c8, e0–e5):** título → "Conexão de dados" → tela 4757 ("Sobre a conexão
+  de dados salvos", opções Disc 1 / Jogo anterior / Voltar) → **Disc 1** → "Dados salvos." (4740) → **4765/4767** "Transferência de
+  dados salvos concluída. 'Bônus de conexão de dados' 'Comentários de CG 2' foi liberado…" → **4768** "'Cenários extras' foi
+  liberado… ※Ao ver o GOOD END de cada heroína, é possível ver o conselho de vida de cada uma." O jogo regravou só o D2
+  (`NPJH50569/{SYSTEM,SAVE0,SAVE1}.DAT`, `PARAM.SFO`; os slots D2 antigos continuam nos checkpoints `D2_22NOV_ap_slot*`).
+  **Prova funcional de que o D1 ficou com "CG completo".** Extras ganhou o ícone **"CENÁRIOS EXTRAS"** (arte com 「人生相談室」 em
+  kanji — conferir com o JP); o menu mostra as 7 heroínas; Kirino abre `_JDAI_0000A` (cartaz "Kousaka Daisuke, NA PORRADA — SALA DE
+  CONSELHOS DE VIDA").
+  - Observação de texto (nada alterado): D1 3213 "Comentários **das CGs** 2" × D2 4765/4767 "Comentários **de CG** 2".
+  - Lógica (JP): no fim bom de cada heroína com sis[71] = 1 (conexão) aparece o 302 「おまけに『おまけシナリオ・X編』が追加されました」
+    (Manami: `_EMAN_0029E`@113–119, sis[75]); `_JDAI_0003A` tem 2 variantes (sis[5] = part[85] do último fim bom da Manami: 5–278 ou 279–552).
+  - Planos `RT/planos_piloto/d2_jdai_JDAI_000{0,1,2,3,4,6,7}A.json` (sem decisões; param no 705; Manami para ao sair da cena).
+- **Cenários extras (`_JDAI`) no jogo — em curso (11/12, 17h55–):** todas as 7 heroínas abrem (nenhuma bloqueada, apesar do aviso 4768).
+  - Passe 1 (`s99_d2_conexao/capturas_passe1/`): as 7 cenas percorridas até o 705 em jogo normal; Manami = **variante 1** (sis[5] ≠ 1;
+    a variante 2, blocos 279–552, exige o fim bom da Manami com part[85] = 1 depois da conexão). Capturas por caixa: 786/878 — o
+    **modo auto** do jogo (ligado no cartão: "■modo auto" na caixa) avança caixas durante a espera do piloto.
+  - Passe 2 (`capturas_passe2/`, piloto v2 com consulta a cada 0,2 s): 835/878; união dos 2 passes 841/878 (37 nunca capturadas:
+    linhas curtas/lentas, ex. `_JDAI_0000A`@112 "「........" ainda sendo digitada e @113 avançada junto).
+  - Passe 3 (piloto v3, opção **`observar`**: sem ○, o modo auto avança e a captura é refeita a cada 1,5 s na mesma caixa, ficando a
+    última antes do avanço): Kirino **113/114** (falta só @201). Travamento do PPSSPP no Kuroneko (19h08, ~10 min; cartão inalterado,
+    conferido) → `d2_jdai.sh` v2 (abre a própria sessão, navega título → Extras → Cenários extras, trava de segurança: aborta se a cena
+    não for 0 depois de Extras — o 1º ensaio da v2 iniciou um Novo jogo por falta de um START e foi encerrado sem gravar nada; repete a
+    heroína depois de travamento, até 3 vezes). Lote s102 (heroínas 1–6) lançado às 19h15 com `lote_destacado.sh`.
+  - Ferramentas: `ferramentas/ppsspp/piloto.py` opções `shot_falas` e `observar` (backups `PF/_HISTORICO/piloto_antes_shot_falas_11dez.py`,
+    `piloto_shot_falas_v2_11dez.py`); `scripts/d2_jdai_cobertura_11dez.py PASTA SAIDA.tsv` (falas × capturas).
+  - Travamentos: o do passe 3 ocorreu com capturas a cada 1,5 s (~19 min de sessão); o s95 do D1 (85 min, captura de espera a cada
+    300 s) não travou — indício a mais (não prova) para a hipótese das capturas.
+* **11/12, 20h18 — `_JDAI` CONCLUÍDOS EM JOGO NORMAL (D2 EXP, cartão pós-Conexão):** lote s102 (`scripts/rotas_sessao/d2_jdai.sh` v2,
+  sessão `testes/visuais/etapaE_09dez/s102_d2_jdair1/`) percorreu Kuroneko, Saori, Manami, Ayase, Kanako e Sena até o bloco 705, 1 tentativa
+  cada, **sem travamento** (586–739 s por cena); Kirino já fora percorrida no passe 3 (s99). Cartão: 12/12 arquivos idênticos a
+  `s99_d2_conexao/cartao_pos_conexao.sha256` (os Cenários extras não gravam nada). Registrado em `ROTAS_08DEZ/PARTIDAS_JOGO_NORMAL.tsv`.
+  - Cobertura por captura (`s102_d2_jdair1/cobertura_passe3_final.tsv`: passe 3 = 844/878; `cobertura_uniao_passes1a3.tsv`: união dos
+    3 passes = **859/878**). As 19 nunca capturadas são todas falas curtas (2–6 caracteres JP: 「くっ……！！」, 「なに……？」, 「……？」 etc.)
+    que o modo auto passa em menos de ~1,5 s — limitação do método de captura, não rota não percorrida (o oráculo atravessa a cena
+    inteira). Lista: 0000A@201; 0001A@62 158 169 184; 0002A@103 108 125 131 140; 0003A@122 154; 0004A@97; 0006A@79 86 117 291;
+    0007A@88 96. Completar a prova visual dessas 19 exige um passe dirigido (ex.: modo auto desligado + `shot_falas`): PENDENTE, opcional.
+  - Manami: só a **variante 1** (blocos 5–278, sis[5]≠1). Variante 2 (279–552) continua pendente: exige o GOOD END da Manami no D2 com
+    part[85]=1 (rota do Record 「メガネ無しの麻奈実」) depois da Conexão — não fabricar.
+  - **Achado textual (nada alterado; decisão do Mike):** `_JDAI_0001A`@169 JP 「誰に？」 (Daisuke, resposta a 「この戦いは知られては
+    ならない」) está como PT "Ninguém quem?" (rev1) — eco truncado de "ninguém pode saber"; sentido do JP = "Por quem?"/"Quem não pode
+    saber?". EN "Who might that be?".
+  - Próximo: ramo C do tipo 104 (`_AKYO_0000A`, 18 falas) por Novo jogo do D2 com a Conexão feita.
+* **11/12, 20h28 — RAMO C DO TIPO 104 VISTO NO JOGO (D2 EXP, Novo jogo, jogo normal):** sessão `testes/visuais/etapaE_09dez/s103_d2_ramoC/`
+  (`scripts/rotas_sessao/d2_ramoC.sh` + planos `d2_ramoC_A_ate_janela215.json`/`d2_ramoC_B_observar.json`). Janela 215 → SIM → @221 →
+  @223 → @271 "Caramba!? Você completou tudo!!" … @304, as 9 falas em PT com placas em PT, na caixa e no Histórico. Ramos A+B+C = 18/18
+  falas vistas (ST rev1, revisão do Mike pendente). Cartão idêntico antes/depois; saída sem salvar. Antes da sessão: checkpoint do cartão
+  inteiro `build/checkpoints/D1D2_11dez_album_completo_pos_conexao/` (D1 Álbum completo + D2 pós-Conexão). Registro: `P07_falas_tipo104/
+  DIAGNOSTICO_P07.md` §10. Bloqueio do ramo C (07/12) ENCERRADO. Sequência do pedido de 11/12: item 2 (Conexão → ramo C → 7 `_JDAI`)
+  concluído, salvo a variante 2 da Manami (pendente, exige GOOD END da Manami com 「メガネ無しの麻奈実」).
+  - Próximo: item 3 (finais e cenas restantes; `ROTAS_08DEZ/FINAIS_GUIAS_x_GRAFO.tsv`), item 4 (bad ends do D2 e AG21 na entrega).
+* **11/12, 20h30 — Lote s104 (D2, 8 maus finais `rota6_*`) LANÇADO, em andamento:** `DISCO=2 scripts/rotas_sessao/d1_lote.sh` (v5: o
+  mesmo lote do D1 com `DISCO=2` = oráculo de cena do D2, boot do `novo_jogo.sh`, registro disco 2, checkpoints
+  `build/checkpoints/D2_ROTAS_11dez_<plano>`; v4.1 em `PF/_HISTORICO/d1_lote_v4.1_11dez.sh`), log `testes/visuais/etapaE_08dez/
+  lote_d2_maus_finais_s104.log`, sessões `s104_d2r<k>`. Começa por Novo jogo (não depende do slot No.05). Parar: `PARAR_LOTE` em
+  `testes/visuais/etapaE_08dez/`. Restaurar o cartão de antes do lote: `build/checkpoints/D1D2_11dez_album_completo_pos_conexao/`.
+  - Tabela `ROTAS_08DEZ/FINAIS_GUIAS_x_GRAFO.tsv` regenerada: D1 23/34 cenas de fim em jogo normal; D2 22/30 (inclui os 7 `_JDAI`).
+* **11/12, ~20h45 — 11 fins restantes do D1: roteiros CONFERIDOS e planos prontos; lote s105 encadeado (começa sozinho quando o s104 do
+  D2 terminar):** busca `scripts/rotas_testemunhas_d1_08dez.py` (kuroneko, saori, ayase, kirino) com o progresso de sistema acumulado
+  atual (reexecução das partidas: `0:1 … 10:2 … 17:1, 20:10, 21–24:1`), saída `ROTAS_08DEZ/busca_fins_restantes_11dez/`. Os 11 fins têm
+  roteiro com reexecução exata "conferido"; escolhido o de menor custo por fim → `ROTAS_08DEZ/ROTAS_D1_ROTEIROS_FINS_RESTANTES_11DEZ.tsv`
+  (heroína da busca em `busca_fins_restantes_11dez/escolha_heroina_por_fim.tsv`). Planos (`d1_plano_novo.sh`): d1_30_CKUR_0190E (8 ações),
+  d1_31_DSAO_0100E (7), d1_32_DSAO_0105E (7), d1_33_FAYA_0044A (8), d1_34_FAYA_0100E (3), d1_35…d1_40 GIFG_0009E/0013E/0015E/0018E/
+  0035E/0039E (1–4 ações; Record 61 em AKYO_0025A@26 + réplicas). Lote `d1_lote.sh` (DISCO 1), log
+  `testes/visuais/etapaE_08dez/lote_d1_fins_restantes_s105.log`, sessões `s105_d1r<k>`. PARAR_LOTE impede o lançamento e para o lote.
+* **11/12, ~21h — Limpeza G3 (registro `ESPACO_06DEZ/EXECUCAO_11DEZ/REGISTRO.tsv`, 16 linhas G3):** binários de saídas do construir que
+  eram cópias byte a byte (sha256 completo conferido antes de apagar) de outra cópia mantida: `build/saida_d2_posA6_repro07dez/*` (= 
+  `saida_d2_posA6_exp07dez`), RES.DAT/first.dat de `saida_{D_escala075,E_largura520,F_078_520,G_x60_520,semnum}` (= `saida21`, que guarda
+  os gráficos únicos de outubro), e `saida_d1_exp/*` (= arquivos dentro da ISO protegida `Oreimo_D1_exp_base_07dez.iso`). Mantidos
+  `relatorio_construcao.json` e os `envpsp.dat` únicos; nota `REMOVIDOS_11DEZ.txt` em cada pasta. **1,32 GiB.** Protegidas conferidas
+  depois (md5): entrega D1 53eab298, EXP D1 1ea0b2ba, EXP D2 0f8c3adc, ORN149 0bd94f1d, AG20 19c23a39. Livre ≈ 24 GiB.
+  - Avaliado e NÃO apagado: `_b.png` idênticos ao `_a.png` em `testes/visuais` (4.658 arquivos, 0,38 GiB: ganho pequeno e quebra
+    referências de captura); o restante de `testes/visuais` (11,4 GiB, 103 mil arquivos) é conteúdo PNG único — exige julgamento por sessão.
+  - Inventário `ESPACO_06DEZ/EXECUCAO_11DEZ/INVENTARIO_VISUAIS_11DEZ.tsv` (554 sessões, 11,44 GiB; referências em docs/código): só
+    1,69 GiB sem citação textual, e a maior parte são sessões de partidas normais (s80–s87, evidência de fins; o PARTIDAS as cita como
+    "s81/BKIR" etc.). As sessões grandes de outubro (v31–v50, ~276 MB cada) são citadas. Conclusão: nenhuma exclusão segura por critério
+    automático em `testes/visuais`; preservado.
+- **s104 (D2, 8 maus finais, 20h31–22h36) CONCLUÍDO:** 8/8 finais alcançados em jogo normal na EXP D2 (CKUR_0025B, EMAN_0030B,
+  FAYA_0004B, FAYA_0008B, FAYA_0020B, FAYA_0031B, GSEN_0027B, KIFK_0038B). As 8 partidas são IGUAIS ao roteiro: `cenas_percorridas` =
+  `_AKYO_0000A` + `cenas_esperadas` do plano, e o fim confere. Houve 3 timeouts do piloto (CKUR_0025B, FAYA_0004B, GSEN_0027B), todos
+  resolvidos na 2ª tentativa depois de reabrir o emulador; não houve travamento do jogo. Checkpoints em
+  `build/checkpoints/D2_ROTAS_11dez_rota6_*` (8). `FINAIS_GUIAS_x_GRAFO.tsv` regenerado: **D2 30/30 cenas com 705 em partida normal**;
+  D1 continua 23/34. Às 22h37 a cadeia lançou o s105 (D1, 11 fins restantes; log `testes/visuais/etapaE_08dez/lote_d1_fins_restantes_s105.log`).
+- **s105 (D1, 22h37 de 11/12 – 01h31 de 12/12) PARADO pelo limite de tentativas:** d1_30 → `CKUR_0190E` (77 cenas) e d1_31 →
+  `DSAO_0100E` (61 cenas) OK e IGUAIS ao roteiro, com checkpoints `D1_ROTAS_08dez_d1_30_*` e `_d1_31_*`. O d1_32 (`DSAO_0105E`) teve 4 timeouts do piloto
+  seguidos, e o emulador parou em pontos diferentes: r1 `AKYO_0170A`@1 (1197 s), r2 e r3 `AKYO_0080A`@1 (619/622 s), r4 `DSAO_0023A`@1
+  (1508 s). As capturas mostram tela preta de transição. O d1_30 e o d1_31 passaram por `AKYO_0080A` sem problema. Conclusão: são os
+  travamentos aleatórios já conhecidos (lição 17), não um defeito da rota. Os d1_33…d1_40 não foram tentados.
+- **s106 (D1) lançado às 01h32 de 12/12:** d1_32…d1_40 (9 planos), mesma ISO EXP D1; log
+  `testes/visuais/etapaE_08dez/lote_d1_fins_restantes_s106.log`.

@@ -1,0 +1,293 @@
+# CENA CKUR_0107A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・過労と寝不足と不安
+EN: Kuroneko Route · Overworking, Lack of Sleep and Anxiety
+HB: Rota Kuroneko · Excesso de trabalho, falta de sono e ansiedade
+ES: Ruta de Kuroneko · Exceso De Trabajo, Falta De Sueño＿Y Ansiedad
+PT: Rota Kuroneko · Excesso de trabalho, falta de sono e angústia
+ST: ok
+
+@25 fala id=1122 locutor=保健の先生 alinh=id
+JP: 簡単な診察しかできないけど……ただの過労と、寝不足とみて間違いないでしょうね
+EN: Doctor「Although I can only perform a simple medical＿examination here, this is just a simple case of＿overwork and lack of sleep.」
+HB: Doctor「Embora eu só possa realizar um simples exame médico＿aqui, este é apenas um caso simples de excesso de＿trabalho e falta de sono.」
+ES: 「Aunque solo puedo realizar un examen médico simple aquí,＿esto es solo un caso simple de exceso de trabajo y falta＿de sueño.」
+PT: Só posso fazer um exame simples, mas... dá pra afirmar que é só excesso de trabalho e falta de sono.
+NT: 保健の先生 = enfermeira escolar (nomes.tsv).
+ST: ok
+
+@26 fala id=11406 locutor=京介 alinh=id
+JP: ほっ……そうですか、よかった……
+EN: Kyousuke「Whew... That's good to hear...」
+HB: Kyousuke「Ufa... Isso é bom de ouvir...」
+ES: 「Uf... Me alegra escuchar eso...」
+PT: Ufa... é mesmo? Que bom...
+ST: ok
+
+@27 fala id=1123 locutor=保健の先生 alinh=id
+JP: それじゃ、少し出るから。目が覚めたら呼んでくれる？
+EN: Doctor「Well then, I will be leaving for a while, let me know＿when she comes around, all right?」
+HB: Doctor「Bem, então eu vou sair por um tempo, me avise＿quando ela acordar, está bem?」
+ES: 「Bueno entonces, me iré por un tiempo, avísame cuando ella＿recupere la conciencia, ¿de acuerdo?」
+PT: Bom, vou sair um pouco. Quando ela acordar, me chama?
+ST: ok
+
+@33 fala id=11407 locutor=京介 alinh=id
+JP: だってよ、黒猫
+EN: Kyousuke「That's what the doctor said, Kuroneko.」
+HB: Kyousuke「Foi o que o médico disse, Kuroneko.」
+ES: 「Eso es lo que dijo el doctor, Kuroneko.」
+PT: Ouviu, Kuroneko?
+ST: ok
+
+@34 narracao id=7700 alinh=id
+JP: 黒猫が起きる気配は……まだねえな
+EN: It looks like Kuroneko... isn't going to be waking up＿anytime soon.
+HB: Parece que Kuroneko... não vai acordar tão cedo.
+ES: Parece que Kuroneko... no va a despertar en el corto plazo.
+PT: Nenhum sinal de que a Kuroneko vá acordar... ainda.
+ST: ok
+
+@35 fala id=11408 locutor=京介 alinh=id
+JP: 早く目、覚ませよ。俺はおまえを、叱ってやんなきゃならねえんだからさ
+EN: Kyousuke「Wake up soon, I have to scold you no matter what.」
+HB: Kyousuke「Acorde logo, tenho que repreendê-la, não importa＿o que aconteça.」
+ES: 「Despierta pronto, tengo que regañarte sí o sí.」
+PT: Acorda logo. Eu tenho que te dar uma bronca, sabia?
+ST: ok
+
+@36 narracao id=7701 alinh=id
+JP: そういや、こんなに間近で黒猫の顔を見るのなんて……初めて、なのか……
+EN: Besides, this is the first time... that I'm so close to＿Kuroneko's face...
+HB: Além disso, esta é a primeira vez... que estou tão＿perto do rosto de Kuroneko...
+ES: Además, esta es la primera vez... que estoy tan cerca＿del rostro de Kuroneko...
+PT: Falando nisso, ver o rosto da Kuroneko tão de perto assim... é a primeira vez, será...
+ST: ok
+
+@37 narracao id=7702 alinh=id
+JP: 黒猫との距離は、こんなに近かないからな……
+EN: We haven't been this close because of the distance＿between us.
+HB: Não estivemos tão perto por causa da distância＿entre nós.
+ES: Nunca habíamos estado tan cerca por la distancia entre＿nosotros.
+PT: A distância entre mim e a Kuroneko nunca foi tão curta...
+ST: ok
+
+@38 narracao id=7703 alinh=id
+JP: ちょっと、頬は赤いか……でも、落ち着いてるみたいだな……よかったよ
+EN: Her cheeks are a little red... But, it seems that she＿has calmed down... That's really great...
+HB: Suas bochechas estão um pouco vermelhas...＿Mas, parece que ela se acalmou...＿Isso é ótimo...
+ES: Sus mejillas están un poco rojas... Pero parece que se ha＿calmado... Eso es realmente genial...
+PT: As bochechas estão meio vermelhas... mas parece tranquila... que bom.
+ST: ok
+
+@39 narracao id=7704 alinh=id
+JP: 最近はずっと、不機嫌そうな顔しか拝んでなかったもんな……
+EN: She's been sulking a lot recently...
+HB: Ela tem andado muito emburrada ultimamente...
+ES: Últimamente ha estado de mal humor con frecuencia...
+PT: Ultimamente eu só via aquela cara de mau humor...
+ST: ok
+
+@40 fala id=11409 locutor=京介 alinh=id
+JP: はは……起きた後も、機嫌治ってりゃいいんだけどな
+EN: Kyousuke「Haha... It'll be great if her mood gets better when＿she wakes up.」
+HB: Kyousuke「Haha... Vai ser ótimo se o humor dela melhorar＿quando ela acordar.」
+ES: 「Jeje... Será genial si su humor mejora cuando despierte.」
+PT: Haha... tomara que, depois de acordar, o humor tenha melhorado.
+ST: ok
+
+@51 fala id=4401 locutor=黒猫 alinh=id
+JP: んっ……
+EN: Kuroneko「Nnn...」
+HB: Kuroneko「Nnn...」
+ES: 「Nnn...」
+PT: Nnh...
+ST: ok
+
+@52 fala id=11410 locutor=京介 alinh=id
+JP: 黒猫、起きたのか……？
+EN: Kyousuke「Kuroneko, are you awake?」
+HB: Kyousuke「Kuroneko, você está acordada?」
+ES: 「Kuroneko, ¿estás despierta?」
+PT: Kuroneko, acordou...?
+ST: ok
+
+@56 fala id=4402 locutor=黒猫 alinh=id
+JP: ここは……
+EN: Kuroneko「This place is...」
+HB: Kuroneko「Este lugar é...」
+ES: 「Este lugar es...」
+PT: Aqui é...
+ST: ok
+
+@57 fala id=11411 locutor=京介 alinh=id
+JP: 保健室だよ。覚えてないのか？　おまえ、ぶっ倒れたんだぜ？
+EN: Kyousuke「The infirmary. Don't you remember? You collapsed＿all of a sudden.」
+HB: Kyousuke「A enfermaria. Você não se lembra?＿Você desmaiou de repente.」
+ES: 「La enfermería. ¿No lo recuerdas?＿Te desmayaste de repente.」
+PT: A enfermaria. Não lembra? Você desabou.
+ST: ok
+
+@58 fala id=4403 locutor=黒猫 alinh=id
+JP: …………覚えているわ、はっきりと
+EN: Kuroneko「...I do remember, quite clearly.」
+HB: Kuroneko「...Eu me lembro, claramente.」
+ES: 「...Sí lo recuerdo, bastante claramente.」
+PT: ............Lembro, sim, com clareza.
+ST: ok
+
+@59 fala id=11412 locutor=京介 alinh=id
+JP: ったくよ……でも、安心したぜ。意外と元気そうじゃねーか
+EN: Kyousuke「Geez... But, since you're unexpectedly full of vigor,＿I'm quite relieved.」
+HB: Kyousuke「Caramba... Mas, como você está inesperadamente＿cheio de vigor, estou bastante aliviado.」
+ES: 「Dios... Pero, ya que estás inesperadamente llena de vigor,＿me siento bastante aliviado.」
+PT: Francamente... mas fiquei aliviado. Até que você parece bem.
+ST: ok
+
+@60 fala id=4404 locutor=黒猫 alinh=id
+JP: どうせ、ただの睡眠不足と過労でしょう？　そこまで心配することじゃないわ
+EN: Kuroneko「Besides, it's just lack of sleep and overwork, isn't it?＿You don't have to be so worried.」
+HB: Kuroneko「Além disso, é só falta de sono e excesso de＿trabalho, não é? Você não precisa ficar tão＿preocupado.」
+ES: 「Además, ¿no es solo falta de sueño y exceso de trabajo?＿No tienes que preocuparte tanto.」
+PT: É só falta de sono e excesso de trabalho, não? Não é motivo para tanta preocupação.
+ST: ok
+
+@61 fala id=11413 locutor=京介 alinh=id
+JP: 大事じゃなくても、倒れたら元も子もねーだろ？
+EN: Kyousuke「Even if it's nothing big, if you collapse, won't it be all＿for nothing?」
+HB: Kyousuke「Mesmo que não seja nada grande, se você＿desmoronar, não será tudo em vão?」
+ES: 「Aunque no sea algo grave, si te desmayas, ¿no sería todo＿en vano?」
+PT: Mesmo não sendo grave, se você cair, perde tudo, né?
+ST: ok
+
+@62 fala id=4405 locutor=黒猫 alinh=id
+JP: そうね……その寸前をキープするつもりだったのに……ふがいないわ
+EN: Kuroneko「Right... Initially I thought I would be able to continue＿like this... I'm really worthless.」
+HB: Kuroneko「Certo... Inicialmente eu pensei que seria capaz＿de continuar assim... Sou realmente inútil.」
+ES: 「Cierto... Inicialmente pensé que podría continuar así... Soy＿realmente inútil.」
+PT: É verdade... eu pretendia me manter logo antes desse ponto... que vergonha.
+NT: EN errou; JP: その寸前をキープするつもりだった = pretendia ficar logo antes do limite.
+ST: ok
+
+@63 fala id=11414 locutor=京介 alinh=id
+JP: おまえなあ……！　ったく、しょうがねえやつだよ。……どうせ言ったって、聞かねえんだろ？
+EN: Kyousuke「You...! Good grief, I can't handle you... You won't＿listen even if I say it again, right?」
+HB: Kyousuke「Você...! Meu Deus, não consigo lidar com você...＿Você não vai ouvir mesmo se eu disser de novo,＿certo?」
+ES: 「¡Tú...! Por Dios, no puedo contigo... No escucharás aunque＿te lo diga de nuevo, ¿verdad?」
+PT: Você...! Francamente, não tem jeito. ......Mesmo que eu fale, você não vai ouvir, né?
+ST: ok
+
+@64 fala id=4406 locutor=黒猫 alinh=id
+JP: 当然よ。私に、あなたの言葉に従う義理はないわ
+EN: Kuroneko「Of course. I'm not obliged to listen to you.」
+HB: Kuroneko「Claro. Não sou obrigada a ouvi-lo.」
+ES: 「Por supuesto. No estoy obligada a escucharte.」
+PT: Naturalmente. Não tenho obrigação de seguir as suas palavras.
+ST: ok
+
+@65 fala id=11415 locutor=京介 alinh=id
+JP: はいはい……んじゃ、言うだけ言わせてもらうわ
+EN: Kyousuke「Yeah yeah... Well, I'll just say it again just for the＿sake of it.」
+HB: Kyousuke「Sim, sim... Bem, vou dizer de novo só por falar.」
+ES: 「Sí sí... Bueno, lo diré de nuevo solo por decirlo.」
+PT: Tá, tá... então vou só falar mesmo.
+ST: ok
+
+@66 fala id=11416 locutor=京介 alinh=id
+JP: とにかく、無理だけはすんなよ……毎回毎回、俺が受け止められるわけじゃねえんだからさ
+EN: Kyousuke「In short, stop overworking yourself... I can't always＿come out to stop you.」
+HB: Kyousuke「Resumindo, pare de se sobrecarregar...＿Nem sempre posso sair para impedi-la.」
+ES: 「En resumen, deja de exigirte de más... No puedo salir＿siempre a detenerte.」
+PT: Enfim, não se força além da conta... não é sempre que eu vou estar lá pra te segurar.
+NT: 受け止める = segurar (ele a amparou quando caiu).
+ST: ok
+
+@67 fala id=4407 locutor=黒猫 alinh=id
+JP: ……今回のことは、あなたが私を無駄に怒らせたことも関係していると思うのだけど？
+EN: Kuroneko「...As for what happened this time, I feel that it's you＿who got me angry for no reason in the first place...?」
+HB: Kuroneko「...Quanto ao que aconteceu desta vez, sinto que＿foi você quem me deixou com raiva sem motivo em＿primeiro lugar...?」
+ES: 「...En cuanto a lo que pasó esta vez, siento que eres tú quien＿me hizo enojar sin razón en primer lugar...?」
+PT: ......Desta vez, acho que você ter me irritado à toa também teve a ver, não?
+ST: ok
+
+@68 fala id=11417 locutor=京介 alinh=id
+JP: はいはい……俺が悪かったよ……。俺のせいにしてくれても構やしねーよ
+EN: Kyousuke「Yes yes... It's my bad... Just take it as my fault then.」
+HB: Kyousuke「Sim, sim... A culpa é minha... Apenas tome como＿minha culpa então.」
+ES: 「Sí sí... Es mi culpa... Tómalo como culpa mía entonces.」
+PT: Tá, tá... foi culpa minha... pode pôr a culpa em mim, não ligo.
+ST: ok
+
+@69 fala id=11418 locutor=京介 alinh=id
+JP: でもな、倒れるのだけは……気をつけてくれよ。運が悪けりゃ、大変なことになっちまうんだから、さ
+EN: Kyousuke「But you know, you should take extra care since you＿already collapsed once. It will be troublesome if you＿aren't lucky.」
+HB: Kyousuke「Mas você sabe que deve tomar cuidado extra, já que＿já sofreu um colapso uma vez. Será um problema＿se você não tiver essa sorte de novo.」
+ES: 「Pero sabes, deberías tener más cuidado ya que ya＿te desmayaste una vez. Será un problema si no tienes suerte.」
+PT: Mas, cair, isso não... toma cuidado. Com azar, pode acontecer uma coisa séria, sabia?
+ST: ok
+
+@70 fala id=11419 locutor=京介 alinh=id
+JP: 俺に心配かけんのは、別にいいんだ。俺が勝手に心配してるだけだからな
+EN: Kyousuke「It's okay to make me worried. After all, it's me who's＿concerned for you on my own accord.」
+HB: Kyousuke「Não há problema em me preocupar. Afinal, sou eu＿quem está preocupado com você por minha própria＿vontade.」
+ES: 「Está bien que me hagas preocupar. Después de todo, soy＿yo quien se preocupa por ti por voluntad propia.」
+PT: Me deixar preocupado, tudo bem. Sou eu que me preocupo por conta própria.
+ST: ok
+
+@71 fala id=11420 locutor=京介 alinh=id
+JP: だけど、他のみんなを心配させるようなことは……止めてくれ
+EN: Kyousuke「However, if you're causing the others to worry... you＿should stop.」
+HB: Kyousuke「No entanto, se você está preocupando os outros...＿você deve parar.」
+ES: 「Sin embargo, si estás haciendo preocupar a los demás...＿deberías parar.」
+PT: Mas deixar os outros preocupados... para com isso.
+ST: ok
+
+@72 fala id=11421 locutor=京介 alinh=id
+JP: みんなが悲しむようなことになるのは……勘弁だからな
+EN: Kyousuke「It's better to avoid making everyone... sad.」
+HB: Kyousuke「É melhor evitar que todos fiquem... tristes.」
+ES: 「Es mejor evitar poner a todos... tristes.」
+PT: Ver todo mundo triste... isso não dá.
+ST: ok
+
+@73 fala id=4408 locutor=黒猫 alinh=id
+JP: ……そうね。……それは、私だって望むところではないわ
+EN: Kuroneko「...That's right... That's something I don't wish to see＿either.」
+HB: Kuroneko「...É verdade... Isso é algo que eu também não＿gostaria de ver.」
+ES: 「...Tienes razón... Es algo que tampoco deseo ver.」
+PT: ......É verdade. ......Isso eu também não desejo.
+ST: ok
+
+@74 fala id=11422 locutor=京介 alinh=id
+JP: おう、そっか。それが聞けりゃ、俺は十分だ
+EN: Kyousuke「Yeah, is that so. It makes me happy that you're＿willing to listen.」
+HB: Kyousuke「Sim, é mesmo. Fico feliz que esteja disposta a＿ouvir.」
+ES: 「Sí, ¿en serio? Me alegra que estés dispuesta a escuchar.」
+PT: Ah, é? Ouvir isso já me basta.
+ST: ok
+
+@75 fala id=11423 locutor=京介 alinh=id
+JP: んじゃな……先生を呼んでくる
+EN: Kyousuke「Well then... I'll go get the doctor here.」
+HB: Kyousuke「Bem então... Vou chamar o médico aqui.」
+ES: 「Bueno entonces... iré a buscar al doctor.」
+PT: Então tá... vou chamar a professora.
+ST: ok
+
+@89 fala id=4409 locutor=黒猫 alinh=id
+JP: …………………………待って
+EN: Kuroneko「......Hold it.」
+HB: Kuroneko「......Um momento.」
+ES: 「......Espera.」
+PT: ..............................Espere.
+ST: ok
+
+@95 fala id=11424 locutor=京介 alinh=id
+JP: ？　なんだよ？
+EN: Kyousuke「? What is it?」
+HB: Kyousuke「? O que é?」
+ES: 「¿? ¿Qué pasa?」
+PT: ? Que foi?
+ST: ok

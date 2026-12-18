@@ -1,0 +1,35 @@
+1. arquivos de cena diferentes (oficial × sandbox): 6 ['_GSEN_0003A.txt', '_GSEN_0013T.txt', '_GSEN_0022A.txt', '_GSEN_0023A.txt', '_GSEN_0025A.txt', '_GSEN_0027E.txt']; arquivos a mais/a menos: []; hashes antes/depois do patch conferem: True
+   unidades comparadas: 18986; alteradas: 7 (campos {'pt': 7}); só o PT: True; = as 7 do patch: True
+2. consolidado: 2610 chaves; PT alterado na sandbox: 7 [('_GSEN_0003A', 69), ('_GSEN_0013T', 124), ('_GSEN_0022A', 28), ('_GSEN_0023A', 77), ('_GSEN_0025A', 156), ('_GSEN_0027E', 13), ('_GSEN_0027E', 15)]; idênticas: 2603; as alteradas são as 7 do patch: True; consolidado sha256 4011e34b413549f6…
+3. builds em memória: {'V4 em memória = ISO V4': 269, 'blocos especiais conferidos': 36241, 'cenas que mudam (V4 → RT)': 7}
+   oráculo (702/1400/todas as opções do 1301) — V4: 1 inconsistências [('_GSEN_0024A', 184, '1301 op2 destino', 250, 251)]
+   oráculo (702/1400/todas as opções do 1301) — R: 0 inconsistências []
+   oráculo (702/1400/todas as opções do 1301) — T: 1 inconsistências [('_GSEN_0024A', 184, '1301 op2 destino', 250, 251)]
+   oráculo (702/1400/todas as opções do 1301) — RT: 0 inconsistências []
+   estrutura RT (sequência JP, blocos especiais/variáveis/condições/comandos idênticos, extras só continuações): OK
+4. diferenças V4 → RT: 17 linhas; por causa: {'remapeamento por caixa de continuação recriada': 6, 'texto restaurado': 7, 'caixa recriada': 3, 'correção do Record': 1}
+   _GSEN_0003A JP@65 V4@65 RT@65 t702 destino +6: '92' → '93' | remapeamento por caixa de continuação recriada (JP 92)
+   _GSEN_0003A JP@69 V4@69 RT@69 t100 texto: 'Sena「...Como um senpai especialista em ser o ' → 'Sena「Ah, para com isso! Às vezes eu encosto o' | texto restaurado (#25)
+   _GSEN_0003A JP@91 V4@91 RT@92 t702 destino +6: '108' → '109' | remapeamento por caixa de continuação recriada (JP 108)
+   _GSEN_0003A JP@(continuação de 69) V4@— RT@70 t100 caixa de continuação: '' → 'Sena「Por que não ensina seus truques＿para o M' | caixa recriada (#25)
+   _GSEN_0013T JP@115 V4@115 RT@115 t1400 +18: '131' → '132' | remapeamento por caixa de continuação recriada (JP 131)
+   _GSEN_0013T JP@124 V4@124 RT@124 t100 texto: 'Sena「...acaba tendo o corpo todo tocado pelos' → 'Sena「Tipo, um cara hétero que acaba cedendo＿d' | texto restaurado (#29)
+   _GSEN_0013T JP@130 V4@130 RT@131 t702 destino +6: '141' → '142' | remapeamento por caixa de continuação recriada (JP 141)
+   _GSEN_0013T JP@143 V4@143 RT@144 t702 destino +6: '154' → '155' | remapeamento por caixa de continuação recriada (JP 154)
+   _GSEN_0013T JP@144 V4@144 RT@145 t702 destino +6: '145' → '146' | remapeamento por caixa de continuação recriada (JP 145)
+   _GSEN_0013T JP@(continuação de 124) V4@— RT@125 t100 caixa de continuação: '' → 'Sena「por ser bonito, acaba tendo o corpo todo' | caixa recriada (#29)
+   _GSEN_0022A JP@28 V4@28 RT@28 t100 texto: '...Mas aí eu contaria pro maninho e pediria p' → 'Não, espera, se ele recusasse eu ia acabar ch' | texto restaurado (#31)
+   _GSEN_0022A JP@(continuação de 28) V4@— RT@29 t100 caixa de continuação: '' → 'Mas aí eu contaria pro maninho e pediria pra ' | caixa recriada (#31)
+   _GSEN_0023A JP@77 V4@77 RT@77 t100 texto: 'Sena「...as fujoshis ao redor vão acabar fican' → 'Sena「Nossa... se você ficar com essa coisa br' | texto restaurado (#32)
+   _GSEN_0024A JP@184 V4@185 RT@185 t1301 opção 2 destino +26: '250' → '251' | correção do Record (construtor experimental) (JP 250)
+   _GSEN_0025A JP@156 V4@156 RT@156 t100 texto: 'Akagi「...apareceu um monte de fotos suas olha' → 'Akagi「Essa é a minha fala! Quando eu estava o' | texto restaurado (#33)
+   _GSEN_0027E JP@13 V4@13 RT@13 t100 texto: '...não consegui avançar esse último ponto＿da ' → 'No fim das contas, a contagem regressiva dos ' | texto restaurado (#34)
+   _GSEN_0027E JP@15 V4@15 RT@15 t100 texto: '...não consegui avançar a contagem.' → 'No fim das contas, a contagem regressiva dos ' | texto restaurado (#35)
+5. continuidade das 7 falas no OBJ RT:
+   #25 _GSEN_0003A@69 (RT@69): 2 caixa(s) (previsto 1 → 2 caixa(s) (volta a caixa de continuação)); = layout do construtor: True; linhas/caixa [3, 3]; maior linha 453u
+   #29 _GSEN_0013T@124 (RT@124): 2 caixa(s) (previsto 1 → 2 caixa(s) (volta a caixa de continuação)); = layout do construtor: True; linhas/caixa [3, 3]; maior linha 459u
+   #31 _GSEN_0022A@28 (RT@28): 2 caixa(s) (previsto 1 → 2 caixa(s) (volta a caixa de continuação)); = layout do construtor: True; linhas/caixa [1, 3]; maior linha 473u
+   #32 _GSEN_0023A@77 (RT@77): 1 caixa(s) (previsto 1 → 1 caixa(s)); = layout do construtor: True; linhas/caixa [3]; maior linha 433u
+   #33 _GSEN_0025A@156 (RT@156): 1 caixa(s) (previsto 1 → 1 caixa(s)); = layout do construtor: True; linhas/caixa [3]; maior linha 480u
+   #34 _GSEN_0027E@13 (RT@13): 1 caixa(s) (previsto 1 → 1 caixa(s)); = layout do construtor: True; linhas/caixa [3]; maior linha 480u
+   #35 _GSEN_0027E@15 (RT@15): 1 caixa(s) (previsto 1 → 1 caixa(s)); = layout do construtor: True; linhas/caixa [3]; maior linha 480u

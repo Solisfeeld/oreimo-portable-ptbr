@@ -1,0 +1,116 @@
+# CENA CKUR_0040A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・逆の人生相談
+EN: Kuroneko Route · Reversed Life Counseling
+HB: Rota Kuroneko · Aconselhamento de vida invertido
+ES: Ruta de Kuroneko · La Consejería De Vida Al Revés
+PT: Rota Kuroneko · Conselho de vida ao contrário
+NT: 逆の人生相談: desta vez é Kyousuke quem pede o conselho de vida à Kirino.
+ST: ok
+
+@12 fala id=10984 locutor=京介 alinh=id
+JP: ただいまーっと
+EN: Kyousuke「I'm home.」
+HB: Kyousuke「Estou em casa.」
+ES: 「Llegué a casa.」
+PT: Cheguei~
+ST: ok
+
+@13 narracao id=7496 alinh=id
+JP: さて、そんじゃあ早速、聞いてみるとしますかね
+EN: Well then, I guess I'll try asking her right away.
+HB: Bem, então acho que vou tentar perguntar a ela＿imediatamente.
+ES: Bueno entonces, supongo que intentaré preguntarle＿de inmediato.
+PT: Bom, então vamos perguntar logo.
+ST: ok
+
+@26 narracao id=7497 alinh=id
+JP: いたいた
+EN: There she is.
+HB: Aí está ela.
+ES: Ahí está.
+PT: Achei.
+ST: ok
+
+@31 fala id=10985 locutor=京介 alinh=id
+JP: なあ、桐乃。折り入って話があるんだけどさ
+EN: Kyousuke「Hey Kirino, I have something I would like to discuss＿with you.」
+HB: Kyousuke「Ei Kirino, tenho algo que gostaria de discutir com＿você.」
+ES: 「Oye Kirino, tengo algo que me gustaría discutir contigo.」
+PT: Escuta, Kirino. Queria falar sério com você.
+ST: ok
+
+@37 fala id=2613 locutor=桐乃 alinh=id
+JP: え……話？
+EN: Kirino「Eh... something to discuss?」
+HB: Kirino「Eh... algo para discutir?」
+ES: 「¿Eh... algo que discutir?」
+PT: Hã... falar?
+ST: ok
+
+@38 fala id=10986 locutor=京介 alinh=id
+JP: おう
+EN: Kyousuke「Yeah.」
+HB: Kyousuke「Sim.」
+ES: 「Sí.」
+PT: É.
+ST: ok
+
+@44 fala id=2614 locutor=桐乃 alinh=id
+JP: 変なこと言ったら……ってまあ、いまさらそれもないか？
+EN: Kirino「If it's anything weird... Well, I don't think it'll be＿anything like that.」
+HB: Kirino「Se for algo estranho... Bem, acho que não será nada＿disso.」
+ES: 「Si es algo raro... Bueno, no creo que sea algo así.」
+PT: Se for coisa esquisita... bom, a essa altura nem deve ser, né?
+ST: ok
+
+@45 fala id=10987 locutor=京介 alinh=id
+JP: 当たり前だろ。どこの世界に妹にセクハラする兄貴がいるというんだ？
+EN: Kyousuke「Of course. What kind of world is there a brother＿who would sexually harass their little sister?」
+HB: Kyousuke「É claro. Que tipo de mundo existe um irmão que＿assediaria sexualmente sua irmãzinha?」
+ES: 「Por supuesto. ¿En qué mundo existe un hermano＿que acosara sexualmente a su hermanita?」
+PT: Claro que não. Em que mundo existe irmão que assedia a irmã?
+ST: ok
+
+@47 fala id=2615 locutor=桐乃 alinh=id
+JP: こ、こいつ……どの口で言うかなあ
+EN: Kirino「T-This guy... Look who's talking...」
+HB: Kirino「Este cara... Olha o que está falando...」
+ES: 「E-Este tipo... Mírate quién habla...」
+PT: E-esse cara... olha quem fala.
+ST: ok
+
+@53 fala id=2616 locutor=桐乃 alinh=id
+JP: あんたにその気がなくてもね。結果的にそうなったことはいくらでもあんの
+EN: Kirino「Even though you don't intend to, there's been＿plenty of times where it ended up like that.」
+HB: Kirino「Mesmo que você não pretenda, muitas vezes acabou＿assim.」
+ES: 「Incluso sin que lo pretendas, ha habido muchísimas veces＿en las que terminó siendo así.」
+PT: Mesmo que você não tenha essa intenção. Já aconteceu de acabar assim um monte de vezes.
+ST: ok
+
+@54 fala id=10988 locutor=京介 alinh=id
+JP: 記憶にないぜ
+EN: Kyousuke「I have no memories of the sort.」
+HB: Kyousuke「Não tenho memórias desse tipo.」
+ES: 「No tengo recuerdos de eso.」
+PT: Não me lembro.
+ST: ok
+
+@60 fala id=2617 locutor=桐乃 alinh=id
+JP: はいはい、それで？　なによ
+EN: Kirino「Right, right. So then, what is it?」
+HB: Kirino「Certo, certo. Então, o que é?」
+ES: 「Sí, sí. Entonces, ¿qué es?」
+PT: Tá, tá, e aí? O que é?
+ST: ok
+
+@61 fala id=10989 locutor=京介 alinh=id
+JP: ……人生相談が、あるんだ
+EN: Kyousuke「...I want to have Life Counseling.」
+HB: Kyousuke「...Quero ter um Aconselhamento de Vida.」
+ES: 「...Quiero tener una Consejería de Vida.」
+PT: ......Eu preciso de um conselho de vida.
+NT: 人生相談 = conselho de vida (bordão invertido).
+ST: ok

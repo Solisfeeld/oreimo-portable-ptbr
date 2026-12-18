@@ -1,0 +1,434 @@
+{
+ "execucao": "jp__CKUR_0018B_JP_A_sem_escolha",
+ "iso_sha256": "d821db540f427069cb886a821daf268e43be420c14b0efa104c08211462a7348",
+ "fim": "ate",
+ "duracao_s": 141.0,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-09_20:36:00; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-09_20:39:29",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [
+  {
+   "t": 134.4,
+   "de": "_CKUR_0018B",
+   "ultimo_bloco": 81,
+   "para": "_CKUR_0019A",
+   "primeiro_bloco": 1
+  }
+ ],
+ "escolhas": [],
+ "replicas": [],
+ "trilha": {
+  "_CKUR_0018B": [
+   1,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   34,
+   38,
+   39,
+   40,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   53,
+   54,
+   55,
+   59,
+   60,
+   61,
+   62,
+   63,
+   73,
+   74,
+   75,
+   76,
+   78,
+   79,
+   80,
+   81
+  ],
+  "_CKUR_0019A": [
+   1,
+   11,
+   28,
+   29,
+   30
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_CKUR_0018B",
+   "bloco": 38,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0018B",
+   "bloco": 39,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0018B",
+   "bloco": 40,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0018B",
+   "bloco": 42,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0018B",
+   "bloco": 43,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0018B",
+   "bloco": 44,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0018B",
+   "bloco": 73,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0018B",
+   "bloco": 74,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0018B",
+   "bloco": 75,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0018B",
+   "bloco": 76,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0018B",
+   "bloco": 78,
+   "esq": 345,
+   "dir": 0,
+   "janela_1301": 77
+  },
+  {
+   "cena": "_CKUR_0018B",
+   "bloco": 79,
+   "esq": 347,
+   "dir": 0,
+   "janela_1301": 77
+  },
+  {
+   "cena": "_CKUR_0018B",
+   "bloco": 80,
+   "esq": 345,
+   "dir": 0,
+   "janela_1301": 77
+  },
+  {
+   "cena": "_CKUR_0018B",
+   "bloco": 81,
+   "esq": 347,
+   "dir": 0,
+   "janela_1301": 77
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_CKUR_0018B",
+   "idx_jp": 40,
+   "tipo": "caixa_continuacao",
+   "blocos": [
+    40,
+    41
+   ],
+   "caixas": [
+    {
+     "bloco": 40,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0002__CKUR_0018B_b0040.png",
+     "estavel": true,
+     "medida": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 1,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 65,
+        "x_fim": 411,
+        "x_fim_previsto": 829.2,
+        "desvio_bruto_px": -418.2,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": -418.2,
+        "espacos_previstos": 0,
+        "espacos_alinhados": 0,
+        "dentro_area_segura": true,
+        "ok": false
+       },
+       {
+        "linha": 2,
+        "erro": "tinta numa linha a mais",
+        "x": [
+         64,
+         412
+        ]
+       },
+       {
+        "linha": 3,
+        "erro": "tinta numa linha a mais",
+        "x": [
+         64,
+         121
+        ]
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 649
+     },
+     "placa": {
+      "locutor_obj": null,
+      "dif_outra_caixa_da_mesma_fala": null,
+      "pixels_nome": 649,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 43,
+      "dif_min_outro_locutor": 46,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0002__CKUR_0018B_b0040.png",
+     "medida_ultimo_quadro": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 1,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 65,
+        "x_fim": 411,
+        "x_fim_previsto": 829.2,
+        "desvio_bruto_px": -418.2,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": -418.2,
+        "espacos_previstos": 0,
+        "espacos_alinhados": 0,
+        "dentro_area_segura": true,
+        "ok": false
+       },
+       {
+        "linha": 2,
+        "erro": "tinta numa linha a mais",
+        "x": [
+         64,
+         412
+        ]
+       },
+       {
+        "linha": 3,
+        "erro": "tinta numa linha a mais",
+        "x": [
+         64,
+         121
+        ]
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 649
+     }
+    },
+    {
+     "bloco": 41,
+     "na_trilha": false,
+     "capturada": false
+    }
+   ]
+  },
+  {
+   "cena": "_CKUR_0018B",
+   "idx_jp": 79,
+   "tipo": "caixa_continuacao",
+   "blocos": [
+    80,
+    81
+   ],
+   "caixas": [
+    {
+     "bloco": 80,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0012__CKUR_0018B_b0080.png",
+     "estavel": true,
+     "medida": {
+      "locutor": "黒猫",
+      "fala": true,
+      "linhas_previstas": 1,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 65,
+        "x_fim": 231,
+        "x_fim_previsto": 222.4,
+        "desvio_bruto_px": 8.6,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 9.0,
+        "espacos_previstos": 0,
+        "espacos_alinhados": 0,
+        "dentro_area_segura": true,
+        "ok": false
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 522
+     },
+     "placa": {
+      "locutor_obj": "黒猫",
+      "dif_outra_caixa_da_mesma_fala": 75,
+      "pixels_nome": 522,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 73,
+      "dif_min_outro_locutor": 75,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0012__CKUR_0018B_b0080.png",
+     "medida_ultimo_quadro": {
+      "locutor": "黒猫",
+      "fala": true,
+      "linhas_previstas": 1,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 65,
+        "x_fim": 231,
+        "x_fim_previsto": 222.4,
+        "desvio_bruto_px": 8.6,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 9.0,
+        "espacos_previstos": 0,
+        "espacos_alinhados": 0,
+        "dentro_area_segura": true,
+        "ok": false
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 522
+     }
+    },
+    {
+     "bloco": 81,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0013__CKUR_0018B_b0081.png",
+     "estavel": true,
+     "medida": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 65,
+        "x_fim": 269,
+        "x_fim_previsto": 276.6,
+        "desvio_bruto_px": -7.6,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": -7.6,
+        "espacos_previstos": 0,
+        "espacos_alinhados": 0,
+        "dentro_area_segura": true,
+        "ok": false
+       },
+       {
+        "linha": 2,
+        "x_ini": 65,
+        "x_fim": 398,
+        "x_fim_previsto": 451.8,
+        "desvio_bruto_px": -53.8,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": -53.8,
+        "espacos_previstos": 0,
+        "espacos_alinhados": 0,
+        "dentro_area_segura": true,
+        "ok": false
+       },
+       {
+        "linha": 3,
+        "erro": "tinta numa linha a mais",
+        "x": [
+         64,
+         114
+        ]
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 447
+     },
+     "placa": {
+      "locutor_obj": null,
+      "dif_outra_caixa_da_mesma_fala": 75,
+      "pixels_nome": 447,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 79,
+      "dif_min_outro_locutor": 47,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0013__CKUR_0018B_b0081.png",
+     "medida_ultimo_quadro": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "erro": "linha sem tinta"
+       },
+       {
+        "linha": 2,
+        "erro": "linha sem tinta"
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 0
+     }
+    }
+   ]
+  }
+ ]
+}

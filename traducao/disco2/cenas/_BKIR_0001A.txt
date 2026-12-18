@@ -1,0 +1,629 @@
+# CENA _BKIR_0001A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃と海へ！
+EN: To the Beach with Kirino!
+ES: A La Playa Con Kirino
+PT: Pra praia com Kirino!
+ST: rev1
+
+@21 narracao alinh=seq
+JP: 広大な空。白い砂浜。青い海。
+EN: The vast sky. The white sandy beach. The blue sea.
+ES: El cielo inmenso. La arena blanca. El mar azul.
+PT: Um céu imenso. Areia branca. Mar azul.
+ST: rev1
+
+@22 narracao alinh=seq
+JP: 夏休みも残り少なくなったある日、俺たちは海へやってきていた。
+EN: On a certain day during the few remaining days of＿summer vacation, we came down to the beach.
+PT: Num dos últimos dias das férias de verão, a gente veio à praia.
+ST: rev1
+
+@25 narracao alinh=seq
+JP: 踏みしめる砂はまるでフライパンのように熱されていて、ビーチサンダルが溶けてしまうんじゃないかと心配になるほど。
+EN: Stepping onto the sand that's like a heated frying＿pan, it made me worry whether my own beach＿sandals would melt.
+PT: A areia sob os pés estava quente feito frigideira, a ponto de eu ficar com medo de o chinelo derreter.
+ST: rev1
+
+@26 narracao alinh=seq
+JP: 遮るもののない陽光が降り注ぐ中――
+EN: In the midst of the uninterrupted sunlight shining＿down...
+PT: Debaixo de um sol que caía sem nada para bloqueá-lo—
+ST: rev1
+
+@27 narracao alinh=seq
+JP: 俺は彼女……ではなく
+EN: I waited for my girlfriend... or not.
+ES: Esperaba a mi novia... o no.
+PT: eu estava esperando a namorada... quer dizer, não.
+ST: rev1
+
+@28 narracao alinh=seq
+JP: 妹を待っていた。
+EN: I waited for my little sister.
+ES: Esperaba a mi hermanita.
+PT: Estava esperando a minha irmã.
+ST: rev1
+
+@29 fala id=2047 locutor=京介 alinh=id
+JP: おっせえ……なにやってんだあいつ
+EN: Kyousuke「She's so slow... What is she doing?」
+ES: 「Qué lenta es... Qué estará haciendo?」
+PT: Que demora... o que ela tá fazendo?
+ST: rev1
+
+@30 fala id=2048 locutor=京介 alinh=id
+JP: あちーっての
+EN: Kyousuke「It's hot you know.」
+ES: 「Que calor hace, sabes.」
+PT: Tá quente pra caramba.
+ST: rev1
+
+@31 narracao alinh=seq
+JP: すでに十分以上待ちぼうけしている俺だった。
+EN: I've been waiting for more than long enough.
+ES: He esperado más que suficiente.
+PT: Eu já estava plantado esperando havia mais de dez minutos.
+NT: 十分以上 = mais de dez minutos (EN leu 'more than long enough').
+ST: rev1
+
+@32 narracao alinh=seq
+JP: やれやれ……暇すぎて、余計なことを考えてしまいそうだ。
+EN: My, my... I probably have too much free time, since＿I'm thinking of unnecessary things.
+PT: Ai, ai... de tão à toa, vou acabar pensando no que não devo.
+ST: rev1
+
+@39 fala id=452 locutor=桐乃 alinh=id
+JP: おまたせ
+EN: Kirino「Thanks for waiting.」
+ES: 「Gracias por esperar.」
+PT: Desculpa a demora.
+NT: @39–@74: lembrança de infância (a mãe, o pai tirando foto); @93 volta ao presente.
+ST: rev1
+
+@40 fala id=2049 locutor=京介 alinh=id
+JP: おっせーよ桐乃
+EN: Kyousuke「You're too slow, Kirino.」
+ES: 「Qué lenta eres, Kirino.」
+PT: Que demora, Kirino.
+ST: rev1
+
+@41 fala id=2050 locutor=京介 alinh=id
+JP: 水着なんて布付けるだけじゃねぇか
+EN: Kyousuke「Isn't a swimsuit just pieces of cloth?」
+ES: 「Acaso un traje de baño son solo pedazos de tela?」
+PT: Roupa de banho é só vestir uns panos, ué.
+ST: rev1
+
+@42 fala id=2051 locutor=京介 alinh=id
+JP: なんでこんなに時間かかってんだよ
+EN: Kyousuke「Why did you take so long to put it on?」
+ES: 「Por qué tardaste tanto en ponértelo?」
+PT: Por que demorou tanto?
+ST: rev1
+
+@43 fala id=453 locutor=桐乃 alinh=id
+JP: だ、だってぇ……恥ずかしかったんだもん
+EN: Kirino「B-But... It's embarrassing!」
+ES: 「P-Pero... Da vergüenza.」
+PT: É-é que... fiquei com vergonha.
+ST: rev1
+
+@44 fala id=2052 locutor=京介 alinh=id
+JP: は？　なにが？
+EN: Kyousuke「Huh? What is?」
+ES: 「Eh? El qué?」
+PT: Hã? Do quê?
+ST: rev1
+
+@45 fala id=454 locutor=桐乃 alinh=id
+JP: ……みずぎ
+EN: Kirino「...swimsuit.」
+ES: 「...el traje de baño.」
+PT: ......Da roupa de banho.
+NT: みずぎ em hiragana: fala infantil; 水着 → 'roupa de banho' (a mãe diz ビキニ em @52).
+ST: rev1
+
+@46 fala id=2053 locutor=京介 alinh=id
+JP: ぷっ
+EN: Kyousuke「Pfft.」
+ES: 「Pfft.」
+PT: Pfft.
+ST: rev1
+
+@47 fala id=2054 locutor=京介 alinh=id
+JP: なに言ってんの？　意味わかんねぇ
+EN: Kyousuke「What are you saying? I don't get what you mean.」
+ES: 「Qué estás diciendo? No entiendo qué quieres decir.」
+PT: Que papo é esse? Não faz sentido.
+ST: rev1
+
+@51 fala id=455 locutor=桐乃 alinh=id
+JP: わ、笑うなぁ！
+EN: Kirino「D-Don't laugh!」
+ES: 「N-No te rías.」
+PT: N-não riii!
+ST: rev1
+
+@52 fala id=2946 locutor=佳乃 alinh=id
+JP: だから、ビキニなんてやめときなさいって言ったのに
+EN: Yoshino「That's why I told you not to wear a bikini.」
+ES: 「Por eso mismo te dije que no usaras un bikini.」
+PT: Por isso eu disse pra você não usar biquíni.
+ST: rev1
+
+@53 fala id=2947 locutor=佳乃 alinh=id
+JP: どうしてもそれがいいんだって、きかないんだから
+EN: Yoshino「But you said that it would definitely be fine.」
+ES: 「Pero tú dijiste que seguro estaría bien.」
+PT: Mas você teimou que tinha de ser esse, não quis ouvir.
+ST: rev1
+
+@54 fala id=456 locutor=桐乃 alinh=id
+JP: ううう……
+EN: Kirino「Uuu....」
+ES: 「Uuu....」
+PT: Uuuh...
+ST: rev1
+
+@55 fala id=2055 locutor=京介 alinh=id
+JP: あ、ほんとだ。おまえガキのくせにオトナ水着着てるじゃん
+EN: Kyousuke「Ah, you're right. You're a kid, yet you're wearing＿such an adult swimsuit.」
+PT: Ah, é mesmo. Você é uma pirralha e tá de roupa de banho de adulto.
+ST: rev1
+
+@56 fala id=457 locutor=桐乃 alinh=id
+JP: あ、あんま見ないでよ
+EN: Kirino「D-Don't stare at me so much.」
+ES: 「N-No me mires tanto así.」
+PT: N-não fica olhando muito.
+ST: rev1
+
+@57 fala id=2056 locutor=京介 alinh=id
+JP: 恥ずかしいのに、なんでそんなの付けてきたんだ？
+EN: Kyousuke「Why did you wear it if it's so embarrassing?」
+ES: 「Entonces, para qué te lo pusiste si da tanta vergüenza?」
+PT: Se tem vergonha, por que veio com isso?
+ST: rev1
+
+@58 fala id=2057 locutor=京介 alinh=id
+JP: バカじゃないの？
+EN: Kyousuke「Are you a fool?」
+ES: 「Eres tonta o qué?」
+PT: Você é burra?
+ST: rev1
+
+@59 fala id=458 locutor=桐乃 alinh=id
+JP: …………
+EN: Kirino「......」
+ES: 「......」
+PT: ............
+ST: rev1
+
+@60 fala id=459 locutor=桐乃 alinh=id
+JP: ……から
+EN: Kirino「......te.」
+ES: 「......te.」
+PT: ......porque...
+ST: rev1
+
+@61 fala id=2058 locutor=京介 alinh=id
+JP: なんか言った？
+EN: Kyousuke「What did you say?」
+ES: 「Qué dijiste?」
+PT: Falou alguma coisa?
+ST: rev1
+
+@62 fala id=460 locutor=桐乃 alinh=id
+JP: かわいいからっ！
+EN: Kirino「'Cause it's cute!」
+ES: 「Porque es lindo.」
+PT: Porque é fofo!
+ST: rev1
+
+@63 fala id=2059 locutor=京介 alinh=id
+JP: うおっ
+EN: Kyousuke「Oh.」
+ES: 「Oh.」
+PT: Opa!
+ST: rev1
+
+@64 fala id=461 locutor=桐乃 alinh=id
+JP: かわいいでしょ！
+EN: Kirino「Isn't it cute?!」
+ES: 「A que es lindo?!」
+PT: É fofo, não é?!
+ST: rev1
+
+@65 narracao alinh=seq
+JP: ……やばい、こいつ泣きそう。
+EN: ...This is bad, she's tearing up.
+ES: ...Esto es malo; está a punto de llorar.
+PT: ......Ih, ela vai chorar.
+ST: rev1
+
+@66 fala id=2060 locutor=京介 alinh=id
+JP: えーと、うん、かわいいんじゃね？
+EN: Kyousuke「Err, yeah, it's cute?」
+ES: 「Err, sí, es lindo?」
+PT: Hã, é, acho que é fofo, sim?
+ST: rev1
+
+@67 fala id=462 locutor=桐乃 alinh=id
+JP: ほんと？
+EN: Kirino「Really?」
+ES: 「En serio?」
+PT: Sério?
+ST: rev1
+
+@68 fala id=2061 locutor=京介 alinh=id
+JP: ほんとほんと
+EN: Kyousuke「Really really.」
+ES: 「En serio en serio.」
+PT: Sério, sério.
+ST: rev1
+
+@72 fala id=463 locutor=桐乃 alinh=id
+JP: でっしょ～～？
+EN: Kirino「Isn't it~~?」
+ES: 「A que sí~~?」
+PT: Não é～～?
+ST: rev1
+
+@73 fala id=2062 locutor=京介 alinh=id
+JP: ……泣いたり笑ったり、忙しいやつだなぁ
+EN: Kyousuke「...Crying then smiling, you're such a hectic girl.」
+ES: 「...Llorar para luego sonreír;＿vaya chica tan alborotada eres.」
+PT: ......Chora, ri... que garota agitada.
+ST: rev1
+
+@74 fala id=329 locutor=大介 alinh=id
+JP: 写真を撮っておこう
+EN: Daisuke「I'll take a picture.」
+ES: 「Tomaré una foto.」
+PT: Vou tirar uma foto.
+ST: rev1
+
+@93 fala id=2063 locutor=京介 alinh=id
+JP: ……そんなこともあったっけ
+EN: Kyousuke「...Something like that happened too, huh.」
+ES: 「...Así que también ocurrió algo como esto, eh?」
+PT: ......Teve isso também, né.
+ST: rev1
+
+@94 fala id=2064 locutor=京介 alinh=id
+JP: …………
+EN: Kyousuke「......」
+ES: 「......」
+PT: ............
+ST: rev1
+
+@95 fala id=2065 locutor=京介 alinh=id
+JP: いまさら妹じゃないなんて言われたってなぁ
+EN: Kyousuke「Now I've been told that she isn't my younger sister.」
+ES: 「Ahora me han dicho que ella＿ya no es mi hermanita menor.」
+PT: A essa altura, me dizerem que ela não é minha irmã...
+ST: rev1
+
+@96 narracao alinh=seq
+JP: ……内心複雑である。
+EN: ...I feel complicated.
+ES: ...Tengo sentimientos encontrados.
+PT: ......Por dentro, é complicado.
+ST: rev1
+
+@97 narracao alinh=seq
+JP: 俺も桐乃も、この事実をつい最近知ったばかり＿なので――
+EN: Kirino and I only learned about this just recently.＿So...
+PT: Tanto eu quanto Kirino só descobrimos isso há pouco tempo, então—
+NT: O ＿ do JP saiu: a quebra fica com o construtor.
+ST: rev1
+
+@98 narracao alinh=seq
+JP: 少なくとも俺は、いまだに折り合いが付けられていなかった。
+EN: At the very least, I haven't come to terms with it＿yet.
+PT: pelo menos eu ainda não tinha conseguido me acertar com isso.
+ST: rev1
+
+@99 narracao alinh=seq
+JP: 普段、なんでもないように接していてもだ。
+EN: Even though I normally interacted with her as if it＿were nothing.
+PT: Mesmo agindo normalmente com ela, como se nada fosse.
+ST: rev1
+
+@100 narracao alinh=seq
+JP: ドキドキしてしまう。
+EN: My heart is beating fast.
+ES: Mi corazón late fuerte.
+PT: Meu coração dispara.
+ST: rev1
+
+@109 fala id=464 locutor=桐乃 alinh=id
+JP: おまたせー
+EN: Kirino「Thanks for waiting.」
+ES: 「Gracias por esperar.」
+PT: Desculpa a demora～.
+ST: rev1
+
+@111 fala id=2066 locutor=京介 alinh=id
+JP: うわっ！　な、なんだおまえ……いつの間に
+EN: Kyousuke「Uwah! W-What the... when did you get here?」
+ES: 「Uwa, q-qué demonios...? Desde cuándo estás ahí?」
+PT: Uau! O-o quê... desde quando você tá aí?
+ST: rev1
+
+@112 fala id=465 locutor=桐乃 alinh=id
+JP: はあ？　あんたがぼーっとしてるからでしょ？
+EN: Kirino「Huh? Isn't it because you were spacing out?」
+ES: 「Eh? No será porque estabas en las nubes?」
+PT: Hã? É porque você tava no mundo da lua, né?
+ST: rev1
+
+@113 fala id=466 locutor=桐乃 alinh=id
+JP: なに考え込んでたわけ？
+EN: Kirino「What were you thinking about?」
+ES: 「En qué estabas pensando?」
+PT: Tava pensando em quê?
+ST: rev1
+
+@114 fala id=2067 locutor=京介 alinh=id
+JP: なんでもねーよ
+EN: Kyousuke「Nothing.」
+ES: 「En nada.」
+PT: Em nada.
+ST: rev1
+
+@115 fala id=467 locutor=桐乃 alinh=id
+JP: そ
+EN: Kirino「I see.」
+ES: 「Ya veo.」
+PT: Tá.
+ST: rev1
+
+@116 fala id=468 locutor=桐乃 alinh=id
+JP: で？　――どう？
+EN: Kirino「So? How is it?」
+ES: 「Y entonces? Qué te parece?」
+PT: E aí? —Que tal?
+ST: rev1
+
+@117 narracao alinh=seq
+JP: ここで『なにが？』と問い返さなかったのは、『ぼーっと考え込んでいた』おかげかもしれない。
+EN: The fact that I didn't ask "How's what?" here＿might be because I was "thinking while spaced＿out".
+PT: Se eu não respondi "que tal o quê?", talvez tenha sido graças a eu estar "no mundo da lua, pensando".
+ST: rev1
+
+@118 fala id=2068 locutor=京介 alinh=id
+JP: かわいいじゃん
+EN: Kyousuke「Pretty cute.」
+ES: 「Bastante linda.」
+PT: Tá uma graça.
+ST: rev1
+
+@122 fala id=469 locutor=桐乃 alinh=id
+JP: ――――
+EN: Kirino「......」
+ES: 「......」
+PT: ————
+ST: rev1
+
+@123 fala id=470 locutor=桐乃 alinh=id
+JP: あ、あったり前でしょ
+EN: Kirino「O-Of course.」
+ES: 「C-Claro que sí.」
+PT: C-claro que tá.
+ST: rev1
+
+@124 fala id=2069 locutor=京介 alinh=id
+JP: 雑誌で見るより、生で見た方がやっぱいいな
+EN: Kyousuke「It really is better to see it in person than in a＿magazine.」
+PT: Ao vivo é bem melhor do que na revista, mesmo.
+ST: rev1
+
+@125 fala id=471 locutor=桐乃 alinh=id
+JP: 言い方がエロいんですケド
+EN: Kirino「You're making it sound perverted, you know.」
+ES: 「Haces que suene pervertido, sabes?」
+PT: Falando assim fica meio safado, sabia?
+ST: rev1
+
+@126 fala id=2070 locutor=京介 alinh=id
+JP: バカいえ
+EN: Kyousuke「Don't be stupid.」
+ES: 「No digas estupideces.」
+PT: Deixa de besteira.
+ST: rev1
+
+@127 narracao alinh=seq
+JP: 妹にそんな気持ち――
+EN: As if I'd feel that way towards my younger sister--
+ES: Como si sintiera ese tipo de cosas por mi hermanita--
+PT: Ter esse tipo de sentimento pela minha irmã—
+ST: rev1
+
+@128 narracao alinh=seq
+JP: って、妹じゃねぇのか。
+EN: Wait, but she's no longer my younger sister.
+ES: Espera, pero ya no es mi hermanita menor.
+PT: Ah, é. Ela não é minha irmã.
+ST: rev1
+
+@129 fala id=2071 locutor=京介 alinh=id
+JP: ――――
+EN: Kyousuke「......」
+ES: 「......」
+PT: ————
+ST: rev1
+
+@130 narracao alinh=seq
+JP: やべ、妙に意識してしまう。
+EN: This is bad, I'm suddenly conscious of her.
+ES: Esto es malo; de repente empecé a verla de otra forma.
+PT: Droga, tô reparando nela de um jeito estranho.
+ST: rev1
+
+@131 narracao alinh=seq
+JP: そんな俺を、桐乃は目を細めて見つめてくる。
+EN: Kirino narrowed her eyes at me.
+ES: Kirino entrecerró los ojos hacia mí.
+PT: Kirino me encara com os olhos semicerrados.
+ST: rev1
+
+@135 fala id=472 locutor=桐乃 alinh=id
+JP: ――目付きもエロい。何考えてんの？
+EN: Kirino「Your expression is also perverted. What are you＿thinking about?」
+PT: —O olhar também tá safado. Tá pensando em quê?
+ST: rev1
+
+@136 fala id=2072 locutor=京介 alinh=id
+JP: え、エロくねーって！
+EN: Kyousuke「I-It's not perverted!」
+ES: 「N-No es pervertido.」
+PT: N-não tá safado, não!
+ST: rev1
+
+@137 fala id=2073 locutor=京介 alinh=id
+JP: 思い出してただけだ
+EN: Kyousuke「I was just reminiscing.」
+ES: 「Solo estaba recordando viejos tiempos.」
+PT: Eu só tava lembrando.
+ST: rev1
+
+@138 fala id=473 locutor=桐乃 alinh=id
+JP: なにを？
+EN: Kirino「About what?」
+ES: 「Recordando qué?」
+PT: Do quê?
+ST: rev1
+
+@139 fala id=2074 locutor=京介 alinh=id
+JP: 昔のこと。おまえがこんくらいのガキの頃もさ、みんなでここ、来たよな
+EN: Kyousuke「About the past. Back when you were a little brat,＿we came here with our entire family.」
+PT: De antigamente. Quando você era uma pirralha deste tamanho, a gente veio aqui todo mundo junto, né?
+ST: rev1
+
+@143 fala id=474 locutor=桐乃 alinh=id
+JP: なんだ、あんたもか
+EN: Kirino「What, you too?」
+ES: 「Qué? Tú también?」
+PT: Ué, você também?
+ST: rev1
+
+@144 fala id=2075 locutor=京介 alinh=id
+JP: え？
+EN: Kyousuke「Eh?」
+ES: 「Eh?」
+PT: Hã?
+ST: rev1
+
+@145 fala id=475 locutor=桐乃 alinh=id
+JP: ――あたしも、あの日のこと、思い出してた
+EN: Kirino「...I also remembered that day.」
+ES: 「...Yo también recordé ese día.」
+PT: —Eu também tava lembrando daquele dia.
+ST: rev1
+
+@146 fala id=2076 locutor=京介 alinh=id
+JP: そっか
+EN: Kyousuke「Is that so?」
+ES: 「Ah, sí?」
+PT: Entendi.
+ST: rev1
+
+@150 fala id=476 locutor=桐乃 alinh=id
+JP: あの日のあんたの言動を思い返してたら、ちょームカついたんですケドぉ
+EN: Kirino「When I recalled what you said that day, I felt really＿irritated, though.」
+PT: Lembrando do que você falou e fez naquele dia, fiquei muito irritada, sabia～?
+ST: rev1
+
+@151 fala id=2077 locutor=京介 alinh=id
+JP: んなもんもう時効だろ
+EN: Kyousuke「That happened a long time ago.」
+ES: 「Eso pasó hace muchísimo tiempo.」
+PT: Isso aí já prescreveu.
+ST: rev1
+
+@152 fala id=2078 locutor=京介 alinh=id
+JP: それに、妹相手だったら、兄貴の態度なんてあんなもんだって
+EN: Kyousuke「Besides, a big brother's attitude is like that towards＿his younger sister.」
+PT: E, com irmã mais nova, irmão mais velho age desse jeito mesmo.
+NT: 兄貴 descritivo → 'irmão mais velho' (GLOSSARIO §1b).
+ST: rev1
+
+@153 narracao alinh=seq
+JP: そう、妹相手だったらな。
+EN: Yes, if it's towards a younger sister.
+ES: Sí, si se trata de una hermanita.
+PT: Isso, se for com irmã.
+ST: rev1
+
+@154 fala id=477 locutor=桐乃 alinh=id
+JP: ……ふん
+EN: Kirino「...Hmph.」
+ES: 「...Hmph.」
+PT: ......Hmpf.
+ST: rev1
+
+@158 fala id=478 locutor=桐乃 alinh=id
+JP: あんときはまだ、あんたと仲悪くなかったんだっけ
+EN: Kirino「Back then, we still got along well.」
+ES: 「En aquel entonces nos llevábamos bien.」
+PT: Naquela época a gente ainda não se dava mal, né?
+ST: rev1
+
+@159 fala id=2079 locutor=京介 alinh=id
+JP: そのようだな
+EN: Kyousuke「So it seems.」
+ES: 「Eso parece.」
+PT: Parece que não.
+ST: rev1
+
+@160 fala id=479 locutor=桐乃 alinh=id
+JP: いまは、また、あんたとこうやって一緒に海来たりするようになったけどさ
+EN: Kirino「Now, we've reached the point where we can come＿to the beach together, just like old times.」
+PT: Agora a gente voltou a vir junto pra praia assim, mas...
+ST: rev1
+
+@161 fala id=480 locutor=桐乃 alinh=id
+JP: どーなんだろーね
+EN: Kirino「How should I put it...」
+ES: 「Cómo decirlo...」
+PT: Sei lá, né.
+ST: rev1
+
+@162 fala id=481 locutor=桐乃 alinh=id
+JP: あたしたちって、あんときから、なんか変わったのかな？
+EN: Kirino「Did we change from back then?」
+ES: 「Cambiamos respecto a aquellos días?」
+PT: Será que a gente mudou alguma coisa desde aquela época?
+ST: rev1
+
+@163 fala id=2080 locutor=京介 alinh=id
+JP: そりゃな
+EN: Kyousuke「Of course we did.」
+ES: 「Claro que cambiamos.」
+PT: Claro que mudou.
+ST: rev1
+
+@164 narracao alinh=seq
+JP: 変わってないわけがない。
+EN: There's no way we didn't change.
+ES: Imposible que no cambiáramos.
+PT: Não tem como não ter mudado.
+ST: rev1
+
+@165 narracao alinh=seq
+JP: そして――
+EN: And--
+ES: Y--
+PT: E—
+ST: rev1
+
+@166 narracao alinh=seq
+JP: いままさに、大きく変わり始めているのかもしれなかった。
+EN: We may be about to start changing a lot more.
+ES: Puede que estemos a punto de cambiar mucho más.
+PT: talvez estivesse começando a mudar muito, bem agora.
+ST: rev1

@@ -1,0 +1,598 @@
+# CENA DSAO_0007T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・不可解すぎるでござる
+EN: Saori Route · It's Too Weird
+HB: Rota Saori · É Muito Estranho
+ES: Ruta de Saori · Es Demasiado Raro
+PT: Rota Saori · Inexplicável demais, deveras
+ST: ok
+
+@32 fala id=12762 locutor=京介 alinh=id
+JP: あのさ……なにかあったのか？
+EN: Kyousuke「Hey... Did something happen?」
+HB: Kyousuke「Ei... Aconteceu alguma coisa?」
+ES: 「Oye... ¿Pasó algo?」
+PT: Escuta... aconteceu alguma coisa?
+ST: ok
+
+@36 fala id=17137 locutor=沙織 alinh=id
+JP: なにか……って、なんでござるか？
+EN: Saori「What do you mean by "something"...?」
+HB: Saori「O que você quer dizer com "algo"...?」
+ES: 「¿A qué te refieres con 'algo'...?」
+PT: Alguma coisa... como assim?
+ST: ok
+
+@37 fala id=12763 locutor=京介 alinh=id
+JP: 質問を質問で返すな。今は俺が聞いてんだよ
+EN: Kyousuke「Don't answer a question with another question. I'm＿the one asking questions here.」
+HB: Kyousuke「Não responda a uma pergunta com outra pergunta.＿Sou eu que estou fazendo perguntas aqui.」
+ES: 「No respondas una pregunta con otra pregunta. Yo soy＿el que hace las preguntas aquí.」
+PT: Não responde pergunta com pergunta. Agora quem tá perguntando sou eu.
+ST: ok
+
+@41 fala id=17138 locutor=沙織 alinh=id
+JP: え、それって……
+EN: Saori「Eh, that means...」
+HB: Saori「Eh, isso significa...」
+ES: 「¿Eh, eso significa...」
+PT: Hã, isso quer dizer...
+ST: ok
+
+@46 fala id=17139 locutor=沙織 alinh=id
+JP: 拙者もしかして、京介氏にフラグを立ててしまったでござるか？
+EN: Saori「Did I just raise a flag with Kyousuke-shi?」
+HB: Saori「Acabei de levantar uma bandeira com Kyousuke-shi?」
+ES: 「¿Acabo de levantar una bandera con Kyousuke-shi?」
+PT: Será que esta humilde pessoa acabou ativando uma flag com Kyousuke-shi?
+NT: フラグを立てる = 'ativar uma flag' (jargão de galge); @249 trocadilho 旗（フラグ） = bandeira/flag.
+ST: ok
+
+@49 fala id=12764 locutor=京介 alinh=id
+JP: いや、それはないから
+EN: Kyousuke「Nope, that didn't happen.」
+HB: Kyousuke「Não, isso não aconteceu.」
+ES: 「No, eso no pasó.」
+PT: Não, isso não rolou.
+ST: ok
+
+@56 fala id=17140 locutor=沙織 alinh=id
+JP: うぅ……全力否定でござるか……
+EN: Saori「Ugh... Completely denied...」
+HB: Saori「Ugh... Completamente negado...」
+ES: 「Ugh... Completamente negado...」
+PT: Uuu... negação total...
+ST: ok
+
+@60 fala id=17141 locutor=沙織 alinh=id
+JP: 京介氏は拙者のことなど、どうでもいい存在なのでありますな……
+EN: Saori「Seems like I'm a totally irrelevant existence in the＿eyes of Kyousuke-shi.」
+HB: Saori「Parece que sou uma existência totalmente＿irrelevante aos olhos de Kyousuke-shi.」
+ES: 「Parece que soy una existencia totalmente irrelevante a＿los ojos de Kyousuke-shi.」
+PT: Então, para Kyousuke-shi, esta humilde pessoa é uma existência irrelevante...
+ST: ok
+
+@61 fala id=12765 locutor=京介 alinh=id
+JP: そ、そうは言ってねえだろ？
+EN: Kyousuke「I-I didn't say that though...」
+HB: Kyousuke「E-eu não disse isso...」
+ES: 「Y-Yo no dije eso...」
+PT: E-eu não disse isso, né?
+ST: ok
+
+@62 fala id=12766 locutor=京介 alinh=id
+JP: 寧ろ、心配してるから『なにがあった？』って聞いてるわけだし
+EN: Kyousuke「In fact, I asked "what happened?" precisely because＿I was worried.」
+HB: Kyousuke「Na verdade, eu perguntei "o que aconteceu?"＿justamente porque estava preocupado.」
+ES: 「De hecho, pregunté «¿qué pasó?» precisamente porque＿estaba preocupado.」
+PT: Pelo contrário, é porque eu tô preocupado que tô perguntando "o que aconteceu?".
+ST: ok
+
+@67 fala id=17142 locutor=沙織 alinh=id
+JP: それじゃあ、やっぱり拙者のこと……
+EN: Saori「That means that, you actually... about me...」
+HB: Saori「Isso significa que, na verdade,＿você... sobre mim....」
+ES: 「Eso significa que, tú realmente... sobre mí...」
+PT: Então, afinal, quanto a esta humilde pessoa, você...
+ST: ok
+
+@75 fala id=17143 locutor=沙織 alinh=id
+JP: だんまり……ということは……
+EN: Saori「Keeping quiet... So that means...」
+HB: Saori「Fique quieto... Então isso significa...」
+ES: 「Guardando silencio... Así que eso significa...」
+PT: Silêncio... isso quer dizer...
+ST: ok
+
+@80 fala id=17144 locutor=沙織 alinh=id
+JP: 肯定の意思だと、受け取ってもよろしいでござるか？
+EN: Saori「You approve and accept it?」
+HB: Saori「Você aprova e aceita?」
+ES: 「¿Apruebas y aceptas?」
+PT: que posso entender como um sim?
+ST: ok
+
+@81 fala id=12767 locutor=京介 alinh=id
+JP: いやいや、びっくりして言葉を失ってただけだから！
+EN: Kyousuke「No no, I was just shocked and at a loss for words.」
+HB: Kyousuke「Não, não, eu estava apenas chocado e sem palavras.」
+ES: 「No no, solo estaba sorprendido y sin palabras.」
+PT: Não, não, eu só fiquei sem palavras de susto!
+ST: ok
+
+@85 fala id=17145 locutor=沙織 alinh=id
+JP: はっはっは！　そう照れずともよいではありませんか！
+EN: Saori「Hahaha! There's no need to be shy!」
+HB: Saori「Hahaha! Não há necessidade de ser tímido!」
+ES: 「¡Jajaja! ¡No hay necesidad de ser tímido!」
+PT: Hahaha! Não precisa ficar tão encabulado!
+ST: ok
+
+@88 fala id=17146 locutor=沙織 alinh=id
+JP: それに拙者は……
+EN: Saori「Besides...」
+HB: Saori「Além do mais...」
+ES: 「Además...」
+PT: Além disso, esta humilde pessoa...
+ST: ok
+
+@95 fala id=17147 locutor=沙織 alinh=id
+JP: ちっとも悪い気、しないでござるよ……？
+EN: Saori「I don't mind the slightest...」
+HB: Saori「Eu não me importo nem um pouco...」
+ES: 「No me importaría lo más mínimo...」
+PT: não se sente nem um pouco mal com isso, sabia...?
+ST: ok
+
+@97 fala id=12768 locutor=京介 alinh=id
+JP: え……？
+EN: Kyousuke「Eh...?」
+HB: Kyousuke「Eh...?」
+ES: 「¿Eh...?」
+PT: Hã...?
+ST: ok
+
+@99 narracao id=7967 alinh=id
+JP: 少し照れ臭そうにはにかむ沙織……か、かわいくね！？　今ちょっとキュンってしちゃったよ！
+EN: A shy and slightly embarrassed Saori... I-Isn't she＿cute!? My heart skipped a beat there!
+HB: Uma Saori tímida e um pouco envergonhada...＿E-Ela não é uma gracinha!? Meu coração disparou ali!
+ES: Una Saori tímida y ligeramente avergonzada... ¿¡N-No es＿linda!? ¡Mi corazón saltó un latido ahí!
+PT: A Saori sorrindo, meio encabulada... e-ela não é fofa!? Meu coração até deu uma palpitada agora!
+ST: ok
+
+@100 narracao id=7968 alinh=id
+JP: こうしておとなしくしてりゃこいつ、可愛いとこもあんじゃねーの？
+EN: Playing meek like that... She does have a cute side＿to her!
+HB: Se fazendo de mansa assim... Ela tem um lado fofo!
+ES: Haciéndose la humilde así... ¡Ella tiene un lado lindo!
+PT: Quietinha assim, até que ela tem o seu lado fofo, não tem?
+ST: ok
+
+@109 fala id=17148 locutor=沙織 alinh=id
+JP: しかし、京介氏、大変申し訳ないのですが……。拙者、ただいま色恋はご遠慮しております
+EN: Saori「However, I'm terribly sorry, Kyousuke-shi... I cannot＿be involved in an affair at the moment.」
+HB: Saori「No entanto, sinto muito, Kyousuke-shi...＿Não posso estar envolvido em um caso no momento.」
+ES: 「Sin embargo, lo siento terriblemente, Kyousuke-shi...＿No puedo estar involucrada en un affaire en este momento.」
+PT: Porém, Kyousuke-shi, sinto muitíssimo, mas... esta humilde pessoa, no momento, está se abstendo de romances.
+ST: ok
+
+@110 fala id=12769 locutor=京介 alinh=id
+JP: え、なんの話？
+EN: Kyousuke「Eh? What are you talking about?」
+HB: Kyousuke「Eh? O que você está falando?」
+ES: 「¿Eh? ¿De qué estás hablando?」
+PT: Hã? Do que você tá falando?
+ST: ok
+
+@114 fala id=17149 locutor=沙織 alinh=id
+JP: ですから、フラグの話ですぞ
+EN: Saori「Well, about the flag.」
+HB: Saori「Bem, sobre a bandeira.」
+ES: 「Bueno, sobre la bandera.」
+PT: Ora, da flag.
+ST: ok
+
+@115 fala id=12770 locutor=京介 alinh=id
+JP: だから、俺はおまえにフラグを立てようとか不埒なことは……
+EN: Kyousuke「Like I said, a breach of etiquette like raising a flag＿with you would be...」
+HB: Kyousuke「Como eu disse, uma quebra de etiqueta como＿levantar uma bandeira com você seria...」
+ES: 「Como dije, una falta de etiqueta como levantar una bandera＿contigo sería...」
+PT: Já disse, eu não tava tentando nada indecente tipo ativar uma flag com você...
+ST: ok
+
+@121 fala id=17150 locutor=沙織 alinh=id
+JP: ああ……でも、京介氏がどうしてもとおっしゃるなら……
+EN: Saori「Ah... but, if Kyousuke-shi insists so...」
+HB: Saori「Ah... mas, se Kyousuke-shi insiste nisso...」
+ES: 「Ah... pero, si Kyousuke-shi insistes tanto...」
+PT: Ah... mas, se Kyousuke-shi insiste tanto...
+ST: ok
+
+@124 fala id=12771 locutor=京介 alinh=id
+JP: 謹んでご遠慮します
+EN: Kyousuke「I'll respectfully refrain from doing that.」
+HB: Kyousuke「Vou respeitosamente abster-me de fazer isso.」
+ES: 「Me abstendré respetuosamente de hacer eso.」
+PT: Respeitosamente, declino.
+ST: ok
+
+@131 fala id=17151 locutor=沙織 alinh=id
+JP: 丁寧に断られた！？
+EN: Saori「Politely turned down?!」
+HB: Saori「Educadamente recusado?!」
+ES: 「¡¿Rechazada cortésmente?!」
+PT: Recusada com toda a educação!?
+ST: ok
+
+@133 fala id=12772 locutor=京介 alinh=id
+JP: いや、仮にも女の子に誤解させちゃいけねーし
+EN: Kyousuke「No, I can't cause a misunderstanding like that to a＿girl even as a joke.」
+HB: Kyousuke「Não, eu não posso causar um mal-entendido como＿esse para uma garota, nem mesmo como uma piada.」
+ES: 「No, no puedo causar un malentendido así a una chica ni＿siquiera como broma.」
+PT: Não, é que, seja como for, não se deve iludir uma garota.
+NT: Revisão: 仮にも女の子 = 'afinal (ainda que só nominalmente) uma garota' — não 'mesmo de brincadeira' (confusão com 仮に).
+ST: ok
+
+@134 narracao id=7969 alinh=id
+JP: そう。どんなに沙織がオタクルックをしていたって、中身は可憐な女の子
+EN: That's right. No matter how much of an otaku she＿looks like, she's still a delicate girl at heart.
+HB: Isso mesmo. Não importa o quão otaku ela pareça,＿ela ainda é uma garota delicada no coração.
+ES: Eso es. No importa cuánto parezca una otaku, sigue siendo＿una chica delicada de corazón.
+PT: Isso. Por mais que a Saori se vista de otaku, por dentro ela é uma garota delicada.
+ST: ok
+
+@135 narracao id=7970 alinh=id
+JP: 俺は男として、紳士的に振る舞わなければならん
+EN: As a guy, I have to behave like a gentleman.
+HB: Como homem, tenho que me comportar como um＿cavalheiro.
+ES: Como chico, tengo que comportarme como un caballero.
+PT: Como homem, tenho que me portar como um cavalheiro.
+ST: ok
+
+@139 fala id=17152 locutor=沙織 alinh=id
+JP: さすが京介氏……。レディの扱いもお手の物だと？
+EN: Saori「As expected of Kyousuke-shi... You sure know how＿to treat a lady.」
+HB: Saori「Como esperado de Kyousuke-shi... Você com＿certeza sabe como tratar uma dama.」
+ES: 「Como era de esperarse de Kyousuke-shi... Seguro＿que sabes cómo tratar a una dama.」
+PT: Como esperado de Kyousuke-shi... Então lidar com damas é a sua especialidade?
+ST: ok
+
+@140 fala id=12773 locutor=京介 alinh=id
+JP: あの妹様の兄貴やってりゃ、大抵のレディは天使に見えるぜ
+EN: Kyousuke「Having such a sister, any other girl would seem like＿an angel.」
+HB: Kyousuke「Tendo uma irmã assim, qualquer outra garota＿pareceria um anjo.」
+ES: 「Teniendo una hermana así, cualquier otra chica parecería＿un ángel.」
+PT: Pra quem é irmão daquela princesinha, quase toda dama parece um anjo.
+NT: あの妹様 (様 irônico) = 'aquela princesinha'.
+ST: ok
+
+@144 fala id=17153 locutor=沙織 alinh=id
+JP: つまり、京介氏には拙者が天使に見えていると──
+EN: Saori「Basically, I'm like an angel for Kyousuke-shi.」
+HB: Saori「Basicamente, eu sou como um anjo para＿Kyousuke-shi.」
+ES: 「Básicamente, soy como un ángel para Kyousuke-shi.」
+PT: Ou seja, para Kyousuke-shi, esta humilde pessoa parece um anjo—
+ST: ok
+
+@145 fala id=12774 locutor=京介 alinh=id
+JP: ……もののたとえだぞ？
+EN: Kyousuke「It was just an example.」
+HB: Kyousuke「Foi só um exemplo.」
+ES: 「Era solo un ejemplo.」
+PT: ......É força de expressão, tá?
+ST: ok
+
+@150 fala id=17154 locutor=沙織 alinh=id
+JP: はっはっは！　冗談でござるよ！
+EN: Saori「Hahaha! Just joking!」
+HB: Saori「Hahaha! Estava brincando!」
+ES: 「¡Jajaja! ¡Solo bromeaba!」
+PT: Hahaha! É brincadeira!
+ST: ok
+
+@157 fala locutor=京介 alinh=seq
+JP: ……………………
+EN: Kyousuke「............」
+HB: Kyousuke「............」
+ES: 「............」
+PT: ........................
+ST: ok
+
+@163 fala id=17155 locutor=沙織 alinh=id
+JP: ちょ、ちょっと京介氏！
+EN: Saori「W-Wait, Kyousuke-shi.」
+HB: Saori「E-espere, Kyousuke-shi.」
+ES: 「E-Espera, Kyousuke-shi.」
+PT: E-ei, Kyousuke-shi!
+ST: ok
+
+@166 fala id=17156 locutor=沙織 alinh=id
+JP: コメントに対して、なにか言ってほしいでござるよ！
+EN: Saori「Say something about my comment!」
+HB: Saori「Diga algo sobre o meu comentário!」
+ES: 「¡Di algo sobre mi comentario!」
+PT: Diga alguma coisa sobre o meu comentário!
+ST: ok
+
+@167 fala id=12775 locutor=京介 alinh=id
+JP: え？　あ、ああ、すまん
+EN: Kyousuke「Eh? Ah, ah, sorry.」
+HB: Kyousuke「Eh? Ah, ah, desculpe.」
+ES: 「¿Eh? Ah, ah, lo siento.」
+PT: Hã? Ah, é, foi mal.
+ST: ok
+
+@168 fala id=12776 locutor=京介 alinh=id
+JP: なんか理解できない言葉が聞こえたから、脳味噌がマヒってたわ
+EN: Kyousuke「I heard something that I couldn't understand, so my＿brain froze.」
+HB: Kyousuke「Eu ouvi algo que não consegui entender,＿então meu cérebro congelou.」
+ES: 「Escuché algo que no pude entender, así que mi cerebro＿se congeló.」
+PT: Ouvi umas palavras que não consegui entender e o meu cérebro travou.
+ST: ok
+
+@174 fala id=17157 locutor=沙織 alinh=id
+JP: 精神崩壊レベル！？
+EN: Saori「To the point of mental breakdown?!」
+HB: Saori「Ao ponto de colapso mental?!」
+ES: 「¡¿Hasta el punto de un colapso mental?!」
+PT: Nível colapso mental!?
+ST: ok
+
+@180 fala id=17158 locutor=沙織 alinh=id
+JP: しかし、はっきりものを言う京介氏は漢気に溢れておりますなぁ
+EN: Saori「Though, you really overflow with manliness when＿you state things.」
+HB: Saori「Porém, você realmente transborda de masculinidade＿quando afirma as coisas.」
+ES: 「Aunque, realmente rebosas masculinidad cuando afirmas＿las cosas.」
+PT: Mas Kyousuke-shi, falando as coisas tão às claras, transborda hombridade, hein.
+ST: ok
+
+@185 fala id=17159 locutor=沙織 alinh=id
+JP: いやぁ、拙者もその潔さを見習わねば！
+EN: Saori「Aah... If only I could be as brave as you are!」
+HB: Saori「Aah... Se eu pudesse ser tão corajosa quanto você!」
+ES: 「Aah... ¡Si solo pudiera ser tan valiente como tú!」
+PT: Ah, esta humilde pessoa precisa aprender com essa franqueza!
+ST: ok
+
+@188 fala id=12777 locutor=京介 alinh=id
+JP: いや、そこは見習わなくていいと思うよ！？
+EN: Kyousuke「No, I don't think you should follow my example!」
+HB: Kyousuke「Não, eu acho que você não deve seguir meu exemplo!」
+ES: 「¡No, no creo que debas seguir mi ejemplo!」
+PT: Não, acho que isso você não precisa aprender, não!?
+ST: ok
+
+@189 fala id=12778 locutor=京介 alinh=id
+JP: おまえ、そんな格好してるけど、ちゃんと女の子なんだしさ
+EN: Kyousuke「Although you're dressed like this, you're still a＿proper girl.」
+HB: Kyousuke「Embora você esteja vestida assim, você ainda é uma＿garota adequada.
+ES: 「Aunque estés vestida así, sigues siendo una chica＿apropiada.」
+PT: Você se veste assim, mas é uma garota de verdade, né.
+ST: ok
+
+@194 fala id=17160 locutor=沙織 alinh=id
+JP: そ、そうでござるか？
+EN: Saori「I-Is that so?」
+HB: Saori「É mesmo?」
+ES: 「¿E-Es así?」
+PT: S-será?
+ST: ok
+
+@198 fala id=17161 locutor=沙織 alinh=id
+JP: しかし、女の子でもフラグ管理は欠かせませぬぞ？　特に──
+EN: Saori「But even girls can fail at managing flags.＿Especially...」
+HB: Saori「Mas até as meninas podem falhar no gerenciamento de＿bandeiras. Especialmente...」
+ES: 「Pero incluso las chicas pueden fallar en gestionar＿las banderas. Especialmente...」
+PT: Porém, mesmo para garotas, o controle de flags é indispensável, sabia? Sobretudo—
+ST: ok
+
+@205 fala id=17162 locutor=沙織 alinh=id
+JP: ……友情のフラグ管理は難しいでござる
+EN: Saori「...friendship flags are difficult to manage.」
+HB: Saori「...bandeiras de amizade são difíceis de＿administrar.」
+ES: 「...las banderas de amistad son difíciles de gestionar.」
+PT: ......o controle das flags de amizade é difícil.
+NT: Fala baixa da Saori: pista do conflito da rota (amizade).
+ST: ok
+
+@206 fala id=12779 locutor=京介 alinh=id
+JP: ん？　今、なんか言ったか？
+EN: Kyousuke「Hm? What did say?」
+HB: Kyousuke「Hm? O que disse?」
+ES: 「¿Hm? ¿Qué dijiste?」
+PT: Hm? Disse alguma coisa agora?
+ST: ok
+
+@213 fala id=17163 locutor=沙織 alinh=id
+JP: いえ、なにも？
+EN: Saori「Nothing at all.」
+HB: Saori「Nada demais.」
+ES: 「Nada en absoluto.」
+PT: Não, nada?
+ST: ok
+
+@218 fala id=12780 locutor=京介 alinh=id
+JP: そんなのどうでもいいから答えろよ。おまえになにがあったんだ？
+EN: Kyousuke「Whatever, just answer me. What's up with you?」
+HB: Kyousuke「Seja como for, apenas me responda.＿O que há com você?」
+ES: 「Lo que sea, solo respóndeme. ¿Qué te pasa?」
+PT: Isso não importa, responde logo. O que aconteceu com você?
+ST: ok
+
+@222 fala id=17164 locutor=沙織 alinh=id
+JP: そんなのどうでもいい……ですと？
+EN: Saori「Whatever...?」
+HB: Saori「Seja como for...?」
+ES: 「¿Lo que sea...?」
+PT: "Isso não importa"... diz você?
+ST: ok
+
+@226 fala id=17165 locutor=沙織 alinh=id
+JP: 今、京介氏は確かにそうおっしゃいましたな？
+EN: Saori「That's what you just said, right?」
+HB: Saori「Isso é o que você acabou de dizer, certo?」
+ES: 「Eso es lo que acabas de decir, ¿verdad?」
+PT: Kyousuke-shi acabou de dizer isso, não disse?
+ST: ok
+
+@227 fala id=12781 locutor=京介 alinh=id
+JP: い、言ったからなんだよ
+EN: Kyousuke「Y-Yes, so what?」
+HB: Kyousuke「S-Sim, e daí?」
+ES: 「S-Sí, ¿y qué?」
+PT: E-e se eu disse, qual o problema?
+ST: ok
+
+@230 fala id=17166 locutor=沙織 alinh=id
+JP: つまり、京介氏は拙者に『潔さなど見習う必要がない』……と、おっしゃりたいわけでござるか？
+EN: Saori「So you're telling me "there's no need for you to be＿brave"?」
+HB: Saori「Então você está me dizendo "não há necessidade de você ser corajosa"?」
+ES: 「¿Entonces me estás diciendo «no hay necesidad de＿que seas valiente»?」
+PT: Ou seja, Kyousuke-shi quer dizer a esta humilde pessoa que "não precisa aprender franqueza nenhuma"... é isso?
+ST: ok
+
+@231 fala id=12782 locutor=京介 alinh=id
+JP: ぐっ……そ、そういうわけじゃ……
+EN: Kyousuke「Guhh... it's not what I meant.」
+HB: Kyousuke「Guhh... não é o que eu quis dizer.」
+ES: 「Guhh... no es lo que quise decir.」
+PT: Ngh... n-não é bem isso...
+ST: ok
+
+@234 fala id=12783 locutor=京介 alinh=id
+JP: つーか、質問に答えろ。正直に言え。なにがあった？
+EN: Kyousuke「Anyway, answer my question first. Tell me honestly;＿what happened?」
+HB: Kyousuke「De qualquer forma, responda minha pergunta＿primeiro. Diga-me honestamente o que aconteceu?」
+ES: 「De todos modos, responde mi pregunta primero. Dime＿con honestidad; ¿qué pasó?」
+PT: Aliás, responde a pergunta. Fala sério. O que aconteceu?
+ST: ok
+
+@240 fala id=17167 locutor=沙織 alinh=id
+JP: 執拗に拙者の身辺について問いただす京介氏……
+EN: Saori「Kyousuke-shi clinging onto me and questioning me＿with obstinacy...」
+HB: Saori「Kyousuke-shi agarrado a mim e me questionando＿com obstinação...」
+ES: 「Kyousuke-shi aferrándose a mí y cuestionándome＿con obstinación...」
+PT: Kyousuke-shi, interrogando com insistência sobre a vida desta humilde pessoa...
+ST: ok
+
+@246 fala id=17168 locutor=沙織 alinh=id
+JP: まさか……これは何かの陰謀！？
+EN: Saori「Could it be... some kind of conspiracy?!」
+HB: Saori「Poderia ser... algum tipo de conspiração?!」
+ES: 「¿¿Podría ser... algún tipo de conspiración?!」
+PT: Será... uma conspiração!?
+ST: ok
+
+@249 fala id=12784 locutor=京介 alinh=id
+JP: あーもう降参《！　旗で：　フラグ　》もなんでも振ってやる！！
+EN: Kyousuke「Ah, I give up! I'll swing the flag!」
+HB: Kyousuke「Ah, Desisto! Eu vou balançar a bandeira!」
+ES: 「Ah, ¡me rindo! ¡Agitaré la bandera!」
+PT: Ah, chega, me rendo! Agito a bandeira, a flag, o que você quiser!!
+ST: ok
+
+@253 fala id=17169 locutor=沙織 alinh=id
+JP: はっはっは！　京介氏は白旗上げるのが早いでござるな
+EN: Saori「Hahaha! You're raising the white flag a little too＿early, aren't you?」
+HB: Saori「Hahaha! Você está levantando a bandeira branca＿um pouco cedo demais, não é?」
+ES: 「¡Jajaja! ¿No estás levantando la bandera blanca un poco＿demasiado temprano?」
+PT: Hahaha! Kyousuke-shi ergue a bandeira branca bem rápido, hein.
+ST: ok
+
+@258 fala id=17170 locutor=沙織 alinh=id
+JP: しかし、何度問われようと拙者の答えはひとつ。『なんでもない』でござる
+EN: Saori「But no matter how many times you ask, my reply＿will be "Nothing".」
+HB: Saori「Mas não importa quantas vezes você pergunte,＿minha resposta será "Nada".」
+ES: 「Pero no importa cuántas veces preguntes, mi respuesta será＿«Nada».」
+PT: Porém, por mais que pergunte, a resposta desta humilde pessoa é uma só: "não é nada".
+ST: ok
+
+@263 fala id=12785 locutor=京介 alinh=id
+JP: ……………………は？
+EN: Kyousuke「......Huh?」
+HB: Kyousuke「......Hã?」
+ES: 「......¿Huh?」
+PT: ........................Hã?
+ST: ok
+
+@267 fala id=17171 locutor=沙織 alinh=id
+JP: ふふふん！　京介氏もお年頃ですなぁ♪
+EN: Saori「Hehehe! Kyousuke-shi is really acting his age!」
+HB: Saori「Hehehe! Kyousuke-shi está realmente agindo de＿acordo com sua idade!」
+ES: 「¡Jejeje! ¡Kyousuke-shi está realmente actuando su edad!」
+PT: Fufufun! Kyousuke-shi está mesmo naquela idade, hein♪
+ST: ok
+
+@271 fala id=17172 locutor=沙織 alinh=id
+JP: やはり思春期の男子は、異性に興味津々でござる
+EN: Saori「Guys in their adolescence are indeed very＿interested in the opposite gender.」
+HB: Saori「Os rapazes na adolescência estão de fato muito＿interessados no sexo oposto.」
+ES: 「Los chicos en su adolescencia están de hecho muy＿interesados en el género opuesto.」
+PT: Como era de se esperar, rapazes na puberdade são curiosíssimos sobre o sexo oposto.
+ST: ok
+
+@272 fala id=12786 locutor=京介 alinh=id
+JP: そりゃ……興味無いって言ったら嘘になるけど……けど！
+EN: Kyousuke「I... would be lying if I said otherwise... But!」
+HB: Kyousuke「Eu... estaria mentindo se dissesse o contrário...＿Mas!」
+ES: 「Yo... mentiría si dijera lo contrario... ¡Pero!」
+PT: Bom... dizer que não tenho interesse seria mentira... mas!
+ST: ok
+
+@273 fala id=12787 locutor=京介 alinh=id
+JP: 今はそんなこと、これっぽっちも聞いてねーだろ
+EN: Kyousuke「I don't want to listen about such stuff at all now!」
+HB: Kyousuke「Eu não quero ouvir sobre essas coisas agora!」
+ES: 「¡No quiero escuchar sobre esas cosas en absoluto ahora!」
+PT: Agora eu não perguntei nada disso, nem um tiquinho.
+ST: ok
+
+@277 fala id=17173 locutor=沙織 alinh=id
+JP: あい、わかった！
+EN: Saori「I understand!」
+HB: Saori「Eu entendo!」
+ES: 「¡Lo entiendo!」
+PT: Pois bem, entendi!
+ST: ok
+
+@282 fala id=17174 locutor=沙織 alinh=id
+JP: 聞きたいのは拙者に彼氏がいるかどうかですな？
+EN: Saori「What you want to know is whether I have a＿boyfriend or not, right?」
+HB: Saori「O que você quer saber é se eu tenho namorado ou＿não, certo?」
+ES: 「Lo que quieres saber es si tengo novio o no, ¿verdad?」
+PT: O que quer saber é se esta humilde pessoa tem namorado, não é?
+ST: ok
+
+@283 fala id=12788 locutor=京介 alinh=id
+JP: 聞いてねええええええええ！！
+EN: Kyousuke「NOTTTTTT!!!!!!!!!!!」
+HB: Kyousuke「NÃOOOOO!!!!!!!!!!!」
+ES: 「¡NOOOOOOOOO!!!!!!!!!!!」
+PT: Não perguntei nadaaaaaaaaa!!
+ST: ok
+
+@286 fala id=17175 locutor=沙織 alinh=id
+JP: 京介氏、拙者からひとつだけアドヴァイスがあります
+EN: Saori「Kyousuke-shi, I have a piece of advice for you.」
+HB: Saori「Kyousuke-shi, Eu tenho um conselho para você.」
+ES: 「Kyousuke-shi, tengo un consejo para ti.」
+PT: Kyousuke-shi, esta humilde pessoa tem um único conselho.
+ST: ok
+
+@287 fala id=12789 locutor=京介 alinh=id
+JP: な、なんだよ……？
+EN: Kyousuke「W-What is it...?」
+HB: Kyousuke「O-O que é...?」
+ES: 「¿Q-Qué es...?」
+PT: Q-que foi...?
+ST: ok
+
+@292 fala id=17176 locutor=沙織 alinh=id
+JP: 意中の乙女を口説きたいとき、しつこすぎると嫌われてしまいますぞ？
+EN: Saori「When you're wooing a girl you like, being too＿persistent will get you disliked instead.」
+HB: Saori「Quando você está cortejando uma garota de quem＿gosta, ser muito persistente vai fazer com que＿ela te odeie, certo?」
+ES: 「Cuando estás cortejando a una chica que te gusta, ser＿demasiado persistente hará que le caigas mal en cambio.」
+PT: Quando quiser conquistar a donzela do seu coração, se for insistente demais, acabará sendo detestado, sabia?
+ST: ok

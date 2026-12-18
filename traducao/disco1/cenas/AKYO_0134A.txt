@@ -1,0 +1,589 @@
+# CENA AKYO_0134A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 明日の京（介）
+EN: Tomorrow's Kyoto
+HB: Amanhã é Kyoto
+ES: El Kyoto de Mañana
+PT: O Kyo(to/usuke) de amanhã
+NT: 明日の京（介）: trocadilho 京 (Kyoto) + Kyousuke.
+ST: ok
+
+@15 narracao id=6585 alinh=id
+JP: シスカリ大会に決着がついた翌日──
+EN: The day after the Siscaly tournament.
+HB: No dia seguinte ao torneio de Siscaly.
+ES: El día después del torneo de Siscaly.
+PT: No dia seguinte ao fim do torneio de Siscaly—
+ST: ok
+
+@16 narracao id=6587 alinh=id
+JP: 受験勉強を一段落させた俺は、陽の沈みかけた時間に気分転換がてら、外を散歩していた
+EN: I took the chance for a stroll during the sunset to＿take a break from studying.
+HB: Aproveitei para dar um passeio durante o pôr＿do sol para fazer uma pausa nos estudos.
+ES: Aproveché la oportunidad para dar un paseo＿durante el atardecer para tomar un descanso＿de estudiar.
+PT: Dei uma pausa nos estudos pro vestibular e, ao entardecer, saí pra caminhar e espairecer.
+ST: ok
+
+@23 fala id=5712 locutor=京介 alinh=id
+JP: あ、もしもし？
+EN: Kyousuke「Ah, hello?」
+HB: Kyousuke「Ah, olá?」
+ES: 「Ah, ¿hola?」
+PT: Ah, alô?
+ST: ok
+
+@24 fala id=15541 locutor=麻奈実 alinh=id
+JP: きょうちゃんいま大丈夫？
+EN: Manami「Kyou-chan, are you free right now?」
+HB: Manami「Kyou-chan, você está livre agora?」
+ES: 「Kyou-chan, ¿estás libre ahora mismo?」
+PT: Kyou-chan, pode falar agora?
+ST: ok
+
+@25 fala id=5713 locutor=京介 alinh=id
+JP: おう
+EN: Kyousuke「Yeah.」
+HB: Kyousuke「Sim.」
+ES: 「Sí.」
+PT: Posso.
+ST: ok
+
+@26 fala id=5714 locutor=京介 alinh=id
+JP: ……で？　どした？
+EN: Kyousuke「...So? What's up?」
+HB: Kyousuke「...Então? O que foi?」
+ES: 「...¿Entonces? ¿Qué pasa?」
+PT: ......E aí? Que foi?
+ST: ok
+
+@27 fala id=15542 locutor=麻奈実 alinh=id
+JP: 明日は早めにいくね、っていう話なんだけど
+EN: Manami「I want to tell you that I'll be going early tomorrow.」
+HB: Manami「Quero te dizer que amanhã vou cedo.」
+ES: 「Quiero decirte que saldré temprano mañana.」
+PT: Era só pra dizer que amanhã eu vou mais cedo.
+ST: ok
+
+@28 fala id=5715 locutor=京介 alinh=id
+JP: へ？　明日ってなんかあったっけ？
+EN: Kyousuke「Eh? Is there something tomorrow?」
+HB: Kyousuke「Eh? Tem algo amanhã?」
+ES: 「¿Eh? ¿Hay algo mañana?」
+PT: Hã? Tem alguma coisa amanhã?
+ST: ok
+
+@30 fala id=15543 locutor=麻奈実 alinh=id
+JP: なんかって……だって、修学旅行だよ？
+EN: Manami「Why... There's the school trip tomorrow!」
+HB: Manami「Por que... Tem a viagem da escola amanhã!」
+ES: 「¿Por qué...? ¡Mañana es el viaje escolar!」
+PT: Alguma coisa... ué, é a viagem escolar!
+ST: ok
+
+@31 fala id=5716 locutor=京介 alinh=id
+JP: ──────あっ
+EN: Kyousuke「AH!」
+HB: Kyousuke「AH!」
+ES: 「¡AH!」
+PT: ——————Ah.
+ST: ok
+
+@33 narracao id=6588 alinh=id
+JP: やばい……完っっっ全に忘れてた！
+EN: Crap... I totally forgot about it!
+HB: Merda... Eu esqueci completamente disso!
+ES: Rayos... ¡Lo olvidé por completo!
+PT: Droga... Esqueci completaaamente!
+ST: ok
+
+@34 narracao id=6589 alinh=id
+JP: シスカリ大会だなんだとあったから、それどころじゃなかったんだが……
+EN: There was the Siscaly tournament, so I forgot how＿soon it was...
+HB: Houve o torneio de Siscaly, por isso acabei me＿esqueçendo...
+ES: Había el torneo de Siscaly, así que olvidé＿lo pronto que era...
+PT: Com o torneio de Siscaly e tudo mais, nem me passou pela cabeça...
+ST: ok
+
+@35 narracao id=6590 alinh=id
+JP: お、俺のバカ！
+EN: I-I'm such an idiot!
+HB: Eu sou um idiota!
+ES: ¡S-Soy un idiota!
+PT: E-eu sou um idiota!
+ST: ok
+
+@36 fala id=15544 locutor=麻奈実 alinh=id
+JP: きょうちゃん平気？
+EN: Manami「Kyou-chan, are you all right?」
+HB: Manami「Kyou-chan, você está bem?」
+ES: 「Kyou-chan, ¿estás bien?」
+PT: Kyou-chan, tá tudo bem?
+ST: ok
+
+@37 fala id=15545 locutor=麻奈実 alinh=id
+JP: まさか『なんにも用意してない』なんてこと、ないよね？
+EN: Manami「You're not going to tell me you "haven't prepared＿anything", right?」
+HB: Manami「Você não vai me dizer que "não preparou nada",＿certo?」
+ES: 「No me vas a decir que «no has preparado＿nada», ¿verdad?」
+PT: Não vai me dizer que "não preparou nada", né?
+ST: ok
+
+@38 narracao id=6591 alinh=id
+JP: そのまさかだ……。用意もなにも、俺の頭から修学旅行のことなぞ、見事にすっぽ抜けてたわ……
+EN: That's exactly what it is... Everything about this＿school trip had completely disappeared from my＿mind, including the preparation.
+HB: Isso é exatamente o que aconteceu... Tudo nesta＿viagem escolar tinha desaparecido completamente＿da minha mente, inclusive a preparação.
+ES: Exactamente eso es... Todo sobre este viaje＿escolar había desaparecido por completo de＿mi mente, incluyendo la preparación.
+PT: É exatamente isso... Preparar? A viagem escolar tinha sumido completamente da minha cabeça...
+ST: ok
+
+@39 fala id=5717 locutor=京介 alinh=id
+JP: あ、あのなんつーか……
+EN: Kyousuke「H-How should I say this...」
+HB: Kyousuke「C-Como devo dizer isso...」
+ES: 「C-Cómo debería decir esto...」
+PT: É-é que, como eu digo...
+ST: ok
+
+@40 fala id=15546 locutor=麻奈実 alinh=id
+JP: どうしたの？　なんか声が震えてるけど
+EN: Manami「What's wrong? Your voice's kinda shaky.」
+HB: Manami「O que foi? Sua voz está um pouco trêmula.」
+ES: 「¿Qué pasa? Tu voz está un poco temblorosa.」
+PT: O que foi? Sua voz tá meio tremida.
+ST: ok
+
+@41 fala id=5718 locutor=京介 alinh=id
+JP: おぉ……なんつーか、やばいわ、俺
+EN: Kyousuke「Oh... how should I put it, I'm in trouble.」
+HB: Kyousuke「Oh... como devo dizer, estou com problemas.」
+ES: 「Oh... cómo decirlo, estoy en problemas.」
+PT: É... como eu digo, tô ferrado.
+ST: ok
+
+@42 fala id=15547 locutor=麻奈実 alinh=id
+JP: 学校に修学旅行のしおりが置いてあったからまさかとは思ったけど……
+EN: Manami「I already felt like it wasn't right when I saw that you＿left your school trip handbook at school...」
+HB: Manami「Já sentia que não estava certo quando vi que＿você deixou seu manual de viagem escolar＿na escola...」
+ES: 「Ya sentí que algo no andaba bien cuando vi＿que dejaste tu manual del viaje escolar en＿la escuela...」
+PT: Como o seu guia da viagem tinha ficado na escola, eu já desconfiava, mas...
+ST: ok
+
+@43 fala id=5719 locutor=京介 alinh=id
+JP: げェっ！　まじでか！？
+EN: Kyousuke「Ehh! Seriously?!」
+HB: Kyousuke「Ehh! Sério?!」
+ES: 「¡Ehh! ¡¿En serio?!」
+PT: Ugh! Sério?!
+ST: ok
+
+@44 fala id=15548 locutor=麻奈実 alinh=id
+JP: その調子だと、きょうちゃん、しおりの中も確認してない？
+EN: Manami「From what it sounds like, Kyou-chan, you didn't＿check the contents?」
+HB: Manami「Pelo que parece, Kyou-chan, você não checou o＿conteúdo?」
+ES: 「Por lo que se oye, Kyou-chan, ¿no revisaste＿el contenido?」
+PT: Desse jeito, Kyou-chan, você nem olhou o que tem dentro do guia?
+ST: ok
+
+@45 fala id=5720 locutor=京介 alinh=id
+JP: 全然！　何か重要なモンとかあったか！？
+EN: Kyousuke「I didn't! Was there something of importance?!」
+HB: Kyousuke「Eu não! Havia algo de importante?!」
+ES: 「¡No lo hice! ¡¿Había algo importante?!」
+PT: Nada! Tinha alguma coisa importante?!
+ST: ok
+
+@46 fala id=15549 locutor=麻奈実 alinh=id
+JP: 当日班分けにつかうシールが挟んであるんだよ～
+EN: Manami「There's a sticker in it that's used for the group＿activity for that very day.」
+HB: Manami「Há nele um adesivo que é usado para a atividade＿de grupo naquele mesmo dia.」
+ES: 「Hay una etiqueta en él que se usa para＿la actividad grupal de ese mismo día.」
+PT: Tem um adesivo que vai ser usado pra dividir os grupos no dia~
+ST: ok
+
+@47 fala id=5721 locutor=京介 alinh=id
+JP: やっべ──！　今から学校に忍び込むか！？
+EN: Kyousuke「This is bad--! Should I sneak into the school right＿now?!」
+HB: Kyousuke「Isto é mau--! Devo me esgueirar para a escola＿agora?!」
+ES: 「¡Esto está mal--! ¡¿Debería colarme en la escuela＿ahora mismo?!」
+PT: Droooga—! Será que eu invado a escola agora?!
+ST: ok
+
+@48 fala id=15550 locutor=麻奈実 alinh=id
+JP: そ、そんなことしなくても大丈夫だよ。もしかしてって思って、わたしがしおりごと持って来ておいたから
+EN: Manami「I-It's not necessary for you to do that. I took＿Kyou-chan's handbook with me as a precaution.」
+HB: Manami「N-Não é necessário que você faça isso.＿Levei o manual de Kyou-chan comigo por＿precaução.」
+ES: 「N-No es necesario que hagas eso. Tomé＿el manual de Kyou-chan conmigo como＿precaución.」
+PT: N-não precisa fazer isso. Achei que podia acontecer, então peguei o guia inteiro e trouxe comigo.
+ST: ok
+
+@49 fala id=5722 locutor=京介 alinh=id
+JP: さっすが麻奈実！　それでこそ幼なじみ！　今からそっち行くわ！！
+EN: Kyousuke「As expected from Manami! That's my childhood＿friend! I'm coming over to your place right now!!」
+HB: Kyousuke「Como esperado da Manami! Essa é minha amiga de＿infância! Estou indo para sua casa agora mesmo!!」
+ES: 「¡Como se espera de Manami! ¡Esa es mi amiga＿de la infancia! ¡Voy a tu casa ahora mismo!!」
+PT: Essa é a Manami! É disso que eu falo, amiga de infância! Tô indo aí agora!!
+ST: ok
+
+@72 fala id=283 locutor=？？？ alinh=id
+JP: あれ、お兄さんじゃないですか
+EN: ???「Oh, isn't that Onii-san?」
+HB: ???「Oh, não é Onii-san?」
+ES: 「Oh, ¿no es ese Onii-san?」
+PT: Ué, não é o Onii-san?
+ST: ok
+
+@73 fala id=5723 locutor=京介 alinh=id
+JP: その声……ひょっとして……
+EN: Kyousuke「That voice... could it be...」
+HB: Kyousuke「Essa voz... poderia ser...」
+ES: 「Esa voz... ¿podría ser...」
+PT: Essa voz... será que...
+ST: ok
+
+@74 narracao id=6592 alinh=id
+JP: 振り返ると、そこには──
+EN: I turned around, and there stood--
+HB: Eu me virei e lá estava...
+ES: Me di la vuelta, y allí estaba--
+PT: Me virei e lá estava—
+ST: ok
+
+@79 fala id=5724 locutor=京介 alinh=id
+JP: あ、あやせ……
+EN: Kyousuke「A-Ayase...」
+HB: Kyousuke「A-Ayase...」
+ES: 「A-Ayase...」
+PT: A-Ayase...
+ST: ok
+
+@81 fala id=284 locutor=あやせ alinh=id
+JP: こんにちは、お兄さん。そんなに急いでどうしたんです？
+EN: Ayase「Good day, Onii-san. What are you in such a hurry＿for?」
+HB: Ayase「Bom dia, Onii-san. Por que você está com tanta＿pressa?」
+ES: 「Buenos días, Onii-san. ¿Por qué tienes tanta＿prisa?」
+PT: Boa tarde, Onii-san. O que houve pra estar com tanta pressa?
+ST: ok
+
+@82 narracao id=5725 alinh=id
+JP: 新垣あやせ──桐乃の親友であり、同じモデルの仲間
+EN: Aragaki Ayase. Kirino's close friend, as well as her＿modeling colleague.
+HB: Aragaki Ayase. A amiga íntima de Kirino, assim＿como sua colega modelo.
+ES: Aragaki Ayase. Amiga cercana de Kirino, así como＿su colega de modelaje.
+PT: Aragaki Ayase — melhor amiga da Kirino e colega dela como modelo.
+ST: ok
+
+@83 narracao id=5726 alinh=id
+JP: 要するに、桐乃の『表の友達』っつーわけだ
+EN: In other words, her "official" friend.
+HB: Em outras palavras, sua amiga "oficial".
+ES: En otras palabras, su amiga «oficial».
+PT: Ou seja, a "amiga oficial" da Kirino.
+ST: ok
+
+@84 narracao id=5727 alinh=id
+JP: 妹を除けば、俺の知り合いの中では一番美人のあやせ
+EN: Besides my sister, Ayase is the prettiest person I've＿met so far.
+HB: Além da minha irmã, Ayase é a pessoa mais bonita＿que conheci até agora.
+ES: Aparte de mi hermana, Ayase es la persona más＿bonita que he conocido hasta ahora.
+PT: Tirando a minha irmã, a Ayase é a garota mais bonita que eu conheço.
+ST: ok
+
+@85 narracao id=5728 alinh=id
+JP: 正直、『見た目だけなら』俺の好みどストライクなのだが──
+EN: Honestly, as far as appearances goes, she's totally＿my type but...
+HB: Honestamente, no que diz respeito às aparências,＿ela é totalmente o meu tipo, mas...
+ES: Honestamente, en cuanto a apariencias, es＿totalmente mi tipo pero...
+PT: Sinceramente, "só pela aparência", ela é exatamente o meu tipo, mas—
+ST: ok
+
+@91 fala id=285 locutor=あやせ alinh=id
+JP: もしかして……。また桐乃にいやらしいことを企んで……
+EN: Ayase「Could it be... that you're plotting lewd things against＿Kirino again...」
+HB: Ayase「Poderia ser... que você está tramando coisas＿obscenas contra Kirino novamente...」
+ES: 「¿Podría ser... que estás tramando cosas＿obscenas contra Kirino otra vez...」
+PT: Será que... está tramando outra vez alguma indecência contra a Kirino...
+ST: ok
+
+@92 fala id=5729 locutor=京介 alinh=id
+JP: ……俺の全力疾走の解釈がそれっすか？
+EN: Kyousuke「Is that the only explanation you could come up to＿explain my sprint...?」
+HB: Kyousuke「Essa é a única explicação que você conseguiu＿encontrar para explicar minha corrida...?」
+ES: 「¿Es esa la única explicación que pudiste idear＿para mi carrera...?」
+PT: ......É essa a sua interpretação pra eu estar correndo a toda?
+ST: ok
+
+@93 narracao id=6593 alinh=id
+JP: それに『また』ってなんだよ？　俺は桐乃にいやらしいことを企んだことなど、生まれてから一度たりともねーぞ！？
+EN: And what's with that "again"? There hasn't been a＿single time where I've planned anything lewd＿against her since she was born!
+HB: E o que é isso de "outra vez"? Não houve um único＿momento em que eu tenha planejado algo obsceno＿contra ela desde que ela nasceu!
+ES: ¿Y qué hay con ese «otra vez»? ¡No ha habido ni＿una sola vez en la que haya planeado algo＿obsceno contra ella desde que nació!
+PT: E que "outra vez" é esse? Nunca na vida eu tramei indecência nenhuma contra a Kirino, viu?!
+ST: ok
+
+@99 fala id=286 locutor=あやせ alinh=id
+JP: 変態のお兄さんが息を荒げて走ってるところを見たら、誰だってそう思います
+EN: Ayase「Looking at the breathless perverted Onii-san＿running like that, anyone would agree.」
+HB: Ayase「Olhando para o Onii-san pervertido sem fôlego＿correndo assim, qualquer um concordaria.」
+ES: 「Viendo al pervertido Onii-san sin aliento＿corriendo así, cualquiera estaría de acuerdo.」
+PT: Qualquer um pensaria isso ao ver o Onii-san pervertido correndo todo ofegante.
+ST: ok
+
+@100 fala id=5730 locutor=京介 alinh=id
+JP: ぐぅ……！
+EN: Kyousuke「Ugh...!」
+HB: Kyousuke「Ugh...!」
+ES: 「¡Ugh...!」
+PT: Ngh...!
+ST: ok
+
+@101 narracao id=5731 alinh=id
+JP: そうなのだ。あやせは訳あって、俺のことを『変態』だと思い込んでいる
+EN: That's right. Because of various reasons, Ayase＿firmly believes I'm a pervert.
+HB: Isso mesmo. Por várias razões, Ayase acredita＿firmemente que sou um pervertido.
+ES: Eso es correcto. Por varias razones, Ayase cree＿firmemente que soy un pervertido.
+PT: É isso. Por certos motivos, a Ayase acredita piamente que eu sou um "pervertido".
+ST: ok
+
+@102 narracao id=5732 alinh=id
+JP: しかも複雑な事情が折り重なって、その誤解を解くことは不可能
+EN: Because of many complicated reasons that entwine＿together, resolving that misunderstanding is＿impossible.
+HB: Devido a muitas razões complicadas que se＿entrelaçam, resolver esse mal-entendido＿é impossível.
+ES: Debido a muchas razones complicadas que＿se entrelazan, resolver ese malentendido es＿imposible.
+PT: E, como vários motivos complicados se acumulam, é impossível desfazer o mal-entendido.
+ST: ok
+
+@103 narracao id=6594 alinh=id
+JP: っつーわけで俺にとってあやせは、色んな意味で厄介な相手だったりする
+EN: So to me, Ayase is a problematic person in many＿ways.
+HB: Então, para mim, Ayase é uma pessoa＿problemática de várias maneiras.
+ES: Así que para mí, Ayase es una persona＿problemática en muchos aspectos.
+PT: Então, pra mim, a Ayase é alguém complicada em vários sentidos.
+ST: ok
+
+@104 fala id=5733 locutor=京介 alinh=id
+JP: 運命ってのは皮肉だぜ……
+EN: Kyousuke「Fate sure is ironic...」
+HB: Kyousuke「O destino com certeza é irônico...」
+ES: 「El destino ciertamente es irónico...」
+PT: O destino é mesmo irônico...
+ST: ok
+
+@110 fala id=287 locutor=あやせ alinh=id
+JP: え？　今なにか言いました？
+EN: Ayase「Hmm? Did you say something?」
+HB: Ayase「Hum? Você disse alguma coisa?」
+ES: 「¿Hmm? ¿Dijiste algo?」
+PT: Hã? Disse alguma coisa agora?
+ST: ok
+
+@111 fala id=5734 locutor=京介 alinh=id
+JP: いえ、なにも
+EN: Kyousuke「No, nothing.」
+HB: Kyousuke「Não, nada.」
+ES: 「No, nada.」
+PT: Não, nada.
+ST: ok
+
+@112 narracao id=6595 alinh=id
+JP: だからその警報ブザー、しまってくれませんかね？
+EN: So please don't press your personal alarm button＿just yet.
+HB: Então, por favor, não aperte ainda seu botão＿de alarme pessoal.
+ES: Así que por favor no presiones tu botón＿de alarma personal todavía.
+PT: Então dá pra guardar esse alarme antiassédio, por favor?
+NT: 警報ブザー = alarme pessoal antiassédio.
+ST: ok
+
+@114 fala id=288 locutor=あやせ alinh=id
+JP: それはともかく、お兄さん急いでたんじゃないんですか
+EN: Ayase「That aside, weren't you in a hurry?」
+HB: Ayase「Tirando isso, você não estava com pressa?」
+ES: 「Dejando eso de lado, ¿no tenías prisa?」
+PT: Enfim, Onii-san, você não estava com pressa?
+ST: ok
+
+@115 fala id=5735 locutor=京介 alinh=id
+JP: あ、そういやそうだった
+EN: Kyousuke「Ah, now that you mention it...」
+HB: Kyousuke「Ah, agora que você mencionou...」
+ES: 「Ah, ahora que lo mencionas...」
+PT: Ah, é verdade.
+ST: ok
+
+@116 fala id=5736 locutor=京介 alinh=id
+JP: でも、せっかくあやせが話かけてくれたし、もうちょっとだけ……
+EN: Kyousuke「However, it's rare for you to start a conversation＿with me, so I might as well...」
+HB: Kyousuke「No entanto, é raro você iniciar uma conversa＿comigo, então é melhor eu...」
+ES: 「Sin embargo, es raro que inicies＿una conversación conmigo, así que más vale...」
+PT: Mas, já que a Ayase veio falar comigo, mais um pouquinho...
+ST: ok
+
+@122 fala id=289 locutor=あやせ alinh=id
+JP: わたしはお兄さんを見かけたから、声を掛けただけです
+EN: Ayase「I merely saw Onii-san and greeted you.」
+HB: Ayase「Eu apenas vi Onii-san e o cumprimentei.」
+ES: 「Solo vi a Onii-san y te saludé.」
+PT: Eu só cumprimentei porque vi você, Onii-san.
+ST: ok
+
+@124 fala id=290 locutor=あやせ alinh=id
+JP: 特に用事は無いのでこれで失礼しますね
+EN: Ayase「There wasn't a particular reason, so I'll take my＿leave now.」
+HB: Ayase「Não houve um motivo específico, então vou me＿despedir agora.」
+ES: 「No había una razón particular, así que＿me retiraré ahora.」
+PT: Não tenho nada de especial a tratar, então já vou indo.
+ST: ok
+
+@128 fala id=5737 locutor=京介 alinh=id
+JP: ……行っちまったよ
+EN: Kyousuke「And there she goes...」
+HB: Kyousuke「E lá vai ela...」
+ES: 「Y allí se va...」
+PT: ......Foi embora.
+ST: ok
+
+@129 fala id=5738 locutor=京介 alinh=id
+JP: ったく、毎度あいつは天使の顔して俺の心を掻き乱す、悪魔みてーなやつだよ……
+EN: Kyousuke「Good grief, my heart is moved every time she makes＿that angelic face. She truly is a devil...」
+HB: Kyousuke「Meu coração se comove cada vez que ela faz＿aquele rosto angelical. Ela é realmente um＿demônio...」
+ES: 「Dios mío, mi corazón se conmueve cada vez＿que hace esa cara angelical. Es de verdad＿una diablesa...」
+PT: Francamente, toda vez ela me deixa perturbado com essa cara de anjo. É um verdadeiro demônio...
+ST: ok
+
+@130 fala id=5739 locutor=京介 alinh=id
+JP: って、俺もこんなことしてる場合じゃねーな。麻奈実んとこ急がねーと！
+EN: Kyousuke「Wait, I shouldn't be thinking of these things right＿now. I need to hurry to Manami's place!」
+HB: Kyousuke「Espere, eu não deveria estar pensando nessas＿coisas agora. Eu preciso correr para a＿casa de Manami!」
+ES: 「Espera, no debería estar pensando en estas＿cosas ahora. ¡Necesito apresurarme a la casa＿de Manami!」
+PT: Opa, não é hora pra isso. Tenho que correr pra casa da Manami!
+ST: ok
+
+@137 fala id=291 locutor=あやせ alinh=id
+JP: あれ、お兄さん？
+EN: Ayase「Oh, Onii-san?」
+HB: Ayase「Oh, Onii-san?」
+ES: 「Oh, ¿Onii-san?」
+PT: Ué, Onii-san?
+ST: ok
+
+@142 fala id=5740 locutor=京介 alinh=id
+JP: よう、あやせ！　わりーけど、今急いでんだ！
+EN: Kyousuke「Yo, Ayase! Sorry, I'm in a hurry right now!」
+HB: Kyousuke「Ei, Ayase! Desculpe, estou com pressa agora!」
+ES: 「¡Oye, Ayase! ¡Perdón, tengo prisa ahora mismo!」
+PT: E aí, Ayase! Foi mal, mas tô com pressa!
+ST: ok
+
+@144 fala id=292 locutor=あやせ alinh=id
+JP: あ。ひょっとして、お姉さんから修学旅行のこと、聞いたんですか？
+EN: Ayase「Ah. Could it be that you heard something regarding＿the school trip from Onee-san?」
+HB: Ayase「Ah. Será que você ouviu algo a respeito da＿viagem escolar de Onee-san?」
+ES: 「Ah. ¿Podría ser que oíste algo sobre el viaje＿escolar de Onee-san?」
+PT: Ah. Será que a Onee-san te falou da viagem escolar?
+NT: お姉さん (Ayase -> Manami) -> "Onee-san".
+ST: ok
+
+@145 fala id=5741 locutor=京介 alinh=id
+JP: へ？　なんであやせがそれを？
+EN: Kyousuke「Eh? Why would Ayase know about this?」
+HB: Kyousuke「Eh? Por que Ayase saberia sobre isso?」
+ES: 「¿Eh? ¿Por qué sabría Ayase sobre esto?」
+PT: Hã? Como você sabe disso, Ayase?
+ST: ok
+
+@151 fala id=293 locutor=あやせ alinh=id
+JP: 昨日、お姉さんと電話したとき、修学旅行のことを聞いたんです
+EN: Ayase「I've heard about the school trip while talking on the＿phone with Onee-san yesterday.」
+HB: Ayase「Eu ouvi sobre a viagem escolar enquanto falava＿ao telefone com Onee-san ontem.」
+ES: 「Escuché sobre el viaje escolar mientras hablaba＿por teléfono con Onee-san ayer.」
+PT: Ontem, falando com a Onee-san no telefone, ela me contou da viagem escolar.
+ST: ok
+
+@157 fala id=294 locutor=あやせ alinh=id
+JP: お兄さんがしっかりしてないから、心配してるみたいでしたよ？
+EN: Ayase「Onii-san isn't serious enough, so Onee-san was＿worried.」
+HB: Ayase「Onii-san não é séria o suficiente, então＿Onee-san estava preocupada.」
+ES: 「Onii-san no es lo suficientemente serio, así＿que Onee-san estaba preocupada.」
+PT: Parece que ela ficou preocupada porque você é meio desligado, Onii-san.
+ST: ok
+
+@158 narracao id=6596 alinh=id
+JP: ぐ……麻奈実のやつ、あやせに変なこと言ってねーだろーなぁ？
+EN: Guh... That Manami, you didn't say anything weird to＿Ayase right?
+HB: Guh... Essa Manami, você não disse nada de＿estranho para Ayase, certo?
+ES: Guh... Esa Manami, no le dijiste nada raro a Ayase,＿¿verdad?
+PT: Ngh... Será que a Manami não falou nenhuma besteira pra Ayase?
+ST: ok
+
+@160 fala id=295 locutor=あやせ alinh=id
+JP: ああ、お姉さんから聞いたのは、修学旅行があるってだけです。他には何も聞いてませんから、安心してください
+EN: Ayase「Ahh, I only heard about the school trip from＿Onee-san and nothing else, so don't worry.」
+HB: Ayase「Ahh, eu só ouvi sobre a viagem escolar de＿Onee-san e nada mais, então não se preocupe.」
+ES: 「Ahh, solo escuché sobre el viaje escolar＿de Onee-san y nada más, así que no＿te preocupes.」
+PT: Ah, da Onee-san eu só soube que vai ter a viagem. Não ouvi mais nada, pode ficar tranquilo.
+ST: ok
+
+@166 fala id=296 locutor=あやせ alinh=id
+JP: それにお兄さんの評価は、もう落ちるところまで落ちてますしね
+EN: Ayase「Besides, my evaluation of Onii-san is already rock＿bottom, so it won't go any lower.」
+HB: Ayase「Além disso, minha avaliação de Onii-san já＿está no fundo do poço, então não vai＿descer mais.」
+ES: 「Además, mi evaluación de Onii-san ya está en＿el fondo, así que no bajará más.」
+PT: Além disso, a minha opinião sobre você, Onii-san, já caiu tudo o que tinha pra cair.
+ST: ok
+
+@167 fala id=5742 locutor=京介 alinh=id
+JP: はは……
+EN: Kyousuke「Ahaha...」
+HB: Kyousuke「Ahaha...」
+ES: 「Ajaja...」
+PT: Haha...
+ST: ok
+
+@168 narracao id=6598 alinh=id
+JP: ……自業自得とは言え、立ち直れねー……
+EN: ...Even though I brought it upon myself, I can't get＿over it...
+HB: ...Mesmo que eu tenha causado isso, não＿consigo superar isso...
+ES: ...Aunque me lo busqué yo mismo, no puedo＿superarlo...
+PT: ......Mesmo sendo culpa minha, não consigo me recuperar...
+ST: ok
+
+@170 fala id=297 locutor=あやせ alinh=id
+JP: ほらほら、鬱陶しく落ち込んでないで急いだらどうです？
+EN: Ayase「Now, now, don't just stand there and sulk. How＿about hurrying up?」
+HB: Ayase「Bem, agora, não fique aí parado e amuado.＿Que tal se apressar?」
+ES: 「Vamos, vamos, no te quedes ahí parado＿haciendo pucheros. ¿Qué tal si te apuras?」
+PT: Vamos, vamos, em vez de ficar aí deprimido desse jeito chato, por que não se apressa?
+ST: ok
+
+@171 fala id=298 locutor=あやせ alinh=id
+JP: お姉さんのこと、待たせてるんでしょう？
+EN: Ayase「Onee-san is waiting for you, isn't she?」
+HB: Ayase「Onee-san está esperando por você, não é?」
+ES: 「Onee-san te está esperando, ¿no?」
+PT: A Onee-san está esperando por você, não está?
+ST: ok
+
+@172 fala id=5743 locutor=京介 alinh=id
+JP: そ、そうだった！
+EN: Kyousuke「T-That's right!」
+HB: Kyousuke「I-Isso mesmo!」
+ES: 「¡E-Eso es correcto!」
+PT: É-é mesmo!
+ST: ok
+
+@173 fala id=5744 locutor=京介 alinh=id
+JP: じゃあな、あやせ！
+EN: Kyousuke「See you, Ayase!」
+HB: Kyousuke「Até mais, Ayase!」
+ES: 「¡Nos vemos, Ayase!」
+PT: Até mais, Ayase!
+ST: ok
+
+@179 fala id=299 locutor=あやせ alinh=id
+JP: はい、また今度
+EN: Ayase「Yes, see you next time.」
+HB: Ayase「Sim, até a próxima.」
+ES: 「Sí, nos vemos la próxima vez.」
+PT: Sim, até a próxima.
+ST: ok

@@ -1,0 +1,633 @@
+# CENA DSAO_0003T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・アキバ待ち合わせでござる
+EN: Saori Route · Meeting at Akibahara
+HB: Rota Saori · Encontro em Akibahara
+ES: Ruta de Saori · Encuentro En Akihabara
+PT: Rota Saori · Do encontro marcado em Akiba
+ST: ok
+
+@32 fala id=17062 locutor=沙織 alinh=id
+JP: ささ、遠慮無く。ずずずいーっと
+EN: Saori「Now now, no need to hold back, a-a-accept it!」
+HB: Saori「Agora, não precisa se conter, aceite!」
+ES: 「Bien bien, no hay necesidad de contenerse, a-a-acéptalo!」
+PT: Vamos, sem cerimônia. Tome, toooome!
+ST: ok
+
+@37 fala id=17063 locutor=沙織 alinh=id
+JP: お納めくだされ！
+EN: Saori「Please accept this offering!」
+HB: Saori「Por favor, aceite esta oferta!」
+ES: 「¡Por favor acepta esta ofrenda!」
+PT: Aceite esta oferenda!
+ST: ok
+
+@40 fala id=12698 locutor=京介 alinh=id
+JP: 全然意味わかんねーぞ！？
+EN: Kyousuke「This doesn't make any sense!」
+HB: Kyousuke「Isso não faz o menor sentido!」
+ES: 「¡Esto no tiene ningún sentido!」
+PT: Não tô entendendo nada!?
+ST: ok
+
+@44 fala id=17064 locutor=沙織 alinh=id
+JP: ほっほう！？
+EN: Saori「Hoho!?」
+HB: Saori「Hoho!?」
+ES: 「¡¿Hoho!?」
+PT: Ho-hô!?
+ST: ok
+
+@48 fala id=17065 locutor=沙織 alinh=id
+JP: 今この場でプレゼントを渡される意味がわからないと……
+EN: Saori「You honestly still fail to grasp the meaning of why＿I'm handing over this present...」
+HB: Saori「Você honestamente ainda não consegue entender＿o significado de por que estou entregando＿este presente...」
+ES: 「¿Honestamente todavía no logras captar el significado＿de por qué te estoy entregando este regalo...」
+PT: Não entende o significado de receber um presente aqui e agora...
+ST: ok
+
+@51 fala id=12414 locutor=京介 alinh=id
+JP: アホか！！
+EN: Kyousuke「Are you an idiot?!」
+HB: Kyousuke「Você é um idiota?!」
+ES: 「¡¿Eres una idiota?!」
+PT: Tá maluca!?
+ST: ok
+
+@58 fala id=17066 locutor=沙織 alinh=id
+JP: 京介氏はそうおっしゃるのでございますな？
+EN: Saori「Is Kyousuke-shi really saying such a thing?」
+HB: Saori「Kyousuke-shi está realmente dizendo uma coisa＿dessas?」
+ES: 「¿¿Kyousuke-shi realmente está diciendo tal cosa?」
+PT: É o que Kyousuke-shi diz, então?
+ST: ok
+
+@59 fala id=12699 locutor=京介 alinh=id
+JP: そうおっしゃってるだろ、さっきから
+EN: Kyousuke「That's exactly what I've been saying.」
+HB: Kyousuke「Isso é exatamente o que eu tenho dito.」
+ES: 「Eso es exactamente lo que he estado diciendo.」
+PT: É o que eu "digo" desde o começo, ora.
+NT: そうおっしゃってるだろ: Kyousuke repete com ironia o honorífico おっしゃる da Saori.
+ST: ok
+
+@65 fala id=17067 locutor=沙織 alinh=id
+JP: では、僭越ながらご説明を加えましょう
+EN: Saori「Then, while this is presumptuous, do allow me to＿include an explanation.」
+HB: Saori「Então, embora isso seja presunçoso, permita-me＿incluir uma explicação.」
+ES: 「Entonces, mientras esto sea presuntuoso, permíteme incluir＿una explicación.」
+PT: Então, com sua licença, permita-me acrescentar uma explicação.
+ST: ok
+
+@69 fala id=17068 locutor=沙織 alinh=id
+JP: 誕生日、記念日、行事、御祝いごと……。通常、贈り物はイベント時に発生します
+EN: Saori「Birthdays, anniversaries, ceremonies, celebrations,＿etc... It's common to give presents during such＿events.」
+HB: Saori「Aniversários, datas especiais, cerimônias,＿celebrações, etc... É comum dar presentes＿durante tais eventos.」
+ES: 「Cumpleaños, aniversarios, ceremonias, celebraciones, etc...＿Es común dar regalos durante tales eventos.」
+PT: Aniversários, datas comemorativas, eventos, celebrações... Normalmente, os presentes surgem nas ocasiões especiais.
+ST: ok
+
+@70 narracao id=7945 alinh=id
+JP: 沙織の言っていることは一理あんな
+EN: What Saori said does make some sense.
+HB: O que Saori disse faz algum sentido.
+ES: Lo que dijo Saori tiene algo de sentido.
+PT: O que a Saori diz tem lá a sua lógica.
+ST: ok
+
+@71 narracao id=7946 alinh=id
+JP: ギャルゲーだとイベントのとき、攻略対象の気に入るプレゼントをできるかどうかによって、真のエンディングに辿りつけるかどうか決まるしな
+EN: During events in galge, whether you have given the＿right presents to your target determines if you'll＿reach the true ending.
+HB: Durante os eventos em galge, se você deu os＿presentes certos ao seu alvo, determina se você＿alcançará o verdadeiro final.
+ES: Durante los eventos en los galge, si has dado los regalos＿correctos a tu objetivo determina si llegarás al final＿verdadero.
+PT: Em galge, conseguir ou não dar nos eventos o presente de que a garota-alvo gosta decide se você chega ou não ao final verdadeiro.
+ST: ok
+
+@75 fala id=17069 locutor=沙織 alinh=id
+JP: しかし、拙者は思うのです……
+EN: Saori「But, I believe that...」
+HB: Saori「Mas, eu acredito que...」
+ES: 「Pero, creo que...」
+PT: Porém, esta humilde pessoa pensa...
+ST: ok
+
+@80 fala id=17070 locutor=沙織 alinh=id
+JP: 心の篭もった贈り物をするのに理由などいらないと！
+EN: Saori「Wanting to give a present from the heart requires＿no reason!」
+HB: Saori「Querer dar um presente de coração não requer＿razão!」
+ES: 「¡Querer dar un regalo de corazón no requiere ninguna＿razón!」
+PT: que, para dar um presente de coração, não é preciso motivo algum!
+ST: ok
+
+@82 fala id=12700 locutor=京介 alinh=id
+JP: ！！
+EN: Kyousuke「!!」
+HB: Kyousuke「!!」
+ES: 「!!」
+PT: !!
+ST: ok
+
+@88 fala id=12701 locutor=京介 alinh=id
+JP: え、あ……
+EN: Kyousuke「Eh, ah...」
+HB: Kyousuke「Eh, ah...」
+ES: 「¿Eh, ah...」
+PT: Hã, ah...
+ST: ok
+
+@93 fala id=17071 locutor=沙織 alinh=id
+JP: フフ……
+EN: Saori「Fufu.」
+HB: Saori「Fufu.」
+ES: 「Fufu.」
+PT: Fufu...
+ST: ok
+
+@97 fala id=17072 locutor=沙織 alinh=id
+JP: どうやら京介氏は、拙者の迫力に圧倒されて言葉も出ないとお見受けした
+EN: Saori「It seems Kyousuke-shi is speechless under the＿pressure of my impact.」
+HB: Saori「Parece que Kyousuke-shi está sem palavras sob a＿pressão do meu impacto.」
+ES: 「Parece que Kyousuke-shi está sin palabras bajo la presión＿de mi impacto.」
+PT: Pelo visto, Kyousuke-shi ficou sem palavras, esmagado pela imponência desta humilde pessoa.
+NT: Revisão: 拙者の迫力 → 'desta humilde pessoa' (registro da Saori; 'minha' destoava).
+ST: ok
+
+@98 fala id=12702 locutor=京介 alinh=id
+JP: いきなり過ぎてビビッただけだっつーの！
+EN: Kyousuke「I was just surprised because it's too sudden!」
+HB: Kyousuke「Só fiquei surpreso porque é muito repentino!」
+ES: 「¡Solo me sorprendí porque es demasiado repentino!」
+PT: Eu só levei um susto porque foi muito do nada!
+ST: ok
+
+@99 fala id=12703 locutor=京介 alinh=id
+JP: どうせ冗談なんだろ？　俺をからかってその反応を楽しもうっつー魂胆が見え見えだぜ
+EN: Kyousuke「It's just a joke, right? I can tell that it's a plot to get＿a laugh out of my reaction.」
+HB: Kyousuke「É só uma brincadeira, certo? Posso dizer que é＿uma conspiração para tirar uma risada da minha＿reação.」
+ES: 「Es solo una broma, ¿verdad? Puedo notar que es un plan＿para sacar una risa de mi reacción.」
+PT: Isso é piada, né? Tá na cara que o plano é me zoar e se divertir com a minha reação.
+ST: ok
+
+@103 fala id=17073 locutor=沙織 alinh=id
+JP: なにをおっしゃる京介氏！　拙者は本気の本気ですぞ？
+EN: Saori「What are you saying, Kyousuke-shi! I'm being very＿serious, you know?」
+HB: Saori「O que você está dizendo, Kyousuke-shi! Estou＿falando muito sério, sabe?」
+ES: 「¿Qué estás diciendo, Kyousuke-shi! Estoy siendo muy seria,＿¿sabes?」
+PT: Que diz, Kyousuke-shi! Esta humilde pessoa está falando seriíssimo, sabia?
+ST: ok
+
+@105 fala id=12704 locutor=京介 alinh=id
+JP: とにかくあれだ、俺は受け取らんぞ。絶対に、絶対にだ！
+EN: Kyousuke「In any case, I won't accept. Absolutely, absolutely＿won't!」
+HB: Kyousuke「Em qualquer caso, não vou aceitar. Absolutamente,＿não aceitarei!」
+ES: 「En cualquier caso, no lo aceptaré. Absoluta, absolutamente＿no!」
+PT: Seja como for, eu não vou aceitar. De jeito nenhum, de jeito nenhum mesmo!
+ST: ok
+
+@109 fala id=17074 locutor=沙織 alinh=id
+JP: そんなことをおっしゃらず……
+EN: Saori「Don't say such a thing...」
+HB: Saori「Não diga tal coisa...」
+ES: 「No digas tal cosa...」
+PT: Não diga uma coisa dessas...
+ST: ok
+
+@115 fala id=17075 locutor=沙織 alinh=id
+JP: 拙者の魂とも呼べる代物……是非、受けとめてほしいのでござる！
+EN: Saori「These things are akin to my soul... By all means, I＿want you to accept them!」
+HB: Saori「Essas coisas são parecidas com minha alma...＿Por favor, eu quero que você as aceite!」
+ES: 「Estas cosas son semejantes a mi alma... Por todos＿los medios, quiero que las aceptes!」
+PT: São objetos que se podem chamar de alma desta humilde pessoa... Quero muito que os aceite!
+ST: ok
+
+@118 fala id=12705 locutor=京介 alinh=id
+JP: おまえの魂、受け取れねえよ！？
+EN: Kyousuke「How can I accept your soul!?」
+HB: Kyousuke「Como posso aceitar sua alma!?」
+ES: 「¡¿Cómo puedo aceptar tu alma!?」
+PT: Não tem como eu aceitar a sua alma!?
+ST: ok
+
+@121 fala id=17076 locutor=沙織 alinh=id
+JP: くっ……これだけ言っても駄目でござるか！？
+EN: Saori「Ku... it's not working even after saying this much!?」
+HB: Saori「Ku... não está funcionando mesmo depois de falar＿tanto!?」
+ES: 「Ku... ¡¿no está funcionando＿incluso después de decir tanto!?」
+PT: Ngh... nem dizendo tudo isso adianta!?
+ST: ok
+
+@122 narracao id=7948 alinh=id
+JP: 駄目に決まってんだろ、ンなもん
+EN: Of course not.
+HB: Claro que não.
+ES: Por supuesto que no.
+PT: Claro que não adianta, uma coisa dessas.
+ST: ok
+
+@123 fala id=12706 locutor=京介 alinh=id
+JP: 大事なモンならちゃんと取っとけ。な？
+EN: Kyousuke「Please treasure such important things properly,＿okay?」
+HB: Kyousuke「Por favor, valorize essas coisas tão importantes＿corretamente.」
+ES: 「Por favor, aprecia adecuadamente esas cosas tan＿importantes, ¿de acuerdo?」
+PT: Se é importante, guarda direitinho. Tá?
+ST: ok
+
+@128 fala id=17077 locutor=沙織 alinh=id
+JP: ううっ……拙者の魂の価値をわかって頂けるとはなにより
+EN: Saori「Uuu... I'm grateful that you understand the value of＿my soul.」
+HB: Saori「Uuu... Sou grata por você entender o valor da＿minha alma.」
+ES: 「Uuu... Estoy agradecida de que entiendas el valor de＿mi alma.」
+PT: Uuu... que bom que compreende o valor da alma desta humilde pessoa.
+ST: ok
+
+@133 fala id=17078 locutor=沙織 alinh=id
+JP: しかしだからこそ、京介氏に受け取ってほしいのでござる！
+EN: Saori「But that's precisely why I want you to have it!」
+HB: Saori「Mas é exatamente por isso que eu quero que você＿fique com ele!」
+ES: 「¡Pero es precisamente por eso que quiero que la tengas!」
+PT: Mas é justamente por isso que quero que Kyousuke-shi as receba!
+ST: ok
+
+@138 fala id=12707 locutor=京介 alinh=id
+JP: え……いやぁ……あの……
+EN: Kyousuke「Eh... er... well...」
+HB: Kyousuke「Eh... er... bem...」
+ES: 「¿Eh...? Um... bueno...」
+PT: Hã... bom... é que...
+ST: ok
+
+@141 fala id=17079 locutor=沙織 alinh=id
+JP: 躊躇せずに、ただ受け取ればいいだけ……
+EN: Saori「Stop hesitating and just accept it...」
+HB: Saori「Pare de hesitar e apenas aceite...」
+ES: 「Deja de dudar y solo acéptalo...」
+PT: Não hesite; basta simplesmente aceitar...
+ST: ok
+
+@146 fala id=17080 locutor=沙織 alinh=id
+JP: さあさあ……早く受け取って楽になるでござるよ！
+EN: Saori「Come on now... accept it quickly and you'll feel all＿better!」
+HB: Saori「Vamos... aceite logo e você se sentirá melhor!」
+ES: 「¡Vamos... acéptalo rápido y te sentirás mucho mejor!」
+PT: Vamos, vamos... aceite logo e vai se sentir aliviado!
+ST: ok
+
+@148 fala id=12708 locutor=京介 alinh=id
+JP: なんで犯人に自供を迫る刑事さんのノリなの！？
+EN: Kyousuke「Why do you sound like a policeman pressing a＿suspect for a confession!?」
+HB: Kyousuke「Por que você parece um policial pressionando＿um suspeito para uma confissão!?」
+ES: 「¡¿Por qué suenas como un policía presionando a＿un sospechoso para que confiese!?」
+PT: Por que esse clima de detetive pressionando o criminoso a confessar!?
+ST: ok
+
+@154 fala id=17081 locutor=沙織 alinh=id
+JP: もし受け取ってもらえぬならば……
+EN: Saori「If you don't accept it...」
+HB: Saori「Se você não aceitar...」
+ES: 「Si no lo aceptas...」
+PT: Se não as aceitar...
+ST: ok
+
+@160 fala id=17082 locutor=沙織 alinh=id
+JP: 拙者は切腹する覚悟すら持ち合わせていますぞ！
+EN: Saori「Then I shall be resolute in committing seppuku!」
+HB: Saori「Então estarei decidido a cometer seppuku!」
+ES: 「¡Entonces estaré resuelta a cometer seppuku!」
+PT: esta humilde pessoa está preparada até para cometer seppuku!
+ST: ok
+
+@163 fala id=12709 locutor=京介 alinh=id
+JP: せ、切腹だと！？　ちょっと待てよ！　まずは理由を聞かせてくれ
+EN: Kyousuke「Se-Seppuku!? Hold on! Please tell me the reason＿first!」
+HB: Kyousuke「Se-Seppuku!? Espere! Por favor, me diga o motivo＿primeiro!」
+ES: 「¡¿Se-Seppuku!? ¡Espera! ¡Por favor dime la razón primero!」
+PT: S-seppuku!? Peraí! Primeiro me diz o motivo.
+ST: ok
+
+@167 fala id=17083 locutor=沙織 alinh=id
+JP: おお！　やっと拙者の話を聞く気になったようですな？
+EN: Saori「Oh! You at last are willing to listen to me?」
+HB: Saori「Oh! Você finalmente está disposta a me ouvir?」
+ES: 「¡Oh! ¡Por fin estás dispuesto a escucharme?」
+PT: Oh! Parece que finalmente se dispôs a ouvir esta humilde pessoa?
+ST: ok
+
+@168 narracao id=7949 alinh=id
+JP: いきなり物騒な展開になったぞオイ！
+EN: It's suddenly turning into a dangerous development!
+HB: De repente, está se transformando em um＿desenvolvimento perigoso!
+ES: ¡De repente se está convirtiendo en un desarrollo peligroso!
+PT: Do nada a coisa ficou perigosa, ô!
+ST: ok
+
+@169 narracao id=7950 alinh=id
+JP: つーか今のご時世に切腹って……
+EN: And talking about seppuku in this day and age...
+HB: E falando sobre seppuku nos dias de hoje...
+ES: Y hablar de seppuku en estos tiempos...
+PT: Aliás, seppuku nos dias de hoje...
+ST: ok
+
+@173 fala id=17084 locutor=沙織 alinh=id
+JP: 然様。拙者は本気でござる
+EN: Saori「I am dead serious about it.」
+HB: Saori「Estou falando sério sobre isso.」
+ES: 「Estoy completamente seria al respecto.」
+PT: Exato. Esta humilde pessoa fala sério.
+ST: ok
+
+@177 fala id=17085 locutor=沙織 alinh=id
+JP: その証に──
+EN: Saori「To prove that...」
+HB: Saori「Para provar isso...」
+ES: 「Para probar eso...」
+PT: Como prova disso—
+ST: ok
+
+@184 fala id=12710 locutor=京介 alinh=id
+JP: 切腹なんて大げさだろ……
+EN: Kyousuke「Seppuku is a little exaggerated, isn't it...」
+HB: Kyousuke「Seppuku é um pouco exagerado, não é...」
+ES: 「El seppuku es un poco exagerado, ¿no...」
+PT: Seppuku é exagero, né...
+ST: ok
+
+@185 narracao id=7951 alinh=id
+JP: このクソ平和なご時世に言われても、説得力に欠けるっつーか……
+EN: In this damned peaceful period, this kind of speech＿lacks persuasiveness...
+HB: Neste maldito período de paz, este tipo de discurso＿carece de persuasão...
+ES: En este maldito periodo pacífico, este tipo de discurso carece＿de persuasión...
+PT: Ouvir isso nesses tempos de paz danada não convence muito, sei lá...
+ST: ok
+
+@189 fala id=17086 locutor=沙織 alinh=id
+JP: 拙者は幼少の頃、切腹の練習は済んでおりまする
+EN: Saori「When I was but a child, I mastered the art of＿seppuku.」
+HB: Saori「Quando eu era apenas uma criança, dominei a arte do＿seppuku.」
+ES: 「Cuando era solo una niña, dominé el arte del seppuku.」
+PT: Esta humilde pessoa já treinou seppuku na infância.
+NT: Piada: a cirurgia de apendicite (lado direito) seria o 'treino de seppuku'. EN errou o @194/@197.
+ST: ok
+
+@194 fala id=17087 locutor=沙織 alinh=id
+JP: 盲腸がてら、右横の腹を切ったのでござるから！
+EN: Saori「Starting from the appendix, make a lateral incision＿to the right of the abdomen!」
+HB: Saori「Começando pelo apêndice, faça uma incisão lateral à＿direita do abdome!」
+ES: 「¡Empezando desde el apéndice, hacer una incisión lateral＿a la derecha del abdomen!」
+PT: Pois, por causa do apêndice, já me cortaram o lado direito da barriga!
+ST: ok
+
+@197 fala id=12711 locutor=京介 alinh=id
+JP: 盲腸は切るもんだ！　寧ろ切らなきゃ死ぬぞ！？
+EN: Kyousuke「You'll cut through your appendix! You'd rather die?!」
+HB: Kyousuke「Você cortará seu apêndice! Você prefere morrer?!」
+ES: 「¡Te cortarás el apéndice! ¿¡Preferirías morir?!」
+PT: Apêndice é pra ser cortado mesmo! Aliás, se não cortar, aí é que você morre!?
+ST: ok
+
+@201 fala id=17088 locutor=沙織 alinh=id
+JP: まあ、ほんのジョークですが
+EN: Saori「Well, it's just a joke.」
+HB: Saori「Bem, é só uma piada.」
+ES: 「Bueno, es solo una broma.」
+PT: Bem, é só uma piadinha.
+ST: ok
+
+@202 fala id=12712 locutor=京介 alinh=id
+JP: 嘘かよ！？
+EN: Kyousuke「A joke!?」
+HB: Kyousuke「Uma piada!?」
+ES: 「¡¿Una broma!?」
+PT: Era mentira!?
+ST: ok
+
+@203 narracao id=7952 alinh=id
+JP: つ、疲れるやつだな……！
+EN: What a tiring fellow...!
+HB: Que sujeito cansativo...!
+ES: ¡Qué persona tan agotadora...!
+PT: Q-que pessoa cansativa...!
+ST: ok
+
+@209 fala id=17089 locutor=沙織 alinh=id
+JP: は！　拙者はまたしても善良な市民を騙してしまったでござる……
+EN: Saori「Ah! I've deceived an innocent townsperson yet＿again...!」
+HB: Saori「Ah! Eu enganei um cidadão inocente mais uma＿vez...!」
+ES: 「¡Ah! ¡He engañado a un inocente ciudadano otra vez...!」
+PT: Ah! Esta humilde pessoa enganou mais uma vez um cidadão de bem...
+ST: ok
+
+@215 fala id=17090 locutor=沙織 alinh=id
+JP: 介錯を！　介錯人をここへ！
+EN: Saori「Suicide assistant! Come forth, suicide assistant!」
+HB: Saori「Assistente de suicídio! Venha, assistente de＿suicídio!」
+ES: 「¡Asistente de suicidio! ¡Ven, asistente de suicidio!」
+PT: O golpe de misericórdia! Tragam aqui o meu assistente de seppuku!
+NT: 介錯 / 介錯人 = o golpe final / quem auxilia o seppuku.
+ST: ok
+
+@216 fala id=12713 locutor=京介 alinh=id
+JP: おおおお落ち着け沙織！
+EN: Kyousuke「R-R-R-Relax, Saori!」
+HB: Kyousuke「R-R-R-Relaxe, Saori!」
+ES: 「¡R-R-R-Relájate, Saori!」
+PT: C-c-c-calma, Saori!
+ST: ok
+
+@217 fala id=12714 locutor=京介 alinh=id
+JP: いいかげん店員にケーサツ呼ばれっぞ
+EN: Kyousuke「The store assistant is about to call the police.」
+HB: Kyousuke「O vendedor da loja está prestes a chamar a＿polícia.」
+ES: 「El asistente de la tienda está＿a punto de llamar a la policía.」
+PT: Desse jeito, o pessoal da loja vai acabar chamando a polícia.
+ST: ok
+
+@221 fala id=17091 locutor=沙織 alinh=id
+JP: そうなる前に京介氏が受け取ってくだされば、事はまるっと収まるでござる
+EN: Saori「If Kyousuke-shi were to accept it beforehand, then＿everything would be settled.」
+HB: Saori「Se Kyousuke-shi aceitasse de antemão,＿tudo estaria resolvido.」
+ES: 「Si Kyousuke-shi lo hubiera aceptado de antemano,＿entonces todo estaría resuelto.」
+PT: Se Kyousuke-shi aceitar antes disso, tudo se resolve redondinho.
+ST: ok
+
+@224 fala id=17092 locutor=沙織 alinh=id
+JP: よろしくお願いしますぞ、京介氏
+EN: Saori「I'm in your care, Kyousuke-shi.」
+HB: Saori「Estou sob seus cuidados, Kyousuke-shi.」
+ES: 「Estoy a tu cuidado, Kyousuke-shi.」
+PT: Conto com você, Kyousuke-shi.
+ST: ok
+
+@229 fala id=12715 locutor=京介 alinh=id
+JP: なんっつたらいいのかわかんねーよ……
+EN: Kyousuke「I'm not sure what to say...」
+HB: Kyousuke「Não tenho certeza do que dizer...」
+ES: 「No estoy seguro de qué decir...」
+PT: Nem sei o que dizer...
+ST: ok
+
+@236 fala id=17093 locutor=沙織 alinh=id
+JP: 思いつきの冗談に突っ込んでもらえないと、些か寂しいものがありますな
+EN: Saori「Oh come on, it's sad if you don't play along with the＿joke.」
+HB: Saori「Ah, vamos lá, é triste se você não entrar na＿brincadeira.」
+ES: 「Oh vamos, es triste si no juegas con la broma.」
+PT: Quando ninguém retruca uma piada improvisada, fica um tanto solitário.
+ST: ok
+
+@238 fala id=12716 locutor=京介 alinh=id
+JP: 盲腸うんぬんは冗談かよ！
+EN: Kyousuke「Was that appendicitis all a joke?!」
+HB: Kyousuke「Aquele apendicite foi uma piada?!」
+ES: 「¡¿Toda esa apendicitis era una broma?!」
+PT: Então a história do apêndice era piada!
+ST: ok
+
+@243 fala id=17094 locutor=沙織 alinh=id
+JP: おお、そのノリですぞ、京介氏！
+EN: Saori「That's it Kyousuke-shi! You're on now!」
+HB: Saori「É isso, Kyousuke-shi! Agora é a sua vez!」
+ES: 「¡Eso es, Kyousuke-shi! ¡Ahora sí estás listo!」
+PT: Oh, é esse o espírito, Kyousuke-shi!
+ST: ok
+
+@244 fala id=12717 locutor=京介 alinh=id
+JP: …………はっ！
+EN: Kyousuke「...Ugh!」
+HB: Kyousuke「...Ugh!」
+ES: 「...¡Ugh!」
+PT: ............Ah!
+NT: はっ = ele percebe que entrou na brincadeira dela.
+ST: ok
+
+@245 fala id=12718 locutor=京介 alinh=id
+JP: いくらなんでも付き合ってらんねー
+EN: Kyousuke「I'm not playing along!」
+HB: Kyousuke「Eu não estou brincando!」
+ES: 「¡No estoy jugando!」
+PT: Assim não dá pra entrar na sua, de jeito nenhum.
+ST: ok
+
+@250 fala id=17095 locutor=沙織 alinh=id
+JP: は！　いやいやいや！
+EN: Saori「Huh! No no no!」
+HB: Saori「Huh! Não não não!」
+ES: 「¡Huh! ¡No no no!」
+PT: Hã! Não, não, não!
+ST: ok
+
+@256 fala id=17096 locutor=沙織 alinh=id
+JP: 拙者は切ると言ったら、切るでござるよ……？
+EN: Saori「If I say I'll do it, I'll honestly do so, you know...?」
+HB: Saori「Se eu disser que vou fazer isso, vou fazer＿honestamente, sabe...?」
+ES: 「Si digo que lo haré, honestamente lo haré, ¿sabes...?」
+PT: Se esta humilde pessoa diz que vai cortar, ela corta, sabia...?
+ST: ok
+
+@258 fala id=12719 locutor=京介 alinh=id
+JP: ああもう！　大声で腹切るとか言うな！
+EN: Kyousuke「Stop shouting about committing seppuku!」
+HB: Kyousuke「Pare de gritar sobre cometer seppuku!」
+ES: 「¡Deja de gritar sobre cometer seppuku!」
+PT: Ah, chega! Não fica gritando que vai abrir a barriga!
+ST: ok
+
+@263 fala id=17097 locutor=沙織 alinh=id
+JP: じっ
+EN: Saori「Tch!」
+HB: Saori「Tch!」
+ES: 「¡Tch!」
+PT: *encara*
+ST: ok
+
+@264 fala id=12720 locutor=京介 alinh=id
+JP: な、なんだよ……？
+EN: Kyousuke「W-What...?」
+HB: Kyousuke「O-o que...?」
+ES: 「¿Q-Qué...?」
+PT: Q-que foi...?
+ST: ok
+
+@268 fala id=17098 locutor=沙織 alinh=id
+JP: 腹を切るなと言われたのでメンチを切ってみました
+EN: Saori「Very well, if you won't let me cut it, I'll mince it.」
+HB: Saori「Muito bem, se não me deixa cortar, vou picar.」
+ES: 「Muy bien, si no me dejas cortarlo, lo picaré.」
+PT: Já que me disse para não cortar a barriga, experimentei lançar um olhar cortante.
+NT: Trocadilho 腹を切る (abrir a barriga) × メンチを切る (encarar ameaçadoramente; メンチ também = croquete de carne moída, ponte para o açougue do @276). PT: 'cortar a barriga' × 'olhar cortante'. EN 'mince'.
+ST: ok
+
+@269 fala id=12721 locutor=京介 alinh=id
+JP: ハァ？
+EN: Kyousuke「Huuh?」
+HB: Kyousuke「Huuh?」
+ES: 「¿Huuuh?」
+PT: Hã?
+ST: ok
+
+@272 fala id=17099 locutor=沙織 alinh=id
+JP: ちなみにちなみにこれはお得情報
+EN: Saori「Incidentally, I have some great tips.」
+HB: Saori「A propósito, tenho algumas ótimas dicas.」
+ES: 「De paso, tengo algunos consejos geniales.」
+PT: A propósito, a propósito, eis uma informação valiosa:
+ST: ok
+
+@276 fala id=17100 locutor=沙織 alinh=id
+JP: 万世橋の近くにある肉屋のかつサンドは絶品でござる
+EN: Saori「There's a butcher shop selling awesome＿sandwiches near Manseibashi.」
+HB: Saori「Há um açougue que vende sanduíches incríveis＿perto de Manseibashi.」
+ES: 「Hay una carnicería que vende sándwiches impresionantes＿cerca de Manseibashi.」
+PT: o sanduíche de katsu do açougue perto da ponte Manseibashi é divino!
+ST: ok
+
+@281 fala id=17101 locutor=沙織 alinh=id
+JP: 秋葉原に来た際には、一度ご試食あれ！
+EN: Saori「Since we came to Akibahara, let's try it out!」
+HB: Saori「Já que viemos para Akibahara, vamos experimentar!」
+ES: 「Ya que vinimos a Akihabara, ¡probémoslo!」
+PT: Quando vier a Akihabara, prove ao menos uma vez!
+ST: ok
+
+@290 fala id=17102 locutor=沙織 alinh=id
+JP: なにも言わないでござるか？　言えないでござるな？
+EN: Saori「Not saying anything? Can't say anything?」
+HB: Saori「Sem dizer nada? Não posso dizer nada?」
+ES: 「¿No dices nada? ¿No puedes decir nada?」
+PT: Não diz nada? Não consegue dizer nada, não é?
+ST: ok
+
+@294 fala id=17103 locutor=沙織 alinh=id
+JP: ほーら、京介氏ー？
+EN: Saori「Hey... Kyousuke-shi...」
+HB: Saori「Ei... Kyousuke-shi...」
+ES: 「Oye... Kyousuke-shi...」
+PT: Ora, ora, Kyousuke-shi?
+ST: ok
+
+@298 fala id=17104 locutor=沙織 alinh=id
+JP: 早く受け取ってくれないと、拙者本当に腹を切りますぞー？
+EN: Saori「If you don't quickly accept it, I'll slash my guts open＿for real...?」
+HB: Saori「Se você não aceitar rapidamente, eu vou cortar＿minhas entranhas de verdade...?」
+ES: 「Si no lo aceptas rápido, me rebanaré las entrañas＿de verdad...?」
+PT: Se não aceitar logo, esta humilde pessoa vai mesmo abrir a barriga, hein?
+ST: ok
+
+@299 fala id=12722 locutor=京介 alinh=id
+JP: 切る切る詐欺にゃ付き合ってらんねーよ
+EN: Kyousuke「I won't play along with your "I'll cut myself" scam.」
+HB: Kyousuke「Não vou entrar no seu esquema de "vou me cortar".」
+ES: 「No jugaré con tu estafa del «me voy a cortar».」
+PT: Não vou entrar nesse golpe do "vou cortar, vou cortar".
+NT: 切る切る詐欺 = paródia de オレオレ詐欺 (golpe do 'sou eu').
+ST: ok
+
+@305 fala id=17105 locutor=沙織 alinh=id
+JP: 拙者の本気、わかってくれぬか……くっ！
+EN: Saori「You still don't grasp my earnestness... Kuh!」
+HB: Saori「Você ainda não entendeu minha seriedade... Kuh!」
+ES: 「¿Todavía no captas mi seriedad...? ¡Kuh!」
+PT: Não compreende a seriedade desta humilde pessoa... ngh!
+ST: ok

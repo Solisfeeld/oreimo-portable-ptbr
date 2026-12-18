@@ -1,0 +1,251 @@
+# CENA CKUR_0140A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・黒猫の補佐２
+EN: Kuroneko Route · Kuroneko's Assistant 2
+HB: Rota Kuroneko · Assistente de Kuroneko 2  
+ES: Ruta de Kuroneko · La Asistente De Kuroneko 2
+PT: Rota Kuroneko · Assistente da Kuroneko 2
+ST: ok
+
+@12 fala id=11585 locutor=京介 alinh=id
+JP: さて、今日から俺も華々しくアシスタントデビューか
+EN: Kyousuke「Well then, I can make my first spectacular debut as＿her assistant.」
+HB: Kyousuke「Bem, posso fazer minha primeira estreia espetacular＿como assistente dela.」
+ES: 「Bueno entonces, puedo hacer mi primer debut espectacular＿como su asistente.」
+PT: Bom, hoje é a minha estreia triunfal como assistente.
+ST: ok
+
+@15 fala id=11586 locutor=京介 alinh=id
+JP: おーい
+EN: Kyousuke「Hey～」
+HB: Kyousuke「Ei～」
+ES: 「Oye～」
+PT: Eeei.
+ST: ok
+
+@16 fala id=4589 locutor=黒猫 alinh=id
+JP: い、今行くわ……
+EN: Kuroneko「I-I'm coming...」
+HB: Kuroneko「E-Estou chegando...」
+ES: 「V-Voy...」
+PT: J-já vou...
+ST: ok
+
+@23 fala id=11587 locutor=京介 alinh=id
+JP: よ、よう
+EN: Kyousuke「Y-Yo.」
+HB: Kyousuke「E-Ei.」
+ES: 「Y-Yo.」
+PT: E-e aí.
+ST: ok
+
+@24 fala id=4590 locutor=黒猫 alinh=id
+JP: ……いらっしゃい
+EN: Kuroneko「...Welcome.」
+HB: Kuroneko「...Bem-vindo.」
+ES: 「...Bienvenido.」
+PT: ......Seja bem-vindo.
+ST: ok
+
+@26 fala id=4591 locutor=黒猫 alinh=id
+JP: どうぞ、上がって頂戴。さっそくだけど、あなたに頼みたいことがあるの
+EN: Kuroneko「Please enter. Although it's a little urgent, I've＿something to ask of you.」
+HB: Kuroneko「Por favor, entre. Embora seja um pouco urgente,＿tenho algo a lhe pedir.」
+ES: 「Entra, por favor. Aunque es un poco urgente, tengo algo＿que pedirte.」
+PT: Entre, por favor. Logo de cara, tenho algo para lhe pedir.
+ST: ok
+
+@38 fala id=11588 locutor=京介 alinh=id
+JP: あ～、すまん。なんか、変なことしちまったんだが……
+EN: Kyousuke「Ah, sorry. It seems that I've done something weird＿here...」
+HB: Kyousuke「Ah, desculpe. Parece que eu fiz algo estranho＿aqui...」
+ES: 「Ah, lo siento. Parece que hice algo raro aquí...」
+PT: Ah, desculpa. Acho que eu fiz alguma coisa esquisita...
+ST: ok
+
+@40 fala id=4592 locutor=黒猫 alinh=id
+JP: 間違ったら、ＣｔｒｌとＺを同時押しで戻せるわ
+EN: Kuroneko「If you've made a mistake, just press Ctrl and Z＿together to undo it.」
+HB: Kuroneko「Se você cometeu um erro, basta pressionar＿Ctrl e Z juntos para desfazê-lo.」
+ES: 「Si cometiste un error, solo presiona Ctrl y Z juntos＿para deshacerlo.」
+PT: Se errar, dá para desfazer apertando Ctrl e Z ao mesmo tempo.
+ST: ok
+
+@41 fala id=11589 locutor=京介 alinh=id
+JP: おぉ、そうか、サンキュー！
+EN: Kyousuke「Oh, I see. Thank you!」
+HB: Kyousuke「Oh, entendo. Obrigado!」
+ES: 「Oh, ya veo. ¡Gracias!」
+PT: Opa, é mesmo? Valeu!
+ST: ok
+
+@43 fala id=4593 locutor=黒猫 alinh=id
+JP: ……一応警告
+EN: Kuroneko「...I'll warn you first.」
+HB: Kuroneko「...Vou avisá-lo primeiro.」
+ES: 「...Te advertiré primero.」
+PT: ......Só um aviso.
+ST: ok
+
+@44 fala id=4594 locutor=黒猫 alinh=id
+JP: 最初のうちは失敗しやすいと思うから、くれぐれも、現行ファイルを上書き保存しないように
+EN: Kuroneko「It's easy to fail at the beginning, so as a precaution,＿please don't accidentally overwrite and delete the＿original file.」
+HB: Kuroneko「É fácil falhar no início, portanto, como precaução,＿não substitua e exclua acidentalmente o arquivo＿original.」
+ES: 「Es fácil fallar al principio, así que como precaución,＿por favor no sobrescribas ni borres accidentalmente el archivo＿original.」
+PT: No começo é fácil errar, então, de jeito nenhum, sobrescreva o arquivo atual ao salvar.
+NT: 上書き保存 = salvar por cima (sobrescrever).
+ST: ok
+
+@60 fala id=11590 locutor=京介 alinh=id
+JP: ……悪い。間違って上書き保存、しちまった……
+EN: Kyousuke「...Sorry. I've accidentally overwritten...」
+HB: Kyousuke「...Desculpe. Eu acidentalmente sobrescrevi...」
+ES: 「...Lo siento. Sobrescribí accidentalmente...」
+PT: ......Desculpa. Sem querer, eu salvei por cima...
+ST: ok
+
+@66 fala id=4595 locutor=黒猫 alinh=id
+JP: ああ……これはもうダメね
+EN: Kuroneko「Ah... This can't be used anymore.」
+HB: Kuroneko「Ah... Isto não pode mais ser usado.」
+ES: 「Ah... Esto ya no se puede usar.」
+PT: Ah... este já era.
+ST: ok
+
+@67 fala id=4596 locutor=黒猫 alinh=id
+JP: こっちのファイルに、全部のバックアップは取ってあるわ
+EN: Kuroneko「I've backed up every file on this side.」
+HB: Kuroneko「Fiz backup de todos os arquivos deste lado.」
+ES: 「He respaldado cada archivo de este lado.」
+PT: Neste outro arquivo tenho o backup de tudo.
+ST: ok
+
+@73 fala id=4597 locutor=黒猫 alinh=id
+JP: またあなたはイチから始めることになってしまうけれど……そこは、ミスした罰だと思って
+EN: Kuroneko「You have to start from scratch from here if you＿make another mistake... That's your punishment for＿the mistake.」
+HB: Kuroneko「Você tem que começar do zero se cometer outro＿erro... Essa é a sua punição pelo erro.」
+ES: 「Tendrás que empezar desde cero desde aquí si cometes＿otro error... Ese es tu castigo por el error.」
+PT: Você vai ter que começar do zero de novo... considere isso o castigo pelo erro.
+ST: ok
+
+@74 fala id=11591 locutor=京介 alinh=id
+JP: ホント……悪い。俺、足引っ張ってばっかりだな
+EN: Kyousuke「I'm really... sorry. I'm just giving you trouble here.」
+HB: Kyousuke「Eu realmente sinto muito. Só estou te dando＿problemas aqui.」
+ES: 「Realmente... lo siento. Solo te estoy dando problemas.」
+PT: Desculpa... de verdade. Eu só te atrapalho.
+ST: ok
+
+@80 fala id=4598 locutor=黒猫 alinh=id
+JP: 気にしないで。言ったでしょう？　あなたのミスは織り込み済みだと。最初から期待していないわ
+EN: Kuroneko「Don't worry about it. I've said it before, haven't I?＿Your mistake is within my calculations. I don't have＿much expectations from you since the beginning.」
+HB: Kuroneko「Não se preocupe com isso. Eu já disse isso antes,＿não disse? Seu erro está dentro dos meus cálculos.＿Eu não tenho muitas expectativas de você desde o início.」
+ES: 「No te preocupes por eso. Ya lo dije, ¿verdad? Tu error está＿dentro de mis cálculos. No tengo muchas expectativas de ti＿desde el principio.」
+PT: Não ligue. Eu não disse? Os seus erros já estavam previstos. Desde o início não espero nada.
+ST: ok
+
+@82 fala id=4599 locutor=黒猫 alinh=id
+JP: それに私は……
+EN: Kuroneko「Furthermore, I...」
+HB: Kuroneko「Além disso, eu...」
+ES: 「Además, yo...」
+PT: Além disso, eu...
+ST: ok
+
+@83 fala id=11592 locutor=京介 alinh=id
+JP: 『私は』……？
+EN: Kyousuke「'I'...?」
+HB: Kyousuke「'Eu'...?」
+ES: 「¿'Yo'...?」
+PT: "Eu"...?
+ST: ok
+
+@86 fala id=4600 locutor=黒猫 alinh=id
+JP: あ……ペンタブが……
+EN: Kuroneko「Ah... The pen tablet...」
+HB: Kuroneko「Ah... A mesa digitalizadora...」
+ES: 「Ah... La tableta gráfica...」
+PT: Ah... a caneta da mesa digitalizadora...
+ST: ok
+
+@88 fala id=11593 locutor=京介 alinh=id
+JP: いいよ、俺が取る
+EN: Kyousuke「It's fine, I'll get it.」
+HB: Kyousuke「Está bem, eu pego.」
+ES: 「Está bien, yo la agarro.」
+PT: Deixa que eu pego.
+ST: ok
+
+@90 fala id=4601 locutor=黒猫 alinh=id
+JP: そ、それくらい私が……
+EN: Kuroneko「I-I can get it myself...」
+HB: Kuroneko「Eu posso pegar eu mesma...」
+ES: 「Y-Yo puedo agarrarla yo misma...」
+PT: I-isso eu mesma...
+ST: ok
+
+@91 fala id=11594 locutor=京介 alinh=id
+JP: ……っ、と
+EN: Kyousuke「...Oh.」
+HB: Kyousuke「...Oh.」
+ES: 「...Oh.」
+PT: ......Opa.
+ST: ok
+
+@93 narracao id=7758 alinh=id
+JP: 黒猫の手、掴んじまった……
+EN: I touched Kuroneko's hand...
+HB: Eu toquei a mão de Kuroneko...
+ES: Toqué la mano de Kuroneko...
+PT: Peguei a mão da Kuroneko...
+ST: ok
+
+@94 narracao id=7759 alinh=id
+JP: ──ってこいつ、何でこんなに赤くなってんだ？
+EN: ...Wait, why is her face so red?
+HB: ...Espera, por que o rosto dela está tão vermelho?
+ES: ...Espera, ¿por qué su cara está tan roja?
+PT: —Ué, por que ela ficou tão vermelha?
+ST: ok
+
+@96 fala id=11595 locutor=京介 alinh=id
+JP: おい、大丈夫か？　おまえ、もしかして熱でもあるんじゃ……
+EN: Kyousuke「Hey, are you all right? Are you running a fever...」
+HB: Kyousuke「Ei, tudo bem com você? Você está com febre...」
+ES: 「Oye, ¿estás bien? ¿Tienes fiebre...」
+PT: Ei, tá tudo bem? Será que você tá com febre...
+ST: ok
+
+@102 fala id=4602 locutor=黒猫 alinh=id
+JP: ……な、なんでもないわ。作業に戻って頂戴
+EN: Kuroneko「...I-It's nothing. Return to your work.」
+HB: Kuroneko「...N-Não é nada. Retorne ao seu trabalho.」
+ES: 「...N-Nada. Vuelve a tu trabajo.」
+PT: ......N-não é nada. Volte ao trabalho.
+ST: ok
+
+@103 fala id=11596 locutor=京介 alinh=id
+JP: お、おう……
+EN: Kyousuke「Y-Yeah...」
+HB: Kyousuke「S-Sim...」
+ES: 「S-Sí...」
+PT: T-tá...
+ST: ok
+
+@104 narracao id=7760 alinh=id
+JP: なんつうか……
+EN: How should I put it...
+HB: Como devo dizer...
+ES: Cómo decirlo...
+PT: Sei lá...
+ST: ok
+
+@105 narracao id=7761 alinh=id
+JP: 二人っきりで黙々と作業すんのって、結構気まずいもんだな……
+EN: It's pretty uncomfortable for the both of us to work＿in silence...
+HB: É muito desconfortável para nós dois trabalharmos em＿silêncio...
+ES: Es bastante incómodo para ambos trabajar en silencio...
+PT: trabalhar em silêncio, nós dois sozinhos, é bem constrangedor...
+ST: ok

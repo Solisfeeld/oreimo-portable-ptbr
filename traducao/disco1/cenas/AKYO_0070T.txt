@@ -1,0 +1,356 @@
+# CENA AKYO_0070T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 奇妙なメニュー
+EN: A Strange Menu
+HB: Um Estranho Menu
+ES: Un Menú Extraño
+PT: Cardápio esquisito
+ST: ok
+
+@32 fala id=1680 locutor=桐乃 alinh=id
+JP: ちょっとアンタ……いま、なんて言おうとしたわけ？
+EN: Kirino「Hold it... What did you mean to say just now?」
+HB: Kirino「Espere... O que você quis dizer agora?」
+ES: 「Espera... ¿Qué querías decir hace un momento?」
+PT: Ei, você... o que você ia dizer agora há pouco?
+ST: ok
+
+@33 fala id=5573 locutor=京介 alinh=id
+JP: い、いや……この曲はどう考えても電──
+EN: Kyousuke「B-But... this music is just a den-」
+HB: Kyousuke「M-Mas... essa música é só uma den-」
+ES: 「P-Pero... esta música es solo una den-」
+PT: N-não... pensando bem, essa música é uma música den—
+ST: ok
+
+@36 fala id=5574 locutor=京介 alinh=id
+JP: ぐはっ！
+EN: Kyousuke「Guh!」
+HB: Kyousuke「Guh!」
+ES: 「¡Guh!」
+PT: Guh!
+ST: ok
+
+@41 fala id=1681 locutor=桐乃 alinh=id
+JP: なんなの？　あたしの作った曲に文句でもあんの？
+EN: Kirino「What is it? Do you have anything against my＿creation?」
+HB: Kirino「Como é? Você tem algo contra a minha criação?」
+ES: 「¿Qué pasa? ¿Tienes algo en contra de＿mi creación?」
+PT: O que foi? Tem alguma reclamação da música que eu fiz?
+ST: ok
+
+@44 fala id=5575 locutor=京介 alinh=id
+JP: だから、この曲は電──
+EN: Kyousuke「Like I said, this music is a den-」
+HB: Kyousuke「Como eu disse, esta música é um den-」
+ES: 「Como dije, esta música es una den-」
+PT: Tô dizendo que essa música é den—
+ST: ok
+
+@48 fala id=1682 locutor=桐乃 alinh=id
+JP: あーそっか！　そっか、なるほど！
+EN: Kirino「Ah, so that's it. I see!」
+HB: Kirino「Ah, então é isso. Entendo!」
+ES: 「Ah, entonces es eso. ¡Ya veo!」
+PT: Ah, já sei! Já sei, entendi!
+ST: ok
+
+@49 fala id=5576 locutor=京介 alinh=id
+JP: なに勝手に納得してんだ！？
+EN: Kyousuke「What are you convincing yourself of?!」
+HB: Kyousuke「Do que você está se convencendo?!」
+ES: 「¡¿De qué te estás convenciendo?!」
+PT: Entendeu o quê, sozinha?!
+ST: ok
+
+@51 fala id=1683 locutor=桐乃 alinh=id
+JP: あんた、ひがんでるっしょ！？　あたしにばっかり才能があるもんだから
+EN: Kirino「You're just jealous, right?! After all, I'm the only one＿with all the talents!」
+HB: Kirino「Você só está com ciúmes, certo?! Afinal, sou a＿único com todos os talentos!」
+ES: 「¡Estás celoso, cierto?! ¡Después de todo, soy＿la única con todos los talentos!」
+PT: Você tá com inveja, né?! Porque o talento ficou todo comigo.
+ST: ok
+
+@56 narracao id=6475 alinh=id
+JP: 文句ありすぎだぜ
+EN: I have too many objections.
+HB: Eu tenho muitas objeções.
+ES: Tengo demasiadas objeciones.
+PT: Reclamação é o que não falta.
+ST: ok
+
+@57 narracao id=6476 alinh=id
+JP: なにが悲しくてこんな電波ソングを聴かされなきゃいけねーんだ？
+EN: Why do I have to listen to such a terrible denpa＿song?
+HB: Por que eu tenho que ouvir uma música denpa tão＿terrível?
+ES: ¿Por qué tengo que escuchar una canción denpa＿tan terrible?
+PT: Que desgraça eu fiz pra ter que ouvir uma música denpa dessas?
+ST: ok
+
+@61 fala id=1684 locutor=桐乃 alinh=id
+JP: あたしの作った曲に言葉もないんでしょ？
+EN: Kirino「You're speechless after hearing it, right?」
+HB: Kirino「Você está sem palavras depois de ouvi-la, certo?」
+ES: 「Te quedaste sin palabras después de escucharla,＿¿cierto?」
+PT: Ficou sem palavras com a música que eu fiz, né?
+ST: ok
+
+@63 fala id=1685 locutor=桐乃 alinh=id
+JP: だったら余計なちゃちゃ入れないでくんない？
+EN: Kirino「In that case, could you not add in any unnecessary＿comments?」
+HB: Kirino「Nesse caso, você não poderia acrescentar nenhum＿comentário desnecessário?」
+ES: 「En ese caso, ¿podrías no añadir comentarios＿innecesarios?」
+PT: Então dá pra não ficar se metendo?
+ST: ok
+
+@69 fala id=1686 locutor=桐乃 alinh=id
+JP: まぁ、才色兼備。完全無欠のあたしに嫉妬しちゃう気持ちはわかるけど──
+EN: Kirino「Well, I'm both intelligent and beautiful. I can＿understand your jealousy for the flawless me-」
+HB: Kirino「Bem, sou inteligente e bonita. Eu posso entender＿seu ciúme pelo meu corpo impecável-」
+ES: 「Bueno, soy tanto inteligente como hermosa.＿Puedo entender tus celos por la impecable yo-」
+PT: Bom, eu sou inteligente e linda. Perfeita, sem nenhum defeito. Entendo você sentir inveja de mim, mas—
+ST: ok
+
+@72 fala id=5577 locutor=京介 alinh=id
+JP: 完全無欠って本気で言ってんの？
+EN: Kyousuke「Flawless, are you seriously saying that?」
+HB: Kyousuke「Impecável, você está falando sério?」
+ES: 「¿Impecable, de verdad estás diciendo eso?」
+PT: "Perfeita, sem nenhum defeito"? Tá falando sério?
+ST: ok
+
+@76 fala id=1687 locutor=桐乃 alinh=id
+JP: 穴だらけの人間には理解できない域だと思うけど
+EN: Kirino「I believe a person full of flaws can never＿understand.」
+HB: Kirino「Acredito que uma pessoa cheia de defeitos nunca＿vai entender.」
+ES: 「Creo que una persona llena de defectos nunca＿podrá entender.」
+PT: Acho que é um nível que alguém cheio de defeitos não consegue entender.
+ST: ok
+
+@77 fala id=5578 locutor=京介 alinh=id
+JP: 理解したくねーし！
+EN: Kyousuke「I don't want to understand either!」
+HB: Kyousuke「Eu também não quero entender!」
+ES: 「¡Yo tampoco quiero entender!」
+PT: E eu nem quero entender!
+ST: ok
+
+@81 fala id=1688 locutor=桐乃 alinh=id
+JP: ま、突っ込みを入れただけ褒めてあげる
+EN: Kirino「Well, I'll praise you for playing the straight man＿part.」
+HB: Kirino「Bem, vou elogiá-lo por fazer o papel de homem＿hétero.」
+ES: 「Bueno, te elogiaré por hacer el papel＿del tsukkomi.」
+PT: Bom, pelo menos você deu uma réplica, então vou te elogiar.
+NT: 突っ込み = réplica (mecânica da Conversa a Dois).
+ST: ok
+
+@84 fala id=1689 locutor=桐乃 alinh=id
+JP: それなりによくやったんじゃない？
+EN: Kirino「I think you did pretty well there.」
+HB: Kirino「Acho que você se saiu muito bem lá.」
+ES: 「Creo que lo hiciste bastante bien ahí.」
+PT: Até que você mandou bem, né?
+ST: ok
+
+@89 narracao id=6477 alinh=id
+JP: 突っ込む気力すら残ってねぇ……
+EN: I don't even have the energy to retort...
+HB: Eu nem tenho energia para responder...
+ES: Ni siquiera tengo energía para replicar...
+PT: Nem forças pra dar réplica eu tenho mais...
+ST: ok
+
+@93 fala id=1690 locutor=桐乃 alinh=id
+JP: なに？　言いたいことあるなら早く言えば？
+EN: Kirino「What? If you have something to say, speak up.」
+HB: Kirino「Que? Se você tem algo a dizer, fale.」
+ES: 「¿Qué? Si tienes algo que decir, dilo.」
+PT: Que foi? Se tem alguma coisa pra dizer, fala logo.
+ST: ok
+
+@94 narracao id=6478 alinh=id
+JP: くぅぅ……黙ってりゃ黙ってたで罵倒されんのかよ……
+EN: Grrr... Attacking me for being silent...
+HB: Grrr... Me atacando por ficar calado...
+ES: Grrr... Atacándome por estar en silencio...
+PT: Ngh... Se eu fico quieto, também levo bronca...
+ST: ok
+
+@98 fala id=1691 locutor=桐乃 alinh=id
+JP: はい？　なに？　ほら？　早く
+EN: Kirino「Yes? What? Come on? Hurry.」
+HB: Kirino「Sim? O quê? Vamos lá? Apresse-se.」
+ES: 「¿Sí? ¿Qué? ¿Vamos? Date prisa.」
+PT: Hein? O quê? Vai? Anda.
+ST: ok
+
+@104 fala id=1692 locutor=桐乃 alinh=id
+JP: この天才的な才能を持つあたしを褒め称えなさい。ほら、ほら、ほら！
+EN: Kirino「Come on, praise me, the genius with all of the＿talents. Hurry, hurry, hurry!」
+HB: Kirino「Vamos, elogie-me, o gênio com todos os talentos.＿Rápido, rápido, rápido!」
+ES: 「Vamos, alábame, la genio con todos＿los talentos. ¡Date prisa, date prisa, date prisa!」
+PT: Exalte a minha genialidade. Vai, vai, vai!
+ST: ok
+
+@108 fala id=5579 locutor=京介 alinh=id
+JP: やかましいな！　なんだ、その押し売りは！？
+EN: Kyousuke「You're too noisy! What's with this speed-talking?!」
+HB: Kyousuke「Você é muito barulhenta! O que há com essa＿conversa rápida?!」
+ES: 「¡Eres demasiado ruidosa! ¡¿Qué es esta＿velocidad para hablar?!」
+PT: Que barulheira! Que venda forçada é essa?!
+ST: ok
+
+@112 fala id=1693 locutor=桐乃 alinh=id
+JP: だ～か～ら～！　嫉妬は見苦しいって言ってんじゃん！
+EN: Kirino「Like I said! Envy is unsightly!」
+HB: Kirino「Como eu disse! A inveja é feia!」
+ES: 「¡Como dije! ¡La envidia es fea!」
+PT: Já fa~lei! Inveja é feio!
+ST: ok
+
+@113 narracao id=6479 alinh=id
+JP: だめだ……こいつになにを言っても無駄だ……
+EN: She's hopeless... It's useless to say anything more to＿her...
+HB: Ela está desesperada... É inútil dizer mais＿alguma coisa para ela...
+ES: Es una causa perdida... Es inútil decirle algo más...
+PT: Não adianta... não adianta dizer nada pra ela...
+ST: ok
+
+@119 narracao id=6480 alinh=id
+JP: 俺は岩だ……なんの感情も持たない岩だ……
+EN: I'm just a piece of rock... An emotionless, useless＿piece of rock...
+HB: Eu sou apenas um pedaço de rocha... Um pedaço＿de rocha inútil e sem emoção...
+ES: Solo soy un pedazo de roca... Un pedazo de roca＿sin emociones e inútil...
+PT: Eu sou uma pedra... uma pedra sem sentimento nenhum...
+ST: ok
+
+@123 fala id=1694 locutor=桐乃 alinh=id
+JP: てか、さっきからぐちぐち言ってて、マジでキモいんだけど
+EN: Kirino「Also, you've been complaining non-stop now. It's＿really irritating!」
+HB: Kirino「Além disso, agora você tem reclamado sem parar.＿É realmente irritante!」
+ES: 「Además, has estado quejándote sin parar. ¡Es＿realmente irritante!」
+PT: Aliás, você tá aí resmungando faz tempo, que coisa mais nojenta.
+ST: ok
+
+@130 fala id=1695 locutor=桐乃 alinh=id
+JP: これだけで驚いてもらっちゃ困るんだよね～
+EN: Kirino「It won't do if this is enough to trouble you～」
+HB: Kirino「Não vai adiantar se isso for suficiente para＿incomodá-lo～」
+ES: 「No está bien si esto es suficiente＿para preocuparte～」
+PT: Mas não vai ficando surpreso só com isso, viu~
+ST: ok
+
+@131 fala id=5580 locutor=京介 alinh=id
+JP: ま、まだなんかあんのか？
+EN: Kyousuke「T-There's more?」
+HB: Kyousuke「Tem mais?」
+ES: 「¿H-Hay más?」
+PT: T-tem mais alguma coisa?
+ST: ok
+
+@136 fala id=1696 locutor=桐乃 alinh=id
+JP: 教えなーい。どうせそのうちわかるし
+EN: Kirino「I'm not telling you. Besides, you'll know by then.」
+HB: Kirino「Eu não vou te dizer. Além disso, você já saberá.」
+ES: 「No te lo diré. Además, lo sabrás para entonces.」
+PT: Não conto. Uma hora você vai descobrir mesmo.
+ST: ok
+
+@139 fala id=5581 locutor=京介 alinh=id
+JP: なんだそれ！
+EN: Kyousuke「What's with that?!」
+HB: Kyousuke「O que há com isso?!」
+ES: 「¡¿Qué es eso?!」
+PT: Que é isso?!
+ST: ok
+
+@140 fala id=5582 locutor=京介 alinh=id
+JP: 言いたいって顔に書いてあんぞ！
+EN: Kyousuke「It's obvious you just want to say it!」
+HB: Kyousuke「É óbvio que você só quer dizer isso!」
+ES: 「¡Es obvio que solo quieres decirlo!」
+PT: Tá escrito na sua cara que você quer contar!
+ST: ok
+
+@143 fala id=1697 locutor=桐乃 alinh=id
+JP: そのうちこの神曲の大合唱が聴けるから。楽しみに待ってなさい
+EN: Kirino「You'll be listening to the chorus of this godly song＿soon. Do look forward to it!」
+HB: Kirino「Em breve você estará ouvindo o refrão desta＿canção divina. Espere por isso!」
+ES: 「Escucharás el coro de esta canción divina＿pronto. ¡Tenlo en cuenta!」
+PT: Logo você vai ouvir um coral inteiro cantando essa música divina. Pode esperar.
+NT: Falas repetidas em @168/@176 (ramificações).
+ST: ok
+
+@148 narracao id=6481 alinh=id
+JP: はぁ……。桐乃のことだから、またなんか考えがあるんだろうけど……
+EN: *sigh*... We're talking about Kirino here; she surely＿has something up her sleeve...
+HB: *suspiro*... Estamos falando de Kirino aqui;＿ela com certeza tem algo na manga...
+ES: *suspiro*... Estamos hablando de Kirino;＿seguramente tiene algo bajo la manga...
+PT: Haa... Em se tratando da Kirino, ela deve estar tramando alguma coisa de novo...
+ST: ok
+
+@151 fala id=1698 locutor=桐乃 alinh=id
+JP: はい。文句がないなら、この神曲のいいところを３つずつ言ってって
+EN: Kirino「Then, if you don't have any complaints, tell me 3＿good points about this godly song.」
+HB: Kirino「Então, se você não tiver nenhuma reclamação,＿diga-me 3 pontos positivos sobre essa música＿divina.」
+ES: 「Entonces, si no tienes quejas, dime 3 puntos＿buenos de esta canción divina.」
+PT: Pronto. Se não tem reclamação, fala três coisas boas dessa música divina.
+ST: ok
+
+@156 fala id=1699 locutor=桐乃 alinh=id
+JP: と～に～か～く！　あたしはこれで天下取るから！
+EN: Kirino「Either - way! I'll be taking the whole world with this!」
+HB: Kirino「De qualquer jeito! Vou levar o mundo inteiro＿com isso!」
+ES: 「¡De cualquiera - forma! ¡Conquistaré el mundo＿entero con esto!」
+PT: En-fim! Eu vou conquistar o mundo com isso!
+ST: ok
+
+@159 fala id=5583 locutor=京介 alinh=id
+JP: なんだそれ！　なんの天下だよ！
+EN: Kyousuke「What's with that?! What world are you talking＿about?!」
+HB: Kyousuke「O que há com isso?! De que mundo você está＿falando?!」
+ES: 「¡¿Qué es eso?! ¡¿De qué mundo hablas?!」
+PT: Que é isso?! Conquistar que mundo?!
+ST: ok
+
+@163 fala id=1700 locutor=桐乃 alinh=id
+JP: うるさいなぁ
+EN: Kirino「You're noisy.」
+HB: Kirino「Você é barulhento.」
+ES: 「Eres ruidoso.」
+PT: Que chato.
+ST: ok
+
+@164 fala id=5584 locutor=京介 alinh=id
+JP: こんな曲で取れる天下は、ない！
+EN: Kyousuke「There is no world you can conquer with this song!」
+HB: Kyousuke「Não há mundo que você possa conquistar com essa＿música!」
+ES: 「¡No hay mundo que puedas conquistar con esta＿canción!」
+PT: Não existe mundo que se conquiste com uma música dessas!
+ST: ok
+
+@168 fala id=1701 locutor=桐乃 alinh=id
+JP: そのうちこの神曲の大合唱が聴けるから。楽しみに待ってなさい
+EN: Kirino「Soon you'll be hearing the chorus of this godly＿song. Look forward to it.」
+HB: Kirino「Em breve você vai ouvir o refrão desta canção＿divina. Aguarde ansiosamente.」
+ES: 「Pronto escucharás el coro de esta canción＿divina. Tenlo en cuenta.」
+PT: Logo você vai ouvir um coral inteiro cantando essa música divina. Pode esperar.
+ST: ok
+
+@173 fala id=5585 locutor=京介 alinh=id
+JP: ……もう勝手にしてくれ……
+EN: Kyousuke「Just do whatever you want...」
+HB: Kyousuke「Apenas faça o que quiser...」
+ES: 「Solo haz lo que quieras...」
+PT: ......Faz o que você quiser...
+ST: ok
+
+@176 fala id=1702 locutor=桐乃 alinh=id
+JP: はい。文句がないなら、この神曲のいいところを３つずつ言ってって
+EN: Kirino「Then, if you don't have any complaints, tell me 3＿good points of this godly song.」
+HB: Kirino「Então, se você não tiver nenhuma reclamação,＿diga-me 3 pontos positivos dessa música＿divina.」
+ES: 「Entonces, si no tienes quejas, dime 3 puntos＿buenos de esta canción divina.」
+PT: Pronto. Se não tem reclamação, fala três coisas boas dessa música divina.
+ST: ok

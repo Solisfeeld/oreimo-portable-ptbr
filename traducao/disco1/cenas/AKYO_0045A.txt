@@ -1,0 +1,752 @@
+# CENA AKYO_0045A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 来週の修学旅行
+EN: The School Trip Next Week
+HB: A viagem escolar na próxima semana
+ES: El Viaje Escolar La Próxima Semana
+PT: A viagem escolar da semana que vem
+ST: ok
+
+@25 fala id=16585 locutor=麻奈実 alinh=id
+JP: むぅ……きょうちゃんって、たまに意地悪だよね
+EN: Manami「Uuu... Kyou-chan is a meanie at times.」
+HB: Manami「Uuu... Kyou-chan é malvado às vezes.」
+ES: 「Uuu... Kyou-chan a veces es malo.」
+PT: Kyou-chan, às vezes você é malvadinho, né.
+ST: ok
+
+@27 narracao id=6237 alinh=id
+JP: やべ……少しそっけなくしすぎたか？
+EN: This is bad... Was I a little too blunt?
+HB: Isso é ruim... Fui um pouco direto demais?
+ES: Esto está mal... ¿Fui un poco demasiado brusco?
+PT: Opa... Fui seco demais?
+ST: ok
+
+@28 narracao id=6238 alinh=id
+JP: ここは一言、声掛けてやった方がいいかもしれん
+EN: It'd probably be better if I said something here.
+HB: Provavelmente seria melhor se eu dissesse algo aqui.
+ES: Probablemente sería mejor que dijera algo aquí.
+PT: Talvez seja melhor eu dizer alguma coisa.
+ST: ok
+
+@29 fala id=15388 locutor=京介 alinh=id
+JP: なあ、麻奈実──
+EN: Kyousuke「Say, Manami...」
+HB: Kyousuke「Diga, Manami...」
+ES: 「Oye, Manami...」
+PT: Ei, Manami—
+ST: ok
+
+@35 fala id=16586 locutor=麻奈実 alinh=id
+JP: でも、意地悪なきょうちゃんもきらいじゃないよ？
+EN: Manami「But I don't really dislike a meanie Kyou-chan.」
+HB: Manami「Mas eu realmente não desgosto de um Kyou-chan＿mesquinho.」
+ES: 「Pero no me disgusta un Kyou-chan malo.」
+PT: Mas eu não desgosto do Kyou-chan malvadinho, viu?
+ST: ok
+
+@41 fala id=16587 locutor=麻奈実 alinh=id
+JP: どんなきょうちゃんでも、きょうちゃんはきょうちゃんだもんね
+EN: Manami「No matter how mean, Kyou-chan's Kyou-chan.」
+HB: Manami「Não importa o quão mesquinho, Kyou-chan é＿Kyou-chan.」
+ES: 「No importa lo malo que sea, Kyou-chan es＿Kyou-chan.」
+PT: Seja como for, o Kyou-chan é sempre o Kyou-chan, né.
+ST: ok
+
+@42 fala id=15389 locutor=京介 alinh=id
+JP: ……だからそういう恥ずかしいこと言うなっての
+EN: Kyousuke「Don't say such embarrassing things...」
+HB: Kyousuke「Não diga coisas tão embaraçosas...」
+ES: 「No digas cosas tan vergonzosas...」
+PT: ......Já falei pra não dizer essas coisas constrangedoras.
+ST: ok
+
+@48 fala id=16588 locutor=麻奈実 alinh=id
+JP: えへへ～
+EN: Manami「Ehehe～～」
+HB: Manami「Ehehe～～」
+ES: 「Ehehe～～」
+PT: Ehehe~
+ST: ok
+
+@51 fala id=15390 locutor=京介 alinh=id
+JP: 悪い悪い。おまえ相手だと、なんか意地悪したくなるんだわ
+EN: Kyousuke「Sorry, sorry. Since it is you, I thought of teasing you＿a little.」
+HB: Kyousuke「Desculpe, desculpe. Já que é você, pensei em＿provocá-lo um pouco.」
+ES: 「Perdón, perdón. Como eres tú, pensé＿en molestarte un poco.」
+PT: Foi mal, foi mal. Com você, sei lá, me dá vontade de implicar.
+ST: ok
+
+@57 fala id=16589 locutor=麻奈実 alinh=id
+JP: わたし相手だと？
+EN: Manami「If it's me?」
+HB: Manami「Se sou eu?」
+ES: 「¿Si soy yo?」
+PT: Comigo?
+ST: ok
+
+@58 fala id=15391 locutor=京介 alinh=id
+JP: そ！　おまえ限定
+EN: Kyousuke「Yes! Limited to you.」
+HB: Kyousuke「Sim! Limitado a você.」
+ES: 「¡Sí! Solo contigo.」
+PT: É! Exclusividade sua.
+ST: ok
+
+@60 fala id=16590 locutor=麻奈実 alinh=id
+JP: もう……きょうちゃんったら……
+EN: Manami「Geez... Kyou-chan...」
+HB: Manami「Caramba... Kyou-chan...」
+ES: 「Dios... Kyou-chan...」
+PT: Poxa... Kyou-chan...
+ST: ok
+
+@66 fala id=16591 locutor=麻奈実 alinh=id
+JP: でも、いいよ。どんなきょうちゃんでも、きょうちゃんはきょうちゃんだもんね
+EN: Manami「But it's all right. No matter how you act, Kyou-chan＿will always be Kyou-chan.」
+HB: Manami「Mas está tudo bem. Não importa como você aja,＿Kyou-chan sempre será Kyou-chan.」
+ES: 「Pero está bien. No importa cómo te comportes,＿Kyou-chan siempre será Kyou-chan.」
+PT: Mas tudo bem. Seja como for, o Kyou-chan é sempre o Kyou-chan, né.
+ST: ok
+
+@67 fala id=15392 locutor=京介 alinh=id
+JP: ぷっ、なんだそりゃ
+EN: Kyousuke「Pff, what's that?」
+HB: Kyousuke「Pff, o que é isso?」
+ES: 「Pff, ¿qué es eso?」
+PT: Pff, que é isso?
+ST: ok
+
+@69 fala id=15513 locutor=麻奈実 alinh=id
+JP: ところできょうちゃん？
+EN: Manami「By the way, Kyou-chan.」
+HB: Manami「A propósito, Kyou-chan.」
+ES: 「Por cierto, Kyou-chan.」
+PT: Aliás, Kyou-chan?
+ST: ok
+
+@70 fala id=5357 locutor=京介 alinh=id
+JP: ん？
+EN: Kyousuke「Hm?」
+HB: Kyousuke「Hm?」
+ES: 「¿Hm?」
+PT: Hm?
+ST: ok
+
+@72 fala id=15514 locutor=麻奈実 alinh=id
+JP: 来週の【修学旅行】楽しみだね～
+EN: Manami「I'm really looking forward to the "school trip" next＿week.」
+HB: Manami「Estou realmente ansioso pela "viagem escolar"＿na próxima semana.」
+ES: 「Tengo muchas ganas del «viaje escolar» de＿la próxima semana.」
+PT: Tô tão ansiosa pela 【Viagem escolar】 da semana que vem~
+NT: 【修学旅行】 = palavra-chave O.R.E.
+ST: ok
+
+@74 fala id=5358 locutor=京介 alinh=id
+JP: 修学、旅行？
+EN: Kyousuke「School... trip?」
+HB: Kyousuke「Escola... viagem?」
+ES: 「¿Viaje... escolar?」
+PT: Viagem... escolar?
+ST: ok
+
+@80 fala id=15515 locutor=麻奈実 alinh=id
+JP: あれ？　きょうちゃん、ひょっとして──
+EN: Manami「Oh? Kyou-chan, could it be...」
+HB: Manami「Oh? Kyou-chan, será que...」
+ES: 「¿Oh? Kyou-chan, ¿será que...」
+PT: Ué? Kyou-chan, será que—
+ST: ok
+
+@86 fala id=15516 locutor=麻奈実 alinh=id
+JP: 修学旅行のこと、忘れてたの？
+EN: Manami「Did you forget all about the school trip?」
+HB: Manami「Você se esqueceu de tudo sobre a viagem escolar?」
+ES: 「¿Olvidaste por completo el viaje escolar?」
+PT: Você esqueceu da viagem escolar?
+ST: ok
+
+@87 narracao id=6239 alinh=id
+JP: そうだった……
+EN: Come to think of it...
+HB: Pensando bem...
+ES: Ahora que lo pienso...
+PT: É mesmo...
+ST: ok
+
+@88 narracao id=6240 alinh=id
+JP: シスカリ大会出場という思わぬアクシデントのせいですっかり忘れていたが俺は来週から京都へと修学旅行に行くんだった……
+EN: Because of the Siscaly tournament incident, I＿completely forgot about it. I'm actually going to＿Kyoto for a school trip...
+HB: Por causa do incidente do torneio Siscaly, esqueci＿completamente. Na verdade, estou indo para Kyoto＿para uma viagem escolar...
+ES: Por el incidente del torneo de Siscaly, lo olvidé＿por completo. De hecho voy a Kioto de viaje＿escolar...
+PT: Com o imprevisto de entrar no torneio de Siscaly, tinha esquecido completamente, mas semana que vem eu vou pra Kyoto na viagem escolar...
+ST: ok
+
+@103 fala id=15517 locutor=麻奈実 alinh=id
+JP: ……あー、忘れてたんだ
+EN: Manami「Aahh... You forgot...」
+HB: Manami「Aahh... Você esqueceu...」
+ES: 「Aahh... Lo olvidaste...」
+PT: ......Ah, esqueceu.
+ST: ok
+
+@104 narracao id=6241 alinh=id
+JP: こいつは俺の心が読めるのか？
+EN: Could this girl actually read my mind?
+HB: Essa garota pôde realmente ler minha mente?
+ES: ¿Esta chica podría de verdad leer mi mente?
+PT: Será que ela lê pensamentos?
+ST: ok
+
+@105 fala id=5359 locutor=京介 alinh=id
+JP: 思い出したよ
+EN: Kyousuke「I just remembered about it.」
+HB: Kyousuke「Acabei de me lembrar disso.」
+ES: 「Justo me acordé de eso.」
+PT: Lembrei agora.
+ST: ok
+
+@111 fala id=15518 locutor=麻奈実 alinh=id
+JP: 楽しみだねえ
+EN: Manami「It'll be fun!」
+HB: Manami「Vai ser divertido!」
+ES: 「¡Será divertido!」
+PT: Vai ser divertido, né.
+ST: ok
+
+@112 fala id=5360 locutor=京介 alinh=id
+JP: ああ、楽しみだ
+EN: Kyousuke「Yeah, I'm looking forward to it.」
+HB: Kyousuke「Sim, estou ansiosa por isso.」
+ES: 「Sí, tengo ganas.」
+PT: É, vai sim.
+ST: ok
+
+@114 fala id=15519 locutor=麻奈実 alinh=id
+JP: 京都に行ったら、わたしは【清水寺の縁結びの滝】に行きたいな
+EN: Manami「I want to go to the "Waterfall of Kiyomizu-dera"＿when we get to Kyoto.」
+HB: Manami「Eu quero ir para a "Cascata da Fortuna" quando＿chegarmos a Kyoto.」
+ES: 「Quiero ir a la «Cascada de Kiyomizu-dera»＿cuando lleguemos a Kioto.」
+PT: Quando chegar em Kyoto, eu queria ir na 【Cachoeira casamenteira do Kiyomizu-dera】.
+NT: 【清水寺の縁結びの滝】 = palavra-chave O.R.E.
+ST: ok
+
+@115 narracao id=6242 alinh=id
+JP: 女の子らしいっちゃらしいチョイスだけど……
+EN: It sure is a girly choice...
+HB: Com certeza é uma escolha feminina...
+ES: Ciertamente es una elección de chicas...
+PT: Até que é uma escolha bem de menina, mas...
+ST: ok
+
+@116 fala id=5361 locutor=京介 alinh=id
+JP: おまえ、縁結びたい相手とかいんの？
+EN: Kyousuke「Do you have someone you want to marry?」
+HB: Kyousuke「Você tem alguém com quem quer se casar?」
+ES: 「¿Tienes a alguien con quien quieras casarte?」
+PT: Tem alguém com quem você quer que o destino te una, é?
+ST: ok
+
+@122 fala id=15520 locutor=麻奈実 alinh=id
+JP: きょ、きょうちゃん、なにいってるの！？
+EN: Manami「K-Kyou-chan?! What are you saying?!」
+HB: Manami「K-Kyou-chan?! O que você está dizendo?!」
+ES: 「¡¿K-Kyou-chan?! ¡¿Qué estás diciendo?!」
+PT: K-Kyou-chan, o que você tá dizendo?!
+ST: ok
+
+@123 fala id=5362 locutor=京介 alinh=id
+JP: い、いや……言いたくないならいいよ
+EN: Kyousuke「N-Nothing... It's fine if you don't want to talk about＿it.」
+HB: Kyousuke「N-Nada... Tudo bem se você não quiser falar＿sobre isso.」
+ES: 「N-Nada... Está bien si no quieres hablar de eso.」
+PT: N-não... se não quiser falar, tudo bem.
+ST: ok
+
+@124 narracao id=6243 alinh=id
+JP: さすがにこの手の話題は駄目だったか？　麻奈実も一応女の子だしなぁ
+EN: So I can't talk about such a topic? Manami is also a＿girl after all.
+HB: Então eu não posso falar sobre esse assunto?＿Afinal, Manami também é uma garota.
+ES: ¿Entonces no puedo tocar ese tema? Manami＿también es una chica después de todo.
+PT: Pelo visto esse tipo de assunto não pegou bem. Afinal, a Manami também é uma garota, né.
+ST: ok
+
+@138 fala id=15521 locutor=麻奈実 alinh=id
+JP: あ、あと【北野天満宮】！　なんたって学問の神様だもんね
+EN: Manami「T-There's also the "Kitano Tenman-gu shrine"! With＿the god of knowledge!」
+HB: Manami「H-Há também o "Santuário Kitano Tenmangu"!＿Com o deus do conhecimento!」
+ES: 「T-También está el «santuario Kitano＿Tenman-gu»! ¡Con el dios del saber!」
+PT: E-e também o 【Santuário Kitano Tenmangu】! Afinal, é o deus dos estudos!
+NT: 【北野天満宮】 = palavra-chave O.R.E.
+ST: ok
+
+@139 fala id=5363 locutor=京介 alinh=id
+JP: あ、それは俺も興味あるわ
+EN: Kyousuke「Ah, I'm interested in that too.」
+HB: Kyousuke「Ah, também estou interessado nisso.」
+ES: 「Ah, eso también me interesa.」
+PT: Ah, esse eu também tenho interesse.
+ST: ok
+
+@140 fala id=5364 locutor=京介 alinh=id
+JP: 学問の神様っつーことは、成績アップの願掛けとかできるしな
+EN: Kyousuke「If it's the god of knowledge, I can pray for a higher＿grade.」
+HB: Kyousuke「Se for o deus do conhecimento, posso rezar＿por uma nota mais alta.」
+ES: 「Si es el dios del saber, puedo rezar por＿una mejor nota.」
+PT: Se é o deus dos estudos, dá pra fazer um pedido pra melhorar as notas.
+ST: ok
+
+@146 fala id=15522 locutor=麻奈実 alinh=id
+JP: きょうちゃんも一応受験生だしね？
+EN: Manami「Kyou-chan is an exam candidate after all.」
+HB: Manami「Afinal, Kyou-chan é um candidato a exame.」
+ES: 「Kyou-chan es candidato a examen después＿de todo.」
+PT: Afinal, o Kyou-chan também é vestibulando, mais ou menos.
+ST: ok
+
+@147 fala id=5365 locutor=京介 alinh=id
+JP: 一応はいらねえだろ
+EN: Kyousuke「'After all' is unnecessary.」
+HB: Kyousuke「'Afinal' é desnecessário.」
+ES: 「«Después de todo» es innecesario.」
+PT: Esse "mais ou menos" é desnecessário.
+ST: ok
+
+@161 fala id=15523 locutor=麻奈実 alinh=id
+JP: きょうちゃん。どこか興味あるところある？
+EN: Manami「Kyou-chan, is there any place you're interested in?」
+HB: Manami「Kyou-chan, tem algum lugar em que você＿esteja interessado?」
+ES: 「Kyou-chan, ¿hay algún lugar que te interese?」
+PT: Kyou-chan, tem algum lugar que te interessa?
+ST: ok
+
+@163 fala id=5366 locutor=京介 alinh=id
+JP: うーん
+EN: Kyousuke「Hmm...」
+HB: Kyousuke「Hmm...」
+ES: 「Hmm...」
+PT: Hmm.
+ST: ok
+
+@164 narracao id=6244 alinh=id
+JP: 修学旅行のことすら忘れてたのに、そう言われたってなかなか出てこねーよ
+EN: I've clearly forgotten about this school trip, I can't＿really reply with that.
+HB: Claramente esqueci esta viagem escolar,＿não sei realmente responder isso.
+ES: He olvidado claramente este viaje escolar,＿no puedo responder bien a eso.
+PT: Eu tinha até esquecido da viagem; se ela me pergunta assim, não me vem nada.
+ST: ok
+
+@165 narracao id=6245 alinh=id
+JP: ま、強いてあげるとすれば──
+EN: Well, if I were to give an answer...
+HB: Bem, se eu fosse responder...
+ES: Bueno, si tuviera que dar una respuesta...
+PT: Bom, se for pra escolher um—
+ST: ok
+
+@167 fala id=5367 locutor=京介 alinh=id
+JP: 縁結びの滝？　なんだそれ？
+EN: Kyousuke「Marriage waterfall? What's that?」
+HB: Kyousuke「Cachoeira do casamento? O que é isso?」
+ES: 「¿Cascada del matrimonio? ¿Qué es eso?」
+PT: Cachoeira casamenteira? O que é isso?
+ST: ok
+
+@173 fala id=15524 locutor=麻奈実 alinh=id
+JP: 《音羽：おとわ》の滝って言ってね、その水を飲むと良縁に巡り会えるんだって
+EN: Manami「It's a waterfall called Otowa, it's said that you'll meet＿your destined one just by drinking its water!」
+HB: Manami「É uma cachoeira chamada Otowa, diz-se que＿você encontrará sua destinada só de beber＿sua água!」
+ES: 「Es una cascada llamada Otowa, ¡se dice＿que conocerás a tu destinado solo con beber＿su agua!」
+PT: Chama Cachoeira Otowa, e dizem que, se você beber a água dela, encontra um bom par.
+ST: ok
+
+@174 fala id=5368 locutor=京介 alinh=id
+JP: そんなことしてまで良縁を求めるやつの気がしれないぜ、俺は
+EN: Kyousuke「I don't imagine someone doing such a thing just to＿find their fated one.」
+HB: Kyousuke「Não imagino alguém fazendo uma coisa dessas＿só para encontrar o seu predestinado.」
+ES: 「No me imagino a alguien haciendo eso solo＿para encontrar a su destino.」
+PT: Eu não entendo quem chega a esse ponto pra arranjar um bom par.
+ST: ok
+
+@180 fala id=15525 locutor=麻奈実 alinh=id
+JP: 普通の女の子はね、そういうのを求めるものなんだよ
+EN: Manami「Ordinary girls will certainly go for it.」
+HB: Manami「Garotas comuns certamente farão isso.」
+ES: 「Las chicas comunes ciertamente lo harán.」
+PT: Garotas normais procuram esse tipo de coisa, sabia?
+ST: ok
+
+@181 narracao id=6246 alinh=id
+JP: てことは、普通の王道を行ってるこいつも良縁を求めてるってことか？
+EN: Which means that she will also walk this grand path＿and seek her fated one?
+HB: O que significa que ela também trilhará esse＿grande caminho e buscará seu destino?
+ES: ¿Lo cual significa que ella también recorrerá ese＿gran camino y buscará a su destino?
+PT: Quer dizer que ela, que segue o caminho mais normal de todos, também procura um bom par?
+ST: ok
+
+@182 narracao id=6248 alinh=id
+JP: 良縁ってことはだな……いい人と巡り合いたいってことだよな？
+EN: Fated one... which means hoping to meet up with a＿good guy, I guess?
+HB: Predestinado... o que significa esperar encontrar＿um cara legal, eu acho?
+ES: Destino... lo cual significa esperar conocer a＿un buen tipo, ¿supongo?
+PT: Um bom par... quer dizer que ela quer encontrar alguém legal, né?
+ST: ok
+
+@183 narracao id=6249 alinh=id
+JP: つまりは……なんだ？　俺以外の男と……
+EN: Which means...? A guy other than me...
+HB: O que significa...? Um cara além de mim...
+ES: ¿Lo cual significa...? Un tipo que no sea yo...
+PT: Ou seja... o quê? Com algum cara que não seja eu...
+ST: ok
+
+@184 narracao id=6250 alinh=id
+JP: ……むう……
+EN: Gnn...
+HB: Gnn...
+ES: Gnn...
+PT: ......Hmm...
+ST: ok
+
+@189 fala id=5369 locutor=京介 alinh=id
+JP: 北野天満宮って……なんだっけ？
+EN: Kyousuke「Kitano Tenman-gu... What's that?」
+HB: Kyousuke「Kitano Tenmangu... What's that?」
+ES: 「Kitano Tenman-gu... ¿Qué es eso?」
+PT: Kitano Tenmangu... o que era mesmo?
+ST: ok
+
+@195 fala id=15526 locutor=麻奈実 alinh=id
+JP: 菅原道真を祀ってある神社だよ。京都市上京区にあって、毎月２５日には蚤の市の『天神さん』が行われるの
+EN: Manami「It's the temple of Sugawara no Michizane. It's in＿Kyoto, Kamigyou District, and Tenjin's flea market is＿taking place the 25th of each month.」
+HB: Manami「É o templo de Sugawara no Michizane. É em Kyoto,＿no Distrito de Kamigyo, e o mercado de pulgas de＿Tengen acontece no dia 25 de cada mês.」
+ES: 「Es el templo de Sugawara no Michizane. Está＿en Kioto, distrito de Kamigyou, y el mercado＿de pulgas de Tenjin se realiza cada 25 del mes.」
+PT: É um santuário em honra de Sugawara no Michizane. Fica em Kamigyou, Kyoto, e todo dia 25 tem a feira de pulgas "Tenjin-san".
+NT: Reformulado (fiel ao JP) para caber em 1 caixa — antes: É um santuário em honra de Sugawara no Michizane. Fica no bairro de Kamigyou, em Kyoto, e todo dia 25 tem a feira de pulgas "Tenjin-san".
+ST: ok
+
+@201 fala id=15527 locutor=麻奈実 alinh=id
+JP: でも、行くときは時期が外れちゃうから、『天神さん』はみれないね……
+EN: Manami「But we won't be there at the right time, so we won't＿be able to see "Tenjin".」
+HB: Manami「Mas não estaremos lá na hora certa, então não＿poderemos ver "Tenjin".」
+ES: 「Pero no estaremos ahí en el momento correcto,＿así que no podremos ver «Tenjin».」
+PT: Mas, na época em que a gente vai, não vai ter, então não vamos ver o "Tenjin-san"...
+ST: ok
+
+@202 fala id=5370 locutor=京介 alinh=id
+JP: おまえそれ、全部暗記してるの？
+EN: Kyousuke「Did you memorize everything?」
+HB: Kyousuke「Você memorizou tudo?」
+ES: 「¿Memorizaste todo?」
+PT: Você decorou isso tudo?
+ST: ok
+
+@208 fala id=15528 locutor=麻奈実 alinh=id
+JP: だって楽しみなんだもん。何度もガイドブック読んじゃった
+EN: Manami「That's because I'm looking forward it. I've read the＿guidebook so many times.」
+HB: Manami「Isso porque estou ansiosa por isso. Já li o＿guia tantas vezes.」
+ES: 「Es porque tengo ganas. He leído la guía tantas＿veces.」
+PT: É que eu tô ansiosa. Li o guia de viagem várias vezes.
+ST: ok
+
+@214 fala id=15529 locutor=麻奈実 alinh=id
+JP: そうそう。道真公って学問の神様だから一緒にお参りしていこうね
+EN: Manami「Oh yes. Since Michizane is the god of wisdom, let's＿visit the shrine together.」
+HB: Manami「Oh sim. Já que Michizane é o deus da sabedoria,＿vamos visitar o santuário juntos.」
+ES: 「Ah, sí. Como Michizane es el dios de＿la sabiduría, visitemos el santuario juntos.」
+PT: Ah, é. O Michizane é o deus dos estudos, então vamos rezar lá juntos, tá?
+ST: ok
+
+@215 fala id=5371 locutor=京介 alinh=id
+JP: おう
+EN: Kyousuke「Yeah.」
+HB: Kyousuke「Sim.」
+ES: 「Sí.」
+PT: Fechado.
+ST: ok
+
+@216 narracao id=6251 alinh=id
+JP: 俺はこいつと同じ大学を目指している
+EN: I'm aiming for the same university as her.
+HB: Estou almejando a mesma universidade que ela.
+ES: Apunto a la misma universidad que ella.
+PT: Eu pretendo entrar na mesma faculdade que ela.
+ST: ok
+
+@217 narracao id=6252 alinh=id
+JP: その理由は二つ
+EN: There are two reasons for that.
+HB: Há duas razões para isso.
+ES: Hay dos razones para eso.
+PT: Por dois motivos.
+ST: ok
+
+@218 narracao id=6253 alinh=id
+JP: まずひとつ。麻奈実と一緒にいるのは心地いいからっていう、単純明解な理由
+EN: First. Because I feel at ease when I'm with Manami,＿clear and simple.
+HB: Primeiro. Porque me sinto à vontade quando estou＿com Manami, claro e simples.
+ES: Primero. Porque me siento tranquilo cuando estoy＿con Manami, claro y simple.
+PT: Primeiro: porque estar com a Manami é confortável. Simples e direto.
+ST: ok
+
+@219 narracao id=6254 alinh=id
+JP: もうひとつはミス凡人たる麻奈実と一緒にいれば、自然と俺の目指す『普通』の人生を歩むことができるんじゃねえかっつー切実な願いからだ
+EN: The second is if I'm with Miss Ordinary Girl Manami,＿I will be able to walk on the path of the ordinary life,＿and that is my most precious desire.
+HB: O segunda é que se eu estiver com a comum Srta.＿Manami, serei capaz de caminhar no caminho da vida＿comum, e esse é meu desejo mais precioso.
+ES: La segunda es que si estoy con la señorita Chica＿Común Manami, podré caminar por el camino＿de la vida común, y ese es mi deseo más preciado.
+PT: O segundo é um desejo sincero: ficando com a Manami, a senhorita Pessoa Comum, talvez eu leve naturalmente a vida "normal" que almejo.
+NT: ミス凡人 -> "senhorita Pessoa Comum". Reformulado (fiel ao JP) para caber em 1 caixa — antes: O segundo é um desejo sincero: se eu ficar com a Manami, a senhorita Pessoa Comum, talvez eu consiga naturalmente levar a vida "normal" que eu almejo.
+ST: ok
+
+@220 narracao id=6255 alinh=id
+JP: 普通っていいよなと、最近すっかり普通から遠ざかっている俺はしみじみ思う。いや割とマジで
+EN: When talking about ordinary, I feel like I've been at＿the total opposite of having an ordinary life lately.＿Seriously.
+HB: Quando falo do comum, sinto-me como se estivesse＿no oposto total de ter uma vida comum ultimamente.＿Sério.
+ES: Cuando hablo de lo común, siento que he estado＿en el total opuesto de tener una vida común＿últimamente. En serio.
+PT: Normal é tão bom, penso eu do fundo do coração, eu que ultimamente ando bem longe do normal. Não, sério mesmo.
+ST: ok
+
+@221 fala id=5375 locutor=京介 alinh=id
+JP: さすが麻奈実。修学旅行の準備は万全だな
+EN: Kyousuke「As expected from you, Manami, you're perfectly＿prepared for the school trip.」
+HB: Kyousuke「Como esperado de você, Manami, você está＿perfeitamente preparada para a viagem escolar.」
+ES: 「Como era de esperar de ti, Manami, estás＿perfectamente preparada para el viaje escolar.」
+PT: Típico da Manami. Tá totalmente preparada pra viagem.
+ST: ok
+
+@227 fala id=15533 locutor=麻奈実 alinh=id
+JP: ふふふ……わたしね、こうやって下調べしてると、旅行に行くまでも楽しいんだぁ
+EN: Manami「Fufufu... To prepare beforehand is also part of a＿trip's fun.」
+HB: Manami「Fufufu... Preparar-se com antecedência também＿faz parte da diversão de uma viagem.」
+ES: 「Fufufu... Prepararse de antemano también es＿parte de la diversión de un viaje.」
+PT: Hihi... Sabe, quando eu pesquiso assim antes, a diversão começa antes mesmo da viagem.
+ST: ok
+
+@228 fala id=5376 locutor=京介 alinh=id
+JP: はっ……おまえらしいよ
+EN: Kyousuke「Hah... That's so like you...」
+HB: Kyousuke「Hah... Isso é tão típico de você...」
+ES: 「Hah... Muy tu estilo...」
+PT: Hah... É a sua cara.
+ST: ok
+
+@229 narracao id=6256 alinh=id
+JP: おかげで、俺も修学旅行が待ち遠しくなってきた
+EN: Thanks to that, I'm looking forward to the school＿trip next week too.
+HB: Graças a isso, também estou ansioso pela viagem＿escolar na próxima semana.
+ES: Gracias a eso, también tengo ganas del viaje＿escolar de la próxima semana.
+PT: Graças a ela, até eu fiquei ansioso pela viagem.
+ST: ok
+
+@236 fala id=15530 locutor=麻奈実 alinh=id
+JP: え～～。なんにもないの～？
+EN: Manami「Ehhhh?! Nothing?」
+HB: Manami「Ehhhh?! Nada?」
+ES: 「¡¿Ehhhh?! ¿Nada?」
+PT: Ahhh~. Nenhum~?
+ST: ok
+
+@237 fala id=5372 locutor=京介 alinh=id
+JP: だって、いまのいままで修学旅行のこと忘れてたんだぜ！
+EN: Kyousuke「Well, up till now I totally forgot about this school＿trip.」
+HB: Kyousuke「Bem, até agora eu esqueci totalmente esta viagem＿escolar.」
+ES: 「Bueno, hasta ahora olvidé por completo este＿viaje escolar.」
+PT: Pô, até agora há pouco eu tinha esquecido da viagem!
+ST: ok
+
+@238 fala id=5373 locutor=京介 alinh=id
+JP: そんな急に出てこねーよ
+EN: Kyousuke「It won't come so suddenly...」
+HB: Kyousuke「Não virá tão de repente...」
+ES: 「No llegará tan de repente...」
+PT: Não vem nada assim de repente.
+ST: ok
+
+@244 fala id=15531 locutor=麻奈実 alinh=id
+JP: わたしはこんなに楽しみにしてるのに、ひどいよ～
+EN: Manami「Even though I looked forward to it so much, you're＿cruel...」
+HB: Manami「Apesar de ter esperado tanto por isso, você é＿cruel...」
+ES: 「Aunque tenía tantas ganas, eres cruel...」
+PT: Eu tô tão animada, e você assim, que maldade~
+ST: ok
+
+@245 fala id=5374 locutor=京介 alinh=id
+JP: はいはい。わりーわりー
+EN: Kyousuke「Yeah yeah. Sorry.」
+HB: Kyousuke「Sim, sim. Desculpe.」
+ES: 「Sí, sí. Perdón.」
+PT: Tá, tá. Foi mal, foi mal.
+ST: ok
+
+@251 fala id=15532 locutor=麻奈実 alinh=id
+JP: も～
+EN: Manami「Geez...」
+HB: Manami「Caramba...」
+ES: 「Dios...」
+PT: Poxa~
+ST: ok
+
+@254 fala id=15534 locutor=麻奈実 alinh=id
+JP: あ、きょうちゃん。ちょっと聞きたい事があるんだけど……
+EN: Manami「Ah, Kyou-chan. There's something I want to ask＿you...」
+HB: Manami「Ah, Kyou-chan. Há algo que quero lhe perguntar...」
+ES: 「Ah, Kyou-chan. Hay algo que quiero＿preguntarte...」
+PT: Ah, Kyou-chan. Tem uma coisa que eu queria te perguntar...
+ST: ok
+
+@255 fala id=5377 locutor=京介 alinh=id
+JP: 京都のことは俺に聞くなよ
+EN: Kyousuke「Don't ask me anything about Kyoto.」
+HB: Kyousuke「Não me pergunte nada sobre Kyoto.」
+ES: 「No me preguntes nada sobre Kioto.」
+PT: Sobre Kyoto não me pergunta nada.
+ST: ok
+
+@261 fala id=15535 locutor=麻奈実 alinh=id
+JP: そうじゃないよ。えっとね……男の子の部屋って消灯したらすぐ寝ちゃうのかな？
+EN: Manami「It's not about that. Well... Do the guys sleep＿immediately upon lights out?」
+HB: Manami「Não se trata disso. Bem... Os rapazes dormem＿imediatamente quando as luzes se apagam?」
+ES: 「No es sobre eso. Bueno... ¿Los chicos＿se duermen de inmediato al apagar las luces?」
+PT: Não é isso. É que... no quarto dos meninos, quando apagam a luz, vocês dormem logo?
+ST: ok
+
+@262 fala id=5378 locutor=京介 alinh=id
+JP: 普通そうだろ。逆に、他にすることってあるか？
+EN: Kyousuke「That's usually the case. Besides, are there any＿other things to do?」
+HB: Kyousuke「Normalmente é esse o caso. Ademais, há mais＿alguma coisa para fazer?」
+ES: 「Usualmente es el caso. Además, ¿hay algo más＿que hacer?」
+PT: Normalmente, sim. Tem outra coisa pra fazer?
+ST: ok
+
+@263 fala id=15536 locutor=麻奈実 alinh=id
+JP: 女子はたぶん……男の子の話とかすると思うの
+EN: Manami「The girls will probably... talk about guys or＿something.」
+HB: Manami「As garotas provavelmente... falarão sobre＿garotos ou algo assim.」
+ES: 「Las chicas probablemente... hablen de chicos＿o algo así.」
+PT: As meninas... acho que vão ficar falando de meninos e tal.
+ST: ok
+
+@264 fala id=5379 locutor=京介 alinh=id
+JP: ふーん、すればいいじゃん
+EN: Kyousuke「Hmm, isn't that fine?」
+HB: Kyousuke「Hmm, não é bom?」
+ES: 「Hmm, ¿no está bien eso?」
+PT: Hmm, que falem, ué.
+ST: ok
+
+@270 fala id=15537 locutor=麻奈実 alinh=id
+JP: す、好きな男の子の話とかするんだよ！？　興味ない？
+EN: Manami「T-They'll discuss on the guys they like! You're not＿interested?」
+HB: Manami「E-Elas vão discutir sobre os caras que elas＿gostam! Você não está interessado?」
+ES: 「¡D-Discutirán sobre los chicos que les gustan!＿¿No te interesa?」
+PT: V-vão falar de quem elas gostam, sabia?! Não tem curiosidade?
+ST: ok
+
+@271 fala id=5380 locutor=京介 alinh=id
+JP: ねえなあ
+EN: Kyousuke「Nope.」
+HB: Kyousuke「Não.」
+ES: 「No.」
+PT: Nem um pouco.
+ST: ok
+
+@277 fala id=15538 locutor=麻奈実 alinh=id
+JP: じゃ、じゃあ男の子は……そういう話、しないの？
+EN: Manami「T-Then guys... don't talk about this?」
+HB: Manami「Então os caras... não falam sobre isso?」
+ES: 「¿E-Entonces los chicos... no hablan de eso?」
+PT: E-então os meninos... não falam dessas coisas?
+ST: ok
+
+@278 fala id=5381 locutor=京介 alinh=id
+JP: しないんじゃね？　少なくとも俺はすぐ寝る派だな
+EN: Kyousuke「They don't, I guess? In my case, I immediately go to＿bed.」
+HB: Kyousuke「Eles não, eu acho? No meu caso, eu vou＿imediatamente para a cama.」
+ES: 「No lo hacen, supongo. En mi caso, me voy a＿la cama de inmediato.」
+PT: Acho que não, né? Eu, pelo menos, sou do time que dorme logo.
+ST: ok
+
+@284 fala id=15539 locutor=麻奈実 alinh=id
+JP: そ、そうなんだ……
+EN: Manami「I-I see...」
+HB: Manami「Entendo...」
+ES: 「Y-Ya veo...」
+PT: É-é mesmo...
+ST: ok
+
+@285 fala id=5382 locutor=京介 alinh=id
+JP: 小学生じゃあるまいし、はしゃぐこともねーだろ
+EN: Kyousuke「We aren't elementary school kids; there's nothing to＿make a fuss about, right?」
+HB: Kyousuke「Não somos crianças do ensino fundamental;＿não há nada para fazer alarde, certo?」
+ES: 「No somos niños de primaria; no hay nada＿por lo que hacer alboroto, ¿cierto?」
+PT: A gente não é mais criança do primário, não tem por que ficar agitado, né?
+ST: ok
+
+@291 fala id=15540 locutor=麻奈実 alinh=id
+JP: もう、きょうちゃんたら、お爺ちゃんみたい
+EN: Manami「Geez, Kyou-chan sounds like an old man.」
+HB: Manami「Nossa, Kyou-chan parece um homem velho.」
+ES: 「Dios, Kyou-chan suena como un anciano.」
+PT: Poxa, Kyou-chan, parece um vovô.
+ST: ok
+
+@292 fala id=5383 locutor=京介 alinh=id
+JP: おまえに言われたくねえよ
+EN: Kyousuke「I don't want to hear that from you.」
+HB: Kyousuke「Não quero ouvir isso de você.」
+ES: 「No quiero oír eso de ti.」
+PT: Não quero ouvir isso de você.
+ST: ok
+
+@299 narracao id=6257 alinh=id
+JP: なんの変哲もないごく普通の学生生活
+EN: A common and ordinary school life.
+HB: Uma vida escolar comum e ordinária.
+ES: Una vida escolar común y ordinaria.
+PT: Uma vida escolar absolutamente comum, sem nada de especial.
+ST: ok
+
+@300 narracao id=6259 alinh=id
+JP: 俺の追い求めているものがここにある
+EN: The things I'm pursuing after are in there.
+HB: As coisas que estou buscando estão lá dentro.
+ES: Las cosas que persigo están ahí dentro.
+PT: É isso que eu busco.
+ST: ok
+
+@301 narracao id=6260 alinh=id
+JP: 海外に行くわけでもない、ごくごく地味で普通の修学旅行だったが、俺も麻奈実のことをバカにできないぐらいには楽しみにしていた
+EN: I'm not going overseas after all. It's just an very＿plain ordinary school trip. Both Manami and me are＿looking forward to it.
+HB: Afinal, não vou para o exterior. É apenas uma viagem＿escolar comum muito simples. Tanto Manami quanto eu＿estamos ansiosos por isso.
+ES: No voy al extranjero después de todo. Es solo＿un viaje escolar muy llano y común. Manami y yo＿tenemos ganas de eso.
+PT: Não é uma viagem pro exterior nem nada, é uma viagem escolar bem simples e comum, mas eu também estava tão ansioso quanto a Manami, a ponto de não poder rir dela.
+ST: ok
+
+@302 narracao id=6261 alinh=id
+JP: なぜかって？
+EN: You ask 'why'?
+HB: Você perguntou 'por quê'?
+ES: ¿Preguntas «por qué»?
+PT: Por quê?
+ST: ok
+
+@303 narracao id=6262 alinh=id
+JP: だって修学旅行に行けば、トンデモ人生相談から解放されるからな
+EN: Because if I were to go for the school trip, I could＿be freed from the dreadful life counseling.
+HB: Porque se eu fosse para a viagem escolar, poderia＿me livrar do terrível aconselhamento de vida.
+ES: Porque si fuera al viaje escolar, podría liberarme＿de la temida orientación de vida.
+PT: Porque, indo na viagem escolar, eu fico livre desses "conselhos de vida" malucos.
+NT: トンデモ人生相談 -> "conselhos de vida" malucos (termo do GLOSSARIO).
+ST: ok
+
+@304 narracao id=6263 alinh=id
+JP: たまにはノンビリ学生生活を楽しむのも、悪くねーだろ
+EN: Just leisurely enjoying school life from time to time,＿isn't all that bad.
+HB: Apenas aproveitar a vida escolar de vez em quando＿não é tão ruim assim.
+ES: Solo disfrutar de la vida escolar de vez en cuando,＿no está tan mal.
+PT: De vez em quando, curtir a vida de estudante com calma não é nada mau, né?
+ST: ok

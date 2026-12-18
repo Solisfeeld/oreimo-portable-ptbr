@@ -1,0 +1,40 @@
+{
+ "ocorrencias_tecnicas": {
+  "base_07nov": 207,
+  "agora": 2817,
+  "diferencas_por_causa": {
+   "nova: unidade com PT na cena | importada F11": 2567,
+   "nova: unidade com PT na cena | das 43 (V4)": 43
+  }
+ },
+ "cobertura": {
+  "validacao_estrutural | PT na cena | importada F11": 2567,
+  "validacao_estrutural | PT na cena | das 43 (V4)": 43
+ },
+ "_GSEN_0009T@184": {
+  "modo_revisao_final_validacao_estrutural": "ERRO: a unidade já tem PT no arquivo de cena (não deveria: ainda n",
+  "estado_linguistico": "CORRECAO_PENDENTE",
+  "ocorrencias_modo_revisao_final": [
+   [
+    "cena",
+    "BLOQUEANTE",
+    "a unidade já tem PT no arquivo de cena (não deveria: ainda não integrada)"
+   ],
+   [
+    "origem",
+    "INFO",
+    "PT = correção registrada em REVISAO_FINAL_1122 (difere da devolução de origem por decisão de revisão ainda não confirmad"
+   ],
+   [
+    "semantica",
+    "ALTA",
+    "\"=\" (U+003D) não existe na fonte do jogo (BLOQUEANTE na auditoria anterior); o JP usa \"＝\" (U+FF1D), que existe na fonte."
+   ]
+  ],
+  "tem_PT_na_cena": true,
+  "importada_F11": true
+ },
+ "modo_trabalho_bloqueante_alta": {
+  "PT na cena": 2610
+ }
+}

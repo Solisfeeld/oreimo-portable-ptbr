@@ -1,0 +1,428 @@
+# CENA BKIR_0140E
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹が一件落着しないわけがない
+EN: Kirino Route · There's No Way The Case With My Little Sister Is Closed
+HB: Rota Kirino · Não tem como o caso da minha irmãzinha estar encerrado
+ES: Ruta de Kirino · Es Imposible Que El Caso Con Mi Hermanita＿Esté Cerrado
+PT: Rota Kirino · Não tem como o caso da minha irmã não se resolver
+ST: ok
+
+@27 fala id=16951 locutor=沙織 alinh=id
+JP: いや～、きりりん氏の記憶喪失騒動も一件落着！　世は太平こともなし、でござるな！
+EN: Saori「Yay, the case of Kiririn-shi's memory loss has come＿to a close! The world's at peace once again!」
+HB: Saori「O caso da perda de memória de Kiririn-shi chegou＿ao fim! O mundo está mais uma vez em paz!」
+ES: 「¡Yupi, el caso de la pérdida de memoria de Kiririn-shi ha＿llegado a su fin! ¡El mundo está en paz otra vez!」
+PT: Ah~, a confusão da amnésia de Kiririn-shi também se resolveu! Paz no mundo e nada de anormal!
+ST: ok
+
+@28 fala id=10671 locutor=京介 alinh=id
+JP: 綺麗にまとめようとすんな。それ、解決までの俺の苦労とか心労とか打撲とか計算に入れてねえだろ？
+EN: Kyousuke「Don't close the curtains beautifully like that. In that＿closing sentence, you didn't include how much＿effort I put in and the suffering I went through up」
+EN: Kyousuke「until now, you know?」
+HB: Kyousuke「Não feche as cortinas lindamente assim. Nessa＿frase de fechamento, você não colocou quanto＿esforço eu coloquei e o sofrimento」
+HB: Kyousuke「que passei até agora, sabe?」
+ES: 「No cierres las cortinas tan dramáticamente así. En esa frase＿final, no incluiste cuánto esfuerzo puse y el sufrimiento＿que pasé hasta」
+ES: 「ahora, ¿sabes?」
+PT: Não vem encerrar bonitinho. Você não tá contando o meu esforço, o meu estresse nem os meus hematomas até resolver, né?
+ST: ok
+
+@29 fala id=4029 locutor=黒猫 alinh=id
+JP: 自業自得ね。どうせまた頼みもしないのに先輩がしゃしゃりでたのでしょう？
+EN: Kuroneko「You reap what you sow. Even though nobody asked＿you to help, Senpai simply butted in, didn't you?」
+HB: Kuroneko「Você colhe o que planta. Mesmo que ninguém tenha＿pedido sua ajuda, o Senpai simplesmente se＿intrometeu, não foi?」
+ES: 「Quien siembra vientos recoge tempestades. Aunque nadie＿te pidió ayuda, Senpai simplemente se entrometió, ¿no?」
+PT: Bem feito. Aposto que, de novo, você se meteu sem ninguém pedir, senpai.
+NT: 先輩 usado como 2ª pessoa → 'você..., senpai'.
+ST: ok
+
+@31 fala id=2467 locutor=桐乃 alinh=id
+JP: そうそう、まったくウザいったらなかったっつーの
+EN: Kirino「Right, right. There's nothing more troublesome＿than that.」
+HB: Kirino「Certo, certo. Não há nada mais problemático do＿que isso.」
+ES: 「Sí, sí. No hay nada más molesto que eso.」
+PT: Isso, isso, foi um saco que só.
+ST: ok
+
+@32 fala id=10672 locutor=京介 alinh=id
+JP: お、おまえら、もう少し俺に優しくするべきじゃねーか……？
+EN: Kyousuke「Y-You all, could you please be a little kinder to＿me...?」
+HB: Kyousuke「V-Vocês todos, poderiam ser um pouco mais gentis＿comigo...?」
+ES: 「Y-Yo sé que ustedes... ¿podrían ser un poco más amables＿conmigo...?」
+PT: V-vocês não deviam ser um pouco mais gentis comigo...?
+ST: ok
+
+@43 narracao id=10673 alinh=id
+JP: 脱力する俺を囲み、沙織、黒猫、そして桐乃が笑う
+EN: As they surrounded the powerless me, Saori,＿Kuroneko and Kirino laughed.
+HB: Enquanto elas cercavam o eu impotente, Saori,＿Kuroneko e Kirino riram.
+ES: Mientras rodeaban a este impotente, Saori, Kuroneko y Kirino＿se rieron.
+PT: Ao meu redor, eu sem forças, a Saori, a Kuroneko e a Kirino riem.
+ST: ok
+
+@44 narracao id=10674 alinh=id
+JP: しかし、こうして四人で集まるのも久しぶりだ。四人ともなんだかんだ予定がかみ合わなかったからな
+EN: Anyway, it's been quite a while since the four of us＿gathered like this. Because the daily schedules of＿us four don't really match up.
+HB: De qualquer forma, já faz um bom tempo desde que＿nós quatro nos reunimos assim. Porque os horários＿diários de nós quatro realmente não combinam.
+ES: En fin, ya ha pasado bastante tiempo desde la última vez＿que los cuatro nos reunimos así. Porque las agendas diarias＿de nosotros cuatro no coinciden muy bien.
+PT: Mas fazia tempo que nós quatro não nos reuníamos assim. Por um motivo ou outro, as agendas não batiam.
+ST: ok
+
+@45 narracao id=10675 alinh=id
+JP: そして今日はコミケの初日
+EN: And today is the first day of Comiket.
+HB: E hoje é o primeiro dia de Comiket.
+ES: Y hoy es el primer día del Comiket.
+PT: E hoje é o primeiro dia da Comiket.
+ST: ok
+
+@46 narracao id=10676 alinh=id
+JP: この日だけは外せないと、みんな無理にでも予定を調整して集まったのだ
+EN: We can't afford to miss this day, so everyone tried＿their best to reschedule their plans just to meet up.
+HB: Não podemos nos dar ao luxo de perder este dia,＿então todos tentaram o melhor para remarcar seus＿planos apenas para se encontrarem.
+ES: No podemos darnos el lujo de perder este día, así que todos＿hicieron todo lo posible por reorganizar sus planes solo＿para reunirse.
+PT: Esse dia ninguém podia perder, então todo mundo deu um jeito na agenda pra se reunir.
+ST: ok
+
+@51 narracao id=7414 alinh=id
+JP: なら、落ち込んでばかりもいられねえ。久しぶりに盛り上がって行かねえとな！
+EN: If that's the case, I can't be depressed the entire＿time. I have to liven up for the first time in a while!
+HB: Se for esse o caso, não posso ficar deprimido o＿tempo todo. Tenho que me animar pela primeira＿vez em algum tempo!
+ES: Si es así, no puedo estar deprimido todo el tiempo. ¡Tengo＿que animarme por primera vez en mucho tiempo!
+PT: Então não dá pra ficar só no desânimo. Depois de tanto tempo, tem que curtir pra valer!
+ST: ok
+
+@57 fala id=2468 locutor=桐乃 alinh=id
+JP: へこんでると思ったら、何、急にニヤニヤしてんの？
+EN: Kirino「And here I thought you were depressed, why did＿you suddenly start grinning?」
+HB: Kirino「E aqui eu pensei que você estava deprimido,＿por que de repente você começou a sorrir?」
+ES: 「Y aquí pensé que estabas deprimido, ¿por qué de repente＿empezaste a sonreír?」
+PT: Achei que você tava pra baixo, e do nada fica com esse sorrisinho?
+ST: ok
+
+@58 fala id=10677 locutor=京介 alinh=id
+JP: お、おま……自力で立ち直った兄になんてことを
+EN: Kyousuke「Y-You... how could you say that to your elder＿brother that has just pulled himself together?」
+HB: Kyousuke「V-você... como você pode dizer isso ao seu irmão＿mais velho que acabou de se recompor?」
+ES: 「Y-Yo... ¿cómo puedes decirle eso a tu hermano mayor＿que acaba de recomponerse?」
+PT: V-você... falar uma coisa dessas pro irmão que se reergueu sozinho...
+ST: ok
+
+@71 fala id=4030 locutor=黒猫 alinh=id
+JP: くすくす……そういうあなたこそ、さっきから口元が緩んでいるわ。ただでさえ丸い顔がさらに丸く見えるわよ
+EN: Kuroneko「Hehe... You're one to talk, your lips have been＿widening since earlier. Your face looks even＿rounder than before.」
+HB: Kuroneko「Hehe... Olha quem fala, seus lábios estão se＿ampliando desde cedo. Seu rosto parece ainda mais＿arredondado do que antes.」
+ES: 「Jeje... Mírate quién habla, tus labios se han estado＿ensanchando desde hace rato. Tu cara se ve incluso más＿redonda que antes.」
+PT: Hihi... você é que está com a boca toda frouxa desde agora há pouco. Essa sua cara, que já é redonda, parece ainda mais redonda.
+ST: ok
+
+@77 fala id=2469 locutor=桐乃 alinh=id
+JP: な……！　そんなわけないじゃん！？
+EN: Kirino「Wha-?! As if that could be?!」
+HB: Kirino「O que-?! Como se isso pudesse ser?!」
+ES: 「¡¿Q-Qué?! ¡¿Cómo podría ser eso?!」
+PT: Q...! Não tem nada disso!?
+ST: ok
+
+@83 fala id=2470 locutor=桐乃 alinh=id
+JP: 喧嘩売ってんなら買うから、クソ猫
+EN: Kirino「If you want a fight, I'll oblige you, you damn cat.」
+HB: Kirino「Se você quer uma luta, eu luto com você, sua＿gata maldita.」
+ES: 「Si quieres pelea, te complaceré, maldita gata.」
+PT: Se tá querendo briga, eu compro, gata dos infernos.
+NT: クソ猫 = 'gata dos infernos' (insulto de Kirino a Kuroneko).
+ST: ok
+
+@85 fala id=4031 locutor=黒猫 alinh=id
+JP: 人間風情が。消し炭にしてあげるわ
+EN: Kuroneko「You mere human. I'll reduce you to ashes.」
+HB: Kuroneko「Seu mero humano. Vou reduzi-la a cinzas.」
+ES: 「Mero humano. Te reduciré a cenizas.」
+PT: Mera humana. Vou te reduzir a carvão.
+ST: ok
+
+@90 fala id=10678 locutor=京介 alinh=id
+JP: あーあ、またお約束コントが始まったよ
+EN: Kyousuke「Ahh, an arranged play has once again started.」
+HB: Kyousuke「Ahh, uma peça arranjada começou mais uma vez.」
+ES: 「Ahh, una obra escenificada ha vuelto a empezar.」
+PT: Aí, começou o esquete de sempre.
+NT: お約束コント = esquete/comédia de sempre.
+ST: ok
+
+@96 fala id=16952 locutor=沙織 alinh=id
+JP: はっはっは、お二人とも相変わらずでござるな
+EN: Saori「Hahaha, the two of them are the same as usual.」
+HB: Saori「Hahaha, as duas são as mesmas de sempre.」
+ES: 「Jajaja, las dos están igual que siempre.」
+PT: Hahaha, as duas continuam as mesmas.
+ST: ok
+
+@97 fala id=10679 locutor=京介 alinh=id
+JP: ああ、そうだな
+EN: Kyousuke「Yeah, that's true.」
+HB: Kyousuke「Sim, é verdade.」
+ES: 「Sí, es verdad.」
+PT: É, verdade.
+ST: ok
+
+@98 narracao id=7415 alinh=id
+JP: よかったな。桐乃。またみんなで遊びに来れてさ
+EN: That's great. Kirino. You came to play with everyone＿once more.
+HB: Isso é ótimo. Kirino. Você veio jogar com todos＿mais uma vez.
+ES: Eso es genial. Kirino. Volviste a venir a jugar con todos＿una vez más.
+PT: Que bom, Kirino. Poder vir se divertir com todo mundo de novo.
+ST: ok
+
+@105 fala id=16953 locutor=沙織 alinh=id
+JP: しかし、そろそろ入場口につきます故、そろそろ……止め……
+EN: Saori「However, we're about to reach the entrance, so it's＿about time to... stop...」
+HB: Saori「No entanto, estamos prestes a chegar à entrada,＿então está na hora de... parar...」
+ES: 「Sin embargo, estamos por llegar a la entrada, así que ya es＿hora de... detenerse...」
+PT: Mas já estamos chegando à entrada, então está na hora de... pararem...
+ST: ok
+
+@112 fala id=16954 locutor=沙織 alinh=id
+JP: ん？　これは！　きりりん氏、黒猫氏、しばしお静かに！
+EN: Saori「Eh? This is?! Kiririn-shi, Kuroneko-shi, please keep＿quiet for a moment!」
+HB: Saori「Eh? Isso é?! Kiririn-shi, Kuroneko-shi, por favor,＿fiquem quietas por um momento!」
+ES: 「¿Eh? ¡¿Esto es?! ¡Kiririn-shi, Kuroneko-shi, guarden silencio＿por un momento!」
+PT: Hm? Isto é! Kiririn-shi, Kuroneko-shi, silêncio um instante!
+ST: ok
+
+@134 fala id=4032 locutor=黒猫 alinh=id
+JP: え……
+EN: Kuroneko「Eh...?」
+HB: Kuroneko「Eh...?」
+ES: 「¿Eh...?」
+PT: Hã...
+ST: ok
+
+@136 fala id=2471 locutor=桐乃 alinh=id
+JP: ……あ、これあたしの曲……
+EN: Kirino「...Ah, this is my song...」
+HB: Kirino「...Ah, essa é a minha música...」
+ES: 「...Ah, esta es mi canción...」
+PT: ......Ah, essa é a minha música...
+ST: ok
+
+@141 narracao id=10680 alinh=id
+JP: 会場に入ると同時に流れてくる素人くさい電波ソング。でもやけに耳に残って、聴いてくるうちになんだか心が弾んでくる不思議な曲だ
+EN: We heard an amateurish denpa song the moment＿we stepped into the convention hall. But it really＿was quite a mysterious tune, which frightfully
+EN: stayed in your ears and somehow made your heart＿bounce excitedly the more you listened to it.
+HB: Ouvimos uma música denpa amadora no momento em que＿entramos no salão de convenções. Mas era realmente＿uma canção bastante misteriosa,
+HB: que de forma assustadora permanecia em seus ouvidos＿e, de alguma forma, fazia seu coração pular de＿excitação, quanto mais você a ouvia.
+ES: Escuchamos una canción denpa amateur en cuanto pisamos＿el salón de convenciones. Pero realmente era una melodía＿bastante misteriosa, que aterradoramente
+ES: se quedaba en tus oídos y de alguna manera hacía que＿tu corazón latiera emocionado cuanto más la escuchabas.
+PT: Assim que entramos no pavilhão, começou a tocar uma música denpa com cara de amadora. Mas é uma música estranha: gruda no ouvido e, quanto mais se ouve, mais o coração dispara de animação.
+ST: ok
+
+@146 fala id=2472 locutor=桐乃 alinh=id
+JP: あー、そういえばこの間、本採用の通知が届いてたっけ。すっかり忘れてた
+EN: Kirino「Ah, come to think of it, I received a notification the＿other day saying they were going to use it. I'd＿completely forgotten about it.」
+HB: Kirino「Ah, pensando bem, recebi uma notificação no outro＿dia dizendo que eles iriam usá-la. Eu tinha＿esquecido completamente.」
+ES: 「Ah, ahora que lo pienso, recibí una notificación el otro día＿diciendo que la iban a usar. Lo había olvidado＿por completo.」
+PT: Ah, é verdade, outro dia chegou o aviso de que tinham escolhido a música. Tinha esquecido completamente.
+ST: ok
+
+@147 narracao id=7416 alinh=id
+JP: 嘘つけ、てめぇ
+EN: Don't lie, you brat.
+HB: Não minta, pirralha.
+ES: No mientas, mocosa.
+PT: Mentirosa.
+NT: 嘘つけ、てめぇ: narração (não dita em voz alta).
+ST: ok
+
+@148 narracao id=7417 alinh=id
+JP: 本採用がわかるなり、家中を小躍りして、毎日のように俺に自慢してきたくせに
+EN: You jumped for joy in the house the moment you＿knew it was going to be used, and you even boasted＿to me about it everyday.
+HB: Você pulou de alegria dentro de casa assim que soube＿que ia ser usada, e até se gabava disso todos os＿dias para mim.
+ES: Saltaste de alegría en la casa en cuanto supiste que la iban＿a usar, e incluso presumiste ante mí todos los días.
+PT: Assim que soube que tinha sido escolhida, saiu saltitando pela casa e vinha se gabar pra mim quase todo dia.
+ST: ok
+
+@150 fala id=2473 locutor=桐乃 alinh=id
+JP: ま、あたしが作った曲だし、当然だけどねー
+EN: Kirino「Well, it's a song that I made, so it's only natural.」
+HB: Kirino「Bem, é uma música que eu fiz, então é natural.」
+ES: 「Bueno, es una canción que hice yo, así que es natural.」
+PT: Bom, fui eu que fiz a música, então é natural, né~
+ST: ok
+
+@156 fala id=16955 locutor=沙織 alinh=id
+JP: ふむふむ、さすがきりりん氏。もはやオタクっ娘界のマルチタレントですな
+EN: Saori「Yeah, as one would expect of Kiririn-shi. You are＿already a multi-talented girl of the female otaku＿world.」
+HB: Saori「Sim, como era de se esperar de Kiririn-shi.＿Você já é uma garota multi-talentosa do mundo＿feminino otaku.」
+ES: 「Sí, como se espera de Kiririn-shi. Ya eres una chica＿polifacética del mundo femenino otaku.」
+PT: Hum, hum, típico de Kiririn-shi. Já é uma artista multitalentosa do mundo das garotas otakus.
+ST: ok
+
+@162 fala id=2474 locutor=桐乃 alinh=id
+JP: でしょでしょ！！　いやー、あたしって何やってもプロ並みにこなしちゃうんだよねー
+EN: Kirino「Right, right?! Well, anything I do will be of＿professional level.」
+HB: Kirino「Certo, certo?! Bem, qualquer coisa que eu fizer＿será de nível profissional.」
+ES: 「¡¿Verdad, verdad?! Bueno, cualquier cosa que haga será＿de nivel profesional.」
+PT: Né, né!! Ah, eu faço qualquer coisa no nível de profissional~
+ST: ok
+
+@168 fala id=4033 locutor=黒猫 alinh=id
+JP: ふ、器用貧乏とはよく言ったものね
+EN: Kuroneko「Hmph, this is more commonly known as jack of all＿trades but master of none.」
+HB: Kuroneko「Hmph, isto é mais comumente conhecido como＿faz-tudo, mas mestre de nenhum.」
+ES: 「Hmph, esto es más conocido como el que mucho abarca,＿poco aprieta.」
+PT: Hmph, bem dizem: quem faz de tudo não é mestre em nada.
+NT: 器用貧乏 = faz de tudo e não é mestre em nada.
+ST: ok
+
+@174 fala id=2475 locutor=桐乃 alinh=id
+JP: ぷぷ、嫉妬してんの？
+EN: Kirino「Fufu, are you jealous of me?」
+HB: Kirino「Fufu, você está com ciúmes de mim?」
+ES: 「Fufu, ¿me tienes celos?」
+PT: Pfff, tá com inveja?
+ST: ok
+
+@180 fala id=4034 locutor=黒猫 alinh=id
+JP: ……褒めてあげてるのよ
+EN: Kuroneko「...I'm actually praising you.」
+HB: Kuroneko「...Na verdade, estou te elogiando.」
+ES: 「...En realidad te estoy alabando.」
+PT: ......Estou te elogiando.
+ST: ok
+
+@181 fala id=10681 locutor=京介 alinh=id
+JP: しかしな……今日一日、俺たちはここにいるわけだろ？　この電波ソングを何時間も聴かされるのはさすがにキツイぞ
+EN: Kyousuke「However... We'll be here for the entire day, won't＿we? It'll really be unbearable if we have to listen to＿this denpa song for hours.」
+HB: Kyousuke「No entanto... Estaremos aqui o dia inteiro, não é?＿Vai ser realmente insuportável se tivermos que ouvir＿essa música denpa por horas.」
+ES: 「Sin embargo... estaremos aquí todo el día, ¿no? Será＿realmente insoportable si tenemos que escuchar esta canción＿denpa por horas.」
+PT: Mas... vamos passar o dia inteiro aqui, né? Ouvir essa música denpa por horas é pesado.
+ST: ok
+
+@187 fala id=2476 locutor=桐乃 alinh=id
+JP: いいじゃん。たっぷりとあたしの才能に聴きほれなさい
+EN: Kirino「Isn't it fine? Revel in my talent fully.」
+HB: Kirino「Não é bom? Deleite-se plenamente com meu talento.」
+ES: 「¿No está bien? Deléitate por completo con mi talento.」
+PT: E daí? Se derreta à vontade pelo meu talento.
+ST: ok
+
+@188 fala id=10682 locutor=京介 alinh=id
+JP: なー沙織、どっかで耳栓とか売ってねえかな
+EN: Kyousuke「Say, Saori. Are there any places here that sells＿earplugs?」
+HB: Kyousuke「Diga, Saori. Há algum lugar aqui que venda tampões＿para os ouvidos?」
+ES: 「Oye, Saori. ¿Hay algún lugar aquí que venda tapones＿para los oídos?」
+PT: Escuta, Saori, será que vendem tampão de ouvido em algum lugar?
+ST: ok
+
+@194 fala id=16956 locutor=沙織 alinh=id
+JP: ふっふっふ、京介氏、ここは兄として聴いてあげるところですぞ
+EN: Saori「Fufufu, Kyousuke-shi, you should listen to it as an＿elder brother.」
+HB: Saori「Fufufu, Kyousuke-shi, você deve ouvi-la como um＿irmão mais velho.」
+ES: 「Fufufu, Kyousuke-shi, deberías escucharla como＿un hermano mayor.」
+PT: Fufufu, Kyousuke-shi, aqui é hora de ouvir como irmão mais velho.
+ST: ok
+
+@195 fala id=10683 locutor=京介 alinh=id
+JP: チッ……へいへい。わかったよ
+EN: Kyousuke「Tch... Yes, yes. I get it.」
+HB: Kyousuke「Tch... Sim, sim. já entendi.」
+ES: 「Tch... Sí, sí. Lo entiendo.」
+PT: Tsc... tá, tá. Já entendi.
+ST: ok
+
+@202 narracao id=10684 alinh=id
+JP: そう言って、俺はおもむろに両耳の穴に指をつっこもうとした
+EN: Although that's what I said, I slowly placed my＿hands onto my ears.
+HB: Embora tenha sido o que eu disse, lentamente＿coloquei minhas mãos em meus ouvidos.
+ES: Aunque eso dije, lentamente coloqué mis manos sobre mis＿oídos.
+PT: Dizendo isso, fui calmamente enfiando os dedos nos ouvidos.
+ST: ok
+
+@207 fala id=2477 locutor=桐乃 alinh=id
+JP: ちょ、ちょっと、なに耳に栓しようとしてんの！
+EN: Kirino「H-Hey, why are you trying to plug your ears?!」
+HB: Kirino「E-Ei, por que você está tentando tapar os＿ouvidos?!」
+ES: 「¡O-Oye, ¿por qué estás tratando de taparte los oídos?!」
+PT: E-ei, por que você tá tapando os ouvidos!
+ST: ok
+
+@208 fala id=10685 locutor=京介 alinh=id
+JP: ったりめーだ！　こんな電波を何時間も受けてたら脳みそが溶けるか、トコロテンになっちまうっつーの！
+EN: Kyousuke「That's obvious! If I listen to this kind of denpa for＿hours, my brain will melt or turn to jelly!」
+HB: Kyousuke「Isso é óbvio! Se eu ouvir esse tipo de denpa＿por horas, meu cérebro vai derreter ou virar＿geleia!」
+ES: 「¡Eso es obvio! ¡Si escucho este tipo de denpa por horas,＿mi cerebro se derretirá o se convertirá en gelatina!」
+PT: É óbvio! Se eu captar essa onda denpa por horas, o meu cérebro derrete ou vira gelatina!
+ST: ok
+
+@214 fala id=2478 locutor=桐乃 alinh=id
+JP: なんですってぇぇぇぇぇっ！
+EN: Kirino「What did you say...!」
+HB: Kirino「O que você disse...!」
+ES: 「¡¿Qué dijiste...!」
+PT: O que foi que você disseeeeee!
+ST: ok
+
+@220 fala id=2479 locutor=桐乃 alinh=id
+JP: 聞け！　聞きなさい！　あたしの歌を聞けってーの！！
+EN: Kirino「Listen! Listen to it! Listen to my song!!」
+HB: Kirino「Ouça! Escute! Escutem a minha canção!!」
+ES: 「¡Escucha! ¡Escúchala! ¡Escucha mi canción!!」
+PT: Ouve! Ouve! Ouve a minha música, já falei!!
+NT: Eco de 'Ouçam a minha canção!' (Macross).
+ST: ok
+
+@225 fala id=10686 locutor=京介 alinh=id
+JP: げふっ！
+EN: Kyousuke「Guwa!」
+HB: Kyousuke「Guwa!」
+ES: 「¡Guwa!」
+PT: Guefu!
+ST: ok
+
+@244 narracao id=10687 alinh=id
+JP: ……結局、記憶喪失騒ぎが終わっても、俺と桐乃の仲は前とほとんど変わらない
+EN: ...In the end, even after the matter of her memory＿loss ended, the relationship between Kirino and I＿hasn't changed much from before.
+HB: ...No fim, mesmo depois da perda de sua memória,＿a relação entre Kirino e eu não mudou muito em＿relação a antes.
+ES: ...Al final, incluso después de que terminara el asunto de＿su pérdida de memoria, la relación entre Kirino y yo no ha＿cambiado mucho de antes.
+PT: ......No fim, mesmo depois da confusão da amnésia, a relação entre mim e a Kirino quase não mudou.
+ST: ok
+
+@245 narracao id=10688 alinh=id
+JP: でも、今はそれでいいと思う
+EN: However, I think that's good for now.
+HB: No entanto, acho que tudo isso é bom por agora.
+ES: Sin embargo, creo que eso está bien por ahora.
+PT: Mas acho que, por enquanto, tá bom assim.
+ST: ok
+
+@246 narracao id=10689 alinh=id
+JP: 俺たちの関係なんて、桐乃の記憶一つで簡単に変わってしまうものだから、もう少しだけ、この心地いい距離を保っていきたい
+EN: If our relationship were to change that easily due to＿Kirino's memories, I want to keep this comfortable＿distance for a little while longer.
+HB: Se nosso relacionamento mudasse tão facilmente＿devido às memórias de Kirino, quero manter esta＿confortável distância por um pouco mais de tempo.
+ES: Si nuestra relación fuera a cambiar tan fácilmente debido a＿los recuerdos de Kirino, quiero mantener esta cómoda distancia＿por un poco más de tiempo.
+PT: Se a nossa relação muda tão fácil por causa de uma memória da Kirino, quero manter essa distância confortável por mais um tempinho.
+ST: ok
+
+@247 narracao id=10690 alinh=id
+JP: ──なーんて……思ってもいいよな？
+EN: ...Yeah right... it's fine to think that way, right?
+HB: ...Sim, certo... tudo bem pensar assim, certo?
+ES: ...Sí, bueno... está bien pensar de esa manera, ¿verdad?
+PT: —Será que... posso pensar assim, né?
+ST: ok
+
+@272 aviso alinh=seq
+JP: オプションに『ツーショット弾幕』が追加されました
+EN: "TwoShot Barrage" is now available in options
+HB: "TwoShot Barrage" is now available in options
+PT: "Comentários na Conversa a Dois" foi adicionado às Opções.
+ST: ok
+
+@274 aviso alinh=seq
+JP: オプションに『ツーショットヒント』が追加されました
+EN: "TwoShot Hint" is now available in options
+HB: "TwoShot Hint" is now available in options
+PT: "Dicas da Conversa a Dois" foi adicionado às Opções.
+ST: ok

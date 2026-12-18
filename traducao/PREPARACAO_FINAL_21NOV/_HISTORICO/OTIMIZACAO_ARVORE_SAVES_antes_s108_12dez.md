@@ -1,0 +1,125 @@
+# Otimização das rotas: árvore de ramificações e recuperação de travamentos (12/12/2026)
+
+Pedido: `AG/PROMPT_MIKE_12DEZ_OTIMIZACAO_ROTAS_SAVESTATES.md` (texto recebido interrompido no meio da §5). Regra: nenhuma perda de
+qualidade, cobertura ou rigor. Só se elimina a repetição de trechos já percorridos.
+
+## 1. Estado no momento do pedido (12/12, 02h)
+- D2: 30/30 cenas com 705 em partida normal.
+- D1: 23/34 na tabela + `CKUR_0190E`, `DSAO_0100E` (s105) + **`DSAO_0105E` (s106r2, 02h11, IGUAL ao roteiro)** = **26/34**.
+- `DSAO_0105E` precisou de 6 tentativas (5 travamentos do emulador: s105 r1–r4, s106 r1). Cada travamento custou de 6 a 25 min de
+  partida perdida. O s106 parou em segurança depois dele (`PARAR_LOTE`, 02h11) para aplicar o método novo.
+- Faltam 8 fins do D1: `FAYA_0044A`, `FAYA_0100E`, `GIFG_0009E`, `GIFG_0013E`, `GIFG_0015E`, `GIFG_0018E`, `GIFG_0035E`, `GIFG_0039E`.
+
+## 2. Save states do PPSSPP: o que a versão instalada permite
+- PPSSPP 1.20.4 (flatpak). A API de depuração (WebSocket), que é o canal da automação, **não tem comando para gravar nem carregar
+  save state**. `savestate.save`/`savestate.load` no executável são só motivos de pausa da CPU, não comandos. A linha de comando tem
+  `--state=ARQ`, que só **carrega** um estado ao iniciar.
+- Gravar um estado exige a tecla de atalho (F2) numa janela. As partidas automáticas rodam **sem janela** (SDL offscreen), para não
+  disputar o foco nem o teclado do Mike. Não há como mandar a tecla.
+- Caminho possível sem instalar nada: o `Xephyr` (servidor X aninhado, já instalado) mais a `libXtst` (via ctypes). A janela do jogo
+  ficaria num X próprio, e as teclas mandadas iriam só para ela. Custos: uma janela visível na área de trabalho durante o lote,
+  renderização por outro caminho (precisa de nova comparação das capturas) e mudança no lançador isolado. **Não adotado; não testado.**
+- **Adotado: o save do PRÓPRIO JOGO** (START → Save → espaço; no título: Continue → espaço). É o nível A do pedido (a referência
+  legítima do progresso). Faz o papel dos níveis B (ramificações) e C (recuperação), sem estado artificial do emulador. A sequência
+  já estava mapeada e testada (`ferramentas/ppsspp/checkpoint.py`, FORMATOS §10).
+- Diferença real em relação a um save state: o save do jogo só pode ser feito numa caixa de texto comum. Não serve durante vídeo,
+  janela de Record nem Conversa a Dois (modo automático). Os pontos de save são escolhidos por isso (§4).
+
+## 3. Equivalência de estado (por que a ramificação carregada vale o mesmo que uma partida inteira)
+- Variáveis da partida (escopo 0): ficam no save do jogo por definição do próprio jogo. Records do D1: são da partida e também ficam
+  no save.
+- Variáveis do sistema (escopo 1) atravessam partidas e mudam nos fins. Levantamento no OBJ de todas as cenas das rotas restantes
+  (decodificador do `AG/scripts/rotas_estatico_08dez.py`):
+  - **nenhuma condição de ramificação** dentro das rotas `GIFG`, `FAYA` e `DSAO` lê variável do sistema;
+  - as variáveis do sistema lidas e gravadas nessas cenas (9, 12, 13, 17, 22) já estão no valor final no cartão atual (estado
+    acumulado 9:1, 12:1, 13:1, 17:1, 22:1);
+  - a 20 ("último fim visto") muda a cada fim, mas não é lida nessas rotas.
+- Conclusão: a ordem dos fins dentro da árvore não muda nenhuma condição. Uma ramificação carregada de um save antes da escolha chega
+  ao mesmo estado de uma partida inteira com as mesmas escolhas.
+- Conferência que continua obrigatória em cada partida: cenas percorridas = cenas esperadas do plano (IGUAL), fim certo, destinos
+  das janelas "OK" e cartão do D2 inalterado. Depois de cada carregamento, cena e bloco = os gravados no save.
+
+## 4. Árvores (guias × lógica interna × roteiros)
+- **Guia** (`GUIAS_09DEZ/game-kouryaku/disc1_sonota.txt` l.119–161, 「if・極悪桐乃編」): manda salvar (dados C–H) antes de cada uma das 6
+  Conversas a Dois, deixar passar com × e depois carregar cada save e escolher □ para cada BAD. É a mesma árvore.
+- **Detalhe conciliado**: a tabela do guia lista cada balão de réplica. Na 1ª e na 2ª conversa há um balão obrigatório com □ para
+  seguir (「おう！」 = `GIFG_0005T`@88; 「なんだそれ？」 = `GIFG_0011T`@80). Por isso, nos nossos planos, o fim de `0009E` e de `0013E`
+  vem de NÃO dar essa réplica, e o dos outros 4 vem de dar a réplica. Os planos foram confirmados pelo replay exato (11/12) e não há
+  divergência real com o guia.
+- **Árvore GIFG** (6 fins, mais o `GIFG_0050E` já feito no s91). Tronco = Novo jogo → Record 61 (`AKYO_0025A`@26) → … Saves na última
+  caixa de texto da cena anterior a cada Conversa a Dois de ramificação:
+
+  | Espaço | Save em | Ramificação | Fim |
+  |---|---|---|---|
+  | 1 | `GIFG_0000A`@225 | sem réplica no `0005T`@88 | `GIFG_0009E` |
+  | 2 | `GIFG_0010A`@240 | sem réplica no `0011T`@80 | `GIFG_0013E` |
+  | 3 | `GIFG_0014A`@111 | réplica no `0014T`@39 | `GIFG_0015E` |
+  | 4 | `GIFG_0016A`@216 | réplica no `0017T`@36 | `GIFG_0018E` |
+  | 5 | `GIFG_0030A`@120 | réplica no `0033T`@45 | `GIFG_0035E` |
+
+  O tronco segue direto até `GIFG_0039E` (réplica no `0038T`@35). Cenas jogadas: ~31 em vez de 85 (6 partidas inteiras).
+- **Árvore FAYA**: `FAYA_0044A` e `FAYA_0100E` têm 43 cenas em comum. A divergência é a janela de Record 56 no `FAYA_0035A`@160:
+  `0044A` usa o Record, `0100E` não usa. Save no espaço 1 em `FAYA_0035A`@141 (caixa de texto antes da janela; a cena anterior,
+  `0034T`, é Conversa a Dois). Cenas jogadas: ~53 em vez de 92.
+- **DSAO**: `DSAO_0105E` tem 43 cenas em comum com `DSAO_0100E`. Já tinham sido jogados em partidas inteiras antes deste método.
+- Planos dos passos: `planos_piloto/arv_*.json`, gerados dos planos originais. Só mudam ações, parada e campos de início. Cenas,
+  vídeos e endereços são os mesmos.
+
+## 5. Recuperação de travamentos (save periódico do jogo)
+- `piloto.py` (12/12): `salvar_a_cada_seg` e `slot_salvar` (padrão desligado). O save só é feito numa caixa de texto conhecida (blocos
+  de fala do OBJ da ISO), fora de Conversa a Dois, sem ação a menos de 2×margem blocos e sem vídeo próximo. Depois do save, confere
+  que o cartão mudou e que cena e bloco não mudaram (`save_jogo` no log; senão `save_jogo_falhou`).
+- **Frequência inicial: 600 s.** Custo de cada save ≈ 25 s (menu, gravação, volta), ≈ 4 % do tempo. Perda máxima por travamento
+  ≈ 10 min mais ~1,5 min para reabrir e carregar. Antes: 6 a 25 min por travamento (a partida recomeçava do Novo jogo). O save não é
+  feito em transição de cena nem em vídeo, que são os pontos onde os travamentos aconteceram (lição 17; s105/s106: sempre no início de
+  cena, com tela preta). **A medir**: travamentos por hora com e sem o save.
+- `d1_lote.sh` v6 (v5 em `PF/_HISTORICO/d1_lote_v5_12dez.sh`; só D1). Numa falha, repete do último save periódico da tentativa; se não
+  houver, do save de que a partida partiu; senão, do Novo jogo. A contagem de 4 falhas recomeça quando há progresso (save novo).
+  Campos novos do plano: `inicio` (novo/continuar/carregar), `slot_carregar`, `salvar_no_fim`. Planos sem eles = comportamento da v5.
+- Registro: a partida registrada leva o rastro inteiro desde o Novo jogo. Os trechos antes de cada save vêm em
+  `<PREFIXO>_estado/slot<k>.tsv`. As linhas "retomada" dizem de que save e de que sessão a partida continuou, e a observação na
+  `PARTIDAS_JOGO_NORMAL.tsv` também. Outros apoios: `AG/scripts/rotas_arvore_12dez.py`, `rotas_separar_partida_08dez.py --prefixo`, e
+  os comandos `salvar`/`carregar` em `servidor_comandos.py`.
+
+## 6. Validação controlada (§5 do pedido) — lote s107 (árvore FAYA)
+Itens: PPSSPP 1.20.4 + ISO EXP D1 (`Oreimo_D1_TESTE_EXP_E5_07dez.iso`); save (cartão mudou, posição igual antes e depois do menu);
+carregar (cena e bloco = os do save); variáveis e Records (comportamento: as janelas e réplicas depois do carregamento aceitam as
+ações com o destino esperado, e as cenas e o fim batem com o plano); recuperação (teste controlado: o emulador isolado é encerrado 60 s
+depois do 1º save periódico, e o lote tem de carregar esse save e terminar o mesmo plano); cartão do D2 inalterado.
+### Resultado: **VALIDADO** (12/12, 03h36), depois de 2 defeitos achados e corrigidos
+
+**Defeito 1 (s107r1, 02h23): o jogo ficava preso na tela de save.**
+- Depois de gravar, o jogo mostra 「Dados salvos. ○ Pressione um botão」 e espera ○. O × não fecha esse aviso.
+- O `checkpoint.salvar` antigo só apertava esse ○ quando o cartão ainda não tinha mudado.
+- Sondagem passo a passo (`testes/visuais/etapaE_08dez/s107_sonda_save/`, capturas m1–m8). Sequência real: START → Sistema → Salvar → lista
+  (cursor sempre no No.01; conferido de novo depois de salvar no 02, sondagem `s107_sonda_save2`) → ↓×(k−1) → ○ →
+  「Salvar? Sim / Não」 (cursor em Não) → ← → ○ → gravação → 「Dados salvos」 → ○ (volta à lista) → × (menu Sistema) → × (jogo,
+  caixa visível, mesmo bloco).
+- Também falhou o meu 1º "encerramento controlado": o `pgrep -f` pegou o processo `sh` do invólucro, não o emulador. Corrigido para
+  `pgrep -x PPSSPPSDL`, conferindo a ISO na linha de comando do processo.
+
+**Defeito 2 (s107b, 02h41 e 02h53): o menu Sistema não abria com o texto ainda surgindo.**
+- O START é ignorado nesse estado, e os ○ seguintes da sequência avançavam o texto (FAYA_0000A 88→94; FAYA_0035A 141→164).
+- O lote agiu certo: o save não valeu, a partida não seguiu daquele ponto, e o lote repetiu do save anterior.
+- Correção em `checkpoint.salvar`:
+  - confere pela imagem (amostra dos 2 buffers de vídeo) que o menu abriu antes de qualquer outro botão: diferença > 25; até 3
+    tentativas; se não abrir, não aperta mais nada;
+  - depois da saída, confere que voltou à mesma tela: diferença < 3.
+- Limiares medidos: jogo × menu ≈ 65; caixa oculta ≈ 7; mesma tela 0. Reproduzido na sondagem 2: o 1º START, logo depois de um ○,
+  não abriu (0,5); o 2º abriu (35,2); volta 0,1.
+- `piloto.py`: se o jogo não andar 60 s depois de um save, o piloto para (`save_preso`) e o lote carrega o save.
+
+**Lote s107c (02h59–03h36), árvore FAYA, retomada do save periódico do s107r1 (AKYO_0045A@262):**
+
+| Item | Resultado |
+|---|---|
+| PPSSPP 1.20.4 + ISO EXP D1 | OK |
+| Saves | 4 de 4 válidos: periódicos FAYA_0000A@87 e FAYA_0020A@240; ramificação FAYA_0035A@141 no espaço 1; mais o periódico do s107r1. Cartão mudou, posição igual, volta 0,1. Num dos saves o menu só abriu na 2ª tentativa (0,2 → 47,3). |
+| Carregamentos | 4 de 4 com cena e bloco exatos: AKYO_0045A@262 duas vezes, FAYA_0000A@87 e FAYA_0035A@141 |
+| Retomada automática | Encerramento controlado do emulador isolado às 03h11:31, 60 s depois do save FAYA_0000A@87. O lote recarregou o save às 03h12:36 (≈ 1 min) e continuou. |
+| `FAYA_0044A` (continuação) | IGUAL ao roteiro (48 cenas), fim certo, 8/8 ações. Depois dos carregamentos, as janelas aceitaram as ações: Record 56 no FAYA_0035A → FAYA_0040A; Record 58 no FAYA_0042A → FAYA_0042A@211 (esperado 210, OK); réplicas no 0043T → fim 0044A. Isso mostra que variáveis e Records da partida se preservaram. |
+| `FAYA_0100E` (ramificação carregada do espaço 1) | IGUAL ao roteiro (44 cenas), fim certo |
+| Cartão do D2 (NPJH50569) | inalterado (sha256 de antes = depois) |
+
+Os "destino … ?" do log são o avanço de alguns blocos do modo pular, o mesmo das partidas inteiras anteriores. As cenas percorridas
+confirmam os caminhos.

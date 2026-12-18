@@ -1,0 +1,575 @@
+# CENA AKYO_0020T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: バーストする部屋
+EN: Bursting Into The Room
+HB: Explodindo para dentro do quarto
+ES: Irrumpiendo en la Habitación
+PT: Burst no quarto
+ST: ok
+
+@35 fala id=16786 locutor=沙織 alinh=id
+JP: 京介氏、きりりん氏の怒りを鎮めなければ
+EN: Saori「Kyousuke-shi, if you don't calm Kiririn-shi's wrath...」
+HB: Saori「Kyousuke-shi, se você não acalmar a ira de＿Kiririn-shi...」
+ES: 「Kyousuke-shi, si no apaciguas la ira＿de Kiririn-shi...」
+PT: Kyousuke-shi, é preciso aplacar a ira de Kiririn-shi.
+ST: ok
+
+@36 fala id=5159 locutor=京介 alinh=id
+JP: そ、そう言われてもよ……
+EN: Kyousuke「E-Even if you say that...」
+HB: Kyousuke「M-Mesmo que você diga isso...」
+ES: 「I-Incluso si dices eso...」
+PT: M-mesmo que você diga isso...
+ST: ok
+
+@37 fala id=16787 locutor=沙織 alinh=id
+JP: ならば『ツーショット会話』でござる！
+EN: Saori「If that's the case, 'tis the occasion for a "Two-Shot＿Conversation"!」
+HB: Saori「Se for esse o caso, esta é a ocasião para um＿"Diálogo Two-Shot"!」
+ES: 「¡En ese caso, es el momento para＿una «TWOSHOT»!」
+PT: Pois então, é hora da "Conversa a Dois"!
+NT: ツーショット会話 -> "Conversa a Dois" [provisório, GLOSSARIO].
+ST: ok
+
+@38 fala id=5160 locutor=京介 alinh=id
+JP: 『ツーショット会話』？　なんだそりゃ？
+EN: Kyousuke「A "Two-Shot Conversation"? What's that?」
+HB: Kyousuke「Um "Diálogo Two-Shot"? O que é isso?」
+ES: 「¿Una «TWOSHOT»? ¿Qué es eso?」
+PT: "Conversa a Dois"? Que diabos é isso?
+ST: ok
+
+@39 fala id=16788 locutor=沙織 alinh=id
+JP: きりりん氏と真っ直ぐ向き合い、一対一で会話をするのです
+EN: Saori「Venturing towards an honest one on one＿conversation with Kiririn-shi!」
+HB: Saori「Aventurar-se em uma conversa honesta com＿Kiririn-shi!」
+ES: 「¡Adentrándose hacia una conversación sincera＿de uno a uno con Kiririn-shi!」
+PT: É encarar Kiririn-shi de frente e conversar com ela cara a cara, só vocês dois.
+ST: ok
+
+@40 fala id=16789 locutor=沙織 alinh=id
+JP: 相手の台詞に、適切な『ツッコミ』を入れるでござる！
+EN: Saori「React accordingly to the other party's speech and＿"retort" at the appropriate time!」
+HB: Saori「Reagir de acordo com o discurso do outro e＿"retrucar" no momento apropriado!」
+ES: 「¡Reacciona según las palabras de la otra parte＿y «contraataca» en el momento oportuno!」
+PT: Responda às falas dela com a "réplica" adequada!
+NT: ツッコミ -> "réplica" [provisório, GLOSSARIO].
+ST: ok
+
+@41 fala id=5161 locutor=京介 alinh=id
+JP: わ、わかった。やってみるぜ……！
+EN: Kyousuke「I-I get it. I'll give it a try...」
+HB: Kyousuke「E-Entendi. Vou tentar...」
+ES: 「E-Entiendo. Lo intentaré...」
+PT: T-tá bom. Vou tentar...!
+ST: ok
+
+@42 fala id=16790 locutor=沙織 alinh=id
+JP: 気をつけてくだされ、ときには『ツッコミ』を入れないという選択も必要ですぞ！
+EN: Saori「Watch it, there's also times where you don't gotta＿"retort"!」
+HB: Saori「Cuidado, também há momentos em que você não precisa＿"retrucar"!」
+ES: 「¡Ojo, también hay momentos en los que＿no debes «contraatacar»!」
+PT: Mas tome cuidado: às vezes, também é preciso escolher não dar a "réplica"!
+ST: ok
+
+@47 fala id=1396 locutor=桐乃 alinh=id
+JP: なにゴチャゴチャ話してんの！？　この変態！　死んでよ！
+EN: Kirino「What are you mumbling about? You pervert! Just＿die already!」
+HB: Kirino「O que você está murmurando? Seu pervertido! Apenas＿morra logo!」
+ES: 「¿Qué estás murmurando? ¡Pervertido! ¡Solo＿muérete ya!」
+PT: Que tanto vocês tão cochichando aí?! Seu pervertido! Morre!
+ST: ok
+
+@50 fala id=5162 locutor=京介 alinh=id
+JP: お、落ち着け桐乃……これは誤解なんだ
+EN: Kyousuke「C-Calm down, Kirino... This is just a＿misunderstanding.」
+HB: Kyousuke「Acalme-se, Kirino... Isto é apenas um mal-entendido.」
+ES: 「C-Cálmate, Kirino... Esto es solo＿un malentendido.」
+PT: C-calma, Kirino... Isso é um mal-entendido.
+ST: ok
+
+@55 fala id=1397 locutor=桐乃 alinh=id
+JP: うっさい！　言い訳すんな！
+EN: Kirino「Shut up! Don't deny it!」
+HB: Kirino「Cale a boca! Não negue!」
+ES: 「¡Cállate! ¡No lo niegues!」
+PT: Cala a boca! Não vem com desculpa!
+ST: ok
+
+@59 narracao id=6065 alinh=id
+JP: 『ツッコミ』を入れてみたんだが……ぜんぜんダメじゃん
+EN: Although I tried to "retort" her, it looks like it didn't＿work at all.
+HB: Embora eu tenha tentado "retrucar" ela, parece que＿não funcionou.
+ES: Aunque intenté «contraatacarla», parece que＿no funcionó en absoluto.
+PT: Tentei dar uma "réplica"... mas não adiantou nada.
+ST: ok
+
+@60 fala id=16791 locutor=沙織 alinh=id
+JP: さすが京介氏！　見事なツッコミ！
+EN: Saori「As expected of Kyousuke-shi! A splendid retort!」
+HB: Saori「Como esperado de Kyousuke-shi! Um esplêndido rebate!」
+ES: 「¡Como era de esperar de Kyousuke-shi! ¡Un＿espléndido contraataque!」
+PT: Como esperado de Kyousuke-shi! Que réplica magnífica!
+ST: ok
+
+@61 fala id=16792 locutor=沙織 alinh=id
+JP: きりりん氏の怒りが和らぎましたぞ！
+EN: Saori「Kiririn-shi's wrath softened a little bit!」
+HB: Saori「A ira de Kiririn-shi diminuiu um pouco!」
+ES: 「¡La ira de Kiririn-shi se ha suavizado un poco!」
+PT: A ira de Kiririn-shi se abrandou!
+ST: ok
+
+@62 fala id=5163 locutor=京介 alinh=id
+JP: ええ！？　いまので和らいでたの！？
+EN: Kyousuke「Eh?! She calmed down just because of that?!」
+HB: Kyousuke「Eh?! Ela se acalmou só por causa disso?!」
+ES: 「¡¿Eh?! ¿Se calmó solo por eso?!」
+PT: Hein?! Aquilo abrandou alguma coisa?!
+ST: ok
+
+@63 fala id=5164 locutor=京介 alinh=id
+JP: わかるか、そんなもん！
+EN: Kyousuke「Who could understand such a thing?!」
+HB: Kyousuke「Quem poderia entender uma coisa dessas?!」
+ES: 「¡¿Quién podría entender algo así?!」
+PT: Como é que eu ia saber uma coisa dessas?!
+ST: ok
+
+@72 fala id=5165 locutor=京介 alinh=id
+JP: ……っ……
+EN: Kyousuke「.........」
+HB: Kyousuke「.........」
+ES: 「.........」
+PT: ......Ngh......
+ST: ok
+
+@78 fala id=1398 locutor=桐乃 alinh=id
+JP: 言い訳もできないんだ？
+EN: Kirino「You can't even deny it?」
+HB: Kirino「Você não pode nem mesmo negar?」
+ES: 「¿Ni siquiera puedes negarlo?」
+PT: Não consegue nem dar desculpa?
+ST: ok
+
+@79 narracao id=6066 alinh=id
+JP: し、しまった。タイミングを逃した……！
+EN: D-Damn! I missed my chance...!
+HB: Maldição! Eu perdi minha chance...!
+ES: ¡M-Maldición! ¡Perdí mi oportunidad...!
+PT: D-droga. Perdi o momento...!
+ST: ok
+
+@80 fala id=16793 locutor=沙織 alinh=id
+JP: 京介氏！　頑張ってくだされ！　『ツッコミ』！『ツッコミ』ですぞ！
+EN: Saori「Kyousuke-shi, hang in there! "Retort", "retort"!」
+HB: Saori「Kyousuke-shi, aguente firme! "Retruque", "retruque"!」
+ES: 「¡Kyousuke-shi, aguanta! ¡«Contraataca»,＿«contraataca»!」
+PT: Kyousuke-shi! Força! A "réplica"! A "réplica"!
+ST: ok
+
+@81 narracao id=6067 alinh=id
+JP: わかってるよ。ようし、次こそは……
+EN: I know. Okay, this time, I'll definitely...
+HB: Eu sei. Ok, desta vez, eu definitivamente...
+ES: Lo sé. De acuerdo, esta vez, definitivamente...
+PT: Eu sei. Muito bem, da próxima vez...
+ST: ok
+
+@85 fala id=1399 locutor=桐乃 alinh=id
+JP: で──見たの？
+EN: Kirino「Then, did you see them?」
+HB: Kirino「Então, você viu?」
+ES: 「Entonces, ¿los viste?」
+PT: E aí—você viu?
+ST: ok
+
+@86 fala id=5166 locutor=京介 alinh=id
+JP: は？
+EN: Kyousuke「Huh?」
+HB: Kyousuke「Hã?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@90 fala id=1400 locutor=桐乃 alinh=id
+JP: 見たのかっつってんの！
+EN: Kirino「I'm asking if you saw them!」
+HB: Kirino「Estou perguntando se você viu!」
+ES: 「¡Te pregunto si los viste!」
+PT: Tô perguntando se você viu!
+ST: ok
+
+@91 fala id=5167 locutor=京介 alinh=id
+JP: な、なにを！？
+EN: Kyousuke「S-Saw what?!」
+HB: Kyousuke「V-Viu o quê?!」
+ES: 「¡¿V-Vi qué?!」
+PT: V-vi o quê?!
+ST: ok
+
+@97 fala id=1401 locutor=桐乃 alinh=id
+JP: だから──く、黒いのの……ぱ、ぱんつ……
+EN: Kirino「You know...! That black one's... p-panties...」
+HB: Kirino「Você sabe...! Aquela calcinha... preta...」
+ES: 「¡Ya sabes...! Las... b-bragas de esa de negro...」
+PT: Tô falando... da c-calcinha... daquela de preto...
+NT: 黒いの (apelido de Kirino p/ Kuroneko) -> "a de preto".
+ST: ok
+
+@100 fala id=5168 locutor=京介 alinh=id
+JP: 見てね──よ！
+EN: Kyousuke「I didn't see them!」
+HB: Kyousuke「Eu não as vi!」
+ES: 「¡No las vi!」
+PT: Eu não vi naaada!
+ST: ok
+
+@106 fala id=1402 locutor=桐乃 alinh=id
+JP: 嘘つき！　見たんでしょ！？
+EN: Kirino「Liar! You saw!」
+HB: Kirino「Mentiroso! Você viu!」
+ES: 「¡Mentiroso! ¡Las viste!」
+PT: Mentiroso! Você viu, não viu?!
+ST: ok
+
+@107 fala id=5169 locutor=京介 alinh=id
+JP: ホントだって！　疑うなら場所変わろうぜ！　この位置からじゃ見えないってわかるから！
+EN: Kyousuke「It's true! We can switch positions if you don't＿believe me! Then you'll know I couldn't see them＿from here!」
+HB: Kyousuke「É verdade! Podemos trocar de posição se você não＿acredita em mim! Então você saberá que eu não＿poderia vê-las daqui!」
+ES: 「¡Es verdad! ¡Podemos cambiar de posición si＿no me crees! ¡Entonces sabrás que no podía verlas＿desde aquí!」
+PT: É verdade! Se não acredita, vamos trocar de lugar! Aí você vai ver que daqui não dá pra ver!
+ST: ok
+
+@108 fala id=16794 locutor=沙織 alinh=id
+JP: 試したでござるか？
+EN: Saori「You tried?」
+HB: Saori「Você tentou?」
+ES: 「¿Lo intentaste?」
+PT: Por acaso já fez o teste?
+ST: ok
+
+@109 fala id=5170 locutor=京介 alinh=id
+JP: おまえはもう黙ってろ！
+EN: Kyousuke「K-Keep your mouth shut already!」
+HB: Kyousuke「F-Fique de boca fechada!」
+ES: 「¡C-Cállate ya de una vez!」
+PT: Você, fica quieta de uma vez!
+ST: ok
+
+@113 fala id=1403 locutor=桐乃 alinh=id
+JP: ふん、あっそ、見てないんだ
+EN: Kirino「Hmm, that so? You didn't see them...」
+HB: Kirino「Hmm, isso sim? Você não as viu então...」
+ES: 「Hmm, ¿eso crees? No las viste...」
+PT: Hmpf, é mesmo? Então não viu.
+ST: ok
+
+@117 fala id=1404 locutor=桐乃 alinh=id
+JP: ばかじゃん、紛らわしいことすんなっつーの
+EN: Kirino「Aren't you stupid? Don't be so misleading.」
+HB: Kirino「Você é estúpido, não é? Não seja tão equivocado.」
+ES: 「¿No eres un estúpido? No seas tan engañoso.」
+PT: Que idiota. Para de fazer coisa que dá margem pra confusão, tá?
+ST: ok
+
+@118 fala id=16795 locutor=沙織 alinh=id
+JP: おお！　さすが京介氏！　きりりん氏の誤解が一つ解けたようですぞ！
+EN: Saori「Ohhh! Nice one, Kyousuke-shi! Looks like you fixed＿up the misunderstanding with Kiririn-shi!」
+HB: Saori「Ohhh! Boa, Kyousuke-shi! Parece que você consertou o＿mal-entendido com Kiririn-shi!」
+ES: 「¡Oooh! ¡Bien hecho, Kyousuke-shi! ¡Parece＿que arreglaste el malentendido con Kiririn-shi!」
+PT: Oh! Como esperado de Kyousuke-shi! Parece que um dos mal-entendidos de Kiririn-shi se desfez!
+ST: ok
+
+@119 fala id=5171 locutor=京介 alinh=id
+JP: え……？　いや、でもいま『ばかじゃん』って言われたぞ……？
+EN: Kyousuke「Eh? No, but I just got called "stupid"... Right?」
+HB: Kyousuke「Eh? Não, mas acabei de ser chamado de "estúpido"...＿Não é?」
+ES: 「¿Eh? No, pero me acaban de llamar＿«estúpido»... ¿Verdad?」
+PT: Hã...? Não, mas ela acabou de me chamar de "idiota"...?
+ST: ok
+
+@120 narracao id=6068 alinh=id
+JP: ホントに誤解解けたのかよ？
+EN: Did I really clear up the misunderstanding?
+HB: Será que eu realmente esclareci o mal-entendido?
+ES: ¿De verdad resolví el malentendido?
+PT: Será que o mal-entendido se desfez mesmo?
+ST: ok
+
+@126 fala id=5172 locutor=京介 alinh=id
+JP: っ……と……
+EN: Kyousuke「... Err...」
+HB: Kyousuke「...Err...」
+ES: 「... Eh...」
+PT: Ngh... é...
+ST: ok
+
+@127 narracao id=6069 alinh=id
+JP: し、しまった。タイミングを逃した……！
+EN: D-Damn! I missed my chance...!
+HB: D-Droga! Eu perdi minha chance...!
+ES: ¡M-Maldición! ¡Perdí mi oportunidad...!
+PT: D-droga. Perdi o momento...!
+ST: ok
+
+@133 fala id=1405 locutor=桐乃 alinh=id
+JP: やっぱ見たんだ！！　信じらんない！
+EN: Kirino「So you DID see them! Unbelievable!」
+HB: Kirino「Então você AS viu! Inacreditável!」
+ES: 「¡Entonces SÍ las viste! ¡Increíble!」
+PT: Então você viu mesmo!! Não acredito!
+ST: ok
+
+@134 fala id=3772 locutor=黒猫 alinh=id
+JP: ……先輩って、最低の屑ね
+EN: Kuroneko「...Senpai really is the worst kind of filth.」
+HB: Kuroneko「...O Senpai é realmente do pior tipo de obscenidade.」
+ES: 「...Senpai es realmente la peor clase de escoria.」
+PT: ......Você é mesmo o mais baixo dos vermes, senpai.
+NT: 先輩 mantido como "senpai".
+ST: ok
+
+@135 narracao id=6070 alinh=id
+JP: ……さんざんだぜ
+EN: That's harsh...
+HB: Isso é duro...
+ES: Eso es duro...
+PT: ......Que sufoco.
+ST: ok
+
+@141 fala id=1406 locutor=桐乃 alinh=id
+JP: ────最後に一つだけ、聞くから
+EN: Kirino「I'll ask you one final question.」
+HB: Kirino「Vou lhe fazer uma última pergunta.」
+ES: 「Te haré una última pregunta.」
+PT: ——Vou perguntar só mais uma coisa, a última.
+ST: ok
+
+@142 fala id=5173 locutor=京介 alinh=id
+JP: ……ごく
+EN: Kyousuke「*gulp*」
+HB: Kyousuke「*gulp*」
+ES: 「*trago*」
+PT: ......Glup.
+ST: ok
+
+@145 fala id=1407 locutor=桐乃 alinh=id
+JP: あんた、あたしがいない間、妹の友達を自分の部屋に連れ込んでたわけ？
+EN: Kirino「Did you bring my friends over to your room while I＿was gone?」
+HB: Kirino「Você trouxe minhas amigas para o seu quarto enquanto＿eu estive fora?」
+ES: 「¿Trajiste a mis amigas a tu cuarto mientras＿no estaba?」
+PT: Você... enquanto eu tava fora, ficava trazendo as amigas da sua irmã pro seu quarto?
+ST: ok
+
+@148 fala id=5174 locutor=京介 alinh=id
+JP: ち、違う
+EN: Kyousuke「I-I didn't...」
+HB: Kyousuke「Eu não...」
+ES: 「N-No lo hice...」
+PT: N-não.
+ST: ok
+
+@149 narracao id=6072 alinh=id
+JP: ……ツッコミ成功、か？
+EN: Did... the retort succeed?
+HB: A retaliação foi bem sucedida?
+ES: ¿El... contraataque funcionó?
+PT: ......A réplica funcionou?
+ST: ok
+
+@150 fala locutor=桐乃 alinh=seq
+JP: …………………………………………
+EN: Kirino「.........」
+HB: Kirino「.........」
+ES: 「.........」
+PT: ......................
+ST: ok
+
+@153 fala id=1408 locutor=桐乃 alinh=id
+JP: じゃあ、なんで今日、こいつらは自然にアンタの部屋に集まってたわけ？
+EN: Kirino「Then, why did those two spontaneously come into＿your room today?」
+HB: Kirino「Então, por que essas duas entraram espontaneamente＿no seu quarto hoje?」
+ES: 「Entonces, ¿por qué esas dos entraron＿espontáneamente a tu cuarto hoy?」
+PT: Então por que hoje essas duas vieram, todas naturais, se reunir no seu quarto?
+ST: ok
+
+@154 fala id=1409 locutor=桐乃 alinh=id
+JP: 黒いの、言ってたよね。『いつもこの部屋に集まっていた』──って
+EN: Kirino「The black one said it too: "We've always been＿gathering in this room".」
+HB: Kirino「A Kuroneko também disse: "Sempre estivemos nos＿reunindo neste quarto".」
+ES: 「La de negro también lo dijo: «Siempre nos＿hemos estado reuniendo en este cuarto».」
+PT: A de preto disse, não disse? "Sempre nos reuníamos neste quarto".
+ST: ok
+
+@158 fala id=3743 locutor=桐乃 alinh=id
+JP: ……どういうこと？　説明してよ
+EN: Kirino「...What does that mean? Explain yourself.」
+HB: Kirino「...O que isso significa? Explique-se.」
+ES: 「...¿Qué significa eso? Explícate.」
+PT: ......O que significa isso? Explica.
+ST: ok
+
+@159 fala id=5175 locutor=京介 alinh=id
+JP: うっ……うう……っ
+EN: Kyousuke「Er... Errr...」
+HB: Kyousuke「Er... Errr...」
+ES: 「Eh... Ehhh...」
+PT: Ugh... uuh...
+ST: ok
+
+@160 fala id=16796 locutor=沙織 alinh=id
+JP: い、いやいや！　きりりん氏！　拙者の話を聞いてくだされ！
+EN: Saori「N-No, not by any means! Kiririn-shi! Heed my words!」
+HB: Saori「N-Não, não de forma alguma! Kiririn-shi! Ouça＿minhas palavras!」
+ES: 「¡N-No, en absoluto! ¡Kiririn-shi! ¡Escucha mis＿palabras!」
+PT: N-não, não! Kiririn-shi! Ouça o que esta humilde pessoa tem a dizer!
+ST: ok
+
+@163 fala id=1410 locutor=桐乃 alinh=id
+JP: はあ？
+EN: Kirino「Huh?」
+HB: Kirino「Hã?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@164 fala id=16797 locutor=沙織 alinh=id
+JP: きりりん氏がいない間、京介氏は、それはもう──
+EN: Saori「When Kiririn-shi took her leave, Kyousuke-shi...」
+HB: Saori「Quando Kiririn-shi partiu, Kyousuke-shi...」
+ES: 「Cuando Kiririn-shi se fue, Kyousuke-shi...」
+PT: Enquanto Kiririn-shi esteve fora, Kyousuke-shi ficou, ah, mas ficou tão—
+ST: ok
+
+@165 fala id=16798 locutor=沙織 alinh=id
+JP: とてもとても寂しい想いをしていらっしゃったのです
+EN: Saori「...became really really lonely.」
+HB: Saori「...ficou realmente muito solitário.」
+ES: 「...se sintió muy, muy solo.」
+PT: —tão, tão solitário.
+ST: ok
+
+@166 fala id=16799 locutor=沙織 alinh=id
+JP: ですから拙者と黒猫氏が、落ち込んだ京介氏を元気づけるために、このお部屋に遊びに来ていたというわけでござる
+EN: Saori「For that reason, Kuroneko-shi and I decided to＿raise this desolate fellow's spirits by arriving to＿play!」
+HB: Saori「Por essa razão, Kuroneko-shi e eu decidimos levantar＿o espírito deste desolado companheiro chegando＿para jogar!」
+ES: 「¡Por esa razón, Kuroneko-shi y yo decidimos＿levantar el ánimo de este desolado individuo＿viniendo a jugar!」
+PT: Por isso, esta humilde pessoa e Kuroneko-shi vínhamos a este quarto para animar o abatido Kyousuke-shi, eis a verdade!
+ST: ok
+
+@167 fala id=16800 locutor=沙織 alinh=id
+JP: よろしいかっ？
+EN: Saori「Do you understand?」
+HB: Saori「Você entendeu?」
+ES: 「¿Entiendes?」
+PT: Compreendido?
+ST: ok
+
+@168 narracao id=6073 alinh=id
+JP: ……結局、沙織にフォローしてもらっちまった
+EN: ...In the end, Saori covered for me.
+HB: ...No final, Saori me cobriu.
+ES: ...Al final, Saori me cubrió.
+PT: ......No fim das contas, foi a Saori que teve que me dar cobertura.
+ST: ok
+
+@172 fala id=1411 locutor=桐乃 alinh=id
+JP: ……ふーん、あんた、あたしがいなくて……寂しかったんだ
+EN: Kirino「Hmm... You... You got lonely when I wasn't around...」
+HB: Kirino「Hmm... Você... Você se sentiu sozinho quando eu não＿estava por perto...」
+ES: 「Hmm... Tú... Te sentiste solo cuando no estaba...」
+PT: ......Hmm, quer dizer que você... se sentiu sozinho... sem mim.
+NT: Fala repetida em @195 (ramificação); mesma tradução.
+ST: ok
+
+@176 fala locutor=京介 alinh=seq
+JP: ……………………
+EN: Kyousuke「.........」
+HB: Kyousuke「.........」
+ES: 「.........」
+PT: ......................
+ST: ok
+
+@177 fala id=5176 locutor=京介 alinh=id
+JP: そうだ
+EN: Kyousuke「That's right!」
+HB: Kyousuke「Isso mesmo!」
+ES: 「¡Así es!」
+PT: Isso mesmo.
+ST: ok
+
+@181 fala id=1412 locutor=桐乃 alinh=id
+JP: ッ！？
+EN: Kirino「?!」
+HB: Kirino「?!」
+ES: 「?!」
+PT: !?
+ST: ok
+
+@183 fala id=5177 locutor=京介 alinh=id
+JP: だけど、これには理由があるんだ
+EN: Kyousuke「But, there's a reason for that.」
+HB: Kyousuke「Mas, há uma razão para isso.」
+ES: 「Pero, hay una razón para eso.」
+PT: Mas tem um motivo pra isso.
+ST: ok
+
+@188 fala id=1413 locutor=桐乃 alinh=id
+JP: はあ？
+EN: Kirino「Huh?」
+HB: Kirino「Hã?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@189 fala id=5178 locutor=京介 alinh=id
+JP: 沙織と黒猫は、おまえがいない間、俺が寂しがってるだろうと心配してくれたんだよ
+EN: Kyousuke「Saori and Kuroneko were worried that I'd be lonely＿without you around.」
+HB: Kyousuke「Saori e Kuroneko estavam preocupadas que eu me＿sentisse sozinha sem você por perto.」
+ES: 「Saori y Kuroneko se preocuparon de＿que estuviera solo sin ti.」
+PT: Saori e Kuroneko ficaram preocupadas que eu estivesse me sentindo sozinho sem você.
+ST: ok
+
+@190 fala id=5179 locutor=京介 alinh=id
+JP: それで、ちょくちょくここに遊びに来てくれてたんだ
+EN: Kyousuke「That's why they came to play so often.」
+HB: Kyousuke「É por isso que elas vieram jogar com tanta＿frequência.」
+ES: 「Por eso vinieron a jugar tan seguido.」
+PT: Por isso vinham aqui com frequência.
+ST: ok
+
+@191 fala id=5180 locutor=京介 alinh=id
+JP: なのにおまえが怒るのは、違うだろ？
+EN: Kyousuke「But in the end, you're still angry. Isn't that wrong?」
+HB: Kyousuke「Mas, no final, você ainda está com raiva. Isso não é＿errado?」
+ES: 「Pero al final, sigues enojada. ¿No está mal eso?」
+PT: E mesmo assim você fica brava? Não tá certo, né?
+ST: ok
+
+@195 fala id=1414 locutor=桐乃 alinh=id
+JP: ……ふーん、あんた、あたしがいなくて……寂しかったんだ
+EN: Kirino「Hmm... You... You got lonely when I wasn't around...」
+HB: Kirino「Hmm... Você... Você se sentiu sozinho quando eu não＿estava por perto...」
+ES: 「Hmm... Tú... Te sentiste solo cuando no estaba...」
+PT: ......Hmm, quer dizer que você... se sentiu sozinho... sem mim.
+ST: ok
+
+@208 fala id=1415 locutor=桐乃 alinh=id
+JP: ……キモ、どんだけシスコンなんだっての
+EN: Kirino「Disgusting... Just how much of a siscon are you...」
+HB: Kirino「Que nojo... O quanto você é um siscon...」
+ES: 「Qué asco... ¿Qué tan siscon eres...?」
+PT: ......Nojento. Até onde vai esse seu lado siscon, hein?
+ST: ok
+
+@215 fala id=1416 locutor=桐乃 alinh=id
+JP: ……キモ、どんだけシスコンなんだっての
+EN: Kirino「Disgusting, just how much of a siscon are you?」
+HB: Kirino「Que nojo, até que ponto você é um siscon?」
+ES: 「Qué asco, ¿qué tan siscon eres?」
+PT: ......Nojento. Até onde vai esse seu lado siscon, hein?
+ST: ok

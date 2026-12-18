@@ -1,0 +1,276 @@
+# CENA CKUR_0080A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・決意の捜索
+EN: Kuroneko Route · Search for Determination
+HB: Rota Kuroneko · Busca por Determinação
+ES: Ruta de Kuroneko · Búsqueda De La Determinación
+PT: Rota Kuroneko · Busca decidida
+ST: ok
+
+@19 fala id=15818 locutor=麻奈実 alinh=id
+JP: きょうちゃん、連休に何かあった？　今日は朝から疲れ切った様子じゃない
+EN: Manami「Kyou-chan, how did you spend your holidays? It＿seems that you were exhausted since morning.」
+HB: Manami「Kyou-chan, como você passou suas férias?＿Parece que você estava exausto desde a manhã.」
+ES: 「Kyou-chan, ¿cómo pasaste tus vacaciones? Parece＿que estuviste agotado desde la mañana.」
+PT: Kyou-chan, aconteceu alguma coisa no feriado? Hoje você parece exausto desde cedo.
+ST: ok
+
+@21 fala id=15819 locutor=麻奈実 alinh=id
+JP: それに、ちょっとしかめっ面……
+EN: Manami「Also, you seem to be scowling...」
+HB: Manami「Além disso, você parece estar carrancudo...」
+ES: 「Además, pareces estar frunciendo el ceño...」
+PT: E meio carrancudo...
+ST: ok
+
+@22 fala id=11167 locutor=京介 alinh=id
+JP: そんなことねーよ
+EN: Kyousuke「I'm doing no such thing.」
+HB: Kyousuke「Eu não estou assim.」
+ES: 「No estoy haciendo nada de eso.」
+PT: Nada disso.
+ST: ok
+
+@28 fala id=15820 locutor=麻奈実 alinh=id
+JP: やっぱりあったんじゃない。もしかして、黒猫さんのこと？
+EN: Manami「So I'm right. Could it be because of Kuroneko-san?」
+HB: Manami「Então estou certa. Poderia ser por causa de＿Kuroneko-san?」
+ES: 「Entonces estoy en lo cierto. ¿Podría ser por culpa＿de Kuroneko-san?」
+PT: Aconteceu, sim. Será que é a Kuroneko-san?
+ST: ok
+
+@29 narracao id=7589 alinh=id
+JP: こいつ、すっげー勘がいいな……
+EN: Her intuition is spot-on...
+HB: Sua intuição é perfeita...
+ES: Su intuición es certera...
+PT: Que intuição...
+ST: ok
+
+@35 fala id=15821 locutor=麻奈実 alinh=id
+JP: お休みの間、黒猫さんと連絡取れなかったの？
+EN: Manami「You didn't contact Kuroneko-san during the＿holidays?」
+HB: Manami「Você não entrou em contato com Kuroneko-san＿durante as férias?」
+ES: 「¿No contactaste a Kuroneko-san durante las vacaciones?」
+PT: Você não conseguiu falar com a Kuroneko-san no feriado?
+ST: ok
+
+@36 fala id=11168 locutor=京介 alinh=id
+JP: まーな。……あいつ、俺が一生懸命連絡を取ってるのに……
+EN: Kyousuke「Well yeah... That girl... Even though I tried very hard＿to contact her...」
+HB: Kyousuke「Bem, sim... Aquela garota... Mesmo que eu tenha＿tentado muito entrar em contato com ela...」
+ES: 「Bueno sí... Esa chica... Aunque me esforcé mucho＿por contactarla...」
+PT: Pois é. ......Eu tentando falar com ela de tudo quanto é jeito, e ela...
+ST: ok
+
+@38 fala id=15822 locutor=麻奈実 alinh=id
+JP: そっか……
+EN: Manami「I see...」
+HB: Manami「Entendo...」
+ES: 「Ya veo...」
+PT: Entendi...
+ST: ok
+
+@39 fala id=11169 locutor=京介 alinh=id
+JP: こうなった時に、あいつと同じ学校だっていうのは助かるわ。少なくとも校内では会うチャンスがあるんだからな
+EN: Kyousuke「Times like this, it's really great to be in the same＿school as her and having chances to meet her as＿long as we're in school.」
+HB: Kyousuke「Em tempos como este, é realmente ótimo estar na＿mesma escola que ela e ter chances de encontrá-la＿enquanto estivermos na escola.」
+ES: 「En momentos así, es realmente genial estar en la misma＿escuela que ella y tener oportunidades de verla mientras＿estemos en la escuela.」
+PT: Numa hora dessas, estudar na mesma escola que ela ajuda. Pelo menos dentro do colégio tem chance de encontrar.
+ST: ok
+
+@45 fala id=15823 locutor=麻奈実 alinh=id
+JP: ふふふ。きょうちゃんは、しっかりした先輩だねぇ～
+EN: Manami「Hehehe, Kyou-chan is really a capable senpai～」
+HB: Manami「Hehehe, Kyou-chan é realmente um senpai capaz～」
+ES: 「Jejeje, Kyou-chan es realmente un senpai capaz～」
+PT: Hehehe. Você é um veterano responsável, Kyou-chan~
+ST: ok
+
+@46 fala id=11170 locutor=京介 alinh=id
+JP: しっかりしてるならこんな苦労はしてねえよ
+EN: Kyousuke「I wouldn't be this tired if I was capable.」
+HB: Kyousuke「Eu não estaria tão cansado se fosse capaz.」
+ES: 「No estaría tan cansado si fuera capaz.」
+PT: Se eu fosse responsável, não ia estar nesse sufoco.
+ST: ok
+
+@52 fala id=15824 locutor=麻奈実 alinh=id
+JP: わたしはきょうちゃんのことも、黒猫さんのことも、応援してるから
+EN: Manami「I'll support both Kyou-chan and Kuroneko-san!」
+HB: Manami「Eu apoiarei Kyou-chan e Kuroneko-san!」
+ES: 「¡Apoyaré tanto a Kyou-chan como a Kuroneko-san!」
+PT: Eu tô torcendo por você, Kyou-chan, e pela Kuroneko-san também.
+ST: ok
+
+@53 fala id=11171 locutor=京介 alinh=id
+JP: そっか……ありがとうな
+EN: Kyousuke「Really now... Thanks.」
+HB: Kyousuke「Realmente agora... Obrigado.」
+ES: 「En serio... Gracias.」
+PT: Ah, é... valeu.
+ST: ok
+
+@54 fala id=11172 locutor=京介 alinh=id
+JP: じゃ、行ってくるわ
+EN: Kyousuke「Well then, I'm off.」
+HB: Kyousuke「Bem, então estou indo.」
+ES: 「Bueno entonces, me voy.」
+PT: Então, fui.
+ST: ok
+
+@60 fala id=15825 locutor=麻奈実 alinh=id
+JP: うん、がんばって
+EN: Manami「Yeah, good luck!」
+HB: Manami「Sim, boa sorte!」
+ES: 「¡Sí, buena suerte!」
+PT: Uhum, boa sorte.
+ST: ok
+
+@71 narracao id=7590 alinh=id
+JP: っつーわけで黒猫の教室に来たんだが……
+EN: And so I went to Kuroneko's classroom.
+HB: E então fui para a sala de aula de Kuroneko.
+ES: Y así fui al salón de Kuroneko.
+PT: E assim fui até a sala da Kuroneko, mas...
+ST: ok
+
+@78 fala id=11173 locutor=京介 alinh=id
+JP: いねえし……
+EN: Kyousuke「Looks like she isn't around...」
+HB: Kyousuke「Parece que ela não está por perto...」
+ES: 「Parece que no está por aquí...」
+PT: Não tá...
+ST: ok
+
+@79 narracao id=7591 alinh=id
+JP: どこ行ったんだ？　聞いてみるか……
+EN: Where did she go? Perhaps I should ask around...
+HB: Para onde ela foi? Talvez eu devesse perguntar＿por aí...
+ES: ¿A dónde fue? Quizás debería preguntar por ahí...
+PT: Aonde ela foi? Vou perguntar...
+ST: ok
+
+@80 fala id=11174 locutor=京介 alinh=id
+JP: なあ、そこの……ええと……
+EN: Kyousuke「Hey you, over there... uhh...」
+HB: Kyousuke「Ei você, aí... uhh...」
+ES: 「Oye tú, por allá... uhh...」
+PT: Ei, você aí... hum...
+ST: ok
+
+@81 fala id=18132 locutor=女生徒 alinh=id
+JP: は、はいっ？
+EN: Schoolgirl「Y-Yes?」
+HB: Schoolgirl「S-Sim?」
+ES: 「¿S-Sí?」
+PT: S-sim?
+ST: ok
+
+@82 fala id=11175 locutor=京介 alinh=id
+JP: あのさ、黒ね──五更って、どこ行ったか知ってる？
+EN: Kyousuke「Erm, do you know where Kurone-- Gokou went?」
+HB: Kyousuke「Erm, você sabe onde Kurone-- Gokou foi?」
+ES: 「Erm, ¿sabes a dónde fue Kurone-- Gokou?」
+PT: Escuta, você sabe aonde a Kurone— a Gokou foi?
+NT: 五更 = sobrenome verdadeiro da Kuroneko (Gokou Ruri).
+ST: ok
+
+@83 narracao id=7592 alinh=id
+JP: さすがにクラスメイトにゃ黒猫じゃ通じないものな……
+EN: I can't possibly call her Kuroneko in front of her＿classmates...
+HB: Eu não posso chamá-la de Kuroneko na frente de seus＿colegas de classe...
+ES: No puedo llamarla Kuroneko frente a sus compañeras de clase...
+PT: Pros colegas de classe, "Kuroneko" não ia significar nada...
+ST: ok
+
+@84 fala id=18133 locutor=女生徒 alinh=id
+JP: 五更さん、ですか……？
+EN: Schoolgirl「Gokou-san...?」
+HB: Schoolgirl「Gokou-san...?」
+ES: 「¿Gokou-san...?」
+PT: A Gokou-san...?
+ST: ok
+
+@85 fala id=18134 locutor=女生徒 alinh=id
+JP: えっと……チャイムが鳴って直ぐに、どこかに行っちゃいました
+EN: Schoolgirl「Umm, she disappeared as soon as the chime rang.」
+HB: Schoolgirl「Umm, ela desapareceu assim que o sinal tocou.」
+ES: 「Umm, desapareció en cuanto sonó el timbre.」
+PT: Hum... logo que o sinal tocou, ela saiu pra algum lugar.
+ST: ok
+
+@86 fala id=11176 locutor=京介 alinh=id
+JP: どこ行ったとかは、わかんねえ？
+EN: Kyousuke「So you don't have any idea where she went?」
+HB: Kyousuke「Então você não tem ideia de onde ela foi?」
+ES: 「¿Entonces no tienes idea de a dónde fue?」
+PT: Você não sabe pra onde?
+ST: ok
+
+@87 fala id=18135 locutor=女生徒 alinh=id
+JP: はい、すいません……
+EN: Schoolgirl「Yes, sorry...」
+HB: Schoolgirl「Sim, desculpe...」
+ES: 「Sí, lo siento...」
+PT: Não, desculpa...
+ST: ok
+
+@88 fala id=11177 locutor=京介 alinh=id
+JP: そっか。ありがとう
+EN: Kyousuke「I see, thanks.」
+HB: Kyousuke「Entendo, obrigado.」
+ES: 「Ya veo, gracias.」
+PT: Ah, tá. Obrigado.
+ST: ok
+
+@89 fala id=18136 locutor=女生徒 alinh=id
+JP: あ、でも……
+EN: Schoolgirl「Ah, however...」
+HB: Schoolgirl「Ah, porém...」
+ES: 「Ah, sin embargo...」
+PT: Ah, mas...
+ST: ok
+
+@90 fala id=11178 locutor=京介 alinh=id
+JP: えっ？
+EN: Kyousuke「Eh?」
+HB: Kyousuke「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@91 fala id=18137 locutor=女生徒 alinh=id
+JP: 三年生の先輩が探しに来たらもう二度と【教室】へは来ないでって伝えてと頼まれました
+EN: Schoolgirl「I was told that if a third year senpai were to come,＿tell him to "never come look for me in this＿【Classroom】 again."」
+HB: Schoolgirl「Foi-me dito que se um senpai do terceiro ano vier,＿diga a ele para "nunca mais vir me procurar nesta＿【Sala de Aula】".」
+ES: 「Me dijeron que si un senpai de tercer año viniera, le dijera＿que «nunca venga a buscarme a este 【Salón】 otra vez».」
+PT: Ela pediu pra avisar que, se um veterano do terceiro ano viesse procurar, era pra ele nunca mais vir à 【Sala de aula】.
+NT: 【教室】 [provisório]: 'Sala de aula' (palavra-chave O.R.E.).
+ST: ok
+
+@100 fala id=11179 locutor=京介 alinh=id
+JP: あ、あのやろう……人をコケにするのが、ホンットーにうめーな
+EN: Kyousuke「T-That girl... She sure has a way to make a fool out＿of someone.」
+HB: Kyousuke「A-Aquela garota... Ela com certeza sabe fazer＿alguém de tolo.」
+ES: 「E-Esa chica... Seguro que tiene una manera de hacer＿el ridículo a alguien.」
+PT: E-essa aí... é boa mesmo em fazer os outros de bobo.
+ST: ok
+
+@101 narracao id=7593 alinh=id
+JP: クラスメートにそんな伝言頼むとか、どーなんだよ？　あらぬ誤解を生むだろうが
+EN: Why did she tell a fellow classmate that? Won't this＿cause a misunderstanding?
+HB: Por que ela disse isso a um colega de classe?＿Isso não causará um mal-entendido?
+ES: ¿Por qué le dijo eso a una compañera de clase? ¿No causará＿esto un malentendido?
+PT: Pedir um recado desses pra uma colega de classe? Vai dar margem a mal-entendido.
+ST: ok
+
+@102 narracao id=7594 alinh=id
+JP: まったく……あいつは……絶対に捕まえてやるからな
+EN: Good grief... That girl... I absolutely have to get a＿hold of her.
+HB: Minha Nossa... Aquela garota... Eu absolutamente＿tenho que entrar em contato com ela.
+ES: Por Dios... Esa chica... Tengo que darle alcance sí o sí.
+PT: Francamente... aquela lá... eu vou pegar ela de qualquer jeito.
+ST: ok

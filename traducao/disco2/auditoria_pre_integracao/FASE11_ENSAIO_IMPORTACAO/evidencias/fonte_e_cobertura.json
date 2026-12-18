@@ -1,0 +1,43 @@
+{
+ "linhas": 2567,
+ "chaves_distintas": 2567,
+ "sha256_arquivo": "86da9bd2c7d5ac03c9eddd9247b104801f9c99c08b0a1d352ba828ac517963df",
+ "pre_verificacao_problemas": [],
+ "origem": {
+  "Claude2": 2094,
+  "externa232": 192,
+  "Codex": 281
+ },
+ "categorias": {
+  "SEM EVIDÊNCIA INDIVIDUAL SUFICIENTE": 2290,
+  "COM REVISÃO LINGUÍSTICA DOCUMENTADA": 17,
+  "RESERVADA PARA REVISÃO HUMANA ESPECIALIZADA": 260
+ },
+ "grupos_07nov": {
+  "VERIFICADA": 2293,
+  "CORRECAO_AGUARDANDO_DECISAO": 14,
+  "SEM_REVISAO_LINGUISTICA": 260
+ },
+ "grupo_x_categoria": {
+  "CORRECAO_AGUARDANDO_DECISAO × COM REVISÃO LINGUÍSTICA DOCUMENTADA": 14,
+  "SEM_REVISAO_LINGUISTICA × RESERVADA PARA REVISÃO HUMANA ESPECIALIZADA": 260,
+  "VERIFICADA × COM REVISÃO LINGUÍSTICA DOCUMENTADA": 3,
+  "VERIFICADA × SEM EVIDÊNCIA INDIVIDUAL SUFICIENTE": 2290
+ },
+ "aprovacao_humana_nas_fontes": {
+  "COBERTURA_AUDITORIA.aprovacao_para_integracao": {
+   "NÃO APROVADA": 2562,
+   "NÃO APROVADA — bloqueio técnico": 5
+  },
+  "COBERTURA_REVISAO_JP_PT.aprovacao_humana (303)": {
+   "NÃO": 303
+  },
+  "pendentes.tsv estado": {
+   "PENDENTE DE TRADUÇÃO EXTERNA": 2567
+  },
+  "APROVACOES.tsv existe": false
+ },
+ "estado": {
+  "AGUARDANDO REVISÃO": 2567
+ }
+}

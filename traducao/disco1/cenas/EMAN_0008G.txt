@@ -1,0 +1,213 @@
+# CENA EMAN_0008G
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 麻奈実編・女の子としての魅力
+EN: Manami Route · A Girl's Charm
+HB: Rota Manami · O charme de uma garota
+ES: Ruta de Manami · El Encanto De Una Chica
+PT: Rota Manami · O charme de uma garota
+NT: reaproveitado de EMAN_0005G@1
+ST: ok
+
+@24 fala id=15906 locutor=麻奈実 alinh=id
+JP: ど、どうしろって言われても……。わ、わたしもわかんなくなって……！
+EN: Manami「E-Even if you say that... I-I'm not sure either...!」
+HB: Manami「M-Mesmo que você diga isso... E-eu também não＿tenho certeza...!」
+ES: 「I-Incluso si dices eso... ¡Y-Yo tampoco estoy segura...!」
+PT: M-mesmo você perguntando o que eu quero... e-eu também não sei mais...!
+ST: ok
+
+@25 fala id=15907 locutor=麻奈実 alinh=id
+JP: うう～。お、おかあさん……
+EN: Manami「Waahh～～ M-Mommy～～」
+HB: Manami「Waahh～～ M-Mamãe～～」
+ES: 「Waahh～～ ¡¡M-Mami～～」
+PT: Uuu～. M-mamãe...
+ST: ok
+
+@26 narracao id=8614 alinh=id
+JP: いかん！　緊張の度が過ぎて麻奈実が仲間を呼び始めたじゃねえか！
+EN: Oh no!  Manami got so nervous, she started calling＿for help!
+HB: Oh não! Manami ficou tão nervosa que começou a＿pedir ajuda!
+ES: ¡Oh no! Manami se puso tan nerviosa, ¡que empezó a pedir＿ayuda!
+PT: Droga! O nervosismo passou do limite e a Manami começou a chamar reforços!
+NT: 仲間を呼ぶ = 'chamar reforços' (monstro de RPG).
+ST: ok
+
+@27 fala id=15908 locutor=麻奈実 alinh=id
+JP: はぅ～、はぅ～
+EN: Manami「Sob～ Sob～」
+HB: Manami「Sniff～ Sniff～」
+ES: 「Sob～ Sob～」
+PT: Hau～, hau～
+ST: ok
+
+@28 narracao id=8616 alinh=id
+JP: な、なんだ？
+EN: N-Now what?
+HB: E-E agora?
+ES: ¿Y-Ahora qué?
+PT: Q-que foi?
+ST: ok
+
+@29 fala id=15909 locutor=麻奈実 alinh=id
+JP: よ、よしっ
+EN: Manami「A-Alright.」
+HB: Manami「T-Tudo bem.」
+ES: 「A-Está bien.」
+PT: P-pronto.
+ST: ok
+
+@30 narracao id=8617 alinh=id
+JP: 何かを決断した？
+EN: She made up her mind?
+HB: Ela se decidiu?
+ES: ¿Se decidió?
+PT: Ela decidiu alguma coisa?
+ST: ok
+
+@31 fala id=11929 locutor=京介 alinh=id
+JP: ど、どうした麻奈実？
+EN: Kyousuke「W-What's wrong, Manami?」
+HB: Kyousuke「O-O que foi, Manami?」
+ES: 「¿Q-Qué pasa, Manami?」
+PT: O-o que foi, Manami?
+ST: ok
+
+@36 fala id=11930 locutor=京介 alinh=id
+JP: え……
+EN: Kyousuke「Huh...?」
+HB: Kyousuke「Huh...?」
+ES: 「¿Huh...?」
+PT: Hã...
+ST: ok
+
+@37 narracao id=8618 alinh=id
+JP: どうしたらいいのかとオロオロしていると、麻奈実は何故か鞄からマスコットを取り出しそれに向かって──
+EN: Bewildered and not knowing what to do, she takes a＿doll out of her bag and puts it in front of her face.
+HB: Desnorteada e sem saber o que fazer, ela tira＿uma boneca da bolsa e a coloca diante do rosto.
+ES: Desconcertada y sin saber qué hacer, saca un muñeco de＿su bolso y lo pone frente a su cara.
+PT: Enquanto eu ficava sem saber o que fazer, a Manami, sei lá por quê, tirou um mascote da bolsa e, olhando pra ele—
+ST: ok
+
+@38 fala id=15910 locutor=麻奈実 alinh=id
+JP: ふぁいとー。げんきだしていこー。いつものじぶんでいいんだぞ？
+EN: Manami「Fight! It's alright～ Just be yourself～」
+HB: Manami「Lute! Está tudo bem～ Apenas seja você mesma～」
+ES: 「¡Ánimo! Está bien～ ¡Solo sé tú misma～」
+PT: "Força. Vamos com ânimo. Pode ser você mesma, tá?"
+ST: ok
+
+@39 fala id=11931 locutor=京介 alinh=id
+JP: ……はい？
+EN: Kyousuke「...What?」
+HB: Kyousuke「...O que?」
+ES: 「...¿Qué?」
+PT: ......Hein?
+NT: reaproveitado de CKUR_0125T@43
+ST: ok
+
+@40 narracao id=8619 alinh=id
+JP: その人形に向かって話しかけた……
+EN: She started talking to the doll...
+HB: Ela começou a falar com a boneca...
+ES: Empezó a hablarle al muñeco...
+PT: começou a falar com o boneco...
+ST: ok
+
+@44 fala id=15911 locutor=麻奈実 alinh=id
+JP: うんっ。もうへいきだよ……ごめんねえ、きょうちゃん
+EN: Manami「Yes, I'm okay now. Sorry about that, Kyou-chan～」
+HB: Manami「Sim, estou bem agora. Desculpe por isso,＿Kyou-chan～」
+ES: 「Sí, ya estoy bien ahora. Lo siento por eso, Kyou-chan～」
+PT: Uhum. Já tô bem... desculpa, Kyou-chan.
+ST: ok
+
+@45 fala id=11932 locutor=京介 alinh=id
+JP: おまえ、今のは……？
+EN: Kyousuke「What was that just now...?」
+HB: Kyousuke「O que foi isso agora...?」
+ES: 「¿Qué fue eso hace un momento...?」
+PT: Você, isso agora...?
+ST: ok
+
+@46 fala id=15912 locutor=麻奈実 alinh=id
+JP: うん。いま、もでる業界で流行っているおまじないなんだって。あやせちゃんがよく緊張したときにこうしてるって
+EN: Manami「Ah, it's a good luck charm that's popular in the＿model world right now. Ayase told me that she does＿this when she is nervous.」
+HB: Manami「Ah, é um amuleto de boa sorte que é popular no＿mundo das modelos agora. Ayase me disse que faz＿isso quando está nervosa.」
+ES: 「Ah, es un amuleto de la suerte que es popular en el mundo＿del modelaje ahora mismo. Ayase me dijo que hace esto＿cuando está nerviosa.」
+PT: Uhum. Dizem que é uma simpatia que tá na moda no meio das modelos. A Ayase-chan faz isso quando fica nervosa.
+ST: ok
+
+@47 fala id=11933 locutor=京介 alinh=id
+JP: あ、そう……。まあ……大事がなくて良かったわ
+EN: Kyousuke「Aaah... Yeah... It's good that it wasn't something＿more serious...」
+HB: Kyousuke「Aaah... É... Ainda bem que não foi algo mais＿sério...」
+ES: 「Aaah... Sí... Es bueno que no fuera algo más serio...」
+PT: Ah, é... Bom... que bom que não foi nada grave.
+ST: ok
+
+@48 narracao id=8620 alinh=id
+JP: これ、あやせはおそらく撮影前とかに、自分をリラックスさせるために、誰もいないの確認してからやってるんだろうよ……
+EN: That's probably what Ayase does to relax before＿photoshoots... after confirming no one's around,＿that is...
+HB: Isso é provavelmente o que Ayase faz para relaxar＿antes das sessões de fotos... depois de confirmar＿que não há ninguém por perto, isso é...
+ES: Eso es probablemente lo que Ayase hace para relajarse antes＿de las sesiones de fotos... después de confirmar que no hay＿nadie alrededor, eso es...
+PT: A Ayase provavelmente faz isso antes das sessões de fotos, pra relaxar, depois de conferir que não tem ninguém por perto...
+ST: ok
+
+@49 fala id=15913 locutor=麻奈実 alinh=id
+JP: うん、ありがとね
+EN: Manami「Yeah, thank you.」
+HB: Manami「Sim, obrigada.」
+ES: 「Sí, gracias.」
+PT: Uhum, obrigada.
+ST: ok
+
+@50 fala id=11934 locutor=京介 alinh=id
+JP: 俺はもう少しで……
+EN: Kyousuke「I had almost...」
+HB: Kyousuke「Eu tinha quase...」
+ES: 「Casi había...」
+PT: Eu, mais um pouco, ia...
+ST: ok
+
+@51 fala id=15914 locutor=麻奈実 alinh=id
+JP: え？　もう少しで……なに？
+EN: Manami「Huh?  Almost... what?」
+HB: Manami「Hã? Quase... o quê?」
+ES: 「¿Huh? ¿Casi... qué?」
+PT: Hã? Mais um pouco... o quê?
+ST: ok
+
+@52 fala id=11935 locutor=京介 alinh=id
+JP: いや、おまえが卒倒しそうだったからな……抱き留めてやろうかと思って
+EN: Kyousuke「No, you seemed like you were about to faint so... I＿was thinking that I had to catch you.」
+HB: Kyousuke「Não, você parecia prestes a desmaiar, então...＿Eu estava pensando que tinha que te segurar.」
+ES: 「No, parecías a punto de desmayarte así que... estaba＿pensando que tenía que atraparte.」
+PT: Não, é que você parecia que ia desmaiar... aí pensei em te segurar nos braços.
+ST: ok
+
+@53 fala id=15915 locutor=麻奈実 alinh=id
+JP: え！　そ、そ、それって、あ、あの
+EN: Manami「Eh! T-T-That means, um, that is...」
+HB: Manami「Eh! I-I-Isso significa, hum, isso é...」
+ES: 「¡Eh! E-E-Eso significa, um, eso es...」
+PT: Hã! I-i-isso, é, é que...
+ST: ok
+
+@54 fala id=11936 locutor=京介 alinh=id
+JP: ……それ以上先は言わなくていいから
+EN: Kyousuke「You don't have to say any more.」
+HB: Kyousuke「Você não precisa dizer mais nada.」
+ES: 「No tienes que decir nada más.」
+PT: ......Não precisa dizer mais nada.
+ST: ok
+
+@55 fala id=15916 locutor=麻奈実 alinh=id
+JP: で、でも……！
+EN: Manami「B-But...!」
+HB: Manami「M-Mas...!」
+ES: 「¡P-Pero...!」
+PT: M-mas...!
+ST: ok

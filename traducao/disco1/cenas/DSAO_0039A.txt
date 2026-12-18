@@ -1,0 +1,345 @@
+# CENA DSAO_0039A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・成功事例でござる
+EN: Saori Route ・ Success Story
+HB: Rota Saori ・ História de sucesso
+ES: Ruta de Saori · Historia De Éxito
+PT: Rota Saori · Do caso de sucesso
+ST: ok
+
+@23 fala id=18103 locutor=沙織 alinh=id
+JP: ……京介氏の仰ることはわからなくもないのですが
+EN: Saori「...It's not that I don't understand what you're saying,＿but...」
+HB: Saori「...Não é que eu não entenda o que você está＿dizendo, mas...」
+ES: 「...No es que no entienda lo que dices, pero...」
+PT: ......Até entendo o que Kyousuke-shi diz, mas...
+ST: ok
+
+@29 fala id=18104 locutor=沙織 alinh=id
+JP: 失礼を承知で申し上げると、今の京介氏の言葉には、説得力が欠けているでござる
+EN: Saori「It may be rude, but your speech is really lacking＿persuasive power.」
+HB: Saori「Pode ser rude, mas seu discurso é realmente＿carente de poder persuasivo.」
+ES: 「Puede ser grosero, pero tu discurso carece de poder＿de persuasión.」
+PT: Perdoe a franqueza, mas as palavras de Kyousuke-shi, agora, carecem de poder de convencimento.
+ST: ok
+
+@31 narracao alinh=seq
+JP: くっ……
+EN: Guh...
+HB: Guh...
+ES: Guh...
+PT: Ngh...
+ST: ok
+
+@32 narracao id=8192 alinh=id
+JP: ここは起死回生の一言にかけてみるか？
+EN: Can I say something that can recover from this?
+HB: Posso dizer algo que possa se recuperar disso?
+ES: ¿Puedo decir algo que pueda recuperarme de esto?
+PT: Será que aposto tudo numa frase pra virar o jogo?
+ST: ok
+
+@33 fala id=15437 locutor=京介 alinh=id
+JP: あ……っと……その……
+EN: Kyousuke「Ah... Hm... Err...」
+HB: Kyousuke「Ah... Hm... Err...」
+ES: 「Ah... Hm... Em...」
+PT: Ah... é... bom...
+ST: ok
+
+@34 fala id=18105 locutor=沙織 alinh=id
+JP: まあ、でも……
+EN: Saori「Well, anyway...」
+HB: Saori「Bom, de qualquer forma...」
+ES: 「Bueno, de todos modos...」
+PT: Bem, mas...
+ST: ok
+
+@41 fala id=15438 locutor=京介 alinh=id
+JP: 俺が言ってることが支離滅裂なのはわかってる
+EN: Kyousuke「I know that what I said was incoherent.」
+HB: Kyousuke「Eu sei que o que eu disse foi incoerente.」
+ES: 「Sé que lo que dije fue incoherente.」
+PT: Eu sei que o que eu tô falando tá sem pé nem cabeça.
+ST: ok
+
+@42 fala id=15439 locutor=京介 alinh=id
+JP: でも、聞いて欲しいんだよ。少しでも可能性があるなら、それにかけてみたいんだ
+EN: Kyousuke「But, I would like you to listen. If there's even a small＿chance, I would still want to try.」
+HB: Kyousuke「Mas, eu gostaria que você ouvisse. Se houver uma＿pequena chance, eu ainda gostaria de tentar.」
+ES: 「Pero, me gustaría que escuches. Si hay incluso una pequeña＿posibilidad, todavía querría intentarlo.」
+PT: Mas quero que você escute. Se tem a menor chance, eu quero apostar nela.
+ST: ok
+
+@44 fala id=18106 locutor=沙織 alinh=id
+JP: 京介氏……
+EN: Saori「Kyousuke-shi...」
+HB: Saori「Kyousuke-shi...」
+ES: 「Kyousuke-shi...」
+PT: Kyousuke-shi...
+NT: reaproveitado de DSAO_0010A@54
+ST: ok
+
+@52 fala id=17462 locutor=沙織 alinh=id
+JP: ……そこまで言うなら京介氏
+EN: Saori「...If that's the case, Kyousuke-shi.」
+HB: Saori「...Se for esse o caso, Kyousuke-shi.」
+ES: 「...Si ese es el caso, Kyousuke-shi.」
+PT: ......Se insiste tanto, Kyousuke-shi,
+ST: ok
+
+@53 fala id=17463 locutor=沙織 alinh=id
+JP: きりりん氏のお友達のあやせ氏について詳しく
+EN: Saori「Please explain further about Kiririn-shi's friend,＿Ayase-shi.」
+HB: Saori「Por favor, explique mais sobre a amiga de＿Kiririn-shi, Ayase-shi.」
+ES: 「Por favor, explica más sobre la amiga de Kiririn-shi,＿Ayase-shi.」
+PT: conte-me em detalhes sobre Ayase-shi, a amiga de Kiririn-shi.
+ST: ok
+
+@54 fala id=13170 locutor=京介 alinh=id
+JP: ……おう
+EN: Kyousuke「...Okay.」
+HB: Kyousuke「...Ok.」
+ES: 「...Está bien.」
+PT: ......Tá.
+NT: reaproveitado de AKYO_0061A@94 (havia 3 versões)
+ST: ok
+
+@55 narracao id=8193 alinh=id
+JP: ラブリーマイエンジェルあやせたんのことなら、俺に任せとけ
+EN: If it's about my Lovely Angel Ayase, then leave it to＿me.
+HB: Se é sobre minha adorável anja Ayase,＿então deixe comigo.
+ES: Si se trata de mi Amada Angel Ayase, déjamelo a mí.
+PT: Se é sobre a minha Lovely My Angel Ayase-tan, deixa comigo.
+NT: ラブリーマイエンジェルあやせたん (bordão do Kyousuke).
+ST: ok
+
+@67 narracao id=8194 alinh=id
+JP: ──つうわけで、俺は桐乃とあやせの間にあったことを懇切丁寧に説明した
+EN: ...So, I properly explained the on-goings between＿Kirino and Ayase.
+HB: ...Então, eu expliquei adequadamente o que estava＿acontecendo entre Kirino e Ayase.
+ES: ...Así que, expliqué apropiadamente lo que sucedía entre＿Kirino y Ayase.
+PT: —E assim, expliquei tim-tim por tim-tim o que aconteceu entre a Kirino e a Ayase.
+ST: ok
+
+@68 narracao id=8195 alinh=id
+JP: 具体的には、桐乃が親友のあやせにオタバレしてしまったこと
+EN: Basically, the incident where Ayase found out about＿Kirino being an otaku.
+HB: Basicamente, o incidente em que Ayase descobriu que＿Kirino era uma otaku.
+ES: Básicamente, el incidente donde Ayase se enteró de＿que Kirino era otaku.
+PT: Concretamente: a Ayase, melhor amiga da Kirino, descobriu que ela era otaku.
+ST: ok
+
+@69 narracao id=8196 alinh=id
+JP: そして、桐乃があやせから絶交を突き付けられたことだ
+EN: And that Ayase wanted to break off contact with＿Kirino.
+HB: E que Ayase queria cortar contato com Kirino.
+ES: Y que Ayase quería cortar contacto con Kirino.
+PT: E a Ayase anunciou pra Kirino que tava rompendo a amizade.
+ST: ok
+
+@70 narracao id=8197 alinh=id
+JP: あやせは、桐乃とは違ってごく普通の女子中学生
+EN: Ayase, unlike Kirino, was a normal middle school＿girl.
+HB: Ayase, ao contrário de Kirino, era uma garota normal＿do ensino médio.
+ES: Ayase, a diferencia de Kirino, era una chica de secundaria＿normal.
+PT: A Ayase, ao contrário da Kirino, é uma aluna do fundamental das mais comuns.
+ST: ok
+
+@71 narracao id=8198 alinh=id
+JP: 美少女フィギュアにハァハァしたり、小さな女の子が出てくるアニメに夢中になるオタクは『キモイ』以外の何者にも映らないだろう
+EN: She probably can't view otakus who lust after girl＿figures and immerse themselves in little girl anime＿as anything but gross.
+HB: Ela provavelmente não consegue ver os otakus que＿cobiçam figuras femininas e mergulham em animes＿de menininhas como algo que não seja nojento.
+ES: Probablemente no puede ver a los otakus que lujurian por＿figuras de chicas y se sumergen en anime de niñas pequeñas＿como otra cosa que repugnantes.
+PT: Pra ela, otaku que fica ofegante com figure de garota bonita ou vidrado em anime de menininhas não deve passar de algo "nojento".
+ST: ok
+
+@72 narracao id=8199 alinh=id
+JP: しかし、あやせのオタクへの嫌悪感は、そんじょそこらのものとは比較にならないレベルだった
+EN: Furthermore, Ayase's disgust for otakus is at an＿incomparably high level.
+HB: Além disso, o desgosto de Ayase por otakus está em＿um nível incomparavelmente alto.
+ES: Además, el asco de Ayase por los otakus está a un nivel＿incomparablemente alto.
+PT: Mas a aversão da Ayase a otakus tava num nível incomparável com o de qualquer um por aí.
+ST: ok
+
+@73 narracao id=8200 alinh=id
+JP: それもそのはず、彼女の母親はＰＴＡの会長を務め、定期的に会合を開いてゲームやアニメの規制に働きかけていたのだ
+EN: This is understandable, as her mother is working as＿a PTA leader, who regularly launches meetings to＿discuss regulations against games and anime.
+HB: Isso é compreensível, já que sua mãe trabalha como＿líder do PTA, que regularmente realiza reuniões para＿discutir regulamentos contra jogos e anime.
+ES: Esto es comprensible, ya que su madre trabaja como líder＿de la PTA, que lanza regularmente reuniones para discutir＿regulaciones contra los juegos y el anime.
+PT: Não é pra menos: a mãe dela é presidente da APM, a associação de pais e mestres, e faz reuniões periódicas pela regulamentação de games e anime.
+NT: ＰＴＡ = associação de pais e mestres.
+ST: ok
+
+@74 narracao id=8201 alinh=id
+JP: テレビのコメンテーターや、お堅いジャーナリストの糾弾を真正面から受け取ったあやせのオタク《論旨：ろんし》は、並のものではなかった
+EN: Receiving the full blast of TV commentators and＿stubborn journalists blaming otakus, it's no wonder＿Ayase doesn't just have a simple opinion.
+HB: Recebendo a explosão total de comentaristas de TV e＿jornalistas teimosos culpando os otakus, não é de＿admirar que Ayase não tenha só uma opinião simples.
+ES: Recibiendo la ráfaga completa de comentaristas de TV＿y periodistas tercos culpando a los otakus, no es de extrañar＿que Ayase no tenga una simple opinión.
+PT: Absorvendo de frente as acusações de comentaristas de TV e jornalistas sisudos, a Ayase tinha uma visão nada comum dos otakus.
+ST: ok
+
+@75 narracao id=8202 alinh=id
+JP: 特にあやせは、通称『シスカリ事件』と呼ばれる事件について嫌悪感を抱いているようだった
+EN: Ayase's disgust is especially fueled by the event＿known as the "Siscaly Incident".
+HB: O desgosto de Ayase é especialmente alimentado pelo＿evento conhecido como o "Incidente Siscaly".
+ES: El asco de Ayase se alimenta especialmente por el evento＿conocido como el «Incidente Siscaly».
+PT: Em especial, a Ayase parecia ter aversão ao chamado "Caso Siscaly".
+ST: ok
+
+@76 narracao id=8203 alinh=id
+JP: この事件は、シスカリの影響を受け、ゲームの真似をした男が女の子を感電死させそうになったというものだ
+EN: In that event, a male electrocuted a female to death＿in an attempt to imitate Siscaly after getting＿influenced by it.
+HB: Nesse caso, um homem eletrocutou uma mulher até a＿morte na tentativa de imitar Siscaly após ser＿influenciado por ele.
+ES: En ese evento, un hombre electrocutó a una mujer hasta＿la muerte en un intento de imitar a Siscaly después de ser＿influenciado por ello.
+PT: Nesse caso, um homem, influenciado por Siscaly, imitou o game e quase matou uma garota eletrocutada.
+NT: EN errou: 感電死させそうになった = quase matou (não matou).
+ST: ok
+
+@77 narracao id=8204 alinh=id
+JP: だが、結局その事件の真相は、オタクバッシングにマスコミが乗っかったものだった
+EN: However, the truth was that the incident was being＿used by the media to put blame on otakus.
+HB: No entanto, a verdade é que o incidente estava sendo＿usado pela mídia para culpar os otakus.
+ES: Sin embargo, la verdad era que los medios estaban usando＿el incidente para echarle la culpa a los otakus.
+PT: Mas, no fim, a verdade é que a imprensa tinha embarcado na onda de ataques aos otakus.
+ST: ok
+
+@78 narracao id=8205 alinh=id
+JP: もちろん、オタクが全部正義だと言うつもりは無い
+EN: Of course, I don't mean that otakus are completely＿innocent.
+HB: Claro, não quero dizer que os otakus sejam＿completamente inocentes.
+ES: Por supuesto, no quiero decir que los otakus sean＿completamente inocentes.
+PT: Claro, não tô dizendo que os otakus sejam a justiça em pessoa.
+ST: ok
+
+@79 narracao id=8206 alinh=id
+JP: しかし、オタクが世間に悪影響を与えているという解釈は、必ずしも正解じゃ無いのだ
+EN: However, the argument that otakus are a negative＿influence on society is not necessarily correct.
+HB: No entanto, o argumento de que os otakus são uma＿influência negativa na sociedade não é＿necessariamente correto.
+ES: Sin embargo, el argumento de que los otakus son＿una influencia negativa en la sociedad no es necesariamente＿correcto.
+PT: Mas a ideia de que os otakus fazem mal à sociedade não é necessariamente correta.
+ST: ok
+
+@94 fala id=13171 locutor=京介 alinh=id
+JP: こうして誤解を解き、紆余曲折あってあやせは桐乃との友情を取り戻したってわけだ
+EN: Kyousuke「By explaining the misunderstanding, after a few＿twists and turns, Ayase's friendship with Kirino＿returned to normal.」
+HB: Kyousuke「Ao explicar o mal-entendido, após algumas＿reviravoltas, a amizade de Ayase com Kirino＿voltou ao normal.」
+ES: 「Al explicar el malentendido, después de algunos giros＿y vueltas, la amistad de Ayase con Kirino volvió a＿la normalidad.」
+PT: Assim, desfazendo o mal-entendido, depois de muitas idas e vindas, a Ayase recuperou a amizade com a Kirino.
+ST: ok
+
+@95 fala id=17464 locutor=沙織 alinh=id
+JP: なるほどなるほど……
+EN: Saori「I see, I see...」
+HB: Saori「Entendo, entendo...」
+ES: 「Ya veo, ya veo...」
+PT: Entendo, entendo...
+ST: ok
+
+@96 fala id=13172 locutor=京介 alinh=id
+JP: だからおまえの婚約者だって、ちゃんと話せばわかってくれるって
+EN: Kyousuke「That's why you could just explain things to your＿fiance.」
+HB: Kyousuke「É por isso que você poderia simplesmente explicar＿as coisas para o seu noivo.」
+ES: 「Por eso podrías simplemente explicarle las cosas a＿tu prometido.」
+PT: Por isso, o seu noivo também, se você conversar direitinho, vai entender.
+ST: ok
+
+@102 fala id=17465 locutor=沙織 alinh=id
+JP: 京介氏がそう言うのなら──
+EN: Saori「If you put it that way...」
+HB: Saori「Se você colocar assim...」
+ES: 「Si lo pones así...」
+PT: Se Kyousuke-shi diz isso—
+ST: ok
+
+@108 fala id=17466 locutor=沙織 alinh=id
+JP: 何やら拙者、説得できる気がしてきましたぞ！
+EN: Saori「Somehow I feel confident that I can persuade him!」
+HB: Saori「De alguma forma, sinto-me confiante de que posso＿persuadi-lo!」
+ES: 「¡De algún modo siento confianza＿en que puedo persuadirlo!」
+PT: sinto que esta humilde pessoa é capaz de convencê-lo!
+ST: ok
+
+@109 fala id=13173 locutor=京介 alinh=id
+JP: そうだ頑張れ！　おまえならやれる！　やれると思ったら絶対やれる！
+EN: Kyousuke「That's right! You can do it! If you think you can do it,＿you can!!」
+HB: Kyousuke「Isso mesmo! Você consegue! Se você acha que＿consegue, você consegue!!」
+ES: 「¡Así es! ¡Tú puedes! ¡Si piensas que puedes hacerlo,＿puedes!!」
+PT: Isso, vai com tudo! Você consegue! Se acha que consegue, consegue com certeza!
+ST: ok
+
+@110 fala id=13174 locutor=京介 alinh=id
+JP: 頑張れ頑張れできる！　おまえなら絶対できる！　だから頑張れ！　ネヴァーギブアップ！
+EN: Kyousuke「Go for it, go for it! If it's you, then you can do it! So＿do it! Never give up!!」
+HB: Kyousuke「Vá em frente, vá em frente! Se é você, então você＿pode fazer isso! Então, faça isso! Nunca desista!!」
+ES: 「¡Adelante, adelante! ¡Si es tú, entonces puedes hacerlo! ¡Así＿que hazlo! ¡Nunca te rindas!!」
+PT: Vai, vai, você consegue! Você com certeza consegue! Por isso, vai com tudo! Never give up!
+ST: ok
+
+@116 fala id=17467 locutor=沙織 alinh=id
+JP: 京介氏、それではまるで炎の妖精ＭＡＤではござらんか
+EN: Saori「Kyousuke-shi, you're like a parody of the Fire Fairy＿MAD video.」
+HB: Saori「Kyousuke-shi, você é como uma paródia do vídeo da＿Fada do Fogo.」
+ES: 「Kyousuke-shi, eres como una parodia del video MAD＿del Hada del Fuego.」
+PT: Kyousuke-shi, assim parece até um vídeo MAD da Fada do Fogo.
+NT: 炎の妖精 = apelido de Shuzo Matsuoka (ex-tenista famoso por discursos motivacionais exaltados); MAD = vídeo de remix.
+ST: ok
+
+@117 narracao id=8207 alinh=id
+JP: 自分でもなんの根拠も無い励ましだと思う
+EN: I, too, feel like I'm just blindly cheering.
+HB: Eu também sinto que estou torcendo cegamente.
+ES: Yo también siento que solo estoy animando a ciegas.
+PT: Até eu acho que é um incentivo sem nenhum fundamento.
+ST: ok
+
+@118 narracao id=8208 alinh=id
+JP: それでも、沙織に笑顔を取り戻すには十分だったみてーだな
+EN: However, it's good enough that Saori's smiling＿again.
+HB: No entanto, é bom que Saori esteja sorrindo＿novamente.
+ES: Sin embargo, es suficiente con que Saori esté sonriendo＿de nuevo.
+PT: Mesmo assim, parece que foi o suficiente pra devolver o sorriso à Saori.
+ST: ok
+
+@120 fala id=17468 locutor=沙織 alinh=id
+JP: ──京介氏の言う通りでござる
+EN: Saori「It's just as you say.」
+HB: Saori「É como você diz.」
+ES: 「Es tal como dices.」
+PT: —É como Kyousuke-shi diz.
+ST: ok
+
+@121 fala id=17469 locutor=沙織 alinh=id
+JP: 何事もやる前から諦めているようでは、自分の望む結果は得られませんからな
+EN: Saori「If you give up before you start, then you'll never get＿what you want.」
+HB: Saori「Se você desistir antes de começar, nunca＿conseguirá o que deseja.」
+ES: 「Si te rindes antes de empezar, entonces nunca conseguirás＿lo que quieres.」
+PT: Quem desiste antes mesmo de tentar nunca obtém o resultado que deseja.
+ST: ok
+
+@122 fala id=13175 locutor=京介 alinh=id
+JP: おう、その意気だ！
+EN: Kyousuke「Yup, that's the spirit!」
+HB: Kyousuke「Sim, esse é o espírito!」
+ES: 「Sip, ¡ese es el espíritu!」
+PT: É, esse é o espírito!
+ST: ok
+
+@128 fala id=17470 locutor=沙織 alinh=id
+JP: 実は明日、その方と会う手筈になっているのでござる＿が──
+EN: Saori「Actually, I'm supposed to meet him tomorrow...」
+HB: Saori「Na verdade, devo encontrá-lo amanhã...」
+ES: 「En realidad, se supone que me reuniré con él mañana...」
+PT: Na verdade, está combinado que amanhã vou me encontrar com essa pessoa, mas—
+NT: O JP tem ＿ (quebra manual) no meio da fala; dispensável em PT.
+ST: ok
+
+@129 fala id=17471 locutor=沙織 alinh=id
+JP: そのとき、きちんと話してみようと思います
+EN: Saori「I think I'll properly talk about it then.」
+HB: Saori「Acho que falarei apropriadamente sobre isso,＿então.」
+ES: 「Pienso que hablaré apropiadamente de ello entonces.」
+PT: nessa ocasião, pretendo conversar direitinho com ele.
+ST: ok

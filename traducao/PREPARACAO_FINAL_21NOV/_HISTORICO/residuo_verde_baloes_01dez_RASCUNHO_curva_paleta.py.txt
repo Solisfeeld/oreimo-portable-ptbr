@@ -1,0 +1,34 @@
+#!/usr/bin/env python3
+"""Resíduo VERDE da conversão verde → laranja (01/12) — etapa 7 da cadeia final dos balões do D2 (baloes_reservados_d2_final_29nov.py).
+Origens (ver auditar_residuo_verde_01dez.py): (1) a quantização P8 (etapa 2) roda ANTES da conversão de cor (etapa 3) e a paleta ainda tem os
+verdes do anel do tukkomi: tons claros/escuros da arte (ex.: fff4dc) viram verde-claro/escuro (f0f5d7, 0b1305) e ficam abaixo do limiar da
+etapa 3 (G > R + 8); (2) limpar() (moldes verdes do D1) deixa verde na área limpa do texto JP, que o brilho branco do texto PT clareia.
+Correção (pixel com G − R ≥ 3 e G − B ≥ 12, onde o JP não tem verde): (a) arte intocada pelo tukkomi (saída sem P8 = JP) → cor do JP;
+(b) isolado no branco (≥ 7 vizinhos brancos) → branco vizinho mais frequente; (c) demais → curva laranja da etapa 3 sem o limiar de 8.
+Paleta P8 respeitada (cor mais próxima não esverdeada se > 256). Não toca o tukkomi.py nem o limpar() do D1."""
+import sys
+from collections import Counter
+from pathlib import Path
+import numpy as np
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import auditar_residuo_verde_01dez as V  # noqa: E402
+
+
+def aplicar(q, inter, jp, curva):
+    """q = balão após as etapas 2–6 (uint8 RGBA); inter = saída do tukkomi sem P8; jp = original JP; curva = corrigir_anel_baloes_d2.curva()."""
+    o = q.astype(int).copy(); m, nb = V.residuos(q, jp); n = 0
+    branco = (q[..., :3].min(-1) >= 245) & (q[..., 3] >= 100)
+    for y, x in zip(*np.where(m)):
+        if (inter[y, x] == jp[y, x]).all():
+            o[y, x] = jp[y, x]
+        elif nb[y, x]:
+            viz = [tuple(q[yy, xx]) for yy in range(y - 1, y + 2) for xx in range(x - 1, x + 2) if branco[yy, xx]]
+            o[y, x] = Counter(viz).most_common(1)[0][0]
+        else:
+            c = q[y, x, :3].astype(float); u = c[2] / 255; t = np.clip((c[0] - 165 * u) / 90, 0.05, 1.2); s = np.clip(u / t, 0, 1)
+            o[y, x, :3] = np.clip(curva(np.array([s]))[0] * t, 0, 255).round()
+        n += 1
+    if len(np.unique(o.reshape(-1, 4), axis=0)) > 256:
+        ok = ~V.verde(q); pal = np.unique(q[ok].reshape(-1, 4), axis=0).astype(int); z = o[m]
+        o[m] = pal[(((z[:, None, :] - pal[None]) ** 2) * np.array([1, 1, 1, 2])).sum(-1).argmin(1)]
+    return o.astype(np.uint8), n

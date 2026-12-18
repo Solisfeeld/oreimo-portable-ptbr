@@ -1,0 +1,199 @@
+{
+ "execucao": "f11__FAYA_0006G_linear",
+ "iso_sha256": "60d9e7b350381c63433036a0c6e1318a82cd0e8df72813cf13da9ddcdf0ddb39",
+ "fim": "ate",
+ "duracao_s": 86.6,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-09_22:05:52; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-09_22:08:43",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [],
+ "escolhas": [],
+ "replicas": [],
+ "trilha": {
+  "_FAYA_0006G": [
+   18,
+   19,
+   20,
+   26,
+   27,
+   29,
+   30,
+   36,
+   37,
+   38,
+   40,
+   41,
+   51,
+   52,
+   58,
+   59,
+   62,
+   63,
+   64,
+   65,
+   67,
+   68,
+   69,
+   70,
+   71,
+   73,
+   74,
+   75,
+   79
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_FAYA_0006G",
+   "bloco": 68,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0006G",
+   "bloco": 69,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0006G",
+   "bloco": 70,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0006G",
+   "bloco": 71,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0006G",
+   "bloco": 73,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0006G",
+   "bloco": 74,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0006G",
+   "bloco": 75,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_FAYA_0006G",
+   "idx_jp": 73,
+   "tipo": "escala",
+   "blocos": [
+    73
+   ],
+   "caixas": [
+    {
+     "bloco": 73,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0004__FAYA_0006G_b0073.png",
+     "estavel": true,
+     "medida": {
+      "locutor": "Kyousuke",
+      "fala": true,
+      "linhas_previstas": 1,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 424,
+        "x_fim_previsto": 431.0,
+        "desvio_bruto_px": -7.0,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -6.6,
+        "espacos_previstos": 0,
+        "espacos_alinhados": 0,
+        "dentro_area_segura": true,
+        "escala": true,
+        "faixa_prevista": [
+         416.1,
+         434.0
+        ],
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "erro": "tinta numa linha a mais",
+        "x": [
+         111,
+         336
+        ]
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 155
+     },
+     "placa": {
+      "locutor_obj": "Kyousuke",
+      "dif_outra_caixa_da_mesma_fala": null,
+      "pixels_nome": 155,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 68,
+      "dif_min_outro_locutor": 73,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0004__FAYA_0006G_b0073.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Kyousuke",
+      "fala": true,
+      "linhas_previstas": 1,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 424,
+        "x_fim_previsto": 431.0,
+        "desvio_bruto_px": -7.0,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -6.6,
+        "espacos_previstos": 0,
+        "espacos_alinhados": 0,
+        "dentro_area_segura": true,
+        "escala": true,
+        "faixa_prevista": [
+         416.1,
+         434.0
+        ],
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "erro": "tinta numa linha a mais",
+        "x": [
+         111,
+         336
+        ]
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 155
+     }
+    }
+   ]
+  }
+ ]
+}

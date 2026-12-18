@@ -1,0 +1,124 @@
+{
+ "iso": "/home/mike/Documentos/Oreimo/build/iso_teste/Oreimo_D2_f12_insp_f11__GSEN_0015A.iso",
+ "cadeia": [
+  "_GSEN_0015A"
+ ],
+ "auto": [],
+ "escolher": [],
+ "replicas": [],
+ "foco": [
+  "_GSEN_0015A:5-16"
+ ],
+ "ate": [
+  "_GSEN_0015A:15"
+ ],
+ "inicializacao": "OK",
+ "trocas_de_cena": [],
+ "escolhas": [],
+ "replicas_feitas": [],
+ "caixas": [
+  {
+   "ordem": 0,
+   "cena": "_GSEN_0015A",
+   "bloco": 11,
+   "t": 6.6,
+   "estavel": true,
+   "captura": "0000__GSEN_0015A_b0011.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 1,
+   "cena": "_GSEN_0015A",
+   "bloco": 12,
+   "t": 13.1,
+   "estavel": true,
+   "captura": "0001__GSEN_0015A_b0012.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 2,
+   "cena": "_GSEN_0015A",
+   "bloco": 13,
+   "t": 19.3,
+   "estavel": true,
+   "captura": "0002__GSEN_0015A_b0013.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 3,
+   "cena": "_GSEN_0015A",
+   "bloco": 14,
+   "t": 27.3,
+   "estavel": true,
+   "captura": "0003__GSEN_0015A_b0014.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "trilha": [
+  {
+   "t": 0.0,
+   "cena": "_GSEN_0015A",
+   "bloco": 11
+  },
+  {
+   "t": 7.1,
+   "cena": "_GSEN_0015A",
+   "bloco": 12
+  },
+  {
+   "t": 13.6,
+   "cena": "_GSEN_0015A",
+   "bloco": 13
+  },
+  {
+   "t": 19.8,
+   "cena": "_GSEN_0015A",
+   "bloco": 14
+  },
+  {
+   "t": 28.7,
+   "cena": "_GSEN_0015A",
+   "bloco": 16
+  }
+ ],
+ "icones": [
+  {
+   "cena": "_GSEN_0015A",
+   "bloco": 11,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0015A",
+   "bloco": 12,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0015A",
+   "bloco": 13,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0015A",
+   "bloco": 14,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "fim": "ate",
+ "duracao_s": 28.7
+}

@@ -1,0 +1,360 @@
+# CENA EMAN_0035A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 麻奈実編・まるでギャルゲー
+EN: Manami Route ・ Just like a Galge
+HB: Rota Manami ・ Como um Galge
+ES: Ruta de Manami · Igual Que Un Galge
+PT: Rota Manami · Igualzinho a um galge
+ST: ok
+
+@22 fala id=15452 locutor=京介 alinh=id
+JP: と、とにかくだ！
+EN: Kyousuke「A-Anyway!」
+HB: Kyousuke「D-De qualquer forma!」
+ES: 「¡A-De todos modos!」
+PT: E-enfim!
+ST: ok
+
+@23 fala id=15453 locutor=京介 alinh=id
+JP: 今後はいきなり弁当作ってくるとかは、さすがにやめてほしいかもな～って……
+EN: Kyousuke「To be honest, I gotta ask you not to suddenly make＿me bentos in the future...」
+HB: Kyousuke「Para ser honesto, eu tenho que te pedir para não＿me fazer bentos de repente no futuro...」
+ES: 「Para ser honesto, tengo que pedirte que no me hagas＿bentos de repente en el futuro...」
+PT: Daqui pra frente, talvez fosse melhor não fazer marmita assim, de repente, sem avisar...
+ST: ok
+
+@29 fala id=16609 locutor=麻奈実 alinh=id
+JP: え？
+EN: Manami「Eh?」
+HB: Manami「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@35 fala id=16610 locutor=麻奈実 alinh=id
+JP: や、やっぱり迷惑……だったんだ……
+EN: Manami「So it really... was a bother then...」
+HB: Manami「Então realmente... foi um incômodo então...」
+ES: 「Entonces realmente... fue una molestia entonces...」
+PT: E-então foi um incômodo... mesmo...
+ST: ok
+
+@37 narracao id=8735 alinh=id
+JP: バカ！　俺のバカ！　なんで余計なこと言っちゃったの！？
+EN: Stupid! How stupid of me!  Why did I have to go and＿say that?!
+HB: Estúpido! Como sou estúpido! Por que eu tive que＿ir e dizer isso?!
+ES: ¡Estúpido! ¡Qué estúpido soy! ¿¡Por qué tuve que ir y decir eso?!
+PT: Idiota! Que idiota eu sou! Por que eu fui falar besteira!?
+ST: ok
+
+@38 narracao id=8737 alinh=id
+JP: でも、言わないとまた作ってきたかもしれねーし……
+EN: But, if I didn't, she probably would have made one＿again...
+HB: Mas, se eu não tivesse, ela provavelmente teria＿feito um de novo...
+ES: Pero, si no lo hubiera dicho, probablemente habría hecho uno＿otra vez...
+PT: Mas, se eu não falasse, ela talvez fizesse de novo...
+ST: ok
+
+@39 narracao id=8738 alinh=id
+JP: こうするしか……こうするしかなかったんだよ！
+EN: There's no other way... there really isn't any other＿way!
+HB: Não tem outro jeito... realmente não tem outro＿jeito!
+ES: No hay otra manera... ¡de verdad que no hay otra manera!
+PT: Não tinha outro jeito... não tinha outro jeito, mesmo!
+ST: ok
+
+@40 fala id=15454 locutor=京介 alinh=id
+JP: ま、麻奈実……
+EN: Kyousuke「Ma-Manami...」
+HB: Kyousuke「Ma-Manami...」
+ES: 「Ma-Manami...」
+PT: M-Manami...
+ST: ok
+
+@46 fala id=16611 locutor=麻奈実 alinh=id
+JP: …………わかった！
+EN: Manami「Okay, I get it!」
+HB: Manami「Tudo bem eu já entendi!」
+ES: 「¡Está bien, lo entiendo!」
+PT: ............Entendi!
+ST: ok
+
+@47 fala id=15455 locutor=京介 alinh=id
+JP: へ？
+EN: Kyousuke「Eh?」
+HB: Kyousuke「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@53 fala id=16612 locutor=麻奈実 alinh=id
+JP: 今度からお弁当作るときは、きょうちゃんに一言聞いてからにするね
+EN: Manami「From now on, when I make a bento, I'll be sure to＿ask you first!」
+HB: Manami「De agora em diante, quando eu fizer um bentô,＿vou perguntar primeiro a você!」
+ES: 「De ahora en adelante, cuando haga un bento, ¡me＿aseguraré de preguntarte primero!」
+PT: Daqui pra frente, quando for fazer marmita, eu pergunto antes pro Kyou-chan.
+ST: ok
+
+@54 fala id=15456 locutor=京介 alinh=id
+JP: あ、ああ。それで頼むわ
+EN: Kyousuke「A-Ahh... Thanks for that.」
+HB: Kyousuke「A-Ahh... Obrigado por isso.」
+ES: 「A-Ahh... Gracias por eso.」
+PT: A-ah. Assim tá bom.
+ST: ok
+
+@68 narracao id=8739 alinh=id
+JP: とは言っても、麻奈実だって悪気があったわけじゃないもんな……
+EN: Even having said that, I know she didn't mean any＿harm...
+HB: Mesmo tendo dito isso, sei que ela não fez＿por mal...
+ES: Incluso habiendo dicho eso, sé que ella no quería hacer＿ningún daño...
+PT: Mesmo assim, não é que a Manami tivesse má intenção...
+ST: ok
+
+@69 fala id=15457 locutor=京介 alinh=id
+JP: あのさ、本当に迷惑ってことじゃないんだ。ただ、毎日作ってもらったらおまえに悪いだろ？
+EN: Kyousuke「Listen, it's really not a big deal. It's just, y'know, I＿don't want to force you to make one for me every＿day.」
+HB: Kyousuke「Ouça, não é grande coisa. É que, sabe, não quero＿forçá-la a fazer um para mim todos os dias.」
+ES: 「Escucha, realmente no es gran cosa. Es solo que, ya sabes,＿no quiero forzarte a hacerme uno todos los días.」
+PT: Olha, não é que seja um incômodo de verdade. É que, se você fizer todo dia, fica chato pra você, né?
+ST: ok
+
+@75 fala id=16613 locutor=麻奈実 alinh=id
+JP: そんなこと……ないよ？
+EN: Manami「Oh, I don't mind though?」
+HB: Manami「Oh, eu não me importo?」
+ES: 「Oh, ¿a mí no me importa?」
+PT: Não... fica, não?
+ST: ok
+
+@76 fala id=15458 locutor=京介 alinh=id
+JP: 俺は悪いの！　…………それに
+EN: Kyousuke「I'd feel bad! ...Also...」
+HB: Kyousuke「Eu me sentiria mal! ...Também...」
+ES: 「¡Me sentiría mal! ...Además...」
+PT: Pra mim fica! ............E também...
+ST: ok
+
+@82 fala id=16614 locutor=麻奈実 alinh=id
+JP: それに？
+EN: Manami「Also?」
+HB: Manami「Também?」
+ES: 「¿Además?」
+PT: E também?
+ST: ok
+
+@83 fala id=15459 locutor=京介 alinh=id
+JP: な、なんでもねえ！
+EN: Kyousuke「N-Nothing, don't worry about it!」
+HB: Kyousuke「N-Nada, não se preocupe!」
+ES: 「N-Nada, ¡no te preocupes!」
+PT: N-nada!
+ST: ok
+
+@89 fala id=16615 locutor=麻奈実 alinh=id
+JP: ……？　おかしなきょうちゃん！
+EN: Manami「...?  You're being suspicious, Kyou-chan!」
+HB: Manami「...? Você está sendo suspeito, Kyou-chan!」
+ES: 「...? ¡Estás siendo sospechoso, Kyou-chan!」
+PT: ......? Que Kyou-chan esquisito!
+ST: ok
+
+@90 narracao id=8740 alinh=id
+JP: 『毎日手作り料理を食べるなんて、夫婦じゃあるまいし……』なんてこと、言えっかよ！
+EN: "Eating homemade food every day; it'd be like we're＿married..." There's no way I could say something like＿that!
+HB: "Comer comida caseira todo dia; seria como se＿estivéssemos casados..." De jeito nenhum eu＿poderia dizer uma coisa dessas!
+ES: «Comer comida casera todos los días; sería como＿si estuviéramos casados...» ¡No hay manera de que pudiera＿decir algo así!
+PT: "Comer comida feita em casa todo dia, até parece que somos casados..." — como é que eu vou dizer uma coisa dessas!
+ST: ok
+
+@106 fala id=12142 locutor=京介 alinh=id
+JP: ……うえっぷ
+EN: Kyousuke「...*burp*」
+HB: Kyousuke「...*arroto*」
+ES: 「...*eructo*」
+PT: ......Urp.
+ST: ok
+
+@111 fala id=16106 locutor=麻奈実 alinh=id
+JP: きょ、きょーちゃーん
+EN: Manami「Kyo-Kyouu-chaaan」
+HB: Manami「Kyo-Kyouu-chaaan」
+ES: 「Kyo-Kyouu-chaaan」
+PT: K-Kyou-chaaan.
+ST: ok
+
+@112 narracao id=8741 alinh=id
+JP: いかん。やはりさっきの大量の飯は意外とキたな。そしてこの麻奈実のほんわか時空。己の本能を１ミリも我慢できねえ……
+EN: Oh boy, this isn't good. That was more food that I＿thought. And with Manami there, all calm and＿relaxed, I can't resist even one second longer...
+HB: Ah, isso não é bom. Isso foi mais comida que eu＿pensei. E com Manami lá, toda calma e relaxada,＿não consigo resistir nem mais um segundo...
+ES: Oh cielos, esto no es bueno. Eso fue más comida de la que＿pensé. Y con Manami ahí, toda tranquila y relajada, no puedo＿resistir ni un segundo más...
+PT: Droga. Aquela comilança de agora há pouco bateu forte. E esse clima tranquilão da Manami. Não consigo segurar o instinto nem um milímetro...
+ST: ok
+
+@113 fala id=12143 locutor=京介 alinh=id
+JP: ふわぁーあ
+EN: Kyousuke「*yawn*」
+HB: Kyousuke「*yawn*」
+ES: 「*bostezo*」
+PT: Fuaaah.
+ST: ok
+
+@115 fala id=16107 locutor=麻奈実 alinh=id
+JP: きょうちゃん、眠いの？
+EN: Manami「Kyou-chan, are you sleepy?」
+HB: Manami「Kyou-chan, você está com sono?」
+ES: 「Kyou-chan, ¿tienes sueño?」
+PT: Kyou-chan, tá com sono?
+ST: ok
+
+@116 fala id=12144 locutor=京介 alinh=id
+JP: んあー、さすがに腹いっぱいだし、眠い……
+EN: Kyousuke「Haaah, I ate so much, I'm getting tired...」
+HB: Kyousuke「Haaah, comi tanto, estou ficando cansado...」
+ES: 「Haaah, comí tanto, me estoy cansando...」
+PT: Hmm, com a barriga cheia desse jeito, dá sono...
+ST: ok
+
+@122 fala id=16108 locutor=麻奈実 alinh=id
+JP: あの、膝まくら……してあげよっか？
+EN: Manami「Uh, do you want to... sleep on my lap?」
+HB: Manami「Uh, você quer... dormir no meu colo?」
+ES: 「Uh, ¿quieres... dormir en mi regazo?」
+PT: É... quer que eu te dê o colo pra deitar?
+NT: 膝まくら = deitar a cabeça no colo de alguém.
+ST: ok
+
+@123 fala id=12145 locutor=京介 alinh=id
+JP: え？
+EN: Kyousuke「Eh?」
+HB: Kyousuke「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@124 narracao id=8742 alinh=id
+JP: いきなり何を言い出すんだ？
+EN: What did she just say?
+HB: O que foi que ela disse?
+ES: ¿Qué fue lo que dijo?
+PT: Que é isso assim do nada?
+ST: ok
+
+@125 narracao id=8743 alinh=id
+JP: ……ふぁああ……眠い……
+EN: ...*yawn*... Sleepy...
+HB: ...*bocejo*... Com sono...
+ES: ...*bostezo*... Con sueño...
+PT: ......Fuaaah... que sono...
+ST: ok
+
+@126 narracao id=8744 alinh=id
+JP: 膝まくらか……
+EN: A lap pillow, hmm...?
+HB: Uma almofada de colo, hum...?
+ES: ¿Una almohada de regazo, hmm...?
+PT: Colo, é...
+ST: ok
+
+@127 narracao id=8745 alinh=id
+JP: たしかに、麻奈実の膝は気持ちよさそうだ
+EN: Manami's lap does look quite comfortable...
+HB: O colo de Manami parece bastante confortável...
+ES: El regazo de Manami sí parece bastante cómodo...
+PT: De fato, o colo da Manami parece confortável.
+ST: ok
+
+@128 narracao id=8746 alinh=id
+JP: いや、変な意味じゃなく。つまり、このスカートからちょっとだけ覗いてる、太ももが、とにかく普通っていうか、ほら、雑誌で見るアイドルみたいな細いのじゃ、ないんだ
+EN: No, I don't mean it in a weird way. But I can see her＿thighs peeking out from her skirt.  They look, I don't＿know, "normal" maybe isn't the right word... I just
+EN: mean she's not like some Idol in a magazine or＿anything...
+HB: Não, eu não quero dizer isso de uma forma estranha.＿Mas posso ver suas coxas saindo da saia. Parecem,＿sei lá, "normais" talvez não seja a palavra certa...
+HB: Só quero dizer que ela não é como um Idol em uma＿revista ou algo assim...
+ES: No, no lo digo de una manera rara. Pero puedo ver sus＿muslos asomándose de su falda. Se ven, no sé, «normales»＿quizás no es la palabra correcta... Solo
+ES: quiero decir que no es como alguna Idol de una revista ni＿nada...
+PT: Não, não num sentido estranho. Quer dizer, as coxas que aparecem um pouquinho debaixo da saia são, sei lá, normais, sabe; não são finas que nem as das idols das revistas.
+ST: ok
+
+@129 narracao id=8748 alinh=id
+JP: それがむしろすげー、寝心地よさそうなのな
+EN: But it does seem to be a rather pleasant place to＿sleep...
+HB: Mas parece ser um lugar bastante agradável para＿dormir...
+ES: Pero sí parece ser un lugar bastante agradable para dormir...
+PT: E é justamente isso que parece ótimo pra deitar.
+ST: ok
+
+@131 fala id=16109 locutor=麻奈実 alinh=id
+JP: きょうちゃん？
+EN: Manami「Kyou-chan?」
+HB: Manami「Kyou-chan?」
+ES: 「¿Kyou-chan?」
+PT: Kyou-chan?
+NT: reaproveitado de EMAN_0020A@93
+ST: ok
+
+@132 fala id=12146 locutor=京介 alinh=id
+JP: い、いやいやいや、麻奈実。ここはどこだ？
+EN: Kyousuke「Uh, no no Manami. Where are we now?」
+HB: Kyousuke「Uh, não, não, Manami. Onde estamos agora?」
+ES: 「Uh, no no Manami. ¿Dónde estamos ahora?」
+PT: N-não, não, não, Manami. Onde a gente tá?
+ST: ok
+
+@133 fala id=16110 locutor=麻奈実 alinh=id
+JP: ど、どこって──教室だよ？
+EN: Manami「W-Where? Obviously, in the classroom?」
+HB: Manami「O-Onde? Obviamente, na sala de aula?」
+ES: 「¿Q-Qué? Obviamente, ¿en el salón?」
+PT: O-onde? Na sala de aula, ué.
+ST: ok
+
+@134 fala id=12147 locutor=京介 alinh=id
+JP: そうだ、教室だ。こ、こんなとこで膝まくらってなそりゃないぜ
+EN: Kyousuke「Exactly, the classroom. Using a lap pillow in that＿kind of place is, well, you know...」
+HB: Kyousuke「Exatamente, a sala de aula. Usar um travesseiro＿de colo nesse tipo de lugar é, bem, você sabe...」
+ES: 「Exactamente, el salón. Usar una almohada de regazo en ese＿tipo de lugar es, bueno, ya sabes...」
+PT: Isso, na sala de aula. D-deitar no colo num lugar desses não dá, né.
+ST: ok
+
+@136 fala id=16111 locutor=麻奈実 alinh=id
+JP: そっか。そうだよね～。ごめんごめん
+EN: Manami「Oh, really? That's true! My bad, my bad...」
+HB: Manami「Oh sério? Isso é verdade! Sinto muito...」
+ES: 「Oh, ¿en serio? ¡Es verdad! ¡Mi error, mi error...」
+PT: Ah, é. Verdade～. Desculpa, desculpa.
+ST: ok
+
+@137 fala id=12148 locutor=京介 alinh=id
+JP: だ、だろう？
+EN: Kyousuke「Right?!」
+HB: Kyousuke「Certo?!」
+ES: 「¿Cierto?!」
+PT: N-né?
+ST: ok
+
+@138 narracao id=8749 alinh=id
+JP: つかこいつ、俺がウンって言ってたら、本気でやるつもりだったのかよ
+EN: So, if I had said "Just kidding", she actually would＿have let me?
+HB: Então, se eu tivesse dito "Brincadeirinha",＿ela realmente teria me deixado?
+ES: Entonces, si hubiera dicho «Es broma», ¿ella realmente＿me habría dejado?
+PT: Aliás, se eu tivesse dito "sim", ela ia fazer de verdade?
+NT: EN errou ('Just kidding'); JP: se eu tivesse dito 'sim'.
+ST: ok
+
+@139 narracao id=8750 alinh=id
+JP: でも、彼氏×彼女の関係になったらこういうのも普通なんだよな……
+EN: But, in a relationship, I guess things like this are＿normal...
+HB: Mas, em um relacionamento, acho que coisas＿assim são normais...
+ES: Pero, en una relación, supongo que cosas como estas son＿normales...
+PT: Mas, virando namorado e namorada, isso é normal, né...
+ST: ok
+
+@140 narracao id=8751 alinh=id
+JP: ほんっとに、『お付き合い』ってのは、思わぬイベントが満載だな……はあ
+EN: Really, dating has put me in a lot of unexpected＿situations... Phew.
+HB: Realmente, namorar me colocou em muitas situações＿inesperadas... Ufa.
+ES: De verdad, salir con alguien me ha puesto en muchas＿situaciones inesperadas... Phew.
+PT: Francamente, esse tal de "namorar" vem cheio de eventos inesperados... haa.
+ST: ok

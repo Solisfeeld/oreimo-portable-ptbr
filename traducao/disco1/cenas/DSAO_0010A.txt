@@ -1,0 +1,876 @@
+# CENA DSAO_0010A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・お礼のメールでござる
+EN: Saori Route ・ A Mail of Gratitude
+HB: Rota Saori ・ Um Correio de Gratidão
+ES: Ruta de Saori · Un Correo De Agradecimiento
+PT: Rota Saori · Da mensagem de agradecimento
+ST: ok
+
+@13 narracao id=7991 alinh=id
+JP: 沙織とのやりとりの翌日
+EN: The day after my exchange with Saori.
+HB: No dia seguinte à minha conversa com Saori.
+ES: El día después de mi intercambio con Saori.
+PT: No dia seguinte à conversa com a Saori.
+ST: ok
+
+@14 narracao id=7992 alinh=id
+JP: 『昨日はかたじけなかったでござる』と、ござるメールが携帯に届いた
+EN: I received a mail saying, "I am really grateful for＿yesterday".
+HB: Recebi uma carta dizendo: "Estou muito grata por＿ontem".
+ES: Recibí un correo que decía, «Estoy realmente agradecida＿por ayer».
+PT: "Ontem fui-lhe deveras grata" — chegou ao meu celular uma mensagem em estilo samurai.
+NT: ござるメール = mensagem no jeito samurai da Saori.
+ST: ok
+
+@18 fala id=12815 locutor=京介 alinh=id
+JP: メール？　……沙織からか
+EN: Kyousuke「Mail? ...From Saori.」
+HB: Kyousuke「Correspondência? ...De Saori.」
+ES: 「¿Correo? ...De Saori.」
+PT: Mensagem? ......Da Saori.
+ST: ok
+
+@19 fala id=12816 locutor=京介 alinh=id
+JP: 昨日の今日だし、グッズのことか？
+EN: Kyousuke「Since it's about yesterday, it must be regarding the＿goods?」
+HB: Kyousuke「Já que é sobre ontem, deve ser sobre as＿mercadorias?」
+ES: 「Ya que es sobre ayer, debe ser sobre los artículos?」
+PT: Foi ontem mesmo... será sobre os produtos?
+ST: ok
+
+@20 fala id=12817 locutor=京介 alinh=id
+JP: えーと、なになに……
+EN: Kyousuke「Let's see what it says...」
+HB: Kyousuke「Vamos ver o que diz...」
+ES: 「Veamos qué dice...」
+PT: Vejamos...
+ST: ok
+
+@21 fala id=17198 locutor=沙織 alinh=id
+JP: 『昨日はありがとうございました＠ω＠ノシ』
+EN: Saori「Thank you for yesterday. ＠ω＠ノシ」
+HB: Saori「Obrigada por ontem. ＠ω＠ノシ」
+ES: 「Gracias por ayer. ＠ω＠ノシ」
+PT: "Muito obrigada por ontem ＠ω＠ノシ"
+ST: ok
+
+@22 fala id=12818 locutor=京介 alinh=id
+JP: 随分と冒頭から読む気を失せさせるメールだな、オイ！
+EN: Kyousuke「A mail that's completely turning me off from the get＿go!」
+HB: Kyousuke「Um correio que está me afastando completamente do＿caminho!」
+ES: 「¡Un correo que me está apagando por completo desde＿el principio!」
+PT: Que mensagem mais desanimadora logo de cara, ô!
+ST: ok
+
+@23 narracao id=7993 alinh=id
+JP: つか、もうちょっと普通の女子高生らしい、顔文字とか使えないのか？
+EN: Can't she use emoticons like a normal high school＿girl would?
+HB: Ela não pode usar emoticons como uma garota normal＿do ensino médio faria?
+ES: ¿No puede usar emoticones como lo haría una chica normal＿de preparatoria?
+PT: Aliás, ela não consegue usar uns emoticons mais de colegial normal?
+ST: ok
+
+@24 narracao id=7994 alinh=id
+JP: ……まあ、それはともかく続きだ
+EN: Well, whatever, moving on.
+HB: Bem, tanto faz, continuando.
+ES: Bueno, lo que sea, sigamos.
+PT: ......Bom, deixa isso pra lá; continuando.
+ST: ok
+
+@25 fala id=17199 locutor=沙織 alinh=id
+JP: 『あのあと、わたくしは空を飛びました』
+EN: Saori「After that, I flew into the sky.」
+HB: Saori「Depois disso, voei para o céu.」
+ES: 「Después de eso, volé hacia el cielo.」
+PT: "Depois daquilo, eu voei pelos céus."
+NT: Na mensagem e ao telefone, a Saori usa o modo 'dama' (わたくし, 京介さん): PT sem 'esta humilde pessoa', com 'Kyousuke-san'.
+ST: ok
+
+@26 fala id=12819 locutor=京介 alinh=id
+JP: 話もだいぶ、ぶっ飛んでんな
+EN: Kyousuke「Her message's also flying.」
+HB: Kyousuke「A mensagem dela também está voando.」
+ES: 「El mensaje de ella también está volando.」
+PT: O papo também tá bem viajado.
+ST: ok
+
+@27 fala id=17200 locutor=沙織 alinh=id
+JP: 『ふわふわと、地に足が付かない感覚……。京介さんは、ご存知でしょうか？』
+EN: Saori「The feeling of lightness, and feet not touching the＿ground... Do you know of it?」
+HB: Saori「A sensação de leveza, de pés que não tocam o chão...＿Você conhece?」
+ES: 「La sensación de ligereza, y los pies sin tocar el suelo... ¿La＿conoces?」
+PT: "Uma sensação de flutuar, sem os pés no chão... Você a conhece, Kyousuke-san?"
+ST: ok
+
+@28 fala id=17201 locutor=沙織 alinh=id
+JP: 『それは我が子を失った母の気持ちにも似ています』
+EN: Saori「That feeling is also similar to that of a mother who＿lost her child.」
+HB: Saori「Esse sentimento também é semelhante ao de uma mãe＿que perdeu seu filho.」
+ES: 「Esa sensación también es similar a la de una madre＿que perdió a su hijo.」
+PT: "É semelhante ao sentimento de uma mãe que perdeu o filho."
+ST: ok
+
+@29 fala id=17202 locutor=沙織 alinh=id
+JP: 『そう、宝物を手放したわたくしのように……』
+EN: Saori「Yes, like myself who parted with my treasures...」
+HB: Saori「Sim, como eu que me separei dos meus tesouros.」
+ES: 「Sí, como yo, que me separé de mis tesoros...」
+PT: "Sim, como eu, que me separei dos meus tesouros..."
+ST: ok
+
+@30 narracao id=7995 alinh=id
+JP: なんだこのヘンテコな文章？　沙織は俺に、何を言いたいんだ？
+EN: What's with this strange prose? What's she trying＿to tell me?
+HB: O que há com esta estranha prosa?＿O que ela está tentando me dizer?
+ES: ¿Qué es esta prosa extraña? ¿Qué está tratando de decirme?
+PT: Que texto esquisito é esse? O que a Saori quer me dizer?
+ST: ok
+
+@32 fala id=17203 locutor=沙織 alinh=id
+JP: 『気がついた時には、わたくしは見覚えのない天井を眺めていました』
+EN: Saori「When I came to, I was staring at an unknown ceiling.」
+HB: Saori「Quando acordei, eu estava olhando para um teto＿desconhecido.」
+ES: 「Cuando volví en mí, estaba＿mirando un techo desconocido.」
+PT: "Quando dei por mim, estava olhando para um teto desconhecido."
+ST: ok
+
+@33 fala id=17204 locutor=沙織 alinh=id
+JP: 『あとから聞いた話なのですが、わたくしは駅のホームで倒れてしまったそうです』
+EN: Saori「I only heard later that I had collapsed on the train＿platform.」
+HB: Saori「Só soube depois que desmaiei na plataforma do＿trem.」
+ES: 「Solo escuché más tarde que me había desmayado en＿la plataforma del tren.」
+PT: "Soube depois que desmaiei na plataforma da estação."
+ST: ok
+
+@34 fala id=17205 locutor=沙織 alinh=id
+JP: 『そのせいで、電車が何本か停まることになったとか……』
+EN: Saori「Because of that, a few trains had to stop...」
+HB: Saori「Por causa disso, alguns trens tiveram que parar...」
+ES: 「Por eso, algunos trenes tuvieron que detenerse...」
+PT: "Parece que, por causa disso, alguns trens tiveram de parar..."
+ST: ok
+
+@35 fala id=17206 locutor=沙織 alinh=id
+JP: 『京介さんはお帰りの際、大丈夫でしたでしょうか？』
+EN: Saori「Did you meet any problems on the way home?」
+HB: Saori「Você encontrou algum problema no caminho de casa?」
+ES: 「¿Tuviste algún problema en el camino a casa?」
+PT: "Você chegou bem em casa, Kyousuke-san?"
+ST: ok
+
+@36 fala id=17207 locutor=沙織 alinh=id
+JP: 『それだけが気に掛かり、こうして病室を抜け出し、メールを送信した所存です』
+EN: Saori「Because I was worried about this, I sneaked out of＿the ward to send this message.」
+HB: Saori「Por estar preocupado com isso, saí furtivamente＿da enfermaria para enviar esta mensagem.」
+ES: 「Como estaba preocupada por eso, me escapé de la sala＿para enviar este mensaje.」
+PT: "Somente isso me preocupava; por isso, escapei do quarto do hospital para enviar esta mensagem."
+ST: ok
+
+@42 narracao id=7996 alinh=id
+JP: 病室を抜け出し……？
+EN: Sneaked out of the ward...?
+HB: Esgueirou-se para fora da enfermaria...?
+ES: ¿Se escapó de la sala...?
+PT: Escapou do quarto do hospital...?
+ST: ok
+
+@43 narracao id=7997 alinh=id
+JP: それってもしかして……。ぶっ倒れて入院したってことか！？
+EN: Does that mean... She fainted and got sent to the＿hospital?!
+HB: Isso significa... Ela desmaiou e foi para o＿hospital?!
+ES: ¿Eso significa... que se desmayó y la enviaron al hospital?!
+PT: Será que isso quer dizer... que ela desmaiou e foi internada!?
+ST: ok
+
+@44 narracao id=7998 alinh=id
+JP: つか今メールが届いたなら、沙織は病室の外にいるかもしんねえ！
+EN: And if she sent this mail, that means she's outside＿the ward!
+HB: E se ela enviou este e-mail, significa que ela está＿fora da enfermaria!
+ES: ¿Y si envió este correo, eso significa que está fuera de la sala!
+PT: Aliás, se a mensagem chegou agora, a Saori pode estar fora do quarto!
+ST: ok
+
+@46 fala id=12820 locutor=京介 alinh=id
+JP: ……掛かれ、掛かれ
+EN: Kyousuke「Pick up, pick up...」
+HB: Kyousuke「Atenda, atenda...」
+ES: 「Contesta, contesta...」
+PT: ......Atende, atende.
+ST: ok
+
+@47 fala id=12821 locutor=京介 alinh=id
+JP: …………やっぱり、ダメか？
+EN: Kyousuke「It's no use...?」
+HB: Kyousuke「Não adianta...?」
+ES: 「¿No sirve de nada...?」
+PT: ............Não adianta?
+ST: ok
+
+@49 fala id=12822 locutor=京介 alinh=id
+JP: ………………お、繋がった！
+EN: Kyousuke「Oh! It connected!」
+HB: Kyousuke「Oh! Atendeu!」
+ES: 「¡Oh! ¡Se conectó!」
+PT: ..................Ah, atendeu!
+ST: ok
+
+@53 fala id=12823 locutor=京介 alinh=id
+JP: もしもし、沙織か？
+EN: Kyousuke「Hello, Saori?」
+HB: Kyousuke「Alô Saori?」
+ES: 「Hola, ¿Saori?」
+PT: Alô, Saori?
+ST: ok
+
+@54 fala id=17208 locutor=沙織 alinh=id
+JP: 京介氏……
+EN: Saori「Kyousuke-shi...」
+HB: Saori「Kyousuke-shi...」
+ES: 「Kyousuke-shi...」
+PT: Kyousuke-shi...
+NT: reaproveitado de BKIR_0107A@442
+ST: ok
+
+@55 fala id=17209 locutor=沙織 alinh=id
+JP: メール、見てくださったのですね
+EN: Saori「You've seen my mail?」
+HB: Saori「Você viu meu e-mail?」
+ES: 「¿Has visto mi correo?」
+PT: Então leu a mensagem.
+ST: ok
+
+@56 narracao id=7999 alinh=id
+JP: うっ……このお嬢様口調……。沙織のやつ、電話だとたまにこうだけど……いつ聞いても慣れねーよなぁ……
+EN: Oh... This classy voice... That Saori... She uses it＿occasionally on the phone... But no matter how＿many times I hear it, I'm still not used to it...
+HB: Oh... Esta voz elegante... De Saori... Ela usa de＿vez em quando no telefone... Mas não importa quantas＿vezes eu a ouço, ainda não estou acostumado a ela...
+ES: Oh... Esta voz elegante... Esa Saori... La usa ocasionalmente＿en el teléfono... Pero no importa cuántas veces la escuche,＿todavía no me acostumbro...
+PT: Ugh... esse tom de dama... A Saori às vezes fala assim ao telefone, mas... por mais que eu ouça, não me acostumo...
+ST: ok
+
+@57 fala id=17210 locutor=沙織 alinh=id
+JP: でも、今のメールは手違いですから、綺麗に忘れてくださって──
+EN: Saori「That mail was a mistake, so please forget about it...」
+HB: Saori「Esse e-mail foi um erro, então, por favor,＿esqueça-o...」
+ES: 「Ese correo fue un error, así que por favor olvídalo...」
+PT: Mas aquela mensagem foi um engano; por favor, esqueça-a por completo—
+ST: ok
+
+@58 fala id=12824 locutor=京介 alinh=id
+JP: 今、どこの病院だ？
+EN: Kyousuke「Which hospital are you at now?」
+HB: Kyousuke「Em qual hospital você está agora?」
+ES: 「¿En qué hospital estás ahora?」
+PT: Em que hospital você tá?
+ST: ok
+
+@59 fala id=17211 locutor=沙織 alinh=id
+JP: ──くれと言っても、聞いてくれませんよね
+EN: Saori「You won't listen, will you?」
+HB: Saori「Você não vai ouvir, vai?」
+ES: 「¿No escucharás, verdad?」
+PT: —mesmo que eu peça, você não vai me ouvir, não é?
+ST: ok
+
+@60 fala id=12825 locutor=京介 alinh=id
+JP: 当たり前だろ
+EN: Kyousuke「Of course.」
+HB: Kyousuke「Claro.」
+ES: 「Por supuesto.」
+PT: Lógico que não.
+ST: ok
+
+@61 fala id=17212 locutor=沙織 alinh=id
+JP: はぁ……
+EN: Saori「*sigh*...」
+HB: Saori「*suspiro*...」
+ES: 「*suspiro*...」
+PT: Haa...
+ST: ok
+
+@62 fala id=17213 locutor=沙織 alinh=id
+JP: ……横浜大学付属病院です
+EN: Saori「Yokohama University Hospital.」
+HB: Saori「Hospital Universitário de Yokohama.」
+ES: 「Hospital Universitario de Yokohama.」
+PT: ......No Hospital Universitário de Yokohama.
+ST: ok
+
+@63 fala id=12826 locutor=京介 alinh=id
+JP: 国立横浜大学付属病院だな？
+EN: Kyousuke「Yokohama City University Hospital, right?」
+HB: Kyousuke「Hospital Universitário da Cidade de Yokohama,＿certo?」
+ES: 「Hospital Universitario de la Ciudad＿de Yokohama, ¿verdad?」
+PT: Hospital da Universidade Nacional de Yokohama, né?
+ST: ok
+
+@64 fala id=12827 locutor=京介 alinh=id
+JP: 待ってろ、直ぐ行く！
+EN: Kyousuke「Hold on, I'll be right there!」
+HB: Kyousuke「Espere, eu já vou!」
+ES: 「Espera, ¡voy para allá!」
+PT: Espera aí, tô indo agora!
+ST: ok
+
+@65 fala id=17214 locutor=沙織 alinh=id
+JP: えっ！？　でも！　ここは──
+EN: Saori「Eh?! But! Here is...」
+HB: Saori「Eh?! Mas! Aqui está...」
+ES: 「¡¿Eh?! ¡Pero! Aquí es...」
+PT: Hã!? Mas! Aqui é—
+ST: ok
+
+@69 fala id=12828 locutor=京介 alinh=id
+JP: 子を失った母っつーなら……
+EN: Kyousuke「If a mother gets separated with her child...」
+HB: Kyousuke「Se uma mãe se separa de seu filho...」
+ES: 「Si una madre se separa de su hijo...」
+PT: Se é uma mãe que perdeu o filho...
+ST: ok
+
+@71 fala id=12829 locutor=京介 alinh=id
+JP: その子に会わせてやろーじゃねーの！
+EN: Kyousuke「Then let them meet!」
+HB: Kyousuke「Então deixe-os se encontrar!」
+ES: 「¡Entonces déjalos que se encuentren!」
+PT: eu vou fazer ela reencontrar esse filho!
+ST: ok
+
+@81 narracao id=8000 alinh=id
+JP: 沙織のメールを俺なりに解釈するとこうだ
+EN: This is how I read Saori's mail as...
+HB: Foi assim que li o correio de Saori como...
+ES: Así es como leí el correo de Saori...
+PT: Interpretando a mensagem da Saori do meu jeito, é isto:
+ST: ok
+
+@82 narracao id=8002 alinh=id
+JP: 『預けたグッズのことが心配で倒れた。やっぱり返してくれ』
+EN: "I got so worried about the goods with you that I＿fainted. Please return them to me after all."
+HB: "Fiquei tão preocupado com as mercadorias com você＿que desmaiei. Por favor, devolva-as para mim＿depois de tudo."
+ES: «Me preocupé tanto por los artículos que están contigo＿que me desmayé. Por favor, devuélvemelos después de todo.»
+PT: "Desmaiei de preocupação com os produtos que deixei com você. Devolva-os, afinal."
+ST: ok
+
+@83 narracao id=8003 alinh=id
+JP: ──だったら、行くしかねえだろ？
+EN: ...Then, I have no choice but to go, right?
+HB: ...Então, não tenho escolha a não ser ir, certo?
+ES: ...Entonces, no tengo más remedio que ir, ¿verdad?
+PT: —Sendo assim, só me resta ir, não é?
+ST: ok
+
+@93 fala id=12830 locutor=京介 alinh=id
+JP: 沙織！！！！
+EN: Kyousuke「Saori!!!!」
+HB: Kyousuke「Saori!!!!」
+ES: 「¡¡Saori!!!!」
+PT: Saori!!!!
+ST: ok
+
+@96 fala id=17215 locutor=沙織 alinh=id
+JP: ……やっぱり来てしまいましたか、京介氏
+EN: Saori「...You really came, Kyousuke-shi.」
+HB: Saori「...Você realmente veio, Kyousuke-shi.」
+ES: 「...Realmente viniste, Kyousuke-shi.」
+PT: ......Acabou vindo mesmo, Kyousuke-shi.
+ST: ok
+
+@97 fala id=15474 locutor=京介 alinh=id
+JP: おう。悪いか！
+EN: Kyousuke「Yup, got a problem with it?」
+HB: Kyousuke「Sim, tem algum problema com isso?」
+ES: 「Sip, ¿tienes algún problema con eso?」
+PT: Vim. Algum problema!?
+ST: ok
+
+@98 fala id=17216 locutor=沙織 alinh=id
+JP: いえ。拙者の心情としては嬉しい限りでござる
+EN: Saori「No. I only feel happy about it.」
+HB: Saori「Não. Eu só me sinto feliz com isso.」
+ES: 「No. Solo me siento feliz por ello.」
+PT: Não. Para esta humilde pessoa, é só alegria.
+ST: ok
+
+@99 fala id=17217 locutor=沙織 alinh=id
+JP: ですが、病院内で声を荒げるのは賛同しかねますぞ？
+EN: Saori「However, I can't agree with raising your voice in the＿hospital.」
+HB: Saori「No entanto, não posso concordar em levantar a voz＿no hospital.」
+ES: 「Sin embargo, no puedo estar de acuerdo con que alces＿la voz en el hospital.」
+PT: Porém, não posso aprovar que levante a voz dentro do hospital, sabia?
+ST: ok
+
+@100 fala id=12831 locutor=京介 alinh=id
+JP: ぐ……そうだった
+EN: Kyousuke「Ugh... You're right...」
+HB: Kyousuke「Ugh... Você tem razão...」
+ES: 「Ugh... Tienes razón...」
+PT: Ngh... é verdade.
+ST: ok
+
+@101 fala id=17218 locutor=沙織 alinh=id
+JP: まあ、ここは拙者は一人部屋ですから他に迷惑を掛ける人はおりませんが
+EN: Saori「Well... This is a private room, so we won't be＿bothering other people.」
+HB: Saori「Bem... Esta é uma sala privada, então não vamos＿incomodar outras pessoas.」
+ES: 「Bueno... Esta es una habitación privada, así que＿no molestaremos a otras personas.」
+PT: Bem, esta humilde pessoa está num quarto individual, então não há mais ninguém para incomodar.
+ST: ok
+
+@102 narracao id=8004 alinh=id
+JP: ん？　笑った……？
+EN: Hmm? She laughed...?
+HB: Hmm? Ela riu...?
+ES: ¿Hmm? ¿Se rió...?
+PT: Hm? Ela riu...?
+ST: ok
+
+@103 narracao id=8005 alinh=id
+JP: なんだ、思ったより元気そうじゃねーか
+EN: What's this? She's in better spirits than I thought.
+HB: O que é isso? Ela está de melhor humor do que eu＿pensava.
+ES: ¿Qué es esto? Está de mejor ánimo de lo que pensé.
+PT: Ué, ela parece mais animada do que eu imaginava.
+ST: ok
+
+@104 fala id=12832 locutor=京介 alinh=id
+JP: ところでおまえ、なんで入院したんだ？
+EN: Kyousuke「Anyway, why did you get hospitalized?」
+HB: Kyousuke「De qualquer forma, por que você foi hospitalizada?」
+ES: 「De todos modos, ¿por qué te hospitalizaron?」
+PT: Aliás, por que você foi internada?
+ST: ok
+
+@105 fala id=12833 locutor=京介 alinh=id
+JP: メールにはホームで倒れたって書いてあったけど、もしかして頭打ったとか？
+EN: Kyousuke「You wrote that you fainted on the train platform in＿the mail. Did you bump your head or something?」
+HB: Kyousuke「Você escreveu que desmaiou na plataforma do trem＿pelo correio. Você bateu a cabeça ou algo assim?」
+ES: 「Escribiste que te desmayaste en la plataforma del tren en＿el correo. ¿Te golpeaste la cabeza o algo?」
+PT: A mensagem dizia que você desmaiou na plataforma; será que bateu a cabeça?
+ST: ok
+
+@106 fala id=17219 locutor=沙織 alinh=id
+JP: いえ、ただの過労による貧血でござるよ
+EN: Saori「No, I simply got lightheaded due to overwork.」
+HB: Saori「Não, simplesmente fiquei tonta devido ao excesso＿de trabalho.」
+ES: 「No, simplemente me mareé por el exceso de trabajo.」
+PT: Não, foi só uma tontura por excesso de cansaço.
+NT: 過労による貧血 = mal-estar/tontura por esgotamento (貧血 no uso coloquial japonês).
+ST: ok
+
+@107 fala id=12834 locutor=京介 alinh=id
+JP: 過労による貧血ぅ？
+EN: Kyousuke「Lightheaded due to overwork?」
+HB: Kyousuke「Tonta devido ao excesso de trabalho?」
+ES: 「¿Mareada por exceso de trabajo?」
+PT: Tontura por excesso de cansaço?
+ST: ok
+
+@109 narracao id=8006 alinh=id
+JP: まさか、オタクグッズを手放したことで精神を病んでとか？
+EN: Can it be that her spirit worsened because she＿parted with her otaku goods?
+HB: Será que seu espírito piorou porque ela se separou＿de seus bens otaku?
+ES: ¿Podría ser que su espíritu empeoró porque se separó de sus＿artículos otaku?
+PT: Será que ela ficou mal da cabeça por ter se desfeito dos produtos otaku?
+ST: ok
+
+@110 narracao id=8007 alinh=id
+JP: いやいや、幾らなんでもそれは無いだろ
+EN: No no, it can't be that.
+HB: Não, não pode ser isso.
+ES: No no, no puede ser eso.
+PT: Não, não, isso já seria demais.
+ST: ok
+
+@111 narracao id=8008 alinh=id
+JP: 無いとは思うが……沙織だしなぁ
+EN: Is what I thought... But this is Saori...
+HB: Foi o que eu pensei... Mas essa é a Saori...
+ES: Es lo que pensé... Pero esto es Saori...
+PT: Acho que não seria... mas é a Saori, né.
+ST: ok
+
+@116 narracao id=8009 alinh=id
+JP: 俺は持ち出したリュックを見た
+EN: I looked at the backpack that I brought.
+HB: Olhei para a mochila que trouxe.
+ES: Miré la mochila que traje.
+PT: Olhei para a mochila que eu tinha trazido.
+ST: ok
+
+@117 narracao id=8010 alinh=id
+JP: 中には、沙織から預かったオタクグッズが入っている
+EN: Inside it were the otaku goods Saori entrusted me＿with.
+HB: Dentro dela estavam os produtos otaku que Saori me＿confiou.
+ES: Dentro de ella estaban los artículos otaku que Saori me confió.
+PT: Dentro, estão os produtos otaku que a Saori deixou comigo.
+ST: ok
+
+@118 narracao id=8011 alinh=id
+JP: 沙織が俺しかいないと頼って、渡してきたものだ
+EN: Saori passed it to me as she could only have asked＿me.
+HB: Saori me passou isso, como se ela só pudesse ter me＿pedido.
+ES: Saori me los pasó ya que solo podía pedírmelo a mí.
+PT: Coisas que a Saori me entregou, confiando que só podia contar comigo.
+ST: ok
+
+@119 fala id=12835 locutor=京介 alinh=id
+JP: …………
+EN: Kyousuke「......」
+HB: Kyousuke「......」
+ES: 「......」
+PT: ............
+NT: reaproveitado de AKYO_0036T@83
+ST: ok
+
+@120 fala id=17220 locutor=沙織 alinh=id
+JP: 京介氏、それは……
+EN: Saori「Kyousuke-shi, that's...」
+HB: Saori「Kyousuke-shi, isso é...」
+ES: 「Kyousuke-shi, eso es...」
+PT: Kyousuke-shi, isso é...
+ST: ok
+
+@121 fala id=12836 locutor=京介 alinh=id
+JP: あ、いや……これは……
+EN: Kyousuke「Ah, nothing... This is...」
+HB: Kyousuke「Ah, nada... Isso é...」
+ES: 「Ah, nada... Esto es...」
+PT: Ah, não... isso é...
+ST: ok
+
+@122 fala id=12837 locutor=京介 alinh=id
+JP: ちょっと、手違いで持ってきちまったやつだから！
+EN: Kyousuke「It's just something I brought along by mistake!」
+HB: Kyousuke「É apenas algo que eu trouxe por engano!」
+ES: 「¡Es solo algo que traje por error!」
+PT: é uma coisa que eu trouxe sem querer, por engano!
+ST: ok
+
+@123 fala id=12838 locutor=京介 alinh=id
+JP: だから全然まったくこれっぽっちも、気にしなくていいから！
+EN: Kyousuke「Therefore please don't mind it one bit at all, no＿worries!」
+HB: Kyousuke「Portanto, por favor, não se importe nem um pouco,＿não se preocupe!」
+ES: 「Por lo tanto, por favor no le prestes atención en lo más＿mínimo, ¡no te preocupes!」
+PT: Então não precisa se preocupar nem um pouquinho, nadinha mesmo!
+ST: ok
+
+@124 fala id=17221 locutor=沙織 alinh=id
+JP: 京介氏……
+EN: Saori「Kyousuke-shi...」
+HB: Saori「Kyousuke-shi...」
+ES: 「Kyousuke-shi...」
+PT: Kyousuke-shi...
+NT: reaproveitado de BKIR_0107A@442
+ST: ok
+
+@128 fala id=17222 locutor=沙織 alinh=id
+JP: 今日はわざわざお越しくださり、本当にありがとうございます。でも、【拙者はもう大丈夫】でござるよ
+EN: Saori「Thank you very much for specially making your way＿here. But, 【I'm completely fine now】.」
+HB: Saori「Muito obrigado por especialmente fazer o seu＿caminho até aqui. Mas, 【Estou completamente bem＿agora】.」
+ES: 「Muchas gracias por hacer especialmente el camino hasta＿aquí. Pero, 【estoy completamente bien ahora】.」
+PT: Muito obrigada por ter se dado ao trabalho de vir hoje. Mas 【Esta humilde pessoa já está bem】.
+NT: Termo O.R.E. 拙者はもう大丈夫 = 'Esta humilde pessoa já está bem'.
+ST: ok
+
+@129 fala id=12839 locutor=京介 alinh=id
+JP: 本当に？
+EN: Kyousuke「Really?」
+HB: Kyousuke「Realmente?」
+ES: 「¿En serio?」
+PT: Sério?
+ST: ok
+
+@130 fala id=17223 locutor=沙織 alinh=id
+JP: ええ、こうして京介氏の顔も見れて、元気いっぱいになりましたぞ？
+EN: Saori「Yes, seeing your face is enough to make me feel＿better!」
+HB: Saori「Sim, ver seu rosto é o suficiente para me fazer＿sentir melhor!」
+ES: 「Sí, ¡ver tu cara es suficiente para hacerme sentir mejor!」
+PT: Sim; só de ver o rosto de Kyousuke-shi assim, fiquei cheia de energia, sabia?
+ST: ok
+
+@140 fala id=12840 locutor=京介 alinh=id
+JP: 沙織、あのグッズ……
+EN: Kyousuke「Saori... Those goods...」
+HB: Kyousuke「Saori... Essas mercadorias...」
+ES: 「Saori... Esos artículos...」
+PT: Saori, aqueles produtos...
+ST: ok
+
+@141 fala id=12841 locutor=京介 alinh=id
+JP: やっぱ、今返した方がいいみたいだな
+EN: Kyousuke「I should return them to you after all.」
+HB: Kyousuke「Afinal, eu deveria devolvê-las a você.」
+ES: 「Debería devolvértelos después de todo.」
+PT: Acho que é melhor eu devolver agora, afinal.
+ST: ok
+
+@142 fala id=17224 locutor=沙織 alinh=id
+JP: なぜ？
+EN: Saori「Why?」
+HB: Saori「Por que?」
+ES: 「¿Por qué?」
+PT: Por quê?
+ST: ok
+
+@143 fala id=12842 locutor=京介 alinh=id
+JP: なぜっておまえ……
+EN: Kyousuke「Why you ask...」
+HB: Kyousuke「Porque você pergunta...」
+ES: 「¿Por qué preguntas...」
+PT: Como assim, por quê...
+ST: ok
+
+@144 fala id=12843 locutor=京介 alinh=id
+JP: 大事なモノなんだろ？　本当は手放したくなかったんじゃねーの？
+EN: Kyousuke「Because they're important to you? Because you＿didn't actually want to part with them?」
+HB: Kyousuke「Porque elas são importantes para você?＿Porque você realmente não queria se separar delas?」
+ES: 「¿Porque son importantes para ti? ¿Porque en realidad＿no querías separarte de ellos?」
+PT: São coisas importantes, não são? No fundo, você não queria se desfazer delas, né?
+ST: ok
+
+@145 fala id=17225 locutor=沙織 alinh=id
+JP: 今回の件とは関係ござらん
+EN: Saori「That is unrelated to the present situation.」
+HB: Saori「Isso não tem relação com a situação atual.」
+ES: 「Eso no tiene relación con la situación actual.」
+PT: Isso não tem relação com o ocorrido.
+ST: ok
+
+@146 fala id=17226 locutor=沙織 alinh=id
+JP: それに、今はどうしても京介氏に持っていて欲しいのであります
+EN: Saori「Also, I want you to hold on to them by all means.」
+HB: Saori「Além disso, quero que você as mantenha por todos＿os meios.」
+ES: 「Además, quiero que los guardes por todos los medios.」
+PT: Além disso, agora, quero muito que Kyousuke-shi fique com elas.
+ST: ok
+
+@147 fala id=12844 locutor=京介 alinh=id
+JP: なあ、沙織
+EN: Kyousuke「Say, Saori.」
+HB: Kyousuke「Diga, Saori.」
+ES: 「Oye, Saori.」
+PT: Escuta, Saori.
+ST: ok
+
+@148 fala id=12845 locutor=京介 alinh=id
+JP: おまえ、ホントに何があったんだ？
+EN: Kyousuke「Something really did happen.」
+HB: Kyousuke「Algo realmente aconteceu.」
+ES: 「Algo realmente pasó.」
+PT: O que aconteceu com você, de verdade?
+ST: ok
+
+@149 fala id=17227 locutor=沙織 alinh=id
+JP: ……ただの疲れです。夏コミ前ですから、拙者にも色々ありましてな！
+EN: Saori「I'm simply exhausted. Summer Comiket's about to＿start, so I have my hands full.」
+HB: Saori「Estou simplesmente exausta. O Comiket de verão está＿prestes a começar, por isso tenho as mãos cheias.」
+ES: 「Simplemente estoy agotada. El Comiket de Verano está＿por comenzar, así que tengo las manos llenas.」
+PT: ......Só cansaço. É antes da Comiket de verão, então esta humilde pessoa também anda cheia de coisas!
+ST: ok
+
+@150 fala id=17228 locutor=沙織 alinh=id
+JP: でも、もう大丈夫でござるよ
+EN: Saori「But I'm fine now!」
+HB: Saori「Mas estou bem agora!」
+ES: 「¡Pero estoy bien ahora!」
+PT: Mas já estou bem.
+ST: ok
+
+@152 fala id=12846 locutor=京介 alinh=id
+JP: そうか。なら、いいんだけどさ
+EN: Kyousuke「I see. That's good, then.」
+HB: Kyousuke「Entendo. Isso é bom, então.」
+ES: 「Ya veo. Eso es bueno, entonces.」
+PT: Entendi. Então tá bom.
+ST: ok
+
+@154 fala id=17229 locutor=沙織 alinh=id
+JP: ……京介氏
+EN: Saori「...Kyousuke-shi.」
+HB: Saori「...Kyousuke-shi.」
+ES: 「...Kyousuke-shi.」
+PT: ......Kyousuke-shi.
+ST: ok
+
+@155 fala id=12847 locutor=京介 alinh=id
+JP: なんだ？
+EN: Kyousuke「What is it?」
+HB: Kyousuke「O que é?」
+ES: 「¿Qué pasa?」
+PT: Que foi?
+NT: reaproveitado de AKYO_0047A@132
+ST: ok
+
+@156 fala id=17230 locutor=沙織 alinh=id
+JP: 一つだけ、お願いがあります
+EN: Saori「I have a request.」
+HB: Saori「Eu tenho um pedido.」
+ES: 「Tengo una petición.」
+PT: Tenho só um pedido.
+ST: ok
+
+@157 fala id=17231 locutor=沙織 alinh=id
+JP: 今回の入院のことは、きりりん氏や黒猫氏には秘密にしてくれませんか？
+EN: Saori「Could you keep this hospitalization a secret from＿Kiririn-shi and Kuroneko-shi?」
+HB: Saori「Você poderia manter esta hospitalização em segredo＿de Kiririn-shi e Kuroneko-shi?」
+ES: 「¿Podrías mantener esta hospitalización en secreto＿para Kiririn-shi y Kuroneko-shi?」
+PT: Poderia manter esta internação em segredo de Kiririn-shi e Kuroneko-shi?
+ST: ok
+
+@158 fala id=12848 locutor=京介 alinh=id
+JP: は？　何でだよ？
+EN: Kyousuke「Huh? Why?」
+HB: Kyousuke「Huh? Por que?」
+ES: 「¿Huh? ¿Por qué?」
+PT: Hã? Por quê?
+ST: ok
+
+@159 fala id=12849 locutor=京介 alinh=id
+JP: あいつらだって、沙織の入院を知ったら見舞いに来たがるだろ？
+EN: Kyousuke「They would want to come visit you if they knew you＿were hospitalized.」
+HB: Kyousuke「Elas gostariam de visitá-la se soubessem que você＿está hospitalizada.」
+ES: 「Querrían venir a visitarte si supieran que estás＿hospitalizada.」
+PT: Se elas souberem que você foi internada, vão querer vir te visitar, né?
+ST: ok
+
+@160 fala id=17232 locutor=沙織 alinh=id
+JP: ですから、黙っていてほしいのでござる
+EN: Saori「That's why I would rather you kept quiet about it.」
+HB: Saori「É por isso que eu prefiro que você fique quieto＿sobre isso.」
+ES: 「Es por eso que preferiría que te quedaras callado＿al respecto.」
+PT: Por isso mesmo quero que fique calado.
+ST: ok
+
+@161 fala id=17233 locutor=沙織 alinh=id
+JP: 結果的に京介氏に迷惑を掛けてしまったことは本当に不甲斐ないと思っています
+EN: Saori「I feel really bad that I have caused you trouble as a＿result.」
+HB: Saori「Sinto-me muito mal por ter lhe causado problemas＿como resultado.」
+ES: 「Me siento muy mal porque te he causado problemas como＿resultado.」
+PT: Acho realmente lamentável ter acabado causando incômodo a Kyousuke-shi.
+ST: ok
+
+@162 fala id=17234 locutor=沙織 alinh=id
+JP: しかし、お二人にまで心配を掛けるわけにはいきませんからなぁ……
+EN: Saori「And I can't let those two worry about me too...」
+HB: Saori「E eu não posso deixar aquelas duas se preocuparem＿comigo também...」
+ES: 「Y no puedo dejar que esas dos se preocupen por mí＿también...」
+PT: Porém, não posso deixar as duas preocupadas também...
+ST: ok
+
+@163 fala id=12850 locutor=京介 alinh=id
+JP: 気持ちはわからなくもねーけど、本当にそれでいいのか？
+EN: Kyousuke「I understand your feelings, but are you really okay＿with that?」
+HB: Kyousuke「Eu entendo seus sentimentos, mas você está＿realmente bem com isso?」
+ES: 「Entiendo tus sentimientos, pero ¿estás realmente bien＿con eso?」
+PT: Até entendo o que você sente, mas tem certeza de que é isso que você quer?
+ST: ok
+
+@164 fala id=17235 locutor=沙織 alinh=id
+JP: 検査の結果も大したことありませんでしたし……
+EN: Saori「There weren't any problems from the medical＿examination.」
+HB: Saori「Não houve problemas com o exame médico.」
+ES: 「No hubo ningún problema en el examen médico.」
+PT: O resultado dos exames também não deu nada sério...
+ST: ok
+
+@165 fala id=17236 locutor=沙織 alinh=id
+JP: 今回の件は、二人だけの秘密にしてもらえないでしょうか？
+EN: Saori「Could you keep this a secret between the two of＿us?」
+HB: Saori「Você poderia manter isso em segredo entre nós＿dois?」
+ES: 「¿Podrías mantener esto en secreto entre nosotros dos?」
+PT: Não poderia manter este episódio como um segredo só entre nós dois?
+ST: ok
+
+@166 fala id=12851 locutor=京介 alinh=id
+JP: まあ、沙織がそこまで言うなら……
+EN: Kyousuke「Well, if you put it like that...」
+HB: Kyousuke「Bem, se você colocar assim...」
+ES: 「Bueno, si lo pones así...」
+PT: Bom, se você insiste tanto...
+ST: ok
+
+@167 fala id=17237 locutor=沙織 alinh=id
+JP: かたじけない、京介氏
+EN: Saori「I am indebted to you, Kyousuke-shi.」
+HB: Saori「Estou em dívida com você, Kyousuke-shi.」
+ES: 「Estoy en deuda contigo, Kyousuke-shi.」
+PT: Grata, Kyousuke-shi.
+NT: reaproveitado de CKUR_0050A@57
+ST: ok
+
+@168 fala id=17238 locutor=沙織 alinh=id
+JP: 本当に何から何まで、迷惑をお掛けして申し訳ござらん
+EN: Saori「My deepest apologies for all the troubles I caused＿you.」
+HB: Saori「Minhas mais profundas desculpas por todos os＿problemas que lhe causei.」
+ES: 「Mis más profundas disculpas por todos los problemas＿que te causé.」
+PT: Peço desculpas, de verdade, por todo o incômodo, do começo ao fim.
+ST: ok
+
+@169 fala id=12852 locutor=京介 alinh=id
+JP: よせよ、迷惑なんて水臭えじゃねーか
+EN: Kyousuke「It's all right. "Troubles"? Don't act so reserved.」
+HB: Kyousuke「Está tudo bem. "Problemas"? Não aja de forma＿tão reservada.」
+ES: 「Está bien. ¿'Problemas'? No actúes tan reservada.」
+PT: Para com isso; falar em incômodo é cerimônia demais, pô.
+ST: ok
+
+@174 fala id=17239 locutor=沙織 alinh=id
+JP: ですが……
+EN: Saori「But...」
+HB: Saori「Mas...」
+ES: 「Pero...」
+PT: Mas...
+ST: ok
+
+@175 fala id=12853 locutor=京介 alinh=id
+JP: これくらいのこと迷惑の内に入んねーって！　他人同士ならともかく──
+EN: Kyousuke「That much isn't "trouble" for me! Maybe if we were＿strangers...」
+HB: Kyousuke「Isso não é "problema" para mim! Talvez＿se fôssemos estranhos...」
+ES: 「¡Eso no es un 'problema' para mí! Tal vez si fuéramos＿desconocidos...」
+PT: Uma coisa dessas nem conta como incômodo! Se fôssemos estranhos, vá lá—
+ST: ok
+
+@176 fala id=12854 locutor=京介 alinh=id
+JP: 俺たち、ダチ同士だろ？
+EN: Kyousuke「We're friends, right?」
+HB: Kyousuke「Somos amigos, certo?」
+ES: 「Somos amigos, ¿verdad?」
+PT: mas a gente é amigo, não é?
+NT: ダチ = amigo (gíria); PT 'amigo' genérico (grupo misto).
+ST: ok
+
+@182 fala id=17240 locutor=沙織 alinh=id
+JP: …………ぷふっ
+EN: Saori「...haha.」
+HB: Saori「...haha.」
+ES: 「...jeje.」
+PT: ............Pff.
+ST: ok
+
+@183 fala id=17241 locutor=沙織 alinh=id
+JP: くくくくっ、そうでありますな！
+EN: Saori「Hahahaha, indeed we are!」
+HB: Saori「Hahahaha, de fato nós somos!」
+ES: 「¡Jajajaja, ciertamente lo somos!」
+PT: Kukukuku, é verdade!
+ST: ok
+
+@184 narracao id=8013 alinh=id
+JP: 朗らかに笑う沙織を見て俺は思ったぜ
+EN: As I saw Saori laughing merrily, I thought...
+HB: Quando vi Saori rindo alegremente, pensei...
+ES: Mientras veía a Saori reír alegremente, pensé...
+PT: Vendo a Saori rir com vontade, pensei:
+ST: ok
+
+@185 narracao id=8014 alinh=id
+JP: どんなやつにしろ、友達っていいよなってさ！
+EN: No matter who, friends are great!
+HB: Não importa quem, os amigos são ótimos!
+ES: No importa quién, ¡los amigos son geniales!
+PT: seja quem for, amigo é uma coisa boa, né!
+ST: ok

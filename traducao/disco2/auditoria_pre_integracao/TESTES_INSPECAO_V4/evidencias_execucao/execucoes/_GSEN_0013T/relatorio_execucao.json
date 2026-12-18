@@ -1,0 +1,181 @@
+{
+ "iso": "/home/mike/Documentos/Oreimo/build/iso_teste/Oreimo_D2_f7_inspecao__GSEN_0013T.iso",
+ "cenas": {
+  "_AKYO_0000A": {
+   "esperadas": 54,
+   "caixas": [
+    {
+     "ordem": 0,
+     "bloco": 24,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 24,
+     "largura_max": 478,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "á"
+     ],
+     "continuacao": false,
+     "texto": "Sena「Bom, já terminamos, vamos voltar pra casa, senpai?」",
+     "captura": "000__AKYO_0000A_b024.png",
+     "t": 86.6
+    },
+    {
+     "ordem": 1,
+     "bloco": 25,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 25,
+     "largura_max": 434,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "á",
+      "ã",
+      "ê"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「Você...... não tá com a pele mais brilhosa?＿E os movimentos estranhamente mais leves......」",
+     "captura": "001__AKYO_0000A_b025.png",
+     "t": 98.1
+    },
+    {
+     "ordem": 2,
+     "bloco": 28,
+     "status": "PULADA"
+    },
+    {
+     "ordem": 3,
+     "bloco": 30,
+     "status": "ok_apos_pulo",
+     "estavel": true,
+     "oraculo": 30,
+     "largura_max": 324,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "á",
+      "ç"
+     ],
+     "continuacao": false,
+     "texto": "Sena「Já o senpai, cercado das moças, tá＿todo acabado, hein?」",
+     "captura": "003__AKYO_0000A_b030.png",
+     "t": 108.3
+    }
+   ],
+   "divergencias": [
+    {
+     "esperado": 28,
+     "motor": 30
+    }
+   ],
+   "sem_oraculo": 0,
+   "sincronizacao": {
+    "oraculo": 24,
+    "ordem_inicial": 0,
+    "s": 0.0
+   }
+  }
+ },
+ "inicializacao": "OK",
+ "erro_automacao": "TimeoutError: timed out",
+ "resultado": "INCONCLUSIVO",
+ "estado_no_erro": {
+  "stepping": true,
+  "paused": false,
+  "ticks": 33701205851
+ },
+ "eventos": [
+  [
+   60.7,
+   "START (pular vídeo/logos)"
+  ],
+  [
+   75.6,
+   "START (pular vídeo/logos)"
+  ],
+  [
+   76.5,
+   "titulo_reconhecido",
+   0.0128
+  ],
+  [
+   76.5,
+   "○ (Initial start)"
+  ],
+  [
+   81.3,
+   "1a_fala_carregada_na_RAM"
+  ],
+  [
+   83.9,
+   "partida_iniciada"
+  ],
+  [
+   83.9,
+   "inicializacao",
+   "OK"
+  ]
+ ],
+ "diferencas_px_amostra": [
+  113,
+  112,
+  146,
+  41,
+  0,
+  135,
+  203,
+  207,
+  186,
+  229,
+  238,
+  248,
+  259,
+  149,
+  39,
+  0,
+  8749,
+  0,
+  1931,
+  323,
+  294,
+  312,
+  402,
+  362,
+  9399,
+  9789,
+  221,
+  0,
+  0,
+  175,
+  179,
+  203,
+  200,
+  204,
+  194,
+  50,
+  0,
+  714,
+  146,
+  192,
+  153,
+  183,
+  154,
+  172,
+  39,
+  8254,
+  8366,
+  884,
+  0,
+  0
+ ],
+ "duracao_s": 168.4,
+ "replicas_dadas": [],
+ "replica_em": [
+  115
+ ]
+}

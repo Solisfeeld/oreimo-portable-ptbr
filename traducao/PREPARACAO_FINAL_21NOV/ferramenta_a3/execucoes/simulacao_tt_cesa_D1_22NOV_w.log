@@ -1,0 +1,18 @@
+{
+ "modo": "simulacao",
+ "disco": "1",
+ "iso_base": "entrega/Oreimo_Disco1_PTBR.iso",
+ "manifesto": "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/MANIFESTO_IMAGENS_FINAIS_22NOV_w.tsv",
+ "filtro": "^first\\.dat:logo/tt_cesa",
+ "linhas_do_disco": 1,
+ "entram": 1,
+ "fora_por_estado": 0,
+ "chaves_prontas": 1,
+ "entradas_resdat": 0,
+ "entradas_first": 1,
+ "entradas_ja_iguais": 0,
+ "arquivos_iso_alterados": [
+  "/PSP_GAME/USRDIR/first.dat"
+ ],
+ "resultado": "OK"
+}

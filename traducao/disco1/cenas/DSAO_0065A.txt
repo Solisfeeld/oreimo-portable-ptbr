@@ -1,0 +1,415 @@
+# CENA DSAO_0065A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・狼狽の沙織でござる
+EN: Saori Route ・ Saori in Distress
+HB: Rota Saori ・ Saori em perigo
+ES: Ruta de Saori · Saori En Apuros
+PT: Rota Saori · Da Saori em desespero
+ST: ok
+
+@16 fala id=13405 locutor=京介 alinh=id
+JP: お、おい、どうした沙織！　しっかりしろって！
+EN: Kyousuke「H-Hey... Saori! Get a hold of yourself!」
+HB: Kyousuke「E-Ei... Saori! Controle-se!」
+ES: 「H-Hey... ¡Saori! ¡Recupérate!」
+PT: E-ei, o que foi, Saori? Se recompõe!
+ST: ok
+
+@22 fala locutor=沙織 alinh=seq
+JP: …………
+EN: Saori「.........」
+HB: Saori「.........」
+ES: 「.........」
+PT: ............
+NT: reaproveitado de DSAO_0000A@117
+ST: ok
+
+@23 fala id=17696 locutor=沙織 alinh=id
+JP: 京介氏……
+EN: Saori「Kyousuke-shi...」
+HB: Saori「Kyousuke-shi...」
+ES: 「Kyousuke-shi...」
+PT: Kyousuke-shi...
+NT: reaproveitado de DSAO_0010A@54
+ST: ok
+
+@29 fala id=17697 locutor=沙織 alinh=id
+JP: あの方は、あの方は……
+EN: Saori「That man... That man...」
+HB: Saori「Aquele homem... Aquele homem...」
+ES: 「Ese hombre... Ese hombre...」
+PT: Ele... ele...
+ST: ok
+
+@30 narracao id=8344 alinh=id
+JP: あの方、っていうのは婚約者のことだよな？
+EN: That man? Is she talking about her fiance?
+HB: Aquele homem? Ela está falando sobre o noivo?
+ES: ¿Ese hombre? ¿Está hablando de su prometido?
+PT: "Ele", no caso, é o noivo, né?
+ST: ok
+
+@31 narracao id=8345 alinh=id
+JP: 今の沙織の壊れっぷりから見て、間違いないとは思うけど
+EN: Judging by that look on her face, I'm sure she has＿to be talking about him.
+HB: A julgar pelo olhar em seu rosto, tenho certeza que＿ela deve estar falando sobre ele.
+ES: A juzgar por esa mirada en su rostro, estoy seguro de＿que tiene que estar hablando de él.
+PT: Pelo estado em que a Saori tá, acho que não tem erro.
+ST: ok
+
+@32 fala id=13406 locutor=京介 alinh=id
+JP: 会って、話したのか？
+EN: Kyousuke「So you spoke with him?」
+HB: Kyousuke「Então você falou com ele?」
+ES: 「¿Entonces hablaste con él?」
+PT: Você se encontrou e conversou com ele?
+ST: ok
+
+@38 fala id=17698 locutor=沙織 alinh=id
+JP: はい……。先日、お茶会の席があって、それで……
+EN: Saori「Yeah... The other day at the tea party...」
+HB: Saori「Sim... No outro dia, na festa do chá...」
+ES: 「Sí... El otro día en la fiesta de té...」
+PT: Sim... Outro dia, houve um chá, e então...
+ST: ok
+
+@39 fala id=17699 locutor=沙織 alinh=id
+JP: 京介氏のアドバイスどおり、オタクである拙者をアピールしました
+EN: Saori「...I took your advice, and spoke with him about my＿otaku hobby.」
+HB: Saori「...Segui seu conselho e falei com ele sobre meu＿hobby otaku.」
+ES: 「...Seguí tu consejo, y hablé con él sobre mi hobby otaku.」
+PT: seguindo o conselho de Kyousuke-shi, fiz o meu apelo de otaku.
+ST: ok
+
+@40 fala id=13407 locutor=京介 alinh=id
+JP: それで結果は？
+EN: Kyousuke「And the result?」
+HB: Kyousuke「E o resultado?」
+ES: 「¿Y el resultado?」
+PT: E qual foi o resultado?
+ST: ok
+
+@46 fala id=17700 locutor=沙織 alinh=id
+JP: あの方は、やはりオタクは理解できないと頭を抱え……
+EN: Saori「He just... doesn't understand otakus...」
+HB: Saori「Ele só... não entende otakus...」
+ES: 「Él simplemente... no entiende a los otakus...」
+PT: Ele, como era de se esperar, ficou desnorteado, sem conseguir entender os otakus...
+NT: 頭を抱え = ficou desnorteado/sem saber o que fazer.
+ST: ok
+
+@47 fala id=13408 locutor=京介 alinh=id
+JP: 婚約の破棄を申し出てきたのか！？
+EN: Kyousuke「So did he call off the marriage?!」
+HB: Kyousuke「Então ele cancelou o casamento?!」
+ES: 「¿¡Entonces canceló el matrimonio?!」
+PT: E pediu pra romper o noivado!?
+ST: ok
+
+@49 fala id=17701 locutor=沙織 alinh=id
+JP: いえ、オタクに毒されている拙者を憂えて……
+EN: Saori「No, instead he pitied me for being badly influenced＿by otakus.」
+HB: Saori「Não, ao invés disso ele teve pena de mim por ser＿muito influenciada pelos otakus.」
+ES: 「No, en lugar de eso me tuvo lástima por estar mal＿influenciada por los otakus.」
+PT: Não; preocupado com esta humilde pessoa, envenenada pelo mundo otaku...
+ST: ok
+
+@55 fala id=17702 locutor=沙織 alinh=id
+JP: 次の拙者の誕生日に結婚することが決まりました……
+EN: Saori「And decided to marry me on my next birthday...」
+HB: Saori「E decidiu se casar comigo no meu próximo＿aniversário...」
+ES: 「Y decidió casarse conmigo en mi próximo cumpleaños...」
+PT: decidiu que nos casaremos no meu próximo aniversário...
+ST: ok
+
+@57 fala id=13409 locutor=京介 alinh=id
+JP: いきなりかあああああああああ！！！
+EN: Kyousuke「Whaaaaaaaaaaaaaaaaaaaaaaaaat!!!」
+HB: Kyousuke「O queeeeeeeeeeeeeeeeeeeeeee!!!」
+ES: 「¡¿QUEEEEEEEEEEEEEEEEEEE?!」
+PT: Assim, do nadaaaaaaaaaa!!!
+ST: ok
+
+@58 fala id=13410 locutor=京介 alinh=id
+JP: どういうことだよそれ？　色々段階すっ飛ばしすぎだろ？
+EN: Kyousuke「How did that happen? Aren't you guys skipping a＿bunch of steps here?」
+HB: Kyousuke「Como isso aconteceu? Vocês não estão pulando＿um monte de etapas aqui?」
+ES: 「¿Cómo pasó eso? ¿No están saltándose un montón＿de pasos aquí?」
+PT: Que história é essa? Não pularam etapas demais, não?
+ST: ok
+
+@59 narracao id=8346 alinh=id
+JP: 敢えてギャルゲーにして喩えるなら、一緒に帰るイベントもこなしていないのに、いきなり桜の樹の下で告白しちゃった感じだ
+EN: This felt like skipping all the "let's walk home＿together" events in a gal game and suddenly going＿straight to the "confession under the cherry tree".
+HB: Parecia pular todos os eventos "vamos voltar para＿casa juntos" em um jogo bishōjo e de repente ir＿direto para a "confissão sob a cerejeira".
+ES: Esto se sentía como saltarse todos los eventos＿de «caminemos a casa juntos» en un juego gal y de repente ir＿directo a la «confesión bajo el cerezo».
+PT: Se for pra comparar com galge, é como, sem nem passar pelo evento de voltar juntos da escola, já se declarar debaixo da cerejeira.
+ST: ok
+
+@65 fala id=17703 locutor=沙織 alinh=id
+JP: 『沙織さんは社会の毒に冒されきってしまっている』
+EN: Saori「"Saori-san, you've been corrupted by the cancer of＿society.」
+HB: Saori「"Saori-san, você foi corrompida pelo câncer da＿sociedade.」
+ES: 「«Saori-san, has sido corrompida por el cáncer de＿la sociedad.」
+PT: "Saori-san, você foi completamente contaminada pelo veneno da sociedade."
+ST: ok
+
+@66 fala id=17704 locutor=沙織 alinh=id
+JP: 『ですが、まだ若いから幾らでも更生の余地がある』
+EN: Saori「But you are still young, you can still be saved.」
+HB: Saori「Mas você ainda é jovem, ainda pode ser salva.」
+ES: 「Pero aún eres joven, todavía puedes ser salvada.」
+PT: "Porém, ainda é jovem, e há muito espaço para se regenerar."
+ST: ok
+
+@67 fala id=17705 locutor=沙織 alinh=id
+JP: 『私が更生してさしあげましょう。身も心も……ね』
+EN: Saori「I will mend your mind... And your body."」
+HB: Saori「"Vou consertar sua mente... E seu corpo."」
+ES: 「Repararé tu mente... Y tu cuerpo.»」
+PT: "Eu vou regenerá-la. De corpo e alma... sim?"
+ST: ok
+
+@73 fala id=17706 locutor=沙織 alinh=id
+JP: ──と、いうことです……
+EN: Saori「And that was it...」
+HB: Saori「E foi isso...」
+ES: 「Y eso fue todo...」
+PT: —foi o que ele disse...
+ST: ok
+
+@74 fala id=13411 locutor=京介 alinh=id
+JP: ただのエロ親父じゃねーか！
+EN: Kyousuke「That's just like an perverted old man!」
+HB: Kyousuke「Isso é como um velho pervertido!」
+ES: 「¡Eso es justo como un viejo pervertido!」
+PT: Isso é só um velho tarado!
+ST: ok
+
+@76 narracao id=8347 alinh=id
+JP: なんかもうアダルト臭しかしねーよ。やべーよ、そのおっさん
+EN: There's definitely something fishy about him.
+HB: Há definitivamente algo suspeito sobre ele.
+ES: Definitivamente hay algo sospechoso en él.
+PT: Sei lá, isso só tem cheiro de coisa adulta. Esse tiozão é perigoso.
+ST: ok
+
+@77 narracao id=8348 alinh=id
+JP: だけど、今は婚約者について掘り下げてる場合じゃねえ。問題は──
+EN: But, now is not the time to delve into her fiance.＿The problem is---
+HB: Mas, agora não é o momento de mergulhar em seu＿noivo. O problema é...
+ES: Pero, ahora no es el momento de profundizar en＿su prometido. El problema es---
+PT: Mas agora não é hora de me aprofundar no noivo. O problema é—
+ST: ok
+
+@78 fala id=13412 locutor=京介 alinh=id
+JP: 沙織、それでおまえは──
+EN: Kyousuke「Saori, so then,」
+HB: Kyousuke「Saori, então,」
+ES: 「Saori, entonces,」
+PT: Saori, e aí, você—
+ST: ok
+
+@79 fala id=13413 locutor=京介 alinh=id
+JP: そいつになんて答えたんだ？
+EN: Kyousuke「what did you say to him after that?」
+HB: Kyousuke「o que você disse a ele depois disso?」
+ES: 「¿qué le dijiste después de eso?」
+PT: o que você respondeu pra ele?
+ST: ok
+
+@85 fala locutor=沙織 alinh=seq
+JP: ……………………
+EN: Saori「...............」
+HB: Saori「...............」
+ES: 「...............」
+PT: ..............................
+NT: reaproveitado de DSAO_0029A@89
+ST: ok
+
+@87 fala id=17707 locutor=沙織 alinh=id
+JP: 京介氏
+EN: Saori「Kyousuke-shi.」
+HB: Saori「Kyousuke-shi.」
+ES: 「Kyousuke-shi.」
+PT: Kyousuke-shi.
+ST: ok
+
+@88 fala id=13414 locutor=京介 alinh=id
+JP: お、おお？
+EN: Kyousuke「Y-Yeah?」
+HB: Kyousuke「S-Sim?」
+ES: 「¿S-Sí?」
+PT: H-hã?
+ST: ok
+
+@89 fala id=17708 locutor=沙織 alinh=id
+JP: 京介氏は、拙者とずっと友達でいてくれるでござるか？
+EN: Saori「You'll always be my friend, right?」
+HB: Saori「Você sempre será meu amigo, certo?」
+ES: 「Siempre serás mi amigo, ¿verdad?」
+PT: Kyousuke-shi vai continuar sendo amigo desta humilde pessoa para sempre?
+ST: ok
+
+@90 fala id=13415 locutor=京介 alinh=id
+JP: 沙織？
+EN: Kyousuke「Saori?」
+HB: Kyousuke「Saori?」
+ES: 「¿Saori?」
+PT: Saori?
+ST: ok
+
+@92 fala id=17709 locutor=沙織 alinh=id
+JP: ……こたえてくだされ
+EN: Saori「...Please answer me...」
+HB: Saori「...Por favor me responda...」
+ES: 「...Por favor respóndeme...」
+PT: ......Responda, por favor.
+ST: ok
+
+@93 narracao id=8349 alinh=id
+JP: 沙織の声、震えてる……？
+EN: Her voice is shaking...?
+HB: Sua voz está tremendo...?
+ES: ¿Su voz está temblando...?
+PT: A voz da Saori tá tremendo...?
+ST: ok
+
+@94 narracao id=8350 alinh=id
+JP: こいつ、怖がってるのか？　俺から拒否されるんじゃねーかって思って……
+EN: Is she scared of something? It's as if she's scared＿that I'll deny it.
+HB: Ela está com medo de alguma coisa? É como se ela＿estivesse com medo de que eu negue.
+ES: ¿Está asustada de algo? Es como si tuviera miedo de que yo＿lo niegue.
+PT: Será que ela tá com medo? Com medo de que eu a rejeite...
+ST: ok
+
+@95 fala id=17710 locutor=沙織 alinh=id
+JP: こたえて、もらえませぬか？
+EN: Saori「May I please get an answer?」
+HB: Saori「Posso obter uma resposta?」
+ES: 「¿Puedo obtener una respuesta?」
+PT: Não vai me responder?
+ST: ok
+
+@96 narracao id=8352 alinh=id
+JP: ──俺からの答え？
+EN: ---an answer from me?
+HB: ---uma resposta minha?
+ES: ---¿una respuesta de mí?
+PT: —Uma resposta minha?
+ST: ok
+
+@97 narracao id=8353 alinh=id
+JP: そんなもん、考える前から決まってる
+EN: Why would she have to even ask?
+HB: Por que ela teria que perguntar?
+ES: ¿Por qué tendría que siquiera preguntar?
+PT: Isso tá decidido antes mesmo de eu pensar.
+ST: ok
+
+@98 fala id=13416 locutor=京介 alinh=id
+JP: もちろんだ
+EN: Kyousuke「Of course.」
+HB: Kyousuke「Claro.」
+ES: 「Por supuesto.」
+PT: Claro que sim.
+ST: ok
+
+@99 fala id=13417 locutor=京介 alinh=id
+JP: なにがあっても、おまえが俺や桐乃、黒猫のダチだってことは揺るぎねーよ
+EN: Kyousuke「Whatever happens, you, Kirino, Kuroneko and I will＿always be friends.」
+HB: Kyousuke「Aconteça o que acontecer, você, Kirino, Kuroneko＿e eu sempre seremos amigos.」
+ES: 「Pase lo que pase, tú, Kirino, Kuroneko y yo siempre＿seremos amigos.」
+PT: Aconteça o que acontecer, que você é amiga minha, da Kirino e da Kuroneko, isso não muda.
+NT: ダチ = amiga (grupo misto: PT concorda com a Saori).
+ST: ok
+
+@105 fala id=17711 locutor=沙織 alinh=id
+JP: ……そう、ですか
+EN: Saori「....I see.」
+HB: Saori「....Entendo.」
+ES: 「....Ya veo.」
+PT: ......Entendo.
+ST: ok
+
+@111 fala id=17712 locutor=沙織 alinh=id
+JP: ……ありがとうございます。これで決心がつきました
+EN: Saori「...Thank you so much. With this, my mind is set.」
+HB: Saori「...Muito obrigada. Com isso, minha mente está＿pronta.」
+ES: 「...Muchas gracias. Con esto, mi mente está decidida.」
+PT: ......Muito obrigada. Com isso, tomei a minha decisão.
+ST: ok
+
+@112 fala id=13418 locutor=京介 alinh=id
+JP: 決心……？　それ、どういう──
+EN: Kyousuke「Your mind is set...? On what?」
+HB: Kyousuke「Sua mente está pronta...? Em quê?」
+ES: 「¿Tu mente está decidida...? ¿En qué?」
+PT: Decisão...? Como assim—
+ST: ok
+
+@114 fala id=17713 locutor=沙織 alinh=id
+JP: すみません。今は時間がありませんので……
+EN: Saori「Sorry, I don't have time to explain...」
+HB: Saori「Desculpe, não tenho tempo para explicar...」
+ES: 「Lo siento, no tengo tiempo para explicarlo...」
+PT: Desculpe. Agora não tenho tempo...
+ST: ok
+
+@115 fala id=17714 locutor=沙織 alinh=id
+JP: それでは、これで……
+EN: Saori「I have to go...」
+HB: Saori「Eu tenho que ir...」
+ES: 「Tengo que irme...」
+PT: Então, com sua licença...
+ST: ok
+
+@119 narracao id=8354 alinh=id
+JP: 沙織は俺からの質問に答えることなく、急ぎ足で行っちまった
+EN: She didn't answer my question and left in a hurry.
+HB: Ela não respondeu à minha pergunta e saiu com＿pressa.
+ES: No respondió mi pregunta y se fue con prisa.
+PT: Sem responder à minha pergunta, a Saori foi embora apressada.
+ST: ok
+
+@120 narracao id=8355 alinh=id
+JP: 追いかけようと思えば、追いつけただろうよ
+EN: If I wanted to catch up to her, I probably could.
+HB: Se eu quisesse alcançá-la, provavelmente＿conseguiria.
+ES: Si quisiera alcanzarla, probablemente podría.
+PT: Se eu quisesse ir atrás, teria alcançado.
+ST: ok
+
+@121 narracao id=8356 alinh=id
+JP: しかし、沙織の纏った凛とした空気が、俺にそれをさせなかった
+EN: But she's got that determined aura about her, and I＿couldn't follow after her.
+HB: Mas ela tem aquela aura determinada sobre ela,＿e eu não poderia segui-la.
+ES: Pero tiene ese aura decidida, y no pude seguirla.
+PT: Mas o ar resoluto que envolvia a Saori não me deixou fazer isso.
+ST: ok
+
+@122 narracao id=8357 alinh=id
+JP: 俺にはわからないけど、沙織なりの答えを見つけたらしい
+EN: I don't know what's going on, but it seemed like＿Saori had found the answer she needed.
+HB: Não sei o que está acontecendo, mas parece que＿Saori encontrou a resposta que precisava.
+ES: No sé qué está pasando, pero parecía que Saori había＿encontrado la respuesta que necesitaba.
+PT: Não sei o que é, mas parece que a Saori encontrou a resposta dela.
+ST: ok
+
+@123 narracao id=8358 alinh=id
+JP: きっと、これでよかったんだ
+EN: This will all turn out fine... I hope.
+HB: Tudo vai acabar bem... eu espero.
+ES: Todo esto saldrá bien... Eso espero.
+PT: Com certeza, foi melhor assim.
+ST: ok
+
+@136 narracao id=8359 alinh=id
+JP: だが、何故か俺の胸中には、漠然とした不安が広がりつつあった──
+EN: But... for some reason, I felt an uneasy feeling＿creeping up inside me.
+HB: Mas... por alguma razão, senti uma sensação＿desconfortável subindo dentro de mim.
+ES: Pero... por alguna razón, sentí una sensación de inquietud＿arrastrándose dentro de mí.
+PT: Mas, por algum motivo, uma inquietação vaga ia se espalhando no meu peito—
+ST: ok

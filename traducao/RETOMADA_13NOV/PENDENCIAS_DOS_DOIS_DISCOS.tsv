@@ -1,0 +1,27 @@
+disco	categoria	item	situacao	evidencia	proximo_passo	depende_de
+1	linguística	896 unidades SUGESTIVO (triagem 10/11) + 33 reclassificadas em 13/11 (EMAN_0050G, cena do banho)	sem revisão semântica pelo Claude (critério do projeto); só verificação objetiva	REVISAO_JP_PT_DISCO1.tsv (revisao_final = FORA DA REVISÃO SEMÂNTICA)	revisão humana especializada ou critério de aprovação seu	Mike
+1	linguística	14.749 unidades VERIFICADAS em 06/11 não relidas nesta sessão	documentada (lotes 001–112); amostra de 4 % relida em 10/11 achou 1 erro	auditoria_fidelidade/registro_auditoria.tsv; auditoria_final_integridade/_trabalho/lotes/registro.tsv	nenhum obrigatório; releitura integral só se você quiser reduzir o risco residual	—
+1	linguística	notas sem mudança (15): AKYO_0030A @32 glosa, 'dona Kirino', 'hihi'×'Fufu' etc.	registradas, sem correção (estilo)	REVISAO_JP_PT_DISCO1.tsv	nenhum	—
+1	linguística	glossário: 'kouhai/caloura' e 'hihi/Fufu' diferem entre os discos	Disco 1 usa 'caloura' e 'hihi' para ふふ em várias falas; Disco 2 (F13) manteve senpai/kouhai na rota Sena	CANDIDATA_EDITORIAL/GLOSSARIO_PROPOSTA.md (D2)	decidir na integração se padroniza entre discos (o Disco 1 é a entrega aprovada)	Mike
+1	integração	11 correções de texto + 4 campos de Record só na candidata	prontas e verificadas na raiz isolada; entrega intacta	CORRECOES_DISCO1.tsv; candidata/	autorizar (a) patch dos Records no construtor oficial, (b) troca condicionada nas 11 cenas oficiais, (c) nova ISO de entrega	Mike
+1	testes	verificar_recursos_finais.py: C1 e M1 falham na candidata	esperado: C1 usa a regra antiga do 1301 (só +14/+18 da 1ª opção); M1 compara com o manifesto da entrega aprovada	evidencias/recursos_finais_retomada.txt	ao integrar: atualizar chave() e T5 do roundtrip (Fase 9 §4) e regravar o manifesto (com autorização)	Mike
+1	testes	avisos de O.R.E. corrigidos ('Novo jogo'): BKIR_0160E @371, FAYA_0044A @382, LAKA_0000 @607, MGIM_0000 @936	não exibidos no jogo nesta sessão (aparecem no fim das rotas)	TESTES_DISCO1.tsv	teste manual ou cadeia até o fim da rota	—
+1	testes	Records 28 (BKIR_0107A opção 2) e 30 (CKUR_0178A)	não testados no jogo (cadeias longas: R30 é obtido em CKUR_0045A)	TESTES_DISCO1.tsv	cadeia BKIR_0105A→0107A (R28) ou teste manual com save avançado	—
+1	técnica	BKIR_0125A: 33 arquivos de sincronia de boca	já resolvido na entrega base JP (01/11)	STATUS 01/11	nenhum	—
+2	integração	nada das Fases 9–14 aplicado ao projeto oficial	candidata F14 pronta; oficial com 16.419/18.986 PT	FASE13 §9, FASE14 §9	migração dos 2.610 motivos → patch Records → 7 falas → trocas → importação 2.567 → envpsp → álbum → imagens → build	Mike
+2	linguística	982 unidades sem revisão semântica (665 sugestivo, 260 reservadas, 43 V4, 14 de 07/11); nenhuma aprovação humana	aberto	FASE13…/PENDENCIAS_NAO_VERIFICADAS.tsv	revisão humana especializada ou critério de aprovação	Mike
+2	linguística	G4: 4 pares de variantes reservados + _KIFK_0022A @48×@108	aberto	FASE13 §7	revisão humana	Mike
+2	linguística	padronizações globais adiadas: reticências (G1), travessões (G2), 'hihi'→'Fufu' (13), 'pro maninho' (#31)	aberto	FASE13 §7	rodada própria	—
+2	testes	_KIFK_0022A @98 (K12) não alcançada	aberto	FASE13 TESTES_PPSSPP_F13.tsv	cadeia de ~15 cenas (Record 45 em _KIFK_0007A@81)	—
+2	testes	ramos não alcançados: _GSEN_0013T 702@145 (var. 12), _GSEN_0009T 702@216, #35 _GSEN_0027E @15 (var. 15), #13, #39	aberto	FASE12 §2.3, FASE13 §7	save com as variáveis ou teste manual	—
+2	testes	leitura humana das capturas de conteúdo reservado (20 falas com caixa nova, _FAYA_0006G @73, _GSEN_0003A @72)	aberto	FASE12	revisão humana	Mike
+2	técnica	risco: humana_disco2.py exportar desfaz edições manuais de pendentes.tsv	bloqueio documentado em 07/11	STATUS 07/11; FASE11/PROPOSTA_MIGRACAO	não rodar antes da migração	—
+2	documentação	hash da ISO F14 errado no texto do relatório (a23657c5… em vez de d731d2eb…)	a evidência da fase está certa; relatório protegido não foi alterado	CONTEXTO_RECUPERADO_DISCO2.md §4	corrigir o texto quando a pasta deixar de ser protegida	—
+2	imagens	9 balões de réplica em JP (conteúdo reservado)	aberto	FASE14 BALOES_91.tsv	etapa de imagens / revisão humana	Mike
+2	imagens	13 títulos do Álbum em JP; nenhum título do Álbum visto no jogo	aberto (save descartável sem CG liberada)	FASE14 ALBUM_71.tsv	etapa de imagens; save com CGs	Mike
+2	imagens	CG312A, CG226B, os01–07, bd_smenu, et_icon/et_icon2 ('QUEBRA-BLOCOS' não cabe), bd_gbg/bd_sbg	em JP	FASE14 IMAGENS_TEXTO.tsv	etapa de imagens	Mike
+2	imagens	69 balões, 6 cartões (CG302A/304A/305A/308A/309A/311A) e fl_info2 só conferidos na ISO	não vistos no jogo	FASE14 §6.2	etapa de imagens	Mike
+2	interface	1 string do Fluxograma (彼方のマンション。 → 'O apartamento da Kanata.')	exige mudar fluxograma.py	FASE14 §4	autorização para ampliar a ferramenta	Mike
+1 e 2	imagens	'AKAGI SOFREU 100 DE DANO!': o '100' parece desalinhado (captura do Disco 2)	causa não investigada (fonte, glifo, posição ou renderização)	pedido do Mike	investigar na etapa de imagens	—
+1 e 2	imagens	acento de 'Álbum' parece inclinado para o lado errado (envpsp 3262)	F14 atribui ao glifo da fonte; não investigado	FASE14 §6.2	investigar na etapa de imagens (a fonte FTT-NewRodin é a mesma nos dois discos)	—
+1 e 2	espaço	4 cópias físicas da ISO JP do Disco 2 nas raízes F10–F14; 18 GB em build/iso_teste	30 GB livres	ESTADO_REAL_DO_PROJETO.md §6	decidir o que apagar	Mike

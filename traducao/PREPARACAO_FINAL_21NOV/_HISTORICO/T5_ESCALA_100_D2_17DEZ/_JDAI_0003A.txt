@@ -1,0 +1,1832 @@
+# CENA _JDAI_0003A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 麻奈実編
+EN: Manami Chapter
+ES: Capítulo de Manami
+PT: Manami
+NT: 麻奈実編 → 'Manami' (padrão de _JDAI_0001A). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=17008 locutor=佳乃 alinh=id
+JP: めでたさも　中くらいなり　おらが春
+EN: Yoshino「"A new year has come, people are celebrating, I＿am unlike them."」
+PT: Até a alegria é só mais ou menos — esta minha primavera.
+NT: Haicai de Kobayashi Issa, traduzido do JP (めでたさも中くらいなり → 'até a alegria é só mais ou menos'). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 fala id=17009 locutor=佳乃 alinh=id
+JP: ――小林一茶
+EN: Yoshino「- Kobayashi Issa」
+ES: 「- Kobayashi Issa」
+PT: —Kobayashi Issa
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@30 fala id=17010 locutor=佳乃 alinh=id
+JP: こちらは千葉のとある場所にあります高坂邸
+EN: Yoshino「This is the Kousaka household, located somewhere＿in Chiba.」
+PT: Esta é a residência dos Kousaka, situada em algum lugar de Chiba.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 fala id=17011 locutor=佳乃 alinh=id
+JP: このお屋敷には、人生の達人の回答を求めて、夜な夜な悩める乙女たちが集います
+EN: Yoshino「In this residence, worried maidens assemble,＿seeking answers from the master of life, every night.」
+PT: Nesta mansão, noite após noite, reúnem-se donzelas aflitas em busca das respostas de um mestre da vida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 fala id=17012 locutor=佳乃 alinh=id
+JP: さぁて、今夜のお客様はどなたでしょう……？
+EN: Yoshino「Now then, I wonder who tonight's guest will be...?」
+ES: 「Ahora entonces, me pregunto quién será la invitada＿de esta noche...?」
+PT: E então, quem será a nossa convidada desta noite......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=16729 locutor=麻奈実 alinh=id
+JP: ううっ……しくしく……しくしく……
+EN: Manami「Mmm... *fidget* *fidget*...」
+ES: 「Mmm... *inquieta* *inquieta*...」
+PT: Uuh...... snif...... snif......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 fala id=15952 locutor=大介 alinh=id
+JP: ど、どうしたのかね？
+EN: Daisuke「Wh-What's the matter?」
+ES: 「Q-Qué pasa?」
+PT: O-o que houve?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@64 fala id=16730 locutor=麻奈実 alinh=id
+JP: おじーちゃんが、おじーちゃんが……
+EN: Manami「Grandpa, Grandpa...」
+ES: 「Abuelo, Abuelo...」
+PT: O vovô, o vovô......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@65 fala id=16731 locutor=麻奈実 alinh=id
+JP: 死んだ……
+EN: Manami「Is dead...」
+ES: 「Está muerto...」
+PT: morreu......
+NT: Piada em duas falas: 死んだ…… / 死んだふりばかり → 'morreu......' / 'de mentira!...'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@66 fala id=15953 locutor=大介 alinh=id
+JP: ……っ！
+EN: Daisuke「...!!」
+ES: 「...!!」
+PT: ......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@68 fala id=16732 locutor=麻奈実 alinh=id
+JP: 死んだふりばかりするんですっ！
+EN: Manami「Is dead but he's just playing dead!」
+ES: 「Está muerto pero solo está haciéndose el muerto!」
+PT: de mentira! Ele vive se fingindo de morto!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 fala id=15954 locutor=大介 alinh=id
+JP: …………
+EN: Daisuke「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 fala id=15955 locutor=大介 alinh=id
+JP: ……なんだ、そのタチの悪い冗談は？
+EN: Daisuke「What's that, some kind of bad joke?」
+ES: 「Qué es eso, una especie de mala broma?」
+PT: ......Que brincadeira de mau gosto é essa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=16733 locutor=麻奈実 alinh=id
+JP: 冗談なんかじゃないんですよ～。わたしがうちに帰ると、いつも死んでるんです
+EN: Manami「It's not a joke at all. Whenever I go home, he's＿always playing dead.」
+PT: Não é brincadeira, não~. Quando eu chego em casa, ele sempre tá morto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 fala id=16734 locutor=麻奈実 alinh=id
+JP: しかも最近は食紅で血を噴いたりとか、だんだんえすかれーとして……
+EN: Manami「And lately he spits up red food coloring as blood,＿his methods are escalating...」
+PT: E, ultimamente, ainda cospe sangue de corante alimentício e tal, tá ficando cada vez mais exagerado......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=16735 locutor=麻奈実 alinh=id
+JP: 昨日は玄関で、巨大な入れ歯に頭を丸かじりされて倒れてたんですっ
+EN: Manami「Yesterday, he stuffed his head into a giant denture＿lying at the front gate and went limp.」
+PT: Ontem ele tava caído na entrada, com a cabeça inteira abocanhada por uma dentadura gigante.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@78 fala id=15956 locutor=大介 alinh=id
+JP: 巨大な入れ歯……だと？
+EN: Daisuke「Giant... denture?」
+ES: 「Dentadura... gigante?」
+PT: Uma dentadura...... gigante?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 fala id=16736 locutor=麻奈実 alinh=id
+JP: 和菓子で作った入れ歯です……もったいないから、家族みんなで食べましたけど
+EN: Manami「He made it out of Japanese candy... we didn't want＿to waste it, so we all decided to eat it.」
+PT: Uma dentadura feita de doce japonês...... Como era desperdício, a família toda comeu, mas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@82 narracao id=15957 alinh=id
+JP: ……よく、食べる気になったものだ
+EN: ...To think your family still had the appetite to eat it.
+ES: ...Pensar que tu familia todavía tenía apetito para comérsela.
+PT: ......E ainda tiveram coragem de comer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 fala id=16737 locutor=麻奈実 alinh=id
+JP: この前も、和菓子の常識を破るって――食べられる髪の毛様を作るって……
+EN: Manami「In the past, he said he wanted to revolutionize the＿Japanese confectionery scene... and make edible＿hair...」
+PT: Outro dia também, ele disse que ia quebrar as regras dos doces japoneses—que ia fazer uma imitação de cabelo comestível......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=16738 locutor=麻奈実 alinh=id
+JP: おじーちゃん、もう歳だから、その……常識が分からなくなっちゃったのかなって、心配で
+EN: Manami「I just worry that... you know, he's so old that he＿probably lost his mind.」
+PT: O vovô já tá velhinho, então, é...... fico preocupada que ele não saiba mais o que é normal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@87 fala id=15958 locutor=大介 alinh=id
+JP: ……いや、心配には及ぶまい
+EN: Daisuke「...No, you don't have to worry.」
+ES: 「...No, no tienes que preocuparte.」
+PT: ......Não, não há motivo para se preocupar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@89 fala id=16739 locutor=麻奈実 alinh=id
+JP: そ、そうなんですか？
+EN: Manami「R-Really?」
+ES: 「R-En serio?」
+PT: N-não?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@90 fala id=15959 locutor=大介 alinh=id
+JP: 老いてなおユーモアを忘れないとは、ある意味立派なお方ではないか
+EN: Daisuke「He hasn't lost his sense of humor through all these＿years. In a way, this is something to be proud of.」
+PT: Não perder o senso de humor mesmo na velhice: de certo modo, é uma pessoa admirável.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 fala id=15960 locutor=大介 alinh=id
+JP: 大切しておやりなさい
+EN: Daisuke「Please treasure him well.」
+ES: 「Por favor atesórenlo bien.」
+PT: Cuide bem dele.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@93 fala id=16740 locutor=麻奈実 alinh=id
+JP: は、はい……
+EN: Manami「Y-Yes...」
+ES: 「S-Sí...」
+PT: S-sim......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 fala id=16741 locutor=麻奈実 alinh=id
+JP: えっと……あれ？　きょうちゃんのおとーさん……？
+EN: Manami「Umm... huh? Kyou-chan's dad...?」
+ES: 「Emm... eh? El papá de Kyou-chan...?」
+PT: É...... ué? O pai do Kyou-chan......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 fala id=15961 locutor=大介 alinh=id
+JP: いかにも……だがここでは先生と呼びなさい
+EN: Daisuke「Correct... but, here, you must call me Sensei.」
+ES: 「Correcto... pero, aquí, debes llamarme Sensei.」
+PT: Isso mesmo...... mas aqui me chame de professor.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 fala id=15962 locutor=大介 alinh=id
+JP: 私はここで若者たちの人生相談を受け付けているものだ
+EN: Daisuke「I take on young people's life troubles.」
+ES: 「Me encargo de los problemas de vida de los jóvenes.」
+PT: Aqui, eu atendo os jovens que buscam conselho de vida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@99 fala id=16742 locutor=麻奈実 alinh=id
+JP: はぅっ！　ま、まさか、きょうちゃんのおとーさんは、人生相談ますたーさん……っ！
+EN: Manami「Wha-? No way, Kyou-chan's dad is the Life＿Counseling Master!」
+PT: Hau! N-não me diga que o pai do Kyou-chan é o Mestre do Conselho de Vida......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 fala id=15963 locutor=大介 alinh=id
+JP: ……ん、まぁ、そうとも言うな
+EN: Daisuke「...Hmm, well, I guess some say that.」
+ES: 「...Hmm, bueno, supongo que algunos lo dicen.」
+PT: ......Hm, bem, também se pode dizer assim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@103 fala id=16743 locutor=麻奈実 alinh=id
+JP: わかりました、先生……！
+EN: Manami「Yes sir, Sensei!」
+ES: 「Sí señor, Sensei!」
+PT: Entendi, professor......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@104 fala id=15964 locutor=大介 alinh=id
+JP: うむ……いい返事だ
+EN: Daisuke「Mmm, good answer.」
+ES: 「Mmm, buena respuesta.」
+PT: Hum...... boa resposta.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@105 fala id=15965 locutor=大介 alinh=id
+JP: ここに来たということは、君は悩みを抱えているのだな？
+EN: Daisuke「Your visit means you must be bearing some kind of＿burden.」
+PT: Se você veio até aqui, é porque tem alguma aflição, não é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@106 fala id=15966 locutor=大介 alinh=id
+JP: 安心なさい。私がどんな悩みもたちどころに解決して差し上げよう
+EN: Daisuke「Rest assured, I can resolve any troubles that you＿might have.」
+PT: Fique tranquila. Eu resolvo num instante qualquer aflição que seja.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@108 fala id=16744 locutor=麻奈実 alinh=id
+JP: ほ、本当ですかっ！
+EN: Manami「R-Really!」
+ES: 「R-En serio!」
+PT: É-é sério!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@110 fala id=16745 locutor=麻奈実 alinh=id
+JP: えっと、心配ごとがたくさんあって……
+EN: Manami「Umm, well I actually have a lot to worry about...」
+ES: 「Emm, bueno en realidad tengo mucho de qué＿preocuparme...」
+PT: É...... eu tenho um monte de preocupações......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@111 fala id=15967 locutor=大介 alinh=id
+JP: た、たくさん……だと
+EN: Daisuke「A... lot, you say?」
+ES: 「U... Mucho, dices?」
+PT: U-um monte......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@112 fala id=15968 locutor=大介 alinh=id
+JP: まぁいい。どんなことか言ってみなさい
+EN: Daisuke「No matter. Tell me all about it.」
+ES: 「No importa. Cuéntamelo todo.」
+PT: Pois bem. Diga do que se trata.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@115 fala id=16746 locutor=麻奈実 alinh=id
+JP: さっきのおじーちゃんのこととか、あと、おばーちゃんのこと、おとうさんのこと、ロックのこと……
+EN: Manami「Well, stuff I just said about my Grandpa and＿there's... Grandma, my dad, Rock...」
+PT: Isso do vovô de agora há pouco, e também da vovó, do meu pai, do Rock......
+NT: ロック = 'Rock', o irmão mais novo da Manami (apelido). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@118 fala id=16747 locutor=麻奈実 alinh=id
+JP: それと、仲のいい幼馴染と、その妹さんのこととか……
+EN: Manami「Also, my close childhood friend, his younger sister...」
+ES: 「También, mi cercano amigo de la infancia, su hermana＿menor...」
+PT: E também do meu amigo de infância, com quem eu me dou bem, e da irmã dele......
+NT: 幼馴染 = o Kyousuke; その妹さん = a Kirino (sem nomear, como no JP). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@119 fala id=15969 locutor=大介 alinh=id
+JP: ……彼らについて何を悩んでいるのだ？
+EN: Daisuke「...So, what about them is troubling you?」
+ES: 「...Entonces, qué de ellos te preocupa?」
+PT: ......E o que a aflige a respeito deles?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@121 fala id=16748 locutor=麻奈実 alinh=id
+JP: みんなが健康で、平和でありますように～っと
+EN: Manami「I just want them all to be healthy and happy.」
+ES: 「Solo quiero que todos estén sanos y felices.」
+PT: Que todo mundo tenha saúde e viva em paz~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@122 fala id=15970 locutor=大介 alinh=id
+JP: ……ふむ
+EN: Daisuke「...Hm.」
+ES: 「...Hm.」
+PT: ......Hum.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@123 fala id=15971 locutor=大介 alinh=id
+JP: それは……悩みというより願望だな
+EN: Daisuke「That's... not a worry, but rather a wish.」
+ES: 「Eso es... no es una preocupación, sino más bien un deseo.」
+PT: Isso...... é mais um desejo do que uma aflição.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@125 fala id=16749 locutor=麻奈実 alinh=id
+JP: あ……言われてみれば……へへへっ、そうですね
+EN: Manami「Ah, I guess that's true... hehehe, you're right.」
+ES: 「Ah, supongo que es verdad... jejeje, tienes razón.」
+PT: Ah...... pensando bem...... hehehe, é verdade.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@128 fala id=16750 locutor=麻奈実 alinh=id
+JP: あと、え～と、え～と……
+EN: Manami「Oh and um, um...」
+ES: 「Oh y em, em...」
+PT: E também, é~, é~......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@130 fala id=15972 locutor=大介 alinh=id
+JP: …………
+EN: Daisuke「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@132 fala id=15973 locutor=大介 alinh=id
+JP: 君は、人のことばかり心配しているが自分のことはどうなのだ？
+EN: Daisuke「You are always so worried about other people, but＿what about yourself?」
+PT: Você só se preocupa com os outros, mas e quanto a si mesma?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@134 fala id=16751 locutor=麻奈実 alinh=id
+JP: え？　わたしのこと？
+EN: Manami「Eh? Myself?」
+ES: 「Eh? Yo misma?」
+PT: Hã? Comigo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@136 fala id=16752 locutor=麻奈実 alinh=id
+JP: そうですね～
+EN: Manami「You have a point~」
+ES: 「Tienes razón~」
+PT: Deixa eu ver~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@138 fala id=16753 locutor=麻奈実 alinh=id
+JP: う～ん……なんでしょう？
+EN: Manami「Hmm... I wonder?」
+ES: 「Hmm... Me pregunto?」
+PT: Hmmm...... o que será?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@139 fala id=15974 locutor=大介 alinh=id
+JP: ……君自身のことだろう？　私に聞かれてもな
+EN: Daisuke「You know yourself best, I can't answer that for you.」
+ES: 「Te conoces mejor que nadie, no puedo responder eso＿por ti.」
+PT: ......É sobre você mesma, não é? Não adianta perguntar para mim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@141 fala id=16754 locutor=麻奈実 alinh=id
+JP: そ、そうですよね……
+EN: Manami「R-Right...」
+ES: 「V-Verdad...」
+PT: É-é verdade......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@143 fala id=16755 locutor=麻奈実 alinh=id
+JP: わ、わたし自身の悩み、ですか……？
+EN: Manami「M-My worries about myself, huh?」
+ES: 「M-Mis preocupaciones sobre mí misma, eh?」
+PT: A-as minhas próprias aflições......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@146 fala id=16756 locutor=麻奈実 alinh=id
+JP: う～ん……急にいわれると、わからないですねぇ……
+EN: Manami「Hmm... I can't think of anything after being put on＿the spot.」
+PT: Hmmm...... assim de repente, eu não sei......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@148 fala id=16757 locutor=麻奈実 alinh=id
+JP: いつも相談される側だったから……
+EN: Manami「People always come to me for help, so...」
+ES: 「La gente siempre viene a mí por ayuda, así que...」
+PT: É que eu sempre fui a pessoa que dá conselho......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@149 fala id=15975 locutor=大介 alinh=id
+JP: では、むしろ相談したくてもできなかったことなどあるのではないか？
+EN: Daisuke「In that case, what about something you wanted to＿discuss but never got the chance?」
+PT: Então, ao contrário, não haverá coisas sobre as quais você quis pedir conselho e não pôde?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@151 fala id=16758 locutor=麻奈実 alinh=id
+JP: そういう意味では……いっぱいありすぎて困っちゃいます
+EN: Manami「If that's what you're asking... I have too many to＿mention.」
+PT: Nesse sentido...... tem tantas que nem sei.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@153 fala id=16759 locutor=麻奈実 alinh=id
+JP: 強いて言えば、頼られるとなんでも相談に乗っちゃう甘いところ……かな
+EN: Manami「I guess you could say I'm too naive when it comes＿to helping others with their problems.」
+PT: Se for pra escolher uma, é o meu lado mole, que, quando alguém conta comigo, acaba ajudando em tudo...... acho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@154 fala id=15976 locutor=大介 alinh=id
+JP: 甘い？
+EN: Daisuke「Naive?」
+ES: 「Ingenua?」
+PT: Mole?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@157 fala id=16760 locutor=麻奈実 alinh=id
+JP: 例えば、好きな人にはよき理解者でいてあげたいので、何でも許してしまいますし
+EN: Manami「Like, I just always want to sympathize with and＿forgive the person that I like, no matter what.」
+PT: Por exemplo, eu quero ser uma boa confidente pra pessoa de quem eu gosto, então perdoo tudo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@158 fala id=16761 locutor=麻奈実 alinh=id
+JP: 逆に、恋のらいばるさんが困っていると、助けてあげたくなっちゃうとか
+EN: Manami「On the other hand, even when I see a love rival＿having troubles, I want to help them.」
+PT: E, ao contrário, quando uma rival no amor tá em apuros, me dá vontade de ajudar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@159 fala id=15977 locutor=大介 alinh=id
+JP: ふむ……確かに甘いな
+EN: Daisuke「Hrm... that's certainly naive.」
+ES: 「Hrm... eso ciertamente es ingenuo.」
+PT: Hum...... é mole, de fato.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@161 fala id=16762 locutor=麻奈実 alinh=id
+JP: 自分でも時々どうかと思うんです
+EN: Manami「Sometimes I wonder if that might be bad.」
+ES: 「A veces me pregunto si eso podría ser malo.」
+PT: Às vezes eu mesma acho que não tá certo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@163 fala id=16763 locutor=麻奈実 alinh=id
+JP: 恋のらいばるさんたちとは、同じ人が好きなもの同士、共有できる悩みとかあったりして……
+EN: Manami「If we like the same guy, then we must have a lot in＿common, even our problems...」
+PT: Com as rivais no amor, como a gente gosta da mesma pessoa, tem preocupações que dá pra dividir......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@165 fala id=16764 locutor=麻奈実 alinh=id
+JP: いがみ合うんじゃなくて、一緒に頑張ろう、って思うんですけど
+EN: Manami「Rather than quarreling, I'm thinking more of, "Let's＿give it our best shot together".」
+PT: Em vez de brigar, eu penso: vamos nos esforçar juntas. Mas
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@166 fala id=16765 locutor=麻奈実 alinh=id
+JP: ……言われた方は、嫌かもしれないなって
+EN: Manami「...That person probably won't like it though.」
+ES: 「...Aunque a esa persona probablemente no le gustará.」
+PT: ......pra quem ouve isso, pode ser desagradável.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@167 fala id=15978 locutor=大介 alinh=id
+JP: ……その通りだ。見方を変えれば、それは君の価値観の押し付けとも言える
+EN: Daisuke「...I agree. From a different point of view, one might＿say you are pushing your values onto others,＿perhaps.」
+PT: ......Exatamente. Visto de outro ângulo, pode-se dizer que você está impondo os seus valores.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@169 fala id=16766 locutor=麻奈実 alinh=id
+JP: そ、そうですよね……
+EN: Manami「Y-You're right...」
+ES: 「T-Tienes razón...」
+PT: É-é verdade......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@172 fala id=16767 locutor=麻奈実 alinh=id
+JP: もしかしたら、わたしがいちばん厚かましい女なのかも……
+EN: Manami「Maybe I'm actually a pushy woman...」
+ES: 「Tal vez en realidad soy una mujer empujona...」
+PT: Talvez eu seja a mulher mais cara de pau de todas......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@173 fala id=15979 locutor=大介 alinh=id
+JP: 後々のことを考えれば、それは悪いことではないかもしれん
+EN: Daisuke「If you consider the future, though, that might not＿be a bad thing.」
+PT: Pensando no futuro, talvez não seja uma coisa ruim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@174 fala id=15980 locutor=大介 alinh=id
+JP: だが全員が全員同じ気持ちとは限らん
+EN: Daisuke「But of course, not everyone shares the same＿feelings.」
+PT: Mas nem todos sentem a mesma coisa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@176 fala id=16768 locutor=麻奈実 alinh=id
+JP: やっぱり……
+EN: Manami「I knew it...」
+ES: 「Lo sabía...」
+PT: Eu sabia......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@177 fala id=15981 locutor=大介 alinh=id
+JP: だからと言って、他人に遠慮するぐらいなら、いっそのこと恨まれてしまうがよかろう
+EN: Daisuke「Nevertheless, if you are holding back against others,＿it might be better for you to be hated instead.」
+PT: Dito isso, se for para se conter por causa dos outros, é melhor de uma vez ser odiada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@179 fala id=16769 locutor=麻奈実 alinh=id
+JP: えぇっ？
+EN: Manami「Eeh?」
+ES: 「Eeh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@180 fala id=15982 locutor=大介 alinh=id
+JP: そもそも、おまえが恋のライバルに同調をするのは、好きな男とやらに嫌われたくないからであろう
+EN: Daisuke「You cooperate with your love rivals because quite＿possibly, you do not want the guy you like to hate＿you.」
+PT: Para começo de conversa, você concorda com as rivais no amor porque não quer ser detestada pelo tal homem de quem gosta, não é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@183 fala id=16770 locutor=麻奈実 alinh=id
+JP: わたしはただみんなで仲良くしたいだけで……
+EN: Manami「I just... want to be on good terms with everyone.」
+ES: 「Yo solo... quiero llevarme bien con todos.」
+PT: Eu só quero que todo mundo se dê bem......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@185 fala id=16771 locutor=麻奈実 alinh=id
+JP: あ、でも……根っこはたぶん、先生の言う通りかもしれません
+EN: Manami「But I guess... deep down it might be just as you＿say.」
+PT: Ah, mas...... no fundo, talvez seja como o senhor diz.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@187 fala id=16772 locutor=麻奈実 alinh=id
+JP: わたし、自分に自信がないだけなのかな……
+EN: Manami「Perhaps I simply do not have enough confidence in＿myself.」
+PT: Será que eu só não tenho confiança em mim mesma......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@189 fala id=16773 locutor=麻奈実 alinh=id
+JP: 好きな人のそばにいたいから……都合がいいと思われても、それでいいって納得しちゃうんです
+EN: Manami「I want to be close to the person I like, even if＿people think I'm easy to manipulate... I thought that＿was fine.」
+PT: Porque eu quero ficar perto de quem eu gosto...... mesmo que pensem que eu sou conveniente, eu me conformo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@190 fala id=15983 locutor=大介 alinh=id
+JP: 気に入らんな……特にその、甘やかされた男が
+EN: Daisuke「I don't like it... especially that guy you've spoiled＿rotten.」
+PT: Não me agrada...... principalmente esse homem mimado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@191 fala id=15984 locutor=大介 alinh=id
+JP: おまえの好きな男は、おまえによき理解者であることを望み
+EN: Daisuke「He wants you to be there to hear all his problems...」
+ES: 「Él quiere que estés ahí para escuchar＿todos sus problemas...」
+PT: O homem de quem você gosta quer que você seja uma boa confidente
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@192 fala id=15985 locutor=大介 alinh=id
+JP: かつおまえのライバルである他の女と仲良くしろと、そんな都合のいいことを求めるような奴なのか？
+EN: Daisuke「...and even for you to be friends with your rivals, just＿because it's convenient for him?」
+PT: e, ainda por cima, que você se dê bem com as outras mulheres, as suas rivais? Ele é do tipo que exige uma coisa tão conveniente?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@194 fala id=16774 locutor=麻奈実 alinh=id
+JP: えーっと……そ、そうですね
+EN: Manami「Well... I-I guess.」
+ES: 「Bueno... S-Supongo.」
+PT: É...... é-é, é isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@195 fala id=15986 locutor=大介 alinh=id
+JP: なんてやつだ……！　性根を叩きなおしてくれるわ！！
+EN: Daisuke「What insolence...! I have to straighten him out!」
+ES: 「Qué insolencia...! Tengo que enderezarlo!」
+PT: Que sujeito......! Vou endireitar o caráter dele!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@197 fala id=16775 locutor=麻奈実 alinh=id
+JP: ……わたしって、甘いですか？
+EN: Manami「...Am I... am I too nice?」
+ES: 「...Acaso soy... soy demasiado amable?」
+PT: ......Eu sou mole?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@198 fala id=15987 locutor=大介 alinh=id
+JP: 甘い。甘すぎる。相手を甘やかせすぎだ
+EN: Daisuke「Yes, extremely nice. Especially towards others.」
+ES: 「Sí, extremadamente amable. Especialmente hacia otros.」
+PT: É. Mole demais. Mima demais a outra pessoa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@199 fala id=15988 locutor=大介 alinh=id
+JP: いつか、その甘さが最大の敵となるぞ
+EN: Daisuke「There will come a time, that niceness will become＿your worst enemy.」
+PT: Um dia, essa moleza vai ser a sua maior inimiga.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@201 fala id=16776 locutor=麻奈実 alinh=id
+JP: で、でも……言うときはちゃんと言っているつもりですよ？
+EN: Manami「B-But... there are times where I really say what I＿think though?」
+PT: M-mas...... quando é pra falar, eu acho que falo direito, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@202 fala id=15989 locutor=大介 alinh=id
+JP: 相手はちゃんと聞いているのか？　同じ失敗を繰り返しているのではないか？
+EN: Daisuke「Is the other person actually listening? Aren't the＿same mistakes happening over and over again?」
+PT: E ele escuta direito? Não está repetindo os mesmos erros?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@205 fala id=16777 locutor=麻奈実 alinh=id
+JP: えぇっと、そ、それは……何とも言えませんけど
+EN: Manami「Um well.. I don't know what to say.」
+ES: 「Em bueno.. No sé qué decir.」
+PT: É...... i-isso...... não sei dizer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@206 fala id=15990 locutor=大介 alinh=id
+JP: ならその男にもっと本当のことを言ってやれ。お前は最低のクズだとな
+EN: Daisuke「You will have to be truthful towards that guy.  Tell＿him, "You are a piece of trash."」
+PT: Então diga a esse homem mais verdades. Que ele é o pior dos canalhas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@208 fala id=16778 locutor=麻奈実 alinh=id
+JP: え、えぇっ！？
+EN: Manami「Eeh?!」
+ES: 「Eeh?!」
+PT: Hã, hããã!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@209 fala id=15991 locutor=大介 alinh=id
+JP: はっきりと言えないお前にも、その男にも、取り巻きの女たちにも問題があるように思える
+EN: Daisuke「I firmly believe everyone's at fault. You, who can't＿speak her mind, that guy you are after, and all the＿girls wrapped up in this nonsense.」
+PT: Parece-me que o problema está em você, que não fala claramente, nesse homem e nas mulheres em volta dele.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@210 fala id=15992 locutor=大介 alinh=id
+JP: まずは何が悪いかを正しく理解させるのだ
+EN: Daisuke「First, I need to make you understand what your＿problems are.」
+PT: Primeiro, faça-o entender direito o que está errado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@211 fala id=15993 locutor=大介 alinh=id
+JP: すべてが――《傷：・》《つ：・》《い：・》《て：・》《終：・》《わ：・》《る：・》前にな
+EN: Daisuke「Before all of it ends in tragedy.」
+ES: 「Antes de que todo termine en tragedia.」
+PT: Antes que tudo—acabe em feridas.
+NT: 《傷：・》… = pontos de ênfase; omitidos no PT, como no Disco 1. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@213 fala id=16779 locutor=麻奈実 alinh=id
+JP: ……傷ついて終わる……
+EN: Manami「...Ends in tragedy...」
+ES: 「...Termina en tragedia...」
+PT: ......Acabe em feridas......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@214 fala id=15994 locutor=大介 alinh=id
+JP: 相手を思うが故……なのかもしれないが、時にはしっかりと口に出すことが大切だ。いいことも、悪いことも
+EN: Daisuke「You might think you're helping them, but＿sometimes you need to tell them the truth. For＿better or worse.」
+PT: Talvez seja por pensar no outro...... mas, às vezes, é importante dizer as coisas com clareza. As boas e as ruins.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@215 fala id=15995 locutor=大介 alinh=id
+JP: 伝わるだろう、伝わっているだろうという期待に縋ってはいけない
+EN: Daisuke「There cannot be any ambiguity on their end.」
+ES: 「No puede haber ninguna ambigüedad de su parte.」
+PT: Não se apegue à esperança de que vai ser entendido, de que já foi entendido.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@218 fala id=16780 locutor=麻奈実 alinh=id
+JP: …………
+EN: Manami「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@219 fala id=15996 locutor=大介 alinh=id
+JP: 自分が気に入らないと思うなら、許せんことは許せんとはっきりと伝えるべきだ
+EN: Daisuke「If there's something you don't agree with, stay true＿to your principles and tell them straight.」
+PT: Se algo não lhe agrada, deve dizer com clareza que o que é imperdoável é imperdoável.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@220 fala id=15997 locutor=大介 alinh=id
+JP: 正面を向いて伝えることこそ、相手を思う誠実さであると思え
+EN: Daisuke「You must understand that being earnest and telling＿them what they need to hear is the purest form of＿integrity.」
+PT: Saiba que dizer as coisas de frente é justamente a sinceridade de quem pensa no outro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@221 fala id=16781 locutor=麻奈実 alinh=id
+JP: いいことも悪いこともちゃんと伝える……
+EN: Manami「For better or worse, tell them...」
+ES: 「Para bien o para mal, decírselos...」
+PT: Dizer direito as coisas boas e as ruins......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@223 fala id=16782 locutor=麻奈実 alinh=id
+JP: わ、わかりましたっ！
+EN: Manami「U-Understood!」
+ES: 「E-Entendido!」
+PT: E-entendi!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@225 fala id=16783 locutor=麻奈実 alinh=id
+JP: わたしもう、遠慮なんてしません！
+EN: Manami「I won't worry about other people's feelings＿anymore!」
+PT: Eu não vou mais me conter!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@227 fala id=16784 locutor=麻奈実 alinh=id
+JP: もしも、彼が悪いことをしたら、バシッとズケっと怒っちゃいます！
+EN: Manami「If he does something bad, I'll just be like BAM!＿POW! And get mad!」
+PT: Se ele fizer alguma coisa errada, eu vou brigar com ele, sem rodeios, na lata!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@228 fala id=15998 locutor=大介 alinh=id
+JP: 怒るときは本気で怒るのだぞ？
+EN: Daisuke「When you should get angry, you really need to＿show it, okay?」
+PT: E, quando for brigar, brigue para valer, entendeu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@231 fala id=16785 locutor=麻奈実 alinh=id
+JP: それはもう！
+EN: Manami「Well of course!」
+ES: 「Claro que sí!」
+PT: Pode deixar!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@233 fala id=16786 locutor=麻奈実 alinh=id
+JP: ……先生に話したらすっきりしました。人生相談って、すごいんですねぇ～
+EN: Manami「After speaking to you, I feel so much better. Life＿counseling is amazing, huh~」
+PT: ......Falar com o senhor me deixou aliviada. Conselho de vida é incrível, né~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@235 fala id=16787 locutor=麻奈実 alinh=id
+JP: それじゃ、失礼します。おやすみなさい～
+EN: Manami「Well then, please excuse me. Good night~」
+ES: 「Bueno entonces, con permiso. Buenas noches~」
+PT: Então, com licença. Boa noite~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@250 fala id=15999 locutor=大介 alinh=id
+JP: ……行ったか
+EN: Daisuke「...There she goes.」
+ES: 「...Ahí va.」
+PT: ......Já foi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@251 narracao id=16000 alinh=id
+JP: ……本当に大丈夫なのだろうか？
+EN: ...Will she really be okay?
+ES: ...Realmente estará ella bien?
+PT: ......Será que vai mesmo ficar tudo bem?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@253 fala id=16001 locutor=大介 alinh=id
+JP: 本日の教訓！！
+EN: Daisuke「Today's moral lesson!!」
+ES: 「La lección moral de hoy!!」
+PT: A lição de hoje!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@254 fala id=16002 locutor=大介 alinh=id
+JP: ｛135：嫌なものは嫌だと言え。＿大事なことは、必ず言葉で伝えるのだ！｝
+EN: Daisuke「｛135：If you don't like something, then say＿so. Always speak up for important＿things!｝」
+PT: ｛135：O que é ruim, diga que é ruim.＿O que é importante, diga sempre com palavras!｝
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@262 fala id=17013 locutor=佳乃 alinh=id
+JP: ――こうして大介さんは今夜も、迷える乙女の道を照らし出したのです。＿それではまた、月夜の晩にお会いしましょう
+EN: Yoshino「And so, Daisuke has guided the path of another lost＿maiden. Let us meet on another moonlit night.」
+PT: —E assim, mais uma noite, o Daisuke iluminou o caminho de uma donzela perdida.＿Então, até a próxima noite de luar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@266 fala id=16003 locutor=大介 alinh=id
+JP: それにしても……あの娘、どこかで見たような
+EN: Daisuke「Still... I feel like I've seen that girl somewhere＿before...」
+PT: Mesmo assim...... aquela moça, eu já a vi em algum lugar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@267 fala id=17014 locutor=佳乃 alinh=id
+JP: ……気づいてなかったの？
+EN: Yoshino「...You really have no idea?」
+ES: 「...Realmente no tienes idea?」
+PT: ......Você não tinha percebido?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@268 fala id=16004 locutor=大介 alinh=id
+JP: どういうことだ？
+EN: Daisuke「What do you mean?」
+ES: 「Qué quieres decir?」
+PT: Como assim?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@269 fala id=17015 locutor=佳乃 alinh=id
+JP: あなたも歳を取ったのねぇ……
+EN: Yoshino「You're getting old too...」
+ES: 「Tú también te estás poniendo viejo...」
+PT: Você também envelheceu, hein......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@301 fala id=17008 locutor=佳乃 alinh=seq
+JP: めでたさも　中くらいなり　おらが春
+EN: Yoshino「"A new year has come, people are celebrating, I＿am unlike them."」
+PT: Até a alegria é só mais ou menos — esta minha primavera.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@302 fala id=17009 locutor=佳乃 alinh=seq
+JP: ――小林一茶
+EN: Yoshino「- Kobayashi Issa」
+ES: 「- Kobayashi Issa」
+PT: —Kobayashi Issa
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@304 fala id=17010 locutor=佳乃 alinh=seq
+JP: こちらは千葉のとある場所にあります高坂邸
+EN: Yoshino「This is the Kousaka household, located somewhere＿in Chiba.」
+PT: Esta é a residência dos Kousaka, situada em algum lugar de Chiba.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@305 fala id=17011 locutor=佳乃 alinh=seq
+JP: このお屋敷には、人生の達人の回答を求めて、夜な夜な悩める乙女たちが集います
+EN: Yoshino「In this residence, worried maidens assemble,＿seeking answers from the master of life, every night.」
+PT: Nesta mansão, noite após noite, reúnem-se donzelas aflitas em busca das respostas de um mestre da vida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@306 fala id=17012 locutor=佳乃 alinh=seq
+JP: さぁて、今夜のお客様はどなたでしょう……？
+EN: Yoshino「Now then, I wonder who tonight's guest will be...?」
+ES: 「Ahora entonces, me pregunto quién será la invitada＿de esta noche...?」
+PT: E então, quem será a nossa convidada desta noite......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@335 fala id=16729 locutor=麻奈実 alinh=seq
+JP: ううっ……しくしく……しくしく……
+EN: Manami「Mmm... *fidget* *fidget*...」
+ES: 「Mmm... *inquieta* *inquieta*...」
+PT: Uuh...... snif...... snif......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@336 fala id=15952 locutor=大介 alinh=seq
+JP: ど、どうしたのかね？
+EN: Daisuke「Wh-What's the matter?」
+ES: 「Q-Qué pasa?」
+PT: O-o que houve?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@338 fala id=16730 locutor=麻奈実 alinh=seq
+JP: おじーちゃんが、おじーちゃんが……
+EN: Manami「Grandpa, Grandpa...」
+ES: 「Abuelo, Abuelo...」
+PT: O vovô, o vovô......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@339 fala id=16731 locutor=麻奈実 alinh=seq
+JP: 死んだ……
+EN: Manami「Is dead...」
+ES: 「Está muerto...」
+PT: morreu......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@340 fala id=15953 locutor=大介 alinh=seq
+JP: ……っ！
+EN: Daisuke「...!!」
+ES: 「...!!」
+PT: ......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@342 fala id=16732 locutor=麻奈実 alinh=seq
+JP: 死んだふりばかりするんですっ！
+EN: Manami「Is dead but he's just playing dead!」
+ES: 「Está muerto pero solo está haciéndose el muerto!」
+PT: de mentira! Ele vive se fingindo de morto!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@343 fala id=15954 locutor=大介 alinh=seq
+JP: …………
+EN: Daisuke「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@344 fala id=15955 locutor=大介 alinh=seq
+JP: ……なんだ、そのタチの悪い冗談は？
+EN: Daisuke「What's that, some kind of bad joke?」
+ES: 「Qué es eso, una especie de mala broma?」
+PT: ......Que brincadeira de mau gosto é essa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@347 fala id=16733 locutor=麻奈実 alinh=seq
+JP: 冗談なんかじゃないんですよ～。わたしがうちに帰ると、いつも死んでるんです
+EN: Manami「It's not a joke at all. Whenever I go home, he's＿always playing dead.」
+PT: Não é brincadeira, não~. Quando eu chego em casa, ele sempre tá morto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@349 fala id=16734 locutor=麻奈実 alinh=seq
+JP: しかも最近は食紅で血を噴いたりとか、だんだんえすかれーとして……
+EN: Manami「And lately he spits up red food coloring as blood,＿his methods are escalating...」
+PT: E, ultimamente, ainda cospe sangue de corante alimentício e tal, tá ficando cada vez mais exagerado......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@351 fala id=16735 locutor=麻奈実 alinh=seq
+JP: 昨日は玄関で、巨大な入れ歯に頭を丸かじりされて倒れてたんですっ
+EN: Manami「Yesterday, he stuffed his head into a giant denture＿lying at the front gate and went limp.」
+PT: Ontem ele tava caído na entrada, com a cabeça inteira abocanhada por uma dentadura gigante.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@352 fala id=15956 locutor=大介 alinh=seq
+JP: 巨大な入れ歯……だと？
+EN: Daisuke「Giant... denture?」
+ES: 「Dentadura... gigante?」
+PT: Uma dentadura...... gigante?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@355 fala id=16736 locutor=麻奈実 alinh=seq
+JP: 和菓子で作った入れ歯です……もったいないから、家族みんなで食べましたけど
+EN: Manami「He made it out of Japanese candy... we didn't want＿to waste it, so we all decided to eat it.」
+PT: Uma dentadura feita de doce japonês...... Como era desperdício, a família toda comeu, mas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@356 narracao id=15957 alinh=seq
+JP: ……よく、食べる気になったものだ
+EN: ...To think your family still had the appetite to eat it.
+ES: ...Pensar que tu familia todavía tenía apetito para comérsela.
+PT: ......E ainda tiveram coragem de comer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@358 fala id=16737 locutor=麻奈実 alinh=seq
+JP: この前も、和菓子の常識を破るって――食べられる髪の毛様を作るって……
+EN: Manami「In the past, he said he wanted to revolutionize the＿Japanese confectionery scene... and make edible＿hair...」
+PT: Outro dia também, ele disse que ia quebrar as regras dos doces japoneses—que ia fazer uma imitação de cabelo comestível......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@360 fala id=16738 locutor=麻奈実 alinh=seq
+JP: おじーちゃん、もう歳だから、その……常識が分からなくなっちゃったのかなって、心配で
+EN: Manami「I just worry that... you know, he's so old that he＿probably lost his mind.」
+PT: O vovô já tá velhinho, então, é...... fico preocupada que ele não saiba mais o que é normal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@361 fala id=15958 locutor=大介 alinh=seq
+JP: ……いや、心配には及ぶまい
+EN: Daisuke「...No, you don't have to worry.」
+ES: 「...No, no tienes que preocuparte.」
+PT: ......Não, não há motivo para se preocupar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@363 fala id=16739 locutor=麻奈実 alinh=seq
+JP: そ、そうなんですか？
+EN: Manami「R-Really?」
+ES: 「R-En serio?」
+PT: N-não?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@364 fala id=15959 locutor=大介 alinh=seq
+JP: 老いてなおユーモアを忘れないとは、ある意味立派なお方ではないか
+EN: Daisuke「He hasn't lost his sense of humor through all these＿years. In a way, this is something to be proud of.」
+PT: Não perder o senso de humor mesmo na velhice: de certo modo, é uma pessoa admirável.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@365 fala id=15960 locutor=大介 alinh=seq
+JP: 大切しておやりなさい
+EN: Daisuke「Please treasure him well.」
+ES: 「Por favor atesórenlo bien.」
+PT: Cuide bem dele.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@367 fala id=16740 locutor=麻奈実 alinh=seq
+JP: は、はい……
+EN: Manami「Y-Yes...」
+ES: 「S-Sí...」
+PT: S-sim......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@369 fala id=16741 locutor=麻奈実 alinh=seq
+JP: えっと……あれ？　きょうちゃんのおとーさん……？
+EN: Manami「Umm... huh? Kyou-chan's dad...?」
+ES: 「Emm... eh? El papá de Kyou-chan...?」
+PT: É...... ué? O pai do Kyou-chan......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@370 fala id=15961 locutor=大介 alinh=seq
+JP: いかにも……だがここでは先生と呼びなさい
+EN: Daisuke「Correct... but, here, you must address me as Sensei.」
+ES: 「Correcto... pero, aquí, debes llamarme Sensei.」
+PT: Isso mesmo...... mas aqui me chame de professor.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@371 fala id=15962 locutor=大介 alinh=seq
+JP: 私はここで若者たちの人生相談を受け付けているものだ
+EN: Daisuke「I take on young people's life troubles.」
+ES: 「Me encargo de los problemas de vida de los jóvenes.」
+PT: Aqui, eu atendo os jovens que buscam conselho de vida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@373 fala id=16742 locutor=麻奈実 alinh=seq
+JP: はぅっ！　ま、まさか、きょうちゃんのおとーさんは、人生相談ますたーさん……っ！
+EN: Manami「Wha-? No way, Kyou-chan's dad is the Life＿Counseling Master!」
+PT: Hau! N-não me diga que o pai do Kyou-chan é o Mestre do Conselho de Vida......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@374 fala id=15963 locutor=大介 alinh=seq
+JP: ……ん、まぁ、そうとも言うな
+EN: Daisuke「...Hmm, well, I guess some say that.」
+ES: 「...Hmm, bueno, supongo que algunos lo dicen.」
+PT: ......Hm, bem, também se pode dizer assim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@377 fala id=16743 locutor=麻奈実 alinh=seq
+JP: わかりました、先生……！
+EN: Manami「Yes sir, Sensei!」
+ES: 「Sí señor, Sensei!」
+PT: Entendi, professor......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@378 fala id=15964 locutor=大介 alinh=seq
+JP: うむ……いい返事だ
+EN: Daisuke「Mmm, good answer.」
+ES: 「Mmm, buena respuesta.」
+PT: Hum...... boa resposta.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@379 fala id=15965 locutor=大介 alinh=seq
+JP: ここに来たということは、君は悩みを抱えているのだな？
+EN: Daisuke「Your visit means you must be bearing some kind of＿burden.」
+PT: Se você veio até aqui, é porque tem alguma aflição, não é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@380 fala id=15966 locutor=大介 alinh=seq
+JP: 安心なさい。私がどんな悩みもたちどころに解決して差し上げよう
+EN: Daisuke「Rest assured, I can resolve any troubles that you＿might have.」
+PT: Fique tranquila. Eu resolvo num instante qualquer aflição que seja.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@382 fala id=16744 locutor=麻奈実 alinh=seq
+JP: ほ、本当ですかっ！
+EN: Manami「R-Really!」
+ES: 「R-En serio!」
+PT: É-é sério!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@384 fala id=16745 locutor=麻奈実 alinh=seq
+JP: えっと、心配ごとがたくさんあって……
+EN: Manami「Umm, well I actually have a lot to worry about...」
+ES: 「Emm, bueno en realidad tengo mucho de qué＿preocuparme...」
+PT: É...... eu tenho um monte de preocupações......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@385 fala id=15967 locutor=大介 alinh=seq
+JP: た、たくさん……だと
+EN: Daisuke「A... lot, you say?」
+ES: 「U... Mucho, dices?」
+PT: U-um monte......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@386 fala id=15968 locutor=大介 alinh=seq
+JP: まぁいい。どんなことか言ってみなさい
+EN: Daisuke「No matter. Tell me all about it.」
+ES: 「No importa. Cuéntamelo todo.」
+PT: Pois bem. Diga do que se trata.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@389 fala id=16746 locutor=麻奈実 alinh=seq
+JP: さっきのおじーちゃんのこととか、あと、おばーちゃんのこと、おとうさんのこと、ロックのこと……
+EN: Manami「Well, stuff I just said about my Grandpa and＿there's... Grandma, my dad, Rock...」
+PT: Isso do vovô de agora há pouco, e também da vovó, do meu pai, do Rock......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@392 fala id=16747 locutor=麻奈実 alinh=seq
+JP: それと、仲のいい幼馴染と、その妹さんのこととか……
+EN: Manami「Also, my close childhood friend, his younger sister...」
+ES: 「También, mi cercano amigo de la infancia, su hermana＿menor...」
+PT: E também do meu amigo de infância, com quem eu me dou bem, e da irmã dele......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@393 fala id=15969 locutor=大介 alinh=seq
+JP: ……彼らについて何を悩んでいるのだ？
+EN: Daisuke「...So, what about them is troubling you?」
+ES: 「...Entonces, qué de ellos te preocupa?」
+PT: ......E o que a aflige a respeito deles?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@395 fala id=16748 locutor=麻奈実 alinh=seq
+JP: みんなが健康で、平和でありますように～っと
+EN: Manami「I just want them all to be healthy and happy.」
+ES: 「Solo quiero que todos estén sanos y felices.」
+PT: Que todo mundo tenha saúde e viva em paz~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@396 fala id=15970 locutor=大介 alinh=seq
+JP: ……ふむ
+EN: Daisuke「...Hm.」
+ES: 「...Hm.」
+PT: ......Hum.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@397 fala id=15971 locutor=大介 alinh=seq
+JP: それは……悩みというより願望だな
+EN: Daisuke「That's... not a worry, but rather a wish.」
+ES: 「Eso es... no es una preocupación, sino más bien un deseo.」
+PT: Isso...... é mais um desejo do que uma aflição.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@399 fala id=16749 locutor=麻奈実 alinh=seq
+JP: あ……言われてみれば……へへへっ、そうですね
+EN: Manami「Ah, I guess that's true... hehehe, you're right.」
+ES: 「Ah, supongo que es verdad... jejeje, tienes razón.」
+PT: Ah...... pensando bem...... hehehe, é verdade.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@402 fala id=16750 locutor=麻奈実 alinh=seq
+JP: あと、え～と、え～と……
+EN: Manami「Oh and um, um...」
+ES: 「Oh y em, em...」
+PT: E também, é~, é~......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@404 fala id=15972 locutor=大介 alinh=seq
+JP: …………
+EN: Daisuke「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@406 fala id=15973 locutor=大介 alinh=seq
+JP: 君は、人のことばかり心配しているが自分のことはどうなのだ？
+EN: Daisuke「You are always so worried about other people, but＿what about yourself?」
+PT: Você só se preocupa com os outros, mas e quanto a si mesma?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@408 fala id=16751 locutor=麻奈実 alinh=seq
+JP: え？　わたしのこと？
+EN: Manami「Eh? Myself?」
+ES: 「Eh? Yo misma?」
+PT: Hã? Comigo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@410 fala id=16752 locutor=麻奈実 alinh=seq
+JP: そうですね～
+EN: Manami「You have a point~」
+ES: 「Tienes razón~」
+PT: Deixa eu ver~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@412 fala id=16753 locutor=麻奈実 alinh=seq
+JP: う～ん……なんでしょう？
+EN: Manami「Hmm... I wonder?」
+ES: 「Hmm... Me pregunto?」
+PT: Hmmm...... o que será?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@413 fala id=15974 locutor=大介 alinh=seq
+JP: ……君自身のことだろう？　私に聞かれてもな
+EN: Daisuke「You know yourself best, I can't answer that for you.」
+ES: 「Te conoces mejor que nadie, no puedo responder eso＿por ti.」
+PT: ......É sobre você mesma, não é? Não adianta perguntar para mim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@415 fala id=16754 locutor=麻奈実 alinh=seq
+JP: そ、そうですよね……
+EN: Manami「R-Right...」
+ES: 「V-Verdad...」
+PT: É-é verdade......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@417 fala id=16755 locutor=麻奈実 alinh=seq
+JP: わ、わたし自身の悩み、ですか……？
+EN: Manami「M-My worries about myself, huh?」
+ES: 「M-Mis preocupaciones sobre mí misma, eh?」
+PT: A-as minhas próprias aflições......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@420 fala id=16756 locutor=麻奈実 alinh=seq
+JP: う～ん……急にいわれると、わからないですねぇ……
+EN: Manami「Hmm... I can't think of anything after being put on＿the spot.」
+PT: Hmmm...... assim de repente, eu não sei......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@422 fala id=16757 locutor=麻奈実 alinh=seq
+JP: いつも相談される側だったから……
+EN: Manami「People always come to me for help, so...」
+ES: 「La gente siempre viene a mí por ayuda, así que...」
+PT: É que eu sempre fui a pessoa que dá conselho......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@423 fala id=15975 locutor=大介 alinh=seq
+JP: では、むしろ相談したくてもできなかったことなどあるのではないか？
+EN: Daisuke「In that case, what about something you wanted to＿discuss but never got the chance?」
+PT: Então, ao contrário, não haverá coisas sobre as quais você quis pedir conselho e não pôde?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@425 fala id=16758 locutor=麻奈実 alinh=seq
+JP: そういう意味では……いっぱいありすぎて困っちゃいます
+EN: Manami「If that's what you're asking... I have too many to＿mention.」
+PT: Nesse sentido...... tem tantas que nem sei.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@427 fala id=16759 locutor=麻奈実 alinh=seq
+JP: 強いて言えば、頼られるとなんでも相談に乗っちゃう甘いところ……かな
+EN: Manami「I guess you could say I'm too naive when it comes＿to helping others with their problems.」
+PT: Se for pra escolher uma, é o meu lado mole, que, quando alguém conta comigo, acaba ajudando em tudo...... acho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@428 fala id=15976 locutor=大介 alinh=seq
+JP: 甘い？
+EN: Daisuke「Naive?」
+ES: 「Ingenua?」
+PT: Mole?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@431 fala id=16760 locutor=麻奈実 alinh=seq
+JP: 例えば、好きな人にはよき理解者でいてあげたいので、何でも許してしまいますし
+EN: Manami「Like, I just always want to sympathize with and＿forgive the person that I like, no matter what.」
+PT: Por exemplo, eu quero ser uma boa confidente pra pessoa de quem eu gosto, então perdoo tudo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@432 fala id=16761 locutor=麻奈実 alinh=seq
+JP: 逆に、恋のらいばるさんが困っていると、助けてあげたくなっちゃうとか
+EN: Manami「On the other hand, even when I see a love rival＿having troubles, I want to help them.」
+PT: E, ao contrário, quando uma rival no amor tá em apuros, me dá vontade de ajudar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@433 fala id=15977 locutor=大介 alinh=seq
+JP: ふむ……確かに甘いな
+EN: Daisuke「Hrm... that's certainly naive.」
+ES: 「Hrm... eso ciertamente es ingenuo.」
+PT: Hum...... é mole, de fato.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@435 fala id=16762 locutor=麻奈実 alinh=seq
+JP: 自分でも時々どうかと思うんです
+EN: Manami「Sometimes I wonder if that might be bad.」
+ES: 「A veces me pregunto si eso podría ser malo.」
+PT: Às vezes eu mesma acho que não tá certo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@437 fala id=16763 locutor=麻奈実 alinh=seq
+JP: 恋のらいばるさんたちとは、同じ人が好きなもの同士、共有できる悩みとかあったりして……
+EN: Manami「If we like the same guy, then we must have a lot in＿common, even our problems...」
+PT: Com as rivais no amor, como a gente gosta da mesma pessoa, tem preocupações que dá pra dividir......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@439 fala id=16764 locutor=麻奈実 alinh=seq
+JP: いがみ合うんじゃなくて、一緒に頑張ろう、って思うんですけど
+EN: Manami「Rather than quarreling, I'm thinking more of, "Let's＿give it our best shot together".」
+PT: Em vez de brigar, eu penso: vamos nos esforçar juntas. Mas
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@440 fala id=16765 locutor=麻奈実 alinh=seq
+JP: ……言われた方は、嫌かもしれないなって
+EN: Manami「...That person probably won't like it though.」
+ES: 「...Aunque a esa persona probablemente no le gustará.」
+PT: ......pra quem ouve isso, pode ser desagradável.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@441 fala id=15978 locutor=大介 alinh=seq
+JP: ……その通りだ。見方を変えれば、それは君の価値観の押し付けとも言える
+EN: Daisuke「...I agree. From a different point of view, one might＿say you are pushing your values onto others,＿perhaps.」
+PT: ......Exatamente. Visto de outro ângulo, pode-se dizer que você está impondo os seus valores.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@443 fala id=16766 locutor=麻奈実 alinh=seq
+JP: そ、そうですよね……
+EN: Manami「Y-You're right...」
+ES: 「T-Tienes razón...」
+PT: É-é verdade......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@446 fala id=16767 locutor=麻奈実 alinh=seq
+JP: もしかしたら、わたしがいちばん厚かましい女なのかも……
+EN: Manami「Maybe I'm actually a pushy woman...」
+ES: 「Tal vez en realidad soy una mujer empujona...」
+PT: Talvez eu seja a mulher mais cara de pau de todas......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@447 fala id=15979 locutor=大介 alinh=seq
+JP: 後々のことを考えれば、それは悪いことではないかもしれん
+EN: Daisuke「If you consider the future, though, that might not＿be a bad thing.」
+PT: Pensando no futuro, talvez não seja uma coisa ruim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@448 fala id=15980 locutor=大介 alinh=seq
+JP: だが全員が全員同じ気持ちとは限らん
+EN: Daisuke「But of course, not everyone shares the same＿feelings.」
+PT: Mas nem todos sentem a mesma coisa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@450 fala id=16768 locutor=麻奈実 alinh=seq
+JP: やっぱり……
+EN: Manami「I knew it...」
+ES: 「Lo sabía...」
+PT: Eu sabia......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@451 fala id=15981 locutor=大介 alinh=seq
+JP: だからと言って、他人に遠慮するぐらいなら、いっそのこと恨まれてしまうがよかろう
+EN: Daisuke「Nevertheless, if you are holding back against others,＿it might be better for you to be hated instead.」
+PT: Dito isso, se for para se conter por causa dos outros, é melhor de uma vez ser odiada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@453 fala id=16769 locutor=麻奈実 alinh=seq
+JP: えぇっ？
+EN: Manami「Eeh?」
+ES: 「Eeh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@454 fala id=15982 locutor=大介 alinh=seq
+JP: そもそも、おまえが恋のライバルに同調をするのは、好きな男とやらに嫌われたくないからであろう
+EN: Daisuke「You cooperate with your love rivals because quite＿possibly, you do not want the guy you like to hate＿you.」
+PT: Para começo de conversa, você concorda com as rivais no amor porque não quer ser detestada pelo tal homem de quem gosta, não é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@457 fala id=16770 locutor=麻奈実 alinh=seq
+JP: わたしはただみんなで仲良くしたいだけで……
+EN: Manami「I just... want to be on good terms with everyone.」
+ES: 「Yo solo... quiero llevarme bien con todos.」
+PT: Eu só quero que todo mundo se dê bem......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@459 fala id=16771 locutor=麻奈実 alinh=seq
+JP: あ、でも……根っこはたぶん、先生の言う通りかもしれません
+EN: Manami「But I guess... deep down it might be just as you＿say.」
+PT: Ah, mas...... no fundo, talvez seja como o senhor diz.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@461 fala id=16772 locutor=麻奈実 alinh=seq
+JP: わたし、自分に自信がないだけなのかな……
+EN: Manami「Perhaps I simply do not have enough confidence in＿myself.」
+PT: Será que eu só não tenho confiança em mim mesma......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@463 fala id=16773 locutor=麻奈実 alinh=seq
+JP: 好きな人のそばにいたいから……都合がいいと思われても、それでいいって納得しちゃうんです
+EN: Manami「I want to be close to the person I like, even if＿people think I'm easy to manipulate... I thought that＿was fine.」
+PT: Porque eu quero ficar perto de quem eu gosto...... mesmo que pensem que eu sou conveniente, eu me conformo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@464 fala id=15983 locutor=大介 alinh=seq
+JP: 気に入らんな……特にその、甘やかされた男が
+EN: Daisuke「I don't like it... especially that guy you've spoiled＿rotten.」
+PT: Não me agrada...... principalmente esse homem mimado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@465 fala id=15984 locutor=大介 alinh=seq
+JP: おまえの好きな男は、おまえによき理解者であることを望み
+EN: Daisuke「He wants you to be there to hear all his problems...」
+ES: 「Él quiere que estés ahí para escuchar＿todos sus problemas...」
+PT: O homem de quem você gosta quer que você seja uma boa confidente
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@466 fala id=15985 locutor=大介 alinh=seq
+JP: かつおまえのライバルである他の女と仲良くしろと、そんな都合のいいことを求めるような奴なのか？
+EN: Daisuke「...and even for you to be friends with your rivals, just＿because it's convenient for him?」
+PT: e, ainda por cima, que você se dê bem com as outras mulheres, as suas rivais? Ele é do tipo que exige uma coisa tão conveniente?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@468 fala id=16774 locutor=麻奈実 alinh=seq
+JP: えーっと……そ、そうですね
+EN: Manami「Well... I-I guess.」
+ES: 「Bueno... S-Supongo.」
+PT: É...... é-é, é isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@469 fala id=15986 locutor=大介 alinh=seq
+JP: なんてやつだ……！　性根を叩きなおしてくれるわ！！
+EN: Daisuke「What insolence...! I have to straighten him out!」
+ES: 「Qué insolencia...! Tengo que enderezarlo!」
+PT: Que sujeito......! Vou endireitar o caráter dele!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@471 fala id=16775 locutor=麻奈実 alinh=seq
+JP: ……わたしって、甘いですか？
+EN: Manami「...Am I... am I too nice?」
+ES: 「...Acaso soy... soy demasiado amable?」
+PT: ......Eu sou mole?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@472 fala id=15987 locutor=大介 alinh=seq
+JP: 甘い。甘すぎる。相手を甘やかせすぎだ
+EN: Daisuke「Yes, extremely nice. Especially towards others.」
+ES: 「Sí, extremadamente amable. Especialmente hacia otros.」
+PT: É. Mole demais. Mima demais a outra pessoa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@473 fala id=15988 locutor=大介 alinh=seq
+JP: いつか、その甘さが最大の敵となるぞ
+EN: Daisuke「There will come a time, that niceness will become＿your worst enemy.」
+PT: Um dia, essa moleza vai ser a sua maior inimiga.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@475 fala id=16776 locutor=麻奈実 alinh=seq
+JP: で、でも……言うときはちゃんと言っているつもりですよ？
+EN: Manami「B-But... there are times where I really say what I＿think though?」
+PT: M-mas...... quando é pra falar, eu acho que falo direito, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@476 fala id=15989 locutor=大介 alinh=seq
+JP: 相手はちゃんと聞いているのか？　同じ失敗を繰り返しているのではないか？
+EN: Daisuke「Is the other person actually listening? Aren't the＿same mistakes happening over and over again?」
+PT: E ele escuta direito? Não está repetindo os mesmos erros?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@479 fala id=16777 locutor=麻奈実 alinh=seq
+JP: えぇっと、そ、それは……何とも言えませんけど
+EN: Manami「Um, well... I don't know what to say.」
+ES: 「Em bueno.. No sé qué decir.」
+PT: É...... i-isso...... não sei dizer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@480 fala id=15990 locutor=大介 alinh=seq
+JP: ならその男にもっと本当のことを言ってやれ。お前は最低のクズだとな
+EN: Daisuke「You will have to be truthful towards that guy.  Tell＿him, "You are a piece of trash."」
+PT: Então diga a esse homem mais verdades. Que ele é o pior dos canalhas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@482 fala id=16778 locutor=麻奈実 alinh=seq
+JP: え、えぇっ！？
+EN: Manami「Eeh?!」
+ES: 「Eeh?!」
+PT: Hã, hããã!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@483 fala id=15991 locutor=大介 alinh=seq
+JP: はっきりと言えないお前にも、その男にも、取り巻きの女たちにも問題があるように思える
+EN: Daisuke「I firmly believe everyone's at fault. You, who can't＿speak her mind, that guy you are after, and all the＿girls wrapped up in this nonsense.」
+PT: Parece-me que o problema está em você, que não fala claramente, nesse homem e nas mulheres em volta dele.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@484 fala id=15992 locutor=大介 alinh=seq
+JP: まずは何が悪いかを正しく理解させるのだ
+EN: Daisuke「First, I need to make you understand what your＿problems are.」
+PT: Primeiro, faça-o entender direito o que está errado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@485 fala id=15993 locutor=大介 alinh=seq
+JP: すべてが――《傷：・》《つ：・》《い：・》《て：・》《終：・》《わ：・》《る：・》前にな
+EN: Daisuke「Before all of it ends in tragedy.」
+ES: 「Antes de que todo termine en tragedia.」
+PT: Antes que tudo—acabe em feridas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@487 fala id=16779 locutor=麻奈実 alinh=seq
+JP: ……傷ついて終わる……
+EN: Manami「...Ends in tragedy...」
+ES: 「...Termina en tragedia...」
+PT: ......Acabe em feridas......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@488 fala id=15994 locutor=大介 alinh=seq
+JP: 相手を思うが故……なのかもしれないが、時にはしっかりと口に出すことが大切だ。いいことも、悪いことも
+EN: Daisuke「You might think you're helping them, but＿sometimes you need to tell them the truth. For＿better or worse.」
+PT: Talvez seja por pensar no outro...... mas, às vezes, é importante dizer as coisas com clareza. As boas e as ruins.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@489 fala id=15995 locutor=大介 alinh=seq
+JP: 伝わるだろう、伝わっているだろうという期待に縋ってはいけない
+EN: Daisuke「There cannot be any ambiguity on their end.」
+ES: 「No puede haber ninguna ambigüedad de su parte.」
+PT: Não se apegue à esperança de que vai ser entendido, de que já foi entendido.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@492 fala id=16780 locutor=麻奈実 alinh=seq
+JP: …………
+EN: Manami「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@493 fala id=15996 locutor=大介 alinh=seq
+JP: 自分が気に入らないと思うなら、許せんことは許せんとはっきりと伝えるべきだ
+EN: Daisuke「If there's something you don't agree with, stay true＿to your principles and tell them straight.」
+PT: Se algo não lhe agrada, deve dizer com clareza que o que é imperdoável é imperdoável.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@494 fala id=15997 locutor=大介 alinh=seq
+JP: 正面を向いて伝えることこそ、相手を思う誠実さであると思え
+EN: Daisuke「You must understand that being earnest and telling＿them what they need to hear is the purest form of＿integrity.」
+PT: Saiba que dizer as coisas de frente é justamente a sinceridade de quem pensa no outro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@495 fala id=16781 locutor=麻奈実 alinh=seq
+JP: いいことも悪いこともちゃんと伝える……
+EN: Manami「For better or worse, tell them...」
+ES: 「Para bien o para mal, decírselos...」
+PT: Dizer direito as coisas boas e as ruins......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@497 fala id=16782 locutor=麻奈実 alinh=seq
+JP: わ、わかりましたっ！
+EN: Manami「U-Understood!」
+ES: 「E-Entendido!」
+PT: E-entendi!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@499 fala id=16783 locutor=麻奈実 alinh=seq
+JP: わたしもう、遠慮なんてしません！
+EN: Manami「I won't worry about other people's feelings＿anymore!」
+PT: Eu não vou mais me conter!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@501 fala id=16784 locutor=麻奈実 alinh=seq
+JP: もしも、彼が悪いことをしたら、バシッとズケっと怒っちゃいます！
+EN: Manami「If he does something bad, I'll just be like BAM!＿POW! And get mad!」
+PT: Se ele fizer alguma coisa errada, eu vou brigar com ele, sem rodeios, na lata!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@502 fala id=15998 locutor=大介 alinh=seq
+JP: 怒るときは本気で怒るのだぞ？
+EN: Daisuke「When you should get angry, you really need to＿show it, okay?」
+PT: E, quando for brigar, brigue para valer, entendeu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@505 fala id=16785 locutor=麻奈実 alinh=seq
+JP: それはもう！
+EN: Manami「Well of course!」
+ES: 「Claro que sí!」
+PT: Pode deixar!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@507 fala id=16786 locutor=麻奈実 alinh=seq
+JP: ……先生に話したらすっきりしました。人生相談って、すごいんですねぇ～
+EN: Manami「After speaking to you, I feel so much better. Life＿counseling is amazing, huh~」
+PT: ......Falar com o senhor me deixou aliviada. Conselho de vida é incrível, né~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@509 fala id=16787 locutor=麻奈実 alinh=seq
+JP: それじゃ、失礼します。おやすみなさい～
+EN: Manami「Well then, please excuse me. Good night~」
+ES: 「Bueno entonces, con permiso. Buenas noches~」
+PT: Então, com licença. Boa noite~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@524 fala id=15999 locutor=大介 alinh=seq
+JP: ……行ったか
+EN: Daisuke「...There she goes.」
+ES: 「...Ahí va.」
+PT: ......Já foi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@525 narracao id=16000 alinh=seq
+JP: ……本当に大丈夫なのだろうか？
+EN: ...Will she really be okay?
+ES: ...Realmente estará ella bien?
+PT: ......Será que vai mesmo ficar tudo bem?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@527 fala id=16001 locutor=大介 alinh=seq
+JP: 本日の教訓！！
+EN: Daisuke「Today's moral lesson!!」
+ES: 「La lección moral de hoy!!」
+PT: A lição de hoje!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@528 fala id=16002 locutor=大介 alinh=seq
+JP: ｛135：嫌なものは嫌だと言え。＿大事なことは、必ず言葉で伝えるのだ！｝
+EN: Daisuke「｛135：If you don't like something, then say＿so. Always speak up for important＿things!｝」
+PT: ｛135：O que é ruim, diga que é ruim.＿O que é importante, diga sempre com palavras!｝
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@536 fala id=17013 locutor=佳乃 alinh=seq
+JP: ――こうして大介さんは今夜も、迷える乙女の道を照らし出したのです。＿それではまた、月夜の晩にお会いしましょう
+EN: Yoshino「And so, Daisuke has guided the path of another lost＿maiden. Let us meet on another moonlit night.」
+PT: —E assim, mais uma noite, o Daisuke iluminou o caminho de uma donzela perdida.＿Então, até a próxima noite de luar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@540 fala id=16003 locutor=大介 alinh=seq
+JP: それにしても……あの娘、どこかで見たような
+EN: Daisuke「Still... I feel like I've seen that girl somewhere＿before...」
+PT: Mesmo assim...... aquela moça, eu já a vi em algum lugar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@541 fala id=17014 locutor=佳乃 alinh=seq
+JP: ……気づいてなかったの？
+EN: Yoshino「...You really have no idea?」
+ES: 「...Realmente no tienes idea?」
+PT: ......Você não tinha percebido?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@542 fala id=16004 locutor=大介 alinh=seq
+JP: どういうことだ？
+EN: Daisuke「What do you mean?」
+ES: 「Qué quieres decir?」
+PT: Como assim?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@543 fala id=17015 locutor=佳乃 alinh=seq
+JP: あなたも歳を取ったのねぇ……
+EN: Yoshino「You're getting old too...」
+ES: 「Tú también te estás poniendo viejo...」
+PT: Você também envelheceu, hein......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

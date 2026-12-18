@@ -1,0 +1,244 @@
+# CENA AKYO_0140A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 到着★京の都
+EN: Arrival ★ City of Kyoto
+HB: Chegada ★ Cidade de Kyoto
+ES: Llegada ★ Ciudad de Kioto
+PT: Chegada ★ Antiga capital Kyoto
+ST: ok
+
+@14 fala id=5812 locutor=京介 alinh=id
+JP: ふあああああああああ……
+EN: Kyousuke「*yawn*」
+HB: Kyousuke「*bocejo*」
+ES: 「*bostezo*」
+PT: Fuaaaaaaaaaah...
+ST: ok
+
+@15 narracao id=6636 alinh=id
+JP: 俺はこれ以上ない大あくびと共に、京都の町へと降り立った
+EN: With a loud yawn, I stepped into the city of Kyoto.
+HB: Com um bocejo alto, entrei na cidade de Kyoto.
+ES: Con un fuerte bostezo, entré a la ciudad de Kioto.
+PT: Com o maior bocejo possível, desembarquei na cidade de Kyoto.
+ST: ok
+
+@16 narracao id=6637 alinh=id
+JP: 古都京都──
+EN: The old capital, Kyoto...
+HB: A antiga capital, Kyoto...
+ES: La antigua capital, Kioto...
+PT: Kyoto, a antiga capital—
+ST: ok
+
+@17 narracao id=6638 alinh=id
+JP: かつて繁栄を極めたこの町の太陽が、寝不足の俺の眼球に鋭く突き刺さる
+EN: The sun of this once-prosperous city stung my＿sleep-deprived eyes.
+HB: O sol desta outrora próspera cidade ardeu em meus＿olhos privados de sono.
+ES: El sol de esta ciudad alguna vez próspera me picó＿en mis ojos privados de sueño.
+PT: O sol desta cidade, que um dia viveu o auge da prosperidade, espeta meus olhos sem sono.
+ST: ok
+
+@18 fala id=5813 locutor=京介 alinh=id
+JP: ……眠い
+EN: Kyousuke「...Sleepy...」
+HB: Kyousuke「...Sonolento...」
+ES: 「...Sueño...」
+PT: ......Que sono.
+ST: ok
+
+@19 narracao id=6639 alinh=id
+JP: とにかく眠いぞ、京都の町よ
+EN: I'm so sleepy, o' land of Kyoto.
+HB: Estou com tanto sono, o terra de Kyoto.
+ES: Tengo tanto sueño, oh tierra de Kioto.
+PT: Que sono, ó cidade de Kyoto.
+ST: ok
+
+@20 narracao id=6640 alinh=id
+JP: 移動中の新幹線の中も、トランプをやろうとせがむ麻奈実をよそに俺は《惰眠：だみん》をむさぼっていた
+EN: Even while inside the moving bullet train, despite＿Manami's pestering to play cards, I simply lazed＿around.
+HB: Mesmo enquanto estava dentro do trem-bala em＿movimento, apesar da importunação de Manami para＿jogar cartas, eu simplesmente relaxei.
+ES: Incluso dentro del tren bala en movimiento,＿a pesar del insistente pedido de Manami de jugar＿cartas, simplemente holgazaneé.
+PT: Até no trem-bala, ignorando a Manami pedindo pra jogar baralho, eu só fiquei dormindo à toa.
+NT: Rubi 《惰眠：だみん》 = sono ocioso.
+ST: ok
+
+@25 fala id=15585 locutor=麻奈実 alinh=id
+JP: きょうちゃん……大丈夫？
+EN: Manami「Kyou-chan... Are you all right?」
+HB: Manami「Kyou-chan... Você está bem?」
+ES: 「Kyou-chan... ¿Estás bien?」
+PT: Kyou-chan... tá tudo bem?
+ST: ok
+
+@26 fala id=5814 locutor=京介 alinh=id
+JP: おう
+EN: Kyousuke「Yeah.」
+HB: Kyousuke「Sim.」
+ES: 「Sí.」
+PT: Tá.
+ST: ok
+
+@27 fala id=15586 locutor=麻奈実 alinh=id
+JP: ひどい顔してるよ
+EN: Manami「Your face looks horrible.」
+HB: Manami「Seu rosto está horrível.」
+ES: 「Tu cara se ve horrible.」
+PT: Você tá com uma cara horrível.
+ST: ok
+
+@28 fala id=5815 locutor=京介 alinh=id
+JP: そうか……
+EN: Kyousuke「Oh really...」
+HB: Kyousuke「Oh sério...」
+ES: 「Oh, ¿en serio...」
+PT: É mesmo...
+ST: ok
+
+@34 fala id=15587 locutor=麻奈実 alinh=id
+JP: すごい《隈：くま》……
+EN: Manami「Those are some serious eye-bags you got there...」
+HB: Manami「Essas são algumas olheiras sérias que você tem＿aí...」
+ES: 「Tienes unas ojeras serias ahí...」
+PT: Que olheiras...
+NT: Rubi 《隈：くま》 = olheiras.
+ST: ok
+
+@35 fala id=5816 locutor=京介 alinh=id
+JP: ちっと寝不足でよ……まあ、新幹線で寝たから大丈夫だって。心配すんな
+EN: Kyousuke「Just lack of sleep... Well, it shouldn't be a problem＿since I slept on the bullet train, so don't worry＿about it.」
+HB: Kyousuke「Só falta de sono... Bem, não deve ser um problema＿já que dormi no trem-bala, então não se preocupe＿com isso.」
+ES: 「Solo falta de sueño... Bueno, no debería ser＿un problema ya que dormí en el tren bala, así＿que no te preocupes.」
+PT: Só dormi pouco... Bom, como dormi no trem-bala, tá tudo bem. Não se preocupa.
+ST: ok
+
+@37 fala id=15588 locutor=麻奈実 alinh=id
+JP: 心配するよう……。そうだ、肩かそっか？
+EN: Manami「I'm worried... Right, how about I lend you my＿shoulder?」
+HB: Manami「Estou preocupada... Certo, que tal eu te emprestar＿meu ombro?」
+ES: 「Estoy preocupada... Cierto, ¿qué tal si te presto＿mi hombro?」
+PT: Eu me preocupo, sim... Ah, já sei, quer encostar no meu ombro?
+ST: ok
+
+@38 fala id=5817 locutor=京介 alinh=id
+JP: そんな恥ずかしい真似ができるか
+EN: Kyousuke「Can you do such an embarrassing thing?」
+HB: Kyousuke「Você pode fazer uma coisa tão embaraçosa?」
+ES: 「¿Puedes hacer algo tan vergonzoso?」
+PT: Como se eu fosse fazer uma coisa vergonhosa dessas.
+ST: ok
+
+@40 fala id=15589 locutor=麻奈実 alinh=id
+JP: え～？
+EN: Manami「Eh?」
+HB: Manami「Eh?」
+ES: 「¿Eh?」
+PT: Ahn~?
+ST: ok
+
+@41 narracao id=6642 alinh=id
+JP: どうやらわかってねえ……ニブいやつだな
+EN: Looks like she didn't get it... What a slowpoke.
+HB: Parece que ela não entendeu... Que lentidão.
+ES: Parece que no lo entendió... Qué lenta.
+PT: Parece que não entendeu... Que lerda.
+ST: ok
+
+@42 narracao id=6643 alinh=id
+JP: 逆ならあってもいいが、男が女に肩かりるのは格好悪いだろうが
+EN: The other way around is fine, but it's completely＿uncool for a guy to use a girl's shoulder!
+HB: O contrário está bem, mas não é nada legal para um＿rapaz usar o ombro de uma garota!
+ES: Al revés está bien, ¡pero es completamente poco＿masculino que un chico use el hombro de＿una chica!
+PT: Ao contrário, tudo bem, mas homem encostar no ombro de mulher é feio, ora.
+ST: ok
+
+@43 fala id=5818 locutor=京介 alinh=id
+JP: とにかく大丈夫だから……ふわぁ
+EN: Kyousuke「Anyway, it's fine... *yawn*...」
+HB: Kyousuke「De qualquer forma, está tudo bem... *bocejo*...」
+ES: 「De todos modos, está bien... *bostezo*...」
+PT: Enfim, tô bem... fuah.
+ST: ok
+
+@49 fala id=15590 locutor=麻奈実 alinh=id
+JP: 昨夜、慌てて準備したんでしょう？　それで寝不足になっちゃったんだ
+EN: Manami「I'm sure you packed in a hurry last night? That's＿how you got sleep-deprived.」
+HB: Manami「Tenho certeza que você fez as malas com pressa＿ontem à noite? Foi assim que você ficou sem＿dormir.」
+ES: 「Estoy segura de que empacaste apurado＿anoche, ¿verdad? Así fue como te quedaste sin＿dormir.」
+PT: Ontem à noite você arrumou as coisas na correria, né? E por isso ficou sem dormir.
+ST: ok
+
+@50 fala id=5819 locutor=京介 alinh=id
+JP: まあな
+EN: Kyousuke「Something like that.」
+HB: Kyousuke「Algo parecido com isso.」
+ES: 「Algo así.」
+PT: Mais ou menos.
+ST: ok
+
+@51 narracao id=6644 alinh=id
+JP: 相変わらず俺の行動はお見通しらしい
+EN: As always, she saw right through me.
+HB: Como sempre, ela viu através de mim.
+ES: Como siempre, ella vio a través de mí.
+PT: Como sempre, ela me lê como um livro aberto.
+ST: ok
+
+@54 narracao id=6645 alinh=id
+JP: そう。俺は修学旅行初日にして心身共に疲れきっている
+EN: That's right. I'm already so tired on the first day of＿the trip.
+HB: Isso mesmo. Já estou tão cansado no primeiro dia＿da viagem.
+ES: Eso es correcto. Ya estoy tan cansado en el primer＿día del viaje.
+PT: É. Logo no primeiro dia da viagem escolar, já estou esgotado de corpo e alma.
+ST: ok
+
+@55 narracao id=6646 alinh=id
+JP: ……妹のせいで、修学旅行の準備に手間取っちまったしなあ
+EN: It's all because of my sister that my preparations＿for the trip took more time.
+HB: É tudo por causa da minha irmã que meus preparativos＿para a viagem demoraram mais.
+ES: Todo es por mi hermana que mis preparativos＿para el viaje tomaron más tiempo.
+PT: ......Por culpa da minha irmã, demorei pra arrumar as coisas da viagem...
+ST: ok
+
+@56 narracao id=6647 alinh=id
+JP: 寝たのはほとんど明け方近くだったんだよ……
+EN: It was already close to dawn when I fell asleep.
+HB: Já era quase madrugada quando adormeci.
+ES: Ya estaba cerca del amanecer cuando me quedé＿dormido.
+PT: Só fui dormir quase de madrugada...
+ST: ok
+
+@57 narracao id=6648 alinh=id
+JP: はるばる京都まで来たけど……。妹の呪縛からはどうにも逃れられないみてーだな
+EN: Although I'm in Kyoto... it seems that I can't escape＿from my sister's curse.
+HB: Embora eu esteja em Kyoto... parece que não posso＿escapar da maldição da minha irmã.
+ES: Aunque estoy en Kioto... parece que no puedo＿escapar de la maldición de mi hermana.
+PT: Vim até Kyoto, mas parece que não tem como fugir da maldição da minha irmã.
+ST: ok
+
+@62 narracao id=6649 alinh=id
+JP: 照りつける古都の太陽に目を細め──
+EN: I squinted my eyes towards the old city under the＿basking sun.
+HB: Eu esgueirei meus olhos em direção à velha cidade,＿sob o sol escaldante.
+ES: Entrecerré los ojos hacia la vieja ciudad bajo el sol＿ardiente.
+PT: Apertando os olhos sob o sol escaldante da antiga capital—
+ST: ok
+
+@63 fala id=5820 locutor=京介 alinh=id
+JP: ふうううううああああああ
+EN: Kyousuke「*yawn*」
+HB: Kyousuke「*bocejo*」
+ES: 「*bostezo*」
+PT: Fuuuuaaaaaaaah
+ST: ok
+
+@64 narracao id=6650 alinh=id
+JP: ──盛大にあくびをした
+EN: -and let out another grand yawn.
+HB: -e deixei sair outro grande bocejo.
+ES: -y dejé escapar otro gran bostezo.
+PT: —dei um bocejo daqueles.
+ST: ok

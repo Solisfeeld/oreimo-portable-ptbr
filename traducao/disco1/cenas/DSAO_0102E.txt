@@ -1,0 +1,43 @@
+# CENA DSAO_0102E
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・おしまいでござる
+EN: Saori Route ・ The End
+HB: Rota Saori ・ Fim
+ES: Ruta de Saori · El Final
+PT: Rota Saori · Do fim
+ST: ok
+
+@8 narracao id=8561 alinh=id
+JP: その後、俺は沙織に会うことはなかった──
+EN: After that, I never saw Saori again.
+HB: Depois disso, nunca mais vi Saori.
+ES: Después de eso, nunca volví a ver a Saori.
+PT: Depois disso, nunca mais vi a Saori—
+ST: ok
+
+@9 narracao id=8562 alinh=id
+JP: ──ざんねん　きょうすけの　ものがたりは　　これで　おわってしまった！
+EN: Too bad! This is the end of The Tale of Kyousuke!
+HB: Que pena! Este é o fim do Conto de Kyousuke!
+ES: ¡Qué pena! ¡Este es el final de El Cuento De Kyousuke!
+PT: —QUE PENA! A AVENTURA DE KYOUSUKE TERMINOU AQUI!
+NT: Paródia da tela de game over de Dragon Quest (texto em hiragana espaçado no JP).
+ST: ok
+
+@33 aviso alinh=seq
+JP: オプションに『ツーショット弾幕』が追加されました
+EN: "TwoShot Barrage" is now available in options
+HB: "TwoShot Barrage" is now available in options
+PT: "Comentários na Conversa a Dois" foi adicionado às Opções.
+NT: reaproveitado de DSAO_0087A@269
+ST: ok
+
+@35 aviso alinh=seq
+JP: オプションに『ツーショットヒント』が追加されました
+EN: "TwoShot Hint" is now available in options
+HB: "TwoShot Hint" is now available in options
+PT: "Dicas da Conversa a Dois" foi adicionado às Opções.
+NT: reaproveitado de DSAO_0087A@271
+ST: ok

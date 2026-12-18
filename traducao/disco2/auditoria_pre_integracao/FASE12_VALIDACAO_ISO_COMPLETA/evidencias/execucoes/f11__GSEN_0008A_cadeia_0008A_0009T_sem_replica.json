@@ -1,0 +1,883 @@
+{
+ "execucao": "f11__GSEN_0008A_cadeia_0008A_0009T_sem_replica",
+ "iso_sha256": "af049d426689487eeb537516bddd6f6868f921d38095871f71b46209710caec8",
+ "fim": "ate",
+ "duracao_s": 338.9,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-09_21:10:43; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-09_21:17:48",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [
+  {
+   "t": 170.2,
+   "de": "_GSEN_0008A",
+   "ultimo_bloco": 80,
+   "para": "_GSEN_0009T",
+   "primeiro_bloco": 1
+  },
+  {
+   "t": 337.6,
+   "de": "_GSEN_0009T",
+   "ultimo_bloco": 214,
+   "para": "_GSEN_0010A",
+   "primeiro_bloco": 1
+  }
+ ],
+ "escolhas": [],
+ "replicas": [],
+ "trilha": {
+  "_GSEN_0008A": [
+   13,
+   14,
+   15,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80
+  ],
+  "_GSEN_0009T": [
+   1,
+   24,
+   25,
+   26,
+   28,
+   50,
+   66,
+   68,
+   69,
+   71,
+   72,
+   74,
+   76,
+   77,
+   81,
+   111,
+   112,
+   113,
+   116,
+   119,
+   120,
+   123,
+   126,
+   127,
+   129,
+   130,
+   133,
+   134,
+   136,
+   137,
+   139,
+   141,
+   144,
+   146,
+   147,
+   160,
+   161,
+   164,
+   180,
+   181,
+   183,
+   185,
+   186,
+   187,
+   206,
+   207,
+   211,
+   213,
+   214
+  ],
+  "_GSEN_0010A": [
+   1,
+   12
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_GSEN_0008A",
+   "bloco": 30,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0008A",
+   "bloco": 31,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0008A",
+   "bloco": 32,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0008A",
+   "bloco": 33,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0008A",
+   "bloco": 34,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0008A",
+   "bloco": 35,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0008A",
+   "bloco": 36,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0008A",
+   "bloco": 37,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0008A",
+   "bloco": 38,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0008A",
+   "bloco": 39,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0008A",
+   "bloco": 40,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_GSEN_0008A",
+   "idx_jp": 35,
+   "tipo": "caixa_continuacao",
+   "blocos": [
+    35,
+    36
+   ],
+   "caixas": [
+    {
+     "bloco": 35,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0005__GSEN_0008A_b0035.png",
+     "estavel": true,
+     "medida": {
+      "locutor": "Sena",
+      "fala": true,
+      "linhas_previstas": 3,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 391,
+        "x_fim_previsto": 390.7,
+        "desvio_bruto_px": 0.3,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": -0.1,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 356,
+        "x_fim_previsto": 355.7,
+        "desvio_bruto_px": 0.3,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": -0.1,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 3,
+        "x_ini": 70,
+        "x_fim": 271,
+        "x_fim_previsto": 270.9,
+        "desvio_bruto_px": 0.1,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 0.5,
+        "espacos_previstos": 5,
+        "espacos_alinhados": 5,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 878
+     },
+     "placa": {
+      "locutor_obj": "Sena",
+      "dif_outra_caixa_da_mesma_fala": 0,
+      "pixels_nome": 878,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 31,
+      "dif_min_outro_locutor": 45,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0005__GSEN_0008A_b0035.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Sena",
+      "fala": true,
+      "linhas_previstas": 3,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 391,
+        "x_fim_previsto": 390.7,
+        "desvio_bruto_px": 0.3,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": -0.1,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 356,
+        "x_fim_previsto": 355.7,
+        "desvio_bruto_px": 0.3,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": -0.1,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 3,
+        "x_ini": 70,
+        "x_fim": 271,
+        "x_fim_previsto": 270.9,
+        "desvio_bruto_px": 0.1,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 0.5,
+        "espacos_previstos": 5,
+        "espacos_alinhados": 5,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 878
+     }
+    },
+    {
+     "bloco": 36,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0006__GSEN_0008A_b0036.png",
+     "estavel": true,
+     "medida": {
+      "locutor": "Sena",
+      "fala": true,
+      "linhas_previstas": 1,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 334,
+        "x_fim_previsto": 334.2,
+        "desvio_bruto_px": -0.2,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 0.2,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 878
+     },
+     "placa": {
+      "locutor_obj": "Sena",
+      "dif_outra_caixa_da_mesma_fala": 0,
+      "pixels_nome": 878,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 31,
+      "dif_min_outro_locutor": 45,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0006__GSEN_0008A_b0036.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Sena",
+      "fala": true,
+      "linhas_previstas": 1,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 334,
+        "x_fim_previsto": 334.2,
+        "desvio_bruto_px": -0.2,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 0.2,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 878
+     }
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0009T",
+   "idx_jp": 160,
+   "tipo": "caixa_continuacao",
+   "blocos": [
+    160,
+    161
+   ],
+   "caixas": [
+    {
+     "bloco": 160,
+     "na_trilha": true,
+     "capturada": true,
+     "ultimo_quadro": "u/0011__GSEN_0009T_b0160.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Sena",
+      "fala": true,
+      "linhas_previstas": 3,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 372,
+        "x_fim_previsto": 372.1,
+        "desvio_bruto_px": -0.1,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": -0.3,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 352,
+        "x_fim_previsto": 352.0,
+        "desvio_bruto_px": 0.0,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": -0.4,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 3,
+        "x_ini": 70,
+        "x_fim": 177,
+        "x_fim_previsto": 177.7,
+        "desvio_bruto_px": -0.7,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -0.3,
+        "espacos_previstos": 2,
+        "espacos_alinhados": 2,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 367
+     },
+     "captura": "u/0011__GSEN_0009T_b0160.png",
+     "estavel": false,
+     "medida": {
+      "locutor": "Sena",
+      "fala": true,
+      "linhas_previstas": 3,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 372,
+        "x_fim_previsto": 372.1,
+        "desvio_bruto_px": -0.1,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": -0.3,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 352,
+        "x_fim_previsto": 352.0,
+        "desvio_bruto_px": 0.0,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": -0.4,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 3,
+        "x_ini": 70,
+        "x_fim": 177,
+        "x_fim_previsto": 177.7,
+        "desvio_bruto_px": -0.7,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -0.3,
+        "espacos_previstos": 2,
+        "espacos_alinhados": 2,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 367
+     },
+     "placa": null
+    },
+    {
+     "bloco": 161,
+     "na_trilha": true,
+     "capturada": true,
+     "ultimo_quadro": "u/0012__GSEN_0009T_b0161.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Sena",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 387,
+        "x_fim_previsto": 387.0,
+        "desvio_bruto_px": -0.0,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 0.4,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 241,
+        "x_fim_previsto": 241.8,
+        "desvio_bruto_px": -0.8,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -0.4,
+        "espacos_previstos": 3,
+        "espacos_alinhados": 3,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 370
+     },
+     "captura": "u/0012__GSEN_0009T_b0161.png",
+     "estavel": false,
+     "medida": {
+      "locutor": "Sena",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 387,
+        "x_fim_previsto": 387.0,
+        "desvio_bruto_px": -0.0,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 0.4,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 241,
+        "x_fim_previsto": 241.8,
+        "desvio_bruto_px": -0.8,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -0.4,
+        "espacos_previstos": 3,
+        "espacos_alinhados": 3,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 370
+     },
+     "placa": null
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0009T",
+   "idx_jp": 183,
+   "tipo": "caixa_continuacao",
+   "blocos": [
+    185,
+    186
+   ],
+   "caixas": [
+    {
+     "bloco": 185,
+     "na_trilha": true,
+     "capturada": true,
+     "ultimo_quadro": "u/0017__GSEN_0009T_b0185.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Sena",
+      "fala": true,
+      "linhas_previstas": 3,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 384,
+        "x_fim_previsto": 383.3,
+        "desvio_bruto_px": 0.7,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": 0.5,
+        "espacos_previstos": 5,
+        "espacos_alinhados": 5,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 374,
+        "x_fim_previsto": 373.6,
+        "desvio_bruto_px": 0.4,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 0.8,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 3,
+        "x_ini": 70,
+        "x_fim": 205,
+        "x_fim_previsto": 206.0,
+        "desvio_bruto_px": -1.0,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -0.6,
+        "espacos_previstos": 2,
+        "espacos_alinhados": 2,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 369
+     },
+     "captura": "u/0017__GSEN_0009T_b0185.png",
+     "estavel": false,
+     "medida": {
+      "locutor": "Sena",
+      "fala": true,
+      "linhas_previstas": 3,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 384,
+        "x_fim_previsto": 383.3,
+        "desvio_bruto_px": 0.7,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": 0.5,
+        "espacos_previstos": 5,
+        "espacos_alinhados": 5,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 374,
+        "x_fim_previsto": 373.6,
+        "desvio_bruto_px": 0.4,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 0.8,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 3,
+        "x_ini": 70,
+        "x_fim": 205,
+        "x_fim_previsto": 206.0,
+        "desvio_bruto_px": -1.0,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -0.6,
+        "espacos_previstos": 2,
+        "espacos_alinhados": 2,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 369
+     },
+     "placa": null
+    },
+    {
+     "bloco": 186,
+     "na_trilha": true,
+     "capturada": true,
+     "ultimo_quadro": "u/0018__GSEN_0009T_b0186.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Sena",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 379,
+        "x_fim_previsto": 384.8,
+        "desvio_bruto_px": -5.8,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": -5.8,
+        "espacos_previstos": 9,
+        "espacos_alinhados": 9,
+        "dentro_area_segura": true,
+        "ok": false
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 252,
+        "x_fim_previsto": 252.2,
+        "desvio_bruto_px": -0.2,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 0.2,
+        "espacos_previstos": 2,
+        "espacos_alinhados": 2,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 374
+     },
+     "captura": "u/0018__GSEN_0009T_b0186.png",
+     "estavel": false,
+     "medida": {
+      "locutor": "Sena",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 379,
+        "x_fim_previsto": 384.8,
+        "desvio_bruto_px": -5.8,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": -5.8,
+        "espacos_previstos": 9,
+        "espacos_alinhados": 9,
+        "dentro_area_segura": true,
+        "ok": false
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 252,
+        "x_fim_previsto": 252.2,
+        "desvio_bruto_px": -0.2,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 0.2,
+        "espacos_previstos": 2,
+        "espacos_alinhados": 2,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 374
+     },
+     "placa": null
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0009T",
+   "idx_jp": 184,
+   "tipo": "aviso_auditoria",
+   "blocos": [
+    187
+   ],
+   "caixas": [
+    {
+     "bloco": 187,
+     "na_trilha": true,
+     "capturada": true,
+     "ultimo_quadro": "u/0019__GSEN_0009T_b0187.png",
+     "medida_ultimo_quadro": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 3,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 372,
+        "x_fim": 374,
+        "x_fim_previsto": 395.7,
+        "desvio_bruto_px": -21.7,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": -21.9,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": false
+       },
+       {
+        "linha": 2,
+        "erro": "linha sem tinta"
+       },
+       {
+        "linha": 3,
+        "erro": "linha sem tinta"
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 0
+     },
+     "captura": "u/0019__GSEN_0009T_b0187.png",
+     "estavel": false,
+     "medida": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 3,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 372,
+        "x_fim": 374,
+        "x_fim_previsto": 395.7,
+        "desvio_bruto_px": -21.7,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": -21.9,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": false
+       },
+       {
+        "linha": 2,
+        "erro": "linha sem tinta"
+       },
+       {
+        "linha": 3,
+        "erro": "linha sem tinta"
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 0
+     },
+     "placa": null
+    }
+   ]
+  }
+ ]
+}

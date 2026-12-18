@@ -1,0 +1,79 @@
+{
+ "motivos_no_pendentes_oficial": 2610,
+ "chaves_reservadas_oficial": 2610,
+ "motivos_iguais_a_proposta_F11": 2610,
+ "proposta_F11_linhas": 2610,
+ "chaves_motivos_iguais_reservadas": true,
+ "motivos_reservas_2610.tsv_sha256": "51cd63ded6e2bbbfac8c6a23d746477453db85bc9292ded3f1edee3521d3a315",
+ "F14_reservadas_com_PT": 2610,
+ "A_reservadas_com_motivo": {
+  "passos": {
+   "exportar": [
+    0,
+    [
+     "0 unidades sem PT nas cenas, em 0 cenas -> /home/mike/Documentos/Oreimo/build/pre_integracao_17nov/ensaio_d2/A_reservadas_com_motivo/traducao/disco2/humana/pendentes.tsv: {}"
+    ]
+   ],
+   "revisao --todas": [
+    0,
+    []
+   ],
+   "validar todas": [
+    0,
+    [
+     "/home/mike/Documentos/Oreimo/build/pre_integracao_17nov/ensaio_d2/A_reservadas_com_motivo/traducao/disco2/revisao_humana/_LTAM_0001A.tsv: 0 APROVADAS; erros: 0; avisos de caixa: 0",
+     "/home/mike/Documentos/Oreimo/build/pre_integracao_17nov/ensaio_d2/A_reservadas_com_motivo/traducao/disco2/revisao_humana/_LTAM_0002A.tsv: 0 APROVADAS; erros: 0; avisos de caixa: 0",
+     "/home/mike/Documentos/Oreimo/build/pre_integracao_17nov/ensaio_d2/A_reservadas_com_motivo/traducao/disco2/revisao_humana/_LTAM_0003A.tsv: 0 APROVADAS; erros: 0; avisos de caixa: 0"
+    ]
+   ],
+   "reservadas": [
+    0,
+    [
+     "reservadas.tsv: 2610 unidades com JP/EN/ES/FALANTE/OUVINTE/CONTEXTO"
+    ]
+   ]
+  },
+  "pendentes.tsv_linhas_depois": 0,
+  "motivos_recuperaveis_depois": 0,
+  "motivos_iguais_aos_originais": 0,
+  "chaves_reservadas_iguais": true,
+  "reservadas.tsv_inalterado_pelos_passos": false,
+  "PT_das_2610_igual_F14": 2610
+ },
+ "B_arquivo_de_motivos": {
+  "passos": {
+   "exportar": [
+    0,
+    [
+     "0 unidades sem PT nas cenas, em 0 cenas -> /home/mike/Documentos/Oreimo/build/pre_integracao_17nov/ensaio_d2/B_arquivo_de_motivos/traducao/disco2/humana/pendentes.tsv: {}"
+    ]
+   ],
+   "revisao --todas": [
+    0,
+    []
+   ],
+   "validar todas": [
+    0,
+    [
+     "/home/mike/Documentos/Oreimo/build/pre_integracao_17nov/ensaio_d2/B_arquivo_de_motivos/traducao/disco2/revisao_humana/_LTAM_0001A.tsv: 0 APROVADAS; erros: 0; avisos de caixa: 0",
+     "/home/mike/Documentos/Oreimo/build/pre_integracao_17nov/ensaio_d2/B_arquivo_de_motivos/traducao/disco2/revisao_humana/_LTAM_0002A.tsv: 0 APROVADAS; erros: 0; avisos de caixa: 0",
+     "/home/mike/Documentos/Oreimo/build/pre_integracao_17nov/ensaio_d2/B_arquivo_de_motivos/traducao/disco2/revisao_humana/_LTAM_0003A.tsv: 0 APROVADAS; erros: 0; avisos de caixa: 0"
+    ]
+   ],
+   "reservadas": [
+    0,
+    [
+     "reservadas.tsv: 2610 unidades com JP/EN/ES/FALANTE/OUVINTE/CONTEXTO"
+    ]
+   ]
+  },
+  "pendentes.tsv_linhas_depois": 0,
+  "motivos_recuperaveis_depois": 2610,
+  "motivos_iguais_aos_originais": 2610,
+  "chaves_reservadas_iguais": true,
+  "reservadas.tsv_inalterado_pelos_passos": false,
+  "PT_das_2610_igual_F14": 2610
+ },
+ "oficiais_inalterados": true,
+ "oficiais_conferidos": 290
+}

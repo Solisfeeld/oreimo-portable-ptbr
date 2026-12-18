@@ -1,0 +1,560 @@
+# CENA EMAN_0044T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 麻奈実編・テンパる彼女
+EN: Manami Route ・ Hasty Girlfriend
+HB: Rota Manami ・ Namorada apressada
+ES: Ruta de Manami · Novia Impulsiva
+PT: Rota Manami · A namorada atrapalhada
+ST: ok
+
+@37 fala id=16205 locutor=麻奈実 alinh=id
+JP: きょうちゃん、あのね……んくっ
+EN: Manami「Kyou-chan... You know... *Gulp*」
+HB: Manami「Kyou-chan... Sabe... *Gulp*」
+ES: 「Kyou-chan... Sabes... *Gulp*」
+PT: Kyou-chan, é que... glup.
+ST: ok
+
+@38 fala id=12222 locutor=京介 alinh=id
+JP: 落ち着け、麻奈実。今日のおまえはおかしすぎる
+EN: Kyousuke「Calm down, Manami. You're acting weird today.」
+HB: Kyousuke「Calma, Manami. Você está agindo estranha hoje.」
+ES: 「Cálmate, Manami. Estás actuando rara hoy.」
+PT: Calma, Manami. Hoje você tá esquisita demais.
+ST: ok
+
+@42 fala id=16206 locutor=麻奈実 alinh=id
+JP: う、うん……おかしいんだ～
+EN: Manami「Y-Yeah... I'm weird!」
+HB: Manami「S-Sim... eu estou estranha!」
+ES: 「S-Sí... ¡Estoy rara!」
+PT: É-é... tô esquisita～
+ST: ok
+
+@46 fala id=16207 locutor=麻奈実 alinh=id
+JP: なんか、どきってして、ほわわんってしてて……
+EN: Manami「It's just, my heart is going "badum badum" and I just＿feel so, "Howwaan"...」
+HB: Manami「É que meu coração está indo "badum badum"＿e eu me sinto assim, "Howwaan"...」
+ES: 「Es solo que, mi corazón está haciendo «badum badum»＿y me siento tan, «Howwaan»...」
+PT: Sei lá, o coração dá um pulo, e fica tudo meio fuwaaan...
+ST: ok
+
+@47 fala id=12223 locutor=京介 alinh=id
+JP: ほわわん？
+EN: Kyousuke「"Howwaan"?」
+HB: Kyousuke「"Howwaan"?」
+ES: 「¿«Howwaan»?」
+PT: Fuwaaan?
+ST: ok
+
+@51 fala id=16208 locutor=麻奈実 alinh=id
+JP: ほ、ほっぺとか、おなかとか、頭とかがぎゅーって熱い感じで……
+EN: Manami「M-My cheeks, my tummy, my head... They feel so＿tense and hot..」
+HB: Manami「M-Minhas bochechas, minha barriga, minha cabeça...＿Elas parecem tão tensas e quentes...」
+ES: 「M-Mis mejillas, mi estómago, mi cabeza... Se sienten tan＿tensos y calientes..」
+PT: A-as bochechas, a barriga, a cabeça, ficam assim, quentes, apertadas...
+ST: ok
+
+@55 fala id=16209 locutor=麻奈実 alinh=id
+JP: な、なんだろ……火照ってるのかな……？
+EN: Manami「I-I wonder... Am I "in heat"...?」
+HB: Manami「M-Me pergunto... Será que estou "no cio"...?」
+ES: 「M-Me pregunto... ¿Estoy «en celo»...?」
+PT: O-o que será... será que eu tô... com fogo...?
+NT: 火照る = ficar afogueada; Kyousuke ouve conotação sexual. PT 'com fogo' mantém o duplo sentido.
+ST: ok
+
+@59 fala id=12224 locutor=京介 alinh=id
+JP: んなっ！！
+EN: Kyousuke「Gnaah!!」
+HB: Kyousuke「Gnaah!!」
+ES: 「¡Gnaah!!」
+PT: Q-quê!!
+ST: ok
+
+@63 fala id=16210 locutor=麻奈実 alinh=id
+JP: ……ん？
+EN: Manami「...Hm?」
+HB: Manami「...Hm?」
+ES: 「...¿Hm?」
+PT: ......Hm?
+ST: ok
+
+@64 fala id=12225 locutor=京介 alinh=id
+JP: だからー！　へんなコトバ使うなってば！　誤解を招くだろうが！
+EN: Kyousuke「Like I said, if you keep using weird words, people＿will get the wrong idea!」
+HB: Kyousuke「Como eu disse, se você continuar usando palavras＿estranhas, as pessoas vão ter a ideia errada!」
+ES: 「¡Como dije, si sigues usando palabras raras, la gente va＿a tener una idea equivocada!」
+PT: Já disse! Não usa palavras estranhas! Dá margem a mal-entendido!
+ST: ok
+
+@67 fala id=16211 locutor=麻奈実 alinh=id
+JP: ごかい、するの？
+EN: Manami「Get... the wrong idea?」
+HB: Manami「Ter... a ideia errada?」
+ES: 「¿Tener... una idea equivocada?」
+PT: Mal-entendido?
+ST: ok
+
+@68 fala id=12226 locutor=京介 alinh=id
+JP: ったりめーだろ！　火照るって、おまえ……
+EN: Kyousuke「Isn't it obvious?! "In heat"... You..」
+HB: Kyousuke「Não é óbvio?! "No calor"... Você...」
+ES: 「¡¿No es obvio?! «En celo»... Tú..」
+PT: Lógico! "Com fogo", você...
+ST: ok
+
+@73 fala id=16212 locutor=麻奈実 alinh=id
+JP: はうう、ごめんね
+EN: Manami「Aww... Sorry..」
+HB: Manami「Aww... Desculpe...」
+ES: 「Aww... Lo siento..」
+PT: Hauu, desculpa.
+ST: ok
+
+@78 fala id=12227 locutor=京介 alinh=id
+JP: ほ、火照る……？
+EN: Kyousuke「I-In heat..?」
+HB: Kyousuke「N-No calor...?」
+ES: 「¿E-En celo..?」
+PT: C-com fogo...?
+ST: ok
+
+@81 fala id=16213 locutor=麻奈実 alinh=id
+JP: ……あ
+EN: Manami「Ah...」
+HB: Manami「Ah...」
+ES: 「Ah...」
+PT: ......Ah.
+ST: ok
+
+@87 fala id=16214 locutor=麻奈実 alinh=id
+JP: あの、へ、へんな気持ちとかじゃ、なくて、えっとえと……む～……
+EN: Manami「It's... N-Not something perverted or weird. Err... Hm...＿Buuuh...」
+HB: Manami「É... N-Não é algo pervertido ou estranho.＿Err... Hm... Buuuh...」
+ES: 「Es... N-No es algo pervertido o raro. Err... Hm... Buuuh...」
+PT: É, n-não é nenhum sentimento estranho, é que, é que... muu...
+ST: ok
+
+@89 fala id=12228 locutor=京介 alinh=id
+JP: とーにかく！　今日は帰ろう。うん。はい、決まり！　行こうぜ
+EN: Kyousuke「Aaanyway! Time to go home. Yup yup, it's decided,＿let's go.」
+HB: Kyousuke「Enfim! Hora de ir para casa. Sim, está decidido,＿vamos.」
+ES: 「¡De-todos-modos! Hora de ir a casa. Sip sip, está decidido,＿vamos.」
+PT: Seja como foooor! Hoje vamos pra casa. É. Pronto, decidido! Vamos.
+ST: ok
+
+@94 fala id=16215 locutor=麻奈実 alinh=id
+JP: あ、う、うん。あの、だけど、もうちょっと……もうちょっとだけ
+EN: Manami「Ah, Hm... Yes. But... a bit longer... Just a bit longer.」
+HB: Manami「Ah, hum... Sim. Mas... um pouco mais...＿Só um pouco mais.」
+ES: 「Ah, Hm... Sí. Pero... un poco más... Solo un poco más.」
+PT: Ah, é-é. É que, mas, só mais um pouquinho... só mais um pouquinho.
+ST: ok
+
+@100 fala id=16216 locutor=麻奈実 alinh=id
+JP: ……もうちょっとだけ、一緒にいたいの
+EN: Manami「I want to stay with you... Just a bit longer.」
+HB: Manami「Eu quero ficar com você... Só mais um pouco.」
+ES: 「Quiero quedarme contigo... Solo un poco más.」
+PT: ......queria ficar com você só mais um pouquinho.
+ST: ok
+
+@104 fala id=12229 locutor=京介 alinh=id
+JP: まーなーみさーん！
+EN: Kyousuke「Ma-na-mi-saaan!」
+HB: Kyousuke「Ma-na-mi-saaan!」
+ES: 「¡Ma-na-mi-saaan!」
+PT: Ma-na-mi-saaan!
+ST: ok
+
+@108 fala id=16217 locutor=麻奈実 alinh=id
+JP: は、はいっ
+EN: Manami「Y-YES!」
+HB: Manami「S-SIM!」
+ES: 「¡S-SÍ!」
+PT: S-sim!
+ST: ok
+
+@109 fala id=12230 locutor=京介 alinh=id
+JP: 清く正しい高校生が使う言葉じゃありません！
+EN: Kyousuke「Pure and proper high schoolers do not use those＿words!」
+HB: Kyousuke「Alunos do ensino médio puros e adequados não＿usam essas palavras!」
+ES: 「¡Los estudiantes de preparatoria decentes y correctos＿no usan esas palabras!」
+PT: Isso não é coisa que um colegial direito e respeitável diz!
+ST: ok
+
+@114 fala id=16218 locutor=麻奈実 alinh=id
+JP: ふえ？
+EN: Manami「Huh?」
+HB: Manami「Hã?」
+ES: 「¿Huh?」
+PT: Hein?
+ST: ok
+
+@115 fala id=12231 locutor=京介 alinh=id
+JP: えっと、だからー！　火照るとか、天下の往来で使っちゃいかん！　もうちょっとだけあれだ、その、一緒にいたいとか、そういうの……
+EN: Kyousuke「Well, like I said! You can't use stuff like "in heat" in＿public! Also, saying "I want to stay with you", you＿know, it's...」
+HB: Kyousuke「Bem, como eu disse! Você não pode usar coisas＿como "no calor" em público! Além disso, dizer＿"eu quero ficar com você", sabe, é...」
+ES: 「Bueno, ¡como dije! ¡No puedes usar cosas como «en celo»＿en público! Además, decir «quiero quedarme contigo», ya＿sabes, es...」
+PT: É, já disse! "Com fogo" não se diz em plena via pública! E aquele outro, como é, "queria ficar com você mais um pouquinho", essas coisas...
+ST: ok
+
+@116 narracao id=8814 alinh=id
+JP: って、俺、なに必死になってんだ？
+EN: Why am I getting so desperate about this?
+HB: Por que estou ficando tão desesperado com isso?
+ES: ¿Por qué me estoy poniendo tan desesperado por esto?
+PT: Peraí, por que eu tô tão desesperado?
+ST: ok
+
+@120 fala id=16219 locutor=麻奈実 alinh=id
+JP: そ、そうか～
+EN: Manami「I-I seeee!」
+HB: Manami「E-Entendooo!」
+ES: 「¡Y-Ya veooo!」
+PT: É-é mesmo～
+ST: ok
+
+@124 fala id=16220 locutor=麻奈実 alinh=id
+JP: 日本語って、難しいね、きょうちゃん
+EN: Manami「Japanese sure is hard, huh, Kyou-chan.」
+HB: Manami「Japonês com certeza é difícil, hein, Kyou-chan.」
+ES: 「El japonés es difícil, ¿verdad, Kyou-chan.」
+PT: Japonês é difícil, né, Kyou-chan.
+ST: ok
+
+@129 fala id=12232 locutor=京介 alinh=id
+JP: な、な、な！？
+EN: Kyousuke「W-W-Wha!?」
+HB: Kyousuke「O-O-O quê!?」
+ES: 「¡¿Q-Q-Q-Qué!?」
+PT: Q-q-quê!?
+ST: ok
+
+@134 fala id=16221 locutor=麻奈実 alinh=id
+JP: う～なんか、ほかに言い方がわからなくて……あの、やっぱりちょっとへんかな、わたし……
+EN: Manami「Mmmm, I don't know how to say it another way... I＿might really be a bit weird...」
+HB: Manami「Mmmm, eu não sei como dizer de outra forma...＿Eu realmente posso ser um pouco estranha...」
+ES: 「Mmmm, no sé cómo decirlo de otra manera... Quizás＿de verdad estoy un poco rara...」
+PT: Uuu～ é que eu não sei outro jeito de dizer... será que eu tô mesmo meio esquisita...
+ST: ok
+
+@135 narracao id=8815 alinh=id
+JP: おおおおい、それどういう意味なんだ！？
+EN: H-H-H-Hey! What does she mean by that?!
+HB: E-E-E-Ei! O que ela quer dizer com isso?!
+ES: ¡H-H-H-Hey! ¿¡Qué quiere decir con eso?!
+PT: Ô-ô-ô, o que isso quer dizer!?
+ST: ok
+
+@141 fala id=16222 locutor=麻奈実 alinh=id
+JP: うん、やっぱりわたし、へんみたい。えへへ……
+EN: Manami「Yup, I really am a bit twisted. Hehehe...」
+HB: Manami「Sim, eu realmente estou um pouco torcida.＿Hehehe...」
+ES: 「Sip, de verdad estoy un poco retorcida. Jejeje...」
+PT: Uhum, parece que eu tô mesmo esquisita. Ehehe...
+ST: ok
+
+@143 fala id=12233 locutor=京介 alinh=id
+JP: 一緒にいてって……ど、どうするんだよ……
+EN: Kyousuke「"I want to stay with you"... I-In what way..?」
+HB: Kyousuke「"Eu quero ficar com você"... D-De que forma..?」
+ES: 「«Quiero quedarme contigo»... ¿E-En qué sentido..?」
+PT: Ficar com você... e-e fazer o quê...
+ST: ok
+
+@149 fala id=16223 locutor=麻奈実 alinh=id
+JP: それは、その……あの……
+EN: Manami「I mean... Hm... You know...」
+HB: Manami「Quero dizer... Hm... Sabe...」
+ES: 「Quiero decir... Hm... Ya sabes...」
+PT: Isso, é... é que...
+ST: ok
+
+@150 narracao id=8816 alinh=id
+JP: 俺のばか！　どうするってそんな聞き方ねえだろうが！？
+EN: I'm an IDIOT! "In what way", there's only one way that＿can be interpreted?!
+HB: Eu sou um IDIOTA! "De que maneira", só tem uma＿maneira que pode ser interpretado?!
+ES: ¡SOY un IDIOTA! «¿En qué sentido?», ¡¿hay una sola manera＿en la que se pueda interpretar?!
+PT: Idiota! Que jeito de perguntar é esse, "fazer o quê"!?
+ST: ok
+
+@151 narracao id=8817 alinh=id
+JP: ──って、ま、麻奈実さん！？　なんであのバカップルをまじまじと！？
+EN: Ma-Manami-san? Why are you staring at those＿lovebirds?
+HB: Ma-Manami-san? Por que você está olhando para＿aqueles pombinhos?
+ES: ¿Ma-Manami-san? ¿Por qué estás mirando fijamente a esos＿tortolitos?
+PT: —Peraí, M-Manami-san!? Por que você tá encarando aquele casal grudento!?
+ST: ok
+
+@156 fala id=16224 locutor=麻奈実 alinh=id
+JP: ……あ、えと、その……
+EN: Manami「Ah... Well... Hm...」
+HB: Manami「Ah... Bem... Hm...」
+ES: 「Ah... Bueno... Hm...」
+PT: ......Ah, é, é que...
+ST: ok
+
+@157 narracao id=8818 alinh=id
+JP: ちょ、え、えええええ！？
+EN: Wai-! E-Eeeeeh!?
+HB: Esp-! E-Eeeeeh!?
+ES: ¡Espe-! ¡E-Eeeeeh!?
+PT: Ei, hã, hãããã!?
+ST: ok
+
+@162 fala id=16225 locutor=麻奈実 alinh=id
+JP: ……きょうちゃん
+EN: Manami「Kyou-chan...」
+HB: Manami「Kyou-chan...」
+ES: 「Kyou-chan...」
+PT: ......Kyou-chan.
+NT: reaproveitado de EMAN_0040T@114
+ST: ok
+
+@163 fala id=12234 locutor=京介 alinh=id
+JP: はいいい！
+EN: Kyousuke「Yeees!」
+HB: Kyousuke「Siiim!」
+ES: 「¡Siií!」
+PT: Siiiim!
+ST: ok
+
+@168 fala id=16226 locutor=麻奈実 alinh=id
+JP: わたしと……きょうちゃんって……
+EN: Manami「Kyou-chan... Let's...」
+HB: Manami「Kyou-chan... Vamos...」
+ES: 「Kyou-chan... Vamos a...」
+PT: Eu e... o Kyou-chan...
+ST: ok
+
+@171 fala id=12235 locutor=京介 alinh=id
+JP: ……ごくり
+EN: Kyousuke「*Gulp*...」
+HB: Kyousuke「*Gulp*...」
+ES: 「*Gulp*...」
+PT: ......Glup.
+NT: reaproveitado de AKYO_0145A@280
+ST: ok
+
+@175 fala id=16227 locutor=麻奈実 alinh=id
+JP: きょうちゃん？
+EN: Manami「Kyou-chan..?」
+HB: Manami「Kyou-chan..?」
+ES: 「¿Kyou-chan..?」
+PT: Kyou-chan?
+NT: reaproveitado de EMAN_0020A@93
+ST: ok
+
+@176 fala id=12236 locutor=京介 alinh=id
+JP: あ、わりい。ああ、話聞いてるぞ？
+EN: Kyousuke「Ah, sorry. Yes, I'm listening.」
+HB: Kyousuke「Ah, Desculpe. Sim, estou ouvindo.」
+ES: 「Ah, lo siento. Sí, te estoy escuchando.」
+PT: Ah, foi mal. Tô ouvindo, sim.
+ST: ok
+
+@179 fala id=16228 locutor=麻奈実 alinh=id
+JP: あのね、わたしじゃ……だめ？
+EN: Manami「You, you don't want to... with me...?」
+HB: Manami「Você, você não quer... comigo...?」
+ES: 「Tú, tú no quieres... conmigo...?」
+PT: Olha, comigo... não pode?
+ST: ok
+
+@180 fala id=12237 locutor=京介 alinh=id
+JP: ひょお～！　だだだだ、だめって……な、何がっすか……？
+EN: Kyousuke「WHOOAAAA!  D-D-D-Don't "want t-"... w-what might＿that be..?」
+HB: Kyousuke「CARAMBA! N-N-N-Não "quero f-"... o-o que pode＿ser isso...?」
+ES: 「¡WHOOAAAA! ¡N-No digas «quieres»...! ¡¿Q-qué podría ser＿eso..?」
+PT: Hyoo～! N-n-n-não pode... o-o quê...?
+ST: ok
+
+@186 fala id=16229 locutor=麻奈実 alinh=id
+JP: あの、えと……
+EN: Manami「Well... Hm...」
+HB: Manami「Bem... Hm...」
+ES: 「Bueno... Hm...」
+PT: É que, hã...
+ST: ok
+
+@191 fala id=12238 locutor=京介 alinh=id
+JP: 駄目だ駄目だ駄目ー！
+EN: Kyousuke「NOWAYNOWAYNOWAY-!」
+HB: Kyousuke「SEMCHANCESEMCHANCESEMCHANCE-!」
+ES: 「¡NIENIENIENIENI-!」
+PT: Não pode, não pode, não pode!
+ST: ok
+
+@194 fala id=16230 locutor=麻奈実 alinh=id
+JP: ほ、ほええ？
+EN: Manami「Hu-Huaa?」
+HB: Manami「Hu-Huaa?」
+ES: 「¿Hu-Huaa?」
+PT: H-hein?
+ST: ok
+
+@195 fala id=12239 locutor=京介 alinh=id
+JP: お父さんは許しません！
+EN: Kyousuke「My dad would never forgive me!」
+HB: Kyousuke「Meu pai nunca me perdoaria!」
+ES: 「¡Mi papá nunca me perdonaría!」
+PT: O papai aqui não permite!
+NT: お父さんは許しません = bordão do pai protetor ('o papai aqui não permite'). EN errou.
+ST: ok
+
+@199 fala id=16231 locutor=麻奈実 alinh=id
+JP: え？　おとうさん？
+EN: Manami「Eh? Your dad?」
+HB: Manami「Eh? Seu pai?」
+ES: 「¿Eh? ¿Tu papá?」
+PT: Hã? Papai?
+ST: ok
+
+@200 fala id=12240 locutor=京介 alinh=id
+JP: そうだ！　そんなことはしてはいかん！　俺にはいま、親父の精神が乗り移っている！！　うむ、いかん、いかんぞー！
+EN: Kyousuke「That's right! That kind of thing is FORBIDDEN!＿Right now, I'm getting possessed by the spirit of my＿father!! HMRR! I can't, I CAN'T!」
+HB: Kyousuke「Isso mesmo! Esse tipo de coisa é PROIBIDA! Agora＿mesmo, estou sendo possuído pelo espírito do meu＿pai!! HMRR! Não posso, NÃO POSSO!」
+ES: 「¡Así es! ¡Ese tipo de cosas está PROHIBIDO! ¡Ahora mismo,＿estoy poseído por el espíritu de mi padre!! ¡HMRR!＿No puedo, ¡NO PUEDO!」
+PT: Isso! Não pode fazer uma coisa dessas! O espírito do meu pai baixou em mim agora!! Hum, não pode, não pode, não!
+ST: ok
+
+@204 fala id=16232 locutor=麻奈実 alinh=id
+JP: きょうちゃんがおかしくなっちゃった！？
+EN: Manami「Kyou-chan's acting weird?!」
+HB: Manami「Kyou-chan está agindo de forma estranha?!」
+ES: 「¡¿Kyou-chan está actuando raro?!」
+PT: O Kyou-chan pirou!?
+ST: ok
+
+@205 fala id=12241 locutor=京介 alinh=id
+JP: よ、よし、じゃあいくか！　麻奈実！
+EN: Kyousuke「A-Alright! Let's go! Manami!」
+HB: Kyousuke「T-Tudo bem! Vamos! Manami!」
+ES: 「¡A-Muy bien! ¡Vamos! ¡Manami!」
+PT: P-pronto, então vamos! Manami!
+ST: ok
+
+@208 fala id=16233 locutor=麻奈実 alinh=id
+JP: あっ、う、うん。……きゃっ！
+EN: Manami「Ah! Y-Yeah... Ah...!」
+HB: Manami「Ah! S-Sim... Ah...!」
+ES: 「¡Ah! S-Sí... ¡Ah...!」
+PT: Ah, t-tá. ......Kyah!
+ST: ok
+
+@210 fala id=12242 locutor=京介 alinh=id
+JP: って危ねっ！
+EN: Kyousuke「Whew, careful!」
+HB: Kyousuke「Ufa, cuidado!」
+ES: 「Whew, ¡cuidado!」
+PT: Opa, cuidado!
+ST: ok
+
+@213 fala id=16234 locutor=麻奈実 alinh=id
+JP: ふわっ
+EN: Manami「Uwa!」
+HB: Manami「Uwa!」
+ES: 「Uwa!」
+PT: Fuwa!
+ST: ok
+
+@214 fala id=12243 locutor=京介 alinh=id
+JP: んなっ！？
+EN: Kyousuke「Nnnah!!」
+HB: Kyousuke「Nnnah!!」
+ES: 「¡Nnnah!!」
+PT: Q-quê!?
+ST: ok
+
+@216 fala id=12244 locutor=京介 alinh=id
+JP: てか、何のこといってるんだよ！
+EN: Kyousuke「What the heck are you even saying?」
+HB: Kyousuke「O que diabos você está dizendo?」
+ES: 「¿¡Qué demonios estás diciendo siquiera?」
+PT: Aliás, do que você tá falando!
+ST: ok
+
+@221 fala locutor=麻奈実 alinh=seq
+JP: …………
+EN: Manami「......」
+HB: Manami「......」
+ES: 「......」
+PT: ............
+NT: reaproveitado de EMAN_0033T@216
+ST: ok
+
+@223 narracao id=8819 alinh=id
+JP: ちょ、や、やっぱあれなのか？　あのバカップルが気になるのか！？
+EN: Tch, c-could it really be that? Did she get all＿worked up because of those lovebirds?
+HB: Tch, P-Poderia ser realmente isso? Será que ela＿ficou toda nervosa por causa daqueles pombinhos?
+ES: Tch, ¿p-podría ser realmente eso? ¿Se alteró por esos＿tortolitos?
+PT: E-ei, é aquilo mesmo? Ela tá de olho naquele casal grudento!?
+ST: ok
+
+@226 fala id=12245 locutor=京介 alinh=id
+JP: いいか麻奈実。今日のおまえはおかしい
+EN: Kyousuke「Listen, Manami. You're acting real strange today.」
+HB: Kyousuke「Ouça, Manami. Você está agindo muito estranha＿hoje.」
+ES: 「Escucha, Manami. Estás actuando muy rara hoy.」
+PT: Escuta, Manami. Hoje você tá esquisita.
+ST: ok
+
+@231 fala id=16235 locutor=麻奈実 alinh=id
+JP: ……おかしくないもん
+EN: Manami「...No I'm not.」
+HB: Manami「...Não, eu não estou.」
+ES: 「...No lo estoy.」
+PT: ......Não tô esquisita, não.
+ST: ok
+
+@232 fala id=12246 locutor=京介 alinh=id
+JP: な、なあ、麻奈実
+EN: Kyousuke「H-Hey... Manami.」
+HB: Kyousuke「E-Ei... Manami.」
+ES: 「H-Hey... Manami.」
+PT: E-ei, Manami.
+ST: ok
+
+@237 narracao id=8820 alinh=id
+JP: まじっすか……
+EN: Seriously...
+HB: Seriamente...
+ES: En serio...
+PT: É sério isso...
+ST: ok
+
+@240 fala id=16236 locutor=麻奈実 alinh=id
+JP: うう～、ごめんね、ちょっとふらついちゃった……
+EN: Manami「Uhhh... Sorry... I lost my balance for a moment...」
+HB: Manami「Uhhh... Desculpe... Perdi o equilíbrio por um＿momento...」
+ES: 「Uhhh... Lo siento... Perdí el equilibrio por un momento...」
+PT: Uuu～, desculpa, me desequilibrei um pouco...
+ST: ok
+
+@241 fala id=12247 locutor=京介 alinh=id
+JP: い、いや、大丈夫だ。おまえこそ平気か？
+EN: Kyousuke「No, I'm fine. What about you?」
+HB: Kyousuke「Não, eu estou bem. E você?」
+ES: 「No, estoy bien. ¿Qué hay de ti?」
+PT: N-não, tudo bem. E você, tá bem?
+ST: ok
+
+@245 fala id=16237 locutor=麻奈実 alinh=id
+JP: うん。ありがとう
+EN: Manami「Yeah, I'm fine. Thanks.」
+HB: Manami「Sim eu estou bem. Obrigada.」
+ES: 「Sí, estoy bien. Gracias.」
+PT: Uhum. Obrigada.
+ST: ok
+
+@246 fala id=12248 locutor=京介 alinh=id
+JP: き、気をつけろよ
+EN: Kyousuke「B-Be careful... Okay?」
+HB: Kyousuke「T-Tenha cuidado... Ok?」
+ES: 「T-Ten cuidado... ¿De acuerdo?」
+PT: T-toma cuidado, hein.
+ST: ok

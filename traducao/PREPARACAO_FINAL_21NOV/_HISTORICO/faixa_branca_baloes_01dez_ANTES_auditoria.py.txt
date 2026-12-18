@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""Faixa branca sob o texto (01/12, pedido do Mike) — balão reservado do D2.
+Causa (composição): a cadeia final (baloes_reservados_d2_final_29nov.py) quantiza para P8 ANTES do ajuste do degradê; o branco do contorno
+e do brilho do texto vira dois níveis (ff ou f8) e o ajuste do degradê leva o f8 à opacidade do miolo nas linhas de cima (contorno some no
+fundo) e o deixa opaco nas linhas 72–74 → faixa horizontal com degrau duro. No JP o contorno branco é opaco em volta da letra, com transição curta.
+Correção: o MESMO ajuste do degradê (corrigir_degrade_baloes: modelos da forma, disco 2) aplicado ao alfa NÃO quantizado da saída do tukkomi
+(candidatas/d2/baloes_reservados_29nov/<NOME>.gim.png), SÓ nos pixels brancos (RGB ≥ 245) da área do texto (pixels em que o tukkomi difere do
+balão limpo, dilatados 1 px, dentro do miolo). RGB = o do arquivo atual; letra, contorno amarelo, sombra, □ e fundo intactos.
+Base = arquivo atual do balão (anel contínuo 01/12 se houver; senão contorno 30/11; senão v1). Paleta P8 respeitada (cor mais próxima se > 256).
+Uso: build/venv/bin/python faixa_branca_baloes_01dez.py NOME → candidatas/d2/faixa_branca_01dez/<NOME>_v2.png (0444; recusa sobrescrever)"""
+import json, os, sys
+from pathlib import Path
+import numpy as np
+from PIL import Image
+from scipy import ndimage as ndi
+R = Path("/home/mike/Documentos/Oreimo"); IF = R / "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV"; EG = R / "traducao/ETAPA_GRAFICA_CONJUNTA_13NOV"
+sys.path.insert(0, str(IF / "scripts")); sys.path.insert(0, str(EG / "scripts"))
+os.environ["OREIMO_ANEL_LEGADO"] = "1"          # limpar() só; o balão limpo não depende do anel
+import baloes_reservados_d2_29nov as BR  # noqa: E402
+import corrigir_degrade_baloes as DG  # noqa: E402
+OUT = IF / "candidatas/d2/faixa_branca_01dez"; RES = IF / "candidatas/d2/baloes_reservados_29nov"
+FORMA = {"oval": 0, "espinho": 1}
+
+
+def base_de(nome):
+    for p in (IF / f"candidatas/d2/anel_continuo_01dez/{nome}_v2.png", IF / f"candidatas/contorno_baloes_30nov/d2/{nome}.png", RES / f"final/{nome}_v1.png"):
+        if p.exists():
+            return p
+
+
+def corrigir(nome):
+    pb = base_de(nome); a = np.array(Image.open(pb).convert("RGBA")).astype(int)
+    inter = np.array(Image.open(RES / f"{nome}.gim.png").convert("RGBA")).astype(int)            # saída do tukkomi, sem P8
+    tk = BR.tukkomi; limpo = np.array(tk.limpar(tk.png_jp(nome))[0]).astype(int)
+    forma = json.loads((RES / "medidas.json").read_text(encoding="utf-8"))[nome]["forma"]; f = FORMA[forma]
+    mj = np.array(Image.open(EG / f"_trabalho/modelos_balao/forma_{f:02d}_disco2.png").convert("RGBA")).astype(int)
+    mp = np.array(Image.open(EG / f"_trabalho/modelos_balao/forma_{f:02d}_disco2_PT.png").convert("RGBA")).astype(int)
+    aj, rj = DG.completo(mj); ap, rp = DG.completo(mp); reg = rj & rp
+    al = inter[..., 3].astype(float)
+    cov = np.clip((al - ap) / np.maximum(255 - ap, 1), 0, 1); novo = np.clip(aj + cov * (255 - aj), 0, 255).round().astype(int)
+    texto = ndi.binary_dilation((inter != limpo).any(-1), np.ones((3, 3), bool))
+    zona = texto & reg & (a[..., :3].min(-1) >= 245) & (inter[..., :3].min(-1) >= 245) & (a[..., 3] >= 100)
+    out = a.copy(); out[zona, 3] = novo[zona]
+    if len(np.unique(out.reshape(-1, 4), axis=0)) > 256:
+        pal = np.unique(a.reshape(-1, 4), axis=0); z = out[zona]
+        out[zona] = pal[(((z[:, None, :] - pal[None]) ** 2) * np.array([1, 1, 1, 2])).sum(-1).argmin(1)]
+    return pb, a, out, zona
+
+
+def main():
+    OUT.mkdir(exist_ok=True)
+    for nome in sys.argv[1:]:
+        pb, a, out, zona = corrigir(nome)
+        dst = OUT / f"{nome}_v2.png"; assert not dst.exists(), dst
+        Image.fromarray(out.astype(np.uint8), "RGBA").save(dst); dst.chmod(0o444)
+        print(nome, dict(base=str(pb), zona_px=int(zona.sum()), alterados_px=int((out != a).any(-1).sum()),
+                         cores=len(np.unique(out.reshape(-1, 4), axis=0))))
+
+
+if __name__ == "__main__":
+    main()

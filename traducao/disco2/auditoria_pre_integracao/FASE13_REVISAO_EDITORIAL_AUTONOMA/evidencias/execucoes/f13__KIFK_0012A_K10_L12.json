@@ -1,0 +1,381 @@
+{
+ "execucao": "f13__KIFK_0012A_K10_L12",
+ "iso_sha256": "4a1ea9c2ca925ebab960cd12d7a56e8174ab216c364655eca1f56dd2712e6213",
+ "fim": "ate",
+ "duracao_s": 216.2,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-10_10:32:13; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-10_10:37:13",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [
+  {
+   "t": 214.6,
+   "de": "_KIFK_0012A",
+   "ultimo_bloco": 410,
+   "para": "_KIFK_0013A",
+   "primeiro_bloco": 1
+  }
+ ],
+ "escolhas": [],
+ "replicas": [],
+ "trilha": {
+  "_KIFK_0012A": [
+   1,
+   13,
+   14,
+   15,
+   31,
+   33,
+   35,
+   48,
+   49,
+   50,
+   51,
+   67,
+   80,
+   81,
+   82,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   119,
+   137,
+   138,
+   157,
+   176,
+   190,
+   206,
+   380,
+   381,
+   382,
+   383,
+   384,
+   385,
+   386,
+   387,
+   388,
+   389,
+   390,
+   391,
+   392,
+   393,
+   394,
+   395,
+   396,
+   397,
+   398,
+   399,
+   400,
+   401,
+   402,
+   403,
+   404,
+   405,
+   406,
+   407,
+   408,
+   409,
+   410
+  ],
+  "_KIFK_0013A": [
+   1,
+   20
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 380,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 381,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 382,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 383,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 384,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 385,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 405,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 406,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 407,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 408,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 409,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 410,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_KIFK_0012A",
+   "idx_jp": 382,
+   "tipo": "alterada_f13",
+   "blocos": [
+    382
+   ],
+   "caixas": [
+    {
+     "bloco": 382,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0002__KIFK_0012A_b0382.png",
+     "estavel": true,
+     "medida": {
+      "locutor": "Saori",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 374,
+        "x_fim_previsto": 373.6,
+        "desvio_bruto_px": 0.4,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": 0.0,
+        "espacos_previstos": 6,
+        "espacos_alinhados": 6,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 401,
+        "x_fim_previsto": 400.5,
+        "desvio_bruto_px": 0.5,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 0.9,
+        "espacos_previstos": 6,
+        "espacos_alinhados": 6,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 37
+     },
+     "placa": {
+      "locutor_obj": "Saori",
+      "dif_outra_caixa_da_mesma_fala": null,
+      "pixels_nome": 37,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 381,
+      "dif_min_outro_locutor": 37,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0002__KIFK_0012A_b0382.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Saori",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 374,
+        "x_fim_previsto": 373.6,
+        "desvio_bruto_px": 0.4,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": 0.0,
+        "espacos_previstos": 6,
+        "espacos_alinhados": 6,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 401,
+        "x_fim_previsto": 400.5,
+        "desvio_bruto_px": 0.5,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 0.9,
+        "espacos_previstos": 6,
+        "espacos_alinhados": 6,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 37
+     }
+    }
+   ]
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "idx_jp": 410,
+   "tipo": "alterada_f13",
+   "blocos": [
+    410
+   ],
+   "caixas": [
+    {
+     "bloco": 410,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0011__KIFK_0012A_b0410.png",
+     "estavel": true,
+     "medida": {
+      "locutor": "Saori",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 343,
+        "x_fim_previsto": 342.3,
+        "desvio_bruto_px": 0.7,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": 0.3,
+        "espacos_previstos": 4,
+        "espacos_alinhados": 4,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 367,
+        "x_fim_previsto": 366.2,
+        "desvio_bruto_px": 0.8,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 1.2,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 37
+     },
+     "placa": {
+      "locutor_obj": "Saori",
+      "dif_outra_caixa_da_mesma_fala": null,
+      "pixels_nome": 37,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 381,
+      "dif_min_outro_locutor": 37,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0011__KIFK_0012A_b0410.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Saori",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 436,
+        "x_fim": 441,
+        "x_fim_previsto": 342.3,
+        "desvio_bruto_px": 98.7,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": 98.3,
+        "espacos_previstos": 4,
+        "espacos_alinhados": 4,
+        "dentro_area_segura": false,
+        "ok": false
+       },
+       {
+        "linha": 2,
+        "erro": "linha sem tinta"
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 0
+     }
+    }
+   ]
+  }
+ ]
+}

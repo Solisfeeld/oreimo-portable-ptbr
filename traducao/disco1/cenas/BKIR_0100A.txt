@@ -1,0 +1,268 @@
+# CENA BKIR_0100A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹が親友の話を聞かないわけがない
+EN: Kirino Route · There's No Way My Little Sister Won't Listen To Her Best Friend
+HB: Rota Kirino · Não há como minha irmãzinha não ouvir sua melhor amiga
+ES: Ruta de Kirino · Es Imposible Que Mi Hermanita No Escuche＿A Su Mejor Amiga
+PT: Rota Kirino · Não tem como minha irmã não ouvir a melhor amiga
+ST: ok
+
+@16 fala id=9902 locutor=京介 alinh=id
+JP: ……というわけで、ＥＸメルルフィギュアをプレゼントした時のことを聞かせてやってくれ
+EN: Kyousuke「...So that's why, please remind her about the time＿when we gave her the EX Meruru figurine as a gift.」
+HB: Kyousuke「...Por isso, por favor, lembre-a da época em que＿lhe demos a figura EX da Meruru como um presente.」
+ES: 「...Por eso, por favor recuérdale la vez que le dimos la figura＿de Meruru EX como regalo.」
+PT: ......Então é isso: conta pra ela a história do presente da figure da EX Meruru.
+NT: Revisão: プレゼントした sem sujeito; 'a gente deu' incluía Kyousuke (Ayase diz em @99 que deu sozinha).
+ST: ok
+
+@18 fala id=303 locutor=あやせ alinh=id
+JP: 何が『というわけ』なんです？　まだ何も聞いてませんけど……
+EN: Ayase「What's with the "So that's why"? I haven't even＿heard any explanations yet...」
+HB: Ayase「O que há com o "Então é por isso"? Eu ainda nem＿ouvi explicações...」
+ES: 「¿Qué pasa con el «Por eso»? Ni siquiera he escuchado＿ninguna explicación todavía...」
+PT: "Então é isso" o quê? Eu ainda não ouvi nada...
+ST: ok
+
+@19 fala id=9913 locutor=京介 alinh=id
+JP: ちっ、さすが隠しヒロイン、そう簡単には流されてくれねえか
+EN: Kyousuke「Tch, as expected of a secret heroine, you won't be＿easily led by me.」
+HB: Kyousuke「Tch, como esperado de uma heroína secreta, você＿não será facilmente conduzida por mim.」
+ES: 「Tch, como era de esperar de una heroína secreta, no＿te dejarás llevar fácilmente por mí.」
+PT: Tsc, típico de heroína secreta, não se deixa levar tão fácil, é?
+NT: 隠しヒロイン = heroína secreta (de galge).
+ST: ok
+
+@25 fala id=304 locutor=あやせ alinh=id
+JP: だ、誰が隠しヒロインですか！
+EN: Ayase「W-Who's a secret heroine!」
+HB: Ayase「Q-quem é uma heroína secreta!」
+ES: 「¡¿Q-Quién es una heroína secreta!」
+PT: Q-quem é heroína secreta?!
+ST: ok
+
+@26 fala id=305 locutor=あやせ alinh=id
+JP: もう……また着信拒否にして欲しいんですか？
+EN: Ayase「Geez... Do you want me to block your phone number＿again?」
+HB: Ayase「Nossa... Você quer que eu bloqueie seu número de＿telefone de novo?」
+ES: 「Dios... ¿Quieres que bloquee tu número de teléfono otra＿vez?」
+PT: Francamente... Quer que eu bloqueie o seu número de novo?
+ST: ok
+
+@27 fala id=9924 locutor=京介 alinh=id
+JP: そんなわけないだろ。悪かったって
+EN: Kyousuke「Of course not. My bad.」
+HB: Kyousuke「Claro que não. Foi mal.」
+ES: 「Por supuesto que no. Fue mi culpa.」
+PT: Claro que não. Foi mal, foi mal.
+ST: ok
+
+@32 narracao id=7095 alinh=id
+JP: ああ、思い出されるのは一年前……
+EN: Ahh, I remembered what happened a year ago...
+HB: Ahh, lembrei-me do que aconteceu há um ano...
+ES: Ahh, recordé lo que pasó hace un año...
+PT: Ah, me vem à memória um ano atrás...
+ST: ok
+
+@33 narracao id=7096 alinh=id
+JP: オタバレした桐乃とあやせを仲直りさせてやった俺は、一人だけ悪者にされて、あげくあやせに着信拒否にされ……
+EN: I patched up things between Kirino, who got her＿otaku hobbies exposed, and Ayase. Yet, I was the＿only one being treated as the criminal, and my
+EN: phone number was blocked by Ayase...
+HB: Eu consertei as coisas entre Kirino, que expôs seus＿passatempos de otaku, e Ayase. No entanto, eu era o＿único a ser tratado como o criminoso
+HB: e meu número de telefone foi bloqueado por Ayase.
+ES: Arreglé las cosas entre Kirino, a quien le expusieron sus＿aficiones otaku, y Ayase. Sin embargo, yo fui el único tratado＿como criminal, y mi
+ES: número de teléfono fue bloqueado por Ayase...
+PT: Fiz as pazes entre a Kirino, que teve o lado otaku descoberto, e a Ayase, e virei o único vilão; no fim, a Ayase ainda bloqueou o meu número...
+ST: ok
+
+@45 fala id=2219 locutor=桐乃 alinh=id
+JP: ねえ、なに涙目になってんの？
+EN: Kirino「Say, why are your eyes tearing up?」
+HB: Kirino「Diga, por que seus olhos estão lacrimejando?」
+ES: 「Oye, ¿por qué se te están llenando los ojos de lágrimas?」
+PT: Ei, por que você tá com os olhos cheios d'água?
+ST: ok
+
+@46 narracao id=7097 alinh=id
+JP: おまえのために、泥をかぶってやったというのに……いいけどな
+EN: I took the blame for your sake... But that doesn't＿matter now.
+HB: Eu assumi a culpa por você... Mas isso não importa＿agora.
+ES: Me eché la culpa por tu bien... Pero eso ya no importa.
+PT: E eu, que levei a culpa por você... tudo bem, deixa pra lá.
+NT: Narração dirigida à Kirino (おまえ).
+ST: ok
+
+@59 fala id=306 locutor=あやせ alinh=id
+JP: まったく……
+EN: Ayase「Good grief...」
+HB: Ayase「Céus...」
+ES: 「Dios mío...」
+PT: Francamente...
+ST: ok
+
+@60 fala id=307 locutor=あやせ alinh=id
+JP: それで、理由を聞かせてもらえますか？　ＥＸメルルの件については、もう桐乃に話したはずですけど
+EN: Ayase「Then, how about letting me hear your explanation?＿I've already told Kirino about the EX Meruru＿incident.」
+HB: Ayase「Então, que tal me deixar ouvir sua explicação?＿Eu já contei a Kirino sobre o incidente da＿Meruru EX.」
+ES: 「Entonces, ¿qué tal si me dejas escuchar tu explicación? Ya le＿conté a Kirino sobre el incidente de Meruru EX.」
+PT: E então, pode me dizer o motivo? Sobre o caso da EX Meruru, eu já contei pra Kirino.
+ST: ok
+
+@61 narracao id=7098 alinh=id
+JP: ……ちなみに俺は、記憶喪失の件があやせにバレないよう桐乃に厳命されている
+EN: ...On a side note, Kirino forbade me to tell Ayase＿about her memory loss.
+HB: ...Em um aparte, Kirino me proibiu de contar a＿Ayase sobre sua perda de memória.
+ES: ...Como nota al margen, Kirino me prohibió contarle a Ayase＿sobre su pérdida de memoria.
+PT: ......Aliás, a Kirino me proibiu terminantemente de deixar a Ayase descobrir a amnésia.
+ST: ok
+
+@62 narracao id=7099 alinh=id
+JP: まぁ、こっちとしてもそれには賛成だ
+EN: Well, I do agree with her from my perspective.
+HB: Bem, concordo com ela do meu ponto de vista.
+ES: Bueno, estoy de acuerdo con ella desde mi perspectiva.
+PT: Bom, nisso eu concordo com ela.
+ST: ok
+
+@63 narracao id=7100 alinh=id
+JP: なにしろあやせは桐乃のオタク趣味を嫌っている。今の桐乃がオタク趣味を忘れていると知ったら、全力で思い出すことを阻止しようとするに違いねえ
+EN: That's because Ayase hates Kirino's otaku hobbies.＿If she were to find out that the current Kirino has＿forgotten about that, she'll definitely try her best to
+EN: prevent her from recovering her memories.
+HB: Isso porque Ayase odeia os hobbies otaku de Kirino.＿Se ela descobrisse que a atual Kirino se esqueceu＿disso, ela definitivamente faria de tudo
+HB: para impedi-la de recuperar suas memórias.
+ES: Eso es porque Ayase odia las aficiones otaku de Kirino. Si＿se enterara de que la Kirino actual ha olvidado eso,＿definitivamente hará todo lo posible por
+ES: evitar que recupere sus recuerdos.
+PT: Afinal, a Ayase odeia o hobby otaku da Kirino. Se souber que a Kirino de agora o esqueceu, vai fazer de tudo pra impedir que ela lembre.
+ST: ok
+
+@64 fala id=9945 locutor=京介 alinh=id
+JP: ああ、実はさ、その話を桐乃がド忘れしちまったらしくて……
+EN: Kyousuke「Ahh, actually, it seems that Kirino has entirely＿forgotten about that matter...」
+HB: Kyousuke「Ahh, na verdade, parece que Kirino se esqueceu＿completamente desse assunto...」
+ES: 「Ahh, en realidad, parece que Kirino ha olvidado＿por completo ese asunto...」
+PT: Ah, na verdade, parece que a Kirino esqueceu completamente essa história...
+ST: ok
+
+@67 fala id=308 locutor=あやせ alinh=id
+JP: …………え？
+EN: Ayase「......Eh?」
+HB: Ayase「......Eh?」
+ES: 「......¿Eh?」
+PT: ............Hã?
+ST: ok
+
+@77 fala id=309 locutor=あやせ alinh=id
+JP: 嘘……わたしのプレゼントのことを忘れたなんて……嘘だよね？
+EN: Ayase「Lies... Something like forgetting about my gift for＿you... It's a lie, isn't it?」
+HB: Ayase「Mentiras... Algo como esquecer meu presente para＿você... É mentira, não é?」
+ES: 「Mentiras... Algo como olvidar mi regalo para ti... Es＿una mentira, ¿no?」
+PT: Mentira... você esqueceu o meu presente...? É mentira, né?
+NT: Ayase fala com a Kirino (registro informal com ela).
+ST: ok
+
+@83 fala id=2220 locutor=桐乃 alinh=id
+JP: えっと、その……それは……
+EN: Kirino「Uh, well... that is...」
+HB: Kirino「Uh, Bem... isso é...」
+ES: 「Uh, bueno... eso es...」
+PT: Hum, é que... isso...
+ST: ok
+
+@84 narracao id=7101 alinh=id
+JP: い、いつの間にかあやせが後ろに！？　つかメッチャ桐乃に顔近づけてる！！
+EN: W-When did Ayase move behind Kirino!? And＿furthermore, she's putting her face very close to＿Kirino!!
+HB: Quando Ayase foi para trás de Kirino!? E além＿disso, ela está colocando seu rosto muito perto de＿Kirino!!
+ES: ¡¿C-Cuándo se movió Ayase detrás de Kirino?! ¡Y además,＿está poniendo su cara muy cerca de Kirino!!
+PT: Q-quando a Ayase foi parar atrás dela!? E tá com o rosto colado na Kirino!!
+ST: ok
+
+@86 fala id=2221 locutor=桐乃 alinh=id
+JP: あ、あんた……なんとかしなさいよ！
+EN: Kirino「Y-You... say something!」
+HB: Kirino「V-você... diga alguma coisa!」
+ES: 「¡T-Tú...! ¡Di algo!」
+PT: V-você... dá um jeito nisso!
+ST: ok
+
+@87 fala id=9956 locutor=京介 alinh=id
+JP: い、いや！　間違えた！
+EN: Kyousuke「N-No! It came out wrong!」
+HB: Kyousuke「N-Não! saiu errado!」
+ES: 「¡N-No! ¡Salió mal!」
+PT: N-não! Falei errado!
+ST: ok
+
+@88 fala id=9967 locutor=京介 alinh=id
+JP: じ、実はさ、桐乃のヤツ。ＥＸメルルフィギュアを選ぶ時に、俺があやせに協力したってのを信じてくれないんだよ
+EN: Kyousuke「A-Actually, it's Kirino. She doesn't believe I＿co-operated with you when choosing the EX＿Meruru figurine as a gift.」
+HB: Kyousuke「Na verdade, é Kirino. Ela não acredita que eu＿tenha cooperado com você ao escolher a figura EX＿de Meruru como um presente.」
+ES: 「E-En realidad, es Kirino. No cree que yo co-operé contigo＿al elegir la figura de Meruru EX como regalo.」
+PT: N-na verdade, a Kirino não acredita que eu ajudei você a escolher a figure da EX Meruru.
+ST: ok
+
+@97 fala id=310 locutor=あやせ alinh=id
+JP: なんだ、そんなことですか
+EN: Ayase「What, so that's how it is.」
+HB: Ayase「O que, então é assim.」
+ES: 「Qué, así que es así.」
+PT: Ah, então é isso.
+ST: ok
+
+@99 fala id=311 locutor=あやせ alinh=id
+JP: もちろん、お兄さんの話は嘘。ＥＸメルルはわたしが一人で手に入れて、桐乃にプレゼントしたの
+EN: Ayase「Of course, Onii-san is lying. I picked EX Meruru on＿my own, and gave it to Kirino as a gift.」
+HB: Ayase「Claro, Onii-san está mentindo. Eu escolhi＿Meruru EX sozinha e dei de presente para＿Kirino.」
+ES: 「Por supuesto, Onii-san está mintiendo. Elegí Meruru EX＿por mi cuenta, y se la di a Kirino como regalo.」
+PT: Claro que a história do Onii-san é mentira. Eu consegui a EX Meruru sozinha e dei de presente pra Kirino.
+ST: ok
+
+@100 fala id=9978 locutor=京介 alinh=id
+JP: さらっと嘘吐くな！！
+EN: Kyousuke「Don't spread such nonsense!!」
+HB: Kyousuke「Não espalhe esse absurdo!!」
+ES: 「¡¡No difundas tales tonterías!!」
+PT: Não mente assim na cara dura!!
+ST: ok
+
+@101 narracao id=7102 alinh=id
+JP: こいつ、相変わらず俺を敵視しやがって
+EN: So she still treats me with hostility as usual...
+HB: Então ela ainda me trata com hostilidade como＿sempre...
+ES: Así que todavía me trata con hostilidad como de costumbre...
+PT: Essa aí continua me tratando como inimigo.
+ST: ok
+
+@103 fala id=2222 locutor=桐乃 alinh=id
+JP: あやせ、あたしからもお願いする。教えてくれないかな？
+EN: Kirino「Ayase, I have a request. Can you please tell me＿about it?」
+HB: Kirino「Ayase, eu tenho um pedido. Você pode, por favor,＿me contar sobre isso?」
+ES: 「Ayase, tengo una petición. ¿Puedes contarme sobre ello,＿por favor?」
+PT: Ayase, eu também te peço. Me conta?
+ST: ok
+
+@105 fala id=312 locutor=あやせ alinh=id
+JP: ……はぁ……お兄さんの頼みはともかく、桐乃の頼みだったら……
+EN: Ayase「...*sigh*... A request from Onii-san is one thing, but if＿it's Kirino's request...」
+HB: Ayase「...*suspiro*... Um pedido de Onii-san é uma coisa,＿mas se for o pedido de Kirino...」
+ES: 「...*suspiro*... Una petición de Onii-san es una cosa, pero＿si es una petición de Kirino...」
+PT: ......Haa... Pedido do Onii-san é uma coisa, mas, se é pedido da Kirino...
+ST: ok
+
+@106 narracao id=7104 alinh=id
+JP: ……よ、ようやく同意してくれたか。はぁ、苦労したぜ
+EN: ...S-She's finally willing to speak. *sigh* How tiring.
+HB: ...E-Ela está finalmente disposta a falar.＿*suspiro* Que cansativo.
+ES: ...S-Solo está dispuesta a hablar al fin. *suspiro* Qué agotador.
+PT: ......F-finalmente ela topou. Haa, que trabalheira.
+ST: ok
+
+@107 narracao id=7105 alinh=id
+JP: なんせＥＸメルルフィギュアをプレゼントされた時の桐乃の喜びようは、ハンパなかったしなぁ
+EN: At any rate, Kirino's joy when she received the EX＿Meruru figurine was really memorable.
+HB: De qualquer forma, a alegria de Kirino ao receber a＿estatueta EX Meruru foi realmente memorável.
+ES: En cualquier caso, la alegría de Kirino cuando recibió la figura＿de Meruru EX fue realmente memorable.
+PT: Afinal, a alegria da Kirino quando ganhou a figure da EX Meruru foi fora de série.
+ST: ok

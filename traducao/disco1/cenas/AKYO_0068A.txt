@@ -1,0 +1,493 @@
+# CENA AKYO_0068A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 奇妙なメニュー
+EN: Strange Menu
+HB: Menu Estranho
+ES: Menú Extraño
+PT: Cardápio esquisito
+ST: ok
+
+@12 fala id=16631 locutor=メイド alinh=id
+JP: おかえりなさいませ、ご主人様、お嬢様！
+EN: Maid「Welcome back, Master, Mistress!」
+HB: Maid「Bem-vindo de volta, Mestre, Dona!」
+ES: 「¡Bienvenidos, Amo, Ama!」
+PT: Bem-vindos de volta, mestre, senhoritas!
+NT: ご主人様、お嬢様 = saudação de maid café ao cliente homem e às clientes.
+ST: ok
+
+@13 narracao id=6452 alinh=id
+JP: ……うーむやっぱり慣れねえなぁ、この雰囲気は
+EN: *sigh* I'm still not used to this.
+HB: *suspiro* Ainda não estou acostumado com isso.
+ES: *suspiro* Todavía no me acostumbro a esto.
+PT: ......Hmm, ainda não me acostumo com esse clima.
+ST: ok
+
+@14 narracao id=6453 alinh=id
+JP: なんて考える俺の横を平然と歩いていくオタク三人
+EN: While I was thinking, the otaku trio are walking＿beside me as if it was natural.
+HB: Enquanto eu pensava, o trio otaku caminhava ao meu＿lado como se fosse natural.
+ES: Mientras pensaba, el trío otaku camina a mi lado＿como si fuera natural.
+PT: Enquanto eu pensava nisso, o trio otaku passava do meu lado, todo à vontade.
+ST: ok
+
+@15 narracao id=6454 alinh=id
+JP: 席について俺が注文したのは黒豆回復剤──つまり、アイスコーヒー
+EN: I ordered a Black Bean Recovery Potion after＿taking a seat, which is basically, iced coffee.
+HB: Eu pedi uma Poção de Recuperação de Feijão Preto＿depois de me sentar, que é basicamente café gelado.
+ES: Pedí una Poción de Recuperación de Frijol Negro＿después de sentarme, que es básicamente, café＿helado.
+PT: Sentado à mesa, pedi um Elixir Restaurador de Grão Negro — ou seja, café gelado.
+ST: ok
+
+@16 narracao id=6456 alinh=id
+JP: 桐乃はスピリッツ・オブ・サイヤン。黒猫は超神水、沙織は神精樹ジュース
+EN: Kirino ordered a Spirits of Saiyan. Kuroneko＿ordered a Superb God Water, Saori got a Holy Tree＿Essence.
+HB: Kirino pediu um Espírito de Saiyajin. Kuroneko pediu＿uma Água Soberba de Deus, Saori ficou com uma＿Essência de Árvore Sagrada.
+ES: Kirino pidió un Espíritu de Saiyan. Kuroneko pidió＿un Agua de Dios Superior, Saori consiguió＿una Esencia de Árbol Sagrado.
+PT: Kirino, um Espírito Sayajin. Kuroneko, uma Água Ultra Divina; Saori, um suco da Árvore do Poder.
+NT: Referências a Dragon Ball: スピリッツ・オブ・サイヤン, 超神水 (Água Ultra Divina), 神精樹 (Árvore do Poder) — nomes da dublagem brasileira.
+ST: ok
+
+@17 narracao id=6457 alinh=id
+JP: ……どうしてこういう喫茶店のメニューは、普通のネーミングのもんがないんだろう？
+EN: Why don't they use any normal names for this cafe's＿menu?
+HB: Por que eles não usam nomes normais para o menu＿deste café?
+ES: ¿Por qué no usan nombres normales para el menú＿de este café?
+PT: ......Por que nesses cafés nada no cardápio tem nome normal?
+ST: ok
+
+@30 fala id=16883 locutor=沙織 alinh=id
+JP: それでは、この度の栄光ある勝利を祝して──
+EN: Saori「Well then, to celebrate the glorious victory---」
+HB: Saori「Pois bem, para celebrar a gloriosa vitória---」
+ES: 「Entonces, para celebrar la gloriosa victoria---」
+PT: Pois bem, para celebrar esta gloriosa vitória—
+ST: ok
+
+@36 fala id=1667 locutor=桐乃 alinh=id
+JP: かんぱ～い！
+EN: Kirino「Cheers!」
+HB: Kirino「Saúde!」
+ES: 「¡Salud!」
+PT: Saúúúde!
+ST: ok
+
+@42 fala id=3980 locutor=黒猫 alinh=id
+JP: 乾杯
+EN: Kuroneko「Cheers.」
+HB: Kuroneko「Saúde!」
+ES: 「Salud.」
+PT: Saúde.
+ST: ok
+
+@44 fala id=16884 locutor=沙織 alinh=id
+JP: かんぱいでござる！
+EN: Saori「Cheers it is!」
+HB: Saori「Saúde!」
+ES: 「¡Salud es!」
+PT: Brindemos!
+ST: ok
+
+@45 fala id=5561 locutor=京介 alinh=id
+JP: かんぱーい
+EN: Kyousuke「Cheers.」
+HB: Kyousuke「Saúde!」
+ES: 「Salud.」
+PT: Saúde.
+ST: ok
+
+@52 fala id=5562 locutor=京介 alinh=id
+JP: はぁぁぁぁ
+EN: Kyousuke「Haaa.」
+HB: Kyousuke「Haaa.」
+ES: 「Haaa.」
+PT: Haaaaa.
+ST: ok
+
+@53 narracao id=6458 alinh=id
+JP: 疲れきった体に冷えたコーヒーが染み渡るわ……！
+EN: The iced coffee penetrated my tired body...!
+HB: O café gelado penetrou no meu corpo cansado...!
+ES: ¡El café helado penetró mi cuerpo cansado...!
+PT: O café gelado se espalhando pelo corpo exausto...!
+ST: ok
+
+@54 fala id=5563 locutor=京介 alinh=id
+JP: そういえば何時だったか、おまえたちもメイド服、着たことがあったよな
+EN: Kyousuke「Come to think of it, you three wore maid outfits＿before.」
+HB: Kyousuke「Pensando bem, vocês três já usaram roupas de＿empregada antes.」
+ES: 「Ahora que lo pienso, ustedes tres usaron trajes＿de maid antes.」
+PT: Aliás, teve uma vez que vocês também usaram roupa de maid, né?
+ST: ok
+
+@59 fala id=16885 locutor=沙織 alinh=id
+JP: ああ、そんなこともありましたなあ。確か、冬ごろでしたか
+EN: Saori「Ah, it's true there was such a thing. It was probably＿around winter.」
+HB: Saori「Ah, é verdade houve uma coisa assim. Provavelmente＿foi por volta do inverno.」
+ES: 「Ah, es verdad que hubo algo así. Fue＿probablemente en invierno.」
+PT: Ah, isso aconteceu mesmo. Se não me engano, foi lá pelo inverno.
+ST: ok
+
+@60 fala id=5564 locutor=京介 alinh=id
+JP: そうそう
+EN: Kyousuke「That's right.」
+HB: Kyousuke「Isso mesmo.」
+ES: 「Es cierto.」
+PT: Isso, isso.
+ST: ok
+
+@66 fala id=16886 locutor=沙織 alinh=id
+JP: レンタルルームを貸し切って、拙者と、きりりん氏と、黒猫氏の三人で、京介氏を慰めてさしあげたときのことですな
+EN: Saori「We reserved a rental room where Kiririn-shi,＿Kuroneko-shi and I comforted Kyousuke-shi.」
+HB: Saori「Reservamos um quarto alugado onde Kiririn-shi,＿Kuroneko-shi e eu confortamos Kyousuke-shi.」
+ES: 「Reservamos una sala de alquiler donde＿Kiririn-shi, Kuroneko-shi y yo consolamos＿a Kyousuke-shi.」
+PT: Foi quando alugamos uma sala só para nós e nós três — esta humilde pessoa, Kiririn-shi e Kuroneko-shi — consolamos Kyousuke-shi.
+ST: ok
+
+@67 fala id=5565 locutor=京介 alinh=id
+JP: ぶっ！
+EN: Kyousuke「Pfft!」
+HB: Kyousuke「Pfft!」
+ES: 「¡Pfft!」
+PT: Pfff!
+ST: ok
+
+@68 fala id=5566 locutor=京介 alinh=id
+JP: おまえな！　公衆の面前で、なんてことを口走りやがる。誤解されたらどうすんだよ！
+EN: Kyousuke「You! Why are you saying such things in public?＿What if it gets taken the wrong way?!」
+HB: Kyousuke「Você! Por que você está dizendo tais coisas em＿público? E se for interpretado de maneira errada?!」
+ES: 「¡Tú! ¿Por qué dices esas cosas en público? ¡¿Y＿si se malinterpreta?!」
+PT: Ei! Falando uma coisa dessas em público! E se alguém entender errado?!
+ST: ok
+
+@74 fala id=16887 locutor=沙織 alinh=id
+JP: ふふふ、これは失敬。いやぁ、しかし懐かしいですな
+EN: Saori「Huhuhu, sorry about that. But well, I really missed＿that.」
+HB: Saori「Huhuhu, desculpe por isso. Mas, bem, eu realmente＿senti falta disso.」
+ES: 「Huhuhu, perdón por eso. Pero bueno, realmente＿lo extrañaba.」
+PT: Hihihi, perdão. Mas que saudade, não?
+ST: ok
+
+@80 fala id=16888 locutor=沙織 alinh=id
+JP: きりりん氏も、黒猫氏も、メイド服がよく似合って＿いて──とてもかわいらしかったのをよく覚えています
+EN: Saori「I still remember the maid outfits really suited＿Kiririn-shi and Kuroneko-shi well - absolutely cute.」
+HB: Saori「Ainda me lembro que as roupas de empregada＿realmente combinavam bem com Kiririn-shi e＿Kuroneko-shi absolutamente fofas.」
+ES: 「Todavía recuerdo que los trajes de maid les＿quedaron muy bien a Kiririn-shi＿y Kuroneko-shi - absolutamente lindas.」
+PT: Lembro bem de como a roupa de maid ficou ótima em Kiririn-shi e Kuroneko-shi — estavam uma graça.
+ST: ok
+
+@91 fala id=3981 locutor=黒猫 alinh=id
+JP: ……も、もうあのときのことは忘れて頂戴
+EN: Kuroneko「...P-Please do forget about that time.」
+HB: Kuroneko「...Por favor, esqueça esse momento.」
+ES: 「...P-Por favor, olvida esa época.」
+PT: ......E-esqueça aquele dia, por favor.
+ST: ok
+
+@97 fala id=1668 locutor=桐乃 alinh=id
+JP: ぷっ、なに恥ずかしがってんの？　かわいかったじゃん、あんたのネコミミメイド
+EN: Kirino「Heh, what are you so embarrassed about? It was＿cute, your cat-eared maid!」
+HB: Kirino「Heh, por que você está tão envergonhada? Era＿lindo, sua empregada de orelhas de gato!」
+ES: 「Je, ¿de qué te avergüenzas tanto? ¡Fue lindo,＿tu maid con orejas de gato!」
+PT: Pff, tá com vergonha por quê? Ficou fofa, aquela sua maid com orelhinha de gato.
+ST: ok
+
+@103 fala id=3982 locutor=黒猫 alinh=id
+JP: なっ……
+EN: Kuroneko「Wha...」
+HB: Kuroneko「Que...」
+ES: 「¿Qu-...」
+PT: Q-quê...
+ST: ok
+
+@109 fala id=1669 locutor=桐乃 alinh=id
+JP: ケータイに写真あるけど、見る？
+EN: Kirino「I still have a picture on my phone, wanna see?」
+HB: Kirino「Ainda tenho uma foto no meu celular, quer ver?」
+ES: 「Todavía tengo una foto en mi teléfono, ¿quieres＿verla?」
+PT: Tenho foto no celular. Quer ver?
+ST: ok
+
+@115 fala id=3983 locutor=黒猫 alinh=id
+JP: け、消しなさいそんなものっ
+EN: Kuroneko「D-Delete those!」
+HB: Kuroneko「Apague-as!」
+ES: 「¡B-Borra eso!」
+PT: A-apague isso!
+ST: ok
+
+@121 fala id=1670 locutor=桐乃 alinh=id
+JP: べーっ。何十年後かに、あんたの子どもに見せて遊ぶ予定だからヤダ
+EN: Kirino「Nope. I plan on showing them to your kids years＿later!」
+HB: Kirino「Não. Pretendo mostrá-las aos seus filhos anos＿no futuro!」
+ES: 「No. ¡Planeo mostrarlas a tus hijos años después!」
+PT: Bleh. Não, porque eu vou mostrar pros seus filhos daqui a umas décadas pra me divertir.
+ST: ok
+
+@122 narracao id=6459 alinh=id
+JP: 遠大な嫌がらせである
+EN: This is taking a prank too far.
+HB: Isso é levar uma brincadeira longe demais.
+ES: Esto está llevando una broma demasiado lejos.
+PT: Que implicância de longo prazo.
+ST: ok
+
+@123 narracao id=6460 alinh=id
+JP: ……てか、桐乃のやつ、何十年後もずっと黒猫と友達でいるつもりなんだな
+EN: Besides, this means she plans to remain Kuroneko's＿friend for the years to come.
+HB: Além disso, isso significa que ela planeja＿permanecer amiga de Kuroneko nos próximos anos.
+ES: Además, esto significa que planea seguir siendo＿amiga de Kuroneko en los años venideros.
+PT: ......Aliás, quer dizer que a Kirino pretende continuar amiga da Kuroneko por décadas.
+ST: ok
+
+@129 fala id=3984 locutor=黒猫 alinh=id
+JP: そ、そういえばあなた。あのときお兄さんに、とんでもないものをプレゼントしていたわね
+EN: Kuroneko「C-Come to think of it, you gave your elder brother＿an outrageous gift.」
+HB: Kuroneko「P-Pensando bem, você deu ao seu irmão mais＿velho um presente ultrajante.」
+ES: 「A-Ahora que lo pienso, le diste a tu hermano＿mayor un regalo escandaloso.」
+PT: F-falando nisso, naquela vez você deu um presente absurdo para o seu irmão, não deu?
+ST: ok
+
+@135 fala id=1671 locutor=桐乃 alinh=id
+JP: なっ……！　そ、それはいま関係ないでしょ？
+EN: Kirino「Wha...! T-That has nothing to do with this?」
+HB: Kirino「O que...! I-Isso não tem nada a ver com isso?」
+ES: 「¡¿Qu-...! ¿E-Eso no tiene nada que ver con esto?」
+PT: Q-quê...! I-isso não tem nada a ver agora, né?
+ST: ok
+
+@141 fala id=3985 locutor=黒猫 alinh=id
+JP: 『あたしだと思って大切にしなさいよね』だったかしら？　まるで恋人への台詞ね？
+EN: Kuroneko「It was something like 'Please treasure it as you＿treasure me', right? Something lovers would say.」
+HB: Kuroneko「Era algo como: "Por favor, valorize isso como＿você me valoriza", certo? Algo que os namorados＿diriam.」
+ES: 「Fue algo como «Por favor, atesóralo como＿me atesoras a mí», ¿cierto? Algo que dirían＿los amantes.」
+PT: "Cuide bem disto como se fosse eu", não foi isso? Parece fala de namorada, não?
+ST: ok
+
+@147 fala id=1672 locutor=桐乃 alinh=id
+JP: あああああ！　うるさいうるさいうるさい！　アレは忘れて！
+EN: Kirino「Ahhhhhhhh! Shut up shut up shut up! Forget about＿that!」
+HB: Kirino「Ahhhhhhh! Cale a boca cale a boca! Esqueça aquilo!」
+ES: 「¡Ahhhhhhhh! ¡Cállate cállate cállate! ¡Olvida eso!」
+PT: Aaaaah! Cala a boca, cala a boca, cala a boca! Esquece aquilo!
+ST: ok
+
+@148 fala id=16889 locutor=沙織 alinh=id
+JP: ……ふふ
+EN: Saori「Hehe.」
+HB: Saori「Hehe.」
+ES: 「Jeje.」
+PT: ......Fufu.
+ST: ok
+
+@149 fala id=5567 locutor=京介 alinh=id
+JP: へっ
+EN: Kyousuke「Heh.」
+HB: Kyousuke「Heh.」
+ES: 「Je.」
+PT: Heh.
+ST: ok
+
+@157 narracao id=6461 alinh=id
+JP: そう────
+EN: Yep.
+HB: Sim.
+ES: Sí.
+PT: É—
+ST: ok
+
+@158 narracao id=6462 alinh=id
+JP: あれは、俺たち四人が秋葉原で作った、大切な想い出のひとつだった
+EN: Those are important memories made in Akihabara＿for the four of us.
+HB: Essas são memórias importantes feitas em Akihabara＿para nós quatro.
+ES: Esos son recuerdos importantes hechos＿en Akihabara para los cuatro.
+PT: Aquela foi uma das lembranças preciosas que nós quatro criamos em Akihabara.
+ST: ok
+
+@159 narracao id=6463 alinh=id
+JP: この四人で、この街で、俺たちはいくつもの想い出を育んできた
+EN: We all made many memories in this part of town.
+HB: Todos nós fizemos muitas memórias nesta parte da＿cidade.
+ES: Todos hicimos muchos recuerdos en esta parte＿de la ciudad.
+PT: Nós quatro, nesta cidade, fomos cultivando muitas lembranças.
+ST: ok
+
+@183 narracao id=6464 alinh=id
+JP: 良いことも、悪いことも、たくさんあったけど……
+EN: Good or bad, many things happened.
+HB: Boas ou ruins, muitas coisas aconteceram.
+ES: Buenas o malas, muchas cosas pasaron.
+PT: Teve muita coisa boa e muita coisa ruim, mas...
+ST: ok
+
+@218 narracao id=6465 alinh=id
+JP: これからも積み重なっていくだろうそれらは、一生忘れることのない宝物になるのだろう
+EN: Accumulated memories, the kind of which you won't＿forget, treasuring them throughout your life.
+HB: Memórias acumuladas, daquelas que você não vai＿esquecer, guardando-as ao longo da vida.
+ES: Recuerdos acumulados, del tipo que no olvidarás,＿atesorándolos a lo largo de tu vida.
+PT: ...elas, que devem continuar se acumulando daqui pra frente, vão virar tesouros que eu nunca vou esquecer.
+ST: ok
+
+@252 narracao id=6467 alinh=id
+JP: こいつらにとっても、そうだといいよな
+EN: I hope they feel the same.
+HB: Espero que elas sintam o mesmo.
+ES: Espero que ellas sientan lo mismo.
+PT: Tomara que seja assim pra elas também.
+ST: ok
+
+@287 fala id=1673 locutor=桐乃 alinh=id
+JP: あっ！　そう言えば！
+EN: Kirino「Ah! That reminds me!」
+HB: Kirino「Ah! Isto me lembra!」
+ES: 「¡Ah! ¡Eso me recuerda algo!」
+PT: Ah! Falando nisso!
+ST: ok
+
+@288 narracao id=6468 alinh=id
+JP: 桐乃がおもむろに取り出したのは音楽プレーヤーだ
+EN: Kirino promptly took out a music player.
+HB: Kirino prontamente pegou um leitor de música.
+ES: Kirino sacó rápidamente un reproductor de música.
+PT: O que Kirino tirou de repente foi um player de música.
+ST: ok
+
+@294 fala id=1674 locutor=桐乃 alinh=id
+JP: ちょっとあんた、これ聴いてみ
+EN: Kirino「Hey you, listen to this.」
+HB: Kirino「Ei você, ouça isso.」
+ES: 「Oye tú, escucha esto.」
+PT: Ei, você, escuta isso aqui.
+ST: ok
+
+@295 fala id=5568 locutor=京介 alinh=id
+JP: ん？
+EN: Kyousuke「Huh?」
+HB: Kyousuke「Hã?」
+ES: 「¿Eh?」
+PT: Hm?
+ST: ok
+
+@296 fala id=1675 locutor=桐乃 alinh=id
+JP: 早く
+EN: Kirino「Hurry!」
+HB: Kirino「Rápido!」
+ES: 「¡Date prisa!」
+PT: Rápido.
+ST: ok
+
+@297 fala id=5569 locutor=京介 alinh=id
+JP: へいへい
+EN: Kyousuke「Okay, okay.」
+HB: Kyousuke「Está bem, está bem.」
+ES: 「Okay, okay.」
+PT: Tá, tá.
+ST: ok
+
+@304 narracao id=6469 alinh=id
+JP: うお……な、なんだこの【電波ソング】は！？
+EN: Whoa... W-What's going on, this 【denpa song】?!
+HB: Uau... O que está acontecendo, essa＿【música denpa】?!
+ES: ¡Whoa...! ¡¿Q-Qué está pasando, esta 【canción＿denpa】?!
+PT: Uoh... q-que 【Música denpa】 é essa?!
+NT: 【電波ソング】 = palavra-chave O.R.E. -> "Música denpa" (GLOSSARIO).
+ST: ok
+
+@313 narracao id=6470 alinh=id
+JP: きちんと取れてるんだか取れていないんだか全くわからんリズム
+EN: I'm completely unsure whether this was recorded＿properly or not.
+HB: Não tenho certeza se isso foi gravado＿corretamente ou não.
+ES: No estoy completamente seguro de si esto fue＿grabado correctamente o no.
+PT: Um ritmo que eu não faço ideia se está certo ou errado.
+ST: ok
+
+@314 narracao id=6471 alinh=id
+JP: 途中でピコピコ入る電子音
+EN: There's electronic sounds popping midway.
+HB: Há sons eletrônicos que estalam no meio do caminho.
+ES: Hay sonidos electrónicos que aparecen a mitad＿de camino.
+PT: Uns bipes eletrônicos entrando no meio.
+ST: ok
+
+@315 narracao id=6472 alinh=id
+JP: 唐突に切り替わるメロディライン
+EN: There is also sudden shifting of melody.
+HB: Há também uma mudança repentina de melodia.
+ES: También hay cambios repentinos de melodía.
+PT: Uma melodia que muda do nada.
+ST: ok
+
+@316 narracao id=6473 alinh=id
+JP: 俺の知っている中じゃメルルの歌を彷彿とさせた
+EN: It's similar to the Meruru song I know of.
+HB: É semelhante à canção Meruru que conheço.
+ES: Es similar a la canción de Meruru que conozco.
+PT: Das que eu conheço, lembrava a música da Meruru.
+ST: ok
+
+@327 fala id=1676 locutor=桐乃 alinh=id
+JP: ね！？　ね！？　この曲超良いっしょ！？
+EN: Kirino「Hmm?! Hmm?! This song is awesome, isn't it?!」
+HB: Kirino「Hm?! Hm?! Essa música é demais né?!」
+ES: 「¡¿Hmm?! ¡¿Hmm?! ¡¿Esta canción es increíble,＿no?!」
+PT: Né?! Né?! Essa música é demais, né?!
+ST: ok
+
+@328 fala id=5570 locutor=京介 alinh=id
+JP: 耳が腐るわ！
+EN: Kyousuke「My ears are about to fall off!」
+HB: Kyousuke「Minhas orelhas estão prestes a cair!」
+ES: 「¡Mis oídos están por caerse!」
+PT: Meus ouvidos vão apodrecer!
+ST: ok
+
+@330 fala id=1677 locutor=桐乃 alinh=id
+JP: はぁ？　なに言っちゃってんの！？　この曲の良さがわかんないわけ！？
+EN: Kirino「Huh? What are you saying?! You don't see the＿merits of this song?」
+HB: Kirino「Hã? O que você está dizendo?! Você não＿vê os méritos desta música?」
+ES: 「¡¿Eh? ¡¿Qué estás diciendo?! ¿No ves los méritos＿de esta canción?」
+PT: Hã? Tá falando o quê?! Não entende o quanto essa música é boa?!
+ST: ok
+
+@331 fala id=5571 locutor=京介 alinh=id
+JP: 誰だよ！　こんなわけわからん曲作ったのは！
+EN: Kyousuke「Who is it! The person who wrote such a senseless＿song!」
+HB: Kyousuke「Quem é! A pessoa que escreveu uma canção＿tão sem sentido!」
+ES: 「¡¿Quién es! La persona que escribió una canción＿tan sin sentido!」
+PT: Quem foi que fez uma música sem pé nem cabeça dessas?!
+ST: ok
+
+@333 fala id=1678 locutor=桐乃 alinh=id
+JP: ……は？　なに言ってんの？
+EN: Kirino「...Huh? What are you saying?」
+HB: Kirino「...Hã? O que você está dizendo?」
+ES: 「...¿Eh? ¿Qué estás diciendo?」
+PT: ......Hã? Tá falando o quê?
+ST: ok
+
+@334 fala id=5572 locutor=京介 alinh=id
+JP: ……って、まさか……
+EN: Kyousuke「...Uh, don't tell me...」
+HB: Kyousuke「...Uh, não me diga...」
+ES: 「...Uh, no me digas...」
+PT: ......Peraí, não vai me dizer que...
+ST: ok
+
+@340 fala id=1679 locutor=桐乃 alinh=id
+JP: この曲作ったのは、あ・た・し！！
+EN: Kirino「The person that made this song is... ME!」
+HB: Kirino「A pessoa que fez essa música é... EU!」
+ES: 「¡La persona que hizo esta canción es... YO!」
+PT: Quem fez essa música fui e-u!!
+ST: ok
+
+@341 narracao id=6474 alinh=id
+JP: うお……！？　なんつーどす黒い怒りのオーラだよ……！？
+EN: Whoa...! Such a murderous aura...?!
+HB: Uau...! Uma aura tão assassina...?!
+ES: ¡¿Whoa...! ¿Tan aura asesina...?!
+PT: Uoh...!? Que aura de raiva sombria é essa...!?
+ST: ok

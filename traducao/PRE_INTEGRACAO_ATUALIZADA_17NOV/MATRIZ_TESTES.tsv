@@ -1,0 +1,31 @@
+area	disco	o_que	estado_atual	evidencia	teste_necessario_na_iso_consolidada
+inicialização	1	boot, aviso, título	TESTADO NO JOGO (entrega; T1 13–17/11 com ISO entregue)	testes/inspecao_grafica/execucoes/T1_titulo_d1_pt	boot + título com a ISO consolidada
+inicialização	2	boot, aviso, título	TESTADO NO JOGO (F14; T4/T5b com textura nova)	T1_titulo_d2_pt, T5b_titulo_v6_d2	boot + título com a ISO consolidada
+menu principal	1	6 opções, normal/selecionado (sg_title_select v6)	TESTADO NO JOGO (T5b, ISO temporária)	TESTES_PPSSPP.tsv T5b; comparacoes/Z2_*	repetir T5b (roteiro titulo_menu.py)
+menu principal	2	6 opções; Continuar só desativado (sem save do D1)	TESTADO NO JOGO (T5b)	T5b_titulo_v6_d2	repetir T5b; Continuar selecionável só com save do D1 (transferência)
+menu principal	1 e 2	estado de confirmação (verde/laranja)	SÓ TEXTURA (não aparece navegando)	ensaio de codificação 0 px	conferência na textura da ISO consolidada (extração)
+Extras	1	et_icon v4 (5 opções)	TESTADO NO JOGO (R15d)	ETAPA_GRAFICA/TESTES_PPSSPP.tsv	navegar pelas 5 opções
+Extras	2	et_icon v5 (6 opções)	TESTADO NO JOGO (X3b)	TESTES_PPSSPP.tsv X3b	navegar pelas 6 opções
+Extras	2	et_icon2 v5 (7º ícone: Cenários extras desbloqueados)	INACESSÍVEL nos roteiros (save descartável)	só textura	save avançado do D2 (depende do Mike) ou extração da textura
+minijogo	2	escolha de personagem (bd_smenu v3B), partida, pausa (bd_pmenu v3), Iniciar/Ajuda/Sair (bd_tmenu v3), HUD v5	TESTADO NO JOGO (L8c, X6, X10/X11, H32/H33)	TESTES_PPSSPP.tsv	roteiro minijogo_d2.py completo
+minijogo	2	Missão Cumprida!/Completa!, Próximo/Repetir (fim de fase)	INACESSÍVEL nos roteiros (exige vencer a fase)	só textura	roteiro novo que vença a fase ou conferência manual do Mike
+minijogo	1	tudo do minijogo do D1 (bd_tmenu/pmenu/smenu/HUD/letreiros)	INACESSÍVEL (os Extras do D1 não têm o ícone)	HUD D1 conferido por SIMULAÇÃO = captura no minijogo do D2 (H30)	nenhum possível no D1; só extração da textura
+HUD	1	bloco v16, vidas v14, contador v4 + patch envpsp.dat	SIMULAÇÃO (H30: texturas do D1 no minijogo do D2)	TESTES_PPSSPP.tsv H30	extração: envpsp.dat com os 2 registros; texturas = manifesto
+HUD	2	bloco/vidas v5, contador v1 + patch envpsp.dat	TESTADO NO JOGO (H32/H33)	TESTES_PPSSPP.tsv	repetir H33 na ISO consolidada
+ESCOLHA / USAR? / USOU!!	1 e 2	os_icon v6 (USOU!! v4)	NÃO TESTADO (v6); v2 vista no D2 (L6b, captura = textura)	ensaio de codificação 0 px	cadeia de Record (escolher_record.py) no D2; no D1 cadeia EMAN_0030A→0041A (R53)
+Pegou!	1 e 2	cut-ins CUT_ORN: 'Pegou!' FINAL nos 119 (D1 63 + D2 56); CUT_ORN47 = oficial	PARCIAL: vistos no jogo 3 (CUT_ORN01.gim, CUT_ORN153.gim, CUT_ORN154.gim); os outros 116 só na textura (ciclo GIM 0 px)	PROPAGACAO_PEGOU_V12_17NOV/final/TESTES_PPSSPP_FINAL.tsv	1 Record por disco na ISO consolidada (já feito na amostragem: repetir na consolidada)
+CG312A	2	título da rota do Daisuke (v10)	INACESSÍVEL (rota avançada)	só textura	save avançado ou extração
+CG226B / os01–07 / CG200A / CG300A / sg_page	1 e 2	CGs e cartões com texto	INACESSÍVEIS nos percursos (inconclusivos)	só textura	extração; conferência do Mike se houver save
+balões de réplica	1 e 2	323 balões (242 D1 + 81 D2)	AMOSTRA: 13 vistos no jogo (9 D2, 4 D1); demais em imagem/codificação	ETAPA_GRAFICA PENDENCIAS	amostragem por cenas com réplica (teste_cena.py)
+carimbos dourados	1 e 2	s2_t001–007	SÓ TEXTURA (uso no jogo não localizado)	ETAPA_GRAFICA PENDENCIAS	extração
+cenas e diálogos	1	18.852 unidades; 11 correções	TESTADO: entrega inteira (conferência do Mike 31/10); correções: 3 vistas, 4 em ramos não alcançados	RETOMADA_13NOV/TESTES_DISCO1.tsv	as 3 vistas + tentativa dos ramos (inspeção de pasta inteira)
+cenas e diálogos	2	18.986 unidades; 29 falas editadas (F13); 7 restauradas (F10)	TESTADO EM PARTE: 28/29 falas F13 vistas; _KIFK_0022A @98 não alcançada	F13 TESTES_PPSSPP_F13.tsv	amostragem + oráculo de saltos (verificar_iso_f14.py adaptado)
+cenas e diálogos	2	fala @100 de _DSAO_0003T ('como')	NÃO TESTADA	PROPOSTAS_TEXTO	inspeção de _DSAO_0003T (caixa + balão DSAO_0003TB)
+Records e saltos	1	Records 28, 30, 50, 53 (patch do 1301)	R53 VALIDADO NO JOGO na candidata (controle na entrega mostra o defeito); 28/30/50 NÃO testados	RETOMADA_13NOV §4.1	estrutura_d1.py 0 divergências + R53 na ISO consolidada
+Records e saltos	2	patch do 1301; oráculo	TESTADO (F8–F14: oráculo 0 inconsistências; Records vistos)	F12/F13/F14	oráculo + 1 Record no jogo
+Fluxograma	1	títulos PT	TESTADO NO JOGO (teste25, 23/10)	STATUS 24/10	abrir o Fluxograma
+Fluxograma	2	250 strings PT (F14) + nó 'O apartamento da Kanata.'	SÓ BINÁRIO (nó só aparece com a cena vista)	lote01: 0 JP, largura 233/621	abrir o Fluxograma (cabeçalho); o nó exige save com _DSAO_0020A vista
+Álbum	1	títulos PT; cabeçalho 'Álbum' (glifo Á)	TESTADO NO JOGO (cabeçalho; F2/F3)	ETAPA_GRAFICA manifesto	abrir o Álbum
+Álbum	2	58 títulos PT + 13 JP reservados	INCONCLUSIVO (save sem CG liberada: '-----')	F14 ALBUM_71.tsv	save com CGs (depende do Mike) ou extração do AlbumList.txt
+salvar/carregar	1 e 2	gravar e carregar no cartão DESCARTÁVEL; transferência Conexão de dados	TESTADO (D2 lê saves do D1 no cartão isolado, 04/11)	STATUS 04/11	gravar/carregar com perfil descartável (executar.sh); SAVEDATA do projeto conferido por hash
+integridade	1 e 2	ISO consolidada × candidata de referência	—	—	comparar arquivo a arquivo com D1_candidata_retomada.iso / F14 (só as entradas previstas mudam)

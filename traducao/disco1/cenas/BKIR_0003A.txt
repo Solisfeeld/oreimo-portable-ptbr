@@ -1,0 +1,67 @@
+# CENA BKIR_0003A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹が土産を貰わないわけがない
+EN: Kirino Route · There's No Way My Little Sister Wouldn't Accept A Souvenir
+HB: Rota Kirino - Não há como minha irmãzinha não aceitar uma recordação
+ES: Ruta de Kirino · Es Imposible Que Mi Hermanita No Acepte＿Un Recuerdo
+PT: Rota Kirino · Não tem como minha irmã não aceitar a lembrancinha
+ST: ok
+
+@17 fala id=1841 locutor=桐乃 alinh=id
+JP: ……何それ
+EN: Kirino「...What's that?」
+HB: Kirino「...O que é isso?」
+ES: 「...¿Qué es eso?」
+PT: ......Que é isso?
+ST: ok
+
+@18 fala id=5995 locutor=京介 alinh=id
+JP: いや、何って……メルル、だけど？
+EN: Kyousuke「What do you mean 'What'... isn't this Meruru?」
+HB: Kyousuke「O que você quer dizer com "o que"... esta＿não é Meruru?」
+ES: 「¿Qué quieres decir con «¿Qué?»... ¿no es esto Meruru?」
+PT: Ué, como assim, que é isso... É a Meruru, oras.
+NT: メルル、だけど？ — Kyousuke afirma, sem entender a reação (EN transformou em pergunta).
+ST: ok
+
+@25 fala id=1842 locutor=桐乃 alinh=id
+JP: ………キモ
+EN: Kirino「...Gross.」
+HB: Kirino「...Nojento.」
+ES: 「...Asqueroso.」
+PT: ......Nojento.
+ST: ok
+
+@26 fala id=5996 locutor=京介 alinh=id
+JP: おい！　お前の大好きなメルルにキモはないだろキモは！
+EN: Kyousuke「Hey! There's nothing gross about your beloved＿Meruru!」
+HB: Kyousuke「Ei! Não há nada de nojento na sua amada Meruru!」
+ES: 「¡Oye! ¡No hay nada asqueroso en tu amada Meruru!」
+PT: Ei! Não tem nada de nojento na sua adorada Meruru!
+ST: ok
+
+@27 narracao id=6800 alinh=id
+JP: なんだこいつ
+EN: What's wrong with her?
+HB: O que há de errado com ela?
+ES: ¿Qué le pasa?
+PT: Qual é a dela?
+ST: ok
+
+@28 narracao id=6801 alinh=id
+JP: 自分はメルルグッズ集めて、ハァハァしてるくせに、俺がメルル持ってたら変態呼ばわりかよ？
+EN: In spite of her panting over collecting the entire＿Meruru set, she calls me nothing but a pervert just＿for having Meruru!?
+HB: Apesar de ela resmungar sobre a coleta de todo o＿conjunto Meruru, ela não me chama nada além de＿pervertido só por ter Meruru!?
+ES: ¡¿A pesar de babear por coleccionar todo el set de Meruru,＿me llama solo pervertido por tener Meruru?!
+PT: Ela mesma coleciona produtos da Meruru e fica toda ofegante, mas, se eu estou com uma Meruru, me chama de pervertido?
+ST: ok
+
+@29 narracao id=6802 alinh=id
+JP: というか、ひょっとして土産頼んだこと忘れてんのか？
+EN: Actually, could she have forgotten about asking me＿to get the souvenir?
+HB: Na verdade, será que ela se esqueceu de ter me＿pedido para pegar o souvenir?
+ES: En realidad, ¿podría haber olvidado que me pidió conseguir＿el recuerdo?
+PT: Aliás, será que ela esqueceu que pediu a lembrancinha?
+ST: ok

@@ -1,0 +1,11 @@
+importação: 
+mestre: 118 × 44 px, c 0.8369, k 0.7822, md5 mestre_1x.npy = congelado (d4efdca0ed02b68bf84694d97da58699)
+reprodução da amostra D2/CUT_ORN113.png: IDÊNTICA (md5 a7da1765dd4f659c2c4b1a0f39e2a462)
+COMPOSIÇÃO POR ÁREA ativa: letra e contorno como regiões vizinhas; pixels cheios = aprovado; só a borda letra/contorno muda
+'e' 1 px mais largo no mestre: {'caixa_e_hr': [447, 207, 297, 430], 'faixa_esticada_hr': [570, 635], 'ganho_hr': 16, 'largura_e_1x_antes': np.float64(18.56), 'largura_e_1x_depois': np.float64(19.56)}
+posição travada na da polida (centro visual calculado com o mestre antigo)
+AMOSTRA DE PROPORÇÃO: {'base_hr': 597, 'topo_hr': 16, 'fundo_hr': 718, 'desc_hr': 121, 'desc_novo_hr': 73, 'f': np.float64(1.0765), 'd': 0.6, 'T': 44.0}; mestre 1× (np.int64(119), np.int64(44))
+amostra do disco: CUT_ORN113, caixa do Get! (13, 114, 80, 123)
+CUT_ORN113.png  [caixa do Get! = amostra] ajuste -1 X 1 Y 78 | letra x (4, 123) y (80, 124) | centro visual PT−JP -0.96 (JP larg 101, PT larg 119) | camada idêntica True contorno idêntico True | requant visíveis 0 erro quant. máx (pré-mult.) 41.0
+CUT_ORN146.png  [caixa do Get! = amostra] ajuste -1 X 1 Y 78 | letra x (4, 123) y (80, 124) | centro visual PT−JP -1.01 (JP larg 101, PT larg 119) | camada idêntica True contorno idêntico True | requant visíveis 71 erro quant. máx (pré-mult.) 22.0
+FIM disco 2: 2 cut-ins

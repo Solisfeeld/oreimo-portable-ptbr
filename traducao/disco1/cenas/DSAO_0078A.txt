@@ -1,0 +1,360 @@
+# CENA DSAO_0078A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・五臓六腑に染み渡りましたのでござる
+EN: Saori Route ・ Penetrated into the Heart
+HB: Rota Saori ・ Penetrou no coração
+ES: Ruta de Saori · Penetrado Hasta El Corazón
+PT: Rota Saori · Do que tocou o fundo das entranhas
+NT: 五臓六腑に染み渡る = tocar fundo (lit. 'penetrar nas cinco vísceras e seis entranhas').
+ST: ok
+
+@25 fala id=18113 locutor=沙織 alinh=id
+JP: はあ……
+EN: Saori「*sigh*...」
+HB: Saori「*suspiro*...」
+ES: 「*suspiro*...」
+PT: Haa...
+ST: ok
+
+@27 narracao id=8430 alinh=id
+JP: 沙織のやつ、相当参ってるみたいだな……
+EN: Saori looks like she's at her limit...
+HB: Saori parece que está no limite...
+ES: Saori parece estar en su límite...
+PT: A Saori parece estar no limite...
+ST: ok
+
+@28 narracao id=8431 alinh=id
+JP: ここは気の利いた一言でも言ってやるべきか？
+EN: Should I say something clever?
+HB: Devo dizer algo inteligente?
+ES: ¿Debería decir algo inteligente?
+PT: Será que eu devia dizer alguma coisa sensata?
+ST: ok
+
+@29 fala id=15444 locutor=京介 alinh=id
+JP: なあ、沙織……
+EN: Kyousuke「Hey, Saori...」
+HB: Kyousuke「Ei, Saori...」
+ES: 「Oye, Saori...」
+PT: Escuta, Saori...
+ST: ok
+
+@30 fala id=18114 locutor=沙織 alinh=id
+JP: 京介氏……すみません……
+EN: Saori「Kyousuke-shi... sorry...」
+HB: Saori「Kyousuke-shi... desculpe...」
+ES: 「Kyousuke-shi... lo siento...」
+PT: Kyousuke-shi... desculpe...
+ST: ok
+
+@32 fala id=18115 locutor=沙織 alinh=id
+JP: 今は拙者の話を聞いてもらえますかな？
+EN: Saori「Could you listen to what I have to say?」
+HB: Saori「Você poderia ouvir o que eu tenho a dizer?」
+ES: 「¿Podrías escuchar lo que tengo que decir?」
+PT: Agora, poderia ouvir o que esta humilde pessoa tem a dizer?
+ST: ok
+
+@33 fala id=15445 locutor=京介 alinh=id
+JP: あ、ああ……
+EN: Kyousuke「Ah, sure...」
+HB: Kyousuke「Ah, claro...」
+ES: 「Ah, claro...」
+PT: A-ah...
+NT: reaproveitado de AKYO_0143T@208 (havia 3 versões)
+ST: ok
+
+@34 narracao id=8432 alinh=id
+JP: 沙織がこう言ってるんだし、今は沙織の話に耳を傾けるべきか
+EN: Saori is the one saying this now. Guess I should＿lend an ear.
+HB: Saori é quem está dizendo isso agora. Acho que＿devo dar ouvidos.
+ES: Es Saori quien lo dice ahora. Supongo que debería prestarle＿un oído.
+PT: Se a Saori tá pedindo, é melhor eu ouvir o que ela tem a dizer agora.
+ST: ok
+
+@36 fala id=15446 locutor=京介 alinh=id
+JP: 無理すんなよ、沙織
+EN: Kyousuke「Don't push yourself, Saori.」
+HB: Kyousuke「Não se force, Saori.」
+ES: 「No te esfuerces demasiado, Saori.」
+PT: Não se força, Saori.
+ST: ok
+
+@42 fala id=18116 locutor=沙織 alinh=id
+JP: 京介氏？
+EN: Saori「Kyousuke-shi?」
+HB: Saori「Kyousuke-shi?」
+ES: 「¿Kyousuke-shi?」
+PT: Kyousuke-shi?
+NT: reaproveitado de DSAO_0053T@35
+ST: ok
+
+@43 fala id=15447 locutor=京介 alinh=id
+JP: 辛そうに喋るおまえを見てるのは、俺も辛いよ
+EN: Kyousuke「It's also painful for me, seeing you like this.」
+HB: Kyousuke「Também é doloroso para mim ver você assim.」
+ES: 「También es doloroso para mí, verte así.」
+PT: Ver você falando desse jeito sofrido também me faz sofrer.
+ST: ok
+
+@49 fala id=18117 locutor=沙織 alinh=id
+JP: ……ふふ。やはり京介氏はお優しい人だ
+EN: Saori「...Fufu. As expected, you are always so kind.」
+HB: Saori「...Fufu. Como esperado, você é sempre tão gentil.」
+ES: 「...Fufu. Como era de esperarse, siempre eres tan amable.」
+PT: ......Fufu. Kyousuke-shi é mesmo uma pessoa gentil.
+ST: ok
+
+@51 fala id=18118 locutor=沙織 alinh=id
+JP: ですが、今は拙者の気持ちを聞いてもらえますかな？
+EN: Saori「But, could you listen to me now?」
+HB: Saori「Mas, você poderia me ouvir agora?」
+ES: 「Pero, ¿podrías escucharme ahora?」
+PT: Porém, agora, poderia ouvir o que sinto?
+ST: ok
+
+@52 fala id=15448 locutor=京介 alinh=id
+JP: ……ああ、わかった
+EN: Kyousuke「Ah, yeah.」
+HB: Kyousuke「Ah, sim.」
+ES: 「Ah, sí.」
+PT: ......Tá, tudo bem.
+ST: ok
+
+@55 fala id=17779 locutor=沙織 alinh=id
+JP: 一週間前、秋葉原でお会いしたとき、京介氏は拙者におっしゃってくださいました
+EN: Saori「One week ago, when we met at Akihabara, you said＿this to me.」
+HB: Saori「Uma semana atrás, quando nos encontramos em＿Akihabara, você me disse isso.」
+ES: 「Hace una semana, cuando nos encontramos en Akihabara,＿me dijiste esto.」
+PT: Uma semana atrás, quando nos encontramos em Akihabara, Kyousuke-shi me disse:
+ST: ok
+
+@56 fala id=17780 locutor=沙織 alinh=id
+JP: 『なにがあっても、友達であることは揺るぎない』と……
+EN: Saori「You said, "Whatever happens, our friendship will＿hold strong..."」
+HB: Saori「Você disse: "Aconteça o que acontecer, nossa＿amizade será forte..."」
+ES: 「Dijiste, «Pase lo que pase, nuestra amistad se mantendrá＿fuerte...»」
+PT: "aconteça o que acontecer, isso de sermos amigos não muda"...
+ST: ok
+
+@58 fala id=17781 locutor=沙織 alinh=id
+JP: 京介氏のまごころの篭もったお言葉、拙者の《五臓六腑：ごぞうろっぷ》に染み渡りましたぞ
+EN: Saori「Your sincerity has reached deep into my internal＿organs.」
+HB: Saori「Sua sinceridade atingiu profundamente meus＿órgãos internos.」
+ES: 「Tu sinceridad ha llegado a lo profundo de mis órganos＿internos.」
+PT: Essas palavras de coração de Kyousuke-shi tocaram esta humilde pessoa até o fundo das entranhas.
+ST: ok
+
+@59 fala id=13525 locutor=京介 alinh=id
+JP: なんだよ、《藪：やぶ》から棒に……
+EN: Kyousuke「What's with this, all of a sudden...」
+HB: Kyousuke「O que há com isso, de repente...」
+ES: 「¿Qué es esto, de repente...」
+PT: Que é isso, assim do nada...
+ST: ok
+
+@61 fala id=17782 locutor=沙織 alinh=id
+JP: お優しい京介氏のことですから、拙者がこうして友達をやめると言っても、友達だと思っていてくれるのでござろう？
+EN: Saori「Being the kind person that you are, even if I said we＿were no longer friends, you'd probably still think of＿me as one.」
+HB: Saori「Sendo a pessoa gentil que você é, mesmo que eu＿diga que não somos mais amigos, você provavelmente＿ainda pensaria em mim como um.」
+ES: 「Siendo la persona amable que eres, incluso si yo dijera que＿ya no éramos amigas, probablemente seguirías pensando＿en mí como una.」
+PT: Gentil como Kyousuke-shi é, mesmo que esta humilde pessoa diga que deixa de ser amiga, continuará a considerá-la amiga, não é?
+ST: ok
+
+@62 fala id=17783 locutor=沙織 alinh=id
+JP: もう、そのお気持ちだけで十分なのでござる
+EN: Saori「Those feelings from you are enough.」
+HB: Saori「Esses sentimentos de você são suficientes.」
+ES: 「Esos sentimientos tuyos son suficientes.」
+PT: Só esse sentimento já basta.
+ST: ok
+
+@63 fala id=13526 locutor=京介 alinh=id
+JP: 沙織……
+EN: Kyousuke「Saori...」
+HB: Kyousuke「Saori...」
+ES: 「Saori...」
+PT: Saori...
+NT: reaproveitado de DSAO_0045A@294
+ST: ok
+
+@65 fala id=17784 locutor=沙織 alinh=id
+JP: 修学旅行のお土産、受け取れなくてまことに申し訳ありません！
+EN: Saori「I'm truly sorry that I could not accept the souvenir＿from your school trip!」
+HB: Saori「Eu realmente sinto muito por não ter aceitado＿o souvenir de sua viagem escolar!」
+ES: 「Lamento mucho no haber podido aceptar el recuerdo de＿tu viaje escolar!」
+PT: Perdoe-me, de verdade, por não poder aceitar a lembrancinha da viagem escolar!
+ST: ok
+
+@66 fala id=17785 locutor=沙織 alinh=id
+JP: お預けしたグッズといっしょに、拙者だと思って可愛がってくだされ
+EN: Saori「Please take good care of it along with all the other＿goods I gave you.」
+HB: Saori「Por favor, cuide bem dele junto com todos os＿outros bens que lhe dei.」
+ES: 「Por favor cuídalo bien junto con todos los otros artículos＿que te di.」
+PT: Junto com os produtos que deixei com você, cuide dela como se fosse esta humilde pessoa.
+ST: ok
+
+@67 narracao id=8433 alinh=id
+JP: 沙織……本気でグッズを全部処理するつもりなのか？
+EN: Saori... Does she really want to dispose of her＿goods?
+HB: Saori... Ela realmente quer se desfazer de seus＿bens?
+ES: Saori... ¿De verdad quiere deshacerse de sus artículos?
+PT: A Saori... pretende mesmo se desfazer de todos os produtos?
+ST: ok
+
+@68 narracao id=8434 alinh=id
+JP: でも、確か沙織のオタクグッズって──
+EN: But if I'm not mistaken, Saori's otaku goods...
+HB: Mas se não me engano, os produtos otaku da Saori...
+ES: Pero si no me equivoco, los artículos otaku de Saori...
+PT: Mas, se não me engano, os produtos otaku da Saori—
+ST: ok
+
+@69 fala id=13527 locutor=京介 alinh=id
+JP: なあ、おまえのオタクグッズって、おまえだけのものじゃないだろ？
+EN: Kyousuke「Hey, those otaku goods aren't just yours, right?」
+HB: Kyousuke「Ei, esses produtos otaku não são só seus, certo?」
+ES: 「Oye, esos artículos otaku no son solo tuyos, ¿verdad?」
+PT: Escuta, os seus produtos otaku não são só seus, né?
+ST: ok
+
+@75 fala id=17786 locutor=沙織 alinh=id
+JP: ええ……拙者のグッズの中には、拙者の姉と──その友達からの預かりものもあります
+EN: Saori「Yes... among them were things from my older sister＿and her friends.」
+HB: Saori「Sim... entre eles estavam coisas da minha＿irmã mais velha e suas amigas.」
+ES: 「Sí... entre ellos había cosas de mi hermana mayor y sus＿amigas.」
+PT: Sim... entre os produtos desta humilde pessoa há coisas que a minha irmã mais velha e... os amigos dela me confiaram.
+NT: 拙者の姉と──その友達 = a irmã mais velha da Saori e os amigos dela (gênero não especificado).
+ST: ok
+
+@76 fala id=17787 locutor=沙織 alinh=id
+JP: 幾らあの方だって、他人のものを処分しろとはおっしゃらないとは思いますが──
+EN: Saori「Even for him, I don't think he would want to throw＿away other people's things, but...」
+HB: Saori「Até para ele, não acho que ele iria querer＿jogar fora as coisas dos outros, mas...」
+ES: 「Incluso para él, no creo que quiera tirar las cosas de otras＿personas, pero...」
+PT: Nem ele, acho, mandaria descartar coisas dos outros, mas—
+ST: ok
+
+@77 fala id=17788 locutor=沙織 alinh=id
+JP: もしよろしければ、あの子たちも京介氏が受け取っていただければ……
+EN: Saori「If it is okay with you, I would like you hold on to＿those...」
+HB: Saori「Se estiver tudo bem com você, gostaria que você＿mantivesse esses...」
+ES: 「Si está bien para ti, me gustaría que guardaras esos...」
+PT: se possível, gostaria que Kyousuke-shi ficasse também com esses pequenos...
+NT: あの子たち = 'esses pequenos' (a Saori fala dos produtos como se fossem filhos).
+ST: ok
+
+@78 fala id=13528 locutor=京介 alinh=id
+JP: ……一時的に預かるなら、いい。でも、受け取ることはできねえぞ
+EN: Kyousuke「...If it's on a temporary basis, sure. But I can't keep＿them forever.」
+HB: Kyousuke「...Se for temporariamente, claro. Mas não posso＿ficar com eles para sempre.」
+ES: 「...Si es de forma temporal, claro. Pero no puedo guardarlos＿para siempre.」
+PT: ......Guardar temporariamente, tudo bem. Mas ficar com eles, isso eu não posso.
+ST: ok
+
+@84 fala id=17789 locutor=沙織 alinh=id
+JP: そのお答えだけでも十分でござる
+EN: Saori「That answer is enough.」
+HB: Saori「Essa resposta é suficiente.」
+ES: 「Esa respuesta es suficiente.」
+PT: Só essa resposta já basta.
+ST: ok
+
+@87 fala id=17790 locutor=沙織 alinh=id
+JP: ……今まで本当にありがとうございました
+EN: Saori「...Thank you for all you've done.」
+HB: Saori「...Obrigada por tudo o que você fez.」
+ES: 「...Gracias por todo lo que has hecho.」
+PT: ......Muito obrigada por tudo até hoje.
+ST: ok
+
+@89 fala id=17791 locutor=沙織 alinh=id
+JP: みなさんと過ごした日々は、一生の宝物です。オタクグッズは無くなっても、この宝物は失くしません
+EN: Saori「The days I have spent with everyone are treasures I＿will cherish my entire life. Even when I lose my＿goods, I will still have that.」
+HB: Saori「Os dias que passei com todos são tesouros que vou＿valorizar por toda a minha vida. Mesmo quando eu＿perder meus bens, ainda terei isso.」
+ES: 「Los días que he pasado con todos son tesoros＿que atesoraré toda mi vida. Incluso cuando pierda mis artículos,＿todavía tendré eso.」
+PT: Os dias que passei com todos vocês são um tesouro para a vida inteira. Mesmo que os produtos otaku se vão, este tesouro eu não vou perder.
+ST: ok
+
+@95 fala id=17792 locutor=沙織 alinh=id
+JP: だから…………
+EN: Saori「And so...」
+HB: Saori「E assim...」
+ES: 「Y así...」
+PT: Por isso............
+ST: ok
+
+@101 fala id=17793 locutor=沙織 alinh=id
+JP: ……さようなら
+EN: Saori「...Goodbye.」
+HB: Saori「...Adeus.」
+ES: 「...Adiós.」
+PT: ......Adeus.
+ST: ok
+
+@105 narracao id=8435 alinh=id
+JP: 残された俺は、だんだん小さくなっていく沙織の背中を見つめていた
+EN: I was left behind, looking at the back of the figure＿of Saori getting smaller and smaller.
+HB: Fiquei para trás, olhando para as costas da figura＿de Saori ficando cada vez menor.
+ES: Me quedé atrás, mirando la espalda de la figura de Saori＿haciéndose cada vez más pequeña.
+PT: Deixado para trás, eu olhava as costas da Saori ficando cada vez menores.
+ST: ok
+
+@106 narracao id=8436 alinh=id
+JP: 掛けられる言葉なんて、とうに使い果たしている
+EN: I have said what I could.
+HB: Eu disse o que pude.
+ES: He dicho lo que pude.
+PT: As palavras que eu podia dizer, eu já gastei há muito tempo.
+ST: ok
+
+@107 narracao id=8437 alinh=id
+JP: どんな歴史上の偉人の言葉さえ、今の沙織には届かないだろう
+EN: Even words used by great people throughout＿history won't reach her now.
+HB: Mesmo as palavras usadas por grandes pessoas ao＿longo da história não chegarão até ela agora.
+ES: Incluso las palabras usadas por grandes personas a lo largo＿de la historia no llegarán a ella ahora.
+PT: Nem as palavras do maior vulto da história chegariam à Saori agora.
+ST: ok
+
+@113 narracao id=8438 alinh=id
+JP: 沙織が下した決意ってやつは、そう思わせる真剣さがあった
+EN: She was so determined. She was serious enough to＿make anyone think that.
+HB: Ela estava tão determinada. Ela era séria＿o suficiente para fazer qualquer um pensar isso.
+ES: Estaba tan decidida. Era lo suficientemente seria como＿para hacer que cualquiera pensara eso.
+PT: A decisão que a Saori tomou tinha uma seriedade que fazia pensar isso.
+ST: ok
+
+@115 fala id=13529 locutor=京介 alinh=id
+JP: だけどな……
+EN: Kyousuke「But...」
+HB: Kyousuke「Mas...」
+ES: 「Pero...」
+PT: Mas, olha...
+ST: ok
+
+@120 narracao id=8440 alinh=id
+JP: 納得なんてできるはずねーだろ？
+EN: I can't just accept this, right?
+HB: Eu não posso simplesmente aceitar isso, certo?
+ES: No puedo simplemente aceptar esto, ¿verdad?
+PT: Não tem como eu aceitar isso, né?
+ST: ok
+
+@121 narracao id=8441 alinh=id
+JP: 三回やって駄目だったから『ハイさよなら』なんて、そんなクソシナリオは断固として認められんぞ！
+EN: Saying "Okay goodbye," just after failing three＿times, I can't accept this lousy scenario!
+HB: Dizendo "Ok, adeus", logo depois de falhar três＿vezes, não posso aceitar esse péssimo cenário!
+ES: Decir «Está bien, adiós», justo después de fallar tres veces,＿¡no puedo aceptar este escenario miserable!
+PT: Tentar três vezes, não dar certo e "tchau, então"? Um roteiro podre desses eu me recuso terminantemente a aceitar!
+ST: ok
+
+@136 fala id=13530 locutor=京介 alinh=id
+JP: 沙織！！
+EN: Kyousuke「Saori!!」
+HB: Kyousuke「Saori!!」
+ES: 「¡Saori!!」
+PT: Saori!!
+ST: ok

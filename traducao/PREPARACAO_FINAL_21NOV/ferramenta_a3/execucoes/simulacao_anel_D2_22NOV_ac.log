@@ -1,0 +1,20 @@
+{
+ "modo": "simulacao",
+ "disco": "2",
+ "iso_base": "build/fase14/raiz/build/iso_teste/F14_candidata_recursos.iso",
+ "manifesto": "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/MANIFESTO_IMAGENS_FINAIS_22NOV_ac.tsv",
+ "filtro": "^(CKUR_0016TA|BKIR_0020TB|BKIR_0030TA|CKUR_0001TC|DSAO_0003TB|EMAN_0008TC|EMAN_0015TC|FAYA_0013TA|FAYA_0013TB|GSEN_0001TA)\\.gim$",
+ "linhas_do_disco": 10,
+ "entram": 10,
+ "fora_por_estado": 0,
+ "chaves_prontas": 10,
+ "entradas_resdat": 20,
+ "entradas_first": 0,
+ "entradas_ja_iguais": 0,
+ "arquivos_iso_alterados": [
+  "/PSP_GAME/INSDIR/RES.DAT",
+  "/PSP_GAME/USRDIR/first.dat"
+ ],
+ "resultado": "OK"
+}
+saida 0

@@ -1,0 +1,877 @@
+# CENA _KIFK_0017A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 人生相談、来栖加奈子の場合
+EN: Life Counseling, Kurusu Kanako's Situation
+ES: Consulta de vida, la situación de Kurusu Kanako
+PT: Conselho de vida: o caso de Kurusu Kanako
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@20 fala id=11244 locutor=加奈子 alinh=id
+JP: ……ただいま
+EN: Kanako「...I'm home.」
+ES: 「...Ya llegué.」
+PT: ......Cheguei.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@26 fala id=11901 locutor=彼方 alinh=id
+JP: おかえりー
+EN: Kanata「Welcome back!」
+ES: 「Bienvenida!」
+PT: Bem-vindaaa.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@28 fala id=11902 locutor=彼方 alinh=id
+JP: ケーキあるから、一緒に食べよ～？
+EN: Kanata「I got some cake, let's eat it together!」
+ES: 「Conseguí algo de pastel, comamos juntos!」
+PT: Tem bolo; vamos comer juntas~?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@29 fala id=11245 locutor=加奈子 alinh=id
+JP: ……いい
+EN: Kanako「...I'm alright.」
+ES: 「...Estoy bien.」
+PT: ......Não quero.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@30 fala id=11842 locutor=きらら alinh=id
+JP: おいしい紅茶もいれますよぉ～♪
+EN: Kirara「There's some delicious tea as well~♪」
+ES: 「También hay té delicioso~♪」
+PT: Também vou preparar um chá delicioso~♪
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@31 fala id=11246 locutor=加奈子 alinh=id
+JP: ……いらない
+EN: Kanako「...I'll pass.」
+ES: 「...Pasaré.」
+PT: ......Não precisa.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@46 narracao id=11247 alinh=id
+JP: あたしは部屋の電気も点けずに、ベッドに転がった。
+EN: I crashed on my bed without turning on the lights.
+ES: Me desplomé en mi cama sin encender las luces.
+PT: Sem nem acender a luz do quarto, eu me joguei na cama.
+NT: Narração da Kanako (あたし): concordância feminina. | Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@49 fala id=11248 locutor=加奈子 alinh=id
+JP: ……はぁ～
+EN: Kanako「...*sigh*」
+ES: 「...*suspiro*」
+PT: ......Haaa~
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@65 fala id=10821 locutor=あやせ alinh=id
+JP: 桐乃の気持ちを踏みにじったあなたたちを、わたしは許さない
+EN: Ayase「I won't forgive you guys for trampling on Kirino's＿feelings.」
+PT: Eu não perdoo vocês por terem pisado nos sentimentos da Kirino.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@78 narracao id=11249 alinh=id
+JP: ……桐乃も、怒ってんのかなぁ。
+EN: ...I wonder if Kirino's mad as well.
+ES: ...Me pregunto si Kirino también está enojada.
+PT: ......Será que a Kirino também tá brava?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@79 narracao id=11250 alinh=id
+JP: 親父さんにも嫌われちゃったし……。
+EN: Even his dad doesn't seem too fond of me...
+ES: Incluso su papá no parece muy aficionado a mí...
+PT: E o pai dele também não foi com a minha cara......
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@80 narracao id=11251 alinh=id
+JP: 京介にも、メーワクかけてんだろーなぁ。
+EN: I probably put Kyousuke in a tight spot as well.
+ES: Probablemente también puse a Kyousuke en un aprieto.
+PT: E pro Kyousuke eu também devo tá dando trabalho, né......
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@81 narracao id=11252 alinh=id
+JP: ……別れるって言われたら、どうしよう……。
+EN: ...What do I do if he says to break up...
+ES: ...Qué hago si dice que rompamos...
+PT: ......E se ele disser que quer terminar, o que eu faço...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@82 fala id=11253 locutor=加奈子 alinh=id
+JP: ｛85：……ぐすっ｝
+EN: Kanako「｛85：...*sniffle*｝」
+ES: 「｛85：...*snif*｝」
+PT: ......Snif.
+NT: Claude: revisada e integrada 2026-11-06 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@83 fala id=11254 locutor=加奈子 alinh=id
+JP: ……泣いてんじゃねーよ、ばか
+EN: Kanako「...Don't cry, idiot.」
+ES: 「...No llores, idiota.」
+PT: ......Para de chorar, sua besta.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@84 fala id=11255 locutor=加奈子 alinh=id
+JP: そんなのあたしのガラじゃねぇじゃん……
+EN: Kanako「That doesn't fit me at all...」
+ES: 「Eso no me queda nada...」
+PT: Isso não tem nada a ver comigo......
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@100 fala id=11256 locutor=加奈子 alinh=id
+JP: 見とけよ！！　絶対あいつら見返してやるかんな！！
+EN: Kanako「Wait and see!! I'll definitely triumph over all of＿them!!」
+PT: Fica olhando!! Eu vou dar o troco naqueles lá, com certeza!!
+NT: Repete _KIFK_0015A @115 (lembrança). | Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@113 fala id=11257 locutor=加奈子 alinh=id
+JP: あんなこと言っちゃったけど……どうすりゃいいんだよ
+EN: Kanako「Even though I said all that stuff... where do I even＿start?」
+PT: Eu falei aquilo, mas...... o que é que eu faço?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@116 fala id=11903 locutor=彼方 alinh=id
+JP: カナちゃーん？　だいじょーぶ？
+EN: Kanata「Kana-chan? You okay?」
+ES: 「Kana-chan? Estás bien?」
+PT: Kana-chaaan? Tá tudo bem?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@117 fala id=11258 locutor=加奈子 alinh=id
+JP: ――――
+EN: Kanako「...」
+ES: 「...」
+PT: ————
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@120 fala id=11259 locutor=加奈子 alinh=id
+JP: 姉貴
+EN: Kanako「Aneki.」
+ES: 「Aneki.」
+PT: Mana.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@121 fala id=11904 locutor=彼方 alinh=id
+JP: うん？　なぁに？
+EN: Kanata「Hmm? What's up?」
+ES: 「Hmm? Qué pasa?」
+PT: Hm? O quê?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@122 fala id=11260 locutor=加奈子 alinh=id
+JP: ――――人生相談、あるんだけど
+EN: Kanako「...I need life counseling.」
+ES: 「...Necesito una consulta de vida.」
+PT: ————Eu preciso de um conselho de vida.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@139 fala id=11905 locutor=彼方 alinh=id
+JP: はい、カナちゃんのぶんのケーキ①
+EN: Kanata「Here, your share of cake①」
+ES: 「Aquí, tu parte del pastel①」
+PT: Pronto, o bolo da Kana-chan①
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@140 fala id=11843 locutor=きらら alinh=id
+JP: 紅茶もどーぞ♪
+EN: Kirara「Have some tea as well♪」
+ES: 「Toma algo de té también♪」
+PT: E o chá também♪
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@141 fala id=11261 locutor=加奈子 alinh=id
+JP: お、おう
+EN: Kanako「Y-Yeah.」
+ES: 「S-Sí.」
+PT: A-ah, tá.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@142 narracao id=11262 alinh=id
+JP: こいつら、本当にこれでプロの漫画家なのかよ？
+EN: Are these two really pro manga authors?
+ES: Acaso estas dos realmente son autoras profesionales＿de manga?
+PT: Essas duas são mesmo mangakás profissionais?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@143 narracao id=11263 alinh=id
+JP: あたしが言うのもなんだけど、いい加減すぎじゃね？
+EN: Even though this is coming from me, but aren't＿they too easygoing?
+PT: Logo eu falando, mas elas não são relaxadas demais?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@144 narracao id=11264 alinh=id
+JP: こいつらに相談して大丈夫なんかな。
+EN: Is it really okay getting advice from them?
+ES: Está realmente bien recibir consejos de ellas?
+PT: Será que dá pra pedir conselho pra essas duas?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@145 narracao id=11265 alinh=id
+JP: まぁ、あやせと桐乃がダメとなると。
+EN: Well, asking Ayase or Kirino is no go.
+ES: Bueno, preguntarle a Ayase o Kirino es que no.
+PT: Bom, se a Ayase e a Kirino não dão.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@146 narracao id=11266 alinh=id
+JP: 他に相談できる友達――ちゃんとアドバイスしてくれそうなやつ――いないかんなぁ。
+EN: As for friends who can offer advice - actual useful＿advice - I can't think of anyone else.
+PT: Outra amiga pra pedir conselho—alguém que dê um conselho decente—eu não tenho.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@147 fala id=11267 locutor=加奈子 alinh=id
+JP: ケーキとかいーから、先に話聞いてくんね？
+EN: Kanako「Enough about the cake, can you listen to me first?」
+ES: 「Suficiente sobre el pastel, pueden escucharme primero?」
+PT: Deixa o bolo; dá pra ouvir o que eu tenho pra falar primeiro?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@148 fala id=11906 locutor=彼方 alinh=id
+JP: そう？　んじゃまー、話してみ？
+EN: Kanata「You sure? Alright, go ahead.」
+ES: 「Segura? Muy bien, adelante.」
+PT: É? Então, fala aí.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@149 fala id=11268 locutor=加奈子 alinh=id
+JP: 実はさぁ、今日ぉ、あたし彼氏のウチに呼ばれてー、家族紹介されたんだけど――
+EN: Kanako「Well actually... today... I went to my boyfriend's＿house and had to introduce myself to his family...」
+PT: É que, sabe, hoje eu fui chamada na casa do meu namorado e ele me apresentou pra família, só que—
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@150 narracao id=11269 alinh=id
+JP: あたしは、今日あったことを姉貴たちに話した。
+EN: I told them all about what happened earlier today.
+ES: Les conté todo sobre lo que pasó hoy temprano.
+PT: Contei pras duas o que aconteceu hoje.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@151 narracao id=11270 alinh=id
+JP: 喋るのあんま得意じゃねーし、かなり長い話になっちゃったけど。
+EN: I'm not very good at talking, so it ended up taking＿quite long.
+PT: Eu não sou muito boa de falar, então ficou uma história bem comprida.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@152 narracao id=11271 alinh=id
+JP: 聞き終わった姉貴たちの反応は、こんな感じだった。
+EN: The reaction they had after hearing it all was＿something like this.
+PT: A reação delas, quando acabei, foi esta:
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@154 fala id=11907 locutor=彼方 alinh=id
+JP: ｛125：きょーすけくんカッケー｝
+EN: Kanata「｛125：Kyooousuke-kun's so cool~｝」
+ES: 「｛125：El Kyooousuke-kun es tan genial~｝」
+PT: O Kyousuke-kun é demais
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@155 fala id=11272 locutor=加奈子 alinh=id
+JP: だべ？
+EN: Kanako「Right!?」
+ES: 「Verdad!?」
+PT: Né?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@156 fala id=11844 locutor=きらら alinh=id
+JP: 『文句は全部俺が聞く。――加奈子のいないところでな』。きゃーっ！　抱いて！
+EN: Kirara「"I'll listen to all of your complaints... after Kanako＿has left." Kyaaa~! Hold me!」
+PT: "Todas as reclamações, eu escuto. —Onde a Kanako não estiver." Kyaaa! Me pega!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@157 fala id=11908 locutor=彼方 alinh=id
+JP: やべぇｗｗまじぱねぇｗｗ
+EN: Kanata「Oh jeez lol, are you serious? Lol!」
+ES: 「Oh cielos jiji, hablas en serio? Jiji!」
+PT: Ferrou kk demais mesmo kk
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@158 fala id=11273 locutor=加奈子 alinh=id
+JP: だべ？ｗ　だべ？ｗ
+EN: Kanako「I know, right!? lol」
+ES: 「Lo sé, verdad!? jiji」
+PT: Né? k Né? k
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@159 fala id=11909 locutor=彼方 alinh=id
+JP: ちょーやばくない？ｗｗ　ありえなくない？ｗｗ
+EN: Kanata「Suuuper badass? lol You serious? lol」
+ES: 「Suuuper impresionante? jiji Hablas en serio? jiji」
+PT: Não é demais? kk Não é surreal? kk
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@160 fala id=11274 locutor=加奈子 alinh=id
+JP: まじやばいよあいつｗｗｗｗ
+EN: Kanako「Super badass guy lolol!」
+ES: 「Super impresionante chico jijiji!」
+PT: Ele é demais mesmo kkkk
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@161 fala id=11845 locutor=きらら alinh=id
+JP: 二人ともテンション上がると、なに喋ってるかわかんないですね～
+EN: Kirara「When you two start getting excited, I can't＿understand what you're talking about anymore~」
+PT: Quando vocês duas se empolgam, não dá pra entender o que estão falando~
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@162 fala id=11275 locutor=加奈子 alinh=id
+JP: バッカ、こんくれー小学生でもわかんだろ
+EN: Kanako「I-diot, even an elementary student could follow this.」
+ES: 「I-diota, incluso un estudiante de primaria podría seguir＿esto.」
+PT: Besta, isso até criança do primário entende.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@163 fala id=11910 locutor=彼方 alinh=id
+JP: ほっしーもまだまだだなァ
+EN: Kanata「You've got a long way to go, Hosshi-!」
+ES: 「Te falta mucho camino, Hosshi-!」
+PT: A Hosshii ainda tem muito que aprender.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@164 fala id=11846 locutor=きらら alinh=id
+JP: 誰かツッコミ役がほしいなー
+EN: Kirara「I wish someone was the straight man here~」
+ES: 「Ojalá alguien fuera el hombre directo aquí~」
+PT: Queria alguém pra fazer as cortadas~
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@165 fala id=11276 locutor=加奈子 alinh=id
+JP: ――とにかく、そーゆうわけなの
+EN: Kanako「...Anyway, that's the story.」
+ES: 「...De todos modos, esa es la historia.」
+PT: ——Enfim, é isso.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@166 fala id=11277 locutor=加奈子 alinh=id
+JP: どーすりゃいいと思う？
+EN: Kanako「What do you think I should do?」
+ES: 「Qué crees que debería hacer?」
+PT: O que você acha que eu faço?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@167 fala id=11911 locutor=彼方 alinh=id
+JP: 彼氏にちょー愛されてて、幸せもんじゃーん
+EN: Kanata「Your boyfriend super loves you, so I'm sure you're＿happy.」
+PT: Seu namorado te ama demais, você é uma sortuda.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@168 fala id=11912 locutor=彼方 alinh=id
+JP: なんの問題もないと思うケド？
+EN: Kanata「I don't think there are any problems, though?」
+ES: 「No creo que haya algún problema, aunque?」
+PT: Acho que não tem problema nenhum, ué?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@169 fala id=11847 locutor=きらら alinh=id
+JP: うんうん、羨ましいですよ～う
+EN: Kirara「Yeah, yeah, I'm super jealous~!」
+ES: 「Sí, sí, estoy super celosa~!」
+PT: É, é, que inveja~
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@170 fala id=11278 locutor=加奈子 alinh=id
+JP: だめだめ、問題ありまくりだっつーの
+EN: Kanako「No no, there's definitely a problem.」
+ES: 「No no, definitivamente hay un problema.」
+PT: Nada disso, tem problema de sobra, pô.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@183 fala id=11279 locutor=加奈子 alinh=id
+JP: ――見返してやるって、決めたんだから
+EN: Kanako「I decided that I'll triumph over all of them.」
+ES: 「Decidí que triunfaré sobre todas ellas.」
+PT: ——Eu decidi que vou dar o troco.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@185 fala id=11280 locutor=加奈子 alinh=id
+JP: そうしねーと、なんか、ダメな気がすんだよ
+EN: Kanako「And if I can't achieve that, it feels like things won't＿work out.」
+PT: Se eu não fizer isso, sei lá, sinto que não presta.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@186 fala id=11281 locutor=加奈子 alinh=id
+JP: 上手くいえねーけど
+EN: Kanako「I'm bad at putting it into words, but...」
+ES: 「Se me da mal expresarlo en palabras, pero...」
+PT: Não sei explicar direito.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@192 fala id=11282 locutor=加奈子 alinh=id
+JP: ウチ、親と仲悪りーじゃん？　それはもう、ほんとに、どうしようもないことだけど
+EN: Kanako「Our relationship with our parents is strained in this＿family, right? Even though nothing can be done＿about that...」
+PT: Lá em casa a gente não se dá bem com os pais, né? Isso já não tem mais jeito, de verdade.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@194 fala id=11283 locutor=加奈子 alinh=id
+JP: 京介に同じ思いさせたくねーし
+EN: Kanako「I don't want Kyousuke to ever experience that.」
+ES: 「No quiero que Kyousuke experimente eso jamás.」
+PT: Não quero que o Kyousuke passe pela mesma coisa.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@195 fala id=11284 locutor=加奈子 alinh=id
+JP: あたしがバカなのはマジだし、あいつに相応しくないってのも、分かるし
+EN: Kanako「I get that I'm a total idiot and totally unsuitable for＿a guy like him.」
+PT: É verdade que eu sou burra, e eu entendo que não combino com ele.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@197 fala id=11285 locutor=加奈子 alinh=id
+JP: 京介は庇ってくれるけどさ……ずっと庇われてんのは……イヤだ
+EN: Kanako「Even though Kyousuke has been protecting me, I＿don't want him to be protecting me always.」
+PT: O Kyousuke me defende, mas... ser defendida pra sempre... eu não quero.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@203 fala id=11286 locutor=加奈子 alinh=id
+JP: だから……なんとかしてーんだよ
+EN: Kanako「That's why... I have to do something!」
+ES: 「Por eso... Tengo que hacer algo!」
+PT: Por isso... eu quero dar um jeito.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@204 fala id=11287 locutor=加奈子 alinh=id
+JP: 誰からも文句言われない彼女に、なってやるんだ
+EN: Kanako「I'll become a girlfriend that no one can complain＿about.」
+PT: Eu vou virar uma namorada de quem ninguém pode reclamar.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@217 fala id=11913 locutor=彼方 alinh=id
+JP: ――そっか
+EN: Kanata「...I see.」
+ES: 「...Ya veo.」
+PT: ——Entendi.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@219 fala id=11914 locutor=彼方 alinh=id
+JP: じゃあ、そうしなさい
+EN: Kanata「Well, go do just that.」
+ES: 「Bueno, ve a hacer justo eso.」
+PT: Então, faça isso.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@225 fala id=11288 locutor=加奈子 alinh=id
+JP: うん
+EN: Kanako「Yeah.」
+ES: 「Sí.」
+PT: Tá.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@227 fala id=11289 locutor=加奈子 alinh=id
+JP: でも、どうすりゃいーの？
+EN: Kanako「But, what do I do exactly?」
+ES: 「Pero, qué hago exactamente?」
+PT: Mas como é que eu faço?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@229 fala id=11915 locutor=彼方 alinh=id
+JP: うん、それはね
+EN: Kanata「Mmm, about that.」
+ES: 「Mmm, sobre eso.」
+PT: Hm, isso aí é
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@233 fala id=11916 locutor=彼方 alinh=id
+JP: ｛125：――お姉ちゃんにもわかんないや♪｝
+EN: Kanata「｛125：...Your sister has no idea either♪｝」
+ES: 「｛125：...Tu hermana tampoco tiene idea♪｝」
+PT: ——nem a sua irmã sabe♪
+NT: Claude: revisada e integrada 2026-11-06 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@238 fala id=11917 locutor=彼方 alinh=id
+JP: ごめんネ①
+EN: Kanata「Sorry①」
+ES: 「Perdón①」
+PT: Desculpa①
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@240 fala id=11290 locutor=加奈子 alinh=id
+JP: ｛120：姉貴～～～～～～～～～～～～！｝
+EN: Kanako「｛120：ANEKI~~!｝」
+ES: 「｛120：ANEKI~~!｝」
+PT: Maaanaaaaaaaaaaaaa!
+NT: Claude: revisada e integrada 2026-11-06 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@248 fala id=11848 locutor=きらら alinh=id
+JP: せんせーって、昔からもっともらしいこと言うわりに、なんにも考えてないですよね～
+EN: Kirara「For someone who talks all the time, you never really＿think of anything, sensei.」
+PT: A sensei sempre fala coisas que parecem sensatas, mas desde sempre não pensa em nada, né~
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@249 fala id=11918 locutor=彼方 alinh=id
+JP: だ、だってぇ。わかんないものはわかんないも～ん
+EN: Kanata「C-Come on! There are things even I don't know!」
+ES: 「C-Vamos! Hay cosas que hasta yo no sé!」
+PT: M-mas é que...... o que eu não sei, eu não sei~
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@250 fala id=11291 locutor=加奈子 alinh=id
+JP: 姉貴に相談したのがバカだった
+EN: Kanako「It was stupid of me to try to get advice from you.」
+ES: 「Fue estúpido de mi parte intentar recibir consejos de ti.」
+PT: Fui uma besta de pedir conselho pra minha irmã.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@251 fala id=11919 locutor=彼方 alinh=id
+JP: まぁまぁ。ほら、とりあえずケーキでも食べようよ。そしたらいい考えが浮かぶかも
+EN: Kanata「Now, now. Come on, let's have some of that cake!＿You might think of something good afterwards.」
+PT: Calma, calma. Olha, por enquanto, come um bolo. Aí pode ser que venha uma boa ideia.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@252 fala id=11292 locutor=加奈子 alinh=id
+JP: それどころじゃねーっての
+EN: Kanako「Now's not the time for that!」
+ES: 「No es momento para eso!」
+PT: Não é hora disso, pô.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@253 fala id=11920 locutor=彼方 alinh=id
+JP: いやマジで、このケーキ美味しいから食べてみなって
+EN: Kanata「No seriously, this cake is delicious so try it.」
+ES: 「No en serio, este pastel está delicioso así que pruébalo.」
+PT: Não, sério, este bolo é uma delícia, experimenta.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@254 fala id=11293 locutor=加奈子 alinh=id
+JP: ……じゃあ、ちょっとだけな
+EN: Kanako「...Alright, just a bit.」
+ES: 「...Muy bien, solo un poco.」
+PT: ......Então, só um pouquinho.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@255 narracao id=11294 alinh=id
+JP: あむっ。
+EN: *nom*
+ES: *nom*
+PT: Nhac.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@256 fala id=11295 locutor=加奈子 alinh=id
+JP: ｛150：！？｝
+EN: Kanako「｛150：!?｝」
+ES: 「｛150：!?｝」
+PT: !?
+NT: Claude: revisada e integrada 2026-11-06 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@257 fala id=11296 locutor=加奈子 alinh=id
+JP: うめーっ！　なにコレ！
+EN: Kanako「So good! What IS this?!」
+ES: 「Tan rico! Qué ES esto?!」
+PT: Que delícia! O que é isto!
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@258 fala id=11921 locutor=彼方 alinh=id
+JP: でしょ？　でしょ？　商店街の和菓子屋さんで買ってきたの！
+EN: Kanata「Right? Right!? I bought it from a Japanese＿confectionery store downtown!」
+PT: Né? Né? Comprei na loja de doces japoneses da rua de comércio!
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@259 fala id=11297 locutor=加奈子 alinh=id
+JP: ……なんで和菓子屋でケーキ売ってんだよ
+EN: Kanako「...Why were they selling cakes at a Japanese＿confectionery store?」
+PT: ......Por que é que loja de doce japonês vende bolo?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@260 fala id=11922 locutor=彼方 alinh=id
+JP: わかんない
+EN: Kanata「Dunno.」
+ES: 「Ni idea.」
+PT: Não sei.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@261 fala id=11849 locutor=きらら alinh=id
+JP: あそこのお店、去年の１０月くらいから、洋菓子も売ってますよね～
+EN: Kirara「Ever since around October of last year, they've＿started selling Western confectionery as well~」
+PT: Aquela loja, desde mais ou menos outubro do ano passado, vende doce ocidental também, né~
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@262 fala id=11923 locutor=彼方 alinh=id
+JP: そうそう、確かあんときハロウィンフェアがあってさー
+EN: Kanata「Yup yup, if I remember correctly, they had a＿Halloween fair as well!」
+PT: Isso, isso, acho que naquela época teve uma feira de Halloween.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@263 narracao id=11299 alinh=id
+JP: ま、いーや。ケーキ食おっと。
+EN: Well, whatever. I'll eat more of this cake.
+ES: Bueno, da igual. Comeré más de este pastel.
+PT: Bom, tanto faz. Vou comer o bolo.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@264 fala id=11300 locutor=加奈子 alinh=id
+JP: あむっ
+EN: Kanako「*nom*」
+ES: 「*nom*」
+PT: Nhac.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@265 fala id=11303 locutor=加奈子 alinh=id
+JP: ふはぁ
+EN: Kanako「Ahhh...」
+ES: 「Ahhh...」
+PT: Fuuaah.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@266 fala id=11850 locutor=きらら alinh=id
+JP: 美味しいものを食べると、幸せになりますよね～
+EN: Kirara「When you eat delicious food, you feel so happy~」
+ES: 「Cuando comes comida deliciosa, te sientes tan feliz~」
+PT: Comer coisa gostosa deixa a gente feliz, né~
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@267 fala id=11924 locutor=彼方 alinh=id
+JP: ！？　ほっしー今いいこと言った！
+EN: Kanata「!? Hosshi-! That's it!」
+ES: 「!? Hosshi-! Eso es!」
+PT: !? Hosshii, você disse uma coisa boa agora!
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@268 fala id=11851 locutor=きらら alinh=id
+JP: え？
+EN: Kirara「Huh?」
+ES: 「Eh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@269 fala id=11925 locutor=彼方 alinh=id
+JP: 料理だよ料理！　男を喜ばせるには、女の子の手料理って、昔から決まってるでしょ！
+EN: Kanata「Cooking's the answer, cooking! A girl's hand-made＿cooking will always make a boy happy, it's been like＿this since olden times!」
+PT: Comida, comida! Pra agradar um homem, comida feita pela garota é tiro certo desde sempre!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@270 fala id=11926 locutor=彼方 alinh=id
+JP: このアイデアどう！？　カナちゃん！
+EN: Kanata「How's that idea!? Kana-chan!」
+ES: 「Qué tal esa idea!? Kana-chan!」
+PT: Que tal essa ideia!? Kana-chan!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@271 fala id=11304 locutor=加奈子 alinh=id
+JP: ……んー、料理かァ
+EN: Kanako「...Hmm, cooking huh.」
+ES: 「...Hmm, cocinar eh.」
+PT: ......Hmm, cozinhar, é?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@282 fala id=12506 locutor=京介 alinh=id
+JP: ｛150：うめーっ！　なにコレ！｝
+EN: Kyousuke「｛150：Delicious! What IS this?!｝」
+ES: 「｛150：Delicioso! Qué ES esto?!｝」
+PT: Que delícia! O que é isto!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@284 fala id=11305 locutor=加奈子 alinh=id
+JP: っへへ～……実はそれ、加奈子の手料理なんだぜ？
+EN: Kanako「Ehehe~ Actually, it's my home cooking!」
+ES: 「Ehehe~ De hecho, es mi cocina casera!」
+PT: Hehe~... sabia que isso aí foi a Kanako que fez?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@285 fala id=12507 locutor=京介 alinh=id
+JP: マジで！？　すっげえなおまえ――惚れ直したぜ！
+EN: Kyousuke「Really!? You're amazing... I've fallen in love with you＿all over again!」
+PT: Sério!? Você é incrível—me apaixonei de novo!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@286 fala id=11306 locutor=加奈子 alinh=id
+JP: そう？　ま、それほどでもあるけどよ～
+EN: Kanako「Yeah? Well, I love you that much as well~」
+ES: 「Sí? Bueno, yo también te amo tanto~」
+PT: É? Bom, até que eu sou isso tudo, né~
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@287 fala id=12508 locutor=京介 alinh=id
+JP: 愛してるぜ……加奈子。今日から俺は、おまえのためだけに生きていくよ
+EN: Kyousuke「I love you... Kanako. From here on, I'll live my life＿only for you!」
+PT: Eu te amo... Kanako. De hoje em diante, vou viver só por você.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@300 fala id=11307 locutor=加奈子 alinh=id
+JP: ……いいな、それ
+EN: Kanako「...Man, that would be nice.」
+ES: 「...Hombre, eso sería bonito.」
+PT: ......Seria bom, isso.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@301 fala id=11927 locutor=彼方 alinh=id
+JP: カナちゃん、よだれ拭こうよだれ
+EN: Kanata「Ah Kana-chan, you're drooling a bit.」
+ES: 「Ah Kana-chan, estás babeando un poco.」
+PT: Kana-chan, limpa a baba, a baba.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@302 fala id=11308 locutor=加奈子 alinh=id
+JP: おっと
+EN: Kanako「Ah, whoops.」
+ES: 「Ah, ups.」
+PT: Opa.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@306 fala id=11309 locutor=加奈子 alinh=id
+JP: じゃ、早速明日から料理教えてヨ
+EN: Kanako「Alright, hurry up and start teaching me how to＿cook tomorrow then.」
+PT: Então, a partir de amanhã, me ensina a cozinhar.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@307 fala id=11928 locutor=彼方 alinh=id
+JP: え？　あたし料理できないよー？
+EN: Kanata「Eh? I can't cook though...?」
+ES: 「Eh? Pero yo no sé cocinar...?」
+PT: Hã? Eu não sei cozinhar, viu?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@308 fala id=11310 locutor=加奈子 alinh=id
+JP: だいじょーぶ、最初から姉貴には期待してねーから
+EN: Kanako「It's alright, I didn't have any expectations from you＿anyway.」
+PT: Tudo bem, eu nunca esperei nada de você mesmo.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@309 fala id=11312 locutor=加奈子 alinh=id
+JP: そこのメイド。とゆーわけで、よろしくな
+EN: Kanako「You, maid. That's the gist of it, so I'm counting on＿you.」
+PT: Você aí, a maid. Então, conto com você.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@310 fala id=11852 locutor=きらら alinh=id
+JP: あらら、わたしも料理できませんよ～？
+EN: Kirara「Oh dear, but I can't cook, either~」
+ES: 「Oh querido, pero yo tampoco sé cocinar~」
+PT: Ixi, eu também não sei cozinhar~?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@312 fala id=11313 locutor=加奈子 alinh=id
+JP: ちょ、メイド喫茶で働いてるんじゃなかったのかよ！？
+EN: Kanako「Wha- you work at a maid cafe, don't you!?」
+ES: 「Qué- Trabajas en un café de maids, no es así!?」
+PT: Pera, você não trabalha num maid café!?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@313 fala id=11853 locutor=きらら alinh=id
+JP: お店で出すお料理はぁ、全部レトルトですから！！
+EN: Kirara「All the food we sell in the store is pre-made!」
+ES: 「Toda la comida que vendemos en la tienda es pre-hecha!」
+PT: A comida que a gente serve no café é toda pronta, de saquinho!!
+NT: レトルト → 'pronta, de saquinho'. | Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@314 fala id=11314 locutor=加奈子 alinh=id
+JP: ………………
+EN: Kanako「......」
+ES: 「......」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@315 narracao id=11315 alinh=id
+JP: こいつの働いてる店には絶対行かねえ。
+EN: I'm never going to the store this person works at,＿ever.
+PT: No café onde essa aí trabalha eu não ponho o pé nunca.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1

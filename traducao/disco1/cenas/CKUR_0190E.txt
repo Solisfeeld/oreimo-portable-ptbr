@@ -1,0 +1,245 @@
+# CENA CKUR_0190E
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・真夏の有明の正夢
+EN: Kuroneko Route · Midsummer Day's Dream: A Reality
+HB: Rota Kuroneko · Sonho de um dia de verão: uma realidade
+ES: Ruta de Kuroneko · El Sueño De Un Día De Verano:＿Una Realidad
+PT: Rota Kuroneko · O sonho que se realizou em pleno verão em Ariake
+NT: 正夢 = sonho que se realiza (par com 悪夢 de CKUR_0195E). Ariake = local da Comiket.
+ST: ok
+
+@8 narracao id=11809 alinh=id
+JP: そして、コミケ当日──
+EN: And so, on the day of Comiket---
+HB: E assim, no dia do Comiket---
+ES: Y así, en el día del Comiket---
+PT: E então, no dia da Comiket—
+ST: ok
+
+@11 fala id=2694 locutor=桐乃 alinh=id
+JP: は～い、新刊ありま～す。でも中身は、厨二病全開・イタイタしさ満載～
+EN: Kirino「Hi～, we're selling a new doujin～, However, the＿content is full of ramblings by a chuunibyou so it's＿pretty pitiful～」
+HB: Kirino「Olá～, estamos vendendo um novo doujin～, porém,＿o conteúdo está cheio de divagações de uma＿chuunibyou então é lamentável～」
+ES: 「Hola～, estamos vendiendo un doujin nuevo～, sin＿embargo, el contenido está lleno de divagaciones de＿una chuunibyou así que es bastante lamentable～」
+PT: Te～mos lançamento no～vo. Mas o conteúdo é chuunibyou no talo, cheio de vergonha alheia～
+ST: ok
+
+@12 fala id=2695 locutor=桐乃 alinh=id
+JP: あ、だけど絵はそれなりに見れるレベルかも～？
+EN: Kirino「Ah, however the drawings are still at a viewable＿level～?」
+HB: Kirino「Ah, porém os desenhos ainda estão em um nível＿visível～?」
+ES: 「Ah, sin embargo, los dibujos todavía están a un nivel＿visible～?」
+PT: Ah, mas os desenhos até que dão pra olhar, talvez～?
+ST: ok
+
+@13 fala id=2696 locutor=桐乃 alinh=id
+JP: そんなんでもよろしければ、どうぞ買ってってやってね～。この猫が喜ぶから♪
+EN: Kirino「If that's acceptable for you, then please do come＿and buy～. This cat will be really happy if you do～」
+HB: Kirino「Se isso for aceitável para você, por favor,＿venha e compre～. Esta gata ficará muito feliz se＿você fizer isso～」
+ES: 「Si eso te parece aceptable, entonces por favor ven＿y compra～. Esta gata estará realmente feliz si lo haces～」
+PT: Se mesmo assim estiver bom pra você, compra aí, vai～. Essa gata vai ficar feliz♪
+ST: ok
+
+@14 fala id=4810 locutor=黒猫 alinh=id
+JP: あなた……《貶：けな》すのか販促をするのか、どっちかになさいよ
+EN: Kuroneko「You... Are you here to put me down or to help＿promote my items?」
+HB: Kuroneko「Você... Você está aqui para me colocar no chão＿ou para ajudar a promover meus itens?」
+ES: 「Tú... ¿Estás aquí para humillarme o para ayudar＿a promocionar mis artículos?」
+PT: Você... decida-se: vai me depreciar ou divulgar?
+ST: ok
+
+@15 fala id=2697 locutor=桐乃 alinh=id
+JP: ええ？　《貶：けな》してなんかないっつの。ちゃんとした販促ですケド
+EN: Kirino「Oh? I'm not putting you down. I'm seriously helping＿you promote your items.」
+HB: Kirino「Oh? Eu não estou colocando você para baixo.＿Estou seriamente ajudando você a promover seus＿itens.」
+ES: 「¿Oh? No te estoy humillando. Estoy ayudándote seriamente＿a promocionar tus artículos.」
+PT: Hã? Não tô depreciando nada. É divulgação séria, tá.
+ST: ok
+
+@16 fala id=2698 locutor=桐乃 alinh=id
+JP: 騙されて買っちゃう人が出ないように、しっかりと売り物の説明をしているだけですぅ～
+EN: Kirino「I'm just hoping nobody gets scammed into buying,＿so I'm just explaining in detail what they're going to＿buy.」
+HB: Kirino「Só espero que ninguém seja enganado para comprar,＿então estou apenas explicando em detalhes o que＿eles vão comprar.」
+ES: 「Solo espero que nadie sea estafado al comprar, así＿que solo estoy explicando en detalle lo que van a comprar.」
+PT: Só tô explicando direitinho a mercadoria, pra ninguém acabar comprando enganado～
+ST: ok
+
+@17 fala id=4811 locutor=黒猫 alinh=id
+JP: へぇ？　売り物に対する中傷が販促になると思っているなんて、おめでたい頭ね。これがスイーツ（笑）というものかしら？
+EN: Kuroneko「Heh? Using slander to promote the things that I'm＿selling, congratulations on having such a brain. Is＿this what they call trend snobbishness?」
+HB: Kuroneko「Heh? Usando a calúnia para promover as coisas que＿estou vendendo, parabéns por ter um cérebro assim.＿É isso que eles chamam de esnobismo de tendência?」
+ES: 「¿Eh? Usando la calumnia para promocionar las cosas＿que vendo, felicitaciones por tener ese cerebro. ¿Es esto lo＿que llaman esnobismo de tendencias?」
+PT: Ah, é? Achar que difamar a mercadoria é divulgação... que cabecinha mais otimista. Isso é o que chamam de patricinha (risos)?
+NT: スイーツ（笑） = 'patricinha (risos)' (GLOSSARIO).
+ST: ok
+
+@18 fala id=2699 locutor=桐乃 alinh=id
+JP: こんなマンガを売りに出そうと思えるなんて。これだから厨二病は痛いんだっての
+EN: Kirino「To think you would want to sell such a manga. This＿is why chuunibyous are painful to be with.」
+HB: Kirino「E pensar que você gostaria de vender tal mangá.＿É por isso que é doloroso estar com chuunibyous.」
+ES: 「Pensar que querrías vender un manga así. Por esto es＿que las chuunibyous son dolorosas de soportar.」
+PT: Ter coragem de pôr um mangá desses à venda. É por isso que chuunibyou dá vergonha alheia.
+ST: ok
+
+@19 fala id=2700 locutor=桐乃 alinh=id
+JP: 中身は前から全っ然成長してないじゃん
+EN: Kirino「They just don't grow up mentally at all.」
+HB: Kirino「Eles simplesmente não crescem mentalmente.」
+ES: 「Simplemente no maduran mentalmente en absoluto.」
+PT: O conteúdo não evoluiu nadinha desde antes, né?
+NT: 中身 ambíguo (o conteúdo do mangá ou a própria Kuroneko); 'conteúdo' mantém a ambiguidade.
+ST: ok
+
+@20 fala id=17025 locutor=沙織 alinh=id
+JP: まあまあお二人とも……本日は喜ばしい祝いの日、仲が良いのはわかりますが、痴話喧嘩もほどほどに……
+EN: Saori「Now, now, the both of you... Today is such a＿delightful day, I know both of you are on good＿terms, but do have a limit on the lover's quarrel...」
+HB: Saori「Ora, ora, as duas... Hoje é um dia tão encantador,＿sei que vocês duas estão se dando bem, mas têm um＿limite para a briga de amantes...」
+ES: 「Ya, ya, ambas... Hoy es un día tan encantador, sé que＿ambas están en buenos términos, pero tengan un límite＿con la pelea de enamorados...」
+PT: Ora, ora, vocês duas... Hoje é um dia de alegre celebração; sei que se dão bem, mas moderem essa briga de namoradas...
+NT: 痴話喧嘩 = briga de namoradas (GLOSSARIO).
+ST: ok
+
+@25 narracao id=11810 alinh=id
+JP: 黒猫のマンガが完成して、この日を迎えて……ようやく、いつものメンバーの、いつもの日常が帰ってきた
+EN: Kuroneko completed her manga, Today... At last the＿usual member's daily routines are finally back.
+HB: Kuroneko completou seu manga, Hoje... Finalmente,＿as rotinas diárias habituais dos membros estão＿finalmente de volta.
+ES: Kuroneko completó su manga, hoy... Por fin las rutinas diarias＿de los miembros de siempre han vuelto.
+PT: Com o mangá da Kuroneko pronto e este dia chegando... enfim, o dia a dia de sempre, com a turma de sempre, voltou.
+ST: ok
+
+@26 narracao id=11811 alinh=id
+JP: はたからみてると、こいつらホントにいままでケンカしてたのかよ？　って、思っちまうけどな
+EN: In hindsight, have they really been fighting until＿now? It's what I've been wondering.
+HB: Em retrospectiva, elas realmente brigaram até agora?＿É o que eu tenho me perguntado.
+ES: En retrospectiva, ¿han estado realmente peleando hasta＿ahora? Es lo que he estado preguntándome.
+PT: Vendo de fora, dá até vontade de perguntar: "essas aí tavam mesmo brigando até agora?"
+NT: こいつら = as três (todas mulheres): 'essas aí'.
+ST: ok
+
+@27 narracao id=11812 alinh=id
+JP: そう思うくらい、ほんと～にいつも通りの光景だった
+EN: From what it appears, it truly feels like the usual＿scene.
+HB: Parece ser realmente a cena habitual.
+ES: Por lo que parece, realmente se siente como la escena＿de siempre.
+PT: Era uma cena tão, ma～s tão igual a sempre que dava pra pensar isso.
+ST: ok
+
+@28 narracao id=11813 alinh=id
+JP: ──ま、俺は『これ』を見るために頑張ってたってとこもあったからな
+EN: ...Well, I've worked so hard just for the sake of＿seeing this scene.
+HB: ...Bem, eu trabalhei tanto só para ver esta cena.
+ES: ...Bueno, he trabajado tan duro solo por el bien de ver esta＿escena.
+PT: —Bom, em parte, eu me esforcei justamente pra ver "isto".
+ST: ok
+
+@39 fala id=4812 locutor=黒猫 alinh=id
+JP: そういえば、あなたには言っておかなければならないことがあったわね
+EN: Kuroneko「By the way, I have something that I have to tell you.」
+HB: Kuroneko「A propósito, tenho algo que preciso lhe dizer.」
+ES: 「Por cierto, tengo algo que tengo que decirte.」
+PT: Por falar nisso, havia algo que eu precisava lhe dizer.
+ST: ok
+
+@40 fala id=11814 locutor=京介 alinh=id
+JP: えっ、なんだ？
+EN: Kyousuke「Huh, what is it?」
+HB: Kyousuke「Huh, o que é?」
+ES: 「¿Huh, qué es?」
+PT: Hã? O quê?
+ST: ok
+
+@46 fala locutor=黒猫 alinh=seq
+JP: ………………
+EN: Kuroneko「.........」
+HB: Kuroneko「.........」
+ES: 「.........」
+PT: ..................
+ST: ok
+
+@47 fala id=11815 locutor=京介 alinh=id
+JP: ……え？　わ、悪い、聞こえなかったんだが……もう一度言ってくれないか？
+EN: Kyousuke「...Ah? S-Sorry, I didn't quite hear you... could you say＿it once more?」
+HB: Kyousuke「...Ah? D-Desculpe, eu não ouvi direito...＿você poderia dizer mais uma vez?」
+ES: 「...¿Ah? L-Lo siento, no te escuché bien... ¿podrías decirlo＿una vez más?」
+PT: ......Hã? D-desculpa, não ouvi... pode repetir?
+ST: ok
+
+@53 fala id=4813 locutor=黒猫 alinh=id
+JP: もう一度？　……《莫：ば》《迦：か》を言わないで頂戴。あなたは千載一遇のチャンスを聞き逃したのよ
+EN: Kuroneko「Once more? Don't joke with me. You just missed the＿chance that only comes once in a lifetime.」
+HB: Kuroneko「Mais uma vez? Não brinque comigo. Você acabou＿de perder a chance que só aparece uma vez na＿vida.」
+ES: 「¿Una vez más? No bromees conmigo. Acabas de perder＿la oportunidad que solo llega una vez en la vida.」
+PT: Repetir? ......Não diga asneiras. Você deixou escapar uma chance única na vida.
+ST: ok
+
+@54 narracao id=7887 alinh=id
+JP: 黒猫はそんなことを言っちゃいたけど……態度から、黒猫の言った台詞が想像できた
+EN: Although that's what she's saying... From her＿expression, I could roughly guess what Kuroneko＿just said.
+HB: Embora seja isso que ela está dizendo... Por sua＿expressão, eu poderia adivinhar o que Kuroneko＿acabou de dizer.
+ES: Aunque eso es lo que está diciendo... Por su expresión, pude＿adivinar aproximadamente lo que Kuroneko acaba de decir.
+PT: A Kuroneko disse isso... mas, pela atitude dela, deu pra imaginar o que tinha dito.
+ST: ok
+
+@55 narracao id=7888 alinh=id
+JP: たしかに、照れ屋の黒猫が、もう一度なんて簡単に言ってくれるわけがないだろうな
+EN: For the shy Kuroneko, it is indeed not easy to＿repeat what she had just said.
+HB: Para a tímida Kuroneko, de fato não é fácil repetir＿o que ela acabou de dizer.
+ES: Para la tímida Kuroneko, de hecho no es fácil repetir lo＿que acaba de decir.
+PT: É, a envergonhada da Kuroneko não ia repetir assim tão fácil.
+ST: ok
+
+@56 fala id=11816 locutor=京介 alinh=id
+JP: 次はちゃんと聞きたいからな。これからも、頑張らせてもらうぜ
+EN: Kyousuke「I'll listen more carefully next time. Let's continue＿working hard from now on.」
+HB: Kyousuke「Vou ouvir com mais atenção da próxima vez.＿Vamos continuar trabalhando duro a partir de agora.」
+ES: 「Escucharé con más cuidado la próxima vez. Sigamos＿trabajando duro de ahora en adelante.」
+PT: É que, da próxima vez, quero ouvir direito. Daqui pra frente, vou continuar me esforçando.
+ST: ok
+
+@62 fala id=4814 locutor=黒猫 alinh=id
+JP: ……勝手にしなさい。気が向いたら、言ってあげるわ
+EN: Kuroneko「...Do as you please. I'll tell you again when I feel like＿it.」
+HB: Kuroneko「...Faça o que quiser. Eu lhe direi novamente＿quando me apetecer.」
+ES: 「...Haz lo que quieras. Te lo diré de nuevo cuando tenga＿ganas.」
+PT: ......Faça como quiser. Se me der vontade, eu digo.
+ST: ok
+
+@63 fala id=11817 locutor=京介 alinh=id
+JP: おう、よろしくな
+EN: Kyousuke「Yeah, I'm counting on you.」
+HB: Kyousuke「Sim, estou contando com você.」
+ES: 「Sí, cuento contigo.」
+PT: Tá, conto com isso.
+ST: ok
+
+@64 narracao id=7889 alinh=id
+JP: 黒猫が、言った言葉は……
+EN: That sentence Kuroneko said was...
+HB: Essa frase que Kuroneko disse foi...
+ES: Esa frase que dijo Kuroneko fue...
+PT: As palavras que a Kuroneko disse foram...
+ST: ok
+
+@76 fala id=4815 locutor=黒猫 alinh=id
+JP: ──ありがとう──
+EN: Kuroneko「---Thank you---」
+HB: Kuroneko「---Obrigada---」
+ES: 「---Gracias---」
+PT: —Obrigada—
+ST: ok
+
+@103 aviso alinh=seq
+JP: オプションに『ツーショット弾幕』が追加されました
+EN: "TwoShot Barrage" is now available in options
+HB: "TwoShot Barrage" is now available in options
+PT: "Comentários na Conversa a Dois" foi adicionado às Opções.
+ST: ok
+
+@105 aviso alinh=seq
+JP: オプションに『ツーショットヒント』が追加されました
+EN: "TwoShot Hint" is now available in options
+HB: "TwoShot Hint" is now available in options
+PT: "Dicas da Conversa a Dois" foi adicionado às Opções.
+ST: ok

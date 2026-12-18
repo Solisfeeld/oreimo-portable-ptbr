@@ -1,0 +1,337 @@
+# CENA _GSEN_0027E
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 赤城×京介×真壁
+EN: Akagi x Kyousuke x Makabe
+ES: Akagi X Kyousuke X Makabe
+PT: Akagi × Kyousuke × Makabe
+NT: Final de anos depois: Kyousuke e Akagi (1 ano de cursinho + faculdade) e Makabe já adultos, recém-contratados. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@10 narracao alinh=seq
+JP: いま思えば、あのときが俺と瀬菜の関係のピークだったのかもしれない。
+EN: Looking back on what happened, my relationship＿with Sena might have peaked then.
+PT: Pensando agora, talvez aquele tenha sido o auge da minha relação com a Sena.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@13 narracao alinh=seq
+JP: 結局、おっぱいカウントダウンは止まったまま。＿あれから最後の１カウントを進ませるには至っていない。
+EN: In the end, the breast countdown stopped. Since＿then the timer has been stuck at 1.
+PT: No fim das contas, a contagem regressiva dos peitos continuou parada. Desde então, não consegui avançar esse último ponto da contagem.
+NT: V4 integrada em 08/11 (autorização de integração do Mike; parecer editorial da IA: APROVAR_V4); restaurada completa pelo patch 7 da A6 em 06/12 (AG12); grupo das 303 reservadas — revisão humana pendente; ST ausente por omissão do script da integração V4, regularizado como rev1 em 07/12 por decisão do Mike (NÃO é aprovação editorial)
+ST: rev1
+
+@15 narracao alinh=seq
+JP: 結局、おっぱいカウントダウンは止まったまま。＿あれからカウントを進ませるには至っていない。
+EN: In the end, the breast countdown stopped. Since＿then, there wasn't any progress made.
+PT: No fim das contas, a contagem regressiva dos peitos continuou parada. Desde então, não consegui avançar a contagem.
+NT: V4 integrada em 08/11 (autorização de integração do Mike; parecer editorial da IA: APROVAR_V4); restaurada completa pelo patch 7 da A6 em 06/12 (AG12); grupo das 303 reservadas — revisão humana pendente; ST ausente por omissão do script da integração V4, regularizado como rev1 em 07/12 por decisão do Mike (NÃO é aprovação editorial)
+ST: rev1
+
+@16 narracao alinh=seq
+JP: そして、現在の俺は……。
+EN: And right now, I'm...
+ES: Y ahora mismo, estoy...
+PT: E o meu presente é......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@19 fala id=14479 locutor=京介 alinh=id
+JP: まさか俺たちが同期入社とは思わなかったよなあ……
+EN: Kyousuke「I never thought we would be joining the same＿company at the same time...」
+PT: Nunca imaginei que a gente fosse entrar na empresa na mesma turma......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@20 fala id=14592 locutor=真壁 alinh=id
+JP: それは僕のセリフですよ。お二人は前から仲が良かったみたいですけど、そこに僕が加わることになるなんて
+EN: Makabe「That's what I should be saying. You two knew each＿other from way back, but here I am, the new＿addition.」
+PT: Quem devia dizer isso sou eu. Vocês dois já eram amigos de antes, mas eu ia acabar entrando no meio, quem diria.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@21 fala id=13248 locutor=赤城 alinh=id
+JP: そうは言うけど、俺たちゲーム制作つながりで一緒にいるわけだろ？　意外って言えば俺のほうが意外だよ。なんで一緒にいるんだか
+EN: Akagi「You say that, but we were together when we made that＿game, right? If we're talking unexpected, I'm the odd one＿out here. Why am I here with you guys?」
+PT: Você fala isso, mas a gente tá junto por causa de fazer jogos, né? Se é pra falar de surpresa, o surpreso sou eu. Por que é que a gente tá junto?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@22 fala id=14480 locutor=京介 alinh=id
+JP: ま、腐れ縁ってやつだろーな……
+EN: Kyousuke「Well, call it an undesirable but inseperable＿friendship...」
+PT: Bom, deve ser aquela amizade que ninguém consegue largar......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@23 narracao alinh=seq
+JP: あれから数年後──。
+EN: It had been a few years after that incident.
+ES: Habían pasado unos cuantos años desde aquel incidente.
+PT: Alguns anos depois daquilo—.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 narracao alinh=seq
+JP: 俺、赤城のふたりは当然のように一浪後、同じ大学へ進学。
+EN: It took us another year's attempt, but Akagi and I＿got into the same university.
+PT: Eu e o Akagi, como era de esperar, passamos um ano de cursinho e entramos na mesma faculdade.
+NT: 一浪 = um ano de cursinho após não passar no vestibular; 現役 (@25) = passou de primeira. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 narracao alinh=seq
+JP: そこで偶然、たまたま同じ大学を受けていた現役の真壁くんと再会し、なんとなく流れでゲームを作り続け……、この度なんとゲーム会社に就職することになったのだ。
+EN: Then, by chance, we met Makabe there, somehow it＿led to us making games again... We even ended up＿getting a job at the same game company.
+PT: Lá, por acaso, reencontramos o Makabe-kun, que tinha prestado a mesma faculdade e passado de primeira, continuamos fazendo jogos meio no embalo...... e agora, acredite, fomos contratados por uma empresa de games.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@26 fala id=14593 locutor=真壁 alinh=id
+JP: 本当は、部長も加えて４人のチームでここにいたかったんですけどね
+EN: Makabe「I wished the President was here to make the team＿out of the four of us, though.」
+PT: Na verdade, eu queria que a gente estivesse aqui como uma equipe de quatro, com o presidente do clube também.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=14481 locutor=京介 alinh=id
+JP: ああ……。まさかあの人、この期に及んでまだ留年してるとは思わなかったぜ……
+EN: Kyousuke「Yeah... I never thought he would still be repeating＿the same year yet again...」
+PT: É...... Nunca imaginei que aquela pessoa, a essa altura, ainda estivesse repetindo de ano......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 narracao alinh=seq
+JP: もはやゲー研の生き仏扱いされてるらしいけど……。
+EN: I heard he's known as the Game Research Club's＿Living Buddha now...
+PT: Parece que, no clube de games, ele já é tratado como uma lenda viva......
+NT: 生き仏 ('buda vivo') → 'lenda viva'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@29 fala id=13249 locutor=赤城 alinh=id
+JP: でもよ、俺達だけでも入社できたのは良かったよな
+EN: Akagi「But hey, it's still awesome that the three of us＿secured a job here.」
+PT: Mas, olha, foi bom pelo menos a gente ter entrado, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@30 fala id=14482 locutor=京介 alinh=id
+JP: そうだな。いまだにおまえがなんの役に立つのかはわかんないけど
+EN: Kyousuke「Yeah. Even though I still have no idea what you do＿when it comes to work.」
+PT: É. Até hoje eu não sei pra que você serve, mas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 narracao alinh=seq
+JP: クリエイティブなことはからっきしなんだよな、こいつ。相変わらず。
+EN: He's not the creative type. In fact, he's the same as＿ever.
+PT: Pra coisa criativa ele não leva o menor jeito. Igualzinho a sempre.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 fala id=13250 locutor=赤城 alinh=id
+JP: そりゃおまえ、ゲーム会社でも営業の人間ってのは体力勝負だろ？　俺は見た目もいいし、きっと重宝される！
+EN: Akagi「Yeah well, even in game companies, people are＿tested on their stamina. I'm so handsome. They'll＿surely treasure me!」
+PT: Ora, mesmo numa empresa de games, o pessoal de vendas depende de disposição, né? E eu ainda tenho boa aparência; com certeza vão me valorizar!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 fala id=14483 locutor=京介 alinh=id
+JP: 自分で『見た目もいい』とか、言うかね普通
+EN: Kyousuke「Normally people don't describe themselves as "I'm＿so handsome".」
+PT: Quem é que diz "tenho boa aparência" de si mesmo, normalmente?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 fala id=14594 locutor=真壁 alinh=id
+JP: まあまあ、それは事実でもありますし……あははは……
+EN: Makabe「Well I mean, it's true... ahahaha...」
+ES: 「Bueno, es que es verdad... ajajaja...」
+PT: Calma, calma, também não deixa de ser verdade...... ahahaha......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 narracao alinh=seq
+JP: 部室ではツッコミ役として活躍していた真壁くんだが、俺達の間に入るときは、一種の緩衝材のような役割も果たしてくれる。
+EN: Makabe was the one who made retorts back at the＿Game Research Club, but when he interjects＿nowadays, he works as a buffer.
+PT: No clube, o Makabe-kun brilhava como o que corta as bobagens, mas, quando fica entre nós dois, também faz o papel de uma espécie de amortecedor.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 narracao alinh=seq
+JP: この三人組、案外悪くねーのかもしれねえな。
+EN: The three of us may actually work pretty well＿together.
+PT: Até que esse trio pode não ser tão ruim assim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 fala id=13251 locutor=赤城 alinh=id
+JP: よーし！　これから俺たちの職場としてよろしく頼むぜ、バンダイナムコゲームスさん！！！
+EN: Akagi「Alright! I look forward to working with everyone＿here at Bandai Namco Games!!!」
+PT: Muito bem! A partir de hoje, conto com você como nosso local de trabalho, Bandai Namco Games!!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 fala id=14484 locutor=京介 alinh=id
+JP: 会社の前で叫ぶなよ、変なやつだと思われるだろ！
+EN: Kyousuke「Stop making a scene in front of the company, they'll＿think you're weird!」
+PT: Não grita na frente da empresa, vão achar que você é doido!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@39 fala id=14595 locutor=真壁 alinh=id
+JP: 僕ら三人、これからこの会社でうまくやっていけるんですかね……？
+EN: Makabe「I wonder if we'll get along within the company...」
+ES: 「Me pregunto si nos llevaremos＿bien dentro de la empresa...」
+PT: Será que a gente três vai se dar bem nesta empresa......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 fala id=14485 locutor=京介 alinh=id
+JP: なんとかなるんじゃねーのかなあ……。ま、やるだけやろうぜ
+EN: Kyousuke「We'll manage somehow, as usual... Well, let's put in＿our best effort.」
+PT: Acho que dá pra levar...... Bom, vamos fazer o que der.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@41 narracao alinh=seq
+JP: そんな返事を真壁くんにしつつ、俺の心は静かに燃えていた。
+EN: As I was replying to Makabe, I was silently getting＿fired up.
+PT: Enquanto respondia isso ao Makabe-kun, o meu coração ardia em silêncio.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@42 narracao alinh=seq
+JP: 俺は……俺はこの会社で、ゲーム研で果たせなかった夢を叶えるぞ。
+EN: I will... I must accomplish the dream I couldn't at＿the Game Research Club, right in this very＿company.
+PT: Eu...... eu vou realizar nesta empresa o sonho que não consegui realizar no clube de games.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 narracao alinh=seq
+JP: 俺はバンダイナムコゲームスで……。
+EN: Here at Bandai Namco Games...
+ES: Aquí en Bandai Namco Games...
+PT: Na Bandai Namco Games, eu vou......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@44 narracao alinh=seq
+JP: 歴史に残るような、巨乳メガネのギャル満載のＲＰＧを作ってやる！！！
+EN: I'll make the RPG filled with big-breasted＿glasses-wearing girls that will go down in history!
+PT: fazer um RPG lotado de garotas de óculos e peitões, que vai entrar pra história!!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@48 narracao alinh=seq
+JP: ──と、決意を高めていたその時、物陰から彼女が見ていたことを、俺はまだ知らない──。
+EN: While I steeled myself, there was a girl hidden in＿cover watching this scene unfold, someone I wasn't＿yet aware of.
+PT: —Enquanto eu reforçava a minha determinação, eu ainda não sabia que ela estava olhando de um canto escondido—.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@53 fala id=15115 locutor=瀬菜 alinh=id
+JP: うわ、三角関係がそのまま三両連結にクラスチェンジ！？
+EN: Sena「Wow, a school love triangle changing into a＿three-way relationship!?」
+PT: Uau, o triângulo amoroso fez class change pra trenzinho de três vagões!?
+NT: 三両連結 = trem de três vagões (o trio); クラスチェンジ → 'class change' (jargão de RPG). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@54 fala id=15116 locutor=瀬菜 alinh=id
+JP: お兄ちゃんと高坂先輩の仲に、真壁先輩が割り込んで……まさか全員同じ会社に入るなんて……！
+EN: Sena「Onii-chan and Kousaka-senpai having Makabe-senpai＿wedged in the middle... I never thought they would＿all enter the same company...!」
+PT: O Makabe-senpai se metendo entre o meu irmão e o Kousaka-senpai...... e todo mundo entrando na mesma empresa......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@55 fala id=15117 locutor=瀬菜 alinh=id
+JP: どっ、どうしよう……お兄ちゃんと高坂先輩が、スーツ姿で社内恋愛とかしてたらどうしよう……？
+EN: Sena「W-What should I do... What if Onii-chan and＿Kousaka-senpai ended up making love in the＿company, in their uniforms...?」
+PT: E-e agora...... e se o meu irmão e o Kousaka-senpai tiverem um romance no escritório, de terno......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@56 fala id=15118 locutor=瀬菜 alinh=id
+JP: 真壁先輩が、歓迎会で男性社員全員に可愛がられちゃったらどうしよう……っ！！
+EN: Sena「And Makabe-senpai getting all the affection of the＿entire male staff during the welcome party...!!」
+PT: E se o Makabe-senpai virar o queridinho de todos os funcionários homens na festa de boas-vindas......!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@57 fala id=15119 locutor=瀬菜 alinh=id
+JP: ……楽しそうだなー……あたしもバンナムに入社しようかな……
+EN: Sena「...It looks so fun... Maybe I'll enter this BanNamu＿company too...」
+PT: ......Parece divertido...... será que eu também entro na Bannam......
+NT: バンナム = apelido de Bandai Namco → 'Bannam'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@58 fala id=14486 locutor=京介 alinh=id
+JP: よし、それじゃあ行くか！
+EN: Kyousuke「Okay, let's go!」
+ES: 「Bien, vamos!」
+PT: Certo, então, vamos lá!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@59 fala id=14596 locutor=真壁 alinh=id
+JP: はい
+EN: Makabe「Okay.」
+ES: 「Bien.」
+PT: Vamos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@60 fala id=13252 locutor=赤城 alinh=id
+JP: おう
+EN: Akagi「Yeah.」
+ES: 「Sí.」
+PT: Bora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=15120 locutor=瀬菜 alinh=id
+JP: うひひひひ
+EN: Sena「Uhihihihi...」
+ES: 「Uhihihihi...」
+PT: Uhihihihi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 narracao alinh=seq
+JP: ん？＿なんかいま、雑音が混ざってなかったか？
+EN: Huh? What's with that strange noise just now?
+ES: Eh? Qué es ese ruido extraño de recién?
+PT: Hm? Agora não teve um barulho estranho no meio?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@63 narracao alinh=seq
+JP: まあ気のせいだ──とりあえず。
+EN: Probably just my imagination. At any rate...
+ES: Probablemente solo sea mi imaginación. En fin...
+PT: Bom, deve ser impressão—por enquanto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@64 narracao alinh=seq
+JP: おれたちのたたかいは、これからだ──！！
+EN: Our battle starts now!!
+ES: Nuestra batalla comienza ahora!!
+PT: A NOSSA LUTA SÓ ESTÁ COMEÇANDO——!!
+NT: Paródia do final de mangá cancelado (おれたちのたたかいはこれからだ), em hiragana → MAIÚSCULAS. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@80 narracao alinh=seq
+JP: ｛110：『俺の就職先がバンダイナムコゲームスのわけがない』｝＿｛135：完！！｝
+EN: ｛110："My job can't be at Bandai Namco＿Games"｝＿｛135：The End!!｝
+PT: ｛110："Não tem como eu entrar＿na Bandai Namco Games"｝＿｛135：FIM!!｝
+NT: Paródia do título da série (Disco 1: 'Não tem como...'); comandos de escala mantidos. 'FIM!!' sozinho na última linha de propósito, como 完 no JP (ORFA aceita). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 narracao alinh=seq
+JP: 高坂京介先生の次回作にご期待ください！
+EN: Please look forward to Kousaka Kyousuke-sensei's＿next work!
+PT: Aguardem a próxima obra de Kousaka Kyousuke-sensei!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

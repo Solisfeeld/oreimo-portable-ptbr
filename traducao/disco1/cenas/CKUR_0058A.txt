@@ -1,0 +1,380 @@
+# CENA CKUR_0058A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・電脳都市の喧噪
+EN: Kuroneko Route · The Noise of the Cyber City
+HB: Rota Kuroneko · O Barulho da Cidade Cibernética
+ES: Ruta de Kuroneko · El Ruido De La Ciudad Cibernética
+PT: Rota Kuroneko · O alvoroço da cidade eletrônica
+ST: ok
+
+@22 fala id=5057 locutor=黒猫 alinh=id
+JP: しっかりして頂戴。今言ったばかりのことでしょう？
+EN: Kuroneko「Pull yourself together. Didn't I just talk about＿those?」
+HB: Kuroneko「Controle-se. Eu não acabei de falar sobre isso?」
+ES: 「Recupérate. ¿No acabo de hablar de esas?」
+PT: Tenha dó. Eu acabei de falar, não?
+ST: ok
+
+@28 fala id=5058 locutor=黒猫 alinh=id
+JP: 仮にも受験生なのに、随分お粗末な記憶力なのね
+EN: Kuroneko「You're a student preparing for entrance exams and＿yet, your memory is shockingly poor.」
+HB: Kuroneko「Você é um estudante se preparando para os exames＿de admissão e, no entanto, sua memória é＿surpreendentemente pobre.」
+ES: 「Eres un estudiante preparándose para los exámenes＿de ingreso y aun así, tu memoria es sorprendentemente mala.」
+PT: Logo você, vestibulando, com uma memória tão fraca.
+ST: ok
+
+@34 fala id=5059 locutor=黒猫 alinh=id
+JP: ……それで私に構っていて本当にいいのかしら？　勉強はしなくていいの？
+EN: Kuroneko「...Furthermore, do you really have the time to be＿concerned for me? Do you not need to study?」
+HB: Kuroneko「...Além disso, você realmente tem tempo para se＿preocupar comigo? Você não precisa estudar?」
+ES: 「...Además, ¿de verdad tienes tiempo para preocuparte＿por mí? ¿No necesitas estudiar?」
+PT: ......E tudo bem mesmo ficar se ocupando comigo? Não precisa estudar?
+ST: ok
+
+@36 narracao id=7541 alinh=id
+JP: くっ……イタイところを突いてきやがる……！
+EN: Guh... Rubbing salt on the wound...!
+HB: Guh... Esfregando sal na ferida...!
+ES: Guh... Restregándome la sal en la herida...!
+PT: Urgh... tocou na ferida...!
+ST: ok
+
+@37 narracao id=7542 alinh=id
+JP: だからと言って、ここで引くわけにはいかねーしな……
+EN: Still, there's no turning back now...
+HB: Ainda assim, não há como voltar atrás agora...
+ES: Aun así, ya no hay vuelta atrás...
+PT: Mas nem por isso posso recuar agora...
+ST: ok
+
+@43 fala id=5060 locutor=黒猫 alinh=id
+JP: ……まあ、そんなことを言ってあなたを困らせても、仕方ないわね
+EN: Kuroneko「...Well, I guess it's inevitable that you'd be troubled＿after saying that.」
+HB: Kuroneko「...Bem, acho que é inevitável que você fique＿preocupado depois de dizer isso.」
+ES: 「...Bueno, supongo que es inevitable que estés preocupado＿después de decir eso.」
+PT: ......Bem, deixá-lo em apuros com isso não adianta nada.
+ST: ok
+
+@44 narracao id=7544 alinh=id
+JP: ほ……た、助かった……
+EN: Oh... Sa-Saved...
+HB: Oh... S-Salvo...
+ES: Oh... S-Salvado...
+PT: Ufa... e-escapei...
+ST: ok
+
+@45 fala id=15420 locutor=京介 alinh=id
+JP: でも、おまえってやっぱすげーんだな。ゲームとか漫画のことだけじゃなくて、専門用語にも詳しいし……
+EN: Kyousuke「But, you really are impressive. Not only about＿games and manga, but you're also knowledgeable＿about specific terminology.」
+HB: Kyousuke「Mas, você realmente é impressionante. Não apenas＿em relação a jogos e mangá, mas você também conhece＿terminologias específicas.」
+ES: 「Pero, de verdad eres impresionante. No solo sobre juegos＿y manga, sino que también sabes de terminología específica.」
+PT: Mas você é incrível mesmo. Não sabe só de jogo e mangá, conhece até termo técnico...
+ST: ok
+
+@51 fala id=5061 locutor=黒猫 alinh=id
+JP: 専門用語……エルゴノミクスのこと？
+EN: Kuroneko「Specific terminology...? Are you referring to＿ergonomics?」
+HB: Kuroneko「Terminologia específica...? Você está se referindo＿a ergonomia?」
+ES: 「¿Terminología específica...? ¿Te refieres a la ergonomía?」
+PT: Termo técnico... ergonomia?
+ST: ok
+
+@53 fala id=15421 locutor=京介 alinh=id
+JP: ちっちっ！　勘違いするなよ、黒猫。俺は今この時間だって、頭の中で英単語を反復してるんだ
+EN: Kyousuke「Tch tch. Don't get the wrong idea, Kuroneko. Right＿now, my head is filled with English vocabulary.」
+HB: Kyousuke「Tch tch. Não entenda mal, Kuroneko. Agora mesmo,＿minha cabeça está cheia de vocabulário em inglês.」
+ES: 「Tch tch. No te hagas una idea equivocada, Kuroneko. Ahora＿mismo, mi cabeza está llena de vocabulario en inglés.」
+PT: Tsc, tsc! Não me entenda mal, Kuroneko. Até agora, neste momento, eu tô repetindo vocabulário de inglês na cabeça.
+ST: ok
+
+@54 fala id=15422 locutor=京介 alinh=id
+JP: だから今のあれは、俺の頭に入ってこなかったってわけ
+EN: Kyousuke「That's the only reason I didn't remember that word＿earlier.」
+HB: Kyousuke「Essa é a única razão pela qual não me lembrei＿dessa palavra antes.」
+ES: 「Esa es la única razón por la que no recordé esa palabra＿antes.」
+PT: Por isso aquilo de agora há pouco não entrou na minha cabeça.
+ST: ok
+
+@60 fala id=5062 locutor=黒猫 alinh=id
+JP: フン…………まあ、いいでしょう
+EN: Kuroneko「Hmph... Well, that's fine then.」
+HB: Kuroneko「Hmph... Bem, tudo bem então.」
+ES: 「Hmph... Bueno, eso está bien entonces.」
+PT: Hmph............ bem, que seja.
+ST: ok
+
+@61 narracao id=7545 alinh=id
+JP: ふぅ……なんとか誤魔化せたみたいだ……
+EN: Phew... looks like I somehow managed to dodge that＿question...
+HB: Ufa... parece que de alguma forma consegui me＿esquivar dessa pergunta...
+ES: Phew... parece que de alguna manera logré esquivar esa＿pregunta...
+PT: Ufa... parece que consegui disfarçar...
+ST: ok
+
+@62 fala id=15423 locutor=京介 alinh=id
+JP: それより、そんな難しい言葉をすいすい言えるおまえって、やっぱすげえと思うよ
+EN: Kyousuke「But still, being able to pronounce those difficult＿words so flawlessly, you sure are incredible.」
+HB: Kyousuke「Mas ainda assim, sendo capaz de pronunciar essas＿palavras difíceis com tanta perfeição, você com＿certeza é incrível.」
+ES: 「Pero aun así, poder pronunciar esas palabras difíciles tan＿impecablemente, seguro que eres increíble.」
+PT: Mas, sério, você soltar umas palavras difíceis dessas assim, de boa, é incrível.
+ST: ok
+
+@68 fala id=5063 locutor=黒猫 alinh=id
+JP: エルゴノミクスのこと？
+EN: Kuroneko「Are you referring to ergonomics?」
+HB: Kuroneko「Você está se referindo a ergonomia?」
+ES: 「¿Te refieres a la ergonomía?」
+PT: Ergonomia?
+ST: ok
+
+@71 fala id=11102 locutor=京介 alinh=id
+JP: そうそう、それ。よくそういう知識があるよな
+EN: Kyousuke「Right right, that. You sure are knowledgeable!」
+HB: Kyousuke「Certo, isso mesmo. Com certeza você tem＿conhecimento!」
+ES: 「Sí sí, esa. ¡Seguro que eres conocedora!」
+PT: Isso, isso. Como você sabe essas coisas, hein.
+ST: ok
+
+@77 fala id=4162 locutor=黒猫 alinh=id
+JP: より良い創作をするためには、知識と、より良い道具が必要なのよ
+EN: Kuroneko「In order to bring out even greater works, one must＿have the knowledge and even better tools.」
+HB: Kuroneko「Para realizar trabalhos ainda maiores, é preciso＿ter o conhecimento e ferramentas ainda melhores.」
+ES: 「Para poder sacar obras incluso mejores, uno debe tener＿el conocimiento y también mejores herramientas.」
+PT: Para criar algo melhor, é preciso conhecimento e ferramentas melhores.
+ST: ok
+
+@78 fala id=11103 locutor=京介 alinh=id
+JP: ナントカ筆を選ばずって言うじゃねーか
+EN: Kyousuke「Didn't you say you wanted to choose that whatever＿pen?」
+HB: Kyousuke「Você não disse que queria escolher aquela caneta＿qualquer?」
+ES: 「¿No dijiste que querías elegir ese lápiz lo que sea?」
+PT: Mas não tem aquele ditado do mestre-não-sei-o-quê que não escolhe o pincel?
+NT: ナントカ筆を選ばず = 弘法筆を選ばず (o mestre não escolhe o pincel); Kyousuke esquece o nome.
+ST: ok
+
+@84 fala id=4163 locutor=黒猫 alinh=id
+JP: 私はそこまで道を究めた訳じゃないから
+EN: Kuroneko「I haven't reached such a high level yet.」
+HB: Kuroneko「Ainda não cheguei a um nível tão alto.」
+ES: 「Todavía no he llegado a un nivel tan alto.」
+PT: Eu ainda não cheguei a dominar o caminho a esse ponto.
+ST: ok
+
+@85 fala id=11104 locutor=京介 alinh=id
+JP: それがエルナントカか
+EN: Kyousuke「So that's why you want that ergo-something.」
+HB: Kyousuke「Então é por isso que você quer essa＿ergo-alguma-coisa.」
+ES: 「Por eso quieres esa ergo-cosa.」
+PT: Por isso a tal da ergo-não-sei-o-quê.
+ST: ok
+
+@87 fala id=4164 locutor=黒猫 alinh=id
+JP: そう。例えば、線一本引く場合でも、力の入れ処を間違えたらすぐ線がよれてしまうの
+EN: Kuroneko「That's right, for example, if someone puts too much＿pressure while tracing a line, it'll end up crooked.」
+HB: Kuroneko「Isso mesmo, por exemplo, se alguém colocar muita＿pressão ao traçar uma linha, ela vai acabar torta.」
+ES: 「Así es, por ejemplo, si alguien ejerce demasiada presión＿al trazar una línea, terminará torcida.」
+PT: Isso. Por exemplo, até para traçar uma só linha, se você errar onde pôr a força, a linha entorta na hora.
+ST: ok
+
+@88 fala id=4165 locutor=黒猫 alinh=id
+JP: それを、人間工学に基づいたペンを使った場合、そのミスをカバーできる可能性が高まる
+EN: Kuroneko「If you do that using an ergonomic pen, it's easier＿to rectify that kind of mistake.」
+HB: Kuroneko「Se você fizer isso usando uma caneta ergonômica,＿será mais fácil corrigir esse tipo de erro.」
+ES: 「Si haces eso usando un lápiz ergonómico, es más fácil＿corregir ese tipo de error.」
+PT: Usando uma caneta baseada em ergonomia, a chance de compensar esse erro aumenta.
+ST: ok
+
+@89 fala id=11105 locutor=京介 alinh=id
+JP: そこまでするために、そういう知識が必要なんだな。すげー……
+EN: Kyousuke「So you even need to know that kind of stuff...＿Impressive...」
+HB: Kyousuke「Então você precisa saber até esse tipo de coisas...＿Impressionante...」
+ES: 「Así que hasta necesitas saber ese tipo de cosas...＿Impresionante...」
+PT: Pra chegar nesse nível, precisa desse conhecimento todo, é. Incrível...
+ST: ok
+
+@95 fala id=4166 locutor=黒猫 alinh=id
+JP: ……そんなことないわ
+EN: Kuroneko「...That's not true.」
+HB: Kuroneko「...Isso não é verdade.」
+ES: 「...Eso no es verdad.」
+PT: ......Não é para tanto.
+ST: ok
+
+@96 narracao id=7546 alinh=id
+JP: あれ？　もしかして今、悪くない雰囲気になってる？
+EN: Oh? Doesn't it seem like the mood now is pretty＿good?
+HB: Ah? Não parece que o clima agora melhorou?
+ES: ¿Oh? ¿No parece que el ambiente ahora está bastante bien?
+PT: Ué? Será que o clima agora tá bom?
+ST: ok
+
+@97 narracao id=7547 alinh=id
+JP: このまま行けば、黒猫との仲が回復するかも……
+EN: I could probably make up with Kuroneko if this＿keeps up...
+HB: Eu provavelmente poderia fazer as pazes com＿Kuroneko se isso continuar...
+ES: Probablemente podría reconciliarme con Kuroneko si esto＿continúa...
+PT: Se continuar assim, talvez eu faça as pazes com a Kuroneko...
+ST: ok
+
+@103 fala id=4167 locutor=黒猫 alinh=id
+JP: 結局、創造活動をするということは、ただ絵や文章を作るだけじゃ駄目なの
+EN: Kuroneko「In the end, creative works aren't just about＿pictures and words.」
+HB: Kuroneko「Afinal, trabalhos criativos não são apenas＿imagens e palavras.」
+ES: 「Al final, las obras creativas no son solo imágenes＿y palabras.」
+PT: No fim das contas, fazer atividade criativa não é só produzir desenhos ou textos.
+ST: ok
+
+@109 fala id=4168 locutor=黒猫 alinh=id
+JP: 不意のトラブルに備えて、常にハードディスクにはデフラグと最適化、エラーチェック──
+EN: Kuroneko「To prevent unexpected trouble from happening,＿defragging, optimizing and frequent error checks＿must be performed on the hard-drive.」
+HB: Kuroneko「Para evitar que problemas inesperados aconteçam, a＿desfragmentação, a otimização e as verificações＿frequentes de erros devem ser feitas no disco rígido.」
+ES: 「Para evitar que ocurran problemas inesperados, se debe＿desfragmentar, optimizar y hacer chequeos frecuentes＿de errores en el disco duro.」
+PT: Para se prevenir contra problemas inesperados, é preciso sempre desfragmentar e otimizar o disco rígido, verificar erros—
+ST: ok
+
+@110 fala id=4169 locutor=黒猫 alinh=id
+JP: いらないレジストリの整理にウィルスとスパイウェア対策
+EN: Kuroneko「Getting rid of unused programs and files while＿removing viruses and spyware.」
+HB: Kuroneko「Livrando-se de programas e arquivos não utilizados＿e removendo vírus e spyware.」
+ES: 「Deshacerse de programas y archivos sin usar mientras＿se eliminan virus y spyware.」
+PT: limpar o registro do que não serve, proteger contra vírus e spyware,
+ST: ok
+
+@111 fala id=4170 locutor=黒猫 alinh=id
+JP: アップデートによるＯＳとドライバの更新、端末、ＵＳＢ系端末、サーバなど最低三重のバックアップの用意も必要
+EN: Kuroneko「Updating the OS as well as drivers, terminals, USB＿thumbdrives, servers and such should also be＿backed up at least three times.」
+HB: Kuroneko「Atualizar o sistema operacional, bem como drivers,＿terminais, pendrives USB, servidores e outros,＿também devem ter backup pelo menos três vezes.」
+ES: 「Actualizar el SO así como los drivers, terminales, memorias＿USB, servidores y demás también deberían respaldarse＿al menos tres veces.」
+PT: atualizar o sistema operacional e os drivers, e preparar no mínimo três backups: no computador, em USB, em servidor...
+ST: ok
+
+@112 fala id=4171 locutor=黒猫 alinh=id
+JP: それらは完成度に直接関係ないかもしれない、でも大きく影響される事もあるの
+EN: Kuroneko「Although there isn't any direct connection with the＿creation progress, it can still have a huge impact.」
+HB: Kuroneko「Embora não haja nenhuma conexão direta com o＿progresso da criação, ainda pode ter um grande＿impacto.」
+ES: 「Aunque no hay una conexión directa con el proceso＿de creación, aún puede tener un gran impacto.」
+PT: Isso talvez não tenha relação direta com a qualidade da obra, mas pode afetá-la muito.
+ST: ok
+
+@113 fala id=4172 locutor=黒猫 alinh=id
+JP: それにも増して──
+EN: Kuroneko「There are also...」
+HB: Kuroneko「Há também...」
+ES: 「También hay...」
+PT: E, além disso—
+ST: ok
+
+@114 fala id=11106 locutor=京介 alinh=id
+JP: わ、わかった、もういいから
+EN: Kyousuke「I-I get it, that's enough.」
+HB: Kyousuke「E-eu entendi, isso é o suficiente.」
+ES: 「Y-Ya entiendo, es suficiente.」
+PT: T-tá bom, já entendi, chega.
+ST: ok
+
+@120 fala id=4173 locutor=黒猫 alinh=id
+JP: まだ説明の半分も行ってないのだけど
+EN: Kuroneko「I haven't even explained half of it.」
+HB: Kuroneko「Eu não expliquei nem metade disso.」
+ES: 「Ni siquiera he explicado la mitad.」
+PT: Ainda não expliquei nem metade.
+ST: ok
+
+@121 fala id=11107 locutor=京介 alinh=id
+JP: いやもう……はは。やっぱ、おまえには《つ：・》《い：・》《て：・》《け：・》《ね：・》《ー：・》《わ：・》……
+EN: Kyousuke「No that's... haha. I can't keep up with you...」
+HB: Kyousuke「Não, isso é... haha. não consigo te acompanhar...」
+ES: 「No, eso es... jaja. No puedo seguirte el ritmo...」
+PT: Não, chega... haha. Eu não consigo mesmo te acompanhar...
+NT: ついてけねーわ com pontos de ênfase: a frase fere a Kuroneko (@124) — ela vai embora em @133.
+ST: ok
+
+@124 fala id=4174 locutor=黒猫 alinh=id
+JP: ！！
+EN: Kuroneko「!!」
+HB: Kuroneko「!!」
+ES: 「!!」
+PT: !!
+ST: ok
+
+@125 fala id=11108 locutor=京介 alinh=id
+JP: こりゃ、俺も勉強しなきゃわかんねーな……
+EN: Kyousuke「Looks like I'll have to read up on it...」
+HB: Kyousuke「Parece que vou ter que ler sobre isso...」
+ES: 「Parece que tendré que informarme sobre eso...」
+PT: Pra entender isso, eu ia ter que estudar também...
+ST: ok
+
+@127 fala id=11109 locutor=京介 alinh=id
+JP: とにかく、買い物だ。それにしても沙織遅えなー……
+EN: Kyousuke「In short, we'll buy the stuff first. At any rate, Saori＿is sure slow...」
+HB: Kyousuke「Resumindo, vamos comprar as coisas primeiro.＿De qualquer forma, Saori com certeza é lenta...」
+ES: 「En resumen, compremos las cosas primero. En cualquier＿caso, Saori es segura que lenta...」
+PT: Enfim, primeiro as compras. Mas como a Saori demora...
+ST: ok
+
+@133 fala id=4175 locutor=黒猫 alinh=id
+JP: 帰るわ
+EN: Kuroneko「I'm going home.」
+HB: Kuroneko「Eu estou indo para casa.」
+ES: 「Me voy a casa.」
+PT: Vou para casa.
+ST: ok
+
+@139 fala id=11110 locutor=京介 alinh=id
+JP: あ、おい、黒猫！？
+EN: Kyousuke「Huh, hey, Kuroneko?!」
+HB: Kyousuke「Hã, Ei, Kuroneko?!」
+ES: 「¿Huh, oye, Kuroneko?!」
+PT: Ah, ei, Kuroneko!?
+ST: ok
+
+@140 fala id=11111 locutor=京介 alinh=id
+JP: ちょっと待てって！　なんでいきなり帰るんだよ！？
+EN: Kyousuke「Wait up! Why are you going home so suddenly?!」
+HB: Kyousuke「Espere! Por que você está indo para casa tão de＿repente?!」
+ES: 「¡Espera! ¿Por qué te vas a casa tan de repente?!」
+PT: Espera aí! Por que você vai embora assim do nada!?
+ST: ok
+
+@141 narracao id=7548 alinh=id
+JP: ──俺は通りに溢れる人ごみをかき分けて、黒猫に追いつこうとした
+EN: ...I squeezed into the crowd while chasing Kuroneko.
+HB: ...Eu me espremi no meio da multidão enquanto＿perseguia Kuroneko.
+ES: ...Me abrí paso entre la multitud persiguiendo a Kuroneko.
+PT: —Abri caminho pela multidão que lotava a rua, tentando alcançar a Kuroneko.
+ST: ok
+
+@142 narracao id=7549 alinh=id
+JP: が、結局見失ってしまった……
+EN: But, I ended up losing her...
+HB: Mas acabei perdendo ela...
+ES: Pero, terminé perdiéndola...
+PT: Mas acabei perdendo ela de vista...
+ST: ok
+
+@143 fala id=11112 locutor=京介 alinh=id
+JP: いったい……なんなんだ……！？
+EN: Kyousuke「What's going on...?!」
+HB: Kyousuke「O que aconteceu...?!」
+ES: 「¡¿Qué está pasando...?!」
+PT: O que... deu nela...!?
+ST: ok
+
+@149 fala id=17024 locutor=沙織 alinh=id
+JP: 京介氏、こんなところにいたでござるか。黒猫氏は？
+EN: Saori「Kyousuke-shi, so that's where you are. Where is＿Kuroneko-shi?」
+HB: Saori「Kyousuke-shi, então é aí que você está.＿Onde está Kuroneko-shi?」
+ES: 「Kyousuke-shi, así que estabas aquí. ¿Dónde está＿Kuroneko-shi?」
+PT: Kyousuke-shi, estava aqui. E Kuroneko-shi?
+ST: ok
+
+@150 fala id=11113 locutor=京介 alinh=id
+JP: いや、わけわかんねー……
+EN: Kyousuke「Well, I don't really know...」
+HB: Kyousuke「Bem, eu realmente não sei...」
+ES: 「Bueno, realmente no sé...」
+PT: Não sei, não tô entendendo nada...
+ST: ok

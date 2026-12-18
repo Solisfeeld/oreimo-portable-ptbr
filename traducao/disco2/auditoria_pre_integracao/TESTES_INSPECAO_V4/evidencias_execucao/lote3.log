@@ -1,0 +1,19 @@
+=== _CKUR_0018B (v4, normal) 00:44:43
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 01:15:54
+_AKYO_0000A 1/42 confirmadas pelo oráculo, 41 inconclusivas, problemas: [23, 24, 27, 28, 40, 45, 76, 79, 81] divergências: 0 sem oráculo: 41
+testes/inspecao_v4_f7/pasta_v4__CKUR_0018B/execucao/caixas/_folha.png 42
+=== _CKUR_0018B (v4, record) 01:15:54
+escolhas: []
+escolhas: []
+    conferência=IDENTICO teste=record_oraculo[left right] rc=0,0, apagada=SIM 01:26:36
+_AKYO_0000A 1/42 confirmadas pelo oráculo, 41 inconclusivas, problemas: [23, 24, 27, 28, 40, 45, 76, 79, 81] divergências: 0 sem oráculo: 41
+testes/inspecao_v4_f7/pasta_v4__CKUR_0018B/execucao/caixas/_folha.png 42
+=== _GSEN_0024A (v4, record) 01:26:36
+escolhas: [{'t': 146.4, 'lado': 'left', 'bloco_antes': 91, 'bloco_depois': 91, 'texto_depois': 'Akagi「Escuta, Kousaka. Quem mais conhece o lado anjo＿da Sena-chan sou eu. Eu tô com a Sena-chan＿desde que ela nasceu.」'}, {'t': 299.7, 'lado': 'left', 'bloco_antes': 186, 'bloco_depois': 186, 'texto_depois': 'Akagi「Mas, no fim das contas, gente assim não passa＿de um estranho que tá só de passagem!!」'}]
+escolhas: [{'t': 146.4, 'lado': 'right', 'bloco_antes': 91, 'bloco_depois': 91, 'texto_depois': 'Akagi「Escuta, Kousaka. Quem mais conhece o lado anjo＿da Sena-chan sou eu. Eu tô com a Sena-chan＿desde que ela nasceu.」'}, {'t': 235.9, 'lado': 'right', 'bloco_antes': 186, 'bloco_depois': 186, 'texto_depois': 'Akagi「Mas, no fim das contas, gente assim não passa＿de um estranho que tá só de passagem!!」'}]
+    conferência=IDENTICO teste=record_oraculo[left right] rc=0,0, apagada=SIM 01:41:30
+=== _GSEN_0024A (jp, record) 01:41:30
+escolhas: [{'t': 131.2, 'lado': 'left', 'bloco_antes': 91, 'bloco_depois': 91, 'texto_depois': '赤城「いいか高坂。瀬菜ちゃんの天使ぶりを一番良く知っているのは、この俺だ。瀬菜ちゃんが生まれた時からずっと一緒なんだからな」'}, {'t': 271.6, 'lado': 'left', 'bloco_antes': 185, 'bloco_depois': 185, 'texto_depois': '赤城「しかしな、所詮そんなの通りすがりの他人と変わらないんだよ！！」'}]
+escolhas: [{'t': 131.1, 'lado': 'right', 'bloco_antes': 91, 'bloco_depois': 91, 'texto_depois': '赤城「いいか高坂。瀬菜ちゃんの天使ぶりを一番良く知っているのは、この俺だ。瀬菜ちゃんが生まれた時からずっと一緒なんだからな」'}, {'t': 204.6, 'lado': 'right', 'bloco_antes': 185, 'bloco_depois': 185, 'texto_depois': '赤城「しかしな、所詮そんなの通りすがりの他人と変わらないんだよ！！」'}]
+    conferência=JP_ORIGINAL teste=record_oraculo[left right] rc=0,0, apagada=SIM 01:55:28
+=== fim 01:55:28

@@ -1,0 +1,21 @@
+OK    arquivos: mesmas 269 cenas, cabeçalhos e lista de unidades iguais — cabeçalhos diferentes []; []
+OK    1. exatamente 2.567 unidades receberam PT, e são as chaves da fonte — 2567
+OK    9a. nas cenas, só mudaram pt/st/nt das 2.567 (nenhuma outra unidade ou campo) — campos alterados {('nt', 'pt', 'st'): 2565, ('nt', 'pt'): 2}; fora da fonte []
+OK    8a. PT gravado = fonte = cópia restaurada (SHA-256 por chave) — 2567
+OK    2. as 43 integradas: unidade idêntica (todos os campos) à base da Fase 10 — 43
+OK    3. as 7 restauradas: unidade, texto e caixas (incluindo as de continuação) idênticos à Fase 10 — [('_GSEN_0003A', 69, 2), ('_GSEN_0013T', 124, 2), ('_GSEN_0022A', 28, 2), ('_GSEN_0023A', 77, 1), ('_GSEN_0025A', 156, 1), ('_GSEN_0027E', 13, 1), ('_GSEN_0027E', 15, 1)]
+OK    2b. as 43: caixas emitidas idênticas às da Fase 10 e PT = cópia restaurada — 43/43
+OK    4. nenhum texto virou resumo com reticências (regra anti-truncamento)
+OK    5. códigos ｛N：｝, ①, ♪ e 【】 corretos em relação ao JP
+OK    6. nenhuma unidade perdeu começo ou fim (palavras emitidas = palavras da fonte)
+OK    8b. emitido = layout da fonte em todas as 2.567 — 2567/2567
+OK    8c. sem fallback para japonês no ensaio (todas as unidades de texto com PT) — base F10 2567, ensaio 0
+OK    7a. oráculo: todos os 702, 1400 e opções dos 1301 coerentes (destino e contagem) — []
+OK    7b. estrutura: sequência JP, tipos e blocos especiais preservados; inseridos só continuações — []
+OK    7c. condicionais: nenhuma caixa nova entre a condicional e o bloco que ela controla — novos []; já existentes na base []
+OK    9b. nenhuma alteração fora dos textos da fonte e dos campos de índice — []
+OK    largura: nenhuma linha sem escala acima de 484 u (limites do construtor: 480; área segura 484) — {'título/aviso (sem caixa de fala)': 32, '≤ 480': 2512, '481–484 (área segura do construtor)': 20, 'ESCALA ｛N：｝ > 484: conferir na tela': 3}; com escala acima de 484 (conferir na tela): [('_FAYA_0006G', 73, 496), ('_GSEN_0003A', 52, 485), ('_GSEN_0003A', 72, 487)]
+estatística: {'blocos JP': 55247, 'caixas de continuação (base)': 27, 'caixas de continuação (ensaio)': 47, 'blocos não-texto conferidos': 36261, 'unidades emitidas da fonte': 2567}
+alterações estruturais: 41 linhas; {('caixa de continuação nova', 'fala importada maior que uma caixa'): 20, ('campo de índice', 'remapeamento: caixas novas antes do destino'): 20, ('campo de índice', 'contagem recontada: caixa nova dentro da janela'): 1}
+cenas com campo de Record (1301) ou réplica (1400) remapeado: 4 ['_CKUR_0018B', '_GSEN_0003A', '_GSEN_0009T', '_GSEN_0013T']
+RESULTADO: OK

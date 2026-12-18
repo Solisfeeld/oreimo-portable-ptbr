@@ -1,0 +1,744 @@
+# CENA DSAO_0015A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・探りを入れるでござる
+EN: Saori Route ・ Probing
+HB: Rota Saori ・ Sondagem
+ES: Ruta de Saori · Investigando
+PT: Rota Saori · De como sondar o terreno
+ST: ok
+
+@11 narracao id=8015 alinh=id
+JP: 沙織の見舞いに訪れてから翌日。本日は海の日で学校は休み
+EN: The day after the hospital visit to Saori. Today is＿Marine Day, so it's a school holiday.
+HB: No dia seguinte à visita hospitalar a Saori.＿Hoje é o Dia da Marinha, então é feriado escolar.
+ES: El día después de la visita al hospital de Saori. Hoy es el Día＿del Mar, así que es feriado escolar.
+PT: O dia seguinte à visita à Saori no hospital. Hoje é o Dia do Mar, feriado, e não tem aula.
+NT: 海の日 = Dia do Mar (feriado japonês de julho).
+ST: ok
+
+@12 narracao id=8016 alinh=id
+JP: 俺は特にすることもなく、ネットをして時間を潰していた
+EN: I don't have anything in particular to do, so I whiled＿away my time on the internet.
+HB: Não tenho nada em particular para fazer,＿então passei meu tempo na internet.
+ES: No tengo nada en particular que hacer, así que pasé＿el tiempo en internet.
+PT: Sem nada pra fazer em especial, eu matava o tempo na internet.
+ST: ok
+
+@18 fala id=12855 locutor=京介 alinh=id
+JP: お、このプラモ……出品時からすげえ値上がりしてる……
+EN: Kyousuke「Oh, this figure... It greatly rose in value since its＿release.」
+HB: Kyousuke「Oh, esta figura... Ela aumentou muito de valor＿desde o seu lançamento.」
+ES: 「Oh, esta figura... Se apreció enormemente desde＿su lanzamiento.」
+PT: Opa, esse plastimodelo... valorizou um monte desde que foi anunciado...
+ST: ok
+
+@19 narracao id=8017 alinh=id
+JP: なんとなく見たネットのオークションページでは、今日も競売者たちの熱い戦いが繰り広げられている
+EN: Somehow, I was browsing an auction site, and like＿always, the auctioneers were waging a fierce battle.
+HB: De alguma forma, eu estava navegando em um site de＿leilões e, como sempre, os leiloeiros travavam uma＿batalha feroz.
+ES: De algún modo, estaba navegando un sitio de subastas,＿y como siempre, los subasteros libraban una batalla feroz.
+PT: Na página de leilões que abri meio sem querer, os lances seguem numa batalha acirrada, como sempre.
+ST: ok
+
+@20 narracao id=8018 alinh=id
+JP: このプラモは、沙織から渡されたグッズの中にもあったものだ
+EN: This plastic model is also one of those that Saori＿passed to me.
+HB: Esse modelo de plástico também é um dos que a Saori＿me passou.
+ES: Este modelo de plástico es también uno de los que Saori＿me pasó.
+PT: Esse plastimodelo é um dos produtos que a Saori me entregou.
+ST: ok
+
+@21 fala id=12856 locutor=京介 alinh=id
+JP: そういや沙織、桐乃たちには黙ってろって言ってたけど……
+EN: Kyousuke「Come to think of it, although Saori requested to＿keep Kirino and Kuroneko in the dark...」
+HB: Kyousuke「Pensando bem, embora Saori tenha pedido para manter＿segredo de Kirino e Kuroneko...」
+ES: 「Hablando de eso, aunque Saori pidió mantener a Kirino＿y Kuroneko en la oscuridad...」
+PT: Falando nisso, a Saori pediu pra eu não contar nada pra Kirino e as outras, mas...
+ST: ok
+
+@22 fala id=12857 locutor=京介 alinh=id
+JP: あいつらとは連絡取ってたりすんのかね？
+EN: Kyousuke「Did she get in touch with them?」
+HB: Kyousuke「Ela entrou em contato com elas?」
+ES: 「¿Se puso en contacto con ellas?」
+PT: será que ela anda falando com elas?
+ST: ok
+
+@23 narracao id=8019 alinh=id
+JP: つーか常識的に考えると、だ
+EN: Let's think about this logically...
+HB: Vamos pensar nisso logicamente...
+ES: Pensemos en esto lógicamente...
+PT: Aliás, pensando com bom senso...
+ST: ok
+
+@24 narracao id=8020 alinh=id
+JP: 入院して急に連絡が途絶えたりしたら、あいつら怪しむんじゃねーの？
+EN: If she stops contacting them suddenly after she got＿hospitalized, wouldn't they get suspicious?
+HB: Se ela parasse de contatá-las repentinamente depois＿de ser hospitalizada, elas não suspeitariam?
+ES: Si deja de contactarlos repentinamente después de ser＿hospitalizada, ¿no se volverían sospechosos?
+PT: se ela fosse internada e parasse de dar notícia de repente, elas não iam desconfiar?
+ST: ok
+
+@25 fala id=12858 locutor=京介 alinh=id
+JP: ……一応、聞いてみるとしますか
+EN: Kyousuke「...Should I try asking them?」
+HB: Kyousuke「...Devo tentar perguntar a elas?」
+ES: 「...¿Debería intentar preguntarles?」
+PT: ......Por via das dúvidas, vou perguntar.
+ST: ok
+
+@41 fala id=2848 locutor=桐乃 alinh=id
+JP: 沙織がなに？
+EN: Kirino「What about Saori?」
+HB: Kirino「E Saori?」
+ES: 「¿Qué pasa con Saori?」
+PT: O que tem a Saori?
+ST: ok
+
+@42 fala id=12859 locutor=京介 alinh=id
+JP: だから最近変なこと言ったり、してなかったかって話だよ
+EN: Kyousuke「Well, did Saori say or do anything strange recently?」
+HB: Kyousuke「Bem, Saori disse ou fez algo estranho＿recentemente?」
+ES: 「Bueno, ¿dijo o hizo Saori algo extraño últimamente?」
+PT: Tô perguntando se ela não anda falando ou fazendo coisas estranhas ultimamente.
+ST: ok
+
+@44 fala id=2849 locutor=桐乃 alinh=id
+JP: ハァ？　それって人に物を聞く態度？
+EN: Kirino「Huh? Is that the attitude you should have when＿asking someone something?」
+HB: Kirino「Hã? É essa a atitude que você deve ter ao＿perguntar algo a alguém?」
+ES: 「¿Huh? ¿Es esa la actitud que deberías tener al pedirle algo＿a alguien?」
+PT: Hã? Isso é jeito de pedir alguma coisa pros outros?
+ST: ok
+
+@45 narracao id=8021 alinh=id
+JP: ぶん殴りてぇ……！
+EN: I want to hit her...!
+HB: Eu quero bater nela...!
+ES: ¡Quiero golpearla...!
+PT: Que vontade de dar um soco nela...!
+ST: ok
+
+@46 narracao id=8022 alinh=id
+JP: だがここはグッと我慢して、《下手：したて》に出る作戦を取るぞ。俺は
+EN: But I'll hold back for now. I'll have to act humble for＿now.
+HB: Mas vou me segurar por enquanto. Vou ter que＿agir com humildade por enquanto.
+ES: Pero me contendré por ahora. Tendré que actuar＿humildemente por ahora.
+PT: Mas aqui vou aguentar firme e adotar a estratégia de me fazer de humilde.
+NT: 下手に出る = adotar postura humilde.
+ST: ok
+
+@47 fala id=12860 locutor=京介 alinh=id
+JP: ここ最近、沙織におかしな様子がなかったか、心当たりございませんかね？
+EN: Kyousuke「Recently, would you have noticed anything strange＿about Saori?」
+HB: Kyousuke「Recentemente, você teria notado algo estranho＿sobre Saori?」
+ES: 「Últimamente, ¿habrías notado algo extraño en Saori?」
+PT: Por acaso a senhorita teria notado algo estranho na Saori ultimamente?
+ST: ok
+
+@53 fala id=2850 locutor=桐乃 alinh=id
+JP: うーん……あ、そういえば──
+EN: Kirino「Hmm... Come to think of it...」
+HB: Kirino「Hmm... Pensando bem...」
+ES: 「Hmm... Hablando de eso...」
+PT: Hmm... ah, falando nisso—
+ST: ok
+
+@59 fala id=2851 locutor=桐乃 alinh=id
+JP: この間のシスカリの大会のあと、いきなりアバターアイテムのデータもらったっけ
+EN: Kirino「After the Siscaly Tournament, I suddenly received＿an Avatar Item data from her.」
+HB: Kirino「Após o Torneio de Siscaly, de repente recebi dela＿os dados de um Item de Avatar.」
+ES: 「Después del Torneo Siscaly, de repente recibí un dato＿de Avatar Item de ella.」
+PT: Depois daquele torneio de Siscaly, do nada ela me deu os dados de um item de avatar.
+ST: ok
+
+@60 fala id=12861 locutor=京介 alinh=id
+JP: アバターアイテム？
+EN: Kyousuke「Avatar Item?」
+HB: Kyousuke「Item de avatar?」
+ES: 「¿Avatar Item?」
+PT: Item de avatar?
+ST: ok
+
+@62 fala id=2852 locutor=桐乃 alinh=id
+JP: 簡単に説明すると、自分の使用キャラにくっつけられるオプション
+EN: Kirino「To put it simply, it allows you to attach something＿to your character.」
+HB: Kirino「Simplificando, permite que você anexe algo ao seu＿personagem.」
+ES: 「Para decirlo simplemente, te permite adjuntar algo a＿tu personaje.」
+PT: Explicando de um jeito simples: são opcionais que dá pra pôr no personagem que você usa.
+ST: ok
+
+@64 fala id=2853 locutor=桐乃 alinh=id
+JP: 武器・防具はもちろんだし、スペシャル衣装とかもあるんだから
+EN: Kirino「Things like weapons, armor and stuff like special＿costumes...」
+HB: Kirino「Coisas como armas, armaduras e coisas como trajes＿especiais...」
+ES: 「Cosas como armas, armaduras y cosas como trajes＿especiales...」
+PT: Armas e armaduras, claro, e tem até roupa especial.
+ST: ok
+
+@65 fala id=12862 locutor=京介 alinh=id
+JP: ふーん。で、それってすごいのか？
+EN: Kyousuke「Oh. Is that something great?」
+HB: Kyousuke「Oh. Isso é algo bom?」
+ES: 「Oh. ¿Es algo genial?」
+PT: Hmm. E isso é grande coisa?
+ST: ok
+
+@67 fala id=2854 locutor=桐乃 alinh=id
+JP: アバターアイテムって言っても、ピンからキリまであんの
+EN: Kirino「There are a range of good and bad Avatar Items.」
+HB: Kirino「Há uma variedade de Itens de Avatar bons e ruins.」
+ES: 「Hay una variedad de Avatar Items buenos y malos.」
+PT: Tem item de avatar de todo tipo, do mais vagabundo ao mais top.
+ST: ok
+
+@68 fala id=2855 locutor=桐乃 alinh=id
+JP: 普通にプレイしてれば手に入るようなものもあるし
+EN: Kirino「There are some which you can get just by playing.」
+HB: Kirino「Existem alguns que você pode obter apenas jogando.」
+ES: 「Hay algunos que puedes conseguir solo jugando.」
+PT: Tem uns que você consegue só jogando normal,
+ST: ok
+
+@74 fala id=2856 locutor=桐乃 alinh=id
+JP: それこそ、大会やイベントに出場しないと、手に入らないようなものだってある
+EN: Kirino「Of course, there are some which are tournament＿and event exclusives.」
+HB: Kirino「Claro, existem alguns que são exclusivos de＿torneios e eventos.」
+ES: 「Por supuesto, hay algunos que son exclusivos de torneos＿y eventos.」
+PT: e tem outros que só dá pra conseguir participando de torneio ou evento.
+ST: ok
+
+@80 fala id=2857 locutor=桐乃 alinh=id
+JP: あたしが貰ったのは、オンライン対戦で３００勝以上しないとゲットできないやつ
+EN: Kirino「What I received was something that you get only by＿winning 300 online battles.」
+HB: Kirino「O que recebi foi algo que você só consegue ao＿vencer 300 batalhas online.」
+ES: 「Lo que recibí fue algo que solo obtienes ganando 300＿batallas en línea.」
+PT: O que eu ganhei só se consegue com mais de 300 vitórias em partidas online.
+ST: ok
+
+@81 fala id=12863 locutor=京介 alinh=id
+JP: それって結構レアなんじゃねーの？
+EN: Kyousuke「Isn't that pretty rare?」
+HB: Kyousuke「Isso não é muito raro?」
+ES: 「¿No es bastante raro?」
+PT: Isso não é bem raro?
+ST: ok
+
+@82 fala id=2858 locutor=桐乃 alinh=id
+JP: それなりにね
+EN: Kirino「You can say that.」
+HB: Kirino「Você pode dizer isso.」
+ES: 「Podrías decir que sí.」
+PT: Até que é.
+ST: ok
+
+@88 fala id=2859 locutor=桐乃 alinh=id
+JP: でも『拙者にはもう必要ないものでござるから』って言うからさ。有り難くもらってあげたワケ
+EN: Kirino「Saori said "I don't need it anymore", so I received it＿with gratitude.」
+HB: Kirino「Saori disse "não preciso mais disso",＿então recebi com gratidão.」
+ES: 「Saori dijo «ya no lo necesito»,＿así que lo recibí con gratitud.」
+PT: Mas ela disse "esta humilde pessoa já não precisa mais disso". Aí eu aceitei, toda agradecida.
+ST: ok
+
+@89 fala id=12864 locutor=京介 alinh=id
+JP: おまえはなにか渡したのか？
+EN: Kyousuke「Did you give her anything?」
+HB: Kyousuke「Você deu alguma coisa a ela?」
+ES: 「¿Le diste algo?」
+PT: E você deu alguma coisa pra ela?
+ST: ok
+
+@91 fala id=2860 locutor=桐乃 alinh=id
+JP: ……ううん
+EN: Kirino「...No.」
+HB: Kirino「...Não.」
+ES: 「...No.」
+PT: ......Não.
+ST: ok
+
+@97 fala id=2861 locutor=桐乃 alinh=id
+JP: あたしも『交換しようか？』って言ったんだけど、なにもいらないって言うから……
+EN: Kirino「I also said "Let's trade?", but she didn't want＿anything...」
+HB: Kirino「Eu também falei "vamos trocar?", mas ela não＿quis nada...」
+ES: 「También dije «¿hagamos un intercambio?», pero ella＿no quería nada...」
+PT: Eu até falei "quer trocar?", mas ela disse que não queria nada...
+ST: ok
+
+@98 narracao id=8024 alinh=id
+JP: ……それっておかしくね？
+EN: ...Isn't that weird?
+HB: ...Não é estranho?
+ES: ...¿No es eso raro?
+PT: ......Isso não é estranho?
+ST: ok
+
+@99 narracao id=8025 alinh=id
+JP: 幾ら仲良くしている相手とは言え、レアアイテムだ。なんの見返りもなく、プレゼントするもんじゃねーだろ
+EN: Even if they're friends, it's a rare item. It's not＿something you can just give as a present.
+HB: Mesmo que sejam amigos, é um item raro. Não é algo＿que você pode simplesmente dar de presente.
+ES: Incluso si son amigos, es un artículo raro. No es algo＿que puedas dar como regalo.
+PT: Por mais que sejam amigas, é um item raro. Não é coisa que se dá de presente sem nada em troca.
+ST: ok
+
+@100 narracao id=8026 alinh=id
+JP: 俺にオタクグッズを譲ろうとしたことと言い、なにか関係あんのか？
+EN: Has this got something to do with her passing the＿otaku goods to me?
+HB: Isso tem algo a ver com ela passando os produtos＿otaku para mim?
+ES: ¿Tiene esto algo que ver con que me haya pasado＿los artículos otaku?
+PT: Junto com a tentativa de me passar os produtos otaku... será que tem alguma relação?
+ST: ok
+
+@106 fala id=2862 locutor=桐乃 alinh=id
+JP: それ以外は、別に気になることってないけど……
+EN: Kirino「Other than that, I haven't noticed anything...」
+HB: Kirino「Fora isso, não notei nada...」
+ES: 「Aparte de eso, no he notado nada...」
+PT: Fora isso, não reparei em mais nada...
+ST: ok
+
+@107 fala id=12865 locutor=京介 alinh=id
+JP: じゃあ、黒猫の方は何か言ってたりしなかったか？
+EN: Kyousuke「Then, did Kuroneko mention anything?」
+HB: Kyousuke「Então, Kuroneko mencionou alguma coisa?」
+ES: 「Entonces, ¿Kuroneko mencionó algo?」
+PT: Então, e a Kuroneko? Ela não comentou nada?
+ST: ok
+
+@113 fala id=2863 locutor=桐乃 alinh=id
+JP: はぁ？　なんであたしが、あいつのことまで知ってるって思うわけ？
+EN: Kirino「Huh? Why do you think I know anything regarding＿her?」
+HB: Kirino「Hã? Por que você acha que eu sei alguma coisa＿sobre ela?」
+ES: 「¿Huh? ¿Por qué crees que sé algo sobre ella?」
+PT: Hã? Por que você acha que eu ia saber até das coisas daquela lá?
+ST: ok
+
+@114 fala id=12866 locutor=京介 alinh=id
+JP: で、ですよね
+EN: Kyousuke「R-Right!」
+HB: Kyousuke「C-Certo!」
+ES: 「E-Es cierto!」
+PT: É-é, verdade.
+ST: ok
+
+@120 fala id=2864 locutor=桐乃 alinh=id
+JP: わかってんなら、変なこと聞いてくんな
+EN: Kirino「If you know that, then don't ask weird questions.」
+HB: Kirino「Se você sabe disso, então não faça perguntas＿estranhas.」
+ES: 「Si sabes eso, entonces no hagas preguntas raras.」
+PT: Se sabe disso, não vem me fazer pergunta estranha.
+ST: ok
+
+@121 fala id=12867 locutor=京介 alinh=id
+JP: は、はい……
+EN: Kyousuke「Y-Yes...」
+HB: Kyousuke「S-Sim...」
+ES: 「S-Sí...」
+PT: S-sim, senhora...
+ST: ok
+
+@123 fala id=2865 locutor=桐乃 alinh=id
+JP: ……まあ、でも何かあったら言ってくるでしょ
+EN: Kirino「Well, if something happened, she would tell me.」
+HB: Kirino「Bem, se algo acontecesse, ela me contaria.」
+ES: 「Bueno, si algo pasara, ella me lo diría.」
+PT: ......Bom, mas, se tivesse acontecido alguma coisa, ela viria contar, né.
+NT: @123–@126: 'ela/aquela lá' sem nome no JP. O @126 (narração: 'se dando bem na escola') aponta para a Kuroneko (mesma escola do Kyousuke); PT mantém sem nome, como o JP.
+ST: ok
+
+@125 fala id=2866 locutor=桐乃 alinh=id
+JP: あいつ、あたしたちぐらいしか友達いないし
+EN: Kirino「We're her only friends after all.」
+HB: Kirino「Afinal, somos os únicos amigos dela.」
+ES: 「Después de todo, somos sus únicas amigas.」
+PT: Aquela lá só tem a gente de amiga, mesmo.
+ST: ok
+
+@126 narracao id=8027 alinh=id
+JP: 最近、学校ではうまくやってるようだけどな
+EN: Recently, she's been doing well in school.
+HB: Recentemente, ela está indo bem na escola.
+ES: Últimamente, le ha estado yendo bien en la escuela.
+PT: Se bem que, ultimamente, ela parece estar se dando bem na escola.
+ST: ok
+
+@128 fala id=2867 locutor=桐乃 alinh=id
+JP: ──で、質問は終わり？
+EN: Kirino「Then, was that all?」
+HB: Kirino「Então, isso era tudo?」
+ES: 「Entonces, ¿era todo?」
+PT: —E aí, acabaram as perguntas?
+ST: ok
+
+@129 fala id=12868 locutor=京介 alinh=id
+JP: あ、ついでにもう一つ質問させてくれ
+EN: Kyousuke「Ah, I still have one more question.」
+HB: Kyousuke「Ah, ainda tenho mais uma pergunta.」
+ES: 「Ah, todavía tengo una pregunta más.」
+PT: Ah, aproveitando, deixa eu fazer mais uma pergunta.
+ST: ok
+
+@131 fala id=2868 locutor=桐乃 alinh=id
+JP: なーに？
+EN: Kirino「What is it?」
+HB: Kirino「O que é?」
+ES: 「¿Qué es?」
+PT: Que foi?
+ST: ok
+
+@137 fala id=2869 locutor=桐乃 alinh=id
+JP: ……ま、あんたの質問なんて、どうせくだらないことに決まってるけど
+EN: Kirino「...Well, coming from you, it's probably a pointless＿question.」
+HB: Kirino「...Bem, vindo de você, provavelmente＿é uma pergunta sem sentido.」
+ES: 「...Bueno, viniendo de ti, probablemente sea una pregunta＿sin sentido.」
+PT: ......Bom, pergunta sua deve ser besteira, com certeza.
+ST: ok
+
+@143 fala id=2870 locutor=桐乃 alinh=id
+JP: 本当にくだらなかったら、踏み潰すからね
+EN: Kirino「If it is, I'll crush you with my foot.」
+HB: Kirino「Se for, eu te esmagarei com meu pé.」
+ES: 「Si lo es, te aplastaré con mi pie.」
+PT: Se for besteira mesmo, eu piso em você.
+ST: ok
+
+@144 narracao id=8028 alinh=id
+JP: どこを！？
+EN: Crush where!?
+HB: Esmagar onde!?
+ES: ¿¡Aplastar dónde!?
+PT: Pisa onde!?
+ST: ok
+
+@145 narracao id=8029 alinh=id
+JP: ──とは、さすがに聞けなかった
+EN: Actually, I didn't ask that.
+HB: Na verdade, eu não perguntei isso.
+ES: En realidad, no pregunté eso.
+PT: —isso, claro, eu não tive coragem de perguntar.
+ST: ok
+
+@147 fala id=2871 locutor=桐乃 alinh=id
+JP: ほら、早く言って。あたしは暇じゃないんだから
+EN: Kirino「Come on, ask your question already. I don't have＿that much free time.」
+HB: Kirino「Vamos lá, faça sua pergunta logo.＿Não tenho assim tanto tempo livre.」
+ES: 「Vamos, haz tu pregunta ya. No tengo tanto tiempo libre.」
+PT: Vai, fala logo. Eu não tenho tempo a perder.
+ST: ok
+
+@149 narracao id=8030 alinh=id
+JP: ……やっぱやーめた
+EN: Let's leave it at that after all.
+HB: Vamos deixar por isso mesmo, afinal.
+ES: Dejémoslo así después de todo.
+PT: ......Quer saber? Deixa pra lá.
+ST: ok
+
+@150 narracao id=8031 alinh=id
+JP: 今、桐乃になにを聞いたって、まともな答えが返ってくるとは思えねえ
+EN: Right now, I don't think I can get a straight answer＿out of her.
+HB: Agora, eu não acho que posso obter uma resposta＿direta dela.
+ES: Ahora mismo, no creo que pueda obtener una respuesta＿directa de ella.
+PT: Agora, pergunte o que for, não acho que a Kirino vá me dar uma resposta decente.
+ST: ok
+
+@156 fala id=2872 locutor=桐乃 alinh=id
+JP: なに？　さっさと言って
+EN: Kirino「So? Say it already.」
+HB: Kirino「Então? Diga logo.」
+ES: 「¿Y bien? Dilo ya.」
+PT: Quê? Fala logo.
+ST: ok
+
+@157 fala id=12869 locutor=京介 alinh=id
+JP: 悪い。やっぱ何でもねーや
+EN: Kyousuke「Sorry. It's nothing after all.」
+HB: Kyousuke「Desculpe. Afinal não é nada.」
+ES: 「Lo siento. Después de todo, no es nada.」
+PT: Foi mal. Deixa pra lá.
+ST: ok
+
+@163 fala id=2873 locutor=桐乃 alinh=id
+JP: ……そう。じゃ、あっち行って
+EN: Kirino「...Kay. I'm going then.」
+HB: Kirino「...Está bem. Então estou indo.」
+ES: 「...Kay. Me voy entonces.」
+PT: ......Tá. Então, some daqui.
+ST: ok
+
+@164 fala id=12870 locutor=京介 alinh=id
+JP: 質問無いからって邪険に扱わなくてもよくねーか？
+EN: Kyousuke「You don't have to be cold just because I didn't ask.」
+HB: Kyousuke「Você não precisa ser tão fria só porque＿eu não perguntei.」
+ES: 「No tienes que ser fría solo porque no pregunté.」
+PT: Não precisa me tratar tão mal só porque eu não perguntei nada, né?
+ST: ok
+
+@166 fala id=12871 locutor=京介 alinh=id
+JP: 男に大事なモノを持っててほしいって、どういう意味だ？
+EN: Kyousuke「What does it mean when a girl wants a guy to keep＿something important for her?」
+HB: Kyousuke「O que significa quando uma garota quer que um＿cara guarde algo importante para ela?」
+ES: 「¿Qué significa cuando una chica quiere que un chico guarde＿algo importante para ella?」
+PT: Querer que um cara guarde uma coisa importante... o que isso quer dizer?
+NT: Kyousuke evita dizer 'garota' (男に…持っててほしい).
+ST: ok
+
+@172 fala id=2874 locutor=桐乃 alinh=id
+JP: そんなこともわからないの？　そんなの、決まってんじゃん
+EN: Kirino「You don't even know that? Isn't that obvious?」
+HB: Kirino「Você não sabe nem isso? Isso não é óbvio?」
+ES: 「¿Ni siquiera sabes eso? ¿No es obvio?」
+PT: Nem isso você sabe? É óbvio, ué.
+ST: ok
+
+@178 fala id=2875 locutor=桐乃 alinh=id
+JP: 【将来の約束】、みたいなもんでしょ
+EN: Kirino「【Promise About The Future】, stuff like that right?」
+HB: Kirino「【Promessa sobre o futuro】, coisas assim, certo?」
+ES: 「【Promesa Sobre El Futuro】, cosas así, ¿verdad?」
+PT: É tipo uma 【Promessa para o futuro】, né?
+NT: Termo O.R.E. 将来の約束 = 'Promessa para o futuro'.
+ST: ok
+
+@179 fala id=12872 locutor=京介 alinh=id
+JP: 将来の約束？
+EN: Kyousuke「Promise about the future?」
+HB: Kyousuke「Promessa sobre o futuro?」
+ES: 「¿Promesa sobre el futuro?」
+PT: Promessa para o futuro?
+ST: ok
+
+@180 narracao id=8032 alinh=id
+JP: 確かに、男に持っていてほしい大事なモノだ
+EN: That's indeed something important that you want a＿guy to keep.
+HB: Isso é realmente algo importante que você quer＿que um cara mantenha.
+ES: Eso es de hecho algo importante que quieres que un chico＿guarde.
+PT: De fato, é uma coisa importante que se quer que um cara guarde.
+ST: ok
+
+@181 narracao id=8033 alinh=id
+JP: わからなくもないが、その答えは若干ピントがずれちゃいねーか？
+EN: I still don't understand, but isn't this answer a little＿off?
+HB: Eu ainda não entendo, mas esta resposta não＿está um pouco fora de questão?
+ES: Todavía no lo entiendo, pero ¿no es esta respuesta un poco＿equivocada?
+PT: Até entendo, mas essa resposta não tá meio fora de foco?
+ST: ok
+
+@182 fala id=12873 locutor=京介 alinh=id
+JP: いや、そういうことじゃなくてだな……
+EN: Kyousuke「It's not something like that...」
+HB: Kyousuke「Não é nada disso...」
+ES: 「No es algo así...」
+PT: Não, não é nesse sentido...
+ST: ok
+
+@188 fala id=2876 locutor=桐乃 alinh=id
+JP: しつこいなぁ……
+EN: Kirino「So irritating...」
+HB: Kirino「Tão irritante...」
+ES: 「Tan irritante...」
+PT: Que chato...
+ST: ok
+
+@190 fala id=2877 locutor=桐乃 alinh=id
+JP: 違うっつーなら、自分で調べりゃいいでしょ？
+EN: Kirino「If that's wrong, then why don't you go find the＿answer yourself?」
+HB: Kirino「Se isso está errado, então por que você não＿procura a resposta sozinho?」
+ES: 「Si eso está mal, entonces ¿por qué no vas a buscar＿la respuesta tú mismo?」
+PT: Se não é isso, por que você não vai pesquisar sozinho?
+ST: ok
+
+@196 fala id=2878 locutor=桐乃 alinh=id
+JP: ねえ、馬鹿なの？　死ぬの？
+EN: Kirino「Hey, are you an idiot? Do you want to die?」
+HB: Kirino「Ei, você é um idiota? Você quer morrer?」
+ES: 「Oye, ¿eres un idiota? ¿Quieres morir?」
+PT: Escuta, você é burro? Quer morrer?
+NT: 馬鹿なの？死ぬの？ = meme da internet japonesa.
+ST: ok
+
+@197 fala id=12874 locutor=京介 alinh=id
+JP: おまえ、ネット見過ぎだろ……
+EN: Kyousuke「Haven't you been browsing the net too much...?」
+HB: Kyousuke「Você não tem navegado muito na net...?」
+ES: 「¿No has estado navegando demasiado por la red...?」
+PT: Você anda vendo internet demais...
+ST: ok
+
+@207 fala id=12875 locutor=京介 alinh=id
+JP: 女がもう大丈夫って言うときってどういうタイミングだ？
+EN: Kyousuke「When a girl says that she's fine, what does it mean?」
+HB: Kyousuke「Quando uma garota diz que está bem, o que isso＿significa?」
+ES: 「Cuando una chica dice que está bien, ¿qué significa?」
+PT: Quando uma garota diz que "já está bem", em que situação é isso?
+ST: ok
+
+@213 fala id=2879 locutor=桐乃 alinh=id
+JP: は？　なにそれ、どういうこと？
+EN: Kirino「Huh? What's that, what do you mean?」
+HB: Kirino「Huh? O que é isso, o que você quer dizer?」
+ES: 「¿Huh? ¿Qué es eso, qué quieres decir?」
+PT: Hã? Que é isso, como assim?
+ST: ok
+
+@214 fala id=12876 locutor=京介 alinh=id
+JP: だから、もう大丈夫って言うときだよ
+EN: Kyousuke「Like, when she say "I'm fine now".」
+HB: Kyousuke「Tipo, quando ela diz "estou bem agora".」
+ES: 「Como, cuando dice «ahora estoy bien».」
+PT: Tô falando de quando ela diz que já tá bem.
+ST: ok
+
+@220 fala id=2880 locutor=桐乃 alinh=id
+JP: ……大丈夫って言ってるなら、これ以上関わるなってことでしょ
+EN: Kirino「If she say "I'm fine", it means "Don't get involved any＿further".」
+HB: Kirino「Se ela disser "Estou bem", isso significa＿"Não se envolva mais".」
+ES: 「Si dice «estoy bien», significa «No te involucres más»」
+PT: ......Se ela diz que tá bem, quer dizer pra não se meter mais, né.
+ST: ok
+
+@221 fala id=12877 locutor=京介 alinh=id
+JP: そうなのか？
+EN: Kyousuke「Is that so?」
+HB: Kyousuke「É mesmo?」
+ES: 「¿En serio?」
+PT: É mesmo?
+ST: ok
+
+@227 fala id=2881 locutor=桐乃 alinh=id
+JP: 必要以上に首突っ込まれて、うざったいなぁとか思ったら言う
+EN: Kirino「You're involving yourself more than necessary and＿she thinks, "So annoying".」
+HB: Kirino「Você está se envolvendo mais do que o necessário＿e ela pensa: "Tão incomodo".」
+ES: 「Te estás involucrando más de lo necesario y ella piensa,＿«Qué molesto»」
+PT: Se alguém mete o nariz mais do que devia e ela acha um saco, ela fala isso.
+ST: ok
+
+@228 fala id=12878 locutor=京介 alinh=id
+JP: それ、あんまり聞きたくなかったわ
+EN: Kyousuke「I don't really want to hear this...」
+HB: Kyousuke「Eu realmente não quero ouvir isso...」
+ES: 「Realmente no quiero escuchar esto...」
+PT: Essa eu preferia não ter ouvido...
+ST: ok
+
+@230 fala id=2882 locutor=桐乃 alinh=id
+JP: 相手を傷つけないようにって配慮してんじゃん
+EN: Kirino「Be considerate to avoid vexing the other party.」
+HB: Kirino「Seja atencioso para evitar irritar a outra parte.」
+ES: 「Sé considerado para evitar fastidiar a la otra parte.」
+PT: É pra não magoar a outra pessoa, ué.
+ST: ok
+
+@236 fala id=2883 locutor=桐乃 alinh=id
+JP: それか……
+EN: Kirino「Either that or...」
+HB: Kirino「Ou isso ou...」
+ES: 「O eso...」
+PT: Ou então...
+ST: ok
+
+@238 fala id=2884 locutor=桐乃 alinh=id
+JP: 逆に心配してほしいのかも……
+EN: Kirino「Maybe it's the opposite and she wants you to worry＿about her.」
+HB: Kirino「Talvez seja o contrário e ela queira que você＿se preocupe com ela.」
+ES: 「Tal vez es lo contrario y ella quiere que te preocupes＿por ella.」
+PT: pelo contrário, talvez ela queira que se preocupem com ela...
+ST: ok
+
+@239 fala id=12879 locutor=京介 alinh=id
+JP: 『逆に心配』？
+EN: Kyousuke「The opposite?」
+HB: Kyousuke「O oposto?」
+ES: 「¿Lo contrario?」
+PT: "Pelo contrário"?
+ST: ok
+
+@240 narracao id=8035 alinh=id
+JP: 『大丈夫』だと強がることが、心配して欲しいって……
+EN: When she strongly states that she's fine... It means＿she wants you to worry about her...
+HB: Quando ela afirma fortemente que está bem...＿Significa que ela quer que você se preocupe＿com ela...
+ES: Cuando ella afirma fuertemente que está bien... Significa＿que quiere que te preocupes por ella...
+PT: Bancar a forte dizendo que "está bem" quer dizer que ela quer que se preocupem...
+ST: ok
+
+@241 fala id=12880 locutor=京介 alinh=id
+JP: あの、すまん。全然よくわからん
+EN: Kyousuke「Hm... Sorry. I don't get it at all.」
+HB: Kyousuke「Hm... Desculpe. Eu não entendo nada.」
+ES: 「Hm... Lo siento. No lo entiendo en absoluto.」
+PT: Olha, desculpa. Não entendi nada.
+ST: ok
+
+@247 fala id=2885 locutor=桐乃 alinh=id
+JP: 乙女心のわからない男は絶滅しちゃえばいい！
+EN: Kirino「Men who don't understand a maiden's heart should＿be exterminated!」
+HB: Kirino「Homens que não entendem o coração de uma donzela＿devem ser exterminados!」
+ES: 「¡Los hombres que no entienden el corazón de una doncella＿deberían ser exterminados!」
+PT: Homem que não entende o coração de uma donzela tinha mais é que ser extinto!
+ST: ok
+
+@248 fala id=12881 locutor=京介 alinh=id
+JP: さすがにお兄ちゃん泣いちゃうよ！？
+EN: Kyousuke「You're going to make me cry!」
+HB: Kyousuke「Você vai me fazer chorar!」
+ES: 「¡Me vas a hacer llorar!」
+PT: Assim o seu irmão vai chorar, viu!?
+ST: ok
+
+@251 fala id=2886 locutor=桐乃 alinh=id
+JP: はいはい、あたしはあんたと違って忙しいの
+EN: Kirino「Yes yes, I'm busy unlike you.」
+HB: Kirino「Sim sim, estou ocupada ao contrário de você.」
+ES: 「Sí sí, estoy ocupada a diferencia de ti.」
+PT: Tá, tá; eu, ao contrário de você, sou ocupada.
+ST: ok
+
+@252 fala id=2887 locutor=桐乃 alinh=id
+JP: これ以上質問があるなら、本人に土下座でもして聞けば？
+EN: Kirino「If you still have questions, maybe you could＿prostrate and ask the person involved?」
+HB: Kirino「Se você ainda tiver dúvidas, talvez possa se＿prostrar e perguntar à pessoa envolvida?」
+ES: 「Si todavía tienes preguntas, ¿tal vez podrías postrarte＿y preguntarle a la persona involucrada?」
+PT: Se ainda tiver pergunta, por que não vai perguntar direto pra pessoa, de joelhos?
+ST: ok
+
+@257 fala id=12882 locutor=京介 alinh=id
+JP: はー……
+EN: Kyousuke「*sigh*...」
+HB: Kyousuke「*suspiro*...」
+ES: 「*suspiro*...」
+PT: Haa...
+ST: ok
+
+@258 narracao id=8036 alinh=id
+JP: まさに嵐のあと、と言った感じだ
+EN: Feels like the aftermath of a storm.
+HB: Parece o rescaldo de uma tempestade.
+ES: Se siente como la estela de una tormenta.
+PT: Bem que parece o rastro de um furacão.
+ST: ok
+
+@259 fala id=12883 locutor=京介 alinh=id
+JP: まあ、桐乃のお陰で収穫はあったけどな
+EN: Kyousuke「Well, thanks to Kirino, I learnt something.」
+HB: Kyousuke「Bem, graças a Kirino, aprendi algo.」
+ES: 「Bueno, gracias a Kirino, aprendí algo.」
+PT: Bom, graças à Kirino, consegui alguma coisa.
+ST: ok
+
+@260 fala id=12884 locutor=京介 alinh=id
+JP: なんだかんだ言って、あいつの言葉は説得力あるわ
+EN: Kyousuke「Somehow or another, her words are convincing.」
+HB: Kyousuke「De uma forma ou de outra, suas palavras são＿convincentes.」
+ES: 「De alguna manera u otra, sus palabras son convincentes.」
+PT: Diga o que disser, as palavras dela convencem.
+ST: ok
+
+@261 narracao id=8037 alinh=id
+JP: ──沙織はやっぱり、なにかを隠してるんだ
+EN: Saori is indeed hiding something.
+HB: Saori está realmente escondendo algo.
+ES: Saori está de hecho escondiendo algo.
+PT: —A Saori está mesmo escondendo alguma coisa.
+ST: ok

@@ -1,0 +1,936 @@
+# CENA JROC_0000E
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: ｉｆ・ロックなロック編
+EN: if · A Rocking Rock Chapter
+HB: if · Um Capítulo de Rock Arrasando
+ES: if · Un Capítulo De Rock
+PT: if · Um Rock bem rock
+NT: ｉｆ・ロックなロック編: trocadilho com o nome do Rock (ロック = rock).
+ST: ok
+
+@21 fala id=16572 locutor=麻奈実 alinh=id
+JP: ……わたし、ちょっと用事を思い出したから、もういくね
+EN: Manami「I... just remembered I have something to do, so I'm＿leaving.」
+HB: Manami「Eu... acabei de lembrar que tenho algo para fazer,＿então estou indo embora.」
+ES: 「Yo... de repente recordé que tengo algo que hacer, así＿que me voy.」
+PT: ......Eu lembrei que tenho um compromisso, então já vou indo.
+ST: ok
+
+@22 fala id=15185 locutor=京介 alinh=id
+JP: え？　おい、麻奈実？
+EN: Kyousuke「Huh? Hey, Manami?」
+HB: Kyousuke「Hã? Ei, Manami?」
+ES: 「¿Huh? Oye, ¿Manami?」
+PT: Hã? Ei, Manami?
+ST: ok
+
+@24 fala id=16573 locutor=麻奈実 alinh=id
+JP: ばいばい、きょうちゃん
+EN: Manami「Bye bye, Kyou-chan～」
+HB: Manami「Tchau, Kyou-chan～」
+ES: 「Adiós adiós, Kyou-chan～」
+PT: Tchau, Kyou-chan.
+ST: ok
+
+@29 fala id=16749 locutor=？？？ alinh=id
+JP: あ、あんちゃんだ！
+EN: ???「Ah, it's Bro!」
+HB: ???「Ah, é o irmão!」
+ES: 「¡Ah, es el Bro!」
+PT: Ah, é o mano!
+ST: ok
+
+@44 narracao id=10080 alinh=id
+JP: 振り返るとそこに立っていたのは、麻奈実の弟、ロックだ
+EN: The person standing behind me as I turn around is＿Manami's little brother, Rock.
+HB: A pessoa que está atrás de mim quando me viro＿é o irmão mais novo de Manami, Rock.
+ES: La persona que está detrás de mí cuando me doy la vuelta es＿el hermano menor de Manami, Rock.
+PT: Quando me virei, quem estava ali era o irmão mais novo da Manami, o Rock.
+ST: ok
+
+@45 narracao id=10081 alinh=id
+JP: ……なんてタイミングのいい登場だよ
+EN: What perfect timing.
+HB: Que momento perfeito.
+ES: Qué puntualidad tan perfecta.
+PT: ......Que aparição mais oportuna.
+ST: ok
+
+@46 narracao id=10082 alinh=id
+JP: いや、むしろ最悪……か？
+EN: Or maybe... the worst timing...?
+HB: Ou talvez... o pior momento...?
+ES: O quizás... ¿la peor puntualidad...?
+PT: Não, ou melhor, a pior possível... será?
+ST: ok
+
+@47 fala id=15186 locutor=京介 alinh=id
+JP: ロック……おまえか
+EN: Kyousuke「Oh Rock, it's you.」
+HB: Kyousuke「Oh Rock, é você.」
+ES: 「Oh Rock, eres tú.」
+PT: Rock... é você.
+ST: ok
+
+@49 fala id=16750 locutor=ロック alinh=id
+JP: なんだよ、おまえかって
+EN: Rock「What's with that "it's you"?」
+HB: Rock「O que há com esse "é você"?」
+ES: 「¿Qué es eso de «eres tú»?」
+PT: Que é isso, "é você"?
+ST: ok
+
+@50 fala id=15187 locutor=京介 alinh=id
+JP: そのままの意味だ
+EN: Kyousuke「Exactly what it means.」
+HB: Kyousuke「Exatamente o que significa.」
+ES: 「Exactamente lo que significa.」
+PT: É exatamente o que parece.
+ST: ok
+
+@51 fala id=16751 locutor=ロック alinh=id
+JP: なんだよあんちゃーん！　なんか元気ないけどどーしたんだよ
+EN: Rock「What's up, Bro! You kinda seem down. Did＿something happen?」
+HB: Rock「E aí, mano! Você meio que parece para baixo.＿Aconteceu alguma coisa?」
+ES: 「¿Qué pasa, Bro! Pareces un poco decaído. ¿Pasó algo?」
+PT: Que é isso, manooo! Tá meio pra baixo, o que houve?
+ST: ok
+
+@57 fala id=16752 locutor=ロック alinh=id
+JP: もっと放課後を《謳歌：おうか》していこうよ！　あ！　そうだ、昔みたいに缶蹴りして帰るってのはどう？　あんちゃん！
+EN: Rock「You should celebrate the end of school! Ah! That's＿right; how about kicking a can on the way home like＿we used to? Bro!」
+HB: Rock「Você deveria comemorar o fim das aulas! Ah!＿Isso mesmo; que tal chutar uma lata a caminho de＿casa como costumávamos fazer? Irmão!」
+ES: 「¡Deberías celebrar el fin de la escuela! ¡Ah! ¡Es cierto; qué tal＿patear una lata en el camino a casa como solíamos hacer!＿Bro!」
+PT: Vamos aproveitar mais a vida depois da aula! Ah! Já sei, que tal voltar pra casa chutando lata, que nem antigamente? Mano!
+NT: 《謳歌》 (rubi) = aproveitar ao máximo.
+ST: ok
+
+@58 fala id=15188 locutor=京介 alinh=id
+JP: おまえは元気だなぁ……その馬鹿さ加減はむしろ尊敬に値するな
+EN: Kyousuke「You sure are lively... This level of stupidity is rather＿praise-worthy.」
+HB: Kyousuke「Você com certeza é animado... Esse nível de＿estupidez é digno de elogios.」
+ES: 「Seguro que eres animado... Este nivel de estupidez es＿bastante digno de elogio.」
+PT: Você é cheio de energia, hein... esse nível de burrice chega a merecer respeito.
+ST: ok
+
+@59 fala id=16753 locutor=ロック alinh=id
+JP: ま、まじかよ、照れるな……へへ
+EN: Rock「F-For real? You make me blush... Hehe.」
+HB: Rock「D-De verdade? Você me faz corar... Hehe.」
+ES: 「¿D-De verdad? Me haces sonrojar... Jeje.」
+PT: S-sério? Assim eu fico sem graça... hehe.
+ST: ok
+
+@60 fala id=15189 locutor=京介 alinh=id
+JP: やべえ、マジで褒めてねーんだけど。そういうところは麻奈実とそっくりだな……
+EN: Kyousuke「Stop it. I'm not really praising you. That's something＿Manami would say...」
+HB: Kyousuke「Pare com isso. Eu não estou realmente elogiando＿você. Isso é algo que Manami diria...」
+ES: 「Déjalo. No te estoy elogiando realmente. Eso es algo＿que Manami diría...」
+PT: Droga, eu não tô elogiando de verdade. Nisso você é igualzinho à Manami...
+ST: ok
+
+@66 fala id=16754 locutor=ロック alinh=id
+JP: あ、そーいやねーちゃんは？　一緒に帰ってたんじゃないの？
+EN: Rock「Ah, where is she, by the way? Didn't you come back＿together?」
+HB: Rock「Ah, a propósito, onde ela está? Vocês não＿voltaram juntos?」
+ES: 「Ah, ¿dónde está ella, por cierto? ¿No volvieron juntos?」
+PT: Ah, por falar nisso, e a mana? Vocês não tavam voltando juntos?
+ST: ok
+
+@67 fala id=15190 locutor=京介 alinh=id
+JP: いや……ちょっとな。用事があるとか言って、どっか行っちまった
+EN: Kyousuke「Nah, she said she has something to do and went＿somewhere else.」
+HB: Kyousuke「Não, ela disse que tinha algo para fazer＿e foi para outro lugar.」
+ES: 「Nah, dijo que tiene algo que hacer y se fue a otro lugar.」
+PT: Não... é que... Disse que tinha um compromisso e foi embora sei lá pra onde.
+ST: ok
+
+@69 fala id=16755 locutor=ロック alinh=id
+JP: ふーん、そうなんだ
+EN: Rock「Oh, did she?」
+HB: Rock「Ah, ela disse?」
+ES: 「Oh, ¿sí?」
+PT: Hmm, entendi.
+ST: ok
+
+@70 narracao id=10083 alinh=id
+JP: たぶん……あのさっきの話が、ショックだったのかもしれねえな
+EN: Surely... That discussion earlier may have came as a＿shock for her.
+HB: Certamente... Aquela discussão anterior pode＿ter sido um choque para ela.
+ES: Seguramente... Esa discusión de antes puede haber sido＿un shock para ella.
+PT: Talvez... aquela conversa de agora há pouco tenha sido um choque pra ela.
+ST: ok
+
+@71 fala id=15191 locutor=京介 alinh=id
+JP: ロックよ
+EN: Kyousuke「Rock.」
+HB: Kyousuke「Rock.」
+ES: 「Rock.」
+PT: Rock.
+ST: ok
+
+@72 fala id=16756 locutor=ロック alinh=id
+JP: なんだいあんちゃん
+EN: Rock「'Sup, Bro?」
+HB: Rock「'E aí mano?」
+ES: 「¿Qué pasa, Bro?」
+PT: Que foi, mano?
+ST: ok
+
+@73 fala id=15192 locutor=京介 alinh=id
+JP: おまえに重要な役目を負わせる
+EN: Kyousuke「I have an important task for you.」
+HB: Kyousuke「Tenho uma tarefa importante para você.」
+ES: 「Tengo una tarea importante para ti.」
+PT: Vou te dar uma missão importante.
+ST: ok
+
+@79 fala id=16757 locutor=ロック alinh=id
+JP: なななに！？　おもしろそーなことか！？
+EN: Rock「RRRReally!? Something interesting?!」
+HB: Rock「SSSSério!? Algo interessante?!」
+ES: 「¡¿D-DDe verdad!? ¿Algo interesante?!」
+PT: O-o-o quê!? Uma coisa legal!?
+ST: ok
+
+@80 narracao id=10084 alinh=id
+JP: さすが中学生。任務とか役目っつー重々しい言葉に食いつきがいい……ってか、これ二度目だぞ。マジで気づかないこいつの頭ん中はどーなってんだよ
+EN: As expected of middle schoolers. Duty,＿responsibility... as long as you use serious words,＿they'll eat it up and believe anything. But this is
+EN: the second time and he still doesn't realize. Is he＿stupid or what?
+HB: Como se espera dos alunos do ensino fundamental.＿Dever, responsabilidade... desde que você use＿palavras sérias, eles a comerão e acreditarão em
+HB: tudo. Mas esta é a segunda vez e ele ainda não se＿dá conta. Ele é estúpido ou o quê?
+ES: Como era de esperar de los estudiantes de secundaria. Deber,＿responsabilidad... mientras uses palabras serias, se＿las tragarán y creerán cualquier cosa. Pero esta es
+ES: la segunda vez y todavía no se da cuenta. ¿Es estúpido o qué?
+PT: Típico de aluno do fundamental: cai fácil em palavras pomposas como "missão" e "tarefa"... e já é a segunda vez. Como não percebe? O que tem nessa cabeça?
+ST: ok
+
+@81 narracao id=10085 alinh=id
+JP: ともあれ、これを利用しない手はねーな
+EN: At any rate, I'll play my cards right.
+HB: De qualquer forma, vou jogar minhas cartas direito.
+ES: De todos modos, jugaré mis cartas bien.
+PT: Seja como for, não dá pra não aproveitar isso.
+ST: ok
+
+@82 fala id=15193 locutor=京介 alinh=id
+JP: 今日、おまえ家に帰ったら、ちょっと麻奈実の様子を探っといてくんね─か
+EN: Kyousuke「Today, when you get home, will you check on＿Manami's condition?」
+HB: Kyousuke「Hoje, quando você chegar em casa, você vai＿verificar o estado de Manami?」
+ES: 「Hoy, cuando llegues a casa, ¿revisarás la condición＿de Manami?」
+PT: Hoje, quando chegar em casa, dá pra você sondar como a Manami tá?
+ST: ok
+
+@88 fala id=16758 locutor=ロック alinh=id
+JP: 様子を探る？
+EN: Rock「Check her condition?」
+HB: Rock「Verificar o estado dela?」
+ES: 「¿Revisar su condición?」
+PT: Sondar como ela tá?
+ST: ok
+
+@89 fala id=15194 locutor=京介 alinh=id
+JP: そうだ。ちょっと気になることがあってな……俺の目の届かないところは、お前しか頼りにできるやつがいないんだ。できるか？
+EN: Kyousuke「That's right. There's something I'm worried about...＿When she is out of my sight, you're the only one I＿can rely on. Can you do it?」
+HB: Kyousuke「Isso mesmo. Há algo que me preocupa... Quando ela＿está fora da minha vista, você é o único em quem＿posso confiar. Você pode fazer isso?」
+ES: 「Así es. Hay algo que me preocupa... Cuando ella está fuera＿de mi vista, eres el único en quien puedo confiar. ¿Puedes＿hacerlo?」
+PT: Isso. Tem uma coisa que tá me incomodando... onde eu não alcanço, você é o único em quem eu posso confiar. Consegue?
+ST: ok
+
+@91 fala id=16759 locutor=ロック alinh=id
+JP: もちろんだぜあんちゃん！　だって……もうすぐマジあんちゃんになる存在だからな、あんちゃんは！
+EN: Rock「Count on me, Bro! After all, Bro's going to become＿my real bro real soon!」
+HB: Rock「Conte comigo, mano! Afinal de contas, meu irmão＿vai se tornar meu verdadeiro irmão de verdade em＿breve!」
+ES: 「¡Cuenta conmigo, Bro! Después de todo, ¡Bro se va＿a convertir en mi verdadero hermano muy pronto!」
+PT: Claro, mano! Afinal... logo, logo, você vai virar meu mano de verdade, mano!
+ST: ok
+
+@92 fala id=15195 locutor=京介 alinh=id
+JP: だからそれはわかりにくいっつってるだろうが。とにかく頼むぜ
+EN: Kyousuke「As I said, it's more complex than that. Anyway, I'm＿counting on you!」
+HB: Kyousuke「Como eu disse, é mais complexo do que isso.＿Enfim, conto com você!」
+ES: 「Como dije, es más complejo que eso. De todos modos,＿¡cuento contigo!」
+PT: Já falei que isso é confuso. Enfim, conto com você.
+ST: ok
+
+@98 fala id=16760 locutor=ロック alinh=id
+JP: ラジャー！
+EN: Rock「Roger!」
+HB: Rock「Entendido!」
+ES: 「¡Recibido!」
+PT: Positivo!
+ST: ok
+
+@115 narracao id=10086 alinh=id
+JP: そして翌日──
+EN: Then, the next day-
+HB: Então, no dia seguinte-
+ES: Entonces, al día siguiente-
+PT: E, no dia seguinte—
+ST: ok
+
+@116 narracao id=10088 alinh=id
+JP: 俺は放課後の帰り道、ロックと待ち合わせをしていた
+EN: I waited for Rock on the way home after school.
+HB: Esperei por Rock a caminho de casa depois da escola.
+ES: Esperé a Rock en el camino de vuelta a casa después de＿la escuela.
+PT: Na volta da escola, eu tinha combinado de me encontrar com o Rock.
+ST: ok
+
+@117 fala id=15196 locutor=京介 alinh=id
+JP: 麻奈実のやつ学校休みやがって……
+EN: Kyousuke「Manami skipped school...」
+HB: Kyousuke「Manami faltou à escola...」
+ES: 「Manami faltó a la escuela...」
+PT: A Manami faltou à escola...
+ST: ok
+
+@118 fala id=15197 locutor=京介 alinh=id
+JP: やっぱなんかあったのか……
+EN: Kyousuke「So something bad did happen...?」
+HB: Kyousuke「Então algo ruim aconteceu...?」
+ES: 「Así que algo malo sí pasó...?」
+PT: Aconteceu alguma coisa mesmo...
+ST: ok
+
+@123 fala id=16761 locutor=ロック alinh=id
+JP: あんちゃん！
+EN: Rock「Bro!」
+HB: Rock「Irmão!」
+ES: 「¡Bro!」
+PT: Mano!
+ST: ok
+
+@124 fala id=15198 locutor=京介 alinh=id
+JP: うっす、ロック、どうだったよ？
+EN: Kyousuke「Hey, Rock, how did it go?」
+HB: Kyousuke「Ei, Rock, como foi?」
+ES: 「Oye, Rock, ¿cómo fue?」
+PT: E aí, Rock, como foi?
+ST: ok
+
+@130 fala id=16762 locutor=ロック alinh=id
+JP: あ、やばい、昨日はすきな音楽番組『お経でダイヴ！』見てて、すっかり忘れてた
+EN: Rock「Ah, crap, yesterday I watched that music TV show I＿like, "Okyou de DIVE", so I completely forgot.」
+HB: Rock「Ah, merda, ontem eu assisti aquele programa de＿música que eu gosto, "Ok you de DIVE", então eu＿esqueci completamente.」
+ES: 「Ah, mierda, ayer vi ese programa de música en la TV＿que me gusta, «Okyou de DIVE», así que lo olvidé＿por completo.」
+PT: Ah, ferrou. Ontem eu fiquei vendo o meu programa de música favorito, "Mergulho no Sutra!", e esqueci completamente.
+NT: お経でダイヴ！ = programa fictício ('Mergulho no Sutra!'; o Rock é aprendiz de monge).
+ST: ok
+
+@131 fala id=15199 locutor=京介 alinh=id
+JP: ほー、そうか、じゃあ仕方ないな。ちょっとロック、こっちこい
+EN: Kyousuke「Oh, I see, it can't be helped then. Rock, come here＿for a second.」
+HB: Kyousuke「Oh, entendo, então não há nada que possa ser feito.＿Rock, venha aqui por um segundo.」
+ES: 「Oh, ya veo, no hay remedio entonces. Rock, ven aquí＿un segundo.」
+PT: Hmm, entendi. Então não tem jeito. Rock, vem cá um pouquinho.
+ST: ok
+
+@138 fala id=16763 locutor=ロック alinh=id
+JP: ？　なんだ？
+EN: Rock「Hm? What for?」
+HB: Rock「Hm? Para quê?」
+ES: 「¿Hm? ¿Para qué?」
+PT: ? Que foi?
+ST: ok
+
+@147 narracao id=10089 alinh=id
+JP: 丁寧に荷物を地面に置くと目の前の五厘刈り頭に向かって手のひらを差し出した
+EN: After calmly putting my backpack on the ground, I＿poised my palm in front of that buzz-cut's eyes.
+HB: Depois de colocar calmamente minha mochila no chão,＿posicionei minha palma na frente dos olhos daquele＿corte raspado.
+ES: Después de poner tranquilamente mi mochila en el suelo,＿puse mi palma frente a los ojos de ese corte de pelo cepillo.
+PT: Coloquei a mochila no chão com cuidado e estendi a mão na direção daquela cabeça raspada à máquina zero.
+NT: 五厘刈り = cabeça raspada bem rente.
+ST: ok
+
+@149 narracao id=10090 alinh=id
+JP: そしてそのまま、額の辺りを掴んで力を込める
+EN: I then grabbed his forehead and gripped it.
+HB: Em seguida, agarrei sua testa e apertei ela.
+ES: Luego agarré su frente y la apreté.
+PT: E então agarrei a testa dele e apertei.
+ST: ok
+
+@153 fala id=16764 locutor=ロック alinh=id
+JP: あんちゃん痛い！　痛いよ！　痛いって！！
+EN: Rock「It hurts, Bro! It hurts! It hurts, ouch!」
+HB: Rock「Dói, irmão! Isso dói! Dói, ai!」
+ES: 「¡Duele, Bro! ¡Duele! ¡Duele, auche!」
+PT: Mano, tá doendo! Tá doendo! Tá doendo, pô!!
+ST: ok
+
+@154 fala id=15200 locutor=京介 alinh=id
+JP: ああ、すまん。あまりにも掴みやすい頭で力の加減がわからなくなってた
+EN: Kyousuke「Ah, sorry. I couldn't control my strength with such a＿grab-able head.」
+HB: Kyousuke「Desculpe. Eu não conseguia controlar minha força＿com uma cabeça tão capaz de agarrar.」
+ES: 「Ah, perdón. No pude controlar mi fuerza con una cabeza＿tan agarrable.」
+PT: Ah, foi mal. É uma cabeça tão fácil de agarrar que eu perdi a noção da força.
+ST: ok
+
+@156 fala id=16765 locutor=ロック alinh=id
+JP: ひでえよ、あんちゃん！
+EN: Rock「That's so mean, Bro!」
+HB: Rock「Isso é tão mau, mano!」
+ES: 「¡Eso es muy cruel, Bro!」
+PT: Que maldade, mano!
+ST: ok
+
+@157 fala id=15201 locutor=京介 alinh=id
+JP: おまえ、相変わらずいい形の頭してんな
+EN: Kyousuke「You always had such a finely shaped head!」
+HB: Kyousuke「Você sempre teve uma cabeça tão fina!」
+ES: 「¡Siempre tuviste una cabeza tan bien formada!」
+PT: Você continua com uma cabeça de formato ótimo, hein.
+ST: ok
+
+@159 fala id=16766 locutor=ロック alinh=id
+JP: ベアクローされながら褒められても嬉しくないよ！
+EN: Rock「Even if you praise me while gripping my head, I＿won't be happy!」
+HB: Rock「Mesmo que você me elogie segurando minha cabeça,＿não vou ficar feliz!」
+ES: 「¡Incluso si me elogias mientras me aprietas la cabeza,＿no estaré feliz!」
+PT: Não fico feliz com elogio levando uma garra de urso!
+NT: ベアクロー = 'garra de urso' (golpe de luta livre).
+ST: ok
+
+@163 narracao id=10091 alinh=id
+JP: 涙目でロックに訴えられてやっと手を離してやる
+EN: Convinced by Rock's watery eyes, I let go of his＿head.
+HB: Convencido pelos olhos lacrimejantes de Rock,＿soltei sua cabeça.
+ES: Convencido por los ojos llorosos de Rock, solté su cabeza.
+PT: Só soltei quando o Rock implorou, de olhos marejados.
+ST: ok
+
+@164 narracao id=10092 alinh=id
+JP: すると、ロックは痛そうに頭をさすって俺を見つめていた
+EN: As I did, Rock painfully rubbed his head and stared＿at me.
+HB: Enquanto eu fazia isso, Rock esfregou dolorosamente＿a cabeça e olhou para mim.
+ES: Al hacerlo, Rock se frotó dolorosamente la cabeza y me miró＿fijamente.
+PT: Então o Rock, esfregando a cabeça dolorida, ficou me olhando.
+ST: ok
+
+@169 fala id=16767 locutor=ロック alinh=id
+JP: じょ、冗談だよあんちゃん。実はホントはちゃんとねーちゃんの様子を確認してきたんだ
+EN: Rock「I-It was a joke, Bro. The truth is, I did check on Big＿Sis's condition.」
+HB: Rock「F-Foi uma piada, mano. A verdade é que verifiquei＿o estado da irmã mais velha.」
+ES: 「E-Era una broma, Bro. La verdad es que sí revisé＿la condición de Hermana Mayor.」
+PT: F-foi brincadeira, mano. Na verdade, eu conferi direitinho como a mana tava.
+ST: ok
+
+@170 fala id=15202 locutor=京介 alinh=id
+JP: ほう、それをはやくいえよ
+EN: Kyousuke「Oh. You should have said so sooner.」
+HB: Kyousuke「Oh. Você deveria ter dito isso antes.」
+ES: 「Oh. Deberías haberlo dicho antes.」
+PT: Ah, é? Devia ter falado logo.
+ST: ok
+
+@176 fala id=16768 locutor=ロック alinh=id
+JP: でもさ……
+EN: Rock「But you see...」
+HB: Rock「Mas veja...」
+ES: 「Pero verás...」
+PT: Mas, sabe...
+ST: ok
+
+@177 fala id=15203 locutor=京介 alinh=id
+JP: ？　なんだ？　……もしかして、言いづらいことか？
+EN: Kyousuke「Hm? What's wrong? Is it something hard to say?」
+HB: Kyousuke「Hum? O que foi? É algo difícil de dizer?」
+ES: 「¿Hm? ¿Qué pasa? ¿Es algo difícil de decir?」
+PT: ? Que foi? ......Será que é algo difícil de falar?
+ST: ok
+
+@178 fala id=16769 locutor=ロック alinh=id
+JP: ま、まあそうなんだよね……
+EN: Rock「W-Well, you could say that...」
+HB: Rock「B-Bem, você poderia dizer que...」
+ES: 「B-Bueno, podrías decir que sí...」
+PT: B-bom, é, sim...
+ST: ok
+
+@179 fala id=15204 locutor=京介 alinh=id
+JP: いいからズバッと言ってみやがれ
+EN: Kyousuke「It's fine. Just tell me straight.」
+HB: Kyousuke「Está bem. Apenas me diga diretamente.」
+ES: 「Está bien. Solo dímelo directamente.」
+PT: Não interessa, fala de uma vez.
+ST: ok
+
+@180 fala id=16770 locutor=ロック alinh=id
+JP: なんかねーちゃん、『留学』するらしいんだよ
+EN: Rock「It appears that Big Sis is somehow going abroad...」
+HB: Rock「Parece que a irmã mais velha está de alguma＿forma indo para o exterior.」
+ES: 「Parece que Hermana Mayor se va al extranjero de alguna＿manera...」
+PT: Parece que a mana vai fazer "intercâmbio".
+NT: 留学 = intercâmbio (GLOSSARIO).
+ST: ok
+
+@181 fala id=15205 locutor=京介 alinh=id
+JP: ……なんだ？　お前ん家は店を畳んでどっか外国の新しい土地で開業すんのか
+EN: Kyousuke「What? Are you guys going to close up shop and＿open up a new one in some foreign country?」
+HB: Kyousuke「O que? Vocês vão fechar a loja e abrir uma＿nova em algum país estrangeiro?」
+ES: 「¿Qué? ¿Van a cerrar la tienda y abrir una nueva en algún＿país extranjero?」
+PT: ......Como é? Vocês vão fechar a loja e abrir num lugar novo, em algum país estrangeiro?
+ST: ok
+
+@183 fala id=16771 locutor=ロック alinh=id
+JP: いいや、そんな予定は全然ないよ。ていうか、あるわけないじゃん
+EN: Rock「No, we don't have any plans for that. Rather, there's＿no way we could.」
+HB: Rock「Não, não temos planos para isso.＿Em vez disso, não há como.」
+ES: 「No, no tenemos planes para eso. Más bien, no hay manera＿de que pudiéramos.」
+PT: Não, não tem plano nenhum disso. Aliás, nem tem como ter.
+ST: ok
+
+@184 fala id=15206 locutor=京介 alinh=id
+JP: じゃあ、冗談なんて言うんじゃねえよ！
+EN: Kyousuke「Don't tell me jokes then!」
+HB: Kyousuke「Não me conte piadas então!」
+ES: 「¡Entonces no digas bromas!」
+PT: Então não vem com brincadeira!
+ST: ok
+
+@195 fala id=16772 locutor=ロック alinh=id
+JP: 痛い！　痛いよあんちゃん！　ヘッドロックはやめてくれよ！
+EN: Rock「It hurts! It hurts, Bro! Please stop with the＿headlocks!」
+HB: Rock「Isso dói! Dói, irmão! Por favor, pare com as＿chaves de cabeça!」
+ES: 「¡Duele! ¡Duele, Bro! ¡Por favor, deja de hacer llaves＿de cabeza!」
+PT: Ai! Tá doendo, mano! Para com a gravata!
+ST: ok
+
+@196 fala id=15207 locutor=京介 alinh=id
+JP: ああ、すまん。無意識でやってた
+EN: Kyousuke「Ahah, sorry. I did it without thinking.」
+HB: Kyousuke「Ah, desculpe. Eu fiz isso sem pensar.」
+ES: 「Ahah, perdón. Lo hice sin pensar.」
+PT: Ah, foi mal. Fiz sem perceber.
+ST: ok
+
+@198 fala id=16773 locutor=ロック alinh=id
+JP: 冗談なんかじゃないって！
+EN: Rock「That wasn't a joke!」
+HB: Rock「Isso não foi uma piada!」
+ES: 「¡Eso no fue una broma!」
+PT: Não é brincadeira!
+ST: ok
+
+@200 fala id=15208 locutor=京介 alinh=id
+JP: ……まじか？
+EN: Kyousuke「...Seriously?」
+HB: Kyousuke「...Seriamente?」
+ES: 「...¿En serio?」
+PT: ......Sério?
+ST: ok
+
+@201 narracao id=10093 alinh=id
+JP: いつの間にかしっかりとホールドしていたロックの五厘刈り頭を離してもう一度考える
+EN: Before I noticed, I released my firm grip on Rock's＿buzz cut head and considered what he said.
+HB: Antes que eu notasse, eu soltei meu firme aperto＿na cabeça do Rock e considerei o que ele disse.
+ES: Antes de darme cuenta, solté mi firme agarre de la cabeza＿de cepillo de Rock y consideré lo que dijo.
+PT: Soltei a cabeça raspada do Rock, que, sem perceber, eu tinha prendido com firmeza, e pensei de novo.
+ST: ok
+
+@211 fala id=16774 locutor=ロック alinh=id
+JP: とーちゃんとかーちゃんに昨日話してたのを聞いたんだよ。あんちゃん、ねーちゃんとなにかあったのかよ？
+EN: Rock「I heard Mom and Dad talk about it yesterday. Bro,＿did something happen between you and Big Sis?」
+HB: Rock「Ouvi mamãe e papai falarem sobre isso ontem. Mano,＿aconteceu algo entre você e a irmã mais velha?」
+ES: 「Escuché a Mamá y Papá hablar de eso ayer. Bro, ¿pasó algo＿entre tú y Hermana Mayor?」
+PT: Eu ouvi ela conversando com o pai e a mãe ontem. Mano, aconteceu alguma coisa entre você e a mana?
+ST: ok
+
+@212 fala id=15209 locutor=京介 alinh=id
+JP: いや……とくには……
+EN: Kyousuke「No, nothing special...」
+HB: Kyousuke「Não, nada de especial...」
+ES: 「No, nada especial...」
+PT: Não... nada de especial...
+ST: ok
+
+@214 fala id=16775 locutor=ロック alinh=id
+JP: そうかー。ねーちゃん元気そうだったし、遠距離恋愛ってやつなのかな
+EN: Rock「I see. Big Sis seemed fine. Maybe she doesn't mind＿long-distance relationships?」
+HB: Rock「Entendo. Irmã mais velha parecia bem. Talvez ela＿não se importe com relacionamentos à distância?」
+ES: 「Ya veo. Hermana Mayor parecía bien. ¿Quizás no le＿importan las relaciones a distancia?」
+PT: Ah, é? A mana parecia bem animada; vai ver é aquele tal de namoro a distância.
+ST: ok
+
+@215 fala id=15210 locutor=京介 alinh=id
+JP: げ、元気だったのか？　落ち込んでるんじゃなく？
+EN: Kyousuke「S-She was fine? She wasn't depressed?」
+HB: Kyousuke「E-Ela estava bem? Ela não estava deprimida?」
+ES: 「¿E-Estaba bien? ¿No estaba deprimida?」
+PT: E-ela tava bem? Não tava deprimida?
+ST: ok
+
+@216 fala id=16776 locutor=ロック alinh=id
+JP: うん。なんか吹っ切れたみたいな感じだった
+EN: Rock「Yeah, she somehow seemed like she made up her＿mind.」
+HB: Rock「Sim, ela de alguma forma parecia ter se decidido.」
+ES: 「Sí, de alguna manera parecía que había tomado＿una decisión.」
+PT: Tava. Parecia que tinha superado alguma coisa.
+ST: ok
+
+@217 fala id=15211 locutor=京介 alinh=id
+JP: 吹っ切れた……？
+EN: Kyousuke「Made up her mind...?」
+HB: Kyousuke「Ela se decidiu...?」
+ES: 「¿Tomado una decisión...?」
+PT: Superado...?
+ST: ok
+
+@218 narracao id=10094 alinh=id
+JP: 一体、どういうことなんだこれは？
+EN: What the hell is going on?
+HB: O que diabos está acontecendo?
+ES: ¿Qué demonios está pasando?
+PT: Que diabos tá acontecendo?
+ST: ok
+
+@223 narracao id=10095 alinh=id
+JP: ──そして、翌日終業式も麻奈実は学校に来ることは無かった
+EN: Then the next day, Manami did not come to school＿for the closing ceremony.
+HB: Então, no dia seguinte, Manami não foi à escola＿para a cerimônia de encerramento.
+ES: Entonces, al día siguiente, Manami no fue a la escuela para＿la ceremonia de clausura.
+PT: —E, no dia seguinte, na cerimônia de encerramento, a Manami também não foi à escola.
+ST: ok
+
+@224 narracao id=10096 alinh=id
+JP: 担任からは『家庭の事情』と聞かされた
+EN: The homeroom teacher was told that it was "Family＿Matters."
+HB: O professor da sala de aula foi informado de que＿era "Assuntos de Família".
+ES: Se le dijo al maestro de aula que era «Asuntos Familiares».
+PT: O professor disse que era por "motivos familiares".
+NT: EN errou ('the teacher was told'); JP: o professor nos disse.
+ST: ok
+
+@225 narracao id=10097 alinh=id
+JP: 麻奈実は俺からの電話も一切取らず……ようやく会えたのは、夏休みも中盤にさしかかったときだ
+EN: Manami didn't answer any of my phone calls... When＿I was finally able to meet her, we were nearing the＿middle of the summer holidays.
+HB: Manami não atendeu nenhum dos meus telefonemas...＿Quando finalmente pude encontrá-la, estávamos perto＿do meio das férias de verão.
+ES: Manami no respondió ninguna de mis llamadas... Cuando＿finalmente pude reunirme con ella, nos acercábamos a＿la mitad de las vacaciones de verano.
+PT: A Manami não atendia nenhuma das minhas ligações... e só consegui encontrá-la quando as férias de verão já estavam pela metade.
+ST: ok
+
+@237 fala id=15212 locutor=京介 alinh=id
+JP: おま……！？　麻奈実か……？
+EN: Kyousuke「You...?!  Manami...?」
+HB: Kyousuke「Você...?! Manami...?」
+ES: 「¿T-Tú...?! ¿Manami...?」
+PT: Você...!? É a Manami...?
+ST: ok
+
+@238 fala id=16574 locutor=麻奈実 alinh=id
+JP: うん。ひさしぶり。きょうちゃん
+EN: Manami「Yes. It's been a while, Kyou-chan.」
+HB: Manami「Sim. Já faz um tempo, Kyou-chan.」
+ES: 「Sí. Ha pasado un tiempo, Kyou-chan.」
+PT: Sou. Quanto tempo, Kyou-chan.
+ST: ok
+
+@239 fala id=15213 locutor=京介 alinh=id
+JP: てか、その格好っていうかなんていうか……
+EN: Kyousuke「I mean, this style... How to put it...」
+HB: Kyousuke「Quer dizer, esse estilo... Como dizer...」
+ES: 「Quiero decir, este estilo... Cómo decirlo...」
+PT: Aliás, essa roupa, ou melhor, sei lá...
+ST: ok
+
+@240 fala id=16575 locutor=麻奈実 alinh=id
+JP: なんていうか？
+EN: Manami「What about it?」
+HB: Manami「O que tem?」
+ES: 「¿Qué pasa con eso?」
+PT: Sei lá o quê?
+ST: ok
+
+@241 fala id=15214 locutor=京介 alinh=id
+JP: む、むちゃくちゃ可愛くなってねえ！？
+EN: Kyousuke「Haven't you become insanely cute?!」
+HB: Kyousuke「Você não ficou incrivelmente fofa?!」
+ES: 「¡¿No te has vuelto increíblemente linda?!」
+PT: V-você não ficou absurdamente fofa!?
+ST: ok
+
+@242 narracao id=10099 alinh=id
+JP: そう、久しぶりにあった麻奈実は、まるでアイドルのような風貌に様変わりしていた
+EN: Yes, the Manami I haven't seen for a while had＿totally changed her appearance to that of an idol.
+HB: Sim, a Manami que eu não via há algum tempo mudou＿totalmente sua aparência para a de uma ídolo.
+ES: Sí, la Manami que no había visto por un tiempo había＿cambiado totalmente su apariencia a la de una idol.
+PT: Sim: a Manami que eu reencontrava depois de tanto tempo tinha mudado de visual, como se fosse uma idol.
+ST: ok
+
+@243 narracao id=10100 alinh=id
+JP: ただし、整形とかそういう人工的なものじゃなく……自然に磨き込んだような洗練された容姿
+EN: However, it's not like she did anything artificial like＿plastic surgery... She had a naturally refined face as＿if she had used beauty treatments.
+HB: No entanto, não é como se ela tivesse feito algo＿artificial como cirurgia plástica... Ela tinha um＿rosto refinado como se fizesse tratamentos de beleza.
+ES: Sin embargo, no es como si hubiera hecho algo artificial＿como cirugía plástica... Tenía un rostro naturalmente refinado＿como si hubiera usado tratamientos de belleza.
+PT: Mas não era nada artificial, tipo plástica... era uma aparência refinada, como se tivesse sido lapidada naturalmente.
+ST: ok
+
+@244 narracao id=10101 alinh=id
+JP: そして、なによりボディのシルエットが明らかに変わっていた。腰のくびれはばっちり出来ていて
+EN: But above all, her body silhouette visibly changed.＿Her waistline is now perfect.
+HB: Mas, acima de tudo, a silhueta de seu corpo mudou＿visivelmente. Sua cintura agora é perfeita.
+ES: Pero sobre todo, su silueta corporal cambió visiblemente.＿Su cintura ahora es perfecta.
+PT: E, acima de tudo, a silhueta do corpo tinha mudado visivelmente. A cintura agora era bem marcada,
+ST: ok
+
+@245 narracao id=10102 alinh=id
+JP: もとからそこそこあった胸がよりいっそう目立つようになっていた
+EN: Compared to before, her chest is now more＿prominent.
+HB: Comparado a antes, seu peito agora é mais＿proeminente.
+ES: En comparación con antes, su pecho ahora es más prominente.
+PT: e o busto, que já era razoável, tinha ficado ainda mais evidente.
+ST: ok
+
+@246 narracao id=10103 alinh=id
+JP: 率直に言って、マジ美人
+EN: Frankly speaking, she's a beauty.
+HB: Francamente falando, ela é uma beleza.
+ES: Francamente hablando, es una belleza.
+PT: Falando francamente: uma beldade de verdade.
+ST: ok
+
+@247 fala id=16576 locutor=麻奈実 alinh=id
+JP: きょうちゃんに言われてからね、ふっきれたんだ
+EN: Manami「Because of what Kyou-chan told me, I had a＿revelation.」
+HB: Manami「Por causa do que Kyou-chan me disse, tive uma＿revelação.」
+ES: 「Por lo que me dijo Kyou-chan, tuve una revelación.」
+PT: Depois do que você me disse, Kyou-chan, eu superei.
+ST: ok
+
+@248 fala id=16577 locutor=麻奈実 alinh=id
+JP: 『今』のわたしはなんか違うって。でも『昔』にも戻れそうにもない……だから、思い切って子どもの頃の夢を目指すことにしたの
+EN: Manami「The current "me" is wrong. But going back to the＿"previous" me seemed impossible so... I boldly＿decided to aim for my childhood dream!」
+HB: Manami「O "eu" atual está errado. Mas voltar para o "eu＿anterior" parecia impossível, então... Decidi＿corajosamente buscar meu sonho de infância!」
+ES: 「El «yo» actual está mal. Pero volver al «yo» anterior parecía＿imposible, así que... ¡decidí audazmente apuntar a mi sueño＿de la infancia!」
+PT: Que a "eu de agora" tava meio errada. Mas voltar à "eu de antes" também não dava... então tomei coragem e fui atrás do meu sonho de infância.
+ST: ok
+
+@249 fala id=15215 locutor=京介 alinh=id
+JP: 夢！？　おまえそんなのあったっけ？
+EN: Kyousuke「A dream?! Did you have such a thing?」
+HB: Kyousuke「Um sonho?! Você teve um sonho assim?」
+ES: 「¡¿Un sueño?! ¿Tenías algo así?」
+PT: Sonho!? Você tinha isso?
+ST: ok
+
+@250 fala id=16578 locutor=麻奈実 alinh=id
+JP: うん。知らなかった？　わたしの夢は、TVで歌って踊れるアイドルになって、お茶の間の人気ものになることだよ？
+EN: Manami「Yes! You didn't know? My dream was to become an＿idol that sings and dance on TV, and become the＿star of every household's living room!」
+HB: Manami「Sim! Você não sabia? Meu sonho era me tornar uma＿ídolo que canta e dança na TV e ser a estrela da＿sala de qualquer casa!」
+ES: 「¡Sí! ¿No lo sabías? ¡Mi sueño era convertirme en una idol＿que cante y baile en la TV, y convertirme en la estrella de＿la sala de estar de cada hogar!」
+PT: Tinha. Não sabia? O meu sonho é virar uma idol que canta e dança na TV e ser a queridinha das salas de estar de todas as famílias, sabia?
+NT: お茶の間の人気もの = queridinha das salas de estar (expressão antiquada; ver @251).
+ST: ok
+
+@251 fala id=15216 locutor=京介 alinh=id
+JP: なんかその『歌って踊れる』とか『お茶の間』とかの表現が微妙にババくさいからやっぱり麻奈実だこれ！
+EN: Kyousuke「Those expressions... "sing and dance", "household"...＿they stink of old lady, so it really IS Manami?!」
+HB: Kyousuke「Essas expressões... "cantar e dançar", "casa"...＿cheiram a velha, então é mesmo Manami?!」
+ES: 「Esas expresiones... «cantar y bailar», «sala de estar»...＿apestan a anciana, ¡¿así que realmente ES Manami?!」
+PT: Esse jeito de falar, "canta e dança", "salas de estar", tem um cheirinho de vovó; então é a Manami mesmo!
+ST: ok
+
+@252 fala id=15217 locutor=京介 alinh=id
+JP: ……って言ってる場合じゃねえ。そ、そんなじゃあ、俺との付き合いは……
+EN: Kyousuke「...This isn't the right time to say that. S-So then...＿What about the dating stuff...」
+HB: Kyousuke「... Este não é o momento certo para dizer isso.＿E-então... E as coisas do namoro...」
+ES: 「...No es el momento adecuado para decir eso. E-Entonces...＿¿Qué pasa con lo de las citas...」
+PT: ......Não é hora disso. E-então, e o nosso namoro...
+ST: ok
+
+@253 fala id=16579 locutor=麻奈実 alinh=id
+JP: ……うん。もう、終わりにしよう？
+EN: Manami「Yes... Let's end that already?」
+HB: Manami「Sim... Vamos acabar com isso já?」
+ES: 「Sí... ¿Terminemos con eso ya?」
+PT: ......É. Vamos terminar?
+ST: ok
+
+@254 fala id=15218 locutor=京介 alinh=id
+JP: なにぃ！？　麻奈実から振られた！？
+EN: Kyousuke「Whaaat?! I got rejected by Manami?!」
+HB: Kyousuke「O queeeeee?! Fui rejeitado por Manami?!」
+ES: 「¡¿Quééé?! ¡¿Manami me rechazó?!」
+PT: Quêêê!? Levei um fora da Manami!?
+ST: ok
+
+@255 fala id=16580 locutor=麻奈実 alinh=id
+JP: わたし高校やめて、夢を目指すから、そのお別れを言いに来たんだよ
+EN: Manami「I'm quitting school and aiming for my dream, so I＿came to say farewell.」
+HB: Manami「Estou largando a escola e indo atrás do meu sonho,＿então vim me despedir.」
+ES: 「Voy a dejar la escuela y apuntar a mi sueño, así que vine＿a despedirme.」
+PT: Eu vou largar o colégio pra ir atrás do meu sonho, então vim me despedir.
+ST: ok
+
+@256 fala id=15219 locutor=京介 alinh=id
+JP: …………へ？
+EN: Kyousuke「Uh...?」
+HB: Kyousuke「Uh...?」
+ES: 「¿Uh...?」
+PT: ............Hã?
+NT: reaproveitado de AKYO_0039A@182
+ST: ok
+
+@257 fala id=16581 locutor=麻奈実 alinh=id
+JP: ありがと、きょうちゃん。きょうちゃんのおかげで、自分の目指す道が見えた気がするんだ。これからのわたしの活躍を見守ってね
+EN: Manami「Thank you, Kyou-chan. Thanks to you, I was able to＿find my own path. Watch out for me in the future!」
+HB: Manami「Obrigada, Kyou-chan. Graças a você, eu consegui＿encontrar meu próprio caminho. Preste atenção＿em mim no futuro!」
+ES: 「Gracias, Kyou-chan. Gracias a ti, pude encontrar mi propio＿camino. ¡Esté atento a mí en el futuro!」
+PT: Obrigada, Kyou-chan. Graças a você, acho que enxerguei o caminho que eu quero seguir. Acompanhe o meu sucesso daqui pra frente, tá?
+ST: ok
+
+@258 fala id=15220 locutor=京介 alinh=id
+JP: ……は、はあ
+EN: Kyousuke「Y-Yeah...」
+HB: Kyousuke「S-Sim...」
+ES: 「S-Sí...」
+PT: ......T-tá...
+ST: ok
+
+@259 fala id=16777 locutor=ロック alinh=id
+JP: あんちゃーん！
+EN: Rock「Broo!」
+HB: Rock「Mano!」
+ES: 「¡Broo!」
+PT: Manooo!
+ST: ok
+
+@260 fala id=15221 locutor=京介 alinh=id
+JP: ロック……お、お前までなんなんだ！？
+EN: Kyousuke「Rock... Y-You too?!」
+HB: Kyousuke「Rock... V-Você também?!」
+ES: 「Rock... ¿Y-Tú también?!」
+PT: Rock... a-até você, o que é isso!?
+ST: ok
+
+@264 narracao id=10104 alinh=id
+JP: やってきたロックは、まるでヘビメタバンドのボーカルのようなビジュアルで、率直に言って、むちゃくちゃ格好良かった
+EN: This Rock has the look of a heavy metal band's＿vocalist; quite frankly, he's insanely cool.
+HB: Este Rock tem a aparência do vocalista de uma banda＿de heavy metal; francamente, ele é incrivelmente＿legal.
+ES: Este Rock tiene el aspecto del vocalista de una banda＿de heavy metal; francamente, es increíblemente genial.
+PT: O Rock que chegou tinha o visual de vocalista de banda de heavy metal e, falando francamente, tava absurdamente estiloso.
+ST: ok
+
+@265 fala id=16582 locutor=麻奈実 alinh=id
+JP: あ、一応、ロックと二人のユニットでデビュー予定なの。三味線がロックで、歌がわたし
+EN: Manami「Ah, for now, we're planning to make our debut as a＿duo. Rock is playing the shamisen, I'm singing.」
+HB: Manami「Ah, por enquanto, estamos planejando fazer nossa＿estreia como dupla. Rock está tocando shamisen,＿eu estou cantando.」
+ES: 「Ah, por ahora, planeamos hacer nuestro debut como dúo.＿Rock toca el shamisen, yo canto.」
+PT: Ah, a gente vai estrear como dupla, eu e o Rock. O Rock no shamisen e eu no vocal.
+ST: ok
+
+@266 fala id=15222 locutor=京介 alinh=id
+JP: なにいいい！？
+EN: Kyousuke「Whaaaaat?!」
+HB: Kyousuke「O queeeee?!」
+ES: 「¡¿Quééééé?!」
+PT: Quêêêê!?
+ST: ok
+
+@267 fala id=15223 locutor=京介 alinh=id
+JP: てめ、ロック！　このこと知ってたのかよ……！
+EN: Kyousuke「Bastard! Rock! You knew about this!」
+HB: Kyousuke「Desgraçado! Rock! Você sabia disso!」
+ES: 「¡Bastardo! ¡Rock! ¡Sabías esto!」
+PT: Seu, Rock! Você sabia disso...!
+ST: ok
+
+@268 fala id=16778 locutor=ロック alinh=id
+JP: あ、これはまだヅラだけど、地毛になったらもっとすごい感じにする予定だぜ！
+EN: Rock「Ah, the hair is a sham though; I plan to make it even＿more awesome when my real hair grows!」
+HB: Rock「Ah, o cabelo é uma farsa; Eu pretendo torná-lo＿ainda mais incrível quando meu cabelo real crescer!」
+ES: 「Ah, el cabello es una farsa aunque; ¡planeo hacerlo aún más＿increíble cuando mi cabello real crezca!」
+PT: Ah, isto aqui ainda é peruca, mas, quando o meu cabelo crescer, vou deixar ainda mais irado!
+ST: ok
+
+@269 fala id=15224 locutor=京介 alinh=id
+JP: んなこと聞いてねえだろコラ！！
+EN: Kyousuke「I didn't ask about that!!」
+HB: Kyousuke「Eu não perguntei sobre isso!!」
+ES: 「¡¡No pregunté por eso!!」
+PT: Ninguém perguntou isso, ô!!
+ST: ok
+
+@274 fala id=16779 locutor=ロック alinh=id
+JP: いてててて！！　ごめんあんちゃん、ギブギブ……！　その方向には関節は曲がらないよあんちゃん！
+EN: Rock「Ouchouchouchouch!!  Sorry Bro, I give up! My joints＿don't bend that way, Bro!」
+HB: Rock「Aiaiaiai!! Desculpe irmão, eu desisto! Minhas＿articulações não dobram assim, mano!」
+ES: 「¡Ouchouchouchouch!! Perdón Bro, ¡me rindo! ¡Mis＿articulaciones no se doblan de esa manera, Bro!」
+PT: Aiaiaiai!! Desculpa, mano, arrego, arrego...! A junta não dobra pra esse lado, mano!
+ST: ok
+
+@275 fala id=15225 locutor=京介 alinh=id
+JP: さっさと話せ！
+EN: Kyousuke「Start talking!」
+HB: Kyousuke「Comece a falar!」
+ES: 「¡Empieza a hablar!」
+PT: Desembucha logo!
+ST: ok
+
+@276 fala id=16780 locutor=ロック alinh=id
+JP: な、なんか、ねーちゃんがあんちゃんのアドバイスで吹っ切れたっていって、夢を目指すっていうから、俺もその夢を一緒に目指すことにしたんだよ
+EN: Rock「W-Well, Big Sis said that she had a revelation with＿your advice, so she's aiming for her dream, and I am＿also aiming for that dream with her.」
+HB: Rock「Bem, a irmã mais velha disse que ela teve uma＿revelação com seus conselhos, ela está almejando seu＿sonho, e eu também estou almejando esse sonho com ela.」
+ES: 「B-Bueno, Hermana Mayor dijo que tuvo una revelación con＿tu consejo, así que está apuntando a su sueño, y yo también＿estoy apuntando a ese sueño con ella.」
+PT: É-é que a mana disse que superou com o conselho do mano e ia atrás do sonho, então decidi ir atrás desse sonho com ela!
+ST: ok
+
+@277 fala id=16781 locutor=ロック alinh=id
+JP: その準備期間がこの夏休みの前半だったってわけ！
+EN: Rock「Which is why we used the first half of this summer's＿holiday to prepare ourselves.」
+HB: Rock「É por isso que usamos a primeira metade das＿férias deste verão para nos prepararmos.」
+ES: 「Por eso usamos la primera mitad de las vacaciones＿de verano para prepararnos.」
+PT: E a preparação foi na primeira metade destas férias de verão!
+ST: ok
+
+@278 fala id=16583 locutor=麻奈実 alinh=id
+JP: もうあやせちゃんの事務所に入る契約もして、一応来月デビューするの
+EN: Manami「We've already signed a contract with Ayase-chan's＿agency; we're going to make our debut next month.」
+HB: Manami「Já assinamos um contrato com a agência de＿Ayase-chan; nós vamos fazer nossa estréia no＿próximo mês.」
+ES: 「Ya hemos firmado un contrato con la agencia＿de Ayase-chan; vamos a hacer nuestro debut el próximo mes.」
+PT: A gente já assinou contrato com a agência da Ayase-chan; a estreia é no mês que vem.
+ST: ok
+
+@279 fala id=15226 locutor=京介 alinh=id
+JP: ……お前ら……
+EN: Kyousuke「You two...」
+HB: Kyousuke「Vocês dois...」
+ES: 「Ustedes dos...」
+PT: ......Vocês...
+ST: ok
+
+@283 fala id=1117 locutor=二人 alinh=id
+JP: きょうちゃん（あんちゃん）、今までありがとね！
+EN: Both「Kyou-chan/Bro, thanks for everything!」
+HB: Both「Kyou-chan/Mano, obrigada por tudo!」
+ES: 「¡Kyou-chan/Bro, gracias por todo!」
+PT: Kyou-chan (Mano), valeu por tudo até hoje!
+NT: Revisão: fala dos dois (Manami e Rock); 'valeu' evita a concordância de 'obrigado/obrigada'.
+ST: ok
+
+@284 narracao id=15227 alinh=id
+JP: お、俺の知ってる麻奈実がこんなにロックなわけがない……
+EN: T-The Manami I know... can't be this rocking...
+HB: A Manami que eu conheço... não pode ser tão rock...
+ES: L-La Manami que conozco... no puede ser tan rockera...
+PT: N-não tem como a Manami que eu conheço ser tão rock assim...
+NT: Paródia do título da série (俺の妹がこんなに可愛いわけがない).
+ST: ok
+
+@310 aviso alinh=seq
+JP: オプションに『ツーショット弾幕』が追加されました
+EN: "TwoShot Barrage" is now available in options
+HB: "TwoShot Barrage" is now available in options
+PT: "Comentários na Conversa a Dois" foi adicionado às Opções.
+NT: reaproveitado de BKIR_0109E@95
+ST: ok
+
+@312 aviso alinh=seq
+JP: オプションに『ツーショットヒント』が追加されました
+EN: "TwoShot Hint" is now available in options
+HB: "TwoShot Hint" is now available in options
+PT: "Dicas da Conversa a Dois" foi adicionado às Opções.
+NT: reaproveitado de BKIR_0109E@97
+ST: ok

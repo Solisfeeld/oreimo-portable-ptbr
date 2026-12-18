@@ -1,0 +1,551 @@
+# CENA _KIFK_0033T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 暗黒同盟の暗躍
+EN: Secret Maneuver of the Alliance of Darkness
+ES: Maniobra Secreta De La Alianza De Las Tinieblas
+PT: As manobras da Aliança das Trevas
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@30 narracao id=11588 alinh=id
+JP: ……あやせ。
+EN: ...Ayase.
+ES: ...Ayase.
+PT: ......A Ayase.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@31 narracao id=11589 alinh=id
+JP: そして――
+EN: And...
+ES: Y...
+PT: E——
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@34 fala id=11951 locutor=黒猫 alinh=id
+JP: ……フッ……本当に一人で来るなんて……その勇気だけは褒めてあげるわ
+EN: Kuroneko「...Heh... You really did come by yourself... I'll praise＿only that courage of yours.」
+PT: ......Hmph...... vir mesmo sozinha...... pelo menos a coragem eu elogio.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@35 fala id=11590 locutor=加奈子 alinh=id
+JP: うっせーよイカレ電波。さっさと京介出せ、おら
+EN: Kanako「Cut the crap, crazy weirdo. Release Kyousuke at＿once, c'mon.」
+PT: Cala a boca, maluca doida. Solta logo o Kyousuke, anda.
+NT: イカレ電波 → 'maluca doida' (a Kuroneko, 'sintonizada'). | Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@37 fala id=11952 locutor=黒猫 alinh=id
+JP: ……な、なんですって？
+EN: Kuroneko「...W-What did you say?」
+ES: 「...Q-Qué dijiste?」
+PT: ......O que você disse?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@40 fala id=11953 locutor=黒猫 alinh=id
+JP: リア充風情が……言ってくれるじゃない
+EN: Kuroneko「A mere Normal such as yourself... You don't mince＿words.」
+PT: Uma mera pessoa de vida resolvida...... tem coragem de falar assim.
+NT: リア充 → 'de vida resolvida' (padrão do Disco 1). | Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@42 fala id=11954 locutor=黒猫 alinh=id
+JP: 我が真名は“闇猫”……二度と間違えるな
+EN: Kuroneko「My true name is "Yamineko"... Don't ever make the＿same mistake again.」
+PT: O meu verdadeiro nome é "Yamineko"...... não erre mais.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@45 fala id=10831 locutor=あやせ alinh=id
+JP: ……黒猫さん、ちょっと黙っててもらえます？
+EN: Ayase「...Kuroneko-san, could you be quiet for a minute?」
+ES: 「...Kuroneko-san, podrías guardar silencio un minuto?」
+PT: ......Kuroneko-san, pode ficar quieta um pouco?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@46 fala id=10832 locutor=あやせ alinh=id
+JP: 話が進まないので
+EN: Ayase「We can't continue talking like this.」
+ES: 「No podemos seguir hablando así.」
+PT: Assim a conversa não anda.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@49 fala id=11955 locutor=黒猫 alinh=id
+JP: ……いいわ。“《闇天使：ダークエンジェル》”……先鋒はあなたに譲りましょう
+EN: Kuroneko「...Very well. "Dark Angel"... I'll entrust you with the＿vanguard.」
+PT: ......Muito bem. "Anjo sombrio"...... deixo a vanguarda com você.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@51 fala id=10833 locutor=あやせ alinh=id
+JP: ………………
+EN: Ayase「.........」
+ES: 「.........」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@52 fala id=11591 locutor=加奈子 alinh=id
+JP: これから学校でも“《闇天使：ダークエンジェル》”って呼ぶかんな
+EN: Kanako「I'm calling you "Dark Angel" at school from now on.」
+ES: 「Te voy a llamar 'Ángel Oscuro' en la escuela de ahora＿en adelante.」
+PT: A partir de agora, na escola, eu vou te chamar de "anjo sombrio".
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@58 fala id=10834 locutor=あやせ alinh=id
+JP: ｛150：やめて！｝
+EN: Ayase「｛150：STOP IT!｝」
+ES: 「｛150：DETENTE!｝」
+PT: ｛150：Não!｝
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@59 fala id=11592 locutor=加奈子 alinh=id
+JP: じゃーぐだぐだやってねーで京介出せヨ
+EN: Kanako「Then quit fooling around and bring Kyousuke out!」
+ES: 「Entonces deja de hacer tonterías y trae a Kyousuke aquí!」
+PT: Então para de enrolação e solta o Kyousuke.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@60 fala id=11593 locutor=加奈子 alinh=id
+JP: いるんだろ、ここに
+EN: Kanako「He's here, isn't he?」
+ES: 「Está aquí, no?」
+PT: Ele tá aqui, né?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@63 fala id=10835 locutor=あやせ alinh=id
+JP: ……ああ、あれはウソ
+EN: Ayase「...Ah... That was a lie.」
+ES: 「...Ah... Eso fue mentira.」
+PT: ......Ah, aquilo foi mentira.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@67 fala id=11594 locutor=加奈子 alinh=id
+JP: ｛125：なにぃー！　どういうコト！？｝
+EN: Kanako「｛125：WHAT!? What the heck is this then!?｝」
+ES: 「｛125：QUÉ?! Qué demonios es esto entonces?!｝」
+PT: ｛125：O quêêê! Como assim!?｝
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@69 fala id=10836 locutor=あやせ alinh=id
+JP: ……お兄さんは、いま、桐乃と二人きりで話をしているころじゃないかな
+EN: Ayase「...Onii-san is probably talking with Kirino in private＿right now.」
+PT: ......O Onii-san deve estar agora conversando a sós com a Kirino.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@70 fala id=11595 locutor=加奈子 alinh=id
+JP: 騙したのかよ！
+EN: Kanako「How could you trick me!」
+ES: 「Cómo pudiste engañarme?!」
+PT: Vocês me enganaram!
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@72 fala id=10837 locutor=あやせ alinh=id
+JP: 予定が変わったの。本当は、お兄さんにも同席して欲しかったんだけど……
+EN: Ayase「Our plans have changed. We really did want＿Onii-san here with us as well, but...」
+PT: Os planos mudaram. Na verdade, eu queria que o Onii-san também estivesse junto, mas......
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@74 fala id=10838 locutor=あやせ alinh=id
+JP: ――桐乃に怒られちゃったから
+EN: Ayase「...Kirino got angry.」
+ES: 「...Kirino se enojó.」
+PT: ——a Kirino ficou brava comigo.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@75 fala id=11596 locutor=加奈子 alinh=id
+JP: ……桐乃に？
+EN: Kanako「...Kirino did?」
+ES: 「...Kirino se enojó?」
+PT: ......A Kirino?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@76 narracao id=11597 alinh=id
+JP: どういう状況なんだか、さっぱりわかんねー。
+EN: Just what is going on, I can't comprehend this＿situation at all.
+PT: Não tô entendendo nada dessa situação.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@78 fala id=11956 locutor=黒猫 alinh=id
+JP: フッ、愚かな。そんなに必死になって
+EN: Kuroneko「Heh, fool. To become that desperate.」
+ES: 「Je, tonta. Llegar a ese nivel de desesperación.」
+PT: Hmph, que tola. Tão desesperada.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@80 fala id=11957 locutor=黒猫 alinh=id
+JP: ――余程あの男のことが好きなのね？
+EN: Kuroneko「...You love that man incredibly, don't you?」
+ES: 「...Amas a ese hombre increíblemente, no es así?」
+PT: —Você gosta muito daquele homem, não é?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@81 fala id=11598 locutor=加奈子 alinh=id
+JP: なっ
+EN: Kanako「Geh-」
+ES: 「Geh-」
+PT: O quê—
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@82 fala id=11599 locutor=加奈子 alinh=id
+JP: か、関係ねーだろ！
+EN: Kanako「Th-That's unrelated!」
+ES: 「E-Eso no tiene nada que ver!」
+PT: N-não tem nada a ver!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@84 fala id=11958 locutor=黒猫 alinh=id
+JP: ………………
+EN: Kuroneko「...」
+ES: 「...」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@89 fala id=10839 locutor=あやせ alinh=id
+JP: ……驚かないんだね？
+EN: Ayase「...You're not surprised at all?」
+ES: 「...No te sorprende para nada?」
+PT: ......Não ficou surpresa?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@90 fala id=11600 locutor=加奈子 alinh=id
+JP: そんなこったろーと思った。何度も騙されてたまっかよ
+EN: Kanako「Thought so. After being deceived so many times,＿I've expected this.」
+PT: Eu já imaginava. Não vou cair tantas vezes.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@92 fala id=10840 locutor=あやせ alinh=id
+JP: 予定が変わったの。本当は、お兄さんにも同席して欲しかったんだけど……
+EN: Ayase「Our plans have changed. We really did want＿Onii-san here with us as well, but...」
+PT: Os planos mudaram. Na verdade, eu queria que o Onii-san também estivesse junto, mas......
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@94 fala id=10841 locutor=あやせ alinh=id
+JP: ――桐乃に怒られちゃったから
+EN: Ayase「...Kirino got angry.」
+ES: 「...Kirino se enojó.」
+PT: ——a Kirino ficou brava comigo.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@95 fala id=11601 locutor=加奈子 alinh=id
+JP: ……桐乃に？
+EN: Kanako「...Kirino did?」
+ES: 「...Kirino se enojó?」
+PT: ......A Kirino?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@96 narracao id=11602 alinh=id
+JP: どういう状況なんだか、さっぱりわかんねー。
+EN: Just what is going on, I can't comprehend this＿situation at all.
+PT: Não tô entendendo nada dessa situação.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@99 fala id=10842 locutor=あやせ alinh=id
+JP: お兄さんはいないけれど……この前の話の続きをしようと思うの
+EN: Ayase「Onii-san isn't here, but... I thought we can continue＿from where we left off last time.」
+PT: O Onii-san não está, mas...... quero continuar a conversa da outra vez.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@102 fala id=11959 locutor=黒猫 alinh=id
+JP: ここなら、先日のような邪魔は入らないわ
+EN: Kuroneko「If it's here, we won't encounter any nuisances like＿that day.」
+PT: Aqui não vai ter interrupção como no outro dia.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@103 fala id=11960 locutor=黒猫 alinh=id
+JP: ――《決：け》《着：り》をつけましょう
+EN: Kuroneko「Let's settle this.」
+ES: 「Terminemos con esto.」
+PT: ——Vamos acertar as contas.
+NT: 《決：け》《着：り》 (escrito 決着, lido けり) → 'acertar as contas'. | Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@104 fala id=11603 locutor=加奈子 alinh=id
+JP: おもしれーじゃん
+EN: Kanako「Interesting.」
+ES: 「Interesante.」
+PT: Interessante.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@105 narracao id=11604 alinh=id
+JP: ……あいつに庇われてばっかで、いられっかよ。
+EN: ...I can't just have him protecting me all the time.
+ES: ...No puedo dejar que él me proteja todo el tiempo.
+PT: ......Ficar sempre sendo protegida por ele, eu não aceito.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@106 narracao id=11605 alinh=id
+JP: やってやる！
+EN: Let's roll!
+ES: Vamos allá!
+PT: Vou nessa!
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@107 fala id=11606 locutor=加奈子 alinh=id
+JP: 桐乃の気持ちを踏みにじったとか、言ってたよな
+EN: Kanako「You said I've been trampling on Kirino's feelings,＿right?」
+PT: Vocês falaram que eu pisei nos sentimentos da Kirino, né.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@108 fala id=11607 locutor=加奈子 alinh=id
+JP: あれってよー、どーいう意味？
+EN: Kanako「What do you mean by that?」
+ES: 「Qué quieres decir con eso?」
+PT: Isso aí quer dizer o quê?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@110 fala id=10843 locutor=あやせ alinh=id
+JP: 桐乃とお兄さんが、最近までずっと仲が悪かったって……知ってる？
+EN: Ayase「Until recently, Kirino and Onii-san have been on bad＿terms... Did you know that?」
+PT: Você sabia...... que a Kirino e o Onii-san viviam brigados até pouco tempo atrás?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@111 fala id=11608 locutor=加奈子 alinh=id
+JP: へー、そうだったんだ
+EN: Kanako「Huh, is that so?」
+ES: 「Eh? En serio?」
+PT: Hmm, é mesmo?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@114 fala id=10844 locutor=あやせ alinh=id
+JP: ……そんなことも知らないくせに
+EN: Ayase「...You mean you weren't aware of it.」
+ES: 「...Así que no lo sabías.」
+PT: ......Nem isso você sabia.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@115 narracao id=11609 alinh=id
+JP: 目がやべぇ。
+EN: Scary eyes.
+ES: Ojos aterradores.
+PT: Que olhar perigoso.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@116 narracao id=11610 alinh=id
+JP: やっぱおっかないわ、この女。
+EN: She's still as scary as ever.
+ES: Sigue siendo tan aterradora como siempre.
+PT: Essa mulher dá medo mesmo.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@119 fala id=10845 locutor=あやせ alinh=id
+JP: 桐乃……最近、お兄さんとやっと話せるようになったって、喜んでた
+EN: Ayase「Kirino... was finally able to talk to Onii-san nowadays,＿she was really glad.」
+PT: A Kirino...... tava feliz porque finalmente conseguia conversar com o Onii-san.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@120 fala id=10846 locutor=あやせ alinh=id
+JP: これから少しずつ素直になっていけるかもって、笑ってた
+EN: Ayase「"I might be able to open up little by little from now＿on..." She chuckled.」
+PT: Dizia, rindo, que talvez pudesse ir ficando mais sincera aos poucos.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@123 fala id=11961 locutor=黒猫 alinh=id
+JP: そんなことを？　あの女が？
+EN: Kuroneko「She said that? That girl?」
+ES: 「Ella dijo eso? Esa chica?」
+PT: Isso? Aquela mulher?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@126 fala id=10847 locutor=あやせ alinh=id
+JP: ……はい。疑うんですか？
+EN: Ayase「...Yeah. Do you doubt me?」
+ES: 「...Sí. Dudas de mí?」
+PT: ......Sim. Duvida?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@129 fala id=11962 locutor=黒猫 alinh=id
+JP: あえて否定はしないわ。――そう思っていたのは、事実でしょうし
+EN: Kuroneko「I won't challenge that. From what I've seen, it's＿probably true.」
+PT: Não vou negar. ——Que ela pensava assim é verdade, imagino.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@134 fala id=10848 locutor=あやせ alinh=id
+JP: そう――
+EN: Ayase「That's right...」
+ES: 「Así es...」
+PT: Isso——
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@135 fala id=10849 locutor=あやせ alinh=id
+JP: 桐乃は、お兄さんのことが大好きなんですよ！
+EN: Ayase「Kirino loves Onii-san!」
+ES: 「Kirino ama a Onii-san!」
+PT: A Kirino ama o Onii-san!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@138 fala id=10850 locutor=あやせ alinh=id
+JP: なのにあなたが、そんな気持ちを踏みにじった！！
+EN: Ayase「And yet, you trample all over those feelings!!」
+ES: 「Y aun así, tú pisoteas todos esos sentimientos!!」
+PT: E mesmo assim você pisou nesses sentimentos!!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@141 fala id=11611 locutor=加奈子 alinh=id
+JP: 知るかよｗｗ
+EN: Kanako「What do I care? lolol」
+ES: 「Y a mí qué me importa? jajaja」
+PT: E eu com isso? kk
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@142 fala id=11612 locutor=加奈子 alinh=id
+JP: つーか、妹だろ？
+EN: Kanako「She's like what, his little sister?」
+ES: 「Ella es como qué, su hermanita?」
+PT: Aliás, ela não é irmã dele?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@144 fala id=10851 locutor=あやせ alinh=id
+JP: そんなの関係ないっ！　好きなものは好きなんだから！
+EN: Ayase「That's irrelevant! She loves who she loves!」
+ES: 「Eso es irrelevante! Ella ama a quien ama!」
+PT: Isso não importa! Ela gosta de quem gosta!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@148 fala id=11613 locutor=加奈子 alinh=id
+JP: ……はあ？
+EN: Kanako「...Huuuh?」
+ES: 「...Ehh?!」
+PT: ......Hã?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@149 fala id=11614 locutor=加奈子 alinh=id
+JP: 桐乃って、あいつの妹だろ？
+EN: Kanako「Isn't Kirino like, his little sister?」
+ES: 「No es Kirino como, su hermanita?」
+PT: A Kirino não é irmã dele?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@151 fala id=10852 locutor=あやせ alinh=id
+JP: そんなの関係ないっ！　好きなものは好きなんだから！
+EN: Ayase「That's irrelevant! She loves who she loves!」
+ES: 「Eso es irrelevante! Ella ama a quien ama!」
+PT: Isso não importa! Ela gosta de quem gosta!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@152 fala id=11615 locutor=加奈子 alinh=id
+JP: それがなに？
+EN: Kanako「So what about it?」
+ES: 「Y qué con eso?」
+PT: E daí?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@154 fala id=11963 locutor=黒猫 alinh=id
+JP: あなたと京介が付き合うことによって、桐乃が辛い思いをしているのは事実よ
+EN: Kuroneko「The truth is, since you and Kyousuke started＿dating, Kirino's been suffering.」
+PT: É fato que a Kirino está sofrendo porque você e o Kyousuke estão namorando.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@155 fala id=11616 locutor=加奈子 alinh=id
+JP: そっか。教えてくれてサンキュー
+EN: Kanako「I see. Thanks for letting me know.」
+ES: 「Ya veo. Gracias por avisarme.」
+PT: Entendi. Valeu por me contar.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@156 fala id=11617 locutor=加奈子 alinh=id
+JP: で？　それがなに？
+EN: Kanako「And? So what?」
+ES: 「Y? Qué con eso?」
+PT: E aí? E daí?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@158 fala id=10853 locutor=あやせ alinh=id
+JP: 加奈子――あなた、桐乃の友達でしょ？
+EN: Ayase「Kanako... You're Kirino's friend, right?」
+ES: 「Kanako... eres amiga de Kirino, verdad?」
+PT: Kanako——você é amiga da Kirino, não é?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@159 fala id=11618 locutor=加奈子 alinh=id
+JP: おう、最高のダチだと思ってんよ
+EN: Kanako「Yeah, I think I'm her best pal.」
+ES: 「Sí, creo que soy su mejor amiga.」
+PT: Sou. A melhor amiga, eu acho.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@161 fala id=10854 locutor=あやせ alinh=id
+JP: だったら――
+EN: Ayase「If so...」
+ES: 「Si es así...」
+PT: Então—
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@162 fala id=11619 locutor=加奈子 alinh=id
+JP: だからよ
+EN: Kanako「Like I was saying.」
+ES: 「Como decía.」
+PT: Por isso mesmo.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@163 fala id=11620 locutor=加奈子 alinh=id
+JP: ――それがどうしたって言ってんだ
+EN: Kanako「...So what's the problem with that?」
+ES: 「...Entonces cuál es el problema con eso?」
+PT: —Tô dizendo: e daí?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1

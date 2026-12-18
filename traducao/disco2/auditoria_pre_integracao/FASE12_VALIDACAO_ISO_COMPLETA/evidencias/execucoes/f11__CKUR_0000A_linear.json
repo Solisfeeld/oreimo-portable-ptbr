@@ -1,0 +1,437 @@
+{
+ "execucao": "f11__CKUR_0000A_linear",
+ "iso_sha256": "ab7659a7a9299ae2bb95651869a1cd5fd552eef781ae225f04fd38e74142a4b2",
+ "fim": "ate",
+ "duracao_s": 235.9,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-09_21:52:52; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-09_21:58:12",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [],
+ "escolhas": [],
+ "replicas": [],
+ "trilha": {
+  "_CKUR_0000A": [
+   1,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   29,
+   30,
+   31,
+   38,
+   40,
+   46,
+   47,
+   48,
+   54,
+   55,
+   57,
+   58,
+   64,
+   65,
+   67,
+   68,
+   70,
+   71,
+   77,
+   78,
+   84,
+   85,
+   96,
+   97,
+   107,
+   108,
+   109,
+   110,
+   114,
+   115,
+   116,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   139,
+   140,
+   142,
+   143,
+   144,
+   148,
+   149,
+   150,
+   151,
+   155,
+   156,
+   157,
+   158,
+   159,
+   160,
+   161,
+   162,
+   163,
+   164,
+   165,
+   166,
+   167,
+   168,
+   169,
+   170,
+   171,
+   172,
+   173,
+   174,
+   175,
+   176,
+   177,
+   178,
+   180,
+   181,
+   182,
+   189,
+   190,
+   191,
+   192,
+   193,
+   194,
+   195,
+   196,
+   197,
+   198
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_CKUR_0000A",
+   "bloco": 176,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0000A",
+   "bloco": 177,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0000A",
+   "bloco": 178,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0000A",
+   "bloco": 180,
+   "esq": 318,
+   "dir": 0,
+   "janela_1301": 179
+  },
+  {
+   "cena": "_CKUR_0000A",
+   "bloco": 181,
+   "esq": 318,
+   "dir": 0,
+   "janela_1301": 179
+  },
+  {
+   "cena": "_CKUR_0000A",
+   "bloco": 182,
+   "esq": 318,
+   "dir": 0,
+   "janela_1301": 179
+  },
+  {
+   "cena": "_CKUR_0000A",
+   "bloco": 189,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0000A",
+   "bloco": 190,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0000A",
+   "bloco": 191,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0000A",
+   "bloco": 192,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0000A",
+   "bloco": 193,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0000A",
+   "bloco": 194,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0000A",
+   "bloco": 195,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0000A",
+   "bloco": 196,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0000A",
+   "bloco": 197,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_CKUR_0000A",
+   "idx_jp": 195,
+   "tipo": "caixa_continuacao",
+   "blocos": [
+    195,
+    196
+   ],
+   "caixas": [
+    {
+     "bloco": 195,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0012__CKUR_0000A_b0195.png",
+     "estavel": true,
+     "medida": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 64,
+        "x_fim": 406,
+        "x_fim_previsto": 406.2,
+        "desvio_bruto_px": -0.2,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": -0.6,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 64,
+        "x_fim": 285,
+        "x_fim_previsto": 284.9,
+        "desvio_bruto_px": 0.1,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": -0.1,
+        "espacos_previstos": 4,
+        "espacos_alinhados": 4,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 645
+     },
+     "placa": {
+      "locutor_obj": null,
+      "dif_outra_caixa_da_mesma_fala": 0,
+      "pixels_nome": 645,
+      "dif_min_mesmo_locutor": null,
+      "bloco_mais_parecido_mesmo_locutor": null,
+      "dif_min_outro_locutor": 31,
+      "confere": false
+     },
+     "ultimo_quadro": "u/0012__CKUR_0000A_b0195.png",
+     "medida_ultimo_quadro": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 64,
+        "x_fim": 406,
+        "x_fim_previsto": 406.2,
+        "desvio_bruto_px": -0.2,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": -0.6,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 64,
+        "x_fim": 285,
+        "x_fim_previsto": 284.9,
+        "desvio_bruto_px": 0.1,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": -0.1,
+        "espacos_previstos": 4,
+        "espacos_alinhados": 4,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 645
+     }
+    },
+    {
+     "bloco": 196,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0013__CKUR_0000A_b0196.png",
+     "estavel": true,
+     "medida": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 3,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 64,
+        "x_fim": 374,
+        "x_fim_previsto": 373.2,
+        "desvio_bruto_px": 0.8,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": 0.8,
+        "espacos_previstos": 6,
+        "espacos_alinhados": 6,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 64,
+        "x_fim": 310,
+        "x_fim_previsto": 310.3,
+        "desvio_bruto_px": -0.3,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": -0.7,
+        "espacos_previstos": 6,
+        "espacos_alinhados": 6,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 3,
+        "x_ini": 64,
+        "x_fim": 174,
+        "x_fim_previsto": 174.0,
+        "desvio_bruto_px": -0.0,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": -0.4,
+        "espacos_previstos": 1,
+        "espacos_alinhados": 1,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 645
+     },
+     "placa": {
+      "locutor_obj": null,
+      "dif_outra_caixa_da_mesma_fala": 0,
+      "pixels_nome": 645,
+      "dif_min_mesmo_locutor": null,
+      "bloco_mais_parecido_mesmo_locutor": null,
+      "dif_min_outro_locutor": 31,
+      "confere": false
+     },
+     "ultimo_quadro": "u/0013__CKUR_0000A_b0196.png",
+     "medida_ultimo_quadro": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 3,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 64,
+        "x_fim": 374,
+        "x_fim_previsto": 373.2,
+        "desvio_bruto_px": 0.8,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": 0.8,
+        "espacos_previstos": 6,
+        "espacos_alinhados": 6,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 64,
+        "x_fim": 310,
+        "x_fim_previsto": 310.3,
+        "desvio_bruto_px": -0.3,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": -0.7,
+        "espacos_previstos": 6,
+        "espacos_alinhados": 6,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 3,
+        "x_ini": 64,
+        "x_fim": 174,
+        "x_fim_previsto": 174.0,
+        "desvio_bruto_px": -0.0,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": -0.4,
+        "espacos_previstos": 1,
+        "espacos_alinhados": 1,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 645
+     }
+    }
+   ]
+  }
+ ]
+}

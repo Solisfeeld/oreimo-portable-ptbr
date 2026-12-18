@@ -1,0 +1,830 @@
+# CENA _GSEN_0018A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 居残り作業×夜の部室
+EN: Overtime x Club Room at Night
+ES: Horas Extra X Sala Del Club De Noche
+PT: Trabalho até tarde × a sala do clube à noite
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@12 narracao alinh=seq
+JP: これで……さっきに比べれば、少しはマシになったか？
+EN: Now then, compared to a few moments ago, hasn't＿it gotten a lot better?
+PT: Assim...... ficou um pouco melhor que antes?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@13 narracao alinh=seq
+JP: あとは、一番重症な彼を慰めておくか……。
+EN: Next up, time to comfort the person most affected＿by all this...
+PT: Agora, falta consolar quem está pior......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@14 fala id=14276 locutor=京介 alinh=id
+JP: おい、真壁くん
+EN: Kyousuke「Hey, Makabe-kun.」
+ES: 「Oye, Makabe-kun.」
+PT: Ei, Makabe-kun.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@15 fala id=14579 locutor=真壁 alinh=id
+JP: なんですか、先輩……。僕はもうお役に立てないと思うんで、ほっといてください……
+EN: Makabe「What is it, Senpai... I'm useless at this point, please＿leave me alone...」
+PT: O que foi, senpai...... Acho que eu já não sirvo pra nada, me deixa em paz......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@16 fala id=14277 locutor=京介 alinh=id
+JP: ｛75：おまえが欲しがってた例のギャルゲーのイラスト集、今度貸してやるよ｝
+EN: Kyousuke「｛75：You know that Galge art book you wanted? I'll bring it over one day.＿｝」
+PT: Aquele livro de ilustrações de galge que você queria, eu te empresto qualquer dia
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@17 narracao alinh=seq
+JP: 桐乃のだけど。
+EN: It's Kirino's but whatever.
+ES: Es de Kirino, pero bueno, da igual.
+PT: Ele é da Kirino, mas.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@18 fala id=14580 locutor=真壁 alinh=id
+JP: ｛115：ほ……本当ですか！？＿あのエッチなイラスト満載の──｝
+EN: Makabe「｛115：R-Really!? The one with all the sexy illust--｝」
+ES: 「｛115：D-De verdad!? El que tiene todas esas ilustraciones sexy--｝」
+PT: S-sério!? Aquele cheio de ilustrações eróticas—
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@19 fala id=14940 locutor=瀬菜 alinh=id
+JP: ？
+EN: Sena「?」
+ES: 「?」
+PT: ?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@20 fala id=14278 locutor=京介 alinh=id
+JP: 声が大きい！　とにかくいまは作業に戻ってくれ。詳しい話は後だ
+EN: Kyousuke「Keep it down! Just get back to whatever you were＿doing. I'll tell you more later.」
+PT: Fala baixo! Enfim, agora volta pro trabalho. Os detalhes, depois.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@21 narracao alinh=seq
+JP: 瀬菜がこっち見てんじゃねえかよ。＿セクハラ先輩の汚名を返上してーんだって、こっちは。
+EN: Sena's looking this way. I'm trying to clear my＿"Sexual Harassment Senpai" title here.
+PT: A Sena tá olhando pra cá. Eu quero me livrar da fama de Veterano do Assédio, poxa.
+NT: セクハラ先輩 = 'veterano do assédio' (GLOSSARIO §8). | Claude: revisada e integrada 2026-11-04 | A6 06/12 (importação oficial): alteração editorial F13 S10 (troca condicionada)
+ST: rev1
+
+@22 fala id=14581 locutor=真壁 alinh=id
+JP: はい！　僕、やります！
+EN: Makabe「Got it! I'll do my best!」
+ES: 「Entendido! Daré lo mejor de mí!」
+PT: Sim! Eu vou fazer!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@23 fala id=14941 locutor=瀬菜 alinh=id
+JP: ……高坂先輩、なんの話をしてたんですか……？　真壁先輩が妙に張り切ってますけど
+EN: Sena「...Kousaka-senpai, what were you two talking about...?＿Makabe's acting weirdly energetic.」
+PT: ......Kousaka-senpai, do que vocês estavam falando......? O Makabe-senpai tá estranhamente animado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=14279 locutor=京介 alinh=id
+JP: 男同士の約束ってヤツだ。な？　真壁
+EN: Kyousuke「It's a promise between men. Right, Makabe?」
+ES: 「Es una promesa entre hombres. Verdad, Makabe?」
+PT: Uma promessa de homem pra homem. Né, Makabe?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 fala id=14582 locutor=真壁 alinh=id
+JP: ええ。そうですね
+EN: Makabe「Yeah, that's right.」
+ES: 「Sí, así es.」
+PT: É. Isso mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@26 fala id=14942 locutor=瀬菜 alinh=id
+JP: ？
+EN: Sena「?」
+ES: 「?」
+PT: ?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 narracao alinh=seq
+JP: ま、男なんてのは、だいたいこういうことで元気を取り戻すもんだ。
+EN: Well, we're men, this sorta thing will always get us＿excited.
+PT: Bom, homem costuma recuperar o ânimo com esse tipo de coisa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 narracao alinh=seq
+JP: ゲーム制作においては大事な役割を果たす彼に、いつまでも縮こまられてても困るしな。
+EN: Makabe plays a significant role in the game's＿creation, if he's always curled up being depressed,＿we would all be in a tight spot.
+PT: Ele tem um papel importante na criação do jogo; não dá pra ficar encolhido pra sempre.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@29 narracao alinh=seq
+JP: しかし……あのイラスト集を桐乃から借りるために、俺はなんて言えばいいんだろうな……。
+EN: Still... to borrow that art book from Kirino, I wonder＿what should I say...
+PT: Mas... pra pegar aquele livro emprestado da Kirino, o que será que eu digo...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@36 narracao alinh=seq
+JP: こうして、カオスなゲーム制作は当初のゴタゴタぶりから多少はマシになったものの……完成については全く予断を許さない状況だった。
+EN: And so, the chaotic game development team＿settled down to something more orderly... But, this＿doesn't guarantee completion before the deadline.
+PT: E assim a produção caótica melhorou um pouco em relação à confusão do começo...... mas a conclusão continuava incerta.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 narracao alinh=seq
+JP: 各自が足を引っ張り合い、俺の立てたスケジュールも順調に遅れていく。そんな危機感だらけの日々が過ぎる中、締め切りは容赦なく迫ってきていて……。
+EN: With all the commotion, we've fallen further behind＿schedule. The days passed with impending danger,＿the deadline ruthlessly approaches.
+PT: Um atrapalhando o outro, o cronograma que eu montei foi atrasando direitinho. Em meio a esses dias cheios de aflição, o prazo foi chegando sem piedade......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 narracao alinh=seq
+JP: そして俺は、偶然その光景を目撃した。
+EN: Then, I unexpectedly witnessed such a scene.
+ES: Entonces, sin esperarlo, presencié una escena como esta.
+PT: E então, por acaso, eu vi aquela cena.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@54 fala id=14280 locutor=京介 alinh=id
+JP: ……あれ？
+EN: Kyousuke「...Huh?」
+ES: 「...Eh?」
+PT: ......Ué?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=14943 locutor=瀬菜 alinh=id
+JP: あ、高坂先輩。お疲れ様です。どうしました？　こんな夜遅くに
+EN: Sena「Ah, Kousaka-senpai, good work today. What's the＿matter? Why are you here so late?」
+PT: Ah, Kousaka-senpai. Bom trabalho. O que foi? A esta hora da noite.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 narracao alinh=seq
+JP: それは俺のセリフなんだが。
+EN: That's what I should be saying.
+ES: Eso debería preguntarte yo a ti.
+PT: Isso é o que eu ia perguntar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@63 fala id=14281 locutor=京介 alinh=id
+JP: 家についてから忘れもんしたのに気づいたから、取りに来たんだけどよ……
+EN: Kyousuke「I realized I forgotten something after getting home,＿so I came back to get it.」
+PT: Cheguei em casa e vi que tinha esquecido uma coisa, aí voltei pra buscar......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@64 fala id=14282 locutor=京介 alinh=id
+JP: おまえなんでいるんだ？　一回帰ったよな？
+EN: Kyousuke「What about you? Weren't you heading home?」
+ES: 「Y tú? No ibas de camino a casa?」
+PT: E você, por que tá aqui? Não tinha ido embora?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 fala id=14944 locutor=瀬菜 alinh=id
+JP: だって、いまの進行状況じゃ文化祭までに間に合いそうにないじゃないですか
+EN: Sena「Well, given our progress so far, I don't think we'll＿make it in time for the cultural festival.」
+PT: É que, no ritmo de agora, não vai dar tempo até o festival cultural, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@72 fala id=14945 locutor=瀬菜 alinh=id
+JP: あたし一人だけでも進められる作業は進めておこうと思って、戻ってきたんです
+EN: Sena「I thought I could wrap up some of the work I'm＿able to do alone, so I came back.」
+PT: Voltei pra adiantar pelo menos o trabalho que dá pra fazer sozinha.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=14283 locutor=京介 alinh=id
+JP: そうか……。部室の電気がついてたから、俺はまた部長とかが居残って遊んでんのかと思ってたけど
+EN: Kyousuke「I see... The lights were still on in the club room, so I＿thought the president or the others would be here＿playing.」
+PT: Ah, é...... A luz da sala tava acesa, achei que era o presidente ou alguém ficando pra jogar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 fala id=14946 locutor=瀬菜 alinh=id
+JP: 残念、瀬菜ちゃんでした
+EN: Sena「Too bad, it was Sena-chan.」
+ES: 「Lástima, era solo Sena-chan.」
+PT: Errou, é a Sena-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@78 narracao alinh=seq
+JP: 作業の手を止めずに、そのままの状態で話を続ける。
+EN: Her hands still moving, she continued to work as we＿talked.
+PT: Ela continua conversando sem parar de trabalhar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 fala id=14947 locutor=瀬菜 alinh=id
+JP: ここ何日か居残り作業を続けていたことで、進行ペースは若干上向きになったと思いますよ
+EN: Sena「I've been doing this for a few days, and I think our＿progress has been getting better.」
+PT: Com esses dias ficando até tarde, acho que o ritmo melhorou um pouco.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@94 fala id=14284 locutor=京介 alinh=id
+JP: えっ？　今日だけじゃなくてこれ、何回もやってんのか？
+EN: Kyousuke「Huh? You mean it's not just today, you've done this＿plenty of times already?」
+PT: Hã? Não foi só hoje? Você já fez isso várias vezes?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 fala id=14948 locutor=瀬菜 alinh=id
+JP: はい。お兄ちゃんに見つかると『夜中にどこに行くんだー』って騒がれるので、こっそりと……
+EN: Sena「Yes. If Onii-chan finds me he goes, "Where are you＿going so late at night?" and makes a fuss, so I＿sneak out...」
+PT: Já. Se o meu irmão me pega, faz escândalo: "aonde você vai no meio da noite?", então eu venho escondida......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 narracao alinh=seq
+JP: それで他の部員も瀬菜の居残りを知らなかったってわけか。
+EN: That means no one else in the club knows about＿this either.
+PT: Por isso os outros do clube não sabiam que a Sena ficava até tarde.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@98 fala id=14285 locutor=京介 alinh=id
+JP: ……一人で作業、大変だな
+EN: Kyousuke「...Must be hard, working all by yourself.」
+ES: 「...Debe ser duro, trabajar tú sola.」
+PT: ......Trabalhar sozinha é puxado, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@104 fala id=14949 locutor=瀬菜 alinh=id
+JP: そーですね……。隣に五更さんがいないと、また趣味に走り過ぎちゃって、描写がハードになりがちな欠点はありますけど
+EN: Sena「Yeah... Without Gokou next to me, I get crazy with＿my imagination and the pictures get a bit too wild,＿bad stuff like that happen.」
+PT: É...... Sem a Gokou-san do lado, eu me empolgo demais com o meu gosto e as cenas tendem a ficar pesadas; esse é o defeito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@110 fala id=14950 locutor=瀬菜 alinh=id
+JP: でも先輩たちがいないおかげで、妄想のきっかけは減ってますから、どっこいどっこいかな？
+EN: Sena「But without everyone else around, my delusions＿don't go wild as often, so it's about the same.」
+PT: Mas, sem os senpais por perto, tem menos coisa pra me dar ideia, então empata, acho?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@111 fala id=14286 locutor=京介 alinh=id
+JP: ……すげーよな、おまえ
+EN: Kyousuke「...You're amazing.」
+ES: 「...Eres increíble.」
+PT: ......Você é demais, sabia?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@113 fala id=14951 locutor=瀬菜 alinh=id
+JP: え？　あ、あたしがですか？
+EN: Sena「Huh? I-I am?」
+ES: 「Eh? Y-Yo lo soy?」
+PT: Hã? E-eu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@114 fala id=14287 locutor=京介 alinh=id
+JP: ああ。自分の作りたいものがあって、それを創り上げるためには一人でもこんなに頑張れる。すげーよ
+EN: Kyousuke「Yeah. To make something you want, you're even＿willing to put in the extra time and effort. That's＿amazing.」
+PT: É. Você tem uma coisa que quer criar e, pra fazer isso, consegue se esforçar assim, mesmo sozinha. É demais.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@116 fala id=14952 locutor=瀬菜 alinh=id
+JP: そ、そんな感心されるほどのことじゃありませんよ。ただ単に腐女子妄想が激しすぎて、それを形にせざるを得ない！　ってだけです
+EN: Sena「I-It's not something that impressive. My delusions＿are just so powerful that I have to put them into＿form! That's all.」
+PT: N-não é nada pra ficar tão impressionado. É só que a minha imaginação de fujoshi é forte demais e eu não tenho como não dar forma a ela!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@122 fala id=14953 locutor=瀬菜 alinh=id
+JP: これは腐女子としての性であり、業であり、意地ですね
+EN: Sena「As a fujoshi, I guess it's my nature, my work, and＿my pride.」
+PT: Isso é a natureza, o carma e o orgulho de uma fujoshi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@123 fala id=14288 locutor=京介 alinh=id
+JP: なるほどね……。それだけの創作意欲が保てるなら、腐ってるってのも悪くないのかもな
+EN: Kyousuke「I see... If it helps motivate you this much to create＿works, maybe being rotten isn't so bad.」
+PT: Entendi...... Se dá pra manter tanta vontade de criar, ser fujoshi não é tão ruim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@125 fala id=14954 locutor=瀬菜 alinh=id
+JP: そ、そーですか？
+EN: Sena「R-Really?」
+ES: 「D-De verdad?」
+PT: É-é mesmo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@126 fala id=14289 locutor=京介 alinh=id
+JP: ああ。俺は嫌いじゃないぜ。それでペースが上がるなら、自分の趣味に対してもっと素直になってもいいんじゃねーの？
+EN: Kyousuke「Yeah. I don't hate it. If it helps make progress, isn't＿it fine to be more honest about your interests?」
+PT: É. Eu não desgosto. Se isso aumenta o ritmo, você podia ser mais sincera com o seu gosto, não?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@127 fala id=14290 locutor=京介 alinh=id
+JP: やりたいようにやるのが、一番だしな
+EN: Kyousuke「It's best to do what you truly want.」
+ES: 「Es mejor hacer lo que realmente quieres.」
+PT: Fazer do jeito que se quer é o melhor.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@129 fala id=14955 locutor=瀬菜 alinh=id
+JP: …………はい
+EN: Sena「...Yeah.」
+ES: 「...Sí.」
+PT: ............Tá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@130 narracao alinh=seq
+JP: そこで初めて瀬菜は、作業の手を止めた。
+EN: This was the first time Sena's hands stopped＿moving.
+PT: Só então a Sena parou de trabalhar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@132 fala id=14956 locutor=瀬菜 alinh=id
+JP: あの……先輩
+EN: Sena「Um... Senpai.」
+ES: 「Um... Senpai.」
+PT: É...... senpai.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@133 fala id=14291 locutor=京介 alinh=id
+JP: ん？
+EN: Kyousuke「Huh?」
+ES: 「Eh?」
+PT: Hm?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@139 fala id=14957 locutor=瀬菜 alinh=id
+JP: あたし……先輩がそういう人で、よかったです
+EN: Sena「I'm... glad you're like that.」
+ES: 「Yo... me alegra que seas así.」
+PT: Que bom...... que o senpai é esse tipo de pessoa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@140 fala id=14292 locutor=京介 alinh=id
+JP: そういう人って、なんだよ。言っとくけど俺はおまえの趣味を理解はしてねえぞ？
+EN: Kyousuke「Like what? Just so we're clear, I don't understand＿your interest one bit.」
+PT: Que tipo de pessoa? Já aviso que eu não entendo o seu gosto, hein?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@142 fala id=14958 locutor=瀬菜 alinh=id
+JP: その……そういうことじゃなくてですね……。あたしの趣味のことを認めてくれるっていうか……
+EN: Sena「Um... not that... You approve of my interest, or rather...」
+ES: 「Um... no es eso... Que apruebes＿mi afición, o mejor dicho...」
+PT: É...... não é isso. É que você aceita o meu gosto, sabe......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@148 fala id=14959 locutor=瀬菜 alinh=id
+JP: この趣味ごと、あたしのことを見てくれてるっていうか……
+EN: Sena「You're even fine with me carrying on with my＿interests...」
+PT: Que você me vê com gosto e tudo, sabe......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@150 fala id=14960 locutor=瀬菜 alinh=id
+JP: うまく言えないんですけど、先輩といると……。楽しいです
+EN: Sena「I can't really put it into words properly, but... It's fun＿when I'm with you.」
+PT: Não sei explicar direito, mas com o senpai...... é divertido.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@151 fala id=14293 locutor=京介 alinh=id
+JP: そ、そうか
+EN: Kyousuke「I-Is that right?」
+ES: 「E-En serio?」
+PT: É-é mesmo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@153 narracao alinh=seq
+JP: 言うだけ言ってうつむいてしまう瀬菜。＿頬が若干赤くなっているようにも見えた。
+EN: After saying that, she shifted her glance downward.＿It looked like she was getting a bit red.
+PT: Depois de dizer, a Sena abaixa a cabeça. As bochechas pareciam um pouco vermelhas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@154 narracao alinh=seq
+JP: 俺たち、部室に二人っきりで……なんかこう、いいムードってやつなんじゃねーのかな、これって……。
+EN: It's just the two of us here... I mean, don't we have＿a good mood going on here...?
+PT: A gente, a sós na sala do clube...... sei lá, isso não é o tal do clima bom?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@156 fala id=14294 locutor=京介 alinh=id
+JP: お……俺も手伝えること、ねーかな？
+EN: Kyousuke「I-Is there anything I can help with?」
+ES: 「H-Hay algo en lo que pueda ayudar?」
+PT: T...... tem alguma coisa em que eu possa ajudar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@158 fala id=14961 locutor=瀬菜 alinh=id
+JP: も……もちろん、やれる作業は山のようにありますけど。まさか先輩も居残りですか？
+EN: Sena「O-Of course, there's a mountain of things you can＿do. Don't tell me you plan on staying as well,＿Senpai?」
+PT: C-claro, trabalho tem de monte. Não me diga que o senpai também vai ficar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@159 fala id=14295 locutor=京介 alinh=id
+JP: ……後輩一人残して、帰れねえよ
+EN: Kyousuke「...There's no way I can just head back and abandon＿my junior.」
+PT: ......Não dá pra ir embora e deixar a kouhai sozinha.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@161 fala id=14962 locutor=瀬菜 alinh=id
+JP: ……優しいんですね
+EN: Sena「...You're really nice.」
+ES: 「...Eres muy amable.」
+PT: ......Você é carinhoso, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@162 fala id=14296 locutor=京介 alinh=id
+JP: 別に、普通だよ
+EN: Kyousuke「Not really, I'm normal.」
+ES: 「No tanto, soy normal.」
+PT: Que nada, é o normal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@168 fala id=14963 locutor=瀬菜 alinh=id
+JP: そういう優しいところが、お兄ちゃんのハートを掴むんですかね？
+EN: Sena「Is that kindness what caught Onii-chan's heart?」
+ES: 「Fue esa amabilidad lo que cautivó＿el corazón de Onii-chan?」
+PT: Será que é esse seu lado carinhoso que conquista o coração do meu irmão?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@169 fala id=14297 locutor=京介 alinh=id
+JP: またそれか
+EN: Kyousuke「That again?」
+ES: 「Otra vez con eso?」
+PT: De novo isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@170 narracao alinh=seq
+JP: 口ではそう言ったものの、俺は少し嬉しかった。
+EN: I might be saying that, but that made me a bit＿happy.
+PT: Falei isso, mas fiquei um pouco contente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@171 narracao alinh=seq
+JP: いつもの調子が出てきたじゃねーか。＿こういう感じのほうが、やりやすいぜ。
+EN: Isn't this how we usually act when we're together?＿It's easier to work like this.
+PT: Voltou ao normal, finalmente. Assim é mais fácil pra mim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@172 fala id=14298 locutor=京介 alinh=id
+JP: 実はちょうどここに差し入れもあるんだ。ほら、好きなの取れよ
+EN: Kyousuke「Actually, I've brought over some stuff. Here, take＿whatever you like.」
+PT: Na verdade, eu tenho até um lanchinho aqui. Toma, pega o que quiser.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@178 fala id=14964 locutor=瀬菜 alinh=id
+JP: わあ、プリンおいしそう！　いいんですか頂いちゃって？
+EN: Sena「Ah, that pudding looks great. Is it really okay?」
+ES: 「Ah, ese pudín se ve genial. En serio está bien?」
+PT: Uau, que pudim gostoso! Posso mesmo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@179 fala id=14299 locutor=京介 alinh=id
+JP: 外に出たついでにコンビニでテキトーに買ったもんだし、気にしないで食ってくれよ
+EN: Kyousuke「Don't worry about it! It's just some stuff that I＿bought from the convenience store on my way＿here.」
+PT: Comprei qualquer coisa na loja de conveniência quando saí; pode comer sem cerimônia.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@181 fala id=14965 locutor=瀬菜 alinh=id
+JP: ありがたくいただきます！
+EN: Sena「I'll gratefully accept it then!」
+ES: 「Entonces lo aceptaré con gusto!」
+PT: Muito obrigada!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@187 fala id=14966 locutor=瀬菜 alinh=id
+JP: おいしい……！　これ超おいしい！　先輩これはお目が高いですよ！
+EN: Sena「This is great...! It's totally delicious! You have a great＿eye for this stuff!」
+PT: Que gostoso......! Isto é gostoso demais! Senpai, você tem bom olho!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@188 fala id=14300 locutor=京介 alinh=id
+JP: そうか？　売り場でおすすめってあったから、なんとなく買っただけなんだけど
+EN: Kyousuke「For real? It was just in the recommended area, so＿I just bought some.」
+PT: É? Tava escrito "recomendado" na prateleira e eu comprei, sei lá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@190 fala id=14967 locutor=瀬菜 alinh=id
+JP: じゃあ食べたことないんですか？　ダメです、これは食べるべき！　確実に青春の１ページになる貴重な味です！
+EN: Sena「You mean you haven't had any? This won't do at all,＿you ought to have some! This flavor will surely＿become a precious memory in your youth!」
+PT: Então você nunca comeu? Não pode, tem que comer! É um sabor precioso que vai virar uma página da juventude, com certeza!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@191 narracao alinh=seq
+JP: それ、コンビニで売ってたやつだぞ。
+EN: That's just something from the convenience store＿though.
+PT: Isso é de loja de conveniência, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@192 fala id=14301 locutor=京介 alinh=id
+JP: いや、いいって。うまいならおまえ一人で食えばいいじゃん
+EN: Kyousuke「No, it's fine. If it's good, then do enjoy it yourself.」
+ES: 「No, está bien. Si está bueno, disfrútalo tú.」
+PT: Não, deixa. Se é gostoso, come você sozinha.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@198 fala id=14968 locutor=瀬菜 alinh=id
+JP: やだー！　一緒に食べて『これおいしい』って言い合いたいー！
+EN: Sena「No! I want you to eat it as well so we can agree＿and both say "This is delicious!"」
+PT: Nãão! Quero comer junto e falar "que gostoso" um pro outro!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@199 narracao alinh=seq
+JP: ……おいおい。＿すっかり妹モードだな。
+EN: ...Hey now, you've completely entered little sister＿mode.
+PT: ......Ei, ei. Virou modo irmãzinha de vez.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@201 fala id=14969 locutor=瀬菜 alinh=id
+JP: はい、口開けてください！　ほら！
+EN: Sena「Okay, open your mouth! Come on!」
+ES: 「Bien, abra la boca! Vamos!」
+PT: Pronto, abre a boca! Vai!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@202 fala id=14302 locutor=京介 alinh=id
+JP: へいへい
+EN: Kyousuke「Okay, okay.」
+ES: 「Bien, bien.」
+PT: Tá, tá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@203 narracao alinh=seq
+JP: 言われるままに口を開けて待つと、そこに瀬菜がスプーンを差し入れる。＿口の中に甘い味が広がって……。
+EN: I opened my mouth in anticipation, doing what I＿was told. Sena puts the spoon in my lips. The sweet＿flavor spreads throughout...
+PT: Quando abro a boca, obediente, a Sena coloca a colher. O sabor doce se espalha na boca......
+NT: @201–@204 e @239–@249: ramos alternativos (dar o pudim na boca / deixar o lanche e ir embora). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@204 narracao alinh=seq
+JP: その時、俺は気づいた。＿うわー、なんかいまのリアクション、すげー恋人同士っぽくね？
+EN: At this moment, I realized it. Whoa, isn't this reaction＿really similar to what couples experience?
+PT: Foi aí que eu percebi. Nossa, essa reação de agora não parece demais coisa de namorados?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@210 fala id=14970 locutor=瀬菜 alinh=id
+JP: おいしいでしょ？　おいしいですよね？　ね？
+EN: Sena「It's good, right? Didn't I tell you it's good? Right?」
+ES: 「Está bueno, verdad? No le dije＿que estaba bueno? Verdad?」
+PT: Gostoso, né? É gostoso, né? Né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@211 fala id=14303 locutor=京介 alinh=id
+JP: あ、ああ……うめーな確かに
+EN: Kyousuke「Y-yeah... It really is great.」
+ES: 「S-Sí... En verdad está genial.」
+PT: A-ah...... é gostoso mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@213 fala id=14971 locutor=瀬菜 alinh=id
+JP: えー、先輩のリアクション薄いー！　硬派な先輩を気取ってカッコつけようとしてるんですかー？
+EN: Sena「Eh... Senpai, your reaction is too muted! Are you＿trying to act cool like a hard-boiled senpai?」
+PT: Ah, que reação sem graça, senpai! Tá querendo bancar o durão?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@214 fala id=14304 locutor=京介 alinh=id
+JP: う、うるせえよ！　これ食ったら作業に戻るぞ？
+EN: Kyousuke「S-Shut up! We're getting back to work after this,＿alright?」
+PT: C-cala a boca! Depois de comer isso, volta pro trabalho, tá?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@220 fala id=14972 locutor=瀬菜 alinh=id
+JP: わかってますよーだ
+EN: Sena「I got it already~.」
+ES: 「Ya entendí~.」
+PT: Eu seeeei.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@221 narracao alinh=seq
+JP: 正直、味なんて、わかんなかったよ。＿でも、これだけはわかった。
+EN: Honestly, I'm not sure about the flavor. But, there's＿one thing I do know.
+PT: Sinceramente, nem senti o gosto. Mas isso eu entendi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@222 narracao alinh=seq
+JP: こういうのって楽しいわ、やっぱり。＿一緒に集まってなんか作るのってよ。
+EN: This is fun. Hanging out and doing something＿together.
+PT: Isso é divertido, afinal. Se juntar com os outros e criar alguma coisa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@223 narracao alinh=seq
+JP: また差し入れ持ってきて、居残りを手伝うことにしようと、俺は心に決めた。＿ここにいつも……瀬菜がいるっていうんならな。
+EN: I decided, I'll drop by with another bunch of＿"supplies" next time. That is of course, if Sena is＿here.
+PT: Resolvi que ia trazer mais lanches e ajudar a ficar até tarde. Se a Sena estivesse sempre aqui......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@239 fala id=14305 locutor=京介 alinh=id
+JP: ま、とにかく頑張ってくれよ。これ、差し入れってことで食っちゃっていいから
+EN: Kyousuke「Well, at any rate, keep up the good work. Here, just＿treat these as supplies from a comrade-in-arms, you＿can have it all.」
+PT: Bom, enfim, força aí. Isso aqui é lanche, pode comer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@240 narracao alinh=seq
+JP: 出かけるついでにコンビニで買ったジュースやお菓子を瀬菜に押し付け、俺は部室を出ることにした。
+EN: I handed the juice and snacks I bought at the＿convenience store over and decided to leave the＿club room.
+PT: Empurrei pra Sena os sucos e doces que comprei na loja de conveniência e resolvi sair da sala.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@246 fala id=14973 locutor=瀬菜 alinh=id
+JP: え？　もらっちゃっていいんですか？
+EN: Sena「Eh? Can I really have these?」
+ES: 「Eh? De verdad puedo quedarme con esto?」
+PT: Hã? Posso ficar com tudo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@247 fala id=14306 locutor=京介 alinh=id
+JP: いいよいいよ、じゃあまた明日、ここで会おうな？
+EN: Kyousuke「Yeah it's fine, I'll see you here tomorrow then,＿okay?」
+PT: Pode, pode. Então, até amanhã, aqui, tá?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@249 fala id=14974 locutor=瀬菜 alinh=id
+JP: はい！　お待ちしてます
+EN: Sena「Yes! I'll be waiting.」
+ES: 「Sí! Estaré esperando.」
+PT: Tá! Tô esperando.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@264 narracao alinh=seq
+JP: ふう。＿なんだか居づらかったからって、逃げるように出てきちまったな。
+EN: Phew. Feels like it just gotten more awkward, so I＿ended up escaping.
+PT: Ufa. Fiquei sem jeito e saí quase fugindo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@265 narracao alinh=seq
+JP: 俺、こういう恋愛系のプレッシャーに弱いな……。＿慣れてねえんだもん……。
+EN: I'm weak to pressure from these lovey-dovey＿situations... Since I'm not used to them.
+PT: Eu sou fraco com esse tipo de pressão romântica...... não tô acostumado......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@266 fala id=14307 locutor=京介 alinh=id
+JP: ま、それはそれとして、俺にできることもやっとかねーとな
+EN: Kyousuke「Well, putting that aside, I've done all I can.」
+ES: 「Bueno, dejando eso de lado,＿he hecho todo lo que puedo.」
+PT: Bom, tanto faz. Tenho que fazer a minha parte também.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@267 narracao alinh=seq
+JP: 俺は部員それぞれに電話やメールをして、作業のはっぱをかけることにした。
+EN: I contacted all the other members and gave them＿some words of encouragement.
+PT: Resolvi ligar e mandar e-mail pra cada membro do clube, pra dar um empurrão no trabalho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@268 narracao alinh=seq
+JP: 今までちょいとこの辺の管理が甘かったからな。＿スケジュール行程も、帰ったら一度見なおしたほうがよさそうだ。
+EN: I've been a bit soft in managing this project. I'd＿better look over and revise the schedule when I＿get back.
+PT: Até agora eu tinha sido meio frouxo nessa parte. É melhor revisar o cronograma quando chegar em casa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@269 narracao alinh=seq
+JP: 俺は自分のできることで、あいつを陰ながらサポートするぜ。
+EN: All I can do now is provide support for what she＿does.
+PT: Vou dar apoio a ela por trás, com o que eu puder fazer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@270 narracao alinh=seq
+JP: 瀬菜と別れ、一人で家に向かう道すがら……。＿俺はさっきのあいつの言葉を、思い出していた。
+EN: After parting with Sena, I headed home alone...＿Then I remembered her words from earlier.
+PT: Depois de me despedir da Sena, no caminho de casa, sozinho...... eu me lembrava das palavras dela.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@283 fala id=14975 locutor=瀬菜 alinh=id
+JP: その……そういうことじゃなくてですね……。あたしの趣味のことを認めてくれるっていうか……
+EN: Sena「Um... not that... You approve of my interest, or rather...」
+ES: 「Um... no es eso... Que apruebes＿mi afición, o mejor dicho...」
+PT: É...... não é isso. É que você aceita o meu gosto, sabe......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@289 fala id=14976 locutor=瀬菜 alinh=id
+JP: この趣味ごと、あたしのことを見てくれてるっていうか……
+EN: Sena「You're even fine with me carrying on with my＿interests...」
+PT: Que você me vê com gosto e tudo, sabe......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@291 fala id=14977 locutor=瀬菜 alinh=id
+JP: うまく言えないんですけど、先輩といると……。楽しいです
+EN: Sena「I can't really put it into words properly, but... It's fun＿when I'm with you.」
+PT: Não sei explicar direito, mas com o senpai...... é divertido.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@305 narracao alinh=seq
+JP: ……俺と一緒にいると、楽しい、か……。
+EN: ...It's fun being with me, huh...
+ES: ..."Es divertido estar conmigo", eh...
+PT: ......Que comigo é divertido, é......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@306 narracao alinh=seq
+JP: 恥ずかしくなってあれ以上追求出来なかったけど、もしかしてあれって……告白？
+EN: Clearly I was embarrassed, so I couldn't find out＿more but, was that... a confession?
+PT: Fiquei com vergonha e não perguntei mais nada, mas será que aquilo foi...... uma declaração?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@307 narracao alinh=seq
+JP: とまではさすがにいかねえよな。＿でも、お互いかなりいい雰囲気だったのは確かだ……。
+EN: I don't think it was on that level. Still, I was＿confident that we had a good thing going on...
+PT: Não, não chega a tanto. Mas o clima entre a gente tava bom, isso é certo......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@330 fala id=14308 locutor=京介 alinh=id
+JP: あともう一息で、おっぱい揉めるんじゃねえか……？
+EN: Kyousuke「Perhaps with just one more attempt, I might end＿up groping some breasts...?」
+PT: Se eu me esforçar só mais um pouco, será que consigo apertar uns peitos...?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@332 fala id=13138 locutor=？？？ alinh=id
+JP: ……………………
+EN: ???「...」
+ES: 「...」
+PT: ........................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

@@ -1,0 +1,406 @@
+# CENA _GSEN_0004A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 気の利く先輩×悩める後輩
+EN: Smart Senior x Worried Junior
+ES: Senior Inteligente x Junior Preocupado
+PT: Senpai atencioso × kouhai preocupada
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@13 narracao alinh=seq
+JP: 学校からの帰り、ふと──公園のベンチに佇む、瀬菜の姿が目に入る。
+EN: On my way home from school, I came across the＿sight of Sena loitering around a park bench.
+PT: Na volta da escola, de repente, vejo a Sena parada num banco do parque.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@14 narracao alinh=seq
+JP: あいつ、なにやってんだ？＿ひとりでこんな所で……。
+EN: What's she doing alone in a place like this...
+ES: Qué hace ella sola en un lugar como este...
+PT: O que ela tá fazendo? Sozinha num lugar desses......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@15 fala id=13996 locutor=京介 alinh=id
+JP: おう、お疲れ
+EN: Kyousuke「Hey, good work today.」
+ES: 「Hey, buen trabajo hoy.」
+PT: E aí, tudo bem?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@20 fala id=14669 locutor=瀬菜 alinh=id
+JP: あ、高坂先輩
+EN: Sena「Ah, Kousaka-senpai.」
+ES: 「Ah, Kousaka-senpai.」
+PT: Ah, Kousaka-senpai.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@21 fala id=13997 locutor=京介 alinh=id
+JP: どうした？　さっきまであんなに元気だったのに
+EN: Kyousuke「What's up? You were so energetic earlier...」
+ES: 「Qué pasa? Estabas tan enérgica antes...」
+PT: Que foi? Até agora há pouco você tava tão animada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=14670 locutor=瀬菜 alinh=id
+JP: あはは……
+EN: Sena「Ahaha...」
+ES: 「Ahaha...」
+PT: Ahaha......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 fala id=13998 locutor=京介 alinh=id
+JP: ……会議、結局なんにも決まらなかったな
+EN: Kyousuke「...We still didn't come to a decision after that＿meeting.」
+PT: ......No fim, a reunião não decidiu nada, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@30 fala id=14671 locutor=瀬菜 alinh=id
+JP: ……そーですね
+EN: Sena「...Y-Yeah.」
+ES: 「...S-Sí.」
+PT: ......Pois é.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 fala id=13999 locutor=京介 alinh=id
+JP: そのことか？　おまえが元気ないのって
+EN: Kyousuke「Is that what you are brooding over?」
+ES: 「Es eso por lo que estás rumiando?」
+PT: É por isso? Que você tá desanimada?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 fala id=14672 locutor=瀬菜 alinh=id
+JP: まあ、そんなところです。あたし、なんだか最近うまく行ってないなって思って……それでちょっと
+EN: Sena「Well, something like that. Lately, things haven't been＿going as planned... so that's...」
+PT: Mais ou menos. Sinto que ultimamente as coisas não andam dando certo pra mim...... é isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 fala id=14000 locutor=京介 alinh=id
+JP: うまくいってない？
+EN: Kyousuke「Not going as planned?」
+ES: 「No han ido como planeaban?」
+PT: Não andam dando certo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 fala id=14673 locutor=瀬菜 alinh=id
+JP: はい。＿……さっきの会議、結局みんなが好き勝手に騒いで、何も決まらないままに終わったじゃないですか
+EN: Sena「Yes... In that meeting, everyone just did as they＿pleased, and the meeting was over before we＿could even decide anything.」
+PT: Isso. ......Na reunião de agora há pouco, no fim todo mundo fez barulho do jeito que quis, e acabou sem decidir nada, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@41 fala id=14001 locutor=京介 alinh=id
+JP: ああ
+EN: Kyousuke「Yeah.」
+ES: 「Sí.」
+PT: É.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=14674 locutor=瀬菜 alinh=id
+JP: 本来ならあたしが仕切って、会議を進めないといけないところだったんですけど
+EN: Sena「I am supposed to take charge and keep them＿focused during the meeting, but...」
+PT: Na verdade era eu que tinha que comandar e conduzir a reunião, mas
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@49 fala id=14675 locutor=瀬菜 alinh=id
+JP: みんなの前だと趣味の話がおおっぴらに出来るからって、好き放題話してたら、そのまま脱線しちゃって……。良くないですよね、こういうの
+EN: Sena「Since everyone is accepting of one another there, I＿ended up derailing the meeting by talking about＿my interests... This isn't good, is it?」
+PT: como na frente de todo mundo dá pra falar abertamente dos meus gostos, eu fiquei falando o que queria e saiu tudo do rumo...... Isso não é bom, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@50 narracao alinh=seq
+JP: そうか、そもそもこいつって、部に入った最初のころは腐女子なのを隠してたんだよな。
+EN: Ah right, when she first joined the club, she was still＿hiding the fact that she's a fujoshi.
+PT: É mesmo, no começo, quando entrou no clube, ela escondia que era fujoshi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@51 narracao alinh=seq
+JP: でもそれを隠す必要がなくなって、最近は俺たちの前で妄想を垂れ流してばかりだ。
+EN: But because it was no longer necessary to hide it,＿she has been immersed in her delusions more often＿lately in front of us without discretion.
+PT: Mas não precisa mais esconder, e ultimamente ela só fica soltando as fantasias dela na nossa frente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@52 fala id=14002 locutor=京介 alinh=id
+JP: まあ、おまえは元々なんでもきっちりやりたいほうだから、そういうの気になるんだろーけど
+EN: Kyousuke「Well, you're the type that wants everything to be＿done properly, so you would be bothered by that,＿but...」
+PT: Bom, você sempre quer fazer tudo certinho, então deve se incomodar com essas coisas, mas
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@53 fala id=14003 locutor=京介 alinh=id
+JP: 趣味の話を自由にできる場があるってのは、いいことなんじゃねーの？
+EN: Kyousuke「Don't you think that being able to talk about your＿hobbies freely is a good thing?」
+PT: ter um lugar onde dá pra falar livremente dos seus gostos não é uma coisa boa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@54 narracao alinh=seq
+JP: 桐乃が、黒猫や沙織といるみてーによ。
+EN: Just like when Kirino, Kuroneko, and Saori are＿together.
+PT: Tipo a Kirino com a Kuroneko e a Saori.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@55 fala id=14004 locutor=京介 alinh=id
+JP: 部の連中だって一晩寝りゃ忘れてるよ。気にすることなんてねえだろ
+EN: Kyousuke「The others will probably forget all about it after a＿night's sleep. Don't worry about it.」
+PT: O pessoal do clube já esquece depois de uma noite de sono. Não tem por que se preocupar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=14676 locutor=瀬菜 alinh=id
+JP: そう……ですかね
+EN: Sena「Is... that so?」
+ES: 「Es... así?」
+PT: Será......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 fala id=14005 locutor=京介 alinh=id
+JP: どうしても気になるってんなら、次はもう少しうまくやろうぜ。な？
+EN: Kyousuke「If you're still bothered by it, just try harder next＿time, got it?」
+PT: Se ainda assim te incomodar, da próxima vez a gente faz melhor. Tá?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@64 fala id=14677 locutor=瀬菜 alinh=id
+JP: ……はい。ありがとうございます
+EN: Sena「...Okay. Thank you.」
+ES: 「...Está bien. Gracias.」
+PT: ......Tá. Obrigada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@65 narracao alinh=seq
+JP: よし、少しは元気な顔になったな。＿これで俺も安心して帰れるぜ。
+EN: Great, looks like she's feeling better. Now I can go＿home in relief.
+PT: Pronto, já tá com uma cara mais animada. Agora eu posso ir pra casa tranquilo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@66 fala id=14006 locutor=京介 alinh=id
+JP: じゃ、またな
+EN: Kyousuke「Then, I'll see you later.」
+ES: 「Entonces, nos vemos luego.」
+PT: Então, até mais.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@68 fala id=14678 locutor=瀬菜 alinh=id
+JP: あ、あの……高坂先輩？
+EN: Sena「U-Um... Kousaka-senpai?」
+ES: 「E-Este... Kousaka-senpai?」
+PT: Ah, é...... Kousaka-senpai?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 fala id=14007 locutor=京介 alinh=id
+JP: ん？
+EN: Kyousuke「Hmm?」
+ES: 「Hmm?」
+PT: Hm?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 fala id=14679 locutor=瀬菜 alinh=id
+JP: あの……
+EN: Sena「Um...」
+ES: 「Este...」
+PT: É que......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=14680 locutor=瀬菜 alinh=id
+JP: 人生相談……
+EN: Sena「Life counseling...」
+ES: 「Consejería de vida...」
+PT: um conselho de vida......
+NT: 人生相談 = 'conselho de vida' (o termo da série: Kirino → Kyousuke). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@78 fala id=14008 locutor=京介 alinh=id
+JP: ……は？
+EN: Kyousuke「...Huh?」
+ES: 「...Eh?」
+PT: ......Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 fala id=14681 locutor=瀬菜 alinh=id
+JP: ｛125：人生相談｝、乗ってくれないでしょうか
+EN: Sena「Could you give me some... ｛125：life counseling?｝」
+ES: 「Podrías darme algo de... ｛125：consejería de vida?｝」
+PT: Você me daria ｛125：um conselho de vida｝?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 narracao alinh=seq
+JP: おいおい、まさか、他人の妹にまで人生相談される日が来るとは思わなかったぜ。
+EN: Hey now, you kidding me? I never imagined that a＿day would come where I would have life＿counseling with someone else's little sister.
+PT: Ei, ei, nunca imaginei que fosse chegar o dia em que até a irmã dos outros ia me pedir conselho de vida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=14009 locutor=京介 alinh=id
+JP: ………………
+EN: Kyousuke「......」
+ES: 「......」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@88 fala id=14682 locutor=瀬菜 alinh=id
+JP: ……あの、どうかしました？
+EN: Sena「...Um, is something wrong?」
+ES: 「...Este, pasa algo malo?」
+PT: ......Hã, aconteceu alguma coisa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@89 fala id=14010 locutor=京介 alinh=id
+JP: ……いや、何でもねえ
+EN: Kyousuke「...No, it's nothing.」
+ES: 「...No, no es nada.」
+PT: ......Não, nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 fala id=14683 locutor=瀬菜 alinh=id
+JP: だめ……ですか？
+EN: Sena「Does this mean... no?」
+ES: 「Esto significa... que no?」
+PT: Não...... pode?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 fala id=14011 locutor=京介 alinh=id
+JP: ……いいぜ、どうせ暇だし。＿場所変えるか？
+EN: Kyousuke「...Sure, I'm free anyway. Wanna go somewhere else?」
+ES: 「...Claro, estoy libre de todas＿formas. Quieres ir a otro lado?」
+PT: ......Pode, eu tô à toa mesmo. Quer ir pra outro lugar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@94 fala id=14684 locutor=瀬菜 alinh=id
+JP: あ、いえ！　場所はここで大丈夫です。人生相談って言っても、そんなに深刻なお話というわけでもないんで……
+EN: Sena「Ah, no! Here is fine. Even though I said life＿counseling, it's not a topic that's serious...」
+PT: Ah, não! Aqui tá ótimo. Mesmo sendo conselho de vida, não é nada tão sério......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 narracao alinh=seq
+JP: 良かった。……どうやら、桐乃が持ってくる人生相談に比べれば、まだソフトな内容みてえだ。
+EN: Thank goodness... compared to Kirino's life＿counseling, this might be a breeze.
+PT: Ainda bem. ......Pelo visto, comparado com os conselhos de vida que a Kirino traz, é coisa mais leve.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 fala id=14685 locutor=瀬菜 alinh=id
+JP: それに、あたしの知り合いの中では、一番この話をよくわかってくれるのが先輩だと思うんです
+EN: Sena「Besides, of all the people I know, you're the only＿person that understands this topic the most.」
+PT: E também, entre os meus conhecidos, acho que quem mais entende desse assunto é o senpai.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@98 fala id=14012 locutor=京介 alinh=id
+JP: そりゃまた高く買われたもんだな
+EN: Kyousuke「You think way too highly of me.」
+ES: 「Me sobrevaloras mucho.」
+PT: Que alta conta você faz de mim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@99 narracao alinh=seq
+JP: 悪い気はしないが、ちょっとプレッシャーだぜ……。
+EN: She doesn't mean any harm but, that's a bit of＿pressure on me...
+PT: Não é ruim, mas dá uma pressão......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 fala id=14013 locutor=京介 alinh=id
+JP: で？　どんなことだ？
+EN: Kyousuke「So? What's the problem?」
+ES: 「Entonces? Cuál es el problema?」
+PT: E aí? O que é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@106 fala id=14686 locutor=瀬菜 alinh=id
+JP: 実はですね……
+EN: Sena「The truth is...」
+ES: 「La verdad es que...」
+PT: Na verdade......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@112 fala id=14687 locutor=瀬菜 alinh=id
+JP: ｛125：お兄ちゃんが気持ち悪いんです｝
+EN: Sena「｛125：I find Onii-chan creepy.｝」
+ES: 「｛125：Encuentro a Onii-chan espeluznante.｝」
+PT: ｛125：O meu irmão é nojento｝
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@114 narracao alinh=seq
+JP: …………。＿俺は、試しにその場で電話をかけてみることにした。
+EN: ...I tested this out by calling Akagi then and there.
+ES: ...Lo probé llamando a Akagi ahí mismo.
+PT: ............ Resolvi ligar ali mesmo, só pra testar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@127 fala id=13054 locutor=赤城 alinh=id
+JP: おう、高坂。どうした？
+EN: Akagi「Hey, what's up Kousaka?」
+ES: 「Hey, qué pasa Kousaka?」
+PT: E aí, Kousaka. Que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@128 fala id=14014 locutor=京介 alinh=id
+JP: おまえ、自分の妹のことどう思ってる？
+EN: Kyousuke「Hey, what do you think of your little sister?」
+ES: 「Hey, qué piensas de tu hermana menor?」
+PT: O que você acha da sua irmã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@129 fala id=13056 locutor=赤城 alinh=id
+JP: マジ天使！　ってどうして瀬菜ちゃんが天使なのか詳細に語りはじめるとあと三時間くらいかかるけどいいかな、いいよな、まあまずは瀬菜ちゃんが生まれてくる前の
+EN: Akagi「She's practically an angel! Why, you ask? It'll take 3＿hours to explain, but that's not a problem, huh? I'll＿start with when she was first born...」
+PT: Um anjo, sério! Se eu for explicar em detalhes por que a Sena-chan é um anjo, vai levar umas três horas, pode ser, né, tudo bem, bom, primeiro, antes de a Sena-chan nascer
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@143 fala id=14015 locutor=京介 alinh=id
+JP: ……間違いなく気持ち悪いな
+EN: Kyousuke「...No doubt, he is creepy.」
+ES: 「...Sin duda, él es espeluznante.」
+PT: ......Nojento, sem dúvida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@148 narracao alinh=seq
+JP: 瀬菜はがっくりと肩を落とした。
+EN: Sena dropped her shoulders in disappointment.
+ES: Sena dejó caer los hombros decepcionada.
+PT: A Sena deixou os ombros caírem, desolada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

@@ -1,0 +1,1005 @@
+# CENA _DSAO_0031A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: クイズクイズクイズ！
+EN: Quiz Quiz Quiz!
+ES: Trivia Trivia Trivia!
+PT: Quiz, quiz, quiz!
+NT: Quiz com ramos (respostas certas/erradas); @38/@55/@84/@192 = ramos de erro. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@19 fala id=4701 locutor=香織 alinh=id
+JP: 第一問――おまえの彼女の本名を答えろ
+EN: Kaori「Question 1... What is the real name of your＿girlfriend?」
+PT: Primeira pergunta—diga o nome verdadeiro da sua namorada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@20 fala id=6239 locutor=京介 alinh=id
+JP: そんなの――
+EN: Kyousuke「That's...」
+ES: 「Esa es...」
+PT: Isso é—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 fala id=6240 locutor=京介 alinh=id
+JP: 槇島沙織に決まってる
+EN: Kyousuke「obviously Makishima Saori.」
+ES: 「obviamente Makishima Saori.」
+PT: Makishima Saori, claro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@29 fala id=4702 locutor=香織 alinh=id
+JP: ほう、本名くらいは教えてもらっていたようだな
+EN: Kaori「Huh, so she told you her real name.」
+ES: 「Huh, así que te dijo su nombre real.」
+PT: Oh, pelo menos o nome verdadeiro ela te contou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 fala id=6241 locutor=京介 alinh=id
+JP: 沙織・バジーナだ！
+EN: Kyousuke「Saori Bajeena!」
+ES: 「Saori Bajeena!」
+PT: Saori Bajeena!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 fala id=4703 locutor=香織 alinh=id
+JP: ハズレだ
+EN: Kaori「Wrong.」
+ES: 「Incorrecto.」
+PT: Errou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@39 fala id=6242 locutor=京介 alinh=id
+JP: えっ……？
+EN: Kyousuke「Eh...?」
+ES: 「Eh...?」
+PT: Hã......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=4704 locutor=香織 alinh=id
+JP: 残念だったな
+EN: Kaori「That's too bad.」
+ES: 「Qué lástima.」
+PT: Que pena.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@55 fala id=4705 locutor=香織 alinh=id
+JP: 残念、時間切れだ
+EN: Kaori「Too bad, out of time.」
+ES: 「Lástima, se acabó el tiempo.」
+PT: Que pena, acabou o tempo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@56 fala id=6243 locutor=京介 alinh=id
+JP: えっ……？　ちょ、待――
+EN: Kyousuke「Eh...? Wai-」
+ES: 「Eh...? Esp-」
+PT: Hã......? Pe-pera——
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@57 fala id=4706 locutor=香織 alinh=id
+JP: もう遅い
+EN: Kaori「Too late.」
+ES: 「Demasiado tarde.」
+PT: Tarde demais.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 fala id=4707 locutor=香織 alinh=id
+JP: 第二問――沙織の３サイズを答えろ
+EN: Kaori「Question 2... Tell me Saori's three sizes.」
+ES: 「Pregunta 2... Dime las tres medidas de Saori.」
+PT: Segunda pergunta — diga as três medidas da Saori.
+NT: V4 integrada em 08/11 (autorização de integração do Mike; parecer editorial da IA: AJUSTAR_V4); grupo das 303 reservadas — revisão humana pendente; ST ausente por omissão do script da integração V4, regularizado como rev1 em 07/12 por decisão do Mike (NÃO é aprovação editorial)
+ST: rev1
+
+@71 fala id=6244 locutor=京介 alinh=id
+JP: どんなセクハラクイズだよ
+EN: Kyousuke「What kind of sexual harassment quiz is this?」
+ES: 「Qué clase de trivia de acoso sexual es esta?」
+PT: Que tipo de quiz de assédio é esse?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@72 fala id=4708 locutor=香織 alinh=id
+JP: いいから答えろ
+EN: Kaori「Just answer.」
+ES: 「Solo responde.」
+PT: Responda logo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 narracao alinh=seq
+JP: ……ええと、確か……誰かと同じ、って言ってたよな。
+EN: ...Umm, I'm sure it was... the same as a certain＿someone.
+PT: ......Hum, se não me engano...... ela disse que eram iguais às de alguém, né?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Codex; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@78 fala id=6246 locutor=京介 alinh=id
+JP: 上から、99.9 - 55.5 - 88.8！
+EN: Kyousuke「From the top, 99.9 - 55.5 - 88.8!」
+ES: 「De arriba abajo, 99.9 - 55.5 - 88.8!」
+PT: De cima para baixo: 99,9 - 55,5 - 88,8!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@82 fala id=4711 locutor=香織 alinh=id
+JP: ……おい、それは某不二子の３サイズじゃないか？
+EN: Kaori「...Hey, aren't those the measurements of a certain＿Fujiko?」
+PT: ...Ei, essas não são as medidas de uma certa Fujiko?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@83 fala id=6247 locutor=京介 alinh=id
+JP: ……え？　間違えたかな
+EN: Kyousuke「...Huh? I got them wrong?」
+ES: 「...Huh? Me equivoqué?」
+PT: ......Hã? Errei?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 fala id=4712 locutor=香織 alinh=id
+JP: ――ハズレだ
+EN: Kaori「Wrong.」
+ES: 「Incorrecto.」
+PT: —Errou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 fala id=4713 locutor=香織 alinh=id
+JP: ゲームオーバーだよ、京介くん
+EN: Kaori「Game Over, Kyousuke-kun.」
+ES: 「Game Over, Kyousuke-kun.」
+PT: Fim de jogo, Kyousuke-kun.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 fala id=6248 locutor=京介 alinh=id
+JP: 上から、88 - 60 - 89！
+EN: Kyousuke「From the top, 88 - 60 - 89!」
+ES: 「De arriba abajo, 88 - 60 - 89!」
+PT: De cima para baixo: 88 - 60 - 89!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@104 fala id=4714 locutor=香織 alinh=id
+JP: え……？
+EN: Kaori「Eh...?」
+ES: 「Eh...?」
+PT: Hã......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@105 fala id=4715 locutor=香織 alinh=id
+JP: 嘘……あいつってそんな凄いの？
+EN: Kaori「No way... She's really that big?」
+ES: 「Ni hablar... De verdad es tan grande?」
+PT: Mentira...... Ela é tudo isso?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Codex; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@106 fala id=6249 locutor=京介 alinh=id
+JP: 自分でも答え知らなかったのかよ！
+EN: Kyousuke「You don't even know the answer!?」
+ES: 「Acaso ni siquiera sabes la respuesta!?」
+PT: Nem você sabia a resposta?!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@107 fala id=4716 locutor=香織 alinh=id
+JP: あ、あとで調べておく！
+EN: Kaori「I-I'll check it later!」
+ES: 「Y-Yo la verificaré después!」
+PT: E-eu confiro depois!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Codex; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@108 fala id=4717 locutor=香織 alinh=id
+JP: 感謝するがいい。ひとまずこの場では、正解ということにしておいてやろう
+EN: Kaori「Be thankful, I shall mark this one as correct for now.」
+ES: 「Da gracias; marcaré esta como correcta por ahora.」
+PT: Pode agradecer. Por ora, vou considerar a resposta correta.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@109 fala id=6250 locutor=京介 alinh=id
+JP: へいへい、どーも
+EN: Kyousuke「Yeah sure, thanks.」
+ES: 「Sí claro, gracias.」
+PT: Tá, tá, obrigado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@111 fala id=4718 locutor=香織 alinh=id
+JP: 第三問、沙織が設立したオタクサークルの名前は？
+EN: Kaori「Question 3... What is the name of the otaku circle＿Saori formed?」
+PT: Terceira pergunta: o nome do círculo otaku que a Saori fundou?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@116 fala id=6251 locutor=京介 alinh=id
+JP: 『オタクっ娘あつまれー』だろ？
+EN: Kyousuke「It's "Otaku Girls Unite", right?」
+ES: 「Es “Otaku Girls Unite”, cierto?」
+PT: "Garotas Otaku, Juntem-se!", né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@120 narracao alinh=seq
+JP: 沙織と出逢ったきっかけを――忘れるかよ。
+EN: Like I'd forget the first time I met Saori.
+ES: Como si olvidaría la primera vez que conocí a Saori.
+PT: Como é que eu ia esquecer como conheci a Saori?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@121 fala id=4719 locutor=香織 alinh=id
+JP: ……正解だ
+EN: Kaori「...Tch, correct.」
+ES: 「...Tch, correcto.」
+PT: ......Certo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@126 fala id=4720 locutor=香織 alinh=id
+JP: 第四問、沙織の持っている眼鏡は誰からもらったものだ？
+EN: Kaori「Question 4... Who gave Saori her glasses?」
+ES: 「Pregunta 4... Quién le dio sus lentes a Saori?」
+PT: Quarta pergunta: de quem a Saori ganhou os óculos que tem?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@132 fala id=6252 locutor=京介 alinh=id
+JP: 彼方さんだ
+EN: Kyousuke「Kanata-san.」
+ES: 「Kanata-san.」
+PT: Da Kanata-san.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@136 fala id=6253 locutor=京介 alinh=id
+JP: 沙織はあの人から勇気をもらって、サークルを作る決意をすることができた――そう言ってたぜ
+EN: Kyousuke「Saori got her confidence from her and the resolve＿to make a circle, or so she said.」
+PT: A Saori ganhou coragem dela e conseguiu decidir criar o círculo—foi o que ela disse.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@137 fala id=4721 locutor=香織 alinh=id
+JP: ――正解だよ。なかなかやるじゃないか
+EN: Kaori「Correct. You're doing pretty well.」
+ES: 「Correcto. Lo estás haciendo bastante bien.」
+PT: —Certo. Nada mal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@138 fala id=4722 locutor=香織 alinh=id
+JP: 彼方といえば……おまえにこんな質問をしたらしいな
+EN: Kaori「Speaking of Kanata... She asked you this next＿question, apparently.」
+PT: Falando na Kanata...... parece que ela te fez uma pergunta:
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@139 fala id=4723 locutor=香織 alinh=id
+JP: 眼鏡をかけた沙織と、素顔の沙織……どちらが好きか、と
+EN: Kaori「"The Saori with glasses or the true Saori... which do＿you prefer?"」
+PT: de qual Saori você gosta mais, de óculos ou de cara limpa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@141 fala id=4724 locutor=香織 alinh=id
+JP: ……おまえはそのとき、なんと答えた？
+EN: Kaori「...What did you answer then?」
+ES: 「...Qué respondiste entonces?」
+PT: ......O que você respondeu naquela hora?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@142 narracao alinh=seq
+JP: ……そんなの、思い出すまでもない。
+EN: ...I... don't remember.
+ES: ...Yo... no recuerdo.
+PT: ......Nem preciso lembrar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@143 narracao alinh=seq
+JP: いま心にある答えを、そのまま言えばいい。
+EN: I can just answer what I truly think about her now.
+ES: Puedo simplemente responder lo que realmente pienso＿de ella ahora.
+PT: É só dizer a resposta que tenho no coração agora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@148 fala id=6254 locutor=京介 alinh=id
+JP: 俺は、眼鏡をかけているときの沙織が好きだ
+EN: Kyousuke「I... like the Glasses Saori better.」
+ES: 「Y... me gusta más la Saori de Lentes.」
+PT: Eu gosto da Saori de óculos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@153 fala id=6255 locutor=京介 alinh=id
+JP: 俺は、素顔の沙織が好きだ
+EN: Kyousuke「I... like the true Saori better.」
+ES: 「Y... me gusta más la verdadera Saori.」
+PT: Eu gosto da Saori de cara limpa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@158 fala id=6256 locutor=京介 alinh=id
+JP: 俺は、そんなの選べないって答えたんだ
+EN: Kyousuke「I said I couldn't choose.」
+ES: 「Dije que no podía elegir.」
+PT: Eu respondi que não dava pra escolher.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@159 fala id=4725 locutor=香織 alinh=id
+JP: チッ、正解だ
+EN: Kaori「Tch, correct.」
+ES: 「Tch, correcto.」
+PT: Tsc, certo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@160 fala id=6257 locutor=京介 alinh=id
+JP: なあ、そろそろやめないか？
+EN: Kyousuke「Hey, can we wrap this up soon?」
+ES: 「Oye, podemos terminar esto pronto?」
+PT: Ei, não tá na hora de parar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@161 fala id=6258 locutor=京介 alinh=id
+JP: やっぱり俺の思ったとおりだ。あんたさ
+EN: Kyousuke「You sure are living up to my initial impressions of＿you.」
+PT: Era como eu pensava. Você, sabe......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@162 fala id=4726 locutor=香織 alinh=id
+JP: 黙れ
+EN: Kaori「Shut up.」
+ES: 「Cállate.」
+PT: Cale-se.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@163 fala id=4727 locutor=香織 alinh=id
+JP: 次が最後の問題だ。心して答えろ
+EN: Kaori「The next question is the last. Answer it carefully.」
+ES: 「La siguiente pregunta es la última. Respóndela＿cuidadosamente.」
+PT: A próxima é a última pergunta. Responda com atenção.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@164 fala id=6259 locutor=京介 alinh=id
+JP: ………………
+EN: Kyousuke「...」
+ES: 「...」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@165 fala id=4728 locutor=香織 alinh=id
+JP: 沙織の身体にはある秘密が隠されている
+EN: Kaori「Saori has a secret hidden on her body.」
+ES: 「Saori tiene un secreto oculto en su cuerpo.」
+PT: O corpo de Saori esconde um segredo.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Codex; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@167 fala id=4729 locutor=香織 alinh=id
+JP: それが何か、おまえにわかるか！
+EN: Kaori「Tell me, do you know what it is!?」
+ES: 「Dime, sabes cuál es!?」
+PT: Você sabe o que é!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@168 fala id=6260 locutor=京介 alinh=id
+JP: 秘密……？
+EN: Kyousuke「Secret...?」
+ES: 「Secreto...?」
+PT: Segredo......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@169 fala id=4730 locutor=香織 alinh=id
+JP: ふふふ……わからんだろう
+EN: Kaori「Fufufu... You don't know, do you?」
+ES: 「Fufufu... No lo sabes, cierto?」
+PT: Hehehe...... não sabe, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@170 fala id=4731 locutor=香織 alinh=id
+JP: わかるはずがない！
+EN: Kaori「Of course you wouldn't know!」
+ES: 「Claro que no lo sabes!」
+PT: Não tem como saber!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@171 fala id=4732 locutor=香織 alinh=id
+JP: きみには決して知ることのできぬ領域に隠されているのだからな！
+EN: Kaori「It's hidden on a part of her you couldn't possibly＿know!」
+PT: Pois está escondido numa região que você jamais poderia conhecer!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Codex; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@172 narracao alinh=seq
+JP: 俺の知ることのできない領域……隠されたもの……。
+EN: Hidden on a part of her... I couldn't know...?
+ES: Oculto en una parte de ella... que no podría conocer...?
+PT: Uma região que eu não poderia conhecer...... algo escondido......
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Codex; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@173 narracao alinh=seq
+JP: まさか――アレのことか？
+EN: Don't tell me- That?
+ES: No me digas- Eso?
+PT: Será que——é daquilo que ela tá falando?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Codex; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@174 fala id=4733 locutor=香織 alinh=id
+JP: さあタイムアップだ！　答えろ！
+EN: Kaori「Okay, time is up! Answer!」
+ES: 「Okay, se acabó el tiempo! Responde!」
+PT: Vamos, acabou o tempo! Responda!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@175 fala id=4734 locutor=香織 alinh=id
+JP: フフフ……やはり答えられまい！
+EN: Kaori「Fufufu... I knew you couldn't answer!」
+ES: 「Fufufu... Sabía que no podrías responder!」
+PT: Hehehe...... não consegue responder, como eu esperava!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@176 fala id=6261 locutor=京介 alinh=id
+JP: くそ……なんのことだかわかんねー……
+EN: Kyousuke「Shit... I have no idea...」
+ES: 「Maldición... No tengo idea...」
+PT: Droga...... não faço ideia do que seja......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@177 fala id=4735 locutor=香織 alinh=id
+JP: ……安心したぞ。もしもこの問題に正解していたら、生かしておくわけにはいかなかった
+EN: Kaori「...I'm relieved. If you answered this right, I would not＿be able to let you live.」
+PT: ......Que alívio. Se você tivesse acertado esta, eu não poderia deixá-lo vivo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@178 fala id=6262 locutor=京介 alinh=id
+JP: ……ちなみに、正解しなかった場合はどうなるんすか？
+EN: Kyousuke「...By the way, what are you gonna do to me since I＿got it wrong?」
+PT: ......E, só por curiosidade, o que acontece se eu não acertar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@179 fala id=4736 locutor=香織 alinh=id
+JP: それは――――
+EN: Kaori「Oh yeah-」
+ES: 「Oh sí-」
+PT: Isso——
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@180 fala id=4737 locutor=香織 alinh=id
+JP: すぐにわかる
+EN: Kaori「You'll find out soon enough.」
+ES: 「Lo descubrirás lo suficientemente pronto.」
+PT: você logo vai saber.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@192 fala id=4738 locutor=香織 alinh=id
+JP: フハハハ！　……やはりな！　おまえにはわかるまい！
+EN: Kaori「Fuhahaha! ...I knew it! You don't know!」
+ES: 「Fuhahaha! ...Lo sabía! No sabes!」
+PT: Hahaha! ......Eu sabia! Você não sabe!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@193 fala id=6263 locutor=京介 alinh=id
+JP: まさか、俺、間違えちまったのか！？
+EN: Kyousuke「Don't tell me, I got it wrong!?」
+ES: 「No me digas, acaso me equivoqué!?」
+PT: Não me diga que eu errei!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@194 fala id=4739 locutor=香織 alinh=id
+JP: その通りだ。……まぁ、ちょっと安心したぞ
+EN: Kaori「Exactly... Well, I'm kinda relieved.」
+ES: 「Exacto... Bueno, estoy algo aliviada.」
+PT: Exatamente. ......Bom, fiquei um pouco aliviada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@195 fala id=4740 locutor=香織 alinh=id
+JP: もしもこの問題に正解していたら、生かしておくわけにはいかなかった
+EN: Kaori「If you answered this right, I would not be able to＿let you live.」
+PT: Se você tivesse acertado esta, eu não poderia deixá-lo vivo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@196 fala id=6264 locutor=京介 alinh=id
+JP: ……ちなみに、正解しなかった場合はどうなるんすか？
+EN: Kyousuke「...By the way, what are you gonna do to me since I＿got it wrong?」
+PT: ......E, só por curiosidade, o que acontece se eu não acertar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@197 fala id=4741 locutor=香織 alinh=id
+JP: それは――――
+EN: Kaori「Oh yeah-」
+ES: 「Oh sí-」
+PT: Isso——
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@198 fala id=4742 locutor=香織 alinh=id
+JP: すぐにわかる
+EN: Kaori「You'll find out soon enough.」
+ES: 「Lo descubrirás lo suficientemente pronto.」
+PT: você logo vai saber.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@213 fala id=6265 locutor=京介 alinh=id
+JP: 左胸に、三連のホクロがある！
+EN: Kyousuke「On her left breast, she has three moles in a line!」
+ES: 「En su pecho izquierdo, tiene tres lunares en línea!」
+PT: No seio esquerdo, ela tem três pintas em linha!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@218 fala id=4743 locutor=香織 alinh=id
+JP: ……な……に……
+EN: Kaori「...Wha...t...」
+ES: 「...Wha...t...」
+PT: ......O......quê......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@219 fala id=4744 locutor=香織 alinh=id
+JP: な、な……なな……
+EN: Kaori「W-W...W-W...」
+ES: 「C-Có...C-Có...」
+PT: C-co...... co-co......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@223 fala id=4745 locutor=香織 alinh=id
+JP: ｛150：なんで貴様がそれを知っている――ッ！！！｝
+EN: Kaori「｛150：Why do you know that, you＿bastard!!!｝」
+PT: Como é que você sabe disso, seu desgraçado——!!!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Codex; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@227 fala id=6266 locutor=京介 alinh=id
+JP: え？　あ、いや……！
+EN: Kyousuke「Eh? Ah, no...!」
+ES: 「Eh? Ah, no...!」
+PT: Hã? Ah, não......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@228 narracao alinh=seq
+JP: しまった、危険な誤解をされたっぽい。
+EN: Crap, this is a rather dangerous misunderstanding.
+ES: Caray, este es un malentendido bastante peligroso.
+PT: Droga, parece que ela entendeu tudo perigosamente errado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@231 fala id=6267 locutor=京介 alinh=id
+JP: ちょ、やめろ！　誤解だ！
+EN: Kyousuke「Hey, stop! You got the wrong idea!」
+ES: 「Oye, para! Te equivocaste de idea!」
+PT: Pera, para! É mal-entendido!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@232 fala id=4746 locutor=香織 alinh=id
+JP: やかましい！　貴様……貴様……よくもわたしの妹を……！
+EN: Kaori「Silence! You... You little... How dare you do that to＿my sister...!」
+PT: Cale-se! Seu...... seu...... como ousa, com a minha irmã......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@237 fala id=6268 locutor=京介 alinh=id
+JP: いい加減にしろシスコン！
+EN: Kyousuke「That's enough of your nonsense, you siscon!」
+ES: 「Ya basta de tus tonterías, siscon!」
+PT: Chega, sua siscon!
+NT: シスコン → 'siscon' (padrão do Disco 1). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@238 fala id=6269 locutor=京介 alinh=id
+JP: そんなんだから妹に嫌われるんだ、あんたは！
+EN: Kyousuke「This is exactly why your sister hates you so much!」
+ES: 「Exactamente por eso tu hermana te odia tanto!」
+PT: É por isso que a sua irmã não gosta de você!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@242 fala id=4747 locutor=香織 alinh=id
+JP: な、なんだと……？
+EN: Kaori「W-What did you say...?」
+ES: 「Q-Qué dijiste...?」
+PT: O-o quê......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@243 fala id=4748 locutor=香織 alinh=id
+JP: ど、どうしてそうなる！
+EN: Kaori「W-Why are you bringing that up?!」
+ES: 「P-Por qué sacas ese tema?!」
+PT: P-por que isso agora!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@244 fala id=6270 locutor=京介 alinh=id
+JP: どうしてもなにも、わかりやす過ぎだアンタ
+EN: Kyousuke「Obviously, because you're too easy to read.」
+ES: 「Obviamente, porque eres demasiado fácil de leer.」
+PT: Que por quê, nada; você é óbvia demais.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@245 fala id=6271 locutor=京介 alinh=id
+JP: 自分勝手で理不尽で――妹のことなんか顧みない？
+EN: Kyousuke「Acting as you please and being unreasonable... Even＿leaving your little sister behind?」
+PT: Egoísta, absurda—sem ligar pra irmã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@246 fala id=6272 locutor=京介 alinh=id
+JP: 逆だろ
+EN: Kyousuke「It's the exact opposite.」
+ES: 「Es exactamente lo contrario.」
+PT: É o contrário.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@247 fala id=6273 locutor=京介 alinh=id
+JP: 少なくとも、俺の見た限りでは――
+EN: Kyousuke「Or at least, from my view-」
+ES: 「O al menos, desde mi punto de vista-」
+PT: Pelo menos, pelo que eu vi—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@248 fala id=6274 locutor=京介 alinh=id
+JP: 妹のことが好きすぎて暴走してるシスコン姉貴にしか見えないぜ
+EN: Kyousuke「You love your little sister so much that you're seen＿as a rampaging siscon older sister.」
+PT: você só parece uma irmã mais velha siscon que gosta tanto da irmã que sai do controle.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@249 fala id=4749 locutor=香織 alinh=id
+JP: くっ……
+EN: Kaori「Urgh...」
+ES: 「Urgh...」
+PT: Ugh......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@250 fala id=4750 locutor=香織 alinh=id
+JP: おまえなどにわかるものか！
+EN: Kaori「Like you'd understand!」
+ES: 「Como si fueras a entenderlo!」
+PT: Como se você pudesse entender!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@251 fala id=6275 locutor=京介 alinh=id
+JP: いいや、わかるね！
+EN: Kyousuke「No, I do understand!」
+ES: 「No, yo sí entiendo!」
+PT: Posso, sim!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@252 fala id=6276 locutor=京介 alinh=id
+JP: 俺の方があんたよりずっとシスコンだからな！
+EN: Kyousuke「Because I'm a bigger siscon than you!」
+ES: 「Porque soy un siscon más grande que tú!」
+PT: Porque eu sou muito mais siscon que você!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@253 fala id=6277 locutor=京介 alinh=id
+JP: あんたは偉いよ。こうして俺と、ちゃんと話してるもんな
+EN: Kyousuke「You're pretty great. Here we are, actually having a＿conversation.」
+PT: Você é admirável. Tá aqui conversando direito comigo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@254 fala id=6278 locutor=京介 alinh=id
+JP: 俺だったら到底無理だね。＿妹が彼氏連れてきたらなんて――＿想像するだけで死にそうだ
+EN: Kyousuke「If I were in your position, I couldn't do it. If my＿sister came back with a boyfriend, I'd die just＿thinking about it.」
+PT: Eu, nem pensar. Se a minha irmã trouxesse um namorado—só de imaginar eu já morro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@255 fala id=6279 locutor=京介 alinh=id
+JP: 妹の彼氏が目の前にいたら、殴らずにいられる自信がぜんぜんない
+EN: Kyousuke「If my little sister's boyfriend were in front of me, I＿couldn't guarantee I wouldn't hit him.」
+PT: Com o namorado da minha irmã na minha frente, não tenho a menor certeza de que conseguiria não dar um soco nele.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@256 fala id=6280 locutor=京介 alinh=id
+JP: だから……その……あんたの気持ちは、わかると思う
+EN: Kyousuke「That's why... um... I think I know what you're going＿through.」
+PT: Por isso...... sabe...... acho que entendo o que você sente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@257 fala id=4751 locutor=香織 alinh=id
+JP: ……ふん
+EN: Kaori「...Hmph.」
+ES: 「...Hmph.」
+PT: ......Hmpf.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@258 fala id=4752 locutor=香織 alinh=id
+JP: 続けろ
+EN: Kaori「Continue.」
+ES: 「Continúa.」
+PT: Continue.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@259 fala id=6281 locutor=京介 alinh=id
+JP: 俺は、ずっと妹と仲が悪かったんだ。お互いに、ほとんど無視し合うような感じでさ
+EN: Kyousuke「For a long time, I couldn't get along with my little＿sister. We just ignored each other most of the time.」
+PT: Eu sempre me dei mal com a minha irmã. Os dois praticamente se ignoravam.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@260 fala id=6282 locutor=京介 alinh=id
+JP: ――でも、最近やっと、まともに喋れるようになってきたんだよ
+EN: Kyousuke「But, lately, we finally gotten on speaking terms.」
+ES: 「Pero, últimamente, por fin estamos en términos de habla.」
+PT: —Mas, há pouco tempo, finalmente começamos a conversar direito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@261 fala id=6283 locutor=京介 alinh=id
+JP: 嬉しくてな
+EN: Kyousuke「I was so happy.」
+ES: 「Estaba tan feliz.」
+PT: Fico feliz com isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@262 fala id=6284 locutor=京介 alinh=id
+JP: だから――認めたくねーけど、こんなシスコン兄貴になっちまったんだろうよ
+EN: Kyousuke「That's why-- I don't want to admit it, but I became＿a siscon older brother.」
+PT: Por isso—não queria admitir, mas devo ter virado esse irmão siscon.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@263 fala id=4753 locutor=香織 alinh=id
+JP: ……どうやって
+EN: Kaori「How did you...」
+ES: 「Cómo lo...」
+PT: ......Como?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@264 fala id=6285 locutor=京介 alinh=id
+JP: え？
+EN: Kyousuke「Huh?」
+ES: 「Huh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@265 fala id=4754 locutor=香織 alinh=id
+JP: どうやって……仲直りした？
+EN: Kaori「How did you... reconcile?」
+ES: 「Cómo hicieron ustedes... la reconciliación?」
+PT: Como...... vocês fizeram as pazes?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@266 fala id=6286 locutor=京介 alinh=id
+JP: ……沙織のおかげだ
+EN: Kyousuke「...Thanks to Saori.」
+ES: 「...Gracias a Saori.」
+PT: ......Graças à Saori.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@267 narracao alinh=seq
+JP: そう、あのとき沙織に会わなかったら――
+EN: Yes, if we didn't meet Saori-
+ES: Sí, si no hubiéramos conocido a Saori-
+PT: Isso: se eu não tivesse conhecido a Saori naquela época—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@268 narracao alinh=seq
+JP: 俺たち兄妹の関係が、こんなにもまともになることは、なかったろう。
+EN: Our relationship as siblings would not have＿blossomed.
+PT: a relação entre nós, irmãos, nunca teria ficado tão normal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@284 fala id=6901 locutor=沙織 alinh=id
+JP: おお～～～い！　きりりん氏！
+EN: Saori「He---y! Kiririn-shi!」
+ES: 「He---y! Kiririn-shi!」
+PT: Eeeeeeei! Kiririn-shi!
+NT: Lembrança do jogo anterior (a Saori chamando a Kirino no encontro). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@285 narracao alinh=seq
+JP: あいつが桐乃をオフ会に誘ってくれなかったら。
+EN: If she didn't invite Kirino to the offline meetup,
+ES: Si ella no hubiera invitado a Kirino al meetup offline,
+PT: Se ela não tivesse chamado a Kirino pro encontro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@286 narracao alinh=seq
+JP: あいつが桐乃を二次会に誘ってくれなかったら。
+EN: if she hadn't invited Kirino to the after-party,
+ES: si no hubiera invitado a Kirino al after-party,
+PT: Se ela não tivesse chamado a Kirino pra segunda parte.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@287 narracao alinh=seq
+JP: いまの俺たちは、存在しない。
+EN: our current relationship would not exist.
+ES: nuestra relación actual no existiría.
+PT: A gente de hoje não existiria.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@301 fala id=6287 locutor=京介 alinh=id
+JP: 沙織は――あんたの妹は、俺たち兄妹の恩人なんだよ
+EN: Kyousuke「Saori, your little sister, is my family's savior.」
+ES: 「Saori, tu hermanita, es la salvadora de mi familia.」
+PT: A Saori—a sua irmã—é alguém a quem nós dois, irmãos, devemos muito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@302 fala id=6288 locutor=京介 alinh=id
+JP: 頼りになる友達で……大切な仲間なんだ
+EN: Kyousuke「She's a reliable friend... and a precious person to us.」
+ES: 「Es una amiga confiable... y una persona preciosa＿para nosotros.」
+PT: Uma amiga com quem dá pra contar...... uma companheira preciosa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@303 fala id=6289 locutor=京介 alinh=id
+JP: 出逢ってから、まだ一年しか経ってないけど
+EN: Kyousuke「It hasn't even been a year since we met, but.」
+ES: 「Ni siquiera ha pasado un año desde que nos conocimos,＿pero.」
+PT: Só faz um ano que a gente se conheceu, mas
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@304 fala id=6290 locutor=京介 alinh=id
+JP: そんなのは関係ない
+EN: Kyousuke「That doesn't matter.」
+ES: 「Eso no importa.」
+PT: isso não importa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@305 fala id=6291 locutor=京介 alinh=id
+JP: 俺は沙織が大好きだ！　愛していると言ってもいいね！
+EN: Kyousuke「I like Saori the most! You could even say I love her!」
+ES: 「Me gusta Saori más que a nadie! Podrías incluso decir＿que la amo!」
+PT: Eu adoro a Saori! Posso até dizer que a amo!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@306 fala id=6292 locutor=京介 alinh=id
+JP: いいか、よっく聞けよ――
+EN: Kyousuke「So, listen well-」
+ES: 「Así que, escucha bien-」
+PT: Escuta bem—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@307 fala id=6293 locutor=京介 alinh=id
+JP: 俺は、あんたと沙織を絶対に仲直りさせてみせる！
+EN: Kyousuke「I will definitely get you and Saori to reconcile with＿one another!」
+PT: eu vou fazer você e a Saori fazerem as pazes, custe o que custar!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@308 fala id=6294 locutor=京介 alinh=id
+JP: 絶対にあんたに、俺と沙織のことを認めさせてみせる！
+EN: Kyousuke「And I will definitely get you to accept our＿relationship!」
+PT: Vou fazer você aceitar eu e a Saori, custe o que custar!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@309 fala id=6295 locutor=京介 alinh=id
+JP: 覚悟しとけ！　絶対諦めねえからな！
+EN: Kyousuke「Prepare yourself! Cause I'll never give up!」
+ES: 「Prepárate! Porque nunca me rendiré!」
+PT: Prepare-se! Eu não vou desistir de jeito nenhum!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@310 fala id=4755 locutor=香織 alinh=id
+JP: …………
+EN: Kaori「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@311 fala id=4756 locutor=香織 alinh=id
+JP: おまえは…………
+EN: Kaori「You...」
+ES: 「Tú...」
+PT: Você............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@312 fala id=4757 locutor=香織 alinh=id
+JP: 妹の彼氏に同じ台詞を吐かれたら、どう答えるんだ？
+EN: Kaori「How would you react, if your little sister's boyfriend＿said that?」
+PT: se o namorado da sua irmã lhe dissesse a mesma coisa, o que responderia?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@317 narracao alinh=seq
+JP: 決まってるさ。
+EN: That's obvious.
+ES: Eso es obvio.
+PT: É óbvio.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@318 narracao alinh=seq
+JP: 一発、思いっきりぶん殴って――
+EN: I would give him a great big punch with all my＿streng-
+PT: Daria um soco com toda a força e—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@322 fala id=4758 locutor=香織 alinh=id
+JP: ――できるもんならやってみろ
+EN: Kaori「-If you can, then show me.」
+ES: 「-Si puedes, entonces muéstrame.」
+PT: —Se for capaz, tente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@323 narracao alinh=seq
+JP: 妹の彼氏に、そう負け惜しみを言ってやるんだ。
+EN: She said, being a sore loser to her little sister's＿boyfriend.
+PT: diria isso ao namorado da minha irmã, como quem não aceita perder.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

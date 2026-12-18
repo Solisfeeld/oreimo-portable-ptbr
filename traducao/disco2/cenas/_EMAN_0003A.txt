@@ -1,0 +1,926 @@
+# CENA _EMAN_0003A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 海を見ながらのんびり
+EN: Lazy Stroll By The Beach
+ES: Paseo Tranquilo Junto Al Mar
+PT: Relaxando de frente para o mar
+NT: Personagens adultos (universitários) em toda a rota a partir de _EMAN_0001A @127. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@20 fala id=8140 locutor=麻奈実 alinh=id
+JP: こうしてのんびりするのも、なんだかいいね～
+EN: Manami「Enjoying the scenery without a care in the world,＿this does feel rather nice~」
+PT: Ficar assim, à toa, também é bom, né~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@21 fala id=7459 locutor=京介 alinh=id
+JP: そうだな……
+EN: Kyousuke「It does...」
+ES: 「Así es...」
+PT: É mesmo......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@22 narracao alinh=seq
+JP: 海を眺めている麻奈実の隣に座る。昼飯を食ったあとの小休止ってところだ。
+EN: I'm seated next to Manami as she stared out＿beyond the endless blue horizon. We're having a＿short break after lunch.
+PT: Sento ao lado da Manami, que olha o mar. Uma pausa depois do almoço.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@23 narracao alinh=seq
+JP: ……が、俺は未だに納得がいかないままだった。
+EN: Still, I'm not entirely satisfied with what we went＿with at the end.
+PT: ...... Só que eu ainda não estava conformado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=7460 locutor=京介 alinh=id
+JP: ……本当にあれで良かったのか？
+EN: Kyousuke「Are you sure that's okay with you?」
+ES: 「Segura que estás bien con eso?」
+PT: ......Tava bom mesmo daquele jeito?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@26 fala id=8141 locutor=麻奈実 alinh=id
+JP: うん、たまには、ああいうのもいいかな～って
+EN: Manami「Mhm! It's good to eat those every once in a while.」
+ES: 「Sip! De vez en cuando está bien comer esas cosas.」
+PT: Tava, de vez em quando aquilo também é bom~, sabe.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=7461 locutor=京介 alinh=id
+JP: だからってファーストフードっつうのは、さぁ……
+EN: Kyousuke「Sure, but that was just fast food.」
+ES: 「Claro, pero eso fue solo comida rápida.」
+PT: Mesmo assim, fast-food, poxa......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 narracao alinh=seq
+JP: まぁ、麻奈実はあんまりファーストフードとかは食べないけど……＿でも、いくらなんでも、なぁ？
+EN: Well, it's true that Manami doesn't have fast food on＿a regular basis, but it's supposed to be a special＿event, y'know?
+PT: Bom, a Manami não costuma comer fast-food...... mas, ainda assim, é demais, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@30 fala id=8142 locutor=麻奈実 alinh=id
+JP: きょうちゃんは、嫌だった？
+EN: Manami「You don't like fast food, Kyou-chan?」
+ES: 「No te gusta la comida rápida, Kyou-chan?」
+PT: O Kyou-chan não gostou?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 narracao alinh=seq
+JP: 嫌っつーか、おごり甲斐がないっつーか……はぁ、気合入れて給料下ろしてきたんだけどなぁ……＿でもまあ――
+EN: It's not that, it just doesn't seem like an expensive＿treat... Man, to think I got psyched after getting my＿pay... However...
+PT: Não é que eu não gostei, é que não teve graça pagar...... ai, eu saquei o salário todo animado...... mas, bom—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 fala id=7462 locutor=京介 alinh=id
+JP: ……それで麻奈実が満足なら、まぁいいけどよ
+EN: Kyousuke「...If you're happy, then I'm fine with it.」
+ES: 「...Si tú eres feliz, entonces estoy bien con ello.」
+PT: ......Se a Manami ficou satisfeita, tudo bem.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 fala id=8143 locutor=麻奈実 alinh=id
+JP: 久しぶりでおいしかった。きょうちゃん、ごちそうさまでした
+EN: Manami「I haven't had anything that good in a while.＿Kyou-chan, thanks for the meal!」
+PT: Fazia tempo que eu não comia, tava gostoso. Obrigada pelo almoço, Kyou-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 fala id=7463 locutor=京介 alinh=id
+JP: お、おう。……今度はもっと美味いもん食べに行こうな
+EN: Kyousuke「O-Oh... Let's get something more delicious next time.」
+ES: 「O-Oh... La próxima vez compraremos algo más rico.」
+PT: C-claro. ......Da próxima vez, a gente vai comer uma coisa mais gostosa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 narracao alinh=seq
+JP: まったく、俺の彼女はどうしてこう無欲なんだろう。
+EN: Geez, why is my girlfriend so selfless.
+ES: Hombre, qué clase de novia tan desinteresada tengo.
+PT: Francamente, por que a minha namorada não quer nada pra ela?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@42 narracao alinh=seq
+JP: 大学生になって、こいつはそれなりにオシャレになったと思う。最近じゃ、着てる服にもかなり気を使ってる＿みたいだしな。
+EN: Since we became university students, she's been＿more fashionable. She seems to be conscious of her＿outfits these days.
+PT: Desde que entrou na faculdade, acho que ela ficou bem mais estilosa. Ultimamente parece que ela cuida bastante das roupas que usa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 narracao alinh=seq
+JP: それでも目立つ方じゃねえが――誰に見せても恥ずかしくない、俺の自慢の彼女だ。
+EN: Even though she doesn't stand out―― She won't＿embarrass me in public, a girlfriend I'm proud of.
+PT: Mesmo assim, não é do tipo que chama atenção — mas é a namorada de quem eu me orgulho, que eu mostraria pra qualquer um sem vergonha.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@44 narracao alinh=seq
+JP: まあ、格好が変わっても、中身がまったく変わらないのは本当に麻奈実らしいけどな。
+EN: Well, her appearance changed, but her personality's＿still the same. That’s just how she is.
+PT: Bom, mudar o visual sem mudar nada por dentro é bem a cara da Manami.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 narracao alinh=seq
+JP: 麻奈実のメガネの奥にある瞳は、変わらず昔のままだ。
+EN: The eyes behind Manami's glasses haven't changed＿at all.
+PT: Os olhos atrás dos óculos da Manami continuam os mesmos de sempre.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@55 fala id=7464 locutor=京介 alinh=id
+JP: ホント、いい天気だよな。この分なら洗濯物もよく乾くぜ、きっと
+EN: Kyousuke「The weather is really great today. I bet the＿laundry's almost dry now.」
+PT: Que tempo bom, hein. Desse jeito, a roupa no varal seca rapidinho, com certeza.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@56 fala id=8144 locutor=麻奈実 alinh=id
+JP: ほんとうだねぇ。……きょうちゃんもおうちでお洗濯してるの？
+EN: Manami「Yeah.. Are you the type that does their own laundry＿at home?」
+PT: É mesmo~. ......O Kyou-chan também lava roupa em casa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@57 fala id=7465 locutor=京介 alinh=id
+JP: してねーよ。なんつーか、一般論的に、さ
+EN: Kyousuke「Nope! I'm just saying, like in genera...」
+ES: 「No! Solo lo decía, en gene...」
+PT: Não lavo, não. Foi, tipo, um comentário geral.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@58 narracao alinh=seq
+JP: 付き合い始めてから一年、俺たちの関係はずっと――進展ねえんだよな……
+EN: We've been dating for a year now, our relationship＿hasn't progressed much at all.
+PT: Faz um ano que a gente começou a namorar, e a nossa relação — não avançou nada......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@59 narracao alinh=seq
+JP: だから時々、考えちまう。麻奈実は俺のことどう思ってるんだ？
+EN: Sometimes I wonder, what does Manami think of＿me?
+PT: Por isso, às vezes eu fico pensando. O que a Manami acha de mim?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@60 fala id=8145 locutor=麻奈実 alinh=id
+JP: ん～っ、お腹いっぱいで、眠くなってきちゃった
+EN: Manami「*yawn* I'm so full, I'm getting sleepyyy~」
+ES: 「*bostezo* Estoy tan llena que me estoydando sueño~」
+PT: Hmm~, comi tanto que me deu sono.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 narracao alinh=seq
+JP: 俺が真剣に悩んでいる横で、麻奈実がのんきに欠伸をする。
+EN: I have so much on my mind and yet, Manami was＿letting out yawns without a care in the world.
+PT: Enquanto eu me preocupo sério, a Manami boceja tranquila do meu lado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 fala id=7466 locutor=京介 alinh=id
+JP: 食べてすぐ寝たら牛になるぞ？
+EN: Kyousuke「You'll become a cow if you sleep right after eating,＿you know?」
+PT: Se dormir logo depois de comer, vira vaca, hein?
+NT: 食べてすぐ寝たら牛になる: ditado japonês ('quem dorme logo depois de comer vira vaca'). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@63 fala id=8146 locutor=麻奈実 alinh=id
+JP: ｛110：ふえっ？｝
+EN: Manami「｛110：Hueh?｝」
+ES: 「｛110：Eh?｝」
+PT: Hã?
+NT: ふえっ / ふぇっ: exclamação de susto da Manami → 'Hã?' / 'Ah' / 'Quê!?' conforme o contexto. | Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@64 fala id=7467 locutor=京介 alinh=id
+JP: 冗談だよ
+EN: Kyousuke「I'm joking...」
+ES: 「Es broma...」
+PT: Brincadeira.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@65 fala id=8147 locutor=麻奈実 alinh=id
+JP: でも、牛になったら困るな～。知ってる？　眠気を取るには伸びをするといいんだって
+EN: Manami「But then it'd be bad if I turned into a cow~ Did＿you know? Stretching while yawning relieves＿sleepiness!」
+PT: Mas, se eu virasse vaca, ia ser um problema~. Sabia? Dizem que, pra tirar o sono, é bom se espreguiçar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@66 fala id=7468 locutor=京介 alinh=id
+JP: あー、身体反らすとシャッキリするもんな
+EN: Kyousuke「Ahh, you'll feel more alert when you stretch!」
+ES: 「Ah, te sentirás más despierta cuando te estires!」
+PT: Ah, quando a gente estica o corpo, desperta mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@67 fala id=8148 locutor=麻奈実 alinh=id
+JP: そうそう。こうやって……んん～っ！
+EN: Manami「Yup, that's right. Just like this... Hnngh!」
+ES: 「Sip, así es. Justo así... Hnngh!」
+PT: Isso, isso. Assim, ó...... hmmm~!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@68 narracao alinh=seq
+JP: ――うおっ！？
+EN: WHOA?!
+ES: QUEEE?!
+PT: — Uooh!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 narracao alinh=seq
+JP: 麻奈実が大きく伸びをした瞬間、グッと前に突き出された胸が強調されて……っ！？
+EN: Just when she made that big stretch, suddenly a＿strikingly larger protrusion from her chest than＿usual...?!
+PT: No instante em que a Manami se espreguiçou toda, o peito foi pra frente e ficou bem em destaque......!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 narracao alinh=seq
+JP: 俺の気持ちを知らずにこの――よくぞ育ってくれたっ。マジありがとう！
+EN: Without knowing my hidden desire, these have＿grown amazingly well. Thank god!
+PT: Sem saber o que eu sinto, ela...... que bom que cresceu tanto. Obrigado, de verdade!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@71 fala id=8149 locutor=麻奈実 alinh=id
+JP: ん？　どうかした？
+EN: Manami「Hm? What's wrong?」
+ES: 「Hm? Qué pasa?」
+PT: Hm? Que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@72 fala id=7469 locutor=京介 alinh=id
+JP: あ、いや……別になんでもねえよ
+EN: Kyousuke「Ah, nothing. It's nothing.」
+ES: 「Ah, nada. No es nada.」
+PT: Ah, não...... nada, não.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=8150 locutor=麻奈実 alinh=id
+JP: でも、今……
+EN: Manami「But, just now...」
+ES: 「Pero, hace un momento...」
+PT: Mas, agora há pouco......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 fala id=7470 locutor=京介 alinh=id
+JP: だからっ、別に胸なんか見てねえって！
+EN: Kyousuke「I'm telling you, I'm not looking at your boobs!!」
+ES: 「Te digo que NO estoy mirando tus pechos!!」
+PT: Já disse, eu não tava olhando pro seu peito!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 fala id=8151 locutor=麻奈実 alinh=id
+JP: ……えっ？
+EN: Manami「...Eh?」
+ES: 「...Eh?」
+PT: ......Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=7471 locutor=京介 alinh=id
+JP: あ……
+EN: Kyousuke「Ah...」
+ES: 「Ah...」
+PT: Ah......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@79 fala id=8152 locutor=麻奈実 alinh=id
+JP: あの……きょうちゃんは……興味ある？
+EN: Manami「Um... Kyou-chan's... interested?」
+ES: 「Este... A Kyou-chan... le interesan?」
+PT: Escuta...... o Kyou-chan...... tem interesse?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@80 fala id=7472 locutor=京介 alinh=id
+JP: な……なにに？
+EN: Kyousuke「I-Interested in?」
+ES: 「I-Interesado en qué?」
+PT: E-em quê?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 fala id=8153 locutor=麻奈実 alinh=id
+JP: あの……その、わたしの胸……とか
+EN: Manami「Well... Um, my chest...」
+ES: 「Bueno... Este, mis pechos...」
+PT: Hã...... é, no meu peito...... essas coisas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@82 fala id=7473 locutor=京介 alinh=id
+JP: いや、麻奈実あのな？
+EN: Kyousuke「No, listen to me, Manami?」
+ES: 「No, escúchame, Manami?」
+PT: Não, Manami, escuta...
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@83 fala id=8154 locutor=麻奈実 alinh=id
+JP: ……興味あるの？
+EN: Manami「Are you interested?」
+ES: 「Te interesan?」
+PT: ......Tem interesse?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 fala id=7474 locutor=京介 alinh=id
+JP: うっ……
+EN: Kyousuke「Ugh...」
+ES: 「Ugh...」
+PT: Ugh......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 fala id=7475 locutor=京介 alinh=id
+JP: ま、まあそれは……健全な男子としてはあって当然というかないとおかしいというか、でもあれだぞ全然ほら、やましいことは考えてないから！！
+EN: Kyousuke「W-Well that's... Being a healthy young man it’s expected＿behavior, it'll be abnormal if he isn’t interested, but look,＿I'm absolutely not thinking of anything dirty!!」
+PT: B-bom, isso...... pra um rapaz saudável é natural ter, ou melhor, seria estranho não ter, mas olha, não é nada disso, eu não tô pensando nada de errado!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=8155 locutor=麻奈実 alinh=id
+JP: ほぇ？
+EN: Manami「Oh?」
+ES: 「Oh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@87 fala id=7476 locutor=京介 alinh=id
+JP: あ……
+EN: Kyousuke「Ahh...」
+ES: 「Ahh...」
+PT: Ah......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@88 narracao alinh=seq
+JP: い、いかん、突然の出来事に暴走しちまった……。
+EN: Th-This is bad, this unexpected event made me lose＿control there.
+PT: D-droga, com a surpresa eu me descontrolei......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@89 fala id=7477 locutor=京介 alinh=id
+JP: す……すまん
+EN: Kyousuke「S-Sorry.」
+ES: 「P-Perdón.」
+PT: D...... desculpa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@90 fala id=7478 locutor=京介 alinh=id
+JP: 興味がないっていえば嘘になるけど、でもそういうのは……もっときちんと段階を踏んで、っていうか……
+EN: Kyousuke「I'd be lying if I said I wasn't the least bit interested,＿but they say with these kinds of things, we should＿take it step by step.」
+PT: Se eu disser que não tenho interesse, é mentira, mas esse tipo de coisa...... é, tem que ir passo a passo, direitinho......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 fala id=8156 locutor=麻奈実 alinh=id
+JP: うん、分かってるよ、きょうちゃんはわたしの事大事にしてくれてるんだって
+EN: Manami「Mmhm, I understand, since Kyou-chan cares a lot＿about me, right?」
+PT: Tá, eu entendo. O Kyou-chan me trata com carinho, eu sei.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 fala id=7479 locutor=京介 alinh=id
+JP: なんだよ、それ
+EN: Kyousuke「What are you even saying...」
+ES: 「Qué estás diciendo...」
+PT: Que história é essa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@93 narracao alinh=seq
+JP: 俺今、折角立ったフラグをバッキバキに折ったんじゃないか？
+EN: I feel like I just destroyed a hard-earned flag＿somehow.
+PT: Será que agora eu não acabei de quebrar em mil pedaços a chance que tinha aparecido?
+NT: フラグを折った (gíria de jogo: 'quebrar a flag') → 'quebrar a chance que tinha aparecido'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@94 fala id=8157 locutor=麻奈実 alinh=id
+JP: うふふ、なんだか嬉しいなぁ
+EN: Manami「Ehehe, I'm kind of happy about it~」
+ES: 「Jejeje, la verdad me alegra un poco~」
+PT: Hihi, fico até feliz.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 fala id=7480 locutor=京介 alinh=id
+JP: でも、いつまでもこのままって訳にもいかねえよな
+EN: Kyousuke「Yeah, but we can’t go on like this.」
+ES: 「Sí, pero no podemos seguir así.」
+PT: Mas não dá pra ficar assim pra sempre, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 narracao alinh=seq
+JP: だが、このまま幼馴染の延長線が続いたら、いつまでも本当の意味での『恋人』にはなれないんじゃないか？
+EN: I mean, if we're stuck in our old ways of acting like＿childhood friends, we'll never really become＿“lovers” in the full sense of the word, would we?
+PT: Só que, se continuar assim, como extensão de amigos de infância, será que a gente nunca vai virar "namorados" de verdade?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 narracao alinh=seq
+JP: なんとかこの夏休みで、麻奈実との関係を進展させねえと……
+EN: We have to progress further in our relationship＿during the summer holidays somehow.
+PT: Nestas férias de verão, eu tenho que dar um jeito de fazer a relação com a Manami avançar......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@112 fala id=7482 locutor=京介 alinh=id
+JP: ふわぁ～……、なんか俺まで眠たくなってきたな……
+EN: Kyousuke「*yawn* Looks like I'm getting sleepy as well...」
+ES: 「*bostezo* Parece que yo también estoyagarrando sueño...」
+PT: Aaah~...... agora até eu fiquei com sono......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@114 fala id=8158 locutor=麻奈実 alinh=id
+JP: あ、じゃあ……
+EN: Manami「Ah, in that case...」
+ES: 「Ah, en ese caso...」
+PT: Ah, então......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@115 narracao alinh=seq
+JP: そんな俺の言葉を聞いた麻奈実が、自分の膝を軽く払う。そして両手を広げて――
+EN: Upon hearing that, she lightly patted her lap and＿extended her arms.
+PT: Ao ouvir isso, a Manami dá uns tapinhas de leve no próprio colo. E abre os braços—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@117 fala id=8159 locutor=麻奈実 alinh=id
+JP: ……は、はいっ
+EN: Manami「H-Here you go...」
+ES: 「P-Puedes venir...」
+PT: ......P-pronto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@118 fala id=7483 locutor=京介 alinh=id
+JP: ……
+EN: Kyousuke「...」
+ES: 「...」
+PT: ......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@120 fala id=8160 locutor=麻奈実 alinh=id
+JP: ……
+EN: Manami「...」
+ES: 「...」
+PT: ......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@121 fala id=7484 locutor=京介 alinh=id
+JP: え？
+EN: Kyousuke「Eh?」
+ES: 「Eh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@122 narracao alinh=seq
+JP: はっ！　これはもしや膝枕か！？
+EN: Hah?! Is that what people call a lap pillow?!
+ES: Eh?! Acaso eso es lo que llaman un regazo para dormir?!
+PT: Ah! Será que isso é pra deitar no colo dela!?
+NT: 膝枕 = deitar a cabeça no colo de alguém. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@123 narracao alinh=seq
+JP: いやいや、そんなポーズじゃわっかんねえって！
+EN: Nonono, I'm not going to understand that with such＿a pose!
+PT: Não, não, só com esse gesto não dá pra entender!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@124 narracao alinh=seq
+JP: ……待てよ？　たしかすっごい昔にも麻奈実にこんなポーズされたことがあるよな？
+EN: Wait a minute. Didn't she try this a really long time＿ago too...?
+PT: ......Peraí. Já faz muito tempo, mas a Manami não fez esse mesmo gesto pra mim uma vez?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@125 narracao alinh=seq
+JP: あの時のあれって、そういう意味だったのかよっ！？
+EN: So that's what she meant back then!?
+ES: Entonces eso era lo que quería decir en aquel entonces?!
+PT: Então aquilo, naquela época, queria dizer isso!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@127 fala id=8161 locutor=麻奈実 alinh=id
+JP: 今日、ごちそうしてもらったから、お昼ご飯のお礼に。……なんて
+EN: Manami「As a token of gratitude for your treat today. I＿guess...」
+PT: É pra agradecer o almoço que você pagou hoje. ......Brincadeira.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@128 narracao alinh=seq
+JP: 照れ笑いをしながら両手を広げ、俺を待っている。
+EN: She was waiting for me with a shy smile and arms＿wide open.
+PT: Abrindo os braços com um sorriso sem graça, ela me espera.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@129 narracao alinh=seq
+JP: ま、まあ、麻奈実の提案をムゲに断ることもないし……恋人なら、膝枕くらい普通だよな？
+EN: W-Well, no reason to reject Manami’s offer, I mean,＿isn’t this lap pillow a common thing between lovers?
+PT: B-bom, não tem por que recusar a oferta da Manami...... e, pra namorados, deitar no colo é normal, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@130 fala id=7485 locutor=京介 alinh=id
+JP: い、いいのか？
+EN: Kyousuke「C-Can I?」
+ES: 「P-Puedo?」
+PT: P-pode mesmo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@132 fala id=8162 locutor=麻奈実 alinh=id
+JP: ｛85：ど……どーぞ｝
+EN: Manami「｛85：Go... Go ahead.｝」
+ES: 「｛85：A-Ade... Adelante.｝」
+PT: P...... pode
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@133 fala id=7486 locutor=京介 alinh=id
+JP: そ、それじゃ、遠慮無く……
+EN: Kyousuke「Th-Then, I'll help myself...」
+ES: 「E-Entonces, con permiso...」
+PT: E-então, com licença......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@136 narracao alinh=seq
+JP: 俺は少しためらいながらも、ごろんと麻奈実の膝を枕に寝転がる。
+EN: With slight hesitation, I plopped my head onto＿Manami's lap, stretching out into a sleeping position.
+PT: Meio hesitante, deito e apoio a cabeça no colo da Manami.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@141 fala id=8163 locutor=麻奈実 alinh=id
+JP: ｛120：ふぇっ｝
+EN: Manami「｛120：Hueh...｝」
+ES: 「｛120：Eh...｝」
+PT: Ah
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@142 fala id=7487 locutor=京介 alinh=id
+JP: な、なに？
+EN: Kyousuke「S-Something wrong?」
+ES: 「P-Pasa algo?」
+PT: Q-que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@144 fala id=8164 locutor=麻奈実 alinh=id
+JP: う、ううん。ちょっとびっくりしちゃって。頭って、重いんだね
+EN: Manami「Ah, nothing. I was just a bit surprised. Your head's＿quite heavy, isn't it?」
+PT: N-nada. É que eu levei um susto. A cabeça é pesada, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@145 fala id=7488 locutor=京介 alinh=id
+JP: ご、ごめん。やめとくか？
+EN: Kyousuke「S-Sorry. Let's just stop?」
+ES: 「S-Perdón. Mejor lo dejamos?」
+PT: D-desculpa. Paro?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@147 fala id=8165 locutor=麻奈実 alinh=id
+JP: あ、ううん。……ええっと、きょうちゃんは、どうですか？
+EN: Manami「Ah, no need... Um, how does it feel, Kyou-chan?」
+ES: 「Ah, no hace falta... Este, cómo se siente, Kyou-chan?」
+PT: Ah, não. ......Hã, e o Kyou-chan, como tá?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@148 narracao alinh=seq
+JP: 柔らけぇ……それに……
+EN: It's so soft... And beyond that.
+ES: Es tan suave... Y más que eso.
+PT: Que macio...... e também......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@149 fala id=7489 locutor=京介 alinh=id
+JP: なんか、すげーいい匂いする
+EN: Kyousuke「It's kind of fragrant...」
+ES: 「Tiene como un aroma agradable...」
+PT: Tem um cheiro muito bom.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@151 fala id=8166 locutor=麻奈実 alinh=id
+JP: そ、そう？
+EN: Manami「O-Oh, really?」
+ES: 「O-Oh, en serio?」
+PT: É-é mesmo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@152 fala id=7490 locutor=京介 alinh=id
+JP: ああ、なんか落ち着くっていうか……
+EN: Kyousuke「Yeah, it's relaxing.」
+ES: 「Sí, es relajante.」
+PT: É, me deixa tranquilo, sei lá......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@154 fala id=8167 locutor=麻奈実 alinh=id
+JP: あ、ありがとう
+EN: Manami「Th-Thanks.」
+ES: 「G-Gracias.」
+PT: O-obrigada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@155 fala id=7491 locutor=京介 alinh=id
+JP: ……もっと嗅いでもいいか？
+EN: Kyousuke「...Can I sniff more?」
+ES: 「...Puedo oler más?」
+PT: ......Posso cheirar mais?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@157 fala id=8168 locutor=麻奈実 alinh=id
+JP: ｛120：ふぇっ！？｝
+EN: Manami「｛120：Ehh?!｝」
+ES: 「｛120：Ehh?!｝」
+PT: Quê!?
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@158 narracao alinh=seq
+JP: ……俺今、すっげえ恥ずかしいこと言ってなかった？
+EN: I just said something really embarrassing...
+ES: Acabo de decir algo realmente vergonzoso...
+PT: ......Eu não acabei de dizer uma coisa super vergonhosa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@160 fala id=8169 locutor=麻奈実 alinh=id
+JP: ふ、ふぇ～？　何言ってるの？
+EN: Manami「Ehh~? What are you saying?」
+ES: 「Ehh~? Qué dices?」
+PT: Q-quêêê? O que você tá dizendo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@161 fala id=7492 locutor=京介 alinh=id
+JP: 俺は今、猛烈にお前の匂いを嗅ぎたい！
+EN: Kyousuke「Right now, I just really REALLY want to smell you!」
+ES: 「Ahora mismo solo quiero MUCHO olerte!」
+PT: Agora eu quero muito cheirar você!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@162 narracao alinh=seq
+JP: こういうのは、いっそ開き直っちまえば冗談っぽく見えるもんだ！　てか、見えてくれ！
+EN: Like this, if she opens up her lap a bit more, I'll be＿able to see everything! I mean, LET ME SEE!
+PT: Nessas horas, se eu assumir de vez, parece brincadeira! Ou melhor, tomara que pareça!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@164 fala id=8170 locutor=麻奈実 alinh=id
+JP: だ、だめだよ～っ
+EN: Manami「S-Stop that~」
+ES: 「D-Deja eso~」
+PT: N-não pode~!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@165 fala id=7493 locutor=京介 alinh=id
+JP: あはは、冗談だ、冗談！
+EN: Kyousuke「Ahaha, I'm joking, just joking!」
+ES: 「Ajaja, es broma, solo bromeaba!」
+PT: Ahaha, brincadeira, brincadeira!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@167 fala id=8171 locutor=麻奈実 alinh=id
+JP: ほ、ほんとかなぁ……
+EN: Manami「A-Are you sure...?」
+ES: 「A-Seguro...?」
+PT: S-será mesmo......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@168 fala id=7494 locutor=京介 alinh=id
+JP: し、しばらくこのままでいいか？
+EN: Kyousuke「C-Can I stay like this for a while?」
+ES: 「P-Puedo quedarme así un rato?」
+PT: P-posso ficar assim um pouco?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@170 fala id=8172 locutor=麻奈実 alinh=id
+JP: うん、いいよ
+EN: Manami「Okay.」
+ES: 「Ok.」
+PT: Pode, sim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@171 fala id=7495 locutor=京介 alinh=id
+JP: わ、悪ぃな……そうさせてもらうぜ……
+EN: Kyousuke「M-My bad. Gonna stay like this for a little.」
+ES: 「M-Mis disculpas. Me quedaré así un poquito.」
+PT: F-foi mal...... então vou ficar......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@180 narracao alinh=seq
+JP: 麻奈実が同じリズムで頭を撫でてくれてるのが、気持ちよくて──
+EN: It feels so good, for Manami to be stroking my head＿like this...
+PT: A Manami fazia carinho na minha cabeça sempre no mesmo ritmo, e era tão gostoso—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@182 fala id=8173 locutor=麻奈実 alinh=id
+JP: おやすみなさい
+EN: Manami「Good night~」
+ES: 「Buenas noches~」
+PT: Boa noite.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@196 fala id=8174 locutor=麻奈実 alinh=id
+JP: ……うちゃん、きょうちゃん
+EN: Manami「...-u-chan, Kyou-chan.」
+ES: 「...-chan, Kyou-chan.」
+PT: ......ou-chan, Kyou-chan.
+NT: ……うちゃん = 'Kyou-chan' começando no meio, ao acordá-lo. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@197 fala id=8175 locutor=麻奈実 alinh=id
+JP: きょうちゃん、起きて？
+EN: Manami「Kyou-chan, are you awake?」
+ES: 「Kyou-chan, estás despierto?」
+PT: Kyou-chan, acorda?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@201 fala id=8176 locutor=麻奈実 alinh=id
+JP: このままじゃ、風邪引いちゃうよ？
+EN: Manami「You'll catch a cold at this rate, you know?」
+ES: 「Vas a agarrar frío a este ritmo, sabes?」
+PT: Desse jeito você vai pegar um resfriado, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@202 fala id=7496 locutor=京介 alinh=id
+JP: ｛125：うぉっ！？｝
+EN: Kyousuke「｛125：Uwaa?!｝」
+ES: 「｛125：Uwaa?!｝」
+PT: Uooh!?
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@204 fala id=7497 locutor=京介 alinh=id
+JP: ご、ごめん！！　すっかり寝ちまって……
+EN: Kyousuke「I-I'm sorry! I just dozed off and...」
+ES: 「P-Perdón! Me quedé dormido y...」
+PT: D-desculpa!! Eu peguei no sono de vez......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@210 fala id=8177 locutor=麻奈実 alinh=id
+JP: ううん。ずいぶん、気持ちよさそうだったねぇ
+EN: Manami「Mhm~ You looked like you enjoyed yourself.」
+ES: 「Mja~ Parecías disfrutarlo bastante.」
+PT: Tudo bem. Você parecia estar dormindo tão gostoso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@211 fala id=7498 locutor=京介 alinh=id
+JP: あー日が暮れちまった。どっか回ってみようと思ってたのに……
+EN: Kyousuke「The sun's setting. I was planning to walk around a＿bit more...」
+PT: Ah, já anoiteceu. E eu querendo dar uma volta por aí......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@213 fala id=8178 locutor=麻奈実 alinh=id
+JP: あっ、どこかに行きたかったの？　起こさなくてごめんね？
+EN: Manami「Oh, you had somewhere you wanted to go? Sorry＿for not waking you up.」
+PT: Ah, você queria ir a algum lugar? Desculpa não ter te acordado, tá?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@214 fala id=7499 locutor=京介 alinh=id
+JP: いや、別にそういうわけじゃねえけど……お前だって、つまんなかったろ？　ずっと座ってるだけじゃ
+EN: Kyousuke「No, it's fine. I bet you're bored by now? You've＿been sitting in this position for a long time, haven't＿you?」
+PT: Não, não é bem isso...... mas pra você deve ter sido chato, né? Ficar só sentada o tempo todo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@216 fala id=8179 locutor=麻奈実 alinh=id
+JP: えっ、そんなことないよ？
+EN: Manami「Eh, not at all.」
+ES: 「Eh, para nada.」
+PT: Hã? Que nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@218 fala id=8180 locutor=麻奈実 alinh=id
+JP: いっぱい日向ぼっこも出来たし、きょうちゃんの寝顔も見れたし、わたしは楽しかったよ？
+EN: Manami「I was watching the sun setting, and I even got to＿see Kyou-chan's sleeping face, I had fun as well,＿okay?」
+PT: Tomei um monte de sol, vi a cara do Kyou-chan dormindo, eu me diverti, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@219 fala id=7500 locutor=京介 alinh=id
+JP: ……そっか
+EN: Kyousuke「I see.」
+ES: 「Ya veo.」
+PT: ......Ah, é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@220 narracao alinh=seq
+JP: ……そうだった。＿こいつは、どんなときでも何か楽しいことを見つけて、笑ってられるやつなんだ。
+EN: That's right. Manami can always find fun in anything＿she sees and keep smiling.
+PT: ...... É verdade. Essa aqui é do tipo que sempre acha alguma coisa divertida e consegue sorrir em qualquer situação.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@222 fala id=8181 locutor=麻奈実 alinh=id
+JP: これでおせんべいと緑茶があれば、もう何も要らないよ～
+EN: Manami「Now if only we had some rice crackers and green＿tea, it would be perfect~」
+PT: Se tivesse biscoito de arroz e chá verde, eu não ia precisar de mais nada~
+NT: おせんべい = biscoito de arroz (senbei). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@223 fala id=7501 locutor=京介 alinh=id
+JP: いや、さすがにそれはねえわ
+EN: Kyousuke「No, that's just asking for too much.」
+ES: 「No, eso ya es pedir demasiado.」
+PT: Não, isso já é demais.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@224 narracao alinh=seq
+JP: さすが麻奈実。年寄りくさいにも程があるぞ、その発言……
+EN: As expected of Manami, being elderly-like has its＿limits too, especially with that speech.
+PT: Típico da Manami. Esse comentário é de velhinha demais......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@226 fala id=8182 locutor=麻奈実 alinh=id
+JP: でも、日が暮れて寒くなりそうだったから。……風邪引いちゃったら大変だし
+EN: Manami「But, it'll get cold after the sunset. It'd be terrible if＿we caught a cold.」
+PT: Mas é que tá escurecendo e parece que vai esfriar. ......Se você pegar um resfriado, vai ser ruim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@227 fala id=7502 locutor=京介 alinh=id
+JP: そうだな。……帰るか？
+EN: Kyousuke「That’s true. Shall we go home?」
+ES: 「Es cierto. Volvemos a casa?」
+PT: É verdade. ......Vamos voltar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@229 fala id=8183 locutor=麻奈実 alinh=id
+JP: うん。……そうだね、またでーとしようねぇ
+EN: Manami「Okay... Yup, let's have another date some time.」
+ES: 「Ok... Sip, tengamos otra cita en algún momento.」
+PT: Vamos. ......É mesmo, vamos sair de novo, tá?
+NT: でーと (hiragana, jeito da Manami) → 'sair'. | Claude: revisada e integrada 2026-11-04
+ST: rev1

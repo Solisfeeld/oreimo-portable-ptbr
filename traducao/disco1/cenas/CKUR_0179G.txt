@@ -1,0 +1,294 @@
+# CENA CKUR_0179G
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・決定的な言葉
+EN: Kuroneko Route · Decisive Sentence
+HB: Rota Kuroneko · Sentença Decisiva
+ES: Ruta de Kuroneko · La Frase Decisiva
+PT: Rota Kuroneko · As palavras decisivas
+ST: ok
+
+@16 fala id=4775 locutor=黒猫 alinh=id
+JP: それにしても……
+EN: Kuroneko「At any rate...」
+HB: Kuroneko「A qualquer custo...」
+ES: 「En cualquier caso...」
+PT: Mas, mesmo assim...
+ST: ok
+
+@17 fala id=4776 locutor=黒猫 alinh=id
+JP: ここまできてなお、あなたは決定的な言葉を口にしないのね
+EN: Kuroneko「Even though we've come this far, you haven't said＿the decisive sentence.」
+HB: Kuroneko「Embora tenhamos chegado até aqui,＿você não disse a frase decisiva.」
+ES: 「Aunque hemos llegado tan lejos, no has dicho la frase＿decisiva.」
+PT: mesmo chegando até aqui, você não diz as palavras decisivas, não é?
+ST: ok
+
+@23 fala id=4777 locutor=黒猫 alinh=id
+JP: どうしようもないヘタレ……と、あなたを《貶：けな》すのはかわいそうかしら？ あなたには、呪いがかかっているのだから
+EN: Kuroneko「I see that you're really incompetent... but it's really＿pitiable to be looking down on you, right? Because＿there's still a curse on you.」
+HB: Kuroneko「Vejo que você é realmente incompetente... mas é＿realmente lamentável estar te desprezando, certo?＿Porque ainda há uma maldição sobre você.」
+ES: 「Veo que eres realmente incompetente... pero es realmente＿lamentable que te menosprecie, ¿verdad? Porque todavía hay＿una maldición sobre ti.」
+PT: Um frouxo sem remédio... mas talvez seja cruel depreciá-lo assim. Afinal, há uma maldição sobre você.
+NT: 《貶：けな》す = depreciar.
+ST: ok
+
+@24 fala id=11786 locutor=京介 alinh=id
+JP: 呪い……？　なんだよそれ？　俺は、そんなもんにかかった覚えはねえぞ？
+EN: Kyousuke「A curse...? What's that? I don't remember anything＿like that.」
+HB: Kyousuke「Uma maldição...? O que é isso? Não me lembro de＿nada assim.」
+ES: 「¿Una maldición...? ¿Qué es eso? No recuerdo nada así.」
+PT: Maldição...? Que é isso? Não lembro de ter sido amaldiçoado.
+ST: ok
+
+@30 fala id=4778 locutor=黒猫 alinh=id
+JP: かかっているわよ。思考と、その口に。『真のヘタレ』の呪いが
+EN: Kuroneko「Of course there is. From your way of thinking, and＿your lips, carries the curse of 'true incompetence'.」
+HB: Kuroneko「Claro que existe. Do seu modo de pensar e dos seus＿lábios, carrega a maldição da 'verdadeira＿incompetência'.」
+ES: 「Por supuesto que la hay. Desde tu manera de pensar, y tus＿labios, lleva la maldición de la 'verdadera incompetencia'.」
+PT: Foi, sim. No seu pensamento e na sua boca. A maldição do "frouxo supremo".
+ST: ok
+
+@32 fala id=4779 locutor=黒猫 alinh=id
+JP: 『それ』にだけは気付かないように……そして、間違っても口にできないように
+EN: Kuroneko「You just can't notice 'that'... and also, you won't say＿it even if it's wrong.」
+HB: Kuroneko「Você simplesmente não consegue perceber 'aquilo'...＿e também, você não vai dizer isso mesmo que seja＿errado.」
+ES: 「Simplemente no puedes notar 'eso'... y además, no lo dirás＿aunque esté mal.」
+PT: Para que só "aquilo" você não perceba... e jamais consiga dizer, nem por engano.
+ST: ok
+
+@38 fala id=4780 locutor=黒猫 alinh=id
+JP: まったく、やっかいなものね。それさえなければ、きっともっと、話は早く済んだでしょうに
+EN: Kuroneko「Good grief, it's really a nuisance. If it wasn't there,＿I'm sure the conversation will end at this instant.」
+HB: Kuroneko「Nossa, é realmente um incômodo. Se não＿estivesse lá, tenho certeza de que a conversa＿terminaria neste instante.」
+ES: 「Por Dios, es realmente una molestia. Si no estuviera ahí,＿estoy segura de que la conversación terminaría en este＿instante.」
+PT: Francamente, que coisa incômoda. Se não fosse ela, a conversa teria terminado bem antes.
+ST: ok
+
+@44 fala id=4781 locutor=黒猫 alinh=id
+JP: いいえ……その呪いがあったからこそ、いまこの場に、私がいるのかしら
+EN: Kuroneko「No... It's because of that curse, that I'm able to be＿here.」
+HB: Kuroneko「Não... É por causa dessa maldição, que posso estar＿aqui.」
+ES: 「No... Es por esa maldición, que soy capaz de estar aquí.」
+PT: Não... talvez seja justamente por essa maldição que eu estou aqui, agora.
+ST: ok
+
+@45 fala id=11787 locutor=京介 alinh=id
+JP: 黒猫？　なにを言ってるんだ？
+EN: Kyousuke「Kuroneko? What are you saying?」
+HB: Kyousuke「Kuroneko? O que você está dizendo?」
+ES: 「¿Kuroneko? ¿Qué estás diciendo?」
+PT: Kuroneko? Do que você tá falando?
+ST: ok
+
+@51 fala id=4782 locutor=黒猫 alinh=id
+JP: ふふ……その呪いを、私が解いてあげると言っているのよ
+EN: Kuroneko「Hehe... I'm saying, allow me to release you from that＿curse.」
+HB: Kuroneko「Hehe... Estou dizendo, permita-me libertá-lo dessa＿maldição.」
+ES: 「Jeje... Estoy diciendo, permíteme＿liberarte de esa maldición.」
+PT: Fufu... estou dizendo que eu vou quebrar essa maldição.
+ST: ok
+
+@52 fala id=11788 locutor=京介 alinh=id
+JP: だから、呪いってな……
+EN: Kyousuke「Like I was saying, what curse...」
+HB: Kyousuke「Como eu estava dizendo, que maldição...」
+ES: 「Como estaba diciendo, ¿qué maldición...」
+PT: Já falei, que maldição...
+ST: ok
+
+@64 fala id=11789 locutor=京介 alinh=id
+JP: ん…………！
+EN: Kyousuke「Hmm...!」
+HB: Kyousuke「Hmm...!」
+ES: 「¡Hmm...!」
+PT: Mm..........!
+NT: Beijo (cena).
+ST: ok
+
+@65 fala id=4783 locutor=黒猫 alinh=id
+JP: これは、解呪の儀式。そして、新たなる呪い
+EN: Kuroneko「This is a ritual to break the curse. And now I'll make＿a new one.」
+HB: Kuroneko「Este é um ritual para quebrar a maldição.＿E agora vou fazer uma nova.」
+ES: 「Este es un ritual para romper la maldición. Y ahora haré＿una nueva.」
+PT: Este é o ritual de quebra da maldição. E uma nova maldição.
+ST: ok
+
+@66 fala id=4784 locutor=黒猫 alinh=id
+JP: 私からの呪いで、元からあなたにかけられていた呪いを上書きしたわ
+EN: Kuroneko「My curse has been sent to overwrite your current＿curse.」
+HB: Kuroneko「Minha maldição foi enviada para sobrescrever＿sua maldição atual.」
+ES: 「Mi maldición ha sido enviada para sobrescribir tu maldición＿actual.」
+PT: Com a minha maldição, sobrescrevi a que já pesava sobre você.
+ST: ok
+
+@67 fala id=4785 locutor=黒猫 alinh=id
+JP: これで、あなたにかかっていた鈍感でヘタレの呪いはかき消される
+EN: Kuroneko「And now, the curse of incompetence that was on＿you will slowly disappear.」
+HB: Kuroneko「E agora, a maldição da incompetência que estava＿sobre você vai desaparecer lentamente.」
+ES: 「Y ahora, la maldición de la incompetencia que estaba sobre＿ti desaparecerá lentamente.」
+PT: Com isto, a sua maldição de tapado e frouxo se desfaz.
+ST: ok
+
+@68 fala id=4786 locutor=黒猫 alinh=id
+JP: そして私からの呪いは──契約の呪。あなたを、正式な私の使い魔として迎えましょう
+EN: Kuroneko「And my curse will be, the ceremonial curse. I'll＿officially make you as my companion.」
+HB: Kuroneko「E minha maldição será, a maldição cerimonial.＿Vou torná-lo oficialmente meu companheiro.」
+ES: 「Y mi maldición será, la maldición ceremonial. Te haré＿oficialmente mi compañero.」
+PT: E a minha maldição é — a maldição do pacto. Vou recebê-lo oficialmente como o meu familiar.
+NT: 使い魔 = familiar (servo mágico), vocabulário chuuni da Kuroneko.
+ST: ok
+
+@69 fala id=4787 locutor=黒猫 alinh=id
+JP: 以前のような、単純な使い魔の契約ではない……もっと深く強い、互いの魂を絆で結ぶ契約を
+EN: Kuroneko「It's different from before, not simply a companion＿contract... it's stronger and deeper in meaning, a＿contract that binds the souls of two people.」
+HB: Kuroneko「É diferente de antes, não apenas um contrato de＿companhia... é mais forte e profundo em significado,＿um contrato que une as almas de duas pessoas.」
+ES: 「Es diferente de antes, no simplemente un contrato＿de compañeros... es más fuerte y más profundo en significado,＿un contrato que ata las almas de dos personas.」
+PT: Não um simples pacto de familiar como o de antes... mas um pacto mais profundo e forte, que une as nossas almas com um laço.
+ST: ok
+
+@70 fala id=4788 locutor=黒猫 alinh=id
+JP: どう？　私は、あなたにこの契約の履行をここに望む
+EN: Kuroneko「How about it? I'm about to set in place this very＿contract onto you now.」
+HB: Kuroneko「Que tal isso? Estou prestes a estabelecer este＿contrato com você agora.」
+ES: 「¿Qué tal? Estoy a punto de poner en marcha este mismo＿contrato sobre ti ahora.」
+PT: Então? Desejo aqui que você cumpra este pacto.
+ST: ok
+
+@71 fala id=4789 locutor=黒猫 alinh=id
+JP: あなたからの──返事は？
+EN: Kuroneko「What's your... response?」
+HB: Kuroneko「Qual é a sua... resposta?」
+ES: 「¿Cuál es tu... respuesta?」
+PT: A sua — resposta?
+ST: ok
+
+@72 fala id=11790 locutor=京介 alinh=id
+JP: ああ……目が覚めたよ。さすがの俺も、ここまでされたらわかるってもんだ
+EN: Kyousuke「Ahh... I'm awakened. Even if it's me, I understand it＿now.」
+HB: Kyousuke「Ahh... estou acordado. Mesmo que seja eu,＿eu entendo agora.」
+ES: 「Ahh... He despertado. Incluso yo, lo entiendo ahora.」
+PT: Ah... acordei. Até eu entendo, depois de uma dessas.
+ST: ok
+
+@73 fala id=4790 locutor=黒猫 alinh=id
+JP: だから、返事は？　と聞いているのだけれど？
+EN: Kuroneko「As I was saying, I'm asking you, what's your＿response?」
+HB: Kuroneko「Como eu estava dizendo, estou perguntando a você,＿qual é a sua resposta?」
+ES: 「Como estaba diciendo, te estoy preguntando, ¿cuál es＿tu respuesta?」
+PT: Por isso estou perguntando: e a resposta?
+ST: ok
+
+@74 narracao id=7863 alinh=id
+JP: 早く答えなさいよって、目が語ってんぞ……でもな
+EN: Your eyes are telling me to quickly answer you...＿however.
+HB: Seus olhos estão me dizendo para responder＿rapidamente... no entanto.
+ES: Tus ojos me están diciendo que responda rápido... sin＿embargo.
+PT: Os olhos dela tão dizendo "responde logo"... mas...
+ST: ok
+
+@75 fala id=11791 locutor=京介 alinh=id
+JP: おまえはもっと、簡単な言葉ではっきりと言えないのか？
+EN: Kyousuke「Can't you use simpler terms to put it across＿clearly?」
+HB: Kyousuke「Você não pode usar termos mais simples para＿colocá-lo claramente?」
+ES: 「¿No puedes usar términos más＿simples para dejarlo claro?」
+PT: Você não consegue dizer com palavras mais simples e diretas?
+ST: ok
+
+@76 fala id=11792 locutor=京介 alinh=id
+JP: そうすりゃいくら俺だって、もっと早く気付けたと思うんだけど……
+EN: Kyousuke「I feel that if that's the case, I would have noticed it＿earlier...」
+HB: Kyousuke「Eu sinto que se fosse esse o caso, eu teria＿notado antes...」
+ES: 「Siento que si ese fuera el caso, lo habría notado antes...」
+PT: Assim até eu teria percebido mais cedo...
+ST: ok
+
+@77 fala id=4791 locutor=黒猫 alinh=id
+JP: ……前に言ったでしょう？
+EN: Kuroneko「...Didn't I tell you before?」
+HB: Kuroneko「...Eu não te disse antes?」
+ES: 「...¿No te lo dije antes?」
+PT: ......Eu não disse antes?
+ST: ok
+
+@78 fala id=4792 locutor=黒猫 alinh=id
+JP: 私は、ひねくれているのよ。というよりもあなた、さっさと私の質問に答えたらどう？
+EN: Kuroneko「My character is twisted. Besides that, how about＿hurrying up and answering my question?」
+HB: Kuroneko「Meu personagem é distorcido. Além disso, que tal＿se apressar e responder a minha pergunta?」
+ES: 「Mi personalidad está retorcida. Además de eso, ¿qué tal＿apurarte y responder mi pregunta?」
+PT: Eu sou do contra. Aliás, que tal responder logo à minha pergunta?
+ST: ok
+
+@79 fala id=11793 locutor=京介 alinh=id
+JP: 俺がおまえと同じでひねくれてるって、前に誰かに言われたな？
+EN: Kyousuke「Who was it that said it before, that both of our＿characters are twisted?」
+HB: Kyousuke「Quem foi que disse isso antes, que nossos dois＿personagens são distorcidos?」
+ES: 「¿Quién fue el que dijo antes, que ambas de nuestras＿personalidades están retorcidas?」
+PT: Alguém já me disse que eu sou do contra igualzinho a você, né?
+ST: ok
+
+@80 fala id=4793 locutor=黒猫 alinh=id
+JP: だから、私をじらしているとでも？
+EN: Kuroneko「Like I was saying, how much longer are you＿planning to tease me?」
+HB: Kuroneko「Como eu estava dizendo, por quanto tempo você＿pretende me provocar?」
+ES: 「Como estaba diciendo, ¿cuánto tiempo más planeas＿tomarme el pelo?」
+PT: Então está me fazendo esperar de propósito?
+ST: ok
+
+@81 fala id=11794 locutor=京介 alinh=id
+JP: はは……ってか、俺がどう答えるかなんて、おまえはわかってるんじゃないのか？
+EN: Kyousuke「Haha... Besides, I'm sure you know what I'm going to＿say in response, don't you?」
+HB: Kyousuke「Haha... Além disso, tenho certeza que você sabe＿o que vou dizer em resposta, não é?」
+ES: 「Jeje... Además, estoy seguro de que sabes lo que voy＿a decir en respuesta, ¿no?」
+PT: Haha... aliás, você não sabe como eu vou responder?
+ST: ok
+
+@82 fala id=4794 locutor=黒猫 alinh=id
+JP: ……契約の同意を確認することは、必要な事項よ。悪魔との契約だって、一方的には結ばれないでしょう？
+EN: Kuroneko「...It's a necessary fact that both sides must agree to＿the contract, even when you make a deal with the＿devil, it's not unilateral...」
+HB: Kuroneko「...É um fato necessário que ambas as partes devem＿concordar com o contrato, mesmo quando você faz um＿acordo com o diabo, não é unilateral...」
+ES: 「...Es un hecho necesario que ambos lados deben aceptar＿el contrato, incluso cuando haces un trato con el diablo, no es＿unilateral...」
+PT: ......Confirmar a concordância com o pacto é um item necessário. Nem um pacto com o demônio é firmado de um lado só, não é?
+ST: ok
+
+@83 narracao id=7864 alinh=id
+JP: ここで、俺の口から返事が聞きたい、とか言ってくれりゃ、もっとかわいげがあるってもんなんだけどな……
+EN: Just say that you want me to say it directly, though＿she's definitely cuter that way.
+HB: Basta dizer que você quer que eu diga isso＿diretamente, embora ela seja definitivamente mais＿bonita assim.
+ES: Solo di que quieres que lo diga directamente, aunque ella es＿definitivamente más linda así.
+PT: Se ela dissesse "quero ouvir da sua boca", seria bem mais fofo...
+ST: ok
+
+@84 narracao id=7865 alinh=id
+JP: この恥しがり屋に、それを求めるのは間違いってもんか。それにこれ以上は、いい加減に怒られそうだしな
+EN: Maybe I shouldn't push that shy girl too much or＿she'll get angry.
+HB: Talvez eu não deva pressionar muito aquela garota＿tímida ou ela vai ficar com raiva.
+ES: Quizás no debería presionar demasiado a esa chica tímida＿o se enojará.
+PT: Pedir isso pra essa envergonhada é que é o erro. E, se eu demorar mais, ela vai ficar brava de vez.
+ST: ok
+
+@85 fala id=11795 locutor=京介 alinh=id
+JP: ……わかったよ。答えてやる
+EN: Kyousuke「...I get it. I'll answer you.」
+HB: Kyousuke「...Entendo. Eu vou te responder.」
+ES: 「...Lo entiendo. Te responderé.」
+PT: ......Tá bom. Eu respondo.
+ST: ok
+
+@86 fala id=11796 locutor=京介 alinh=id
+JP: 俺からの、返事は……
+EN: Kyousuke「My response is...」
+HB: Kyousuke「Minha resposta é...」
+ES: 「Mi respuesta es...」
+PT: A minha resposta é...
+ST: ok
+
+@91 narracao id=7866 alinh=id
+JP: それこそ、口にする必要もないだろう？
+EN: I certainly don't have to say it directly, do I?
+HB: Eu certamente não tenho que dizer isso diretamente,＿não é?
+ES: Ciertamente no tengo que decirlo directamente, ¿verdad?
+PT: Essa, nem precisa ser dita, né?
+NT: Resposta não verbal (gesto/beijo).
+ST: ok

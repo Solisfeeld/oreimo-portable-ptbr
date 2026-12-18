@@ -1,0 +1,702 @@
+# CENA BKIR_0058A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・田村麻奈実に相談せずにはいられない
+EN: Kirino Route · I Have To Ask Tamura Manami For Help
+HB: Rota Kirino · Preciso pedir ajuda a Tamura Manami
+ES: Ruta de Kirino · Tengo Que Pedirle Ayuda A Tamura Manami
+PT: Rota Kirino · Não tem como eu não pedir conselho à Tamura Manami
+ST: ok
+
+@12 narracao id=6977 alinh=id
+JP: ３連休の最終日。今日の目覚めも、また最悪だった
+EN: The last day of the three day holiday. Once again, I＿felt terrible when I woke up today.
+HB: O último dia do feriado de três dias. Mais uma vez,＿me senti péssimo quando acordei hoje.
+ES: El último día del feriado de tres días. Una vez más, me sentí＿terrible cuando me desperté hoy.
+PT: Último dia do feriado prolongado. Acordei péssimo de novo.
+ST: ok
+
+@13 fala id=8252 locutor=京介 alinh=id
+JP: はぁ……憂鬱だ
+EN: Kyousuke「*sigh*... How depressing.」
+HB: Kyousuke「*suspiro*... Que deprimente.」
+ES: 「*suspiro*... Qué deprimente.」
+PT: Haa... que desânimo.
+ST: ok
+
+@14 narracao id=6978 alinh=id
+JP: ……桐乃が記憶喪失とわかって、もう五日だぜ？
+EN: ...It has already been five days since I've learned＿that Kirino lost her memories, you see.
+HB: ...Já se passaram cinco dias desde que soube que＿Kirino perdeu suas memórias.
+ES: Ya han pasado cinco días desde que supe que Kirino perdió＿sus recuerdos, ¿ves?
+PT: ......Já faz cinco dias que descobri a amnésia da Kirino, sabia?
+ST: ok
+
+@15 narracao id=6979 alinh=id
+JP: どうして桐乃の記憶は回復しねえんだよ？
+EN: Why hasn't Kirino recovered her memories yet?
+HB: Por que Kirino ainda não recuperou suas memórias?
+ES: ¿Por qué Kirino todavía no ha recuperado sus recuerdos?
+PT: Por que a memória da Kirino não volta?
+ST: ok
+
+@16 narracao id=6980 alinh=id
+JP: しかも失敗するたびに俺は桐乃に嫌われるし
+EN: Furthermore, I end up being hated by Kirino each＿time I fail to help.
+HB: Além disso, eu acabo sendo odiado por Kirino cada＿vez que falho em ajudar.
+ES: Además, termino siendo odiado por Kirino cada vez que fallo＿en ayudar.
+PT: E, a cada fracasso, a Kirino me odeia mais.
+ST: ok
+
+@17 narracao id=6981 alinh=id
+JP: もう桐乃と出くわすたびに気まずいよ
+EN: It's awkward whenever I run into Kirino now.
+HB: É constrangedor sempre que me encontro com Kirino＿agora.
+ES: Es incómodo cada vez que me cruzo con Kirino ahora.
+PT: Agora, toda vez que dou de cara com ela, fica um clima esquisito.
+ST: ok
+
+@18 fala id=8263 locutor=京介 alinh=id
+JP: はぁ…どうすっかなぁ～
+EN: Kyousuke「*sigh*... What should I do?」
+HB: Kyousuke「*suspiro*... O que devo fazer?」
+ES: 「*suspiro*... ¿Qué debería hacer?」
+PT: Haa... o que é que eu faço~
+ST: ok
+
+@19 fala id=8274 locutor=京介 alinh=id
+JP: ……麻奈実にでも連絡してみっかな
+EN: Kyousuke「...I'll try getting in touch with Manami.」
+HB: Kyousuke「...Vou tentar entrar em contato com Manami.」
+ES: 「...Intentaré ponerme en contacto con Manami.」
+PT: ......Acho que vou falar com a Manami.
+ST: ok
+
+@34 fala id=15744 locutor=麻奈実 alinh=id
+JP: きょうちゃん、だいじょうぶ？　なんだか顔色が悪いみたいだけど……
+EN: Manami「Kyou-chan, are you all right? You look like you're＿not feeling too well...」
+HB: Manami「Kyou-chan, você está bem? Parece que você não está＿se sentindo muito bem...」
+ES: 「Kyou-chan, ¿estás bien? Te ves como si no te sintieras muy＿bien...」
+PT: Kyou-chan, tá tudo bem? Você parece meio abatido...
+ST: ok
+
+@35 fala id=8285 locutor=京介 alinh=id
+JP: そうか？
+EN: Kyousuke「Is that so?」
+HB: Kyousuke「É mesmo?」
+ES: 「¿Es así?」
+PT: Será?
+ST: ok
+
+@41 fala id=15745 locutor=麻奈実 alinh=id
+JP: うん。電話くれたときも声がおかしかったし
+EN: Manami「Yes. Your voice sounded weird too when you called＿me.」
+HB: Manami「Sim. Sua voz soou estranha também quando você me＿ligou.」
+ES: 「Sí. Tu voz sonó rara también cuando me llamaste.」
+PT: Uhum. Quando você me ligou, a voz também tava esquisita.
+ST: ok
+
+@42 fala id=8296 locutor=京介 alinh=id
+JP: 心配かけるなあ、ばーさん
+EN: Kyousuke「Sorry to have worried you, Granny.」
+HB: Kyousuke「Desculpe tê-la preocupado, vovó.」
+ES: 「Perdón por haberte preocupado, Abuelita.」
+PT: Desculpa a preocupação, vovó.
+ST: ok
+
+@48 fala id=15746 locutor=麻奈実 alinh=id
+JP: いえいえ、お互いさまですよ
+EN: Manami「No, no. We help each other.」
+HB: Manami「Não, não. Nós nos ajudamos uns aos outros.」
+ES: 「No, no. Nos ayudamos mutuamente.」
+PT: Imagina, uma mão lava a outra.
+NT: お互いさま: Manami no papel de 'vovó' (brincadeira recorrente).
+ST: ok
+
+@49 fala id=8307 locutor=京介 alinh=id
+JP: へっ、そういや、天涯孤独のロックスターになった弟は、その後どうなった？
+EN: Kyousuke「Heh, come to think of it, that rockstar without＿family or friends little brother of yours, what＿happened to him after that?」
+HB: Kyousuke「Heh, pensando bem, aquele seu irmão mais novo astro＿do rock sem família ou amigos, o que aconteceu com＿ele depois disso?」
+ES: 「Je, ahora que lo pienso, ese hermanito tuyo estrella de rock＿sin familia ni amigos, ¿qué le pasó después de eso?」
+PT: Hehe, falando nisso, e o seu irmão, que virou rockstar sozinho no mundo? O que aconteceu depois?
+ST: ok
+
+@55 fala id=15747 locutor=麻奈実 alinh=id
+JP: あれは無事解決したよ
+EN: Manami「That has been quietly resolved.」
+HB: Manami「Isso foi calmamente resolvido.」
+ES: 「Eso ha sido resuelto en silencio.」
+PT: Aquilo já se resolveu.
+ST: ok
+
+@56 fala id=8318 locutor=京介 alinh=id
+JP: そりゃまた早い
+EN: Kyousuke「That was rather quick.」
+HB: Kyousuke「Isso foi bastante rápido.」
+ES: 「Eso fue bastante rápido.」
+PT: Rápido, hein.
+ST: ok
+
+@62 fala id=15748 locutor=麻奈実 alinh=id
+JP: うん、お父さんにこってり絞られたらすぐに元に戻ったよ
+EN: Manami「Yes, he immediately returned to his normal self＿after being severely lectured by Dad.」
+HB: Manami「Sim, ele imediatamente voltou ao normal depois de＿ser severamente repreendido pelo pai.」
+ES: 「Sí, inmediatamente volvió a su ser normal después de ser＿severamente regañado por Papá.」
+PT: Uhum, levou uma bronca daquelas do papai e voltou ao normal na hora.
+NT: お父さん = o pai da Manami ('papai' na boca dela).
+ST: ok
+
+@63 fala id=8329 locutor=京介 alinh=id
+JP: あの親父さんが？　俺には結構よくしてくれるから、怖い印象ないんだけどな
+EN: Kyousuke「By that old man? He's really nice to me and doesn't＿give any impression of him being scary, though.」
+HB: Kyousuke「Por aquele velho? Ele é muito legal comigo e não＿dá nenhuma impressão de que ele seja assustador,＿no entanto.」
+ES: 「¿Por ese viejo? Es muy amable conmigo y no da ninguna＿impresión de ser aterrador, sin embargo.」
+PT: Do seu pai? Ele é tão legal comigo que eu nem imagino ele bravo.
+ST: ok
+
+@69 fala id=15749 locutor=麻奈実 alinh=id
+JP: う～ん、あの時のお父さんはけっこう怖かったよ。冗談でも家族を他人扱いするなって
+EN: Manami「Hmm～, Dad was very scary at that time, saying＿something about how one mustn't treat one's family＿as strangers even as a joke.」
+HB: Manami「Hmm～, o pai estava muito assustador naquele＿momento, dizendo algo sobre como não se deve tratar＿a família como estranhos, nem mesmo como uma piada.」
+ES: 「Hmm～, Papá dio mucho miedo en ese momento, diciendo＿algo sobre cómo uno no debe tratar a su familia como＿extraños, ni siquiera como una broma.」
+PT: Hum~, naquela hora o papai ficou bem assustador. Disse que, nem de brincadeira, se trata a família como estranhos.
+ST: ok
+
+@70 fala id=8340 locutor=京介 alinh=id
+JP: ま、まぁそうだな。普通はそのくらい怒るよな
+EN: Kyousuke「W-Well, that's true. I guess people would normally＿be angry at that.」
+HB: Kyousuke「B-Bem, isso é verdade. Acho que as pessoas＿normalmente ficariam zangadas com isso.」
+ES: 「B-Bueno, eso es cierto. Supongo que la gente normalmente＿se enojaría por eso.」
+PT: B-bom, é verdade. Normalmente a pessoa fica brava assim mesmo.
+ST: ok
+
+@71 narracao id=6983 alinh=id
+JP: ああ……俺も桐乃に説教できたらどんなに気持ちが晴れるか
+EN: Ahh... All my troubles would be gone if I could＿preach to Kirino like that.
+HB: Ahh... Todos os meus problemas acabariam se＿eu pudesse pregar para Kirino assim.
+ES: Ahh... Todos mis problemas desaparecerían si pudiera＿sermonearle a Kirino así.
+PT: Ah... se eu pudesse dar um sermão desses na Kirino, ia lavar a alma.
+ST: ok
+
+@72 narracao id=6984 alinh=id
+JP: 次の瞬間には間違いなく反撃されて即死だろうけど
+EN: I would definitely die instantly from her retaliation＿the instant after I did so, though.
+HB: Eu definitivamente morreria instantaneamente＿com a retaliação dela no instante seguinte, no＿entanto.
+ES: Definitivamente moriría al instante por su represalia justo＿después de hacerlo, sin embargo.
+PT: Se bem que, no instante seguinte, ela ia contra-atacar e eu morria na hora.
+ST: ok
+
+@79 fala id=15750 locutor=麻奈実 alinh=id
+JP: ん、きょうちゃん、どうかした？
+EN: Manami「Oh, Kyou-chan, what's wrong?」
+HB: Manami「Oh, Kyou-chan, o que foi?」
+ES: 「Oh, Kyou-chan, ¿qué pasa?」
+PT: Hm, Kyou-chan, o que foi?
+ST: ok
+
+@81 fala id=8351 locutor=京介 alinh=id
+JP: 詳しくは言えねえんだけど……最近、俺も桐乃に似たようなこと言われて、さ
+EN: Kyousuke「Although I can't go into too much detail... Recently,＿Kirino has been saying similar things to me.」
+HB: Kyousuke「Embora eu não possa entrar em muitos detalhes...＿Recentemente, Kirino tem dito coisas semelhantes＿para mim.」
+ES: 「Aunque no puedo entrar en demasiados detalles...＿Recientemente, Kirino me ha estado diciendo cosas＿similares.」
+PT: Não posso entrar em detalhes... mas ultimamente a Kirino também anda dizendo umas coisas parecidas pra mim.
+ST: ok
+
+@84 fala id=15751 locutor=麻奈実 alinh=id
+JP: ……よくわからないけど、わたしに話してみたら少しは楽になるかもよ？
+EN: Manami「...Even though I don't completely understand, maybe＿you'll feel better if you talk to me about it?」
+HB: Manami「...Mesmo que eu não entenda completamente, talvez＿você se sinta melhor se falar comigo sobre isso?」
+ES: 「...Aunque no entiendo por completo, ¿tal vez te sentirás＿mejor si me hablas de ello?」
+PT: ......Não entendi direito, mas, se você me contar, talvez fique um pouco mais leve, não?
+ST: ok
+
+@85 narracao id=6985 alinh=id
+JP: そうだな……ここはお婆ちゃんの知恵袋に頼るのもいいかもな
+EN: That's true... It might be good to rely on granny's＿bag of wisdom.
+HB: Isso é verdade... Pode ser bom contar com a＿sabedoria da vovó.
+ES: Eso es cierto... Podría ser bueno apoyarme en la bolsa＿de sabiduría de la abuelita.
+PT: É mesmo... talvez seja uma boa recorrer à sabedoria de vó.
+ST: ok
+
+@86 narracao id=6986 alinh=id
+JP: こいつに……話をしてみるか？
+EN: Should I... try telling her about it?
+HB: Devo... tentar contar a ela sobre isso?
+ES: ¿Debería... intentar contarle sobre ello?
+PT: Será que eu conto... pra ela?
+ST: ok
+
+@88 fala id=8362 locutor=京介 alinh=id
+JP: ……えーと
+EN: Kyousuke「...Err.」
+HB: Kyousuke「...Err.」
+ES: 「...Err.」
+PT: ......É que...
+ST: ok
+
+@90 fala id=15752 locutor=麻奈実 alinh=id
+JP: 桐乃ちゃんのこと、大事に想ってるからこそ、言いにくいんだよね
+EN: Manami「Because you hold Kirino dear, it's hard to talk about＿it, right?」
+HB: Manami「Porque você valoriza a Kirino, é difícil falar＿sobre isso, certo?」
+ES: 「Como aprecias a Kirino, es difícil hablar de ello, ¿verdad?」
+PT: É justamente porque a Kirino-chan é importante pra você que fica difícil de falar, né?
+ST: ok
+
+@91 fala id=8373 locutor=京介 alinh=id
+JP: ……え？
+EN: Kyousuke「...Eh?」
+HB: Kyousuke「...Eh?」
+ES: 「...¿Eh?」
+PT: ......Hã?
+ST: ok
+
+@97 fala id=15753 locutor=麻奈実 alinh=id
+JP: とにかく元気出して。きょうちゃんが心配してくれてるのは、きっと桐乃ちゃんもわかってくれるよ
+EN: Manami「Well, just lift your spirits up. Kirino-chan surely＿understands that you're worried about her.」
+HB: Manami「Bem, anime-se. Kirino-chan certamente entende＿que você está preocupado com ela.」
+ES: 「Bueno, solo anímate. Kirino-chan seguramente entiende＿que estás preocupado por ella.」
+PT: Enfim, anima. A Kirino-chan com certeza sabe que você se preocupa com ela.
+ST: ok
+
+@98 fala id=8384 locutor=京介 alinh=id
+JP: べ、別に心配なんかしてねえし
+EN: Kyousuke「I-It's not like I'm worried or anything」
+HB: Kyousuke「N-Não é como se eu estivesse preocupado ou algo＿assim」
+ES: 「N-No es como si estuviera preocupado ni nada」
+PT: E-eu não tô preocupado nem nada.
+ST: ok
+
+@104 fala id=15754 locutor=麻奈実 alinh=id
+JP: ふふふ
+EN: Manami「Hehehe.」
+HB: Manami「Hehehe.」
+ES: 「Jejeje.」
+PT: Hihihi.
+ST: ok
+
+@105 narracao id=6987 alinh=id
+JP: ぐ、知ったような顔しやがって
+EN: Guh, putting on that smiling face.
+HB: Guh, colocando esse rosto sorridente.
+ES: Guh, poniendo esa cara sonriente.
+PT: Urgh, com essa cara de quem sabe tudo.
+ST: ok
+
+@106 narracao id=6988 alinh=id
+JP: こういう時、幼馴染ってのは本当に厄介だ。でも……
+EN: At times like these, a childhood friend is truly＿bothersome. But...
+HB: Em momentos como este, uma amiga de infância é＿um verdadeiro incômodo. Mas...
+ES: En momentos así, una amiga de la infancia es realmente＿molesta. Pero...
+PT: Nessas horas, ter uma amiga de infância é um problema. Mas...
+ST: ok
+
+@107 fala id=8395 locutor=京介 alinh=id
+JP: ……ありがとな、麻奈実
+EN: Kyousuke「...Thanks, Manami.」
+HB: Kyousuke「...Obrigado, Manami.」
+ES: 「...Gracias, Manami.」
+PT: ......Valeu, Manami.
+ST: ok
+
+@109 fala id=8406 locutor=京介 alinh=id
+JP: あのな、桐乃の事なんだけど……修学旅行から帰って来てからさ、なんか他人行儀なんだよ
+EN: Kyousuke「Well, about Kirino... she started treating me like a＿stranger right after I came back from the school＿trip.」
+HB: Kyousuke「Bem, sobre Kirino... ela começou a me tratar como＿um estranho logo depois que voltei da viagem＿escolar.」
+ES: 「Bueno, sobre Kirino... empezó a tratarme como un extraño＿justo después de que volví del viaje escolar.」
+PT: É que, sobre a Kirino... desde que eu voltei da viagem escolar, ela anda me tratando como um estranho.
+ST: ok
+
+@110 fala id=8417 locutor=京介 alinh=id
+JP: まさにおまえんちのロックと同じさ
+EN: Kyousuke「It's exactly the same as with Rock.」
+HB: Kyousuke「É exatamente o mesmo que com o Rock.」
+ES: 「Es exactamente lo mismo que con Rock.」
+PT: Igualzinho ao Rock lá da sua casa.
+ST: ok
+
+@116 fala id=15755 locutor=麻奈実 alinh=id
+JP: そうなんだ……きっと桐乃ちゃんも、うちの弟と同じで悪気はないと思うよ
+EN: Manami「So that's it... I think Kirino-chan probably has no ill＿intent behind it like my little brother.」
+HB: Manami「Então é isso... Acho que Kirino-chan provavelmente＿não tem más intenções por trás disso como meu＿irmãozinho.」
+ES: 「Así que es eso... Creo que Kirino-chan probablemente＿no tiene mala intención detrás de ello, como mi hermanito.」
+PT: Ah, é... Acho que a Kirino-chan também, igual ao meu irmão, não faz por mal.
+ST: ok
+
+@117 fala id=8428 locutor=京介 alinh=id
+JP: というと？
+EN: Kyousuke「Meaning?」
+HB: Kyousuke「O que significa?」
+ES: 「¿Qué quieres decir?」
+PT: Como assim?
+ST: ok
+
+@123 fala id=15756 locutor=麻奈実 alinh=id
+JP: わたしたち、修学旅行で、しばらく家を空けたでしょ？
+EN: Manami「The house was left empty for quite some time when＿we went on the school trip, right?」
+HB: Manami「A casa ficou vazia por um bom tempo quando saímos＿para o passeio escolar, certo?」
+ES: 「La casa quedó vacía por bastante tiempo cuando nos＿fuimos al viaje escolar, ¿no?」
+PT: A gente passou um tempo fora de casa por causa da viagem escolar, né?
+ST: ok
+
+@129 fala id=15757 locutor=麻奈実 alinh=id
+JP: 寂しかったんじゃないかな？　それで、数日ぶりに会ったら構って欲しくなっちゃって……
+EN: Manami「Isn't it lonely? And then, she wants you to care＿about her when you met again after several days...」
+HB: Manami「Não é solitário? E então, ela quer que você se＿importe com ela quando vocês se encontrarem＿novamente depois de vários dias...」
+ES: 「¿No es solitario? Y entonces, quiere que te preocupes＿por ella cuando se reencuentren después de varios días...」
+PT: Será que ela não se sentiu sozinha? Aí, quando te viu depois de uns dias, quis atenção...
+ST: ok
+
+@135 fala id=15758 locutor=麻奈実 alinh=id
+JP: 気持ちとは逆のことを、言っちゃったんだと思う
+EN: Manami「So she's speaking the opposite of her feelings,＿that's how I think.」
+HB: Manami「Então ela está falando o oposto de seus＿sentimentos, é assim que eu penso.」
+ES: 「Entonces está hablando lo opuesto a sus sentimientos, así＿es como lo pienso.」
+PT: e acabou dizendo o contrário do que sente, eu acho.
+ST: ok
+
+@136 fala id=8439 locutor=京介 alinh=id
+JP: まあ、ロックのやつは、そうかもしれんがな
+EN: Kyousuke「Well, that might be the case with Rock.」
+HB: Kyousuke「Bem, esse pode ser o caso do Rock.」
+ES: 「Bueno, ese podría ser el caso con Rock.」
+PT: Bom, com o Rock pode até ser.
+ST: ok
+
+@137 narracao id=6989 alinh=id
+JP: あいつ、数年前までもの凄いシスコンだったし
+EN: That guy, he was a terrible siscon up until a few＿years back.
+HB: Aquele cara, ele era um terrível siscon até alguns＿anos atrás.
+ES: Ese chico, era un terrible siscon hasta hace unos años.
+PT: Até uns anos atrás, ele era um siscon e tanto.
+ST: ok
+
+@138 fala id=8450 locutor=京介 alinh=id
+JP: でも、桐乃は違うだろ
+EN: Kyousuke「But, Kirino is different.」
+HB: Kyousuke「Mas Kirino é diferente.」
+ES: 「Pero, Kirino es diferente.」
+PT: Mas com a Kirino é diferente.
+ST: ok
+
+@144 fala id=15759 locutor=麻奈実 alinh=id
+JP: ……そうかなあ
+EN: Manami「...Is that so.」
+HB: Manami「...É verdade.」
+ES: 「...¿Es así?」
+PT: ......Será?
+ST: ok
+
+@146 fala id=15760 locutor=麻奈実 alinh=id
+JP: きっと桐乃ちゃんは、きょうちゃんのこと──
+EN: Manami「I think Kirino-chan surely treats Kyou-chan...」
+HB: Manami「Acho que Kirino-chan certamente trata Kyou-chan...」
+ES: 「Creo que Kirino-chan seguramente trata a Kyou-chan...」
+PT: Com certeza a Kirino-chan acha que você, Kyou-chan—
+ST: ok
+
+@152 fala id=15761 locutor=麻奈実 alinh=id
+JP: 【本当に大切な人】だって、思ってるよ
+EN: Manami「...as a 【truly important person】.」
+HB: Manami「...como uma 【pessoa muito importante】.」
+ES: 「...como una 【persona de verdad importante】.」
+PT: é 【Alguém muito importante】 pra ela.
+NT: 【本当に大切な人】 [provisório]: 'Alguém muito importante' (palavra-chave O.R.E.).
+ST: ok
+
+@153 narracao id=6990 alinh=id
+JP: 【本当に大切な人】？　桐乃が、俺のことを……そう思ってるって？
+EN: 【Truly important person】? Is that what Kirino...＿thinks of me?
+HB: 【Pessoa muito importante】? É isso que＿Kirino... pensa de mim?
+ES: ¿【Persona de verdad importante】? ¿Eso es lo que Kirino...＿piensa de mí?
+PT: 【Alguém muito importante】? A Kirino... pensa isso de mim?
+ST: ok
+
+@154 narracao id=6991 alinh=id
+JP: ……さすがにありえん。何を言ってるんだ、こいつは
+EN: ...That really is impossible. What is she saying?
+HB: ...Isso é realmente impossível. O que ela está＿dizendo?
+ES: ...Eso de verdad es imposible. ¿Qué está diciendo?
+PT: ......Aí já é impossível. Do que essa aí tá falando?
+ST: ok
+
+@155 narracao id=6992 alinh=id
+JP: でも、まあ……
+EN: But, well...
+HB: Mas, bem...
+ES: Pero, bueno...
+PT: Mas, bom...
+ST: ok
+
+@156 fala id=8461 locutor=京介 alinh=id
+JP: ありがとよ、麻奈実
+EN: Kyousuke「Thank you, Manami.」
+HB: Kyousuke「Obrigado, Manami.」
+ES: 「Gracias, Manami.」
+PT: Valeu, Manami.
+ST: ok
+
+@167 narracao id=6994 alinh=id
+JP: さすがに事情を全部説明するわけにはいかないけど……話してみるか
+EN: Like I thought, I can't explain everything, but... I'll＿try talking to her about it.
+HB: Como pensei, não posso explicar tudo, mas...＿vou tentar conversar com ela sobre isso.
+ES: Como pensé, no puedo explicar todo, pero... intentaré hablar＿con ella al respecto.
+PT: Não dá pra explicar a situação toda, claro... mas vou tentar contar.
+ST: ok
+
+@168 fala id=8472 locutor=京介 alinh=id
+JP: たとえばの話なんだけどさ
+EN: Kyousuke「This is just an example, but...」
+HB: Kyousuke「Este é apenas um exemplo, mas...」
+ES: 「Esto es solo un ejemplo, pero...」
+PT: É só um exemplo, tá?
+ST: ok
+
+@170 fala id=15762 locutor=麻奈実 alinh=id
+JP: うんうん
+EN: Manami「Yes, yes.」
+HB: Manami「Sim, sim.」
+ES: 「Sí, sí.」
+PT: Uhum, uhum.
+ST: ok
+
+@171 fala id=8483 locutor=京介 alinh=id
+JP: 桐乃が、ここ一年ばかりのことを忘れちまったとしよう
+EN: Kyousuke「Kirino has forgotten everything that happened＿during the past year.」
+HB: Kyousuke「Kirino esqueceu tudo o que aconteceu no ano＿passado.」
+ES: 「Kirino ha olvidado todo lo que sucedió durante el último＿año.」
+PT: Digamos que a Kirino tenha esquecido tudo deste último ano.
+ST: ok
+
+@177 fala id=15763 locutor=麻奈実 alinh=id
+JP: 桐乃ちゃん、記憶喪失になっちゃったの？
+EN: Manami「Kirino-chan has amnesia?」
+HB: Manami「Kirino-chan está com amnésia?」
+ES: 「¿Kirino-chan tiene amnesia?」
+PT: A Kirino-chan tá com amnésia?
+ST: ok
+
+@178 fala id=8494 locutor=京介 alinh=id
+JP: たとえばの話だよ。そう思って聞いてくれ
+EN: Kyousuke「It's just an example. Think of it like that and listen.」
+HB: Kyousuke「É apenas um exemplo. Pense nisso assim e ouça.」
+ES: 「Es solo un ejemplo. Piensa en ello así y escucha.」
+PT: É um exemplo. Escuta pensando assim.
+ST: ok
+
+@184 fala id=8505 locutor=京介 alinh=id
+JP: 桐乃が記憶喪失になっちまって──ここ一年で、せっかく少しはマシになったと思った俺達の関係が、一年前に逆戻りだ
+EN: Kyousuke「Kirino has amnesia--and our relationship, which I＿thought had finally improved a little over this past＿year, has gone back to how it was a year ago.」
+HB: Kyousuke「Kirino está com amnésia e nosso relacionamento, que＿eu pensei que finalmente melhorou um pouco no último＿ano, voltou a ser como era há um ano.」
+ES: 「Kirino tiene amnesia--y nuestra relación, que pensé que＿finalmente había mejorado un poco durante este último año,＿ha vuelto a cómo era hace un año.」
+PT: A Kirino perdeu a memória — e a nossa relação, que eu achava que tinha melhorado um pouco neste ano, voltou ao que era um ano atrás.
+ST: ok
+
+@185 fala id=8516 locutor=京介 alinh=id
+JP: 妹は俺のことを、兄を兄とも思わない、他人同然の目で見てくるのさ
+EN: Kyousuke「My little sister doesn't think of me as her brother＿and looks at me as if I'm a stranger.」
+HB: Kyousuke「Minha irmãzinha não pensa em mim como seu irmão e＿olha para mim como se eu fosse um estranho.」
+ES: 「Mi hermanita no me considera como su hermano y me mira＿como si yo fuera un extraño.」
+PT: Minha irmã nem me vê como irmão: me olha como se eu fosse um estranho.
+ST: ok
+
+@186 fala id=8527 locutor=京介 alinh=id
+JP: もちろん俺は、桐乃の記憶を取り戻すために、できるだけのことをするつもりだ
+EN: Kyousuke「Obviously, I intend to do all I can to bring back＿Kirino's memories.」
+HB: Kyousuke「Obviamente, pretendo fazer tudo o que puder para＿trazer de volta as memórias de Kirino.」
+ES: 「Obviamente, tengo la intención de hacer todo lo que pueda＿para traer de vuelta los recuerdos de Kirino.」
+PT: Claro que eu pretendo fazer o possível pra recuperar a memória da Kirino.
+ST: ok
+
+@187 fala id=8538 locutor=京介 alinh=id
+JP: でも……さすがに落ち込んじまってな
+EN: Kyousuke「But... as expected, I feel depressed about it.」
+HB: Kyousuke「Mas... como esperado, me sinto deprimido com isso.」
+ES: 「Pero... como era de esperar, me siento deprimido＿al respecto.」
+PT: Mas... não tem como não ficar pra baixo.
+ST: ok
+
+@188 fala id=8549 locutor=京介 alinh=id
+JP: ……言っておくが、いまのは仮の話だからな？
+EN: Kyousuke「...Like I said, this is just an example, okay?」
+HB: Kyousuke「...Como eu disse, isso é apenas um exemplo, ok?」
+ES: 「...Como dije, esto es solo un ejemplo, ¿de acuerdo?」
+PT: ......Já vou avisando, isso é uma hipótese, tá?
+ST: ok
+
+@189 narracao id=6995 alinh=id
+JP: 仮とか言いつつ、ほとんど喋ってしまった
+EN: While saying it was just an example, I went and told＿her almost everything.
+HB: Embora dizendo que era apenas um exemplo, fui e＿contei quase tudo a ela.
+ES: Mientras decía que era solo un ejemplo, fui y le conté casi todo.
+PT: Falei que era hipótese, mas contei quase tudo.
+ST: ok
+
+@195 fala id=15764 locutor=麻奈実 alinh=id
+JP: ……そっかあ
+EN: Manami「...I see.」
+HB: Manami「...Entendo.」
+ES: 「...Ya veo.」
+PT: ......Entendi.
+ST: ok
+
+@197 fala id=15765 locutor=麻奈実 alinh=id
+JP: ……きょうちゃんと桐乃ちゃんの関係は、一年前に逆戻りしたわけじゃないと思うな
+EN: Manami「...I don't think the relationship between you and＿Kirino-chan has gone back to how it was a year ago.」
+HB: Manami「...Eu não acho que a relação entre você e＿Kirino-chan voltou a ser como era há um ano.」
+ES: 「...No creo que la relación entre tú y Kirino-chan haya vuelto＿a cómo era hace un año.」
+PT: ......Eu acho que a relação entre você e a Kirino-chan não voltou ao que era um ano atrás.
+ST: ok
+
+@198 fala id=8560 locutor=京介 alinh=id
+JP: ……どういうことだ？
+EN: Kyousuke「...What do you mean?」
+HB: Kyousuke「...O que você quer dizer?」
+ES: 「...¿Qué quieres decir?」
+PT: ......Como assim?
+ST: ok
+
+@199 fala id=15766 locutor=麻奈実 alinh=id
+JP: 桐乃ちゃんの記憶がなくなっちゃったんだとしても……
+EN: Manami「Even if Kirino-chan's memories are gone...」
+HB: Manami「Mesmo que as memórias de Kirino-chan se foram...」
+ES: 「Incluso si los recuerdos de Kirino-chan se han ido...」
+PT: Mesmo que a Kirino-chan tenha perdido a memória...
+ST: ok
+
+@205 fala id=15767 locutor=麻奈実 alinh=id
+JP: 桐乃ちゃんと過ごした思い出を、きょうちゃんは、覚えてるでしょ？
+EN: Manami「You remember the time you spent with Kirino-chan,＿right?」
+HB: Manami「Você se lembra do tempo que passou com＿Kirino-chan, certo?」
+ES: 「Recuerdas el tiempo que pasaste＿con Kirino-chan, ¿verdad?」
+PT: as lembranças do tempo que você passou com ela, você ainda tem, né, Kyou-chan?
+ST: ok
+
+@206 fala id=15768 locutor=麻奈実 alinh=id
+JP: だから、逆戻りなんてことはないよ
+EN: Manami「That's why it hasn't gone back to what it was like＿before.」
+HB: Manami「É por isso que não voltou a ser como era＿antes.」
+ES: 「Por eso no ha vuelto a como era antes.」
+PT: Então não tem volta pra trás, não.
+ST: ok
+
+@207 fala id=8571 locutor=京介 alinh=id
+JP: ……そうかもな
+EN: Kyousuke「...That may be so.」
+HB: Kyousuke「...Talvez seja esse o caso.」
+ES: 「...Eso puede ser así.」
+PT: ......Pode ser.
+ST: ok
+
+@208 narracao id=6996 alinh=id
+JP: 少なくとも、一年前とは違う
+EN: At the very least, it's different from a year ago.
+HB: No mínimo, é diferente de um ano atrás.
+ES: Al menos, es diferente a hace un año.
+PT: Pelo menos não é igual a um ano atrás.
+ST: ok
+
+@209 narracao id=6997 alinh=id
+JP: この一年間桐乃と過ごして、俺自身が得たものは
+EN: What I obtained during this year with Kirino.
+HB: O que obtive durante este ano com Kirino.
+ES: Lo que obtuve durante este año con Kirino.
+PT: O que eu mesmo ganhei passando este ano com a Kirino...
+ST: ok
+
+@210 narracao id=6998 alinh=id
+JP: あいつの記憶がなくなっても……消えてなくなりはしない
+EN: Even if her memories are gone... they won't＿disappear.
+HB: Mesmo que suas memórias se foram... elas não＿vão desaparecer.
+ES: Incluso si sus recuerdos se han ido... no desaparecerán.
+PT: mesmo que ela perca a memória... não desaparece.
+ST: ok
+
+@211 narracao id=6999 alinh=id
+JP: いまも俺の元に、残っている
+EN: Even now, they're still within me.
+HB: Mesmo agora, elas ainda estão dentro de mim.
+ES: Incluso ahora, todavía están dentro de mí.
+PT: Continua aqui comigo.
+ST: ok
+
+@212 fala id=8582 locutor=京介 alinh=id
+JP: ……ありがとな、麻奈実
+EN: Kyousuke「...Thanks, Manami.」
+HB: Kyousuke「...Obrigado, Manami.」
+ES: 「...Gracias, Manami.」
+PT: ......Valeu, Manami.
+ST: ok
+
+@214 fala id=15769 locutor=麻奈実 alinh=id
+JP: うん
+EN: Manami「Yeah.」
+HB: Manami「Sim.」
+ES: 「Sí.」
+PT: Uhum.
+ST: ok
+
+@220 fala id=15770 locutor=麻奈実 alinh=id
+JP: それに……これは、たぶんなんだけど
+EN: Manami「Also... This is just a guess, but...」
+HB: Manami「Além disso... Isso é apenas um palpite, mas...」
+ES: 「También... Esto es solo una suposición, pero...」
+PT: E também... isso é só um palpite, mas...
+ST: ok
+
+@221 fala id=8593 locutor=京介 alinh=id
+JP: うん？
+EN: Kyousuke「Yes?」
+HB: Kyousuke「Sim?」
+ES: 「¿Sí?」
+PT: Hm?
+ST: ok
+
+@227 fala id=15771 locutor=麻奈実 alinh=id
+JP: 一年前の桐乃ちゃんも、きょうちゃんのこと、他人だなんて思ってないよ
+EN: Manami「The Kirino-chan from a year ago also didn't think of＿Kyou-chan as a stranger.」
+HB: Manami「A Kirino-chan de um ano atrás também não pensava＿em Kyou-chan como um estranho.」
+ES: 「La Kirino-chan de hace un año tampoco pensaba＿en Kyou-chan como un extraño.」
+PT: A Kirino-chan de um ano atrás também não te via como um estranho, Kyou-chan.
+ST: ok
+
+@228 fala id=8604 locutor=京介 alinh=id
+JP: はは
+EN: Kyousuke「Haha.」
+HB: Kyousuke「Haha.」
+ES: 「Jaja.」
+PT: Haha.
+ST: ok
+
+@229 fala id=8615 locutor=京介 alinh=id
+JP: 元気づけようとしてくれているのかもしんねーけど、さすがにそれはない
+EN: Kyousuke「You might be trying to cheer me with that, but＿that's just not possible.」
+HB: Kyousuke「Você pode estar tentando me animar com isso, mas＿isso simplesmente não é possível.」
+ES: 「Puede que estés tratando de animarme con eso, pero eso＿simplemente no es posible.」
+PT: Talvez você esteja tentando me animar, mas aí já não dá.
+ST: ok
+
+@235 fala id=15772 locutor=麻奈実 alinh=id
+JP: ……そうかなあ
+EN: Manami「...I wonder about that.」
+HB: Manami「...Eu me pergunto sobre isso.」
+ES: 「...Me pregunto sobre eso.」
+PT: ......Será?
+ST: ok
+
+@237 fala id=15773 locutor=麻奈実 alinh=id
+JP: きっと桐乃ちゃんは、きょうちゃんのこと──
+EN: Manami「Kirino-chan surely thinks of you...」
+HB: Manami「Kirino-chan certamente pensa em você...」
+ES: 「Kirino-chan seguramente piensa en ti...」
+PT: Com certeza a Kirino-chan acha que você, Kyou-chan—
+ST: ok
+
+@243 fala id=15774 locutor=麻奈実 alinh=id
+JP: 【本当のお兄ちゃん】だって、思ってるよ
+EN: Manami「As a 【real brother】.」
+HB: Manami「Como um 【verdadeiro irmão】.」
+ES: 「Como un 【hermano de verdad】.」
+PT: é o 【Irmão de verdade】 dela.
+NT: 【本当のお兄ちゃん】 [provisório]: 'Irmão de verdade' (palavra-chave O.R.E.).
+ST: ok

@@ -1,0 +1,187 @@
+# CENA CKUR_0020A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・フライパンと魚
+EN: Kuroneko Route · The Frying Pan and the Fish
+HB: Rota Kuroneko · A Frigideira e o Peixe
+ES: Ruta de Kuroneko · El Sartén Y El Pescado
+PT: Rota Kuroneko · A frigideira e o peixe
+ST: ok
+
+@16 narracao id=7480 alinh=id
+JP: ──昼休み
+EN: --Lunch break.
+HB: --Pausa para almoço.
+ES: --Hora del almuerzo.
+PT: —Hora do almoço.
+ST: ok
+
+@17 narracao id=7481 alinh=id
+JP: 朝はバカのせいで黒猫に話しかけられなかったからな
+EN: I couldn't talk to Kuroneko in the morning because＿of that idiot.
+HB: Não consegui falar com Kuroneko pela manhã por causa＿daquele idiota.
+ES: No pude hablar con Kuroneko en la mañana por culpa de ese＿idiota.
+PT: De manhã, por causa daquele idiota, não consegui falar com a Kuroneko.
+NT: バカ = Akagi (CKUR_0010A).
+ST: ok
+
+@18 narracao id=7482 alinh=id
+JP: 一年の教室まで、会いに行ってみるか
+EN: I'll try heading to the first years' classrooms to meet＿her.
+HB: Vou tentar ir às salas de aula dos primeiros anos＿para encontrá-la.
+ES: Intentaré ir a los salones de los de primer año＿para encontrarme con ella.
+PT: Vou tentar ir até as salas do primeiro ano encontrar com ela.
+ST: ok
+
+@33 fala id=4047 locutor=黒猫 alinh=id
+JP: あっ……
+EN: Kuroneko「Ah...」
+HB: Kuroneko「Ah...」
+ES: 「Ah...」
+PT: Ah...
+ST: ok
+
+@34 fala id=10916 locutor=京介 alinh=id
+JP: ……よう
+EN: Kyousuke「...Hey.」
+HB: Kyousuke「...Ei.」
+ES: 「...Oye.」
+PT: ......E aí.
+ST: ok
+
+@40 fala id=4048 locutor=黒猫 alinh=id
+JP: ぁ……ぅ……ん……
+EN: Kuroneko「Ah... Um...」
+HB: Kuroneko「Ah... Um...」
+ES: 「Ah... Um...」
+PT: Ah... uh... hum...
+ST: ok
+
+@41 fala id=10917 locutor=京介 alinh=id
+JP: どうかしたか？
+EN: Kyousuke「Is there something wrong?」
+HB: Kyousuke「Algum problema?」
+ES: 「¿Te pasa algo?」
+PT: Aconteceu alguma coisa?
+ST: ok
+
+@43 fala id=4049 locutor=黒猫 alinh=id
+JP: い、いえ。なんでもないわ
+EN: Kuroneko「N-No. It's nothing.」
+HB: Kuroneko「N-Não. Não é nada.」
+ES: 「N-No. No es nada.」
+PT: N-não. Não é nada.
+ST: ok
+
+@44 fala id=10918 locutor=京介 alinh=id
+JP: そ、そっか
+EN: Kyousuke「I-I see.」
+HB: Kyousuke「Entendo.」
+ES: 「Y-Ya veo.」
+PT: A-ah, tá.
+ST: ok
+
+@45 narracao id=7483 alinh=id
+JP: ……む……気まずい……
+EN: Ugh... This is awkward...
+HB: Ugh... Isto é estranho...
+ES: Ugh... Esto es incómodo...
+PT: ......Hum... que clima esquisito...
+ST: ok
+
+@46 fala id=10919 locutor=京介 alinh=id
+JP: え、えーっと……そういや、ゆうべ電話したとき『手が離せない』──ってメールで言ってたけど、何やってたんだ？
+EN: Kyousuke「U-Um... Oh right, last night when I called you, you＿texted me saying you're in the middle of something.＿What were you doing?」
+HB: Kyousuke「U-Um... Ah, certo, ontem à noite, quando liguei＿para você, você me mandou uma mensagem dizendo que＿estava no meio de algo. O que você estava fazendo?」
+ES: 「U-Um... Ah, cierto, anoche cuando te llamé, me mandaste＿un mensaje diciendo que estabas en medio de algo. ¿Qué＿estabas haciendo?」
+PT: H-hum... falando nisso, ontem, quando eu liguei, você respondeu que estava "com as mãos ocupadas". O que tava fazendo?
+ST: ok
+
+@47 fala id=4050 locutor=黒猫 alinh=id
+JP: ……フライパンで、魚を焼いていたの
+EN: Kuroneko「...I was frying fish on the frying pan.」
+HB: Kuroneko「...Estava fritando peixe na frigideira.」
+ES: 「...Estaba friendo pescado en el sartén.」
+PT: ......Estava fritando peixe na frigideira.
+ST: ok
+
+@48 fala id=10920 locutor=京介 alinh=id
+JP: お、当たり
+EN: Kyousuke「Oh, I guessed it correctly.」
+HB: Kyousuke「Oh, Eu adivinhei corretamente.」
+ES: 「Oh, lo adiviné correctamente.」
+PT: Opa, acertei.
+ST: ok
+
+@54 fala id=4051 locutor=黒猫 alinh=id
+JP: ……え？
+EN: Kuroneko「...Eh?」
+HB: Kuroneko「...Eh?」
+ES: 「...¿Eh?」
+PT: ......Hã?
+ST: ok
+
+@55 fala id=10921 locutor=京介 alinh=id
+JP: そうじゃねえかなって、思ってたんだ
+EN: Kyousuke「I was thinking if it was something like that.」
+HB: Kyousuke「Eu estava pensando se era algo assim.」
+ES: 「Estaba pensando si era algo así.」
+PT: Eu tinha imaginado que era algo assim.
+ST: ok
+
+@57 fala id=4052 locutor=黒猫 alinh=id
+JP: そ、そう
+EN: Kuroneko「I, I see.」
+HB: Kuroneko「Entendo.」
+ES: 「Y, ya veo.」
+PT: A-ah, é.
+ST: ok
+
+@58 fala id=4053 locutor=黒猫 alinh=id
+JP: あの……
+EN: Kuroneko「Um...」
+HB: Kuroneko「Um...」
+ES: 「Um...」
+PT: Hum...
+ST: ok
+
+@60 fala id=4054 locutor=黒猫 alinh=id
+JP: ……何か用？
+EN: Kuroneko「...Do you need something?」
+HB: Kuroneko「...Você precisa de alguma coisa?」
+ES: 「...¿Necesitas algo?」
+PT: ......Quer alguma coisa?
+ST: ok
+
+@61 narracao id=7484 alinh=id
+JP: ……いつにも増してそっけないお言葉
+EN: Still cold as ever, I see...
+HB: Ainda fria como sempre, pelo que vejo...
+ES: Sigue igual de fría, ya veo...
+PT: ......Palavras mais secas do que nunca.
+ST: ok
+
+@62 fala id=10922 locutor=京介 alinh=id
+JP: 昼飯、一緒に食わないか？
+EN: Kyousuke「Why don't we have lunch together?」
+HB: Kyousuke「Por que não almoçamos juntos?」
+ES: 「¿Por qué no almorzamos juntos?」
+PT: Quer almoçar comigo?
+ST: ok
+
+@68 fala id=4055 locutor=黒猫 alinh=id
+JP: ……あの……ごめんなさい、先約があって……
+EN: Kuroneko「...Um... sorry, I've already made plans....」
+HB: Kuroneko「...Um... desculpe, eu já fiz planos...」
+ES: 「...Um... lo siento, ya hice planes....」
+PT: ......Hum... desculpe, já tenho compromisso...
+ST: ok
+
+@69 fala id=10923 locutor=京介 alinh=id
+JP: そっか。じゃ、またな
+EN: Kyousuke「I see. See you then.」
+HB: Kyousuke「Entendo. Então até mais.」
+ES: 「Ya veo. Nos vemos entonces.」
+PT: Ah, tá. Então até mais.
+ST: ok

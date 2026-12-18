@@ -1,0 +1,118 @@
+# CENA BKIR_0071G
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹に手助けしないわけがない
+EN: Kirino Route · There's No Way I Wouldn't Help My Little Sister
+HB: Rota Kirino · De jeito nenhum eu não ajudaria minha irmãzinha
+ES: Ruta de Kirino · Es Imposible Que Yo No Ayude A Mi Hermanita
+PT: Rota Kirino · Não tem como eu não ajudar minha irmã
+ST: ok
+
+@12 fala locutor=沙織 alinh=seq
+JP: ああ、そうそう。さっきの写メを撮ったオフ会で、プリントシールも撮りましたでしょう？
+EN: Saori「Ahh, right, right. Didn't we also take a photo from＿the photo sticker booth during the offline meeting＿that cell phone picture was taken at?」
+HB: Saori「Ahh, certo, certo. Não tiramos também uma foto da＿cabine de fotos adesivas durante a reunião offline＿em que a foto do celular foi tirada?」
+ES: 「Ahh, cierto, cierto. ¿No nos tomamos también una foto＿de la cabina de stickers fotográficos durante la reunión fuera＿de línea en la que se tomó esa foto del celular?」
+PT: Ah, é mesmo. Naquela reunião presencial da foto de agora há pouco, também tiramos adesivos de foto, não foi?
+NT: プリントシール = adesivos de cabine de foto (purikura).
+ST: ok
+
+@13 fala locutor=沙織 alinh=seq
+JP: あのあとパソコンに取り込んで画像データにしておいたのですが、ついでにこれもお二人に送っておきますわね
+EN: Saori「I downloaded the image data onto my computer＿afterwards, so I'll take this opportunity to send it to＿the both of you too.」
+HB: Saori「Eu baixei os dados da imagem em meu computador＿depois, então vou aproveitar esta oportunidade＿para enviar para vocês dois também.」
+ES: 「Descargué los datos de la imagen en mi computadora＿después, así que aprovecharé esta oportunidad＿para enviársela a las dos también.」
+PT: Depois eu passei para o computador e guardei como imagem; vou aproveitar e mandar para vocês duas também.
+ST: ok
+
+@15 fala id=9253 locutor=京介 alinh=id
+JP: こ、これは……？
+EN: Kyousuke「T-This is...?」
+HB: Kyousuke「I-Isto é...?」
+ES: 「¿E-Esto es...?」
+PT: I-isso é...?
+ST: ok
+
+@23 fala id=9264 locutor=京介 alinh=id
+JP: 桐乃……
+EN: Kyousuke「Kirino...」
+HB: Kyousuke「Kirino...」
+ES: 「Kirino...」
+PT: Kirino...
+ST: ok
+
+@24 narracao id=7036 alinh=id
+JP: すっげえ楽しそうだけど……
+EN: You look like you're very happy in here, but...
+HB: Parece que você está muito feliz aqui, mas...
+ES: Te ves muy feliz aquí, pero...
+PT: Você tá com uma cara tão feliz aqui, mas...
+NT: Narração dirigida à Kirino da foto (2ª pessoa).
+ST: ok
+
+@25 narracao id=7038 alinh=id
+JP: 今のおまえはこの楽しい思い出さえも、忘れちまってるんだな……
+EN: The current you has forgotten all about these＿happy memories...
+HB: A atual você esqueceu tudo sobre essas lembranças＿felizes...
+ES: La tú actual ha olvidado todos estos recuerdos felices...
+PT: a você de agora esqueceu até essas lembranças felizes...
+ST: ok
+
+@26 fala id=9275 locutor=京介 alinh=id
+JP: くそっ……絶対思い出させてやるからな……
+EN: Kyousuke「Damn it... I'll definitely get you to remember...」
+HB: Kyousuke「Droga... com certeza vou fazer você se lembrar...」
+ES: 「Maldición... Definitivamente haré que lo recuerdes...」
+PT: Droga... eu vou fazer você lembrar, custe o que custar...
+ST: ok
+
+@30 fala locutor=沙織 alinh=seq
+JP: どうでしょう？　気に入っていただけました？
+EN: Saori「How is it? Do you like it?」
+HB: Saori「Como é? Você gosta disso?」
+ES: 「¿Cómo está? ¿Te gusta?」
+PT: Que tal? Gostaram?
+ST: ok
+
+@31 fala locutor=きりりん alinh=seq
+JP: う、うん。わざわざ送ってくれてありがと
+EN: Kiririn「Y-Yes. Thanks for sending it to me.」
+HB: Kiririn「S-Sim. Obrigada por enviá-la para mim.」
+ES: 「S-Sí. Gracias por enviármela.」
+PT: T-tá. Valeu por mandar.
+ST: ok
+
+@32 fala locutor=黒猫 alinh=seq
+JP: この時のあなたのはしゃぎようったらなかったわ。つくづく俗物なのね
+EN: Kuroneko「That was the first time I saw you cavorting, quite＿unsightly.」
+HB: Kuroneko「Essa foi a primeira vez que a vi ceder, de forma＿bastante desagradável.」
+ES: 「Esa fue la primera vez que te vi retozando de manera＿bastante desagradable.」
+PT: Que euforia a sua nesse dia, hein. Você é mesmo uma pessoa vulgar.
+NT: EN errou; JP: はしゃぎようったらなかった = você estava eufórica demais; 俗物 = vulgar/mundana.
+ST: ok
+
+@33 fala locutor=沙織 alinh=seq
+JP: あら？　黒猫さんもまんざらではないご様子でしたけど？
+EN: Saori「Oh my? Wasn't Kuroneko-san also not as＿dissatisfied as she tried to seem back then?」
+HB: Saori「Oh meu? Kuroneko-san também não estava tão＿insatisfeita quanto tentou parecer naquela＿ocasião?」
+ES: 「¿Oh cielos? ¿No estaba Kuroneko-san también no tan＿insatisfecha como trataba de parecer en ese entonces?」
+PT: Ora? A Kuroneko-san também não parecia nada descontente, não é?
+ST: ok
+
+@34 fala locutor=黒猫 alinh=seq
+JP: そ、そんなはずないでしょう
+EN: Kuroneko「H-How is that possible?」
+HB: Kuroneko「C-Como isso é possível?」
+ES: 「¿C-Cómo es eso posible?」
+PT: I-impossível.
+ST: ok
+
+@35 fala locutor=沙織 alinh=seq
+JP: いいえぇ、きりりんさんも黒猫さんもノリノリでしたわ。けれど、今のきりりんさんは……どうなんでしょう
+EN: Saori「No, both Kiririn-san and Kuroneko-san were in such＿high spirits at that time. But, what's wrong with...＿the current Kiririn-san?」
+HB: Saori「Não, tanto Kiririn-san quanto Kuroneko-san estavam＿animadas naquela época. Mas, o que há de errado＿com... a atual Kiririn-san?」
+ES: 「No, tanto Kiririn-san como Kuroneko-san estaban tan＿animadas en ese momento. Pero, ¿qué le pasa a...＿la Kiririn-san actual?」
+PT: Que nada, a Kiririn-san e a Kuroneko-san estavam animadíssimas. Mas, e a Kiririn-san de agora... como estará?
+NT: Saori já desconfia (今のきりりんさんは……).
+ST: ok

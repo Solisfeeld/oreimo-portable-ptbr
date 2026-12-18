@@ -1,0 +1,164 @@
+# CENA BKIR_0060A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹に手助けしないわけがない
+EN: Kirino Route · There's No Way I Wouldn't Help My Little Sister
+HB: Rota Kirino · De jeito nenhum eu não ajudaria minha irmãzinha
+ES: Ruta de Kirino · Es Imposible Que Yo No Ayude A Mi Hermanita
+PT: Rota Kirino · Não tem como eu não ajudar minha irmã
+ST: ok
+
+@11 fala id=8626 locutor=京介 alinh=id
+JP: ただいま～
+EN: Kyousuke「I'm home～」
+HB: Kyousuke「Estou em casa～」
+ES: 「Ya llegué～」
+PT: Cheguei~
+ST: ok
+
+@16 fala locutor=桐乃 alinh=seq
+JP: ……
+EN: Kirino「......」
+HB: Kirino「......」
+ES: 「......」
+PT: ......
+ST: ok
+
+@22 narracao id=7000 alinh=id
+JP: ……俺が帰った途端に、無言でフェイドアウトかよ
+EN: ...She turned away from me without a word the＿moment I returned home.
+HB: ...Ela se afastou de mim sem dizer uma palavra no＿momento em que voltei para casa.
+ES: ...Ella se alejó de mí sin decir palabra en el momento en＿que volví a casa.
+PT: ......Mal eu cheguei, ela já sumiu sem dizer nada.
+ST: ok
+
+@23 fala id=8637 locutor=京介 alinh=id
+JP: おーい、桐乃。ちょっと話があるんだけど
+EN: Kyousuke「Hey, Kirino. I have something to tell you.」
+HB: Kyousuke「Ei, Kirino. Eu tenho algo para te dizer.」
+ES: 「Oye, Kirino. Tengo algo que decirte.」
+PT: Ei, Kirino. Preciso falar com você.
+ST: ok
+
+@25 fala id=8648 locutor=京介 alinh=id
+JP: 桐乃？　聞こえてるか？
+EN: Kyousuke「Kirino? Are you listening?」
+HB: Kyousuke「Kirino? Você está ouvindo?」
+ES: 「¿Kirino? ¿Estás escuchando?」
+PT: Kirino? Tá ouvindo?
+ST: ok
+
+@27 fala id=8659 locutor=京介 alinh=id
+JP: 桐乃
+EN: Kyousuke「Kirino.」
+HB: Kyousuke「Kirino.」
+ES: 「Kirino.」
+PT: Kirino.
+ST: ok
+
+@28 fala id=2094 locutor=桐乃 alinh=id
+JP: ……チッ
+EN: Kirino「...Tch.」
+HB: Kirino「...Tch.」
+ES: 「...Tch.」
+PT: ......Tsc.
+ST: ok
+
+@33 fala id=2095 locutor=桐乃 alinh=id
+JP: ……何？　もうあたしに近づくなって言ったでしょ
+EN: Kirino「...What? Didn't I say not to approach me any more?」
+HB: Kirino「...O quê? Eu não disse para não se aproximar mais＿de mim?」
+ES: 「...¿Qué? ¿No dije que no te acercaras más?」
+PT: ......Que foi? Eu não falei pra não chegar mais perto de mim?
+ST: ok
+
+@34 fala id=8670 locutor=京介 alinh=id
+JP: 安心しろ。もう変なことはしないから
+EN: Kyousuke「Relax. I'm not going to do anything strange again.」
+HB: Kyousuke「Relaxe. Eu não vou fazer nada de estranho de novo.」
+ES: 「Relájate. No voy a hacer nada extraño otra vez.」
+PT: Fica tranquila. Não vou mais fazer nada esquisito.
+ST: ok
+
+@40 fala id=2096 locutor=桐乃 alinh=id
+JP: は？　信用できないし
+EN: Kirino「Huh? I can't believe that.」
+HB: Kirino「Hã? Eu não consigo acreditar nisso.」
+ES: 「¿Huh? No puedo creer eso.」
+PT: Hã? Não dá pra confiar.
+ST: ok
+
+@46 fala id=2097 locutor=桐乃 alinh=id
+JP: つーかさ、あんたがどんな物持ってこようが、信用ゼロなんですけど
+EN: Kirino「Rather, no matter what kind of object you brought＿with you this time, I have absolutely zero trust in＿you now.」
+HB: Kirino「Ao contrário, não importa que tipo de objeto você＿trouxe com você desta vez, eu tenho absolutamente＿zero de confiança em você agora.」
+ES: 「Más bien, no importa qué clase de objeto trajiste contigo＿esta vez, tengo absolutamente cero confianza en ti ahora.」
+PT: Aliás, seja lá o que você trouxer, minha confiança em você é zero.
+ST: ok
+
+@47 fala id=8681 locutor=京介 alinh=id
+JP: ……今日は物じゃねえ。ある人たちと話して欲しいんだ
+EN: Kyousuke「...I didn't bring anything with me today. There are a＿few people I want you to speak to.」
+HB: Kyousuke「...Eu não trouxe nada comigo hoje. Há algumas＿pessoas com quem quero que você fale.」
+ES: 「...No traje nada conmigo hoy. Hay algunas personas con＿las que quiero que hables.」
+PT: ......Hoje não é coisa nenhuma. Quero que você converse com umas pessoas.
+ST: ok
+
+@49 fala id=2098 locutor=桐乃 alinh=id
+JP: あんた学習能力ないの？　バカなの？　お父さんたちに聞くのは嫌だって言ってんじゃん
+EN: Kirino「Don't you have any learning ability? Are you a fool?＿I said I wouldn't ask Dad and Mom about it.」
+HB: Kirino「Você não tem nenhuma capacidade de aprendizagem?＿Você é um imbecil? Eu disse que não perguntaria ao＿pai e à mãe sobre isso.」
+ES: 「¿No tienes capacidad de aprendizaje? ¿Eres un tonto? Dije＿que no les preguntaría a Papá y Mamá sobre ello.」
+PT: Você não aprende? É burro? Eu disse que não quero perguntar pro pai e pra mãe.
+ST: ok
+
+@50 fala id=8692 locutor=京介 alinh=id
+JP: いや、話して欲しいのは親じゃねえんだ。それに直接会う必要もない
+EN: Kyousuke「Nope, the ones I want you to talk with aren't our＿parents. You need not meet them directly either.」
+HB: Kyousuke「Não, aquelas com quem eu quero que você fale não＿são nossos pais. Você também não precisa＿encontrá-las diretamente.」
+ES: 「No, las personas con las que quiero que hables no son＿nuestros padres. Tampoco necesitas reunirte con ellas＿directamente.」
+PT: Não, não é com os nossos pais que eu quero que você converse. E nem precisa encontrar pessoalmente.
+ST: ok
+
+@52 fala id=2099 locutor=桐乃 alinh=id
+JP: じゃ、誰とどうやって話せっていうの？
+EN: Kirino「Then, who are they? And how am I going to speak＿to them?」
+HB: Kirino「Então, quem são elas? E como vou falar com elas?」
+ES: 「Entonces, ¿quiénes son? ¿Y cómo voy a hablar con ellas?」
+PT: Então com quem, e como, eu vou conversar?
+ST: ok
+
+@53 fala id=8703 locutor=京介 alinh=id
+JP: ……おまえの友達だよ。話はチャットでしてもらう
+EN: Kyousuke「...They are your friends. I'll have you speak with＿them in the chat room.」
+HB: Kyousuke「...Elas são suas amigas. Farei com que você fale＿com elas na sala de bate-papo.」
+ES: 「...Son tus amigas. Haré que hables con ellas en la sala＿de chat.」
+PT: ......Com as suas amigas. Vai ser pelo chat.
+NT: 友達 = Kuroneko e Saori (femininas, ver @60).
+ST: ok
+
+@59 fala id=2100 locutor=桐乃 alinh=id
+JP: はぁ？
+EN: Kirino「Huh?」
+HB: Kirino「Hã?」
+ES: 「¿Huh?」
+PT: Hã?
+ST: ok
+
+@60 narracao id=7001 alinh=id
+JP: 口ではケンカばかりしているけど、桐乃は二人のことを本当に大切な友達と思ってたんだ
+EN: Although they always quarrel, Kirino truly thinks of＿those two as her important friends.
+HB: Embora elas sempre briguem, Kirino realmente pensa＿nessas duas como suas amigos importantes.
+ES: Aunque siempre se pelean, Kirino de verdad considera a esas＿dos como sus amigas importantes.
+PT: Elas vivem brigando da boca pra fora, mas a Kirino considerava as duas amigas importantes de verdade.
+NT: 二人 = Kuroneko e Saori.
+ST: ok
+
+@61 narracao id=7002 alinh=id
+JP: ひょっとしたら記憶を取り戻すきっかけになるかもしれねえ
+EN: This could be a chance to get her memories back.
+HB: Esta poderia ser uma oportunidade para recuperar＿suas memórias.
+ES: Esta podría ser una oportunidad para recuperar sus recuerdos.
+PT: Talvez seja o gatilho pra ela recuperar a memória.
+ST: ok

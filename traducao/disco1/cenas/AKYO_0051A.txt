@@ -1,0 +1,814 @@
+# CENA AKYO_0051A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: ゲーム大会当日
+EN: The Day of the Game Tournament
+HB: O Dia do Torneio do Jogo
+ES: El Día del Torneo de Juegos
+PT: O dia do torneio
+ST: ok
+
+@12 narracao id=6309 alinh=id
+JP: そしてどうにかこうにかゲーム大会当日
+EN: We somehow made it to the day of the tournament...
+HB: De alguma forma, chegamos ao dia do torneio.
+ES: De algún modo llegamos al día del torneo...
+PT: E, aos trancos e barrancos, chegou o dia do torneio.
+ST: ok
+
+@13 narracao id=6310 alinh=id
+JP: 俺はいつもの桐乃、黒猫、沙織の四人でアキバへと出陣した
+EN: As usual, Kirino, Kuroneko, Saori and I set off to＿Akihabara as a group.
+HB: Naturalmente, Kirino, Kuroneko, Saori e eu＿partimos para Akihabara como um grupo.
+ES: Como siempre, Kirino, Kuroneko, Saori y yo＿salimos hacia Akihabara como grupo.
+PT: Eu, Kirino, Kuroneko e Saori, os quatro de sempre, partimos para Akihabara.
+ST: ok
+
+@14 fala id=5447 locutor=京介 alinh=id
+JP: てか、おまえらさ……
+EN: Kyousuke「By the way, you guys...」
+HB: Kyousuke「A propósito, vocês...」
+ES: 「Por cierto, ustedes...」
+PT: Pô, vocês...
+ST: ok
+
+@23 fala locutor=桐乃 alinh=seq
+JP: …………
+EN: Kirino「............」
+HB: Kirino「............」
+ES: 「............」
+PT: ............
+ST: ok
+
+@24 fala locutor=黒猫 alinh=seq
+JP: …………
+EN: Kuroneko「............」
+HB: Kuroneko「............」
+ES: 「............」
+PT: ............
+ST: ok
+
+@25 narracao id=6311 alinh=id
+JP: 人が感慨にふけってるのに、なんだこの険悪な雰囲気は！？
+EN: Everybody's sulking, what's with this gloomy＿atmosphere?
+HB: Todo mundo está de mau humor, o que há com＿essa atmosfera sombria?
+ES: Todos están de mal humor, ¿qué es esta＿atmósfera sombría?
+PT: Eu aqui todo emocionado, e que clima pesado é esse?!
+ST: ok
+
+@26 narracao id=6313 alinh=id
+JP: あれから数日経ってるんだぜ？
+EN: Wasn't that over a few days ago?
+HB: Isso não acabou há alguns dias?
+ES: ¿No quedó eso resuelto hace unos días?
+PT: Já se passaram vários dias desde aquilo, sabia?
+ST: ok
+
+@27 narracao id=6314 alinh=id
+JP: いい加減、少しは怒りが収まってても、いいんじゃねーの？
+EN: Isn't it about time their temper subsided?
+HB: Já não está na hora de diminuir o temperamento＿delas?
+ES: ¿No es hora de que se les pase el mal genio?
+PT: Já estava na hora de a raiva ter passado pelo menos um pouco, não?
+ST: ok
+
+@33 fala id=3882 locutor=黒猫 alinh=id
+JP: ちょっとあなた
+EN: Kuroneko「Hey, you...」
+HB: Kuroneko「Ei você...」
+ES: 「Oye, tú...」
+PT: Escuta aqui, você.
+ST: ok
+
+@35 fala id=1608 locutor=桐乃 alinh=id
+JP: え？　な、なによ
+EN: Kirino「Eh? W-What is it?」
+HB: Kirino「Eh? O-O que é?」
+ES: 「¿Eh? ¿Q-Qué pasa?」
+PT: Hã? O-o que foi?
+ST: ok
+
+@37 fala id=3883 locutor=黒猫 alinh=id
+JP: この私が仕方なく大会に出てあげると言っているのよ？　何か言うことはないのかしら？
+EN: Kuroneko「I am reluctantly gracing you with my presence in＿this tournament. Don't you have anything to say to＿me?」
+HB: Kuroneko「Estou relutantemente agraciando-o com minha＿presença neste torneio. Você não tem nada＿a me dizer?」
+ES: 「Estoy honrando este torneo con mi presencia＿a regañadientes. ¿No tienes nada que decirme?」
+PT: Eu estou aceitando participar do torneio, mesmo a contragosto. Não tem nada a me dizer?
+ST: ok
+
+@43 fala id=1609 locutor=桐乃 alinh=id
+JP: は、はぁ！？
+EN: Kirino「H-Huh!?」
+HB: Kirino「H-Hã!?」
+ES: 「¡¿H-Huh?!」
+PT: H-hã?!
+ST: ok
+
+@49 fala id=3884 locutor=黒猫 alinh=id
+JP: 謝罪と感謝を要求するわ
+EN: Kuroneko「I require gratitude as well as an apology.」
+HB: Kuroneko「Eu exijo gratidão, bem como um pedido de＿desculpas.」
+ES: 「Exijo tanto gratitud como una disculpa.」
+PT: Exijo um pedido de desculpas e um agradecimento.
+ST: ok
+
+@56 fala id=1610 locutor=桐乃 alinh=id
+JP: なんでこのあたしが、そんなことしなくちゃなんないわけ？
+EN: Kirino「Why must I do such a thing?」
+HB: Kirino「Por que devo fazer tal coisa?」
+ES: 「¿Por qué debo hacer algo así?」
+PT: Por que é que eu teria que fazer isso?
+ST: ok
+
+@62 fala id=3885 locutor=黒猫 alinh=id
+JP: 当然でしょう？　どうしてそんなに意地になっているの？
+EN: Kuroneko「Isn't it obvious? Why are you so stubborn?」
+HB: Kuroneko「Não é óbvio? Por que você é tão teimoso?」
+ES: 「¿No es obvio? ¿Por qué eres tan terca?」
+PT: Não é óbvio? Por que você está sendo tão teimosa?
+ST: ok
+
+@68 fala id=3886 locutor=黒猫 alinh=id
+JP: 私にお兄さんとのペアを取られたのが、悔しい？
+EN: Kuroneko「Could it be that you couldn't take it because I＿stole your brother?」
+HB: Kuroneko「Será que você não pode pegá-lo porque eu＿roubei seu irmão?」
+ES: 「¿Será que no pudiste soportarlo porque te robé＿a tu hermano?」
+PT: Está chateada porque eu peguei o seu irmão como parceiro?
+ST: ok
+
+@74 fala id=1611 locutor=桐乃 alinh=id
+JP: なっ、なに言ってんのあんた！？　なわけないじゃん！
+EN: Kirino「W-What are you saying!? Impossible!」
+HB: Kirino「O-O que você está dizendo!? Impossível!」
+ES: 「¡¿Q-Qué estás diciendo?! ¡Imposible!」
+PT: O-o que você tá dizendo?! Claro que não!
+ST: ok
+
+@79 narracao id=6315 alinh=id
+JP: こいつら……他にコミュニケーションの取り方を知らんのか
+EN: These two... Don't they know other ways to＿communicate?
+HB: Essas duas... Eles não conhecem outras＿formas de comunicação?
+ES: Estas dos... ¿No conocen otras formas＿de comunicarse?
+PT: Essas duas... não conhecem outro jeito de se comunicar?
+ST: ok
+
+@84 fala id=16842 locutor=沙織 alinh=id
+JP: はっはっは、二人とも気合十分でござるな。拙者たちも負けてられないでござるよ、京介氏！
+EN: Saori「Hahaha, both of you are really hyped up! We shall＿not lose either, Kyousuke-shi!」
+HB: Saori「Hahaha, vocês duas estão realmente empolgadas!＿Nós também não perderemos, Kyousuke-shi!」
+ES: 「Jajaja, ¡las dos están realmente emocionadas!＿¡Nosotros tampoco perderemos,＿Kyousuke-shi!」
+PT: Ha ha ha, as duas estão bem empolgadas. Nós também não podemos ficar para trás, Kyousuke-shi!
+ST: ok
+
+@85 fala id=5448 locutor=京介 alinh=id
+JP: いや……おまえなぁ。これのどこが気合だよ？
+EN: Kyousuke「No... Besides, how is this hyped up?」
+HB: Kyousuke「Não... Além disso, como isso é exagerado?」
+ES: 「No... Además, ¿cómo es esto emocionado?」
+PT: Não... olha. Onde é que isso é empolgação?
+ST: ok
+
+@88 narracao id=6316 alinh=id
+JP: 指差したその先では──
+EN: Right in front of me pointing my finger--
+HB: Bem na minha frente apontando meu dedo--
+ES: Justo frente a mí señalándome--
+PT: Lá onde eu apontei—
+ST: ok
+
+@97 fala id=1612 locutor=桐乃 alinh=id
+JP: 勝手に決めつけないでくんない？
+EN: Kirino「Could you not decide things on your own?」
+HB: Kirino「Você não pode decidir as coisas por conta＿própria?」
+ES: 「¿No podrías decidir las cosas por tu cuenta?」
+PT: Dá pra parar de tirar conclusões sozinha?
+ST: ok
+
+@103 fala id=1613 locutor=桐乃 alinh=id
+JP: ったく、厨二病患者は思いこみが強くて困るよね
+EN: Kirino「Seriously, this chuunibyou-ridden girl is a real pain.」
+HB: Kirino「Francamente, esta garota chuunibyou é uma＿verdadeira dor.」
+ES: 「En serio, esta chica cargada de chuunibyou es＿un verdadero dolor.」
+PT: Francamente, quem sofre de chuunibyou tem essa mania de acreditar no que imagina.
+ST: ok
+
+@109 fala id=3887 locutor=黒猫 alinh=id
+JP: フフッ。私にその言葉を言って生きていられた人間はこの世に存在しないのよ？
+EN: Kuroneko「Hehe. People who have said that to me no longer＿exist in this world.」
+HB: Kuroneko「Hehe. As pessoas que me disseram isso não＿existem mais neste mundo.」
+ES: 「Jeje. Los que me han dicho eso ya no existen＿en este mundo.」
+PT: Fufu. Não existe neste mundo nenhum humano que tenha me dito essas palavras e continuado vivo, sabia?
+ST: ok
+
+@115 fala id=1614 locutor=桐乃 alinh=id
+JP: あのさ、いい加減自分がイタい存在って気付いたら？
+EN: Kirino「Say, isn't it about time you realized how miserable＿your existence is?」
+HB: Kirino「Diga-me, não está na hora de você perceber＿o quão miserável é sua existência?」
+ES: 「Dime, ¿no es hora de que te des cuenta de＿lo miserable que es tu existencia?」
+PT: Escuta, já não tá na hora de perceber o quanto você é constrangedora?
+ST: ok
+
+@121 fala id=3888 locutor=黒猫 alinh=id
+JP: そのイタい存在に、シスカリで負けてばかりなのはどなただったかしら？
+EN: Kuroneko「And who is always losing at Siscaly against said＿miserable existence?」
+HB: Kuroneko「E quem está sempre perdendo em Siscaly contra a＿dita existência miserável?」
+ES: 「¿Y quién es la que siempre pierde en Siscaly＿contra esa existencia miserable?」
+PT: E quem é que vive perdendo no Siscaly para essa existência constrangedora, mesmo?
+ST: ok
+
+@127 fala id=1615 locutor=桐乃 alinh=id
+JP: っ……そもそもあたしがいるから、あんたも大会に参加できるんじゃん
+EN: Kirino「Hng... If it's wasn't for me, you wouldn't be able to＿join this tournament either!」
+HB: Kirino「Hng... Se não fosse por mim, você também não＿poderia entrar neste torneio!」
+ES: 「Hng... ¡Si no fuera por mí, tampoco podrías＿unirte a este torneo!」
+PT: Ngh... Pra começar, você só pode participar do torneio porque eu existo.
+ST: ok
+
+@133 fala id=1616 locutor=桐乃 alinh=id
+JP: それともなに？　あんた、チーム組める友達いるの？
+EN: Kirino「Furthermore, do you even have friends to team up＿with?」
+HB: Kirino「Além disso, você tem mesmo amigos com quem se＿unir?」
+ES: 「Además, ¿siquiera tienes amigos con quienes＿formar equipo?」
+PT: Ou o quê? Você tem amigos pra montar um time?
+ST: ok
+
+@139 fala id=3889 locutor=黒猫 alinh=id
+JP: そ、それは……
+EN: Kuroneko「T-That's...」
+HB: Kuroneko「I-Isso...」
+ES: 「E-Eso es...」
+PT: I-isso é...
+ST: ok
+
+@140 fala id=16843 locutor=沙織 alinh=id
+JP: ここにおりますぞ！
+EN: Saori「Here we are!」
+HB: Saori「Aqui estamos!」
+ES: 「¡Aquí estamos!」
+PT: Aqui estamos!
+ST: ok
+
+@153 fala id=16844 locutor=沙織 alinh=id
+JP: ここに集まった四人全員、同じ目的を志す仲間ではありませんか！
+EN: Saori「Aren't the four of us all gathered here as fellows＿with a common purpose!」
+HB: Saori「Nós quatro não estamos todos aqui reunidos como＿companheiros com um propósito em comum!」
+ES: 「¡¿No estamos los cuatro reunidos aquí como＿compañeros con un propósito común?!」
+PT: Não somos todos os quatro aqui reunidos companheiros com o mesmo objetivo?
+ST: ok
+
+@154 fala id=5449 locutor=京介 alinh=id
+JP: ぷっ、確かに
+EN: Kyousuke「Pfft, quite...」
+HB: Kyousuke「Pfft, perfeitamente...」
+ES: 「Pfft, cierto...」
+PT: Pff, é verdade.
+ST: ok
+
+@155 fala id=16845 locutor=沙織 alinh=id
+JP: 今こそみんなで力を合わせる時でござろう？　目指すは激レア賞品ＧＥＴでござるよ！
+EN: Saori「Isn't now the time for us to unite our strength? The＿objective is to capture the rare prize!」
+HB: Saori「Não é agora o momento de unirmos nossas forças?＿O objetivo é conquistar o raro prêmio!」
+ES: 「¿No es ahora el momento de unir nuestras＿fuerzas? ¡El objetivo es capturar el premio raro!」
+PT: Não é agora a hora de unirmos forças? O objetivo é CONQUISTAR o prêmio raríssimo!
+ST: ok
+
+@162 fala id=1617 locutor=桐乃 alinh=id
+JP: ふん……
+EN: Kirino「Hmph...」
+HB: Kirino「Hmph...」
+ES: 「Hmph...」
+PT: Hmpf...
+ST: ok
+
+@169 fala id=3890 locutor=黒猫 alinh=id
+JP: ……仕方ないわね
+EN: Kuroneko「...I guess there's no helping it.」
+HB: Kuroneko「...Eu acho que não há como evitar.」
+ES: 「...Supongo que no hay de otra.」
+PT: ......Não tem jeito.
+ST: ok
+
+@170 narracao id=6317 alinh=id
+JP: ほっ……どうやらなんとかなったようだ
+EN: Phew... It seems like the situation has been defused.
+HB: Ufa... Parece que a situação foi neutralizada.
+ES: Phew... Parece que la situación se ha calmado.
+PT: Ufa... Parece que deu certo.
+ST: ok
+
+@176 fala id=1618 locutor=桐乃 alinh=id
+JP: それにしても……結構人集まってるじゃん
+EN: Kirino「Anyway, it seems like there's a lot of people.」
+HB: Kirino「De qualquer forma, parece que tem muita gente.」
+ES: 「De todos modos, parece que hay mucha gente.」
+PT: Aliás... tem bastante gente, né.
+ST: ok
+
+@183 fala id=3891 locutor=黒猫 alinh=id
+JP: まあ、賞品が賞品だけに、コレクターは絶対にくるでしょうね
+EN: Kuroneko「Well, as long as there are prizes, collectors will＿definitely come.」
+HB: Kuroneko「Bem, enquanto houver prêmios, os colecionadores＿certamente virão.」
+ES: 「Bueno, mientras haya premios,＿los coleccionistas definitivamente vendrán.」
+PT: Bem, com um prêmio desses, os colecionadores com certeza vêm.
+ST: ok
+
+@184 fala id=5450 locutor=京介 alinh=id
+JP: ふうん。……みんな暇だな
+EN: Kyousuke「Hoh... A lot of people have free time on their hands.」
+HB: Kyousuke「Hoh... Muita gente tem tempo livre em suas mãos.」
+ES: 「Hoh... Mucha gente tiene tiempo libre.」
+PT: Hmm. ......Todo mundo à toa, hein.
+ST: ok
+
+@185 narracao id=6318 alinh=id
+JP: いくらレアな賞品の為とは言え、普通ここまでするのかね？
+EN: Even if it's for the rare prize, people wouldn't＿normally go this far, right?
+HB: Mesmo que seja pelo raro prêmio, as pessoas＿normalmente não iriam tão longe, certo?
+ES: Incluso si fuera por el premio raro, la gente＿normalmente no llegaría tan lejos, ¿cierto?
+PT: Mesmo que seja por um prêmio raro, alguém normal chega a esse ponto?
+ST: ok
+
+@186 narracao id=6319 alinh=id
+JP: 俺には一生かかっても理解できそうにねーな
+EN: I probably wouldn't understand even if I spent an＿entire lifetime thinking about it.
+HB: Eu provavelmente não entenderia mesmo que＿passasse a vida inteira pensando nisso.
+ES: Probablemente no lo entendería aunque pasara＿toda una vida pensándolo.
+PT: Acho que eu não entenderia nem que passasse a vida inteira.
+ST: ok
+
+@192 fala id=16846 locutor=沙織 alinh=id
+JP: 来るのはコレクターだけではないでござるぞ。恐らく黒猫氏のように腕に覚えがある者はこぞって集まってることでしょうな
+EN: Saori「Not only collectors will come, but I'm afraid experts＿like Kuroneko-shi are also bound to gather here.」
+HB: Saori「Não só os colecionadores virão, mas receio＿que especialistas como Kuroneko-shi também estarão＿reunidos aqui.」
+ES: 「No solo vendrán coleccionistas, sino que＿me temo que expertos como Kuroneko-shi＿también se reunirán aquí.」
+PT: Não virão só colecionadores. Quem confia na própria habilidade, como Kuroneko-shi, também deve vir em peso.
+NT: Reformulado (fiel ao JP) para caber em 1 caixa — antes: Não virão só colecionadores. Provavelmente, quem confia na própria habilidade, como Kuroneko-shi, também vai se juntar aqui em peso.
+ST: ok
+
+@194 fala id=16847 locutor=沙織 alinh=id
+JP: 確認でござるが、シスカリは２ｏｎ２のチームバトルゆえ、必要とされるのはチームワークでござる！
+EN: Saori「As a reminder, Siscaly is a 2 on 2 team battle, that's＿why teamwork is so important!」
+HB: Saori「Relembrando que Siscaly é uma batalha de 2＿contra 2, é por isso que o trabalho em equipe é＿tão importante!」
+ES: 「Como recordatorio, Siscaly es una batalla＿por equipos de 2 contra 2, ¡por eso el trabajo＿en equipo es tan importante!」
+PT: Recapitulando: Siscaly é uma batalha de equipe 2 contra 2; por isso, o que se exige é trabalho em equipe!
+ST: ok
+
+@200 fala id=3892 locutor=黒猫 alinh=id
+JP: ……ふ。それは所詮、人間風情の話ね
+EN: Kuroneko「...Heh, that's just a mere human's perspective.」
+HB: Kuroneko「...Heh, isso é apenas a perspectiva de um＿mero humano.」
+ES: 「...Je, esa es solo la perspectiva de un mero＿humano.」
+PT: ......Hmph. Isso, afinal, vale para meros humanos.
+ST: ok
+
+@206 fala id=16848 locutor=沙織 alinh=id
+JP: 京介氏も気合を入れて参りましょうぞ！
+EN: Saori「Kyousuke-shi should muster up some enthusiasm＿too!」
+HB: Saori「Kyousuke-shi deve reunir algum entusiasmo＿também!」
+ES: 「¡Kyousuke-shi también debería reunir algo＿de entusiasmo!」
+PT: Kyousuke-shi, vamos lá com garra!
+ST: ok
+
+@207 fala id=5451 locutor=京介 alinh=id
+JP: ……お、おう
+EN: Kyousuke「...Y-Yeah.」
+HB: Kyousuke「...S-Sim.」
+ES: 「...S-Sí.」
+PT: ......T-tá.
+ST: ok
+
+@214 fala id=1619 locutor=桐乃 alinh=id
+JP: あんた絶対に勝ってよ！
+EN: Kirino「You must win!」
+HB: Kirino「Você deve vencer!」
+ES: 「¡Debes ganar!」
+PT: Você tem que ganhar de qualquer jeito!
+ST: ok
+
+@215 fala id=5452 locutor=京介 alinh=id
+JP: 絶対って……。まあ、せいぜい努力はするけどよ
+EN: Kyousuke「Must...? Well, I'll try my best...」
+HB: Kyousuke「Deve...? Bem, vou dar o meu melhor...」
+ES: 「¿Debo...? Bueno, intentaré dar lo mejor...」
+PT: De qualquer jeito... Bom, vou fazer o possível.
+ST: ok
+
+@221 fala id=3893 locutor=黒猫 alinh=id
+JP: くれぐれも私の足を引っ張らないよう、気をつけなさい
+EN: Kuroneko「Be sure not to pull me down. Be careful.」
+HB: Kuroneko「Certifique-se de não me puxar para baixo.＿Tome cuidado.」
+ES: 「Asegúrate de no arrastrarme hacia abajo. Ten＿cuidado.」
+PT: Tome muito cuidado para não me atrapalhar.
+ST: ok
+
+@222 fala id=5453 locutor=京介 alinh=id
+JP: ……へ～い
+EN: Kyousuke「...Yeah～」
+HB: Kyousuke「...Sim～」
+ES: 「...Sí～」
+PT: ......Tá beeem.
+ST: ok
+
+@234 narracao id=6320 alinh=id
+JP: ちなみに、チームの組み合わせは『桐乃＆沙織組』と『俺＆黒猫組』に決まった
+EN: On a side note, the teams are "Kirino & Saori" and＿"Kuroneko & I".
+HB: Por outro lado, as equipes são "Kirino e Saori" e＿"Kuroneko e Eu".
+ES: En un aparte, los equipos son «Kirino y Saori»＿y «Kuroneko y yo».
+PT: Aliás, os times ficaram "Kirino & Saori" e "eu & Kuroneko".
+ST: ok
+
+@235 narracao id=6321 alinh=id
+JP: 桐乃と黒猫を組ませたらどうせまた喧嘩になるだろうし、まあ当然と言えば当然の組み分けと言える
+EN: Kirino and Kuroneko would certainly quarrel if they＿were in the same group, so this arrangement seems＿obvious.
+HB: Kirino e Kuroneko certamente brigariam se estivessem＿no mesmo grupo, então esse arranjo parece óbvio.
+ES: Kirino y Kuroneko ciertamente pelearían＿si estuvieran en el mismo grupo, así que este＿arreglo parece obvio.
+PT: Se juntasse Kirino e Kuroneko, ia virar briga de novo; então, era a divisão óbvia.
+ST: ok
+
+@236 fala id=16849 locutor=沙織 alinh=id
+JP: お、どうやら始まるようでござるよ
+EN: Saori「Oh, looks like it's about to start.」
+HB: Saori「Oh, parece que está prestes a começar.」
+ES: 「Oh, parece que está por comenzar.」
+PT: Oh, parece que vai começar.
+ST: ok
+
+@241 narracao id=6322 alinh=id
+JP: 沙織が指さす方を見ると、メーカーの営業さんっぽい人が前に出てきた
+EN: Looking in the direction Saori pointed, an＿official-like person walked towards the crowd.
+HB: Olhando na direção que Saori apontou, uma pessoa com＿jeito de funcionário caminhou em direção à multidão.
+ES: Mirando hacia donde señaló Saori, una persona＿de apariencia oficial caminó hacia la multitud.
+PT: Olhando para onde a Saori apontava, um sujeito com cara de vendedor da fabricante foi para a frente.
+ST: ok
+
+@242 fala id=1620 locutor=桐乃 alinh=id
+JP: なんかあの司会者へたっぴじゃん？　素人？
+EN: Kirino「It looks like the organizer sucks. An amateur?」
+HB: Kirino「Parece que a organização é uma droga. Uma amadora?」
+ES: 「Parece que el organizador no sirve. ¿Un＿aficionado?」
+PT: Esse apresentador não é meio ruim? É amador?
+ST: ok
+
+@243 fala id=3894 locutor=黒猫 alinh=id
+JP: この規模くらいの大会の司会者なんてあんなものよ
+EN: Kuroneko「In tournaments of this scale, organizers are＿normally like this.」
+HB: Kuroneko「Em torneios desta escala, os organizadores＿normalmente são assim.」
+ES: 「En torneos de esta escala, los organizadores＿normalmente son así.」
+PT: Em torneio desse tamanho, os apresentadores são assim mesmo.
+ST: ok
+
+@244 fala id=3895 locutor=黒猫 alinh=id
+JP: もっと大きなゲームの大会になると、本物の司会者がつくわよ
+EN: Kuroneko「Professional organizers tend to handle larger game＿tournaments.」
+HB: Kuroneko「Os organizadores profissionais tendem a＿lidar com torneios de jogos maiores.」
+ES: 「Los organizadores profesionales tienden＿a manejar torneos de juegos más grandes.」
+PT: Em torneios de jogos maiores, tem apresentador profissional.
+ST: ok
+
+@245 fala id=5454 locutor=京介 alinh=id
+JP: もっと大きなゲームの大会なんてあるのか？
+EN: Kyousuke「So there are larger game tournaments?」
+HB: Kyousuke「Então, existem torneios de jogos maiores?」
+ES: 「¿Entonces hay torneos de juegos más grandes?」
+PT: Existem torneios de jogos maiores?
+ST: ok
+
+@246 fala id=3896 locutor=黒猫 alinh=id
+JP: もちろんよ。『シスカリ』みたいな有名どころの格ゲーはもちろん、一部のマニア向けの大会だってあるわ
+EN: Kuroneko「Of course. For famous fighting games like "Siscaly",＿there are even enthusiasts-driven tournaments.」
+HB: Kuroneko「É claro. Para jogos de luta famosos como＿"Siscaly", há até mesmo torneios dirigidos＿por entusiastas.」
+ES: 「Por supuesto. Para juegos de pelea famosos＿como «Siscaly», incluso hay torneos＿impulsados por entusiastas.」
+PT: Claro. Além de jogos de luta famosos como "Siscaly", existem até torneios para um público bem de nicho.
+ST: ok
+
+@247 narracao id=6324 alinh=id
+JP: 俺に言わせりゃ『シスカリ』だって十分マニア向けなんだけどな……
+EN: I think "Siscaly" has enough enthusiasts...
+HB: Acho que "Siscaly" tem entusiastas suficientes...
+ES: Creo que «Siscaly» tiene suficientes entusiastas...
+PT: Pra mim, "Siscaly" já é bem de nicho...
+ST: ok
+
+@248 fala id=16850 locutor=沙織 alinh=id
+JP: カードゲームの大会も多く催されているでござるよ？
+EN: Saori「There are a lot of card game tournaments too.」
+HB: Saori「Existem muitos torneios de jogos de cartas também.」
+ES: 「También hay muchos torneos de juegos＿de cartas.」
+PT: Também há muitos torneios de jogos de cartas, sabia?
+ST: ok
+
+@249 fala id=5455 locutor=京介 alinh=id
+JP: そんなもんまであるのかよ。すげえな……
+EN: Kyousuke「So there are even such things. Amazing...」
+HB: Kyousuke「Portanto, existem até mesmo essas coisas.＿Incrível...」
+ES: 「¿Entonces existen esas cosas? Increíble...」
+PT: Até disso tem? Que coisa...
+ST: ok
+
+@255 fala id=16851 locutor=沙織 alinh=id
+JP: おや？　今日から京介氏もその枠組みに入るのでは？
+EN: Saori「Oh? Does Kyousuke-shi wants to join this＿community from now on?」
+HB: Saori「Oh? Kyousuke-shi quer se juntar a esta comunidade＿a partir de agora?」
+ES: 「¿Oh? ¿Kyousuke-shi quiere unirse a esta＿comunidad de ahora en adelante?」
+PT: Ora? A partir de hoje, Kyousuke-shi não passa a fazer parte desse grupo também?
+ST: ok
+
+@256 fala id=5456 locutor=京介 alinh=id
+JP: ……ああ、そうだったな
+EN: Kyousuke「...Heh, kinda.」
+HB: Kyousuke「...Heh, mais ou menos.」
+ES: 「...Je, un poco.」
+PT: ......Ah, é mesmo.
+ST: ok
+
+@257 narracao id=6325 alinh=id
+JP: しかしまぁ、なんだ？　悪い気はしないな
+EN: Though, well... I don't think it's a bad idea...
+HB: Embora, bem... eu não acho que seja uma má ideia...
+ES: Aunque, bueno... no creo que sea una mala idea...
+PT: Mas, olha... não é uma sensação ruim.
+ST: ok
+
+@258 narracao id=6326 alinh=id
+JP: なんかわからんが会場の雰囲気に呑まれ俺のテンションも徐々に上がり始める
+EN: Somehow, I feel like I've been engulfed by the＿atmosphere of the place and my excitement is＿gradually raising.
+HB: De alguma forma, me sinto como se tivesse sido＿engolido pela atmosfera do lugar e minha empolgação＿está aumentando gradualmente.
+ES: De algún modo, siento que he sido envuelto＿por la atmósfera del lugar y mi emoción está＿subiendo gradualmente.
+PT: Não sei por quê, mas, contagiado pelo clima do lugar, eu também começo a ficar empolgado aos poucos.
+ST: ok
+
+@260 fala id=16852 locutor=沙織 alinh=id
+JP: 大会はトーナメント方式でござる
+EN: Saori「This competition is a single-elimination tournament.」
+HB: Saori「Esta competição é um torneio de eliminação única.」
+ES: 「Esta competencia es un torneo de eliminación＿simple.」
+PT: O torneio é no sistema eliminatório.
+ST: ok
+
+@273 fala id=1621 locutor=桐乃 alinh=id
+JP: つまり、負けたら即終わりってことね
+EN: Kirino「Which means, it's the end if we lose here.」
+HB: Kirino「O que significa que é o fim se perdermos aqui.」
+ES: 「Lo cual significa, es el fin si perdemos aquí.」
+PT: Ou seja, perdeu, acabou.
+ST: ok
+
+@293 fala id=3897 locutor=黒猫 alinh=id
+JP: ……っふ……
+EN: Kuroneko「...Hmph...」
+HB: Kuroneko「...Hmph...」
+ES: 「...Hmph...」
+PT: ......Hmph......
+ST: ok
+
+@295 fala id=16853 locutor=沙織 alinh=id
+JP: それでは、各々方、がんばるでござるよ！
+EN: Saori「With that, everyone, let's do our best!」
+HB: Saori「Com isso, pessoal, vamos fazer o nosso melhor!」
+ES: 「Con eso, todos, ¡hagamos nuestro mejor＿esfuerzo!」
+PT: Pois bem, caros companheiros, deem o melhor de si!
+ST: ok
+
+@301 fala id=1622 locutor=桐乃 alinh=id
+JP: 絶対に優勝するからね
+EN: Kirino「We'll definitely win.」
+HB: Kirino「Com certeza venceremos.」
+ES: 「Definitivamente ganaremos.」
+PT: A gente vai ganhar com certeza.
+ST: ok
+
+@303 fala id=3898 locutor=黒猫 alinh=id
+JP: まあ、私がいるからには敗北の二文字はありえないでしょうけどねぇ
+EN: Kuroneko「Well, since I am here, the word defeat is irrelevant.」
+HB: Kuroneko「Bem, já que estou aqui, a palavra derrota é＿irrelevante.」
+ES: 「Bueno, ya que estoy aquí, la palabra derrota es＿irrelevante.」
+PT: Bem, com a minha presença, a palavra "derrota" está fora de cogitação.
+ST: ok
+
+@310 narracao id=6327 alinh=id
+JP: こ、こいつらすげえやる気だ……
+EN: T-These guys are really into it...
+HB: E-Essas pessoas estão realmente empenhadas nisso...
+ES: E-Estas chicas realmente están metidas en esto...
+PT: E-essas aí estão empolgadíssimas...
+ST: ok
+
+@311 narracao id=6328 alinh=id
+JP: よし……俺も頑張らなくちゃな
+EN: All right, I also have to do my best!
+HB: Tudo bem, eu também tenho que fazer o meu＿melhor!
+ES: ¡De acuerdo, yo también tengo que dar lo mejor＿de mí!
+PT: Beleza... eu também tenho que me esforçar.
+ST: ok
+
+@312 narracao id=6329 alinh=id
+JP: ここ最近の特訓の時間を無駄にしないためにも
+EN: I can't let the time spent on special training go to＿waste!
+HB: Não posso desperdiçar o tempo gasto em treinamento＿especial!
+ES: ¡No puedo dejar que el tiempo pasado en＿el entrenamiento especial se desperdicie!
+PT: Nem que seja pra não desperdiçar o tempo de treino desses últimos dias.
+ST: ok
+
+@317 fala id=1623 locutor=桐乃 alinh=id
+JP: 激レアアイテムをなんとしても我らの手に──ッ！
+EN: Kirino「We must get that rare prize no matter what it＿takes--!」
+HB: Kirino「Devemos conseguir esse prêmio raro, custe o que＿custar...!」
+ES: 「¡Debemos conseguir ese premio raro sin＿importar qué--!」
+PT: O item raríssimo vai ser nosso, custe o que custar—!
+ST: ok
+
+@323 fala id=1624 locutor=桐乃 alinh=id
+JP: オ──────ッ！
+EN: Kirino「Oh---!」
+HB: Kirino「Oh---!」
+ES: 「¡Oh---!」
+PT: Vamooooo—!
+NT: オ──ッ! = grito de ânimo.
+ST: ok
+
+@329 fala id=16854 locutor=沙織 alinh=id
+JP: オ──────ッ！
+EN: Saori「Oh---!」
+HB: Saori「Oh---!」
+ES: 「¡Oh---!」
+PT: Vamooooo—!
+ST: ok
+
+@335 fala id=3899 locutor=黒猫 alinh=id
+JP: ───────フッ
+EN: Kuroneko「---Heh.」
+HB: Kuroneko「---Heh.」
+ES: 「---Je.」
+PT: ————Hmph.
+ST: ok
+
+@348 narracao id=6330 alinh=id
+JP: そして大会はスタートした──
+EN: And thus the competition began--
+HB: E assim começou a competição--
+ES: Y así comenzó la competencia--
+PT: E assim o torneio começou—
+ST: ok
+
+@349 narracao id=6331 alinh=id
+JP: 桐乃、沙織ペアは順調に勝ち進み、俺と黒猫のペアも時折俺が危なくなるが、黒猫のおかげで何とか勝ち進んでいく
+EN: Kirino and Saori's group advanced smoothly. As for＿our pair, although I was in trouble at times, thanks＿to Kuroneko, we were able to advance as well.
+HB: Kirino e Saori avançaram facilmente. Quanto a nossa＿dupla, embora eu estivesse às vezes com problemas,＿graças a Kuroneko, nós pudemos avançar também.
+ES: El grupo de Kirino y Saori avanzó sin problemas. En cuanto a＿nuestra pareja, aunque tuve problemas a veces, gracias a＿Kuroneko, pudimos avanzar también.
+PT: A dupla Kirino e Saori foi avançando sem problemas; a minha com a Kuroneko também, graças a ela, apesar de eu correr perigo às vezes.
+NT: Reformulado (fiel ao JP) para caber em 1 caixa — antes: A dupla Kirino e Saori foi avançando sem problemas; a minha dupla com a Kuroneko, apesar de eu correr perigo às vezes, também foi avançando, graças a ela.
+ST: ok
+
+@350 narracao id=6332 alinh=id
+JP: が、しかし──
+EN: However--
+HB: No entanto--
+ES: Sin embargo--
+PT: Mas, porém—
+ST: ok
+
+@351 narracao id=6333 alinh=id
+JP: 超絶的な反射神経を持つ黒猫にしても、さすがにこのレベルで無能なパートナーと共に戦うのはちょっと無理があるようだった
+EN: Even when you consider her transcendental＿reaction time, it seems impossible to fight with＿such an incompetent partner.
+HB: Mesmo quando se considera seu tempo de reação＿transcendental, parece impossível lutar com um＿parceiro tão incompetente.
+ES: Incluso considerando su tiempo de reacción＿trascendental, parece imposible pelear con＿una compañera tan incompetente.
+PT: Nem mesmo a Kuroneko, com seus reflexos sobre-humanos, parecia aguentar lutar ao lado de um parceiro tão inútil nesse nível.
+ST: ok
+
+@361 fala id=5457 locutor=京介 alinh=id
+JP: わりーな黒猫……足引っ張ってばっかで
+EN: Kyousuke「Sorry, Kuroneko... I'm always dragging you down.」
+HB: Kyousuke「Desculpe, Kuroneko... Estou sempre te arrastando＿para baixo.」
+ES: 「Perdón, Kuroneko... Siempre te estoy＿arrastrando hacia abajo.」
+PT: Foi mal, Kuroneko... Só tô te atrapalhando.
+ST: ok
+
+@367 fala id=3900 locutor=黒猫 alinh=id
+JP: 私とペアを組んでいるのだから、飛竜に乗ったつもりでいて
+EN: Kuroneko「Since you're paired with me, it means we're riding＿the same Wyvern.」
+HB: Kuroneko「Como você está emparelhado comigo, isso significa＿que estamos montando o mesmo Wyvern.」
+ES: 「Ya que estás emparejado conmigo, significa＿que montamos el mismo Wyvern.」
+PT: Você está fazendo dupla comigo, então pode ficar tranquilo: está em boas garras.
+NT: 飛竜に乗ったつもりで: Kuroneko troca 大船 (barco grande) por 飛竜 (wyvern) no ditado 'pode ficar tranquilo'. Adaptado: 'em boas garras' x 'em boas mãos' (@368).
+ST: ok
+
+@368 fala id=5458 locutor=京介 alinh=id
+JP: そこは『大船』だろ？　でもまあ……頼りにしてるぜ
+EN: Kyousuke「Isn't it "same boat"? But I'm counting on you.」
+HB: Kyousuke「Não é "mesmo barco"? Mas conto com você.」
+ES: 「¿No es «mismo barco»? Pero cuento contigo.」
+PT: Não seria "em boas mãos"? Mas tudo bem... conto com você.
+ST: ok
+
+@375 fala id=3901 locutor=黒猫 alinh=id
+JP: ……ええ、私が護ってあげるわ、先輩
+EN: Kuroneko「...Yeah, I will protect you, Senpai.」
+HB: Kuroneko「...Sim, eu vou te proteger, Senpai.」
+ES: 「...Sí, te protegeré, Senpai.」
+PT: ......Sim, eu vou te proteger, senpai.
+ST: ok
+
+@384 narracao id=6335 alinh=id
+JP: そんな感じで、まま二人とも順調に勝ち進んでいき、ついに準決勝まできた
+EN: And like that, we advanced into the semi-finals.
+HB: E assim avançamos para as semifinais.
+ES: Y así, avanzamos a las semifinales.
+PT: E assim as duas duplas foram avançando sem problemas, até que chegamos à semifinal.
+ST: ok
+
+@385 narracao id=6336 alinh=id
+JP: と、ここで──
+EN: And then, here--
+HB: E então, aqui--
+ES: Y entonces, aquí--
+PT: E então—
+ST: ok
+
+@403 fala id=5459 locutor=京介 alinh=id
+JP: お？
+EN: Kyousuke「Oh?」
+HB: Kyousuke「Oh?」
+ES: 「¿Oh?」
+PT: Hã?
+ST: ok
+
+@404 fala id=1625 locutor=桐乃 alinh=id
+JP: え？
+EN: Kirino「Eh?」
+HB: Kirino「Eh?」
+ES: 「¿Eh?」
+PT: Hein?
+ST: ok
+
+@405 narracao id=6337 alinh=id
+JP: これは──。思わぬ緊急事態だぞ……
+EN: This is-- an unexpected situation...
+HB: Esta é uma situação inesperada...
+ES: Esto es-- una situación inesperada...
+PT: Isso é... uma emergência inesperada...
+ST: ok
+
+@406 narracao id=6338 alinh=id
+JP: なんと準決勝の相手が桐乃＆沙織ペアになってしまったのだ
+EN: Our opponents for the semi-finals ended up being＿Kirino & Saori!
+HB: Nossos adversários nas semifinais acabaram sendo＿Kirino e Saori!
+ES: ¡Nuestros oponentes para las semifinales＿terminaron siendo Kirino y Saori!
+PT: Pra nossa surpresa, nossos adversários na semifinal acabaram sendo a dupla Kirino & Saori.
+ST: ok
+
+@407 narracao id=6339 alinh=id
+JP: どうすんだ、これ。これじゃあ、お互いを潰し合うだけになっちまうじゃんかよ……
+EN: What should we do? Have we no other choices than＿fight each other...
+HB: O que deveríamos fazer? Não temos outra escolha＿senão lutar uns contra os outros...
+ES: ¿Qué deberíamos hacer? ¿No tenemos más＿opción que pelear entre nosotros...
+PT: E agora? Assim a gente só vai se destruir uns aos outros...
+ST: ok
+
+@408 fala id=5460 locutor=京介 alinh=id
+JP: どうする、黒猫？
+EN: Kyousuke「What should we do, Kuroneko?」
+HB: Kyousuke「O que devemos fazer, Kuroneko?」
+ES: 「¿Qué deberíamos hacer, Kuroneko?」
+PT: O que a gente faz, Kuroneko?
+ST: ok
+
+@414 fala id=3902 locutor=黒猫 alinh=id
+JP: どうするって……
+EN: Kuroneko「Even if you ask me...」
+HB: Kuroneko「Mesmo que você me pergunte...」
+ES: 「Incluso si me lo preguntas...」
+PT: O que fazemos, você diz...
+ST: ok
+
+@415 narracao id=6340 alinh=id
+JP: 俺がいないぶん、向こうのペアに勝たせた方が、この次の決勝は勝ちやすくなるかもしんねーけど……
+EN: Putting me aside, letting them win might make it＿easier to win the finals...
+HB: Deixando-me de lado, deixá-las vencer pode tornar＿mais fácil ganhar as finais...
+ES: Dejándome de lado, dejar que ganen podría hacer＿más fácil ganar las finales...
+PT: Como a outra dupla não tem um peso morto como eu, deixar que ela ganhe talvez facilite vencer a final, mas...
+ST: ok
+
+@416 narracao id=6341 alinh=id
+JP: ここでわざと手を抜いて戦うってなると……
+EN: But if we go easy on them in the battle...
+HB: Mas se pegarmos leve com elas na batalha...
+ES: Pero si nos ponemos fáciles en la batalla...
+PT: Lutar fazendo corpo mole de propósito aqui...
+ST: ok
+
+@417 narracao id=6342 alinh=id
+JP: そんな提案、プライドの高いこの黒猫が許すのか？
+EN: Will the prideful Kuroneko permit such a plan?
+HB: A orgulhosa Kuroneko permitirá tal plano?
+ES: ¿La orgullosa Kuroneko permitirá ese plan?
+PT: Será que a orgulhosa da Kuroneko aceitaria uma proposta dessas?
+ST: ok
+
+@418 narracao id=6343 alinh=id
+JP: それともここはガチンコでいった方がいいのか？
+EN: Or will it be better if we have a serious match...?
+HB: Ou será melhor se tivermos uma partida séria...?
+ES: ¿O será mejor que tengamos un combate serio...?
+PT: Ou será melhor partir pra briga pra valer?
+ST: ok

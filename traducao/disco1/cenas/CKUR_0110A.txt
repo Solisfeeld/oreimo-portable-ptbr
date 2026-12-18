@@ -1,0 +1,686 @@
+# CENA CKUR_0110A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・黒猫の補佐
+EN: Kuroneko Route · Kuroneko's Assistant
+HB: Rota Kuroneko - Assistente de Kuroneko
+ES: Ruta de Kuroneko · La Asistente De Kuroneko
+PT: Rota Kuroneko · Assistente da Kuroneko
+NT: 補佐 = assistente/apoio.
+ST: ok
+
+@12 narracao id=7713 alinh=id
+JP: ついに今日から、黒猫のアシスタント作業開始だ！
+EN: Finally, I'll be starting work as Kuroneko's assistant＿from today onwards!
+HB: Finalmente, começarei a trabalhar como assistente＿de Kuroneko a partir de hoje!
+ES: ¡Finalmente, comenzaré a trabajar como asistente＿de Kuroneko desde hoy!
+PT: Finalmente, hoje começa o trabalho de assistente da Kuroneko!
+ST: ok
+
+@13 narracao id=7714 alinh=id
+JP: とまあ、勢い込んで来たのはいいんだけど、よ……
+EN: Well, it's good that I prepared myself before I＿arrived, however...
+HB: Bem, ainda bem que me preparei antes de chegar,＿porém...
+ES: Bueno, es bueno que me haya preparado antes de llegar, sin＿embargo...
+PT: Bom, vim todo empolgado, mas...
+ST: ok
+
+@14 fala id=11490 locutor=京介 alinh=id
+JP: 待ち合わせ場所って、ここでいいんだっけ？
+EN: Kyousuke「The meeting point should be somewhere around＿here, I guess?」
+HB: Kyousuke「O ponto de encontro deve ser em algum lugar＿por aqui, eu acho?」
+ES: 「El punto de encuentro debería estar por aquí, supongo?」
+PT: O ponto de encontro era aqui mesmo?
+NT: Cena com escolha de lugar (ramos @14–@78).
+ST: ok
+
+@16 narracao id=7715 alinh=id
+JP: うーん
+EN: Hmm...
+HB: Hmm...
+ES: Hmm...
+PT: Hmm.
+ST: ok
+
+@17 narracao id=7716 alinh=id
+JP: 確か、何度も行ったことのある場所だったような……
+EN: I'm sure it's somewhere I've been to many times＿before...
+HB: Tenho certeza de que é um lugar onde já estive＿muitas vezes antes...
+ES: Estoy seguro de que es un lugar al que he ido muchas veces＿antes...
+PT: Acho que era um lugar onde eu já fui várias vezes...
+ST: ok
+
+@18 narracao id=7717 alinh=id
+JP: あれ？　そういや、そのままそこで、作業を始めるんだっけか？
+EN: Hmm? Could it be that we're going to start doing＿work there?
+HB: Hmm? Será que vamos começar a trabalhar lá?
+ES: ¿Hmm? ¿Podría ser que vamos a comenzar a trabajar ahí?
+PT: Ué? Será que o trabalho começa ali mesmo?
+ST: ok
+
+@19 narracao id=7718 alinh=id
+JP: それとも、待ち合わせをしたあとで、どこかに移動するんだっけ？
+EN: Or are we going somewhere else once we meet up?
+HB: Ou vamos para outro lugar assim que nos＿encontrarmos?
+ES: ¿O vamos a algún otro lugar una vez que nos encontremos?
+PT: Ou será que, depois de nos encontrarmos, a gente ia pra outro lugar?
+ST: ok
+
+@21 narracao id=7720 alinh=id
+JP: いや、違うような……もっと他……どこだっけな
+EN: No, it doesn't seem right... We should be going to＿somewhere... how should I put it...
+HB: Não, não parece certo... Deveríamos ir a algum＿lugar... como devo dizer...
+ES: No, no parece correcto... Deberíamos ir a algún lugar... cómo＿decirlo...
+PT: Não, acho que não... era outro... onde era mesmo?
+ST: ok
+
+@22 narracao id=7721 alinh=id
+JP: そうそう、作業ができる場所だったはずだ
+EN: Right, right. It should be somewhere we can work＿at.
+HB: Certo, certo. Deve estar em algum lugar onde＿possamos trabalhar.
+ES: Cierto, cierto. Debería ser un lugar donde podamos trabajar.
+PT: Isso, isso, era um lugar onde dá pra trabalhar.
+ST: ok
+
+@24 narracao id=7722 alinh=id
+JP: どっちだったか……
+EN: Where could that be...
+HB: Onde isso poderia ser...
+ES: ¿Dónde podría ser...
+PT: Qual dos dois era...
+ST: ok
+
+@25 narracao id=7723 alinh=id
+JP: 夏休みだし、どっちの場所でも作業はできるはずだ……
+EN: It's still summer vacation, so I think any place＿should be fine...
+HB: Ainda são férias de verão, então acho que qualquer＿lugar deve estar bem...
+ES: Todavía son vacaciones de verano, así que creo que cualquier＿lugar debería estar bien...
+PT: São férias, então dá pra trabalhar em qualquer um dos lugares...
+ST: ok
+
+@27 narracao id=7724 alinh=id
+JP: ここで待ってりゃいいか
+EN: I guess I'll wait here.
+HB: Acho que vou esperar aqui.
+ES: Supongo que esperaré aquí.
+PT: Será que espero aqui?
+ST: ok
+
+@28 narracao id=7725 alinh=id
+JP: 黒猫だって必ず通るしな
+EN: Kuroneko will surely come.
+HB: Kuroneko certamente virá.
+ES: Kuroneko seguramente vendrá.
+PT: A Kuroneko com certeza passa por aqui.
+ST: ok
+
+@39 fala id=11491 locutor=京介 alinh=id
+JP: 黒猫は、来てないのか……
+EN: Kyousuke「Kuroneko hasn't arrived yet...」
+HB: Kyousuke「Kuroneko ainda não chegou...」
+ES: 「Kuroneko todavía no ha llegado...」
+PT: A Kuroneko não chegou...
+ST: ok
+
+@40 narracao id=7726 alinh=id
+JP: 勇んで来たはいいものの……待ち合わせの相手がいないと、ちょっと不安になるよな
+EN: I came in high spirits, but... when the other party＿isn't here it makes me kind of uneasy.
+HB: Vim de bom humor, mas... quando a outra parte não＿está aqui, isso me deixa meio desconfortável.
+ES: Vine con ánimos, pero... cuando la otra parte no está aquí,＿me pone un poco nervioso.
+PT: Vim todo animado, mas... sem a pessoa com quem combinei, fico meio inseguro.
+ST: ok
+
+@41 narracao id=7727 alinh=id
+JP: まあでも、まだ待ち合わせの時間にはちょいと早いんだ
+EN: But still, it's a bit early from the appointed time.
+HB: Mas ainda assim, é um pouco cedo desde a hora＿marcada.
+ES: Pero aún así, es un poco temprano para la hora acordada.
+PT: Bom, ainda tá um pouco cedo pro horário marcado.
+ST: ok
+
+@42 narracao id=7728 alinh=id
+JP: ここで待ってりゃ、いいはずなんだが……
+EN: If I wait here, it should be fine...
+HB: Se eu esperar aqui, tudo bem...
+ES: Si espero aquí, debería estar bien...
+PT: Esperando aqui deve dar certo...
+ST: ok
+
+@53 narracao id=7729 alinh=id
+JP: さて、そんで来てみたわけだが……
+EN: Well, that's why I came but...
+HB: Bem, é por isso que eu vim, mas...
+ES: Bueno, por eso vine pero...
+PT: Bom, e aqui estou eu, mas...
+ST: ok
+
+@54 fala id=11492 locutor=京介 alinh=id
+JP: 黒猫は、まだ来てないのか……
+EN: Kyousuke「Kuroneko still hasn't arrived yet...」
+HB: Kyousuke「Kuroneko ainda não chegou...」
+ES: 「Kuroneko todavía no ha llegado...」
+PT: A Kuroneko ainda não chegou...
+ST: ok
+
+@55 narracao id=7731 alinh=id
+JP: ま、しばらく待ってりゃそのうち来んだろ……
+EN: Well, if I wait a little she'll come for sure...
+HB: Bem, se eu esperar um pouco, ela virá com certeza...
+ES: Bueno, si espero un poco, vendrá seguro...
+PT: Bom, esperando um pouco, uma hora ela chega...
+ST: ok
+
+@62 narracao id=7732 alinh=id
+JP: って、こねえな……
+EN: She's not coming at all...
+HB: Ela não vem de jeito nenhum...
+ES: No viene en absoluto...
+PT: E nada...
+ST: ok
+
+@63 narracao id=7733 alinh=id
+JP: なんか……不安になってきた……
+EN: I feel... restless all of a sudden...
+HB: Eu me sinto... inquieto de repente...
+ES: Me siento... inquieto de repente...
+PT: Tô ficando... inseguro...
+ST: ok
+
+@64 narracao id=7734 alinh=id
+JP: ホントにここであってるのか？
+EN: Is this really the meeting spot?
+HB: Este é realmente o ponto de encontro?
+ES: ¿Es este realmente el punto de encuentro?
+PT: Será que é aqui mesmo?
+ST: ok
+
+@66 narracao id=7735 alinh=id
+JP: なんか、嫌な予感がするな……
+EN: Somehow, I have a bad feeling...
+HB: De alguma forma, eu tenho um mau pressentimento...
+ES: De algún modo, tengo un mal presentimiento...
+PT: Tô com um mau pressentimento...
+ST: ok
+
+@67 narracao id=7736 alinh=id
+JP: 俺、間違えたか？
+EN: Could it be that I was mistaken?
+HB: Será que eu estava enganado?
+ES: ¿Podría ser que me equivoqué?
+PT: Será que eu errei?
+ST: ok
+
+@68 narracao id=7737 alinh=id
+JP: 移動するなら、時間的にいまがラストチャンスってとこか……
+EN: If I were to take a look at other places, time-wise it＿would be my last chance to go now...
+HB: Se eu fosse dar uma olhada em outros lugares,＿em termos de tempo seria minha última chance de ir＿agora...
+ES: Si fuera a mirar en otros lugares, en cuanto al tiempo, sería＿mi última oportunidad de ir ahora...
+PT: Se for pra mudar de lugar, pelo horário essa é a última chance...
+ST: ok
+
+@70 narracao id=7738 alinh=id
+JP: ええい、めんどくさい
+EN: Gah, this is bothersome.
+HB: Gah, isso é incômodo.
+ES: Gah, esto es problemático.
+PT: Ah, que chatice.
+ST: ok
+
+@71 narracao id=7739 alinh=id
+JP: 俺はここで待つ！　きっとここで合ってるはずだ！　黒猫の方が遅れてるだけだ！
+EN: I'm waiting here! I'm sure it's here! It's probably＿Kuroneko who's late!
+HB: Estou esperando aqui! Tenho certeza de que é aqui!＿Provavelmente é Kuroneko que está atrasada!
+ES: ¡Estoy esperando aquí! ¡Estoy seguro de que es aquí!＿¡Probablemente es Kuroneko quien llega tarde!
+PT: Vou esperar aqui! Com certeza é aqui! A Kuroneko é que tá atrasada!
+ST: ok
+
+@76 narracao id=7740 alinh=id
+JP: ──と、思ったんだけど……
+EN: ---was what I thought, but...
+HB: ---foi o que eu pensei, mas...
+ES: ---fue lo que pensé, pero...
+PT: —foi o que eu pensei, mas...
+ST: ok
+
+@77 narracao id=7742 alinh=id
+JP: あいつ、来ねえな
+EN: She still hasn't come.
+HB: Ela ainda não veio.
+ES: Ella todavía no ha venido.
+PT: Ela não vem.
+ST: ok
+
+@78 narracao id=7743 alinh=id
+JP: あれ？　やっぱり俺、間違えた？
+EN: Eh? So I really made a mistake?
+HB: Eh? Então eu realmente cometi um erro?
+ES: ¿Eh? ¿Entonces realmente me equivoqué?
+PT: Ué? Será que eu errei mesmo?
+ST: ok
+
+@80 fala id=11493 locutor=京介 alinh=id
+JP: 黒猫からか……
+EN: Kyousuke「It's from Kuroneko...」
+HB: Kyousuke「É de Kuroneko...」
+ES: 「Es de Kuroneko...」
+PT: É da Kuroneko...
+ST: ok
+
+@86 fala id=4486 locutor=黒猫 alinh=id
+JP: いつまで私を待たせるつもりかしら？　下男の分際で、いい度胸をしているわね？
+EN: Kuroneko「How much longer will you make me wait? You're＿just a manservant and you have that kind of nerve?」
+HB: Kuroneko「Quanto tempo mais você vai me fazer esperar?＿Você é apenas um servo e tem esse tipo de coragem?」
+ES: 「¿Cuánto tiempo más me harás esperar? Solo eres un criado＿y ¿tienes ese descaro?」
+PT: Até quando pretende me fazer esperar? Um mero criado com tamanha ousadia, hein?
+NT: 下男 = criado (Kuroneko tratando Kyousuke como servo).
+ST: ok
+
+@87 fala id=4487 locutor=黒猫 alinh=id
+JP: ………………教室で待ってるから
+EN: Kuroneko「...I'm waiting at the classroom.」
+HB: Kuroneko「...Estou esperando na sala de aula.」
+ES: 「...Estoy esperando en el salón de clases.」
+PT: ..................Estou esperando na sala de aula.
+ST: ok
+
+@88 fala id=11494 locutor=京介 alinh=id
+JP: ……すみませんでした
+EN: Kyousuke「...I'm sorry.」
+HB: Kyousuke「...Desculpe.」
+ES: 「...Lo siento.」
+PT: ......Desculpa.
+ST: ok
+
+@101 narracao id=7744 alinh=id
+JP: って、もう来てんのかよ？　……ちくしょう、出遅れたか……
+EN: So she's already here? ...Damn, so I'm late...
+HB: Então ela já está aqui? ...Droga, estou atrasado...
+ES: ¿Así que ya está aquí? ...Maldición, así que llegué tarde...
+PT: Ela já tá aqui? ......Droga, me atrasei...
+ST: ok
+
+@106 fala id=4488 locutor=黒猫 alinh=id
+JP: あら、随分早いじゃない
+EN: Kuroneko「Oh my, you're surprisingly fast.」
+HB: Kuroneko「Nossa, você é surpreendentemente rápido.」
+ES: 「Vaya, eres sorprendentemente rápido.」
+PT: Ora, chegou bem rápido.
+ST: ok
+
+@107 fala id=11495 locutor=京介 alinh=id
+JP: そりゃこっちの台詞だっての。俺だって、早く来たつもりだったんだけどな？
+EN: Kyousuke「That's my line. I actually thought of coming earlier.」
+HB: Kyousuke「Essa é a minha fala. Na verdade, pensei em vir＿mais cedo.」
+ES: 「Esa es mi línea. En realidad pensé en venir más temprano.」
+PT: Isso digo eu. Eu também achei que tinha chegado cedo.
+ST: ok
+
+@113 fala id=4489 locutor=黒猫 alinh=id
+JP: 誘ったのはこちらよ？　早く来るのは当然じゃない
+EN: Kuroneko「I'm the one who invited you here, remember? It's a＿given that I'll be here earlier.」
+HB: Kuroneko「Fui eu que te convidei aqui, lembra? É certo que＿estarei aqui mais cedo.」
+ES: 「Soy yo quien te invitó aquí, ¿recuerdas? Es un hecho＿que llegaré antes.」
+PT: Quem convidou fui eu, não? É natural chegar cedo.
+ST: ok
+
+@114 fala id=11496 locutor=京介 alinh=id
+JP: くそっ、おまえより早く来て、待ってるつもりだったんだが……
+EN: Kyousuke「Damn, I thought of being earlier than you, then wait＿for you a little...」
+HB: Kyousuke「Droga, pensei em chegar mais cedo que você,＿depois esperar um pouco por você...」
+ES: 「Maldición, pensé en llegar antes que tú, y luego esperarte＿un poco...」
+PT: Droga, eu queria chegar antes de você e ficar esperando...
+ST: ok
+
+@120 fala id=4490 locutor=黒猫 alinh=id
+JP: あら、殊勝な心がけね？
+EN: Kuroneko「Oh, your intention is admirable.」
+HB: Kuroneko「Oh, sua intenção é admirável.」
+ES: 「Oh, tu intención es admirable.」
+PT: Ora, que atitude louvável.
+ST: ok
+
+@121 fala id=11497 locutor=京介 alinh=id
+JP: 夏休みはしばらく、おまえのために使うって決めたからな。だから、やる気ぐらいは見せようと思ったんだよ
+EN: Kyousuke「I decided to spend my summer vacation for your＿sake. That's why I wanted to show you my＿determination.」
+HB: Kyousuke「Decidi passar minhas férias de verão por sua causa.＿É por isso que eu queria mostrar a você minha＿determinação.」
+ES: 「Decidí pasar mis vacaciones de verano por tu bien. Por eso＿quería mostrarte mi determinación.」
+PT: Eu decidi que, por um tempo, as férias vão ser pra você. Então quis pelo menos mostrar disposição.
+ST: ok
+
+@127 fala id=4491 locutor=黒猫 alinh=id
+JP: ……そう
+EN: Kuroneko「...Is that so.」
+HB: Kuroneko「...É verdade.」
+ES: 「...¿En serio.」
+PT: ......Entendo.
+ST: ok
+
+@133 fala id=4492 locutor=黒猫 alinh=id
+JP: なら……私の足を引っ張らないよう、せいぜい頑張ることね
+EN: Kuroneko「Well then... then don't slow me down and try your＿very best.」
+HB: Kuroneko「Bem, então... não me atrapalhe e dê o seu melhor.」
+ES: 「Bueno entonces... entonces no me retrases y da lo mejor＿de ti.」
+PT: Então... esforce-se ao máximo para não me atrapalhar.
+ST: ok
+
+@134 fala id=11498 locutor=京介 alinh=id
+JP: おう、任せとけ
+EN: Kyousuke「Yeah, leave it to me.」
+HB: Kyousuke「Sim, deixe comigo.」
+ES: 「Sí, déjamelo a mí.」
+PT: Tá, pode deixar.
+ST: ok
+
+@155 fala id=4493 locutor=黒猫 alinh=id
+JP: さて、それじゃあまずは、あなたにしてもらう作業の説明から始めたいのだけど……
+EN: Kuroneko「Well then, allow me to explain to you which areas＿you need to take note...」
+HB: Kuroneko「Então, permita-me explicar-lhe quais as áreas que＿você precisa tomar nota...」
+ES: 「Bueno entonces, permíteme explicarte las áreas que debes＿tener en cuenta...」
+PT: Bem, então, quero começar explicando o trabalho que você vai fazer...
+ST: ok
+
+@156 fala id=11499 locutor=京介 alinh=id
+JP: おう……って、だけどよ
+EN: Kyousuke「Yeah... Wait, about that.」
+HB: Kyousuke「Sim... Espere, sobre isso.」
+ES: 「Sí... Espera, sobre eso.」
+PT: Tá... peraí, mas...
+ST: ok
+
+@162 fala id=4494 locutor=黒猫 alinh=id
+JP: どうかしたかしら？
+EN: Kuroneko「What's wrong?」
+HB: Kuroneko「O que foi?」
+ES: 「¿Qué pasa?」
+PT: O que houve?
+ST: ok
+
+@163 fala id=11500 locutor=京介 alinh=id
+JP: ここ、暑くないか？　おまえ、大丈夫なの？
+EN: Kyousuke「Isn't it a little warm here? Are you all right?」
+HB: Kyousuke「Não está um pouco quente aqui? Você está bem?」
+ES: 「¿No hace un poco de calor aquí? ¿Estás bien?」
+PT: Aqui não tá quente? Você tá bem?
+ST: ok
+
+@169 fala id=4495 locutor=黒猫 alinh=id
+JP: 問題ないわ。暑さには、慣れているから
+EN: Kuroneko「I'm fine. I'm already used to this heat.」
+HB: Kuroneko「Estou bem. Já estou acostumada com esse calor.」
+ES: 「Estoy bien. Ya estoy acostumbrada a este calor.」
+PT: Sem problemas. Estou acostumada ao calor.
+ST: ok
+
+@170 fala id=11501 locutor=京介 alinh=id
+JP: でもおまえ、倒れたばっかだろ？　また、倒れたら……
+EN: Kyousuke「But, didn't you collapse not too long ago? What if＿that happened again...」
+HB: Kyousuke「Mas, você não desmaiou não faz muito tempo?＿E se isso acontecesse novamente...」
+ES: 「Pero, ¿no te desmayaste hace no mucho? ¿Qué pasaría＿si ocurriera de nuevo...」
+PT: Mas você acabou de desmaiar, né? Se cair de novo...
+ST: ok
+
+@176 fala id=4496 locutor=黒猫 alinh=id
+JP: あれはただの寝不足だから、もう大丈夫……と言っても、あなたは安心しないのでしょうね
+EN: Kuroneko「That's just lack of sleep, I'm fine now... Still, you＿won't be relieved even if I said that, right?」
+HB: Kuroneko「Isso é só falta de sono, estou bem agora...＿Ainda assim, você não ficará aliviado mesmo＿se eu disser isso, certo?」
+ES: 「Eso fue solo falta de sueño, ahora estoy bien... Aún así,＿no te sentirás aliviado aunque lo diga, ¿verdad?」
+PT: Aquilo foi só falta de sono, já estou bem... mesmo que eu diga isso, você não vai ficar tranquilo, não é?
+ST: ok
+
+@177 fala id=11502 locutor=京介 alinh=id
+JP: ああ、当然だ
+EN: Kyousuke「Yeah, of course.」
+HB: Kyousuke「Sim claro.」
+ES: 「Sí, por supuesto.」
+PT: É, claro que não.
+ST: ok
+
+@183 fala id=4497 locutor=黒猫 alinh=id
+JP: だけど現に他に場所がないのよ。あなた、ここ以外で、どこかいい場所を知っているのかしら？
+EN: Kuroneko「But there isn't anywhere else suitable. Do you know＿of other good places besides here?」
+HB: Kuroneko「Mas não há nenhum outro lugar adequado.＿Você conhece outros lugares bons além daqui?」
+ES: 「Pero no hay otro lugar adecuado. ¿Conoces otros buenos＿lugares además de este?」
+PT: Mas, na prática, não há outro lugar. Você conhece algum lugar bom além daqui?
+ST: ok
+
+@184 fala id=11503 locutor=京介 alinh=id
+JP: ……俺の部屋とか？
+EN: Kyousuke「...What about my house?」
+HB: Kyousuke「...E a minha casa?」
+ES: 「...¿Qué tal mi casa?」
+PT: ......O meu quarto?
+ST: ok
+
+@186 fala id=4498 locutor=黒猫 alinh=id
+JP: あなたの妹がいるのに？
+EN: Kuroneko「But with your sister over there?」
+HB: Kuroneko「Mas com sua irmã lá?」
+ES: 「¿Pero con tu hermana por ahí?」
+PT: Com a sua irmã lá?
+ST: ok
+
+@187 fala id=11504 locutor=京介 alinh=id
+JP: あー……
+EN: Kyousuke「Ah...」
+HB: Kyousuke「Ah...」
+ES: 「Ah...」
+PT: Ah...
+ST: ok
+
+@188 narracao id=7745 alinh=id
+JP: おまえら、ぜってぇケンカするもんな。じゃあ他には……
+EN: The two of you would certainly quarrel. What about＿other places...
+HB: Vocês duas certamente brigariam.＿E quanto aos outros lugares...
+ES: Ustedes dos seguramente se pelearían. ¿Qué tal otros lugares...
+PT: Vocês duas iam brigar, com certeza. Então outro lugar...
+ST: ok
+
+@190 fala id=4499 locutor=黒猫 alinh=id
+JP: ないでしょう？　自由に話せて、お金もかからない場所と言うのは、とても貴重なのよ
+EN: Kuroneko「Nowhere, right? A place where we can speak freely＿and spend no money at is extremely valuable.」
+HB: Kuroneko「Em nenhum lugar, certo? Um lugar onde podemos falar＿livremente e onde não gastamos dinheiro é＿extremamente valioso.」
+ES: 「¿Ningún lugar, verdad? Un lugar donde podamos hablar＿libremente y no gastar dinero es extremadamente valioso.」
+PT: Não há, não é? Um lugar onde se pode conversar à vontade e sem gastar dinheiro é muito precioso.
+ST: ok
+
+@191 narracao id=7746 alinh=id
+JP: でもなあ……？　黒猫の体調、また悪くなったらイヤだし……
+EN: Even so... What if her physical condition turns for＿the worse...
+HB: Mesmo assim... E se a condição física dela piorar...
+ES: Aun así... ¿Qué pasaría si su condición física empeora...
+PT: Mas... se a saúde da Kuroneko piorar de novo...
+ST: ok
+
+@192 narracao id=7747 alinh=id
+JP: 教室にはエアコンがあるんだけど、勝手に使えねえんだよなあ……
+EN: The classroom has an air-conditioning system, but＿we can't turn it on as we please...
+HB: A sala de aula tem um sistema de ar condicionado,＿mas não podemos ligá-lo como queremos...
+ES: El salón de clases tiene aire acondicionado, pero no podemos＿encenderlo como queramos...
+PT: A sala tem ar-condicionado, mas não dá pra usar por conta própria...
+ST: ok
+
+@193 narracao id=7748 alinh=id
+JP: 他に涼しい場所ってどっかねえのかよ……？
+EN: Aren't there any other cooler places...?
+HB: Não há outros lugares mais frescos...?
+ES: ¿No hay otros lugares más frescos...?
+PT: Não tem outro lugar fresco...?
+ST: ok
+
+@194 fala id=11505 locutor=京介 alinh=id
+JP: 可能性の一つとして……だ
+EN: Kyousuke「There's still one possible place... though.」
+HB: Kyousuke「Ainda há um lugar possível... no entanto.」
+ES: 「Todavía hay un lugar posible... aunque.」
+PT: Uma possibilidade... seria...
+ST: ok
+
+@200 fala id=4500 locutor=黒猫 alinh=id
+JP: 聞いてあげる
+EN: Kuroneko「I'm listening.」
+HB: Kuroneko「Estou ouvindo.」
+ES: 「Te escucho.」
+PT: Pode falar.
+ST: ok
+
+@201 fala id=11506 locutor=京介 alinh=id
+JP: おまえの家はどうだ？
+EN: Kyousuke「How about your house?」
+HB: Kyousuke「Que tal sua casa?」
+ES: 「¿Qué tal tu casa?」
+PT: Que tal a sua casa?
+ST: ok
+
+@203 fala locutor=黒猫 alinh=seq
+JP: ……………………
+EN: Kuroneko「............」
+HB: Kuroneko「............」
+ES: 「............」
+PT: ..............................
+ST: ok
+
+@209 fala id=4501 locutor=黒猫 alinh=id
+JP: 急に何を言い出すのかと思えば……駄目よ
+EN: Kuroneko「And here I was wondering about what you were＿going to suggest so suddenly... it can't be done.」
+HB: Kuroneko「E aqui eu estava me perguntando o que você ia＿sugerir tão repentinamente...＿que não pode ser feito.」
+ES: 「Y aquí estaba yo preguntándome qué ibas a sugerir tan＿de repente... no se puede hacer.」
+PT: Eu me perguntava o que você ia dizer do nada... não pode.
+ST: ok
+
+@210 fala id=11507 locutor=京介 alinh=id
+JP: なんで？　なにか問題あるのか？
+EN: Kyousuke「Why? Is there a problem?」
+HB: Kyousuke「Por quê? Há algum problema?」
+ES: 「¿Por qué? ¿Hay algún problema?」
+PT: Por quê? Tem algum problema?
+ST: ok
+
+@216 fala id=4502 locutor=黒猫 alinh=id
+JP: あるに決まっているでしょう？　どうしてあなたを家に上げないといけないの？
+EN: Kuroneko「I'm sure there's a problem. Why must you absolutely＿come to my house?」
+HB: Kuroneko「Tenho certeza de que há um problema. Por que você＿tem absolutamente que vir à minha casa?」
+ES: 「Estoy segura de que hay un problema. ¿Por qué debes venir＿absolutamente a mi casa?」
+PT: É claro que tem, não? Por que eu teria que deixar você entrar na minha casa?
+ST: ok
+
+@217 fala id=11508 locutor=京介 alinh=id
+JP: おまえをこの暑い教室で作業させないためだ
+EN: Kyousuke「Because I won't let you work in this hot classroom.」
+HB: Kyousuke「Porque não vou deixar você trabalhar nesta＿sala de aula quente.」
+ES: 「Porque no dejaré que trabajes en este salón caluroso.」
+PT: Pra você não trabalhar nesta sala quente.
+ST: ok
+
+@219 fala id=4503 locutor=黒猫 alinh=id
+JP: 他には？
+EN: Kuroneko「Besides that?」
+HB: Kuroneko「Além disso?」
+ES: 「¿Además de eso?」
+PT: Mais algum?
+ST: ok
+
+@220 fala id=11509 locutor=京介 alinh=id
+JP: 理由なんて、そんだけで十分だろ。おまえの体のこと以外に、どんな理由がいるってんだよ？
+EN: Kyousuke「This reason is enough, right? Besides your health,＿what other reason should there be?」
+HB: Kyousuke「Esse motivo é suficiente, certo? Além de sua saúde,＿que outro motivo deveria haver?」
+ES: 「¿Esta razón no es suficiente? Aparte de tu salud, ¿qué otra＿razón debería haber?」
+PT: Esse motivo já basta, né? Além da sua saúde, que outro motivo precisa?
+ST: ok
+
+@226 fala id=4504 locutor=黒猫 alinh=id
+JP: まっ……まったく……もう少し、言い繕うということを覚えたらどうかしら、あなたは？
+EN: Kuroneko「G-Good grief... Can't you speak with a little more＿reservation?」
+HB: Kuroneko「Minha Nossa... Você não pode falar com um pouco＿mais de reserva?」
+ES: 「P-Por Dios... ¿No puedes hablar con un poco más＿de reserva?」
+PT: F... francamente... que tal aprender a disfarçar um pouco?
+ST: ok
+
+@227 fala id=11510 locutor=京介 alinh=id
+JP: そういうの苦手なんだよ、俺は
+EN: Kyousuke「I'm not too good with that.」
+HB: Kyousuke「Eu não sou muito bom com isso.」
+ES: 「No soy muy bueno con eso.」
+PT: Eu não sou bom com isso.
+ST: ok
+
+@229 fala id=4505 locutor=黒猫 alinh=id
+JP: 私の家に入りたいということに、他意はないのかしら？
+EN: Kuroneko「Do you have any ulterior motives for wanting to go＿to my house?」
+HB: Kuroneko「Você tem algum motivo oculto para querer ir à＿minha casa?」
+ES: 「¿Tienes segundas intenciones para querer ir a mi casa?」
+PT: Não há segundas intenções em querer entrar na minha casa?
+ST: ok
+
+@230 fala id=11511 locutor=京介 alinh=id
+JP: 他意って？
+EN: Kyousuke「Ulterior motives?」
+HB: Kyousuke「Segundas intenções?」
+ES: 「¿¿Segundas intenciones?」
+PT: Segundas intenções?
+ST: ok
+
+@232 fala id=4506 locutor=黒猫 alinh=id
+JP: そ、それは……
+EN: Kuroneko「T-That being...」
+HB: Kuroneko「I-Isso sendo...」
+ES: 「E-Eso sería...」
+PT: I-isso é...
+ST: ok
+
+@233 fala id=11512 locutor=京介 alinh=id
+JP: 何度でも言うけど、俺はおまえの体を心配してるだけだ
+EN: Kyousuke「I've said it many times. I'm only worried about your＿health.」
+HB: Kyousuke「Eu já disse isso muitas vezes. Só estou preocupado＿com a sua saúde.」
+ES: 「Lo he dicho muchas veces. Solo me preocupa tu salud.」
+PT: Repito quantas vezes for preciso: eu só tô preocupado com a sua saúde.
+ST: ok
+
+@234 fala id=11513 locutor=京介 alinh=id
+JP: 一回目の前で倒れられてるこっちの身にもなってみろ。あのときは本当にヒヤヒヤさせやがって……
+EN: Kyousuke「How about I try collapsing in front of you. It really＿scared me that time...」
+HB: Kyousuke「Que tal eu tentar desmaiar na sua frente.＿Realmente me assustou daquela vez...」
+ES: 「¿Qué tal si me desmayo frente a ti? Realmente me asustó＿esa vez...」
+PT: Se coloca no meu lugar: você desmaiou bem na minha frente uma vez. Naquela hora você me deu um susto de verdade...
+NT: EN errou; JP: ponha-se no lugar de quem viu alguém desmaiar na frente.
+ST: ok
+
+@240 fala id=4507 locutor=黒猫 alinh=id
+JP: ……先輩
+EN: Kuroneko「...Senpai.」
+HB: Kuroneko「...Senpai.」
+ES: 「...Senpai.」
+PT: ......Senpai.
+ST: ok
+
+@241 fala id=11514 locutor=京介 alinh=id
+JP: だから、おまえの部屋で作業をしよう
+EN: Kyousuke「That's why, we'll work at your house.」
+HB: Kyousuke「Por isso, vamos trabalhar em sua casa.」
+ES: 「Por eso, trabajaremos en tu casa.」
+PT: Por isso, vamos trabalhar no seu quarto.
+ST: ok
+
+@247 fala id=4508 locutor=黒猫 alinh=id
+JP: ……わかったわ
+EN: Kuroneko「...Fine.」
+HB: Kuroneko「...Está bem..」
+ES: 「...Está bien.」
+PT: ......Está bem.
+ST: ok
+
+@248 fala id=11515 locutor=京介 alinh=id
+JP: おまえの部屋も見たいしな
+EN: Kyousuke「I also want to take a look at your room.」
+HB: Kyousuke「Também quero dar uma olhada em seu quarto.」
+ES: 「También quiero echar un vistazo a tu habitación.」
+PT: E também quero ver o seu quarto.
+ST: ok
+
+@250 fala id=4509 locutor=黒猫 alinh=id
+JP: ……いきなり台無しね
+EN: Kuroneko「...And you've just ruined it.」
+HB: Kuroneko「...E você acabou de arruinar tudo.」
+ES: 「...Y acabas de arruinarlo.」
+PT: ......Estragou tudo de repente.
+ST: ok

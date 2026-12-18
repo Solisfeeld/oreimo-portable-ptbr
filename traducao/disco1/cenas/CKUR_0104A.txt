@@ -1,0 +1,310 @@
+# CENA CKUR_0104A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・父との会話
+EN: Kuroneko Route · The Discussion with Dad
+HB: Rota Kuroneko · A discussão com o pai
+ES: Ruta de Kuroneko · La Conversación Con Papá
+PT: Rota Kuroneko · Conversa com o pai
+ST: ok
+
+@17 fala id=1059 locutor=大介 alinh=id
+JP: 京介
+EN: Daisuke「Kyousuke.」
+HB: Daisuke「Kyousuke.」
+ES: 「Kyousuke.」
+PT: Kyousuke.
+ST: ok
+
+@18 fala id=11351 locutor=京介 alinh=id
+JP: え？
+EN: Kyousuke「Huh?」
+HB: Kyousuke「Hã?」
+ES: 「¿Huh?」
+PT: Hã?
+ST: ok
+
+@19 fala id=1060 locutor=大介 alinh=id
+JP: おまえ……彼女ができたそうだな？
+EN: Daisuke「Have you... gotten yourself a girlfriend?」
+HB: Daisuke「Você... arrumou uma namorada?」
+ES: 「¿Has... conseguido una novia?」
+PT: Você... arrumou uma namorada, pelo que ouvi?
+ST: ok
+
+@21 fala id=11352 locutor=京介 alinh=id
+JP: はあっ！？
+EN: Kyousuke「Huh?!」
+HB: Kyousuke「Hã?!」
+ES: 「¡¿Huh?!」
+PT: Hãaa!?
+ST: ok
+
+@23 narracao id=7676 alinh=id
+JP: い、いきなり何を言い出すんだこの人は……！
+EN: W-What does he think he's asking?!
+HB: O-O que ele pensa que está perguntando?!
+ES: ¿Q-Qué se cree que está preguntando?!
+PT: O-o que esse homem tá dizendo do nada...!
+ST: ok
+
+@25 fala id=1061 locutor=大介 alinh=id
+JP: 母さんから聞いたぞ。最近、おまえが彼女を家に連れてくるようになった、と
+EN: Daisuke「I've heard from your mother. You have been＿bringing your girlfriend home recently.」
+HB: Daisuke「Eu ouvi de sua mãe. Você trouxe sua namorada para＿casa recentemente.」
+ES: 「Escuché de tu madre. Has estado trayendo a tu novia a casa＿últimamente.」
+PT: Sua mãe me contou. Que ultimamente você tem trazido a namorada para casa.
+ST: ok
+
+@26 narracao id=7677 alinh=id
+JP: 黒猫のことか……ッ！？
+EN: Is he talking about Kuroneko...!?
+HB: Ele está falando sobre Kuroneko...!?
+ES: ¿Está hablando de Kuroneko...!?
+PT: Ele tá falando da Kuroneko...!?
+ST: ok
+
+@27 fala id=11353 locutor=京介 alinh=id
+JP: いや、あれは、その……ゲーム作りの手伝いとか……
+EN: Kyousuke「N-No, that's, uh... I'm just helping her with making a＿game...」
+HB: Kyousuke「N-Não, isso é, uh... Estou apenas ajudando-a a＿fazer um jogo...」
+ES: 「N-No, eso es, uh... Solo la estoy ayudando a hacer＿un juego...」
+PT: Não, aquilo, é que... eu tava ajudando a fazer um jogo...
+ST: ok
+
+@28 narracao id=7678 alinh=id
+JP: 口軽いよお袋ぉ～～っ。しかもお袋のヤツ、勘違いしたまま親父に伝えやがって……
+EN: My Mom's so loose-lipped... And moreover, her＿misunderstanding led to her telling Dad...
+HB: Minha mãe é tão boca aberta... E além disso,＿o mal-entendido dela a levou a dizer ao pai...
+ES: Mi Mamá es tan bocona... Y además, su malentendido la llevó＿a contarle a Papá...
+PT: Que boca solta, mãe~~. E ainda contou pro pai entendendo tudo errado...
+ST: ok
+
+@30 fala id=1062 locutor=大介 alinh=id
+JP: 最近ぴたりと来なくなった、とも聞いた
+EN: Daisuke「I've also heard she hasn't been here lately.」
+HB: Daisuke「Também ouvi dizer que ela não tem estado aqui＿ultimamente.」
+ES: 「También escuché que no ha estado aquí últimamente.」
+PT: Também me disseram que ultimamente ela não tem vindo mais.
+ST: ok
+
+@31 fala id=11354 locutor=京介 alinh=id
+JP: う゛っ……
+EN: Kyousuke「Urk...」
+HB: Kyousuke「Urk...」
+ES: 「Urk...」
+PT: Urgh...
+ST: ok
+
+@32 fala id=1063 locutor=大介 alinh=id
+JP: 喧嘩でもしたのか？
+EN: Daisuke「Have you two quarreled?」
+HB: Daisuke「Vocês dois brigaram?」
+ES: 「¿Ustedes dos se pelearon?」
+PT: Brigaram?
+ST: ok
+
+@33 fala id=11355 locutor=京介 alinh=id
+JP: まあ……な
+EN: Kyousuke「You... could say that.」
+HB: Kyousuke「Você... poderia dizer que sim.」
+ES: 「Se... podría decir eso.」
+PT: Bom... mais ou menos.
+ST: ok
+
+@35 narracao id=7679 alinh=id
+JP: 勘違いされているのはマズイが、親父に相談してみるのもいいかもしれない
+EN: Although this misunderstanding isn't really great, it＿doesn't seem bad discussing this with Dad.
+HB: Embora esse mal-entendido não seja realmente＿grande, não parece ruim discutir isso com o pai.
+ES: Aunque este malentendido no es realmente genial, no parece＿malo discutir esto con Papá.
+PT: O mal-entendido é um problema, mas talvez seja bom pedir conselho pro meu pai.
+ST: ok
+
+@37 fala id=11356 locutor=京介 alinh=id
+JP: あいつが何を考えてるのか……わからなくてさ。ちょっと困ってる
+EN: Kyousuke「I don't have the slightest idea what she's thinking,＿so I'm in a bit of a pinch.」
+HB: Kyousuke「Não tenho a menor ideia do que ela está＿pensando, então estou em apuros.」
+ES: 「No tengo la menor idea de lo que ella está pensando, así＿que estoy en un pequeño aprieto.」
+PT: Eu não... entendo o que ela pensa. Tô meio perdido.
+ST: ok
+
+@38 fala id=1064 locutor=大介 alinh=id
+JP: そうか
+EN: Daisuke「I see」
+HB: Daisuke「Entendo.」
+ES: 「Ya veo」
+PT: Entendo.
+ST: ok
+
+@39 fala locutor=大介 alinh=seq
+JP: …………
+EN: Daisuke「.........」
+HB: Daisuke「.........」
+ES: 「.........」
+PT: ............
+ST: ok
+
+@41 fala id=1065 locutor=大介 alinh=id
+JP: おまえは俺に似て、不器用だからな
+EN: Daisuke「You're like me, socially awkward.」
+HB: Daisuke「Você é como eu, socialmente desajeitado.」
+ES: 「Eres como yo, socialmente torpe.」
+PT: Você puxou a mim: é desajeitado.
+ST: ok
+
+@42 narracao id=7680 alinh=id
+JP: そうみたいだ
+EN: Seems like it.
+HB: Parece que sim.
+ES: Parece que sí.
+PT: Parece que sim.
+ST: ok
+
+@44 fala id=1066 locutor=大介 alinh=id
+JP: コホン……すれ違いなどというものは、誰と誰の間にだって起こるものだ
+EN: Daisuke「*cough*... To cross paths with one another is＿something that can happen to anyone.」
+HB: Daisuke「*tosse*... Cruzar caminhos uns com os outros é＿algo que pode acontecer com qualquer um.」
+ES: 「*tose*... Cruzar caminos el uno con el otro es algo que le＿puede pasar a cualquiera.」
+PT: Hum, hum... desencontros acontecem entre quaisquer pessoas.
+ST: ok
+
+@46 fala id=1067 locutor=大介 alinh=id
+JP: そして、それは容易く、喧嘩の原因になる
+EN: Daisuke「Also, this will easily become the cause for clashes＿and quarrels.」
+HB: Daisuke「Além disso, isso facilmente se tornará motivo de＿confrontos e brigas.」
+ES: 「Además, esto fácilmente se convertirá en la causa＿de choques y peleas.」
+PT: E viram motivo de briga com facilidade.
+ST: ok
+
+@47 fala id=11357 locutor=京介 alinh=id
+JP: 親父がお袋と喧嘩してるところなんて、見たことないけど……
+EN: Kyousuke「Although I haven't seen you and Mom quarrel＿before...」
+HB: Kyousuke「Embora eu nunca tenha visto você e mamãe brigando＿antes...」
+ES: 「Aunque nunca los he visto a ti y a Mamá peleando...」
+PT: Eu nunca vi você brigar com a mãe, mas...
+ST: ok
+
+@49 fala id=1068 locutor=大介 alinh=id
+JP: 見せないようにしていただけだ
+EN: Daisuke「That's just because we don't let you see.」
+HB: Daisuke「Isso é só porque não deixamos você ver.」
+ES: 「Eso es solo porque no te dejamos verlo.」
+PT: Só porque não deixamos você ver.
+ST: ok
+
+@51 fala id=1069 locutor=大介 alinh=id
+JP: 俺もおまえのことは言えん。いまだに母さんが何を言っているのか、わからなくなることがよくあるしな
+EN: Daisuke「I'm like what you said earlier. Even now, there are＿times when I don't understand what your mother＿is going on about.」
+HB: Daisuke「Eu sou como o que disse antes. Mesmo agora, há＿momentos em que eu não entendo o que sua mãe está＿falando.」
+ES: 「Soy como lo que dijiste antes. Incluso ahora, hay＿momentos en los que no entiendo de qué está hablando＿tu madre.」
+PT: Eu também não posso falar de você. Até hoje, muitas vezes não entendo o que sua mãe está dizendo.
+ST: ok
+
+@52 fala id=1070 locutor=大介 alinh=id
+JP: 相手が何故怒っているのかわからない。何が不満なのかわからない。何を考えているのか──わからない
+EN: Daisuke「Not knowing what the other is angry about. Not＿knowing what the other is unhappy about. Not＿knowing what the other is... thinking about.」
+HB: Daisuke「Não saber do que o outro está com raiva. Não saber＿porque o outro está insatisfeito. Não saber o que＿o outro está... pensando sobre.」
+ES: 「No saber de qué está enojada la otra persona. No saber＿de qué está descontenta. No saber qué está... pensando.」
+PT: Não entender por que o outro está bravo. Não entender do que está insatisfeito. Não entender o que está pensando.
+ST: ok
+
+@53 fala id=1071 locutor=大介 alinh=id
+JP: 相手を大事にしようとすればするほど、予想外の言動に振り回されて、余裕などなくなってしまう
+EN: Daisuke「The more you're concerned about the other party,＿all the more easier for your actions and words to＿hurt them.」
+HB: Daisuke「Quanto mais você se preocupa com a outra parte,＿mais facilmente suas ações e palavras a machucam.」
+ES: 「Cuanto más te preocupas por la otra parte, más fácil es＿que tus acciones y palabras la lastimen.」
+PT: Quanto mais se tenta cuidar do outro, mais se é sacudido por palavras e atitudes inesperadas, e perde-se o controle.
+NT: EN distorceu; JP: quanto mais se valoriza o outro, mais se é sacudido pelo inesperado.
+ST: ok
+
+@54 fala id=11358 locutor=京介 alinh=id
+JP: そういうときって……どうすりゃいいんだ？
+EN: Kyousuke「In situations like that... what should I do?」
+HB: Kyousuke「Em situações como essa... o que devo fazer?」
+ES: 「En situaciones así... ¿qué debería hacer?」
+PT: E numa hora dessas... o que eu faço?
+ST: ok
+
+@56 fala id=1072 locutor=大介 alinh=id
+JP: 難しいな、唯一正しい答えなどない。自分で考え、良かれと思うことをやるしかあるまい
+EN: Daisuke「It's hard to say, there isn't a standard answer for＿that. All you can do is to think about it seriously,＿and take the action you think is the best.」
+HB: Daisuke「É difícil dizer, não há uma resposta padrão para＿isso. Tudo o que você pode fazer é pensar seriamente＿e tomar a atitude que achar melhor.」
+ES: 「Es difícil de decir, no hay una respuesta estándar para eso.＿Todo lo que puedes hacer es pensarlo seriamente, y tomar＿la acción que creas que es la mejor.」
+PT: É difícil. Não existe uma única resposta certa. Não há outro jeito senão pensar por conta própria e fazer o que se julgar melhor.
+ST: ok
+
+@58 fala id=1073 locutor=大介 alinh=id
+JP: 京介、間違っても『うまくやろう』などと思うな。俺たちには無理だ
+EN: Daisuke「Kyousuke, don't think about "being successful". It's＿impossible for us.」
+HB: Daisuke「Kyousuke, não pense em "ser bem sucedido".＿Isso é impossível para nós.」
+ES: 「Kyousuke, no pienses en «tener éxito». Es imposible＿para nosotros.」
+PT: Kyousuke, nem pense em "fazer tudo direitinho". Para nós, é impossível.
+ST: ok
+
+@59 fala id=11359 locutor=京介 alinh=id
+JP: 無理すか
+EN: Kyousuke「Impossible?」
+HB: Kyousuke「Impossível?」
+ES: 「¿Imposible?」
+PT: Impossível, é?
+ST: ok
+
+@61 fala id=1074 locutor=大介 alinh=id
+JP: ああ。だが、おまえには、おまえのやり方がある。いつか俺に見せたようにな
+EN: Daisuke「Yes. However, even you have your own way of doing＿things, so allow me to take a look at it sometime.」
+HB: Daisuke「Sim. No entanto, até você tem sua própria maneira＿de fazer as coisas, então permita-me dar uma olhada＿nisso algum dia.」
+ES: 「Sí. Sin embargo, incluso tú tienes tu propia manera de＿hacer las cosas, así que permíteme verla en algún momento.」
+PT: Sim. Mas você tem o seu jeito. Como o que me mostrou uma vez.
+NT: EN errou; JP: いつか俺に見せたように = como o que você me mostrou uma vez (o confronto pelo hobby da Kirino no original).
+ST: ok
+
+@62 narracao id=7681 alinh=id
+JP: …………あれは、もう二度とやりたくないぞ
+EN: ...I don't want to have this situation twice.
+HB: ...Eu não quero passar por essa situação duas vezes.
+ES: ...No quiero tener esta situación dos veces.
+PT: ............Aquilo, eu não quero fazer nunca mais.
+ST: ok
+
+@64 fala id=1075 locutor=大介 alinh=id
+JP: 不器用なりに、できることをやってみろ
+EN: Daisuke「Even the useless can do something if they put＿effort in it.」
+HB: Daisuke「Até mesmo os inúteis podem fazer algo se se＿esforçarem para isso.」
+ES: 「Incluso el inútil puede hacer algo si le pone esfuerzo.」
+PT: Desajeitado como é, faça o que puder.
+NT: EN errou; JP: 不器用なりに = do seu jeito desajeitado.
+ST: ok
+
+@65 fala id=11360 locutor=京介 alinh=id
+JP: わかった。やってみるよ、親父
+EN: Kyousuke「I get it, I'll give it a try, Dad.」
+HB: Kyousuke「Entendi, vou tentar, pai.」
+ES: 「Lo entiendo, lo intentaré, Papá.」
+PT: Tá bom. Vou tentar, pai.
+ST: ok
+
+@66 fala id=1076 locutor=大介 alinh=id
+JP: そうか
+EN: Daisuke「I see.」
+HB: Daisuke「Entendo.」
+ES: 「Ya veo.」
+PT: Entendo.
+ST: ok
+
+@68 fala id=1077 locutor=大介 alinh=id
+JP: うまく仲直りできたら、俺たちに紹介してくれ。楽しみにしているぞ
+EN: Daisuke「If you two were to reconcile, introduce her to us. I'm＿looking forward to it.」
+HB: Daisuke「Se vocês dois se reconciliarem, apresente-a para＿nós. Estou ansioso para isso.」
+ES: 「Si ustedes dos se reconcilian, preséntala ante nosotros.＿Estoy deseándolo.」
+PT: Se fizerem as pazes, apresente-a para nós. Fico esperando.
+ST: ok
+
+@69 narracao id=7682 alinh=id
+JP: だからそれは誤解なんだって……
+EN: Like I said that's just a misunderstanding...
+HB: Como eu disse, é apenas um mal-entendido...
+ES: Como dije, eso es solo un malentendido...
+PT: Já falei que é um mal-entendido...
+NT: 27/10 auditoria (pedido do Mike): "mal-entendido" sem artigo como predicado soava truncado (mesmo caso do balão) (antes: "Já falei que é mal-entendido...")
+ST: ok

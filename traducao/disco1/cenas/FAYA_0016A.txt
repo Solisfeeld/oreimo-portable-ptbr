@@ -1,0 +1,706 @@
+# CENA FAYA_0016A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: あやせ編・あやせとデート編
+EN: Ayase Route ・ Ayase's Date Arc
+HB: Rota Ayase ・ Arco de Encontro de Ayase
+ES: Ruta de Ayase · El Arco De La Cita De Ayase
+PT: Rota Ayase · O encontro com a Ayase
+NT: reaproveitado de FAYA_0010A@1
+ST: ok
+
+@25 fala id=18027 locutor=沙織 alinh=id
+JP: あやせ氏にそこまで想ってもらえて、きりりん氏は幸せものですな
+EN: Saori「Kiririn-shi is very fortunate to have someone like＿Ayase-shi.」
+HB: Saori「Kiririn-shi tem muita sorte de ter alguém como＿Ayase-shi.」
+ES: 「Kiririn-san es muy afortunada de tener a alguien como＿Ayase-san.」
+PT: Kiririn-shi tem sorte de ser tão querida por Ayase-shi.
+ST: ok
+
+@38 fala id=558 locutor=あやせ alinh=id
+JP: そ、そんな……ことは……えへへ……
+EN: Ayase「T-That's... not true... Ehehe...」
+HB: Ayase「I-Isto... não é verdade... Ehehe...」
+ES: 「E-Eso... no es cierto... Ehehe...」
+PT: I-imagina... não é... ehehe...
+ST: ok
+
+@44 fala id=559 locutor=あやせ alinh=id
+JP: お兄さん……沙織さんって、オタクなのに、すごくいい人ですね
+EN: Ayase「Onii-san... Saori-san is quite a good person, despite＿being an otaku.」
+HB: Ayase「Onii-san... Saori-san é uma boa pessoa,＿apesar de ser uma otaku.」
+ES: 「Onii-san... Saori-san es bastante buena persona, a pesar＿de ser otaku.」
+PT: Onii-san... a Saori-san é otaku, mas é uma pessoa muito boa, não é?
+ST: ok
+
+@45 fala id=14125 locutor=京介 alinh=id
+JP: そうだろ？
+EN: Kyousuke「I know, right?」
+HB: Kyousuke「Eu sei, não é mesmo?」
+ES: 「Lo sé, ¿verdad?」
+PT: Né?
+ST: ok
+
+@46 narracao id=9387 alinh=id
+JP: 狙ったわけではなかったが──
+EN: Though I hadn't expected things to turn out like＿this.
+HB: Embora eu não esperasse que as coisas＿acabassem assim.
+ES: Aunque no había esperado que las cosas resultaran así.
+PT: Não foi de propósito, mas—
+ST: ok
+
+@47 narracao id=9388 alinh=id
+JP: あやせに桐乃の趣味をわかってもらおうと思ったら、沙織に会わせるってのは、ベストなやり方だったのかもな
+EN: But that's true, having Ayase meet up with Saori is＿probably the best way for her to learn more about＿Kirino and her hobbies.
+HB: Mas é verdade, fazer Ayase se encontrar com Saori＿é provavelmente a melhor maneira de ela aprender＿mais sobre Kirino e seus hobbies.
+ES: Pero es cierto, que Ayase se reúna con Saori es＿probablemente la mejor manera de que aprenda más sobre＿Kirino y sus aficiones.
+PT: pra Ayase entender o hobby da Kirino, apresentar a Saori talvez tenha sido o melhor caminho.
+ST: ok
+
+@48 narracao id=9389 alinh=id
+JP: かくいう俺も、沙織のおかげで、オタクへの認識を改めたところがあるし
+EN: That being said, with Saori's help we might be able＿to change Ayase's view on all things otaku.
+HB: Dito isto, com a ajuda de Saori, podemos mudar＿a visão de Ayase sobre todas as coisas otaku.
+ES: Dicho esto, con la ayuda de Saori podríamos ser capaces＿de cambiar la opinión de Ayase sobre todo lo otaku.
+PT: Aliás, eu também revi muito da minha visão sobre otakus graças à Saori.
+ST: ok
+
+@49 fala id=14126 locutor=京介 alinh=id
+JP: ありがとな、沙織
+EN: Kyousuke「Thanks, Saori.」
+HB: Kyousuke「Obrigado, Saori.」
+ES: 「Gracias, Saori.」
+PT: Valeu, Saori.
+ST: ok
+
+@55 fala id=18028 locutor=沙織 alinh=id
+JP: 拙者、まだ何もしていないでござるよ
+EN: Saori「I have yet to do anything.」
+HB: Saori「Eu ainda não fiz nada.」
+ES: 「Todavía no he hecho nada.」
+PT: Esta humilde pessoa ainda não fez nada.
+ST: ok
+
+@56 fala id=18029 locutor=沙織 alinh=id
+JP: あやせ氏、そういうことでしたら、拙者にも協力させてくだされ
+EN: Saori「In any case, Ayase-shi, would you please allow me to＿lend a hand?」
+HB: Saori「De qualquer forma, Ayase-shi, você poderia me＿permitir ajudar?」
+ES: 「En cualquier caso, Ayase-san, ¿podrías permitirme echar＿una mano?」
+PT: Ayase-shi, sendo assim, permita que esta humilde pessoa também ajude.
+ST: ok
+
+@62 fala id=560 locutor=あやせ alinh=id
+JP: えっ？
+EN: Ayase「Eh?」
+HB: Ayase「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@63 fala id=14127 locutor=京介 alinh=id
+JP: おお、そりゃいいな。あやせ、どうだ？
+EN: Kyousuke「Oh, great idea! What do you say, Ayase?」
+HB: Kyousuke「Oh, ótima ideia! O que você acha, Ayase?」
+ES: 「Oh, ¡gran idea! ¿Qué dices, Ayase?」
+PT: Ooh, boa ideia. Ayase, que tal?
+ST: ok
+
+@65 fala id=561 locutor=あやせ alinh=id
+JP: で、でも……
+EN: Ayase「B-But...」
+HB: Ayase「M-Mas...」
+ES: 「P-Pero...」
+PT: M-mas...
+NT: reaproveitado de FAYA_0002A@33
+ST: ok
+
+@66 fala id=14128 locutor=京介 alinh=id
+JP: 自慢じゃないが。アキバのことなら、俺なんかよりずっと頼りになるヤツなんだぜ
+EN: Kyousuke「I don't mean to brag but when it comes to Akiba,＿she's a lot more reliable than I am.」
+HB: Kyousuke「Não quero me gabar, mas quando se trata de Akiba,＿ela é muito mais confiável do que eu.」
+ES: 「No es por presumir, pero cuando se trata de Akiba, ella es＿mucho más confiable que yo.」
+PT: Não é pra me gabar, mas, em matéria de Akiba, ela é muito mais confiável do que eu.
+ST: ok
+
+@67 fala id=14129 locutor=京介 alinh=id
+JP: 沙織に任せておけば、間違いないよ
+EN: Kyousuke「There should be no problems if we leave things to＿Saori.」
+HB: Kyousuke「Não deve haver problemas se deixarmos as coisas＿para Saori.」
+ES: 「No debería haber problemas si dejamos las cosas en manos＿de Saori.」
+PT: Deixando com a Saori, não tem erro.
+ST: ok
+
+@69 fala id=562 locutor=あやせ alinh=id
+JP: 沙織さんのこと、信頼してるんですね
+EN: Ayase「You put a lot of faith in Saori-san.」
+HB: Ayase「Você coloca muita fé em Saori-san.」
+ES: 「Le tienes mucha confianza a Saori-san.」
+PT: Você confia muito na Saori-san, não é?
+ST: ok
+
+@70 fala id=14130 locutor=京介 alinh=id
+JP: まーな
+EN: Kyousuke「Well, yeah.」
+HB: Kyousuke「Bem, sim.」
+ES: 「Bueno, sí.」
+PT: Bom, é.
+ST: ok
+
+@72 fala id=18030 locutor=沙織 alinh=id
+JP: ………………
+EN: Saori「Hehe.」
+HB: Saori「Hehe.」
+ES: 「Jeje.」
+PT: ..................
+NT: reaproveitado de DSAO_0063T@75
+ST: ok
+
+@74 fala id=563 locutor=あやせ alinh=id
+JP: わかりました！　沙織さん、お願いします！
+EN: Ayase「Okay then! Saori-san, I'm counting on you!」
+HB: Ayase「Está bem então! Saori-san, conto com você!」
+ES: 「¡Entonces está bien! Saori-san, ¡cuento contigo!」
+PT: Entendido! Saori-san, conto com você!
+ST: ok
+
+@80 fala id=18031 locutor=沙織 alinh=id
+JP: かしこまりましたでござる！　お任せくだされ！
+EN: Saori「Understood! Leave it to me!」
+HB: Saori「Entendido! Deixe comigo!」
+ES: 「¡Entendido! ¡Déjamelo a mí!」
+PT: Entendido, deveras! Deixe comigo!
+ST: ok
+
+@81 narracao id=9390 alinh=id
+JP: それから沙織は、オタクの話を、あやせにもわかりやすいよう、面白おかしく話してくれた
+EN: As such, Saori started telling Ayase about all things＿otaku, using light and easy words.
+HB: Assim, Saori começou a contar a Ayase sobre todas＿as coisas otaku, usando palavras leves e fáceis.
+ES: Y como tal, Saori empezó a contarle a Ayase sobre todo＿lo otaku, usando palabras ligeras y fáciles.
+PT: A partir daí, a Saori contou coisas de otaku pra Ayase de um jeito divertido e fácil de entender.
+ST: ok
+
+@82 narracao id=9391 alinh=id
+JP: こりゃ……『オタク克服作戦』は、一気に前進したかもな
+EN: I think... Operation Overcome Otaku-phobia might＿actually be progressing now.
+HB: Eu acho que... A operação Superar a Otaku-fobia＿pode estar realmente progredindo agora.
+ES: Creo... que la «Operación Superar La Otaku-fobia» podría＿estar progresando de verdad ahora.
+PT: Isso... a "Operação Superar os Otakus" talvez tenha dado um salto.
+ST: ok
+
+@103 fala id=564 locutor=あやせ alinh=id
+JP: 沙織さん、今日はありがとうございました
+EN: Ayase「Saori-san, thank you very much for today.」
+HB: Ayase「Saori-san, muito obrigada por hoje.」
+ES: 「Saori-san, muchas gracias por hoy.」
+PT: Saori-san, muito obrigada por hoje.
+ST: ok
+
+@109 fala id=565 locutor=あやせ alinh=id
+JP: おかげで少しは、桐乃の心……わかったような気がします
+EN: Ayase「Thanks to you, I feel... that I've gotten a little closer＿to Kirino.」
+HB: Ayase「Graças a você, sinto... que me aproximei um＿pouco mais de Kirino.」
+ES: 「Gracias a ti, siento... que me he acercado un poco más＿a Kirino.」
+PT: Graças a você, sinto que entendi um pouco... o coração da Kirino.
+ST: ok
+
+@110 fala id=18032 locutor=沙織 alinh=id
+JP: それはよかった
+EN: Saori「That's great.」
+HB: Saori「Isso é ótimo.」
+ES: 「Eso es genial.」
+PT: Que bom.
+ST: ok
+
+@116 fala id=18033 locutor=沙織 alinh=id
+JP: そうだ、あやせ氏。今日の記念に、写真を撮りませんか？
+EN: Saori「That reminds me, Ayase-shi, why don't we take a＿commemorative photo in honor of today?」
+HB: Saori「Isso me lembra, Ayase-shi, por que não tiramos＿uma foto comemorativa em homenagem a hoje?」
+ES: 「Eso me recuerda, Ayase-san, ¿por qué no nos tomamos＿una foto conmemorativa en honor de hoy?」
+PT: Ah, Ayase-shi. Que tal uma foto de recordação de hoje?
+ST: ok
+
+@118 fala id=566 locutor=あやせ alinh=id
+JP: あ、いいですね
+EN: Ayase「Ah, that's a good idea.」
+HB: Ayase「Ah, essa é uma boa idéia.」
+ES: 「Ah, es una buena idea.」
+PT: Ah, boa ideia.
+ST: ok
+
+@124 fala id=18034 locutor=沙織 alinh=id
+JP: ＠ω＠
+EN: Saori「＠ω＠」
+HB: Saori「＠ω＠」
+ES: 「＠ω＠」
+PT: ＠ω＠
+ST: ok
+
+@130 fala id=567 locutor=あやせ alinh=id
+JP: ？
+EN: Ayase「?」
+HB: Ayase「?」
+ES: 「¿?」
+PT: ?
+ST: ok
+
+@131 narracao id=9392 alinh=id
+JP: 沙織のやつ、何か企んでいやがるな……
+EN: Saori, what are you plotting...?
+HB: Saori, o que você está tramando...?
+ES: Saori, ¿qué estás planeando...?
+PT: A Saori tá tramando alguma coisa...
+ST: ok
+
+@132 fala id=18035 locutor=沙織 alinh=id
+JP: ではでは、あやせ氏、こちらへ……
+EN: Saori「Well then, Ayase-shi, over here...」
+HB: Saori「Bem, então, Ayase-shi, aqui...」
+ES: 「Entonces, Ayase-san, por aquí...」
+PT: Pois bem, Ayase-shi, por aqui...
+ST: ok
+
+@134 fala id=568 locutor=あやせ alinh=id
+JP: えっ？　えっ？
+EN: Ayase「Eh? Eh?」
+HB: Ayase「Eh? Eh?」
+ES: 「¿Eh? ¿Eh?」
+PT: Hã? Hã?
+ST: ok
+
+@141 fala id=14131 locutor=京介 alinh=id
+JP: おいおい、あやせをどこに連れて行くつもりだよ？
+EN: Kyousuke「Hey now, where do you think you're taking her?」
+HB: Kyousuke「Ei, para onde você acha que a está levando?」
+ES: 「Oye, ¿a dónde crees que la llevas?」
+PT: Ei, ei, pra onde você tá levando a Ayase?
+ST: ok
+
+@142 fala id=3756 locutor=きらら alinh=id
+JP: 試着室ですよ、おにぃちゃん♪　ただいまコスプレ記念撮影サービスというのを実施しておりまして～♪
+EN: Kirara「It's the changing room, Onii-chan. We have recently＿introduced a service where we let customers take＿commemorative cosplay photos～♪」
+HB: Kirara「É o vestiário, Onii-chan. Recentemente,＿introduzimos um serviço em que permitimos que os＿clientes tirem fotos comemorativas de cosplay～♪」
+ES: 「Es el vestidor, Onii-chan. Recientemente hemos introducido＿un servicio donde dejamos que los clientes se tomen fotos＿conmemorativas de cosplay～♪」
+PT: Pro provador, Onii-chan♪ Estamos com o serviço de foto de recordação com cosplay～♪
+ST: ok
+
+@143 narracao id=9393 alinh=id
+JP: コスプレ記念撮影って……まさか
+EN: Commemorative cosplay photos... It couldn't be...
+HB: Fotos comemorativas do cosplay... Não poderia ser...
+ES: Fotos conmemorativas de cosplay... No podría ser...
+PT: Foto de recordação com cosplay... não me diga...
+ST: ok
+
+@159 fala id=14132 locutor=京介 alinh=id
+JP: ……おお
+EN: Kyousuke「...Wow.」
+HB: Kyousuke「...Uau.」
+ES: 「...Guau.」
+PT: ......Ooh.
+NT: reaproveitado de EMAN_0058A@278
+ST: ok
+
+@160 fala id=569 locutor=あやせ alinh=id
+JP: な、なんですかっ……この格好は……！
+EN: Ayase「W-What's with this... this outfit?!」
+HB: Ayase「O-O que há com isso... essa roupa?!」
+ES: 「¿Q-¿Qué pasa con... con este atuendo?!」
+PT: O-o que é... esta roupa...!
+ST: ok
+
+@161 fala id=18036 locutor=沙織 alinh=id
+JP: はっはー、お似合いですぞ、あやせ氏！
+EN: Saori「Haha! It suits you well, Ayase-shi!」
+HB: Saori「Haha! Combina bem com você, Ayase-shi!」
+ES: 「¡Jaja! ¡Te queda bien, Ayase-san!」
+PT: Hahaha, ficou ótima, Ayase-shi!
+ST: ok
+
+@162 fala id=3757 locutor=きらら alinh=id
+JP: すご～～い！　お嬢様、かわいいです！
+EN: Kirara「Amazing! Mistress, you're very cute!」
+HB: Kirara「Incrível! Senhorita, você é muito fofa!」
+ES: 「¡Increíble! ¡Señora, estás muy linda!」
+PT: Que demaaais! Senhorita, está uma graça!
+ST: ok
+
+@163 fala id=570 locutor=あやせ alinh=id
+JP: そ、そんなっ……撮影でもこんな格好したことないのに……
+EN: Ayase「T-That's... I haven't even worn things like this for＿work...」
+HB: Ayase「I-Isso é... eu nem usei coisas assim para＿trabalhar...」
+ES: 「E-Eso es... ni siquiera me he puesto cosas así para＿el trabajo...」
+PT: I-imagina... nem nas sessões de fotos eu usei uma roupa assim...
+ST: ok
+
+@164 fala id=3758 locutor=きらら alinh=id
+JP: それではお嬢様、撮影しますよ～？
+EN: Kirara「Well then, Mistress, I'm taking a picture now～!」
+HB: Kirara「Bem, senhorita, estou tirando uma foto agora～!」
+ES: 「Entonces, Señora, ¡te estoy tomando una foto ahora～!」
+PT: Então, senhorita, vou fotografar～?
+ST: ok
+
+@165 fala id=571 locutor=あやせ alinh=id
+JP: えっ、えっえっ……！
+EN: Ayase「Eh... E-Eh?!」
+HB: Ayase「Eh... E-Eh?!」
+ES: 「¿Eh... E-Eh?!」
+PT: Hã, hã, hã...!
+ST: ok
+
+@166 fala id=3759 locutor=きらら alinh=id
+JP: ハイチーズ♪
+EN: Kirara「Okay, say cheese♪」
+HB: Kirara「Ok, diga xis♪」
+ES: 「De acuerdo, digan cheese♪」
+PT: Diga xis♪
+ST: ok
+
+@174 narracao id=9394 alinh=id
+JP: さすがモデル。カメラを向けられると、反射的にポーズを決めてしまうらしい
+EN: Truly a professional model. She reflexively poses as＿the camera is turned her way.
+HB: Verdadeiramente uma modelo profissional.＿Ela posa reflexivamente enquanto a câmera é＿virada em sua direção.
+ES: Verdaderamente una modelo profesional. Se pone en pose＿por reflejo cuando la cámara se gira hacia ella.
+PT: Modelo é modelo. Com uma câmera apontada, faz pose por reflexo.
+ST: ok
+
+@175 narracao id=9395 alinh=id
+JP: あやせと沙織。こいつらも、もう友達って呼んで……いいよな
+EN: I guess... you might be able to call Ayase and Saori＿friends by now.
+HB: Acho... que você já pode chamar Ayase e Saori＿de amigas agora.
+ES: Supongo... que ya podrías llamar a Ayase y Saori amigas＿a estas alturas.
+PT: A Ayase e a Saori. Já dá pra chamar as duas de amigas... né?
+ST: ok
+
+@176 narracao id=9397 alinh=id
+JP: アキバに連れてこられたときはどうなることかと思ったが
+EN: I wasn't sure what would happen if I brought her＿here.
+HB: Eu não tinha certeza do que aconteceria se eu a＿trouxesse aqui.
+ES: No estaba seguro de qué pasaría si la traía aquí.
+PT: Quando ela me trouxe a Akiba, fiquei pensando no que ia dar, mas
+ST: ok
+
+@177 narracao id=9398 alinh=id
+JP: 結果オーライだ
+EN: But in the end, everything turned out fine.
+HB: Mas no fim, tudo acabou bem.
+ES: Pero al final, todo salió bien.
+PT: no fim deu tudo certo.
+ST: ok
+
+@178 fala id=14133 locutor=京介 alinh=id
+JP: ふふっ
+EN: Kyousuke「Ufufu.」
+HB: Kyousuke「Ufufu.」
+ES: 「Ufufu.」
+PT: Fufu.
+ST: ok
+
+@179 narracao id=9399 alinh=id
+JP: あやせのメイド服姿も、拝むことができたしな！
+EN: For one, I got to lay eyes on Ayase in a maid＿costume!
+HB: Por um lado, pude ver Ayase em uma roupa de＿empregada!
+ES: Para empezar, ¡pude poner mis ojos sobre Ayase con un traje＿de maid!
+PT: E ainda pude contemplar a Ayase de uniforme de maid!
+ST: ok
+
+@180 fala id=14134 locutor=京介 alinh=id
+JP: 俺も写真撮っていいかな？
+EN: Kyousuke「Could I take a photo as well?」
+HB: Kyousuke「Eu poderia tirar uma foto também?」
+ES: 「¿Podría tomarte una foto también?」
+PT: Posso tirar uma foto também?
+ST: ok
+
+@181 fala id=572 locutor=あやせ alinh=id
+JP: ダメです！　い、いやらしい目で見ないでくださいっ！
+EN: Ayase「No way! D-Don't look at me with your lewd eyes!」
+HB: Ayase「Sem chance! N-Não olhe para mim com seus＿olhos lascivos!」
+ES: 「¡Ni hablar! N-No me mires con esos ojos lascivos!」
+PT: Não pode! N-não me olhe com esses olhos indecentes!
+ST: ok
+
+@202 fala id=573 locutor=あやせ alinh=id
+JP: ……では、ここで失礼します
+EN: Ayase「...Now then, I will excuse myself.」
+HB: Ayase「...Então agora, vou retirar-me.」
+ES: 「...Ahora bien, me disculparé.」
+PT: ......Então, eu me despeço aqui.
+ST: ok
+
+@203 fala id=14135 locutor=京介 alinh=id
+JP: おう
+EN: Kyousuke「Okay.」
+HB: Kyousuke「Ok.」
+ES: 「De acuerdo.」
+PT: Tá.
+ST: ok
+
+@204 fala id=14136 locutor=京介 alinh=id
+JP: 今日はお疲れ
+EN: Kyousuke「Good job today.」
+HB: Kyousuke「Bom trabalho hoje.」
+ES: 「Buen trabajo hoy.」
+PT: Bom trabalho hoje.
+ST: ok
+
+@206 fala id=574 locutor=あやせ alinh=id
+JP: いえ……こちらこそ、色々とお世話になりました
+EN: Ayase「No... You also helped me out a lot.」
+HB: Ayase「Não... Você também me ajudou muito.」
+ES: 「No... Tú también me ayudaste mucho.」
+PT: Não... eu é que agradeço por tudo.
+ST: ok
+
+@207 fala id=14137 locutor=京介 alinh=id
+JP: まあ、俺がしたのって、沙織を紹介したくらいだけどな
+EN: Kyousuke「Well, all I really did was introduce you to Saori.」
+HB: Kyousuke「Bem, tudo o que eu realmente fiz foi＿apresentá-la a Saori.」
+ES: 「Bueno, todo lo que realmente＿hice fue presentarte a Saori.」
+PT: Bom, tudo o que eu fiz foi apresentar a Saori.
+ST: ok
+
+@213 fala id=575 locutor=あやせ alinh=id
+JP: 十分です。すごく──参考になりました
+EN: Ayase「That's more than enough. It was a good opportunity.」
+HB: Ayase「Isso é mais do que suficiente. Foi uma boa＿oportunidade.」
+ES: 「Eso es más que suficiente. Fue una buena oportunidad.」
+PT: Já é suficiente. Foi— muito útil.
+ST: ok
+
+@214 fala id=14138 locutor=京介 alinh=id
+JP: 沙織と話してみて……どうだった？
+EN: Kyousuke「After talking to her, what do you think about Saori?」
+HB: Kyousuke「Depois de falar com ela, o que você acha de Saori?」
+ES: 「Después de hablar con ella, ¿qué opinas de Saori?」
+PT: Conversando com a Saori... o que achou?
+ST: ok
+
+@220 fala id=576 locutor=あやせ alinh=id
+JP: 親切にしていただきましたし……すごくいい人だと思います
+EN: Ayase「She treated me kindly... She's a very good person.」
+HB: Ayase「Ela me tratou gentilmente... Ela é uma pessoa＿muito boa.」
+ES: 「Me trató amablemente... Es una muy buena persona.」
+PT: Ela foi muito gentil comigo... acho que é uma pessoa muito boa.
+ST: ok
+
+@221 fala id=577 locutor=あやせ alinh=id
+JP: お兄さんが沙織さんを信頼している理由、桐乃が沙織さんを慕っている理由……わかる気がします
+EN: Ayase「I think I can understand why you trust Saori-san,＿and also why Kirino admires her.」
+HB: Ayase「Acho que posso entender por que você confia em＿Saori-san e também por que Kirino a admira.」
+ES: 「Creo que puedo entender por qué confías en Saori-san,＿y también por qué Kirino la admira.」
+PT: Acho que entendo por que o Onii-san confia na Saori-san e por que a Kirino gosta tanto dela.
+ST: ok
+
+@227 fala id=578 locutor=あやせ alinh=id
+JP: ただ
+EN: Ayase「It's just...」
+HB: Ayase「É apenas...」
+ES: 「Es solo que...」
+PT: Só que
+ST: ok
+
+@228 fala id=14139 locutor=京介 alinh=id
+JP: ただ？
+EN: Kyousuke「Just what?」
+HB: Kyousuke「Apenas o quê?」
+ES: 「¿Solo qué?」
+PT: Só que?
+ST: ok
+
+@229 fala id=579 locutor=あやせ alinh=id
+JP: やっぱり桐乃の趣味のことは……わかりません
+EN: Ayase「I guess I still can't really understand Kirino's hobby.」
+HB: Ayase「Acho que ainda não consigo entender o hobby de＿Kirino.」
+ES: 「Supongo que todavía no puedo entender realmente＿la afición de Kirino.」
+PT: o hobby da Kirino... continuo sem entender.
+ST: ok
+
+@230 fala id=580 locutor=あやせ alinh=id
+JP: 少しだけ理解できたような気がするけど……まだまだです、わたし
+EN: Ayase「While I think I've gotten a little closer... It's still not＿enough.」
+HB: Ayase「Embora eu pense que cheguei um pouco mais perto...＿Ainda não é o suficiente.」
+ES: 「Mientras que creo que me he acercado un poco... Todavía＿no es suficiente.」
+PT: Sinto que entendi um pouquinho... mas ainda estou longe.
+ST: ok
+
+@231 fala id=14140 locutor=京介 alinh=id
+JP: そっか
+EN: Kyousuke「That so?」
+HB: Kyousuke「É mesmo?」
+ES: 「¿Es así?」
+PT: Entendi.
+ST: ok
+
+@232 fala id=14141 locutor=京介 alinh=id
+JP: えっと……がんばってるおまえに、こんなこと言うのもなんだけどさ
+EN: Kyousuke「Well... Maybe I shouldn't say this, seeing as you're＿working so hard...」
+HB: Kyousuke「Bem... Talvez eu não devesse dizer isso, visto que＿você está trabalhando tanto...」
+ES: 「Bueno... Quizás no debería decir esto, viendo que te estás＿esforzando tanto...」
+PT: Hã... não sei se devia dizer isso pra você, que tá se esforçando tanto, mas...
+ST: ok
+
+@233 fala id=14142 locutor=京介 alinh=id
+JP: そんなに急いでわかろうとしなくても、いいんじゃねぇかな
+EN: Kyousuke「But there's really no need to rush, you know.」
+HB: Kyousuke「Mas realmente não precisa se apressar, sabe.」
+ES: 「Pero realmente no hay necesidad de apresurarse, ¿sabes?」
+PT: acho que não precisa ter tanta pressa pra entender.
+ST: ok
+
+@234 fala id=14143 locutor=京介 alinh=id
+JP: 桐乃は別に、おまえにそういうのを望んでるわけじゃ、ないだろ
+EN: Kyousuke「It's not like Kirino expects you to do this for her,＿right?」
+HB: Kyousuke「Não é como se Kirino esperasse que você fizesse＿isso por ela, certo?」
+ES: 「No es como si Kirino esperara que hicieras esto por ella,＿¿verdad?」
+PT: A Kirino não espera isso de você, né?
+ST: ok
+
+@236 fala locutor=あやせ alinh=seq
+JP: ………………
+EN: Ayase「...」
+HB: Ayase「...」
+ES: 「...」
+PT: ..................
+NT: reaproveitado de FAYA_0000A@50
+ST: ok
+
+@237 narracao id=9400 alinh=id
+JP: 納得してないな、こりゃ
+EN: Not like she's going to accept that.
+HB: Não que ela vá aceitar isso.
+ES: No es como si fuera a aceptar eso.
+PT: Ela não se convenceu.
+ST: ok
+
+@243 fala id=581 locutor=あやせ alinh=id
+JP: あの……お兄さん？
+EN: Ayase「Um... Onii-san?」
+HB: Ayase「Um... Onii-san?」
+ES: 「Um... ¿Onii-san?」
+PT: É... Onii-san?
+ST: ok
+
+@244 fala id=14144 locutor=京介 alinh=id
+JP: ん？
+EN: Kyousuke「Hmm?」
+HB: Kyousuke「Hmm?」
+ES: 「¿Hmm?」
+PT: Hm?
+ST: ok
+
+@250 fala id=582 locutor=あやせ alinh=id
+JP: また、相談しても……いいですか？
+EN: Ayase「Could I... come to you for consultation again?」
+HB: Ayase「Eu poderia... voltar a consultá-lo?」
+ES: 「¿Podría... venir a consultarte de nuevo?」
+PT: Posso... pedir conselho de novo?
+ST: ok
+
+@251 fala id=14145 locutor=京介 alinh=id
+JP: いいよ。いつでも来い
+EN: Kyousuke「Sure, anytime.」
+HB: Kyousuke「Claro, a qualquer hora.」
+ES: 「Claro, cuando quieras.」
+PT: Pode. Vem quando quiser.
+ST: ok
+
+@257 fala id=583 locutor=あやせ alinh=id
+JP: ほんとですか？　……本気に……しちゃいますよ？
+EN: Ayase「Really? Then... I'll take you up on that.」
+HB: Ayase「Realmente? Entăo... eu aceito isso.」
+ES: 「¿En serio? Entonces... te tomaré la palabra.」
+PT: Sério? ......Vou levar a sério, hein?
+ST: ok
+
+@258 fala id=14146 locutor=京介 alinh=id
+JP: いいって。乗りかかった船だ。それに言ったろ？
+EN: Kyousuke「Sure. I've come too far to turn back now. Besides,＿didn't I tell you before?」
+HB: Kyousuke「Claro. Eu vim de muito longe para voltar agora.＿Além disso, eu não te disse antes?」
+ES: 「Claro. He llegado demasiado lejos para dar marcha atrás＿ahora. Además, ¿no te lo dije antes?」
+PT: Pode levar. Já embarquei nessa. E eu não disse?
+NT: 乗りかかった船 = já embarquei nessa (expressão).
+ST: ok
+
+@259 fala id=14147 locutor=京介 alinh=id
+JP: ──俺はおまえのことが、大好きだってさ
+EN: Kyousuke「...I love you the most, after all.」
+HB: Kyousuke「...Eu te amo demais, afinal.」
+ES: 「...Después de todo, eres a la que más quiero.」
+PT: —Que eu adoro você.
+ST: ok
+
+@260 narracao id=9401 alinh=id
+JP: なーんつってな！
+EN: Just kidding!
+HB: Brincadeira!
+ES: ¡Solo bromeaba!
+PT: Brincadeirinha!
+ST: ok
+
+@266 fala id=584 locutor=あやせ alinh=id
+JP: …………
+EN: Ayase「...」
+HB: Ayase「...」
+ES: 「...」
+PT: ............
+NT: reaproveitado de BKIR_0102A@35
+ST: ok
+
+@268 fala id=585 locutor=あやせ alinh=id
+JP: さ、さよならっ
+EN: Ayase「G-Goodbye!」
+HB: Ayase「A-Adeus!」
+ES: 「¡G-¡Adiós!」
+PT: A-até logo!
+ST: ok
+
+@273 fala id=14148 locutor=京介 alinh=id
+JP: ………………あれ？
+EN: Kyousuke「...Huh?」
+HB: Kyousuke「...Hã?」
+ES: 「...¿Huh?」
+PT: ..................Ué?
+ST: ok
+
+@274 fala id=14149 locutor=京介 alinh=id
+JP: ……いつもと反応が違うな
+EN: Kyousuke「That's different from her usual reaction.」
+HB: Kyousuke「Isso é diferente de sua reação de sempre.」
+ES: 「Esa es una reacción diferente a la de costumbre.」
+PT: ......Reação diferente da de sempre.
+ST: ok
+
+@275 narracao id=9402 alinh=id
+JP: 別に、あやせに罵られたかったわけじゃないが
+EN: It's not like I really want to be scolded by Ayase.
+HB: Não é como se eu realmente quisesse＿ser repreendido por Ayase.
+ES: No es como si realmente quisiera que Ayase me regañara.
+PT: Não que eu quisesse ser xingado pela Ayase, mas...
+ST: ok
+
+@276 narracao id=9403 alinh=id
+JP: ……拍子抜けだぜ
+EN: Still, that was rather disappointing.
+HB: Ainda assim, isso foi bastante decepcionante.
+ES: Aun así, eso fue bastante decepcionante.
+PT: ......fiquei sem graça.
+ST: ok
+
+@277 narracao id=9404 alinh=id
+JP: いったい自分が《何：・》《を：・》《や：・》《っ：・》《て：・》《し：・》《ま：・》《っ：・》《た：・》《の：・》《か：・》
+EN: What had I done?
+HB: O que eu fiz?
+ES: ¿Qué había hecho?
+PT: O que, afinal, eu tinha feito—
+NT: No JP, a frase tem pontos de ênfase (傍点) em 何をやってしまったのか.
+ST: ok
+
+@278 narracao id=9405 alinh=id
+JP: このときの俺は、ぜんぜんわかっていなかった──
+EN: At that time, I had no idea.
+HB: Naquela época, eu não fazia idéia.
+ES: En ese momento, no tenía idea.
+PT: naquela hora, eu não fazia a menor ideia.
+ST: ok

@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+"""Acabamento, 2ª etapa (01/12) — sobre candidatas/d2/contorno_jp_01dez/: só os defeitos comprovados pela auditoria (auditar_acabamento_01dez):
+ * ILHAS — fragmento de anel colorido (≤ 30 px) isolado dentro do branco das letras, ausente do JP (resto do anel/borda sob o lettering)
+   → cada pixel recebe o branco vizinho mais frequente (a etapa repete até não sobrar ilha);
+ * FRESTAS — fio paralelo de fundo (altura ≥ 7 px; ver a_preencher) entre os anéis de duas letras/palavras → regra aprovada no CKUR_0016TC/GSEN_0001TC
+   (abertura ≤ 2 px entre anéis, sem branco nem letra → cor dos anéis opacos que ladeiam a fresta; na falta deles, núcleo JP do balão;
+   rascunhos _RASCUNHO_nucleo_fixo/_mediana/_jp), só na caixa da fresta (± 2 px em x, ± 1 px em y).
+Entalhes de 1–2 px (junções naturais) não são tocados. Saída: candidatas/d2/acabamento_01dez/<NOME>_acab_01dez.png (0444) só para os balões
+com ilha ou fresta. Uso: build/venv/bin/python acabamento_ilhas_frestas_01dez.py"""
+import sys
+from collections import Counter
+from pathlib import Path
+import numpy as np
+from PIL import Image
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ultimas_d2_01dez as U  # noqa: E402
+import acabamento_contorno_01dez as AC  # noqa: E402
+import auditar_acabamento_01dez as AA  # noqa: E402
+OUT = U.C / "acabamento_01dez"
+
+
+def sem_ilhas(o, jp):
+    from scipy import ndimage as ndi
+    for _ in range(3):
+        il = AA.ilhas(o, jp)
+        if not il:
+            break
+        j = jp.astype(int); hb = AA.A.cor_borda(j); cr = o[..., :3].max(-1) - o[..., :3].min(-1); dh = np.abs((AA.A.hue(o) - hb + 180) % 360 - 180)
+        cor = (cr >= 20) & (dh <= 40) & (o[..., 3] > 40) & ~(o == j).all(-1); lab, _ = ndi.label(cor, np.ones((3, 3), bool))
+        branco = (o[..., :3].min(-1) >= 235) & (o[..., 3] >= 100)
+        for x0, y0, _ in il:
+            m = lab == lab[y0, np.where(lab[y0] > 0)[0][np.argmin(np.abs(np.where(lab[y0] > 0)[0] - x0))]]
+            for y, x in zip(*np.where(m)):
+                viz = [tuple(o[yy, xx]) for yy in range(y - 1, y + 2) for xx in range(x - 1, x + 2) if branco[yy, xx] and not m[yy, xx]]
+                if viz:
+                    o[y, x] = Counter(viz).most_common(1)[0][0]
+    return o
+
+
+def nucleo_jp(jp):
+    """Cor do núcleo do anel do PRÓPRIO balão no JP (a mais frequente entre os 5 % mais escuros do núcleo opaco), α 255 — como em anel_continuo_baloes_01dez."""
+    j = jp.astype(int); hb = AA.A.cor_borda(j); _, _, col, croma = AA.A.classes(j)
+    nuc = col & (j[..., 3] >= 250) & (croma >= 120) & (np.abs((AA.A.hue(j) - hb + 180) % 360 - 180) <= 30)
+    vs = j[nuc][:, :3]; cor = vs[np.argsort(vs.max(-1))[: max(1, len(vs) // 20)]]
+    return Counter(tuple(int(c) for c in v) for v in cor).most_common(1)[0][0] + (255,)   # cor REAL do JP (já presente na paleta restaurada)
+
+
+# Frestas a preencher: fio paralelo de fundo entre dois anéis, altura ≥ 7 px. As de 3–6 px são pontas em V de junções naturais (conferido
+# visualmente em 01/12: BKIR_0013TA, BKIR_0030TA, DSAO_0003TB, EMAN_0015TA, EMAN_0018TC, FAYA_0017TA, FAYA_0025TB (358,70), GSEN_0001TC (é/que),
+# GSEN_0013TC, GSEN_0017TB, IYAM_0003TB) e ficam; exceção conferida: GSEN_0017TC (84,57–62) é fio paralelo de 6 px → preencher.
+ALTURA_MIN = 7; EXTRA = {("GSEN_0017TC", 84, 57)}
+
+
+def a_preencher(nome, o):
+    return [f for f in AA.frestas(o) if (f[2] - f[1] + 1) >= ALTURA_MIN or (nome, f[0], f[1]) in EXTRA]
+
+
+def sem_frestas(o, NUCLEO, nome=""):
+    for x0, y0, y1, _ in a_preencher(nome, o):
+        bx0, bx1, by0, by1 = x0 - 2, x0 + 2, y0 - 1, y1 + 1
+        c2 = o[..., :3].max(-1) - o[..., :3].min(-1); viz = o[by0 - 2:by1 + 3, bx0 - 2:bx1 + 3]
+        opaco = ((c2 >= 120) & (o[..., 3] >= 0xf0))[by0 - 2:by1 + 3, bx0 - 2:bx1 + 3]
+        if opaco.any():                                                  # cor dos anéis que ladeiam a fresta (já na paleta)
+            NUCLEO = Counter(tuple(int(c) for c in v) for v in viz[opaco]).most_common(1)[0][0]
+        for _ in range(3):
+            c2 = o[..., :3].max(-1) - o[..., :3].min(-1); anel = (c2 >= 40) & (o[..., 3] >= 0xa0)
+            nucleo = (o == NUCLEO).all(-1) | ((c2 >= 120) & (o[..., 3] >= 0xf0))
+            livre = ~((o[..., :3].min(-1) >= 200) & (o[..., 3] >= 0xc0)) & ~((o[..., 3] >= 240) & (o[..., :3].max(-1) < 60)) & ~nucleo
+            for y in range(by0, by1 + 1):
+                for x in range(bx0, bx1 + 1):
+                    if livre[y, x] and (anel[y, x - 1] or (anel[y, x - 2] and livre[y, x - 1])) and (anel[y, x + 1] or (anel[y, x + 2] and livre[y, x + 1])):
+                        o[y, x] = NUCLEO
+    return o
+
+
+def main():
+    OUT.mkdir(exist_ok=True); u = U.ultimas()
+    for n in sorted(u):
+        p = AC.OUT / f"{n}_contorno_01dez.png"; a = np.array(Image.open(p).convert("RGBA")).astype(int)
+        jp = np.array(Image.open(U.R / f"build/imagens/disco2/jp/image_tukkomi__{n}.gim.png").convert("RGBA"))
+        if not AA.ilhas(a, jp) and not a_preencher(n, a):
+            continue
+        o = sem_frestas(sem_ilhas(a.copy(), jp), nucleo_jp(jp), n); mud = (o != a).any(-1)
+        dst = OUT / f"{n}_acab_01dez.png"; assert not dst.exists(), dst
+        Image.fromarray(o.astype(np.uint8), "RGBA").save(dst); dst.chmod(0o444)
+        print(n, "alterados", int(mud.sum()), "| ilhas restantes", len(AA.ilhas(o, jp)), "| frestas restantes", len(a_preencher(n, o)), "| entalhes naturais", len(AA.frestas(o)), "| cores", len(np.unique(o.reshape(-1, 4), axis=0)))
+
+
+if __name__ == "__main__":
+    main()

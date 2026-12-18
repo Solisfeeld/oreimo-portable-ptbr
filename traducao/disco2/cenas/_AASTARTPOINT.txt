@@ -1,0 +1,19 @@
+# CENA _AASTARTPOINT
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: スタートポイント
+EN: スタートポイント
+PT: Ponto de partida
+NT: No Disco 1 esta cena não tem arquivo de tradução (o EN também deixou em JP); traduzida por precaução, caso o título apareça (ex.: em save).
+ST: rev1
+
+@8 fala104 alinh=seq
+JP: ?L1=2→エンディングテスト＿?L1=3→ツーショットテスト＿?L1=4→オーナメント全取得
+EN: ?L1=2→エンディングテスト＿?L1=3→ツーショットテスト＿?L1=4→オーナメント全取得
+PT: 
+
+@19 fala104 alinh=seq
+JP: VL_CEROMODE == FLG_ON;//CERO審査用
+EN: VL_CEROMODE == FLG_ON;//CERO審査用
+PT: 

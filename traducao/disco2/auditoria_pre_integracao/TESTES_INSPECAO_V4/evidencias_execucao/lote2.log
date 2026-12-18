@@ -1,0 +1,80 @@
+=== _CKUR_0018A (normal) 21:12:42
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 21:23:00
+_AKYO_0000A 49/49 confirmadas pelo oráculo, 0 inconclusivas, problemas: [23, 24, 27, 28, 40, 45, 68, 71, 77, 89, 93] divergências: 0 sem oráculo: 0
+testes/inspecao_v4_f7/_CKUR_0018A/execucao/caixas/_folha.png 49
+=== _FAYA_0027A (normal) 21:23:00
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 21:32:00
+_AKYO_0000A 44/44 confirmadas pelo oráculo, 0 inconclusivas, problemas: [23, 26, 31, 36, 38, 41, 44, 46, 52, 80] divergências: 0 sem oráculo: 0
+testes/inspecao_v4_f7/_FAYA_0027A/execucao/caixas/_folha.png 44
+=== _FAYA_0032A (normal) 21:32:00
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 21:38:12
+_AKYO_0000A 19/19 confirmadas pelo oráculo, 0 inconclusivas, problemas: [19, 28, 29, 30, 31, 44] divergências: 0 sem oráculo: 0
+testes/inspecao_v4_f7/_FAYA_0032A/execucao/caixas/_folha.png 19
+=== _GSEN_0002A (normal) 21:38:12
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 21:43:24
+_AKYO_0000A 13/13 confirmadas pelo oráculo, 0 inconclusivas, problemas: [] divergências: 0 sem oráculo: 0
+testes/inspecao_v4_f7/_GSEN_0002A/execucao/caixas/_folha.png 13
+=== _GSEN_0009T (normal) 21:43:24
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 22:23:08
+_AKYO_0000A 4/54 confirmadas pelo oráculo, 49 inconclusivas, problemas: [26, 160] divergências: 1 sem oráculo: 49
+testes/inspecao_v4_f7/_GSEN_0009T/execucao/caixas/_folha.png 53
+=== _KIFK_0003A (normal) 22:23:08
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 22:32:00
+_AKYO_0000A 30/30 confirmadas pelo oráculo, 0 inconclusivas, problemas: [22, 27, 30, 37, 58, 84] divergências: 0 sem oráculo: 0
+testes/inspecao_v4_f7/_KIFK_0003A/execucao/caixas/_folha.png 30
+=== _DSAO_0031A (normal) 22:32:00
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 22:36:32
+_AKYO_0000A 5/13 confirmadas pelo oráculo, 2 inconclusivas, problemas: [25, 29, 34, 38, 39, 43] divergências: 1 sem oráculo: 2
+testes/inspecao_v4_f7/_DSAO_0031A/execucao/caixas/_folha.png 7
+=== _GSEN_0014G (historico) 22:36:32
+    conferência=IDENTICO teste=historico_titulo rc=0 apagada=SIM 22:40:10
+historico: OK True Afeto Sincero × Desejo Carnal Sincero
+=== _CKUR_0017B (normal) 22:40:10
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 22:51:13
+_AKYO_0000A 55/55 confirmadas pelo oráculo, 0 inconclusivas, problemas: [24, 26, 28, 29, 30, 33, 44, 47, 48, 52, 53, 54, 56, 57, 59, 61, 62, 64, 66, 72, 77, 79, 83, 84, 86] divergências: 0 sem oráculo: 0
+testes/inspecao_v4_f7/_CKUR_0017B/execucao/caixas/_folha.png 55
+=== _CKUR_0020T (replica) 22:51:13
+    conferência=IDENTICO teste=teste_cena+replica@59 rc=0 apagada=SIM 23:05:14
+_AKYO_0000A 4/19 confirmadas pelo oráculo, 14 inconclusivas, problemas: [31] divergências: 1 sem oráculo: 14
+testes/inspecao_v4_f7/_CKUR_0020T/execucao/caixas/_folha.png 18
+=== _GSEN_0001T (replica) 23:05:14
+    conferência=IDENTICO teste=teste_cena+replica@43 rc=0 apagada=SIM 23:09:51
+INCONCLUSIVO (automação): TimeoutError: timed out
+testes/inspecao_v4_f7/_GSEN_0001T/execucao/caixas/_folha.png 2
+=== _GSEN_0013T (replica) 23:09:51
+    conferência=IDENTICO teste=teste_cena+replica@115 rc=0 apagada=SIM 23:14:45
+INCONCLUSIVO (automação): TimeoutError: timed out
+testes/inspecao_v4_f7/_GSEN_0013T/execucao/caixas/_folha.png 4
+=== _FAYA_0002A (normal) 23:14:45
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 23:23:34
+INCONCLUSIVO (automação): WSError: CPU não chegou ao estado stepping=True
+testes/inspecao_v4_f7/_FAYA_0002A/execucao/caixas/_folha.png 28
+=== _GSEN_0005T (normal) 23:23:34
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 23:36:26
+_AKYO_0000A 8/23 confirmadas pelo oráculo, 11 inconclusivas, problemas: [28, 32, 36, 37, 40, 52, 55, 63] divergências: 4 sem oráculo: 11
+testes/inspecao_v4_f7/_GSEN_0005T/execucao/caixas/_folha.png 19
+=== _GSEN_0022A (normal) 23:36:26
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 23:40:51
+_AKYO_0000A 7/7 confirmadas pelo oráculo, 0 inconclusivas, problemas: [] divergências: 0 sem oráculo: 0
+testes/inspecao_v4_f7/_GSEN_0022A/execucao/caixas/_folha.png 7
+=== _GSEN_0023A (normal) 23:40:51
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 23:48:28
+INCONCLUSIVO (automação): WSError: CPU não chegou ao estado stepping=True
+testes/inspecao_v4_f7/_GSEN_0023A/execucao/caixas/_folha.png 19
+=== _GSEN_0027E (normal) 23:48:28
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 23:52:10
+_AKYO_0000A 3/4 confirmadas pelo oráculo, 0 inconclusivas, problemas: [15] divergências: 1 sem oráculo: 0
+testes/inspecao_v4_f7/_GSEN_0027E/execucao/caixas/_folha.png 3
+=== _GSEN_0028A (normal) 23:52:10
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 00:10:17
+_AKYO_0000A 111/112 confirmadas pelo oráculo, 0 inconclusivas, problemas: [65, 131, 176, 186, 278] divergências: 1 sem oráculo: 0
+testes/inspecao_v4_f7/_GSEN_0028A/execucao/caixas/_folha.png 111
+=== _LTAM_0000A (normal) 00:10:17
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 00:23:52
+_AKYO_0000A 62/62 confirmadas pelo oráculo, 0 inconclusivas, problemas: [123] divergências: 0 sem oráculo: 0
+testes/inspecao_v4_f7/_LTAM_0000A/execucao/caixas/_folha.png 62
+=== _LTAM_0001A (normal) 00:23:52
+    conferência=IDENTICO teste=teste_cena rc=0 apagada=SIM 00:44:32
+_AKYO_0000A 116/116 confirmadas pelo oráculo, 0 inconclusivas, problemas: [74, 75, 81, 116, 147, 155, 160, 188] divergências: 0 sem oráculo: 0
+testes/inspecao_v4_f7/_LTAM_0001A/execucao/caixas/_folha.png 116
+=== fim 00:44:32

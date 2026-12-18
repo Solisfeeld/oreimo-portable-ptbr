@@ -1,0 +1,5 @@
+Disco 1: 1301=126 | com 2+ opções=28 em 18 cenas | 2+ opções em cena com continuação=4 | opções com problema no emitido=1
+    {'cena': 'BKIR_0107A', 'bloco_jp': 217, 'opcao': 2, 'record_id': 28, 'destino_jp': 465, 'destino_emitido': 465, 'destino_esperado': 466, 'contagem_jp': 4, 'contagem_emitida': 4, 'contagem_esperada': 4, 'estado': 'DESTINO_ERRADO', 'onde_cai': 'emitido@465 tipo 703 → 94'}
+Disco 2: 1301=61 | com 2+ opções=23 em 8 cenas | 2+ opções em cena com continuação=2 | opções com problema no emitido=2
+    {'cena': '_GSEN_0024A', 'bloco_jp': 90, 'opcao': 2, 'record_id': 54, 'destino_jp': 147, 'destino_emitido': 147, 'destino_esperado': 147, 'contagem_jp': 5, 'contagem_emitida': 5, 'contagem_esperada': 6, 'estado': 'CONTAGEM_DIFERE', 'onde_cai': ''}
+    {'cena': '_GSEN_0024A', 'bloco_jp': 184, 'opcao': 2, 'record_id': 54, 'destino_jp': 250, 'destino_emitido': 250, 'destino_esperado': 251, 'contagem_jp': 3, 'contagem_emitida': 3, 'contagem_esperada': 3, 'estado': 'DESTINO_ERRADO', 'onde_cai': 'emitido@250 tipo 702 → 288'}

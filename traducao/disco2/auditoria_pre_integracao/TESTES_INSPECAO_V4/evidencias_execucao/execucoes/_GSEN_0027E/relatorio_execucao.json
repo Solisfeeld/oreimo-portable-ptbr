@@ -1,0 +1,140 @@
+{
+ "iso": "/home/mike/Documentos/Oreimo/build/iso_teste/Oreimo_D2_f7_inspecao__GSEN_0027E.iso",
+ "cenas": {
+  "_AKYO_0000A": {
+   "esperadas": 4,
+   "caixas": [
+    {
+     "ordem": 0,
+     "bloco": 10,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 10,
+     "largura_max": 435,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "ã",
+      "ç"
+     ],
+     "continuacao": true,
+     "texto": "Pensando agora, talvez aquele tenha sido o auge＿da minha relação com a Sena.",
+     "captura": "000__AKYO_0000A_b010.png",
+     "t": 88.4
+    },
+    {
+     "ordem": 1,
+     "bloco": 13,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 13,
+     "largura_max": 373,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "ã",
+      "ç",
+      "ú"
+     ],
+     "continuacao": true,
+     "texto": "...não consegui avançar esse último ponto＿da contagem.",
+     "captura": "001__AKYO_0000A_b013.png",
+     "t": 92.8
+    },
+    {
+     "ordem": 2,
+     "bloco": 15,
+     "status": "PULADA"
+    },
+    {
+     "ordem": 3,
+     "bloco": 16,
+     "status": "ok_apos_pulo",
+     "estavel": true,
+     "oraculo": 16,
+     "largura_max": 200,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "é"
+     ],
+     "continuacao": true,
+     "texto": "E o meu presente é......",
+     "captura": "003__AKYO_0000A_b016.png",
+     "t": 96.3
+    }
+   ],
+   "divergencias": [
+    {
+     "esperado": 15,
+     "motor": 16
+    }
+   ],
+   "sem_oraculo": 0,
+   "sincronizacao": {
+    "oraculo": 10,
+    "ordem_inicial": 0,
+    "s": 0.0
+   },
+   "resumo": "3/4 confirmadas pelo oráculo, 0 inconclusivas, problemas: [15]",
+   "resultado": "REPROVADO"
+  }
+ },
+ "inicializacao": "OK",
+ "eventos": [
+  [
+   61.3,
+   "START (pular vídeo/logos)"
+  ],
+  [
+   76.5,
+   "START (pular vídeo/logos)"
+  ],
+  [
+   77.4,
+   "titulo_reconhecido",
+   0.0128
+  ],
+  [
+   77.4,
+   "○ (Initial start)"
+  ],
+  [
+   82.1,
+   "1a_fala_carregada_na_RAM"
+  ],
+  [
+   86.2,
+   "partida_iniciada"
+  ],
+  [
+   86.2,
+   "inicializacao",
+   "OK"
+  ]
+ ],
+ "diferencas_px_amostra": [
+  0,
+  0,
+  0,
+  0,
+  270,
+  243,
+  249,
+  213,
+  0,
+  0,
+  0,
+  0,
+  190,
+  10,
+  0,
+  135,
+  0,
+  0
+ ],
+ "duracao_s": 97.0
+}

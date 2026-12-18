@@ -1,0 +1,7 @@
+disco	arquivo	o_que	antes	depois	localizacao	origem	ppsspp
+1	USRDIR/envpsp.dat	registro das vidas do quebra-blocos (int32 x,y,larg,alt)	452,176,16,20	452,176,24,20	padrão de 36 bytes (vidas+azul), 1 ocorrência (0x1a03d na entrega)	../ETAPA_GRAFICA_CONJUNTA_13NOV/RETOMADA_CORRECOES_15NOV/patches/envpsp_hud_vidas_v13.md; scripts/iso_teste_envpsp.py	SIMULAÇÃO (H30)
+1	USRDIR/envpsp.dat	registro do contador azul (x do último algarismo, y, larg, alt, passo)	422,164,10,12,10	423,164,10,12,10	mesmo padrão	plano_hud_d1_v18.sh	SIMULAÇÃO (H30)
+2	USRDIR/envpsp.dat	registro das vidas	452,176,16,20	452,176,24,20	padrão (0x1b5ef na F14)	../ETAPA_GRAFICA_CONJUNTA_13NOV/RETOMADA_CORRECOES_15NOV/patches/envpsp_hud_vidas_v13.md	VISTO (H32/H33)
+2	USRDIR/envpsp.dat	contador azul	422,164,10,12,10	423,164,10,12,10	mesmo padrão	plano_hud_d2_v5b.sh	VISTO (H33)
+1 e 2	font.pgf (FONTE.PGF)	glifo Á: acento agudo deslocado 2 px	JP/entrega	RECURSOS_CORRIGIDOS/fonte/FONTE_A_agudo_v1_desl2.pgf	arquivo inteiro	ETAPA_GRAFICA (G…)	VISTO (F2/F3)
+2	RES.DAT flowmap/map.dat	nó 「彼方のマンション。」	JP	O apartamento da Kanata.	string u32+UTF-16 (1)	RETOMADA_TRADUCAO_17NOV/lote01_fluxograma_d2	SÓ BINÁRIO

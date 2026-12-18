@@ -1,0 +1,519 @@
+# CENA DSAO_0070A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・彼女と会うのでござる
+EN: Saori Route ・ Meeting With Her
+HB: Rota Saori ・ Encontro com Ela
+ES: Ruta de Saori · Encuentro Con Ella
+PT: Rota Saori · Do encontro com ela
+ST: ok
+
+@13 fala id=13438 locutor=京介 alinh=id
+JP: ……よし
+EN: Kyousuke「...Alright.」
+HB: Kyousuke「...Tudo bem.」
+ES: 「...Muy bien.」
+PT: ......Pronto.
+ST: ok
+
+@14 narracao id=8399 alinh=id
+JP: 靴ひもをしっかりと結び、横に置いておいたオタクグッズを抱える
+EN: After firmly tying my shoes, I pick up the otaku＿goods I had placed next to me.
+HB: Depois de amarrar meus sapatos com firmeza,＿pego as mercadorias otaku que coloquei ao meu lado.
+ES: Después de atar firmemente mis zapatos, recogo los artículos＿otaku que había colocado a mi lado.
+PT: Amarro bem os cadarços e pego os produtos otaku que tinha deixado do lado.
+ST: ok
+
+@15 narracao id=8400 alinh=id
+JP: 無論、沙織から預かったオタクグッズだ
+EN: Of course, they are the otaku goods Saori gave me.
+HB: Claro, eles são os produtos otaku que Saori me deu.
+ES: Por supuesto, son los artículos otaku que Saori me dio.
+PT: Claro, os produtos otaku que a Saori deixou comigo.
+ST: ok
+
+@16 fala id=13439 locutor=京介 alinh=id
+JP: それじゃ、行くとしますかね
+EN: Kyousuke「Well then, time to go.」
+HB: Kyousuke「Bem, então, hora de ir.」
+ES: 「Bueno entonces, hora de ir.」
+PT: Bom, vamos lá.
+ST: ok
+
+@17 narracao id=8401 alinh=id
+JP: ──沙織と最後に会ってから、一週間が経った
+EN: It's been one week since I had last seen Saori.
+HB: Faz uma semana desde a última vez que vi Saori.
+ES: Ha pasado una semana desde la última vez que vi a Saori.
+PT: —Uma semana se passou desde a última vez que vi a Saori.
+ST: ok
+
+@18 narracao id=8402 alinh=id
+JP: この一週間、沙織とは音信不通状態が続いた
+EN: This past week, I still have not heard from her.
+HB: Na semana passada, ainda não tive notícias dela.
+ES: Esta semana pasada, todavía no he tenido noticias de ella.
+PT: Nessa semana, continuei sem notícias dela.
+ST: ok
+
+@19 narracao id=8403 alinh=id
+JP: メールを送ろうが電話をしようが、シカト
+EN: She has been ignoring my calls and texts.
+HB: Ela tem ignorado minhas ligações e mensagens de＿texto.
+ES: Ha estado ignorando mis llamadas y mensajes.
+PT: Mandasse mensagem ou ligasse, ela me ignorava.
+ST: ok
+
+@20 narracao id=8404 alinh=id
+JP: あやせの着拒に匹敵するダメージが、思春期な俺のデリケートな心《を蝕ん：　むしば　》だ
+EN: This has had as strong an effect on my delicate,＿puberty-riddled heart as when Ayase blocked my＿number.
+HB: Isto teve um efeito tão forte em meu coração＿delicado e cheio de puberdade quanto quando＿Ayase bloqueou meu número.
+ES: Esto ha tenido un efecto tan fuerte en mi delicado corazón＿lleno de pubertad como cuando Ayase bloqueó mi número.
+PT: Um dano à altura do bloqueio de ligações da Ayase corroeu o meu coração delicado de adolescente.
+ST: ok
+
+@29 fala id=17715 locutor=沙織 alinh=id
+JP: ……ありがとうございます。これで決心がつきました
+EN: Saori「...Thank you so much. With this, my mind is set.」
+HB: Saori「...Muito obrigado. Com isso, minha mente está＿pronta.」
+ES: 「...Muchas gracias. Con esto, mi mente está decidida.」
+PT: ......Muito obrigada. Com isso, tomei a minha decisão.
+NT: Lembrança de DSAO_0065A @111.
+ST: ok
+
+@36 narracao id=8405 alinh=id
+JP: あれからずっと気になっていた沙織の決心とやら
+EN: Since then, I always wondered about what she set＿her mind on.
+HB: Desde então, sempre me perguntei sobre o que ela＿pensava.
+ES: Desde entonces, siempre me pregunté en qué decidió su mente.
+PT: Essa tal decisão da Saori, que não sai da minha cabeça desde aquele dia...
+ST: ok
+
+@37 narracao id=8407 alinh=id
+JP: そろそろお伺いさせてもらいましょーかね
+EN: It's about time I found out.
+HB: Já era hora de eu descobrir.
+ES: Ya es hora de que lo descubra.
+PT: Já tá na hora de eu ir perguntar.
+ST: ok
+
+@38 fala id=13440 locutor=京介 alinh=id
+JP: じゃ、行ってきまーす
+EN: Kyousuke「Okay, I'm off.」
+HB: Kyousuke「Ok, estou indo.」
+ES: 「Está bien, me voy.」
+PT: Bom, tô saindo!
+ST: ok
+
+@57 fala id=17716 locutor=沙織 alinh=id
+JP: 京介氏！
+EN: Saori「Kyousuke-shi!」
+HB: Saori「Kyousuke-shi!」
+ES: 「¡Kyousuke-shi!」
+PT: Kyousuke-shi!
+ST: ok
+
+@59 fala id=13441 locutor=京介 alinh=id
+JP: うおおおおおおっ！？
+EN: Kyousuke「Wooooaaaah!?」
+HB: Kyousuke「Wooooaaaah!?」
+ES: 「¡¿Wooooaaaah?!」
+PT: Uooooooooh!?
+ST: ok
+
+@65 fala id=13442 locutor=京介 alinh=id
+JP: ──って、沙織？　どうしてここに……
+EN: Kyousuke「Wait, Saori? Why are you here...」
+HB: Kyousuke「Espera, Saori? Por quê você está aqui...」
+ES: 「Espera, ¿Saori? ¿Por qué estás aquí...」
+PT: —Peraí, Saori? Por que você tá aqui...
+ST: ok
+
+@66 fala id=13443 locutor=京介 alinh=id
+JP: つか、ちょうどおまえに会いに行こうとしてたんだけど……
+EN: Kyousuke「Or rather, I was just going to see you, but...」
+HB: Kyousuke「Ou melhor, eu só ia te ver, mas...」
+ES: 「O más bien, justo iba a verte, pero...」
+PT: Aliás, eu tava justamente indo te ver...
+ST: ok
+
+@67 fala id=17717 locutor=沙織 alinh=id
+JP: ……急にやって来たりして、本当に申し訳ありません
+EN: Saori「I am truly sorry for coming here so suddenly.」
+HB: Saori「Eu realmente sinto muito por vir aqui tão de＿repente.」
+ES: 「Lamento mucho venir aquí tan de repente.」
+PT: ......Peço mil desculpas por aparecer assim, de repente.
+ST: ok
+
+@69 fala id=17718 locutor=沙織 alinh=id
+JP: けじめをつけようと思いまして、お別れを言いに来たでござる
+EN: Saori「I came here to draw the line... I have come to bid＿farewell.」
+HB: Saori「Eu vim aqui para traçar a linha... vim para me＿despedir.」
+ES: 「Vine aquí para trazar la línea... He venido a despedirme.」
+PT: Vim me despedir, para pôr um ponto final nas coisas.
+ST: ok
+
+@70 fala id=13444 locutor=京介 alinh=id
+JP: お別れ……？
+EN: Kyousuke「Farewell...?」
+HB: Kyousuke「Despedir...?」
+ES: 「¿Despedirte...?」
+PT: Despedir...?
+ST: ok
+
+@71 fala id=13445 locutor=京介 alinh=id
+JP: 冗談、だろ？　いきなり別れとか言われても、訳わかんねーよ
+EN: Kyousuke「You're joking right? Suddenly saying you're going＿away, this doesn't make any sense.」
+HB: Kyousuke「Você está brincando certo? De repente dizer que＿vai embora, isso não faz o menor sentido.」
+ES: 「Estás bromeando, ¿verdad? De repente dices que te vas,＿esto no tiene ningún sentido.」
+PT: É brincadeira, né? Falar de despedida assim do nada, não dá pra entender.
+ST: ok
+
+@72 fala id=17719 locutor=沙織 alinh=id
+JP: マジもマジ。大真面目でござる
+EN: Saori「I am serious. Dead serious.」
+HB: Saori「Eu estou séria. Muito séria.」
+ES: 「Hablo en serio. Completamente en serio.」
+PT: É sério, e muito sério. Seriíssimo.
+ST: ok
+
+@73 fala id=13446 locutor=京介 alinh=id
+JP: ……そんなマジは認めねーぞ
+EN: Kyousuke「I can't approve of this seriousness.」
+HB: Kyousuke「Não posso aprovar esta seriedade.」
+ES: 「No puedo aprobar esta seriedad.」
+PT: ......Esse "sério" eu não aceito.
+ST: ok
+
+@74 fala id=17720 locutor=沙織 alinh=id
+JP: 京介氏なら、そう言ってくださると思いましたぞ
+EN: Saori「I thought you would say something like that.」
+HB: Saori「Achei que você diria algo assim.」
+ES: 「Pensé que dirías algo así.」
+PT: Pensei que Kyousuke-shi diria isso.
+ST: ok
+
+@75 fala id=17721 locutor=沙織 alinh=id
+JP: ことの《顛末：てんまつ》をきちんとご説明致します
+EN: Saori「I will properly explain the circumstances.」
+HB: Saori「Vou explicar adequadamente as circunstâncias.」
+ES: 「Explicaré apropiadamente las circunstancias.」
+PT: Vou explicar direitinho como tudo se deu.
+ST: ok
+
+@76 fala id=17722 locutor=沙織 alinh=id
+JP: きりりん氏もいっしょに、少しお時間をいただけないでしょうか？
+EN: Saori「Could you and Kiririn-shi spare me a little time?」
+HB: Saori「Você e Kiririn-shi poderiam me poupar um pouco＿de tempo?」
+ES: 「¿Podrías tú y Kiririn-shi dedicarme un poco de tiempo?」
+PT: Poderia me conceder um pouco de tempo, junto com Kiririn-shi?
+ST: ok
+
+@98 fala id=2933 locutor=桐乃 alinh=id
+JP: はぁ？　なにそれ？
+EN: Kirino「Huh? What's that all about?」
+HB: Kirino「Hã? O que é isso?」
+ES: 「¿Huh? ¿De qué se trata todo eso?」
+PT: Hã? Que história é essa?
+ST: ok
+
+@100 fala id=2934 locutor=桐乃 alinh=id
+JP: お見合い？　婚約者？　一言も聞いてない！
+EN: Kirino「Marriage interview? Fiancé? I haven't heard a word＿of this!」
+HB: Kirino「Entrevista de casamento? Noiva? Eu não ouvi uma＿palavra disso!」
+ES: 「¿Entrevista de matrimonio? ¿Prometido? ¡No he escuchado＿ni una palabra de esto!」
+PT: Encontro arranjado? Noivo? Ninguém me disse uma palavra!
+ST: ok
+
+@101 fala id=2935 locutor=桐乃 alinh=id
+JP: しかもなにそいつ。ぐるぐる眼鏡がオタクだってことが許せなくて、『自分が更生させる』？
+EN: Kirino「And what's up with that guy? Not permitting swirly＿glasses to be an otaku, saying "I will mend your＿body"?」
+HB: Kirino「E o que se passa com aquele cara? Não permitindo＿os óculos de remoinho que são ed otaku, dizendo＿"eu vou consertar seu corpo"?」
+ES: 「¿Y qué pasa con ese tipo? ¿No permitir que los lentes＿giratorios sean otaku, diciendo «repararé tu cuerpo»?」
+PT: E que cara é esse? Não aceita que a óculos espiral seja otaku e diz que "vai regenerá-la"?
+ST: ok
+
+@107 fala id=2936 locutor=桐乃 alinh=id
+JP: ただのロリコンのくせに、ナニサマのつもりだっつーの！
+EN: Kirino「He's just a lolicon... Who does he think he is!」
+HB: Kirino「Ele é apenas um lolicon... Quem ele pensa que é!」
+ES: 「¡Es solo un lolicon... ¿Quién se cree que es!」
+PT: Não passa de um lolicon, e se acha quem!?
+NT: ロリコン: o noivo tem quase 40; a Saori, 16–17.
+ST: ok
+
+@108 narracao id=8408 alinh=id
+JP: 今回ばかりは、俺も桐乃の言葉に全面同意だ
+EN: Just this time, I completely agreed with everything＿Kirino said.
+HB: Desta vez, concordei completamente com tudo o que＿Kirino disse.
+ES: Solo esta vez, estuve completamente de acuerdo con todo＿lo que dijo Kirino.
+PT: Desta vez, eu concordo inteiramente com a Kirino.
+ST: ok
+
+@114 fala id=17723 locutor=沙織 alinh=id
+JP: きりりん氏、どうか落ち着いてくだされ
+EN: Saori「Kiririn-shi, please calm down.」
+HB: Saori「Kiririn-shi, por favor acalme-se.」
+ES: 「Kiririn-shi, por favor cálmate.」
+PT: Kiririn-shi, por favor, acalme-se.
+ST: ok
+
+@115 fala id=2937 locutor=桐乃 alinh=id
+JP: 落ち着いてられるワケないっしょ！
+EN: Kirino「How could I calm down!」
+HB: Kirino「Como poderia me acalmar!」
+ES: 「¡¿Cómo podría calmarme!」
+PT: Não tem como eu ficar calma!
+ST: ok
+
+@121 fala id=2938 locutor=桐乃 alinh=id
+JP: つか、なんであんたは落ち着いてられんの！？　これってあんたの問題じゃん！
+EN: Kirino「Rather, why are you so calm?! This is your problem!」
+HB: Kirino「Em vez disso, por que você está tão calma?!＿Isso é problema seu!」
+ES: 「Más bien, ¡¿por qué estás tan tranquila?! ¡Este es＿tu problema!」
+PT: Aliás, como é que você consegue ficar calma!? Esse problema é seu!
+ST: ok
+
+@127 fala id=17724 locutor=沙織 alinh=id
+JP: ……拙者はもう、決心しましたから
+EN: Saori「...My mind is already set.」
+HB: Saori「...Minha mente já está pronta.」
+ES: 「...Mi mente ya está decidida.」
+PT: ......Esta humilde pessoa já tomou a sua decisão.
+ST: ok
+
+@133 fala id=2939 locutor=桐乃 alinh=id
+JP: 沙織……
+EN: Kirino「Saori...」
+HB: Kirino「Saori...」
+ES: 「Saori...」
+PT: Saori...
+NT: reaproveitado de CKUR_0200E@112
+ST: ok
+
+@134 fala id=13447 locutor=京介 alinh=id
+JP: ……なあ、沙織
+EN: Kyousuke「...Hey Saori.」
+HB: Kyousuke「...Ei Saori.」
+ES: 「...Oye Saori.」
+PT: ......Escuta, Saori.
+ST: ok
+
+@135 fala id=13448 locutor=京介 alinh=id
+JP: 前にも聞いたけど、その決心ってどういう意味だ？
+EN: Kyousuke「I asked this earlier but, what have you set your＿mind on?"」
+HB: Kyousuke「Eu perguntei isso antes, mas no que você está＿pensando?"」
+ES: 「Pregunté esto antes pero, ¿en qué has decidido tu mente?」
+PT: Já perguntei antes, mas o que quer dizer essa decisão?
+ST: ok
+
+@137 fala id=17725 locutor=沙織 alinh=id
+JP: ……決心は決心でござる
+EN: Saori「...It's just as it means.」
+HB: Saori「...É exatamente o que significa.」
+ES: 「...Es tal como significa.」
+PT: ......Decisão é decisão.
+ST: ok
+
+@139 fala id=17726 locutor=沙織 alinh=id
+JP: あの方は京介氏やきりりん氏、黒猫氏のことを『沙織をオタクの道にたぶらかした悪い友人』だと、思い込んでいるでござる
+EN: Saori「He is stuck thinking that you, Kiririn-shi, and＿Kuroneko-shi are "Bad friends who tricked me into＿the path of otaku. "」
+HB: Saori「Ele está preso pensando que você, Kiririn-shi e＿Kuroneko-shi são "maus amigos que me enganaram＿no caminho dos otaku".」
+ES: 「Él está atascado pensando que tú, Kiririn-shi,＿y Kuroneko-shi son «Malas amigas que me engañaron hacia＿el camino del otaku.»」
+PT: Ele acredita que Kyousuke-shi, Kiririn-shi e Kuroneko-shi são "más companhias que seduziram a Saori para o mundo otaku".
+ST: ok
+
+@141 fala id=17727 locutor=沙織 alinh=id
+JP: 拙者のことだけならともかく、大切な友人をそのように誤解されるのは勘弁なりませぬ
+EN: Saori「It's okay if it's just me, but I can't let him have such＿a misunderstanding of my precious friends.」
+HB: Saori「Tudo bem se for só eu, mas não posso deixar que＿ele entenda mal meus preciosos amigos.」
+ES: 「Está bien si es solo yo, pero no puedo dejar que tenga ese＿malentendido de mis preciosas amigas.」
+PT: Se fosse só comigo, vá lá, mas não suporto que façam essa ideia errada dos meus amigos queridos.
+ST: ok
+
+@142 fala id=13449 locutor=京介 alinh=id
+JP: だったら、なんで──
+EN: Kyousuke「Then, why...」
+HB: Kyousuke「Então por que...」
+ES: 「Entonces, ¿por qué...」
+PT: Então, por que—
+ST: ok
+
+@148 fala id=17728 locutor=沙織 alinh=id
+JP: あの方は大変発言力のある方でござる。昨今問題になった二次元の規制について、また問題提起するとまで意気込んでおりました
+EN: Saori「That man has a very influential voice. Facing the＿recent problems caused by 2D on society, he's＿been actively pushing restrictions on 2D.」
+HB: Saori「Esse homem tem uma voz muito influente. Diante dos＿recentes problemas causados pelo 2D na sociedade,＿ele tem empurrado ativamente as restrições à 2D.」
+ES: 「Ese hombre tiene una voz muy influyente. Enfrentando＿los problemas recientes causados por el 2D en la sociedad, ha＿estado empujando activamente restricciones sobre el 2D.」
+PT: Ele tem muita influência. Estava até animado para voltar a levantar a questão da regulamentação do 2D, polêmica recentemente.
+ST: ok
+
+@149 fala id=17729 locutor=沙織 alinh=id
+JP: もちろん、彼一人の声でどうにかなる問題ではござらん。しかし、世間からの注目は逃れられないでしょう
+EN: Saori「Of course, he alone is not the problem. However, it＿can't escape the attention of society.」
+HB: Saori「Claro, ele sozinho não é o problema. No entanto,＿não pode escapar da atenção da sociedade.」
+ES: 「Por supuesto, él solo no es el problema. Sin embargo,＿no puede escapar a la atención de la sociedad.」
+PT: Claro, não é algo que se resolva só com a voz dele. Porém, a atenção da sociedade será inevitável.
+ST: ok
+
+@155 fala id=17730 locutor=沙織 alinh=id
+JP: ……拙者が事の発端となって、大好きなアニメやゲームが糾弾されるのは見ていられません
+EN: Saori「...I became the spark for the situation, and I couldn't＿stand seeing my favorite anime and games getting＿blamed.」
+HB: Saori「...Eu me tornei a faísca da situação, e não＿suportava ver meus animes e jogos favoritos sendo＿culpados.」
+ES: 「...Me convertí en la chispa de la situación, y no podía＿soportar ver a mis anime y juegos favoritos siendo＿culpados.」
+PT: ......Não suporto ver os animes e games que tanto amo sendo atacados, comigo como estopim.
+ST: ok
+
+@156 fala id=17731 locutor=沙織 alinh=id
+JP: みなさんと繋がりを持つきっかけになった、大切な大切なものですから……
+EN: Saori「They are important things as they bring everyone＿together...」
+HB: Saori「São coisas importantes porque unem todos...」
+ES: 「Son cosas importantes ya que unen a todos...」
+PT: São coisas preciosíssimas, que me deram a chance de criar laços com todos vocês...
+ST: ok
+
+@157 fala id=13450 locutor=京介 alinh=id
+JP: 沙織……
+EN: Kyousuke「Saori...」
+HB: Kyousuke「Saori...」
+ES: 「Saori...」
+PT: Saori...
+NT: reaproveitado de DSAO_0045A@294
+ST: ok
+
+@159 fala id=17732 locutor=沙織 alinh=id
+JP: みなさんに迷惑を掛けるわけにはまいりません
+EN: Saori「I do not want to cause trouble for everyone.」
+HB: Saori「Eu não quero causar problemas para todos.」
+ES: 「No quiero causar problemas a todos.」
+PT: Não posso causar transtornos a vocês.
+ST: ok
+
+@161 fala id=17733 locutor=沙織 alinh=id
+JP: ですから、これ以上迷惑が及ぶ前にみなさんとのご縁をここで断ち切らせていただきます
+EN: Saori「That's why I will end my relationship with everyone＿to prevent causing more trouble.」
+HB: Saori「É por isso que terminarei meu relacionamento com＿todos para evitar causar mais problemas.」
+ES: 「Por eso terminaré mi relación con todos para prevenir＿causar más problemas.」
+PT: Por isso, antes que o transtorno os alcance ainda mais, vou cortar aqui os meus laços com todos vocês.
+ST: ok
+
+@162 narracao id=8409 alinh=id
+JP: なんだよ、それ……
+EN: What's up with that...
+HB: O que há com isso...
+ES: ¿Qué pasa con eso...
+PT: Que história é essa...
+ST: ok
+
+@163 fala id=13451 locutor=京介 alinh=id
+JP: 俺たち──友達が大切だから、友達のために友達をやめるってことか？
+EN: Kyousuke「If our friendship is as precious as you say, you will＿end that friendship to help us?」
+HB: Kyousuke「Se nossa amizade é tão preciosa quanto você diz,＿você terminará essa amizade para nos ajudar?」
+ES: 「Si nuestra amistad es tan preciosa como dices, ¿terminarás＿esa amistad para ayudarnos?」
+PT: Você vai deixar de ser nossa amiga pelo bem dos amigos, justamente porque nós, os amigos, somos importantes?
+NT: EN errou o sentido; JP: 'deixar de ser amiga pelo bem dos amigos'.
+ST: ok
+
+@164 fala id=13452 locutor=京介 alinh=id
+JP: それってすげぇ本末転倒だぞ？　自分で何言ってるかわかってんのか？
+EN: Kyousuke「That is a horrible way to evaluate the situation.＿Don't you understand what you are saying?」
+HB: Kyousuke「Essa é uma maneira horrível de avaliar a situação.＿Você não entende o que está dizendo?」
+ES: 「Esa es una manera horrible de evaluar la situación. ¿No＿entiendes lo que estás diciendo?」
+PT: Isso é inverter tudo, sabia? Você sabe o que tá dizendo?
+ST: ok
+
+@165 fala id=17734 locutor=沙織 alinh=id
+JP: もちろん。考えた末の決断でござる
+EN: Saori「Of course. I decided after thinking it over.」
+HB: Saori「Claro. Eu decidi depois de pensar sobre isso.」
+ES: 「Por supuesto. Decidí después de pensarlo bien.」
+PT: Naturalmente. É uma decisão tomada depois de muito pensar.
+ST: ok
+
+@166 fala id=17735 locutor=沙織 alinh=id
+JP: 拙者さえいなければ、丸く収まる話。拙者がすべての迷惑の根源なのでござる
+EN: Saori「If I wasn't here, things would be peacefully settled. I＿am the root of all the trouble.」
+HB: Saori「Se eu não estivesse aqui, as coisas estariam＿resolvidas pacificamente. Eu sou a raiz de＿todos os problemas.」
+ES: 「Si yo no estuviera aquí, las cosas se resolverían＿pacíficamente. Soy la raíz de todos los problemas.」
+PT: Se esta humilde pessoa não existisse, tudo se resolveria. Esta humilde pessoa é a raiz de todo o transtorno.
+ST: ok
+
+@172 fala id=2940 locutor=桐乃 alinh=id
+JP: ……まったく、マジ迷惑なハナシ
+EN: Kirino「...Seriously, this conversation is annoying.」
+HB: Kirino「...Sério, essa conversa é chata.」
+ES: 「...En serio, esta conversación es molesta.」
+PT: ......Francamente, que transtorno.
+ST: ok
+
+@173 fala id=13453 locutor=京介 alinh=id
+JP: 桐乃？　おまえ、なに言って──
+EN: Kyousuke「Kirino? What are you sayi-」
+HB: Kyousuke「Kirino? O que você está dizendo-」
+ES: 「¿Kirino? ¿Qué estás diciien-」
+PT: Kirino? Você, do que tá falando—
+ST: ok
+
+@174 fala id=2941 locutor=桐乃 alinh=id
+JP: だってそうでしょ？
+EN: Kirino「But it's true, right?」
+HB: Kirino「Mas é verdade, certo?」
+ES: 「Pero es verdad, ¿no?」
+PT: Mas não é?
+ST: ok
+
+@175 fala id=2942 locutor=桐乃 alinh=id
+JP: お見合いのこととか隠しておいて、勝手に話が広がって、挙句の果てに二次元規制？
+EN: Kirino「You hid the fact you had a marriage interview, let＿the conversation expand, and got 2D regulated?」
+HB: Kirino「Você escondeu o fato de ter tido uma entrevista＿de casamento, deixou a conversa se expandir e foi＿regulada em 2D?」
+ES: 「Ocultaste el hecho de que tenías una entrevista＿de matrimonio, dejaste que la conversación se expandiera, ¿y＿regulaste el 2D?」
+PT: Esconde o encontro arranjado, a coisa cresce sozinha, e, no fim das contas, regulamentação do 2D?
+ST: ok
+
+@177 fala id=2943 locutor=桐乃 alinh=id
+JP: 正直、迷惑極まりないんですケド？
+EN: Kirino「Honestly, it's extremely annoying.」
+HB: Kirino「Honestamente, é extremamente irritante.」
+ES: 「Honestamente, es extremadamente molesto.」
+PT: Sinceramente, isso é o maior transtorno do mundo, sabia?
+ST: ok
+
+@179 fala id=17736 locutor=沙織 alinh=id
+JP: …………申し訳ありません
+EN: Saori「...My sincerest apologies.」
+HB: Saori「...Minhas sinceras desculpas.」
+ES: 「...Mis más sinceras disculpas.」
+PT: ............Peço desculpas.
+ST: ok
+
+@185 fala id=2944 locutor=桐乃 alinh=id
+JP: あ、謝ればそれで済むと思ってんの？
+EN: Kirino「Oh, you think apologizing will be the end of it?」
+HB: Kirino「Oh, você acha que se desculpar será o fim?」
+ES: 「Oh, ¿piensas que disculparte será el fin de esto?」
+PT: A-acha que pedir desculpa resolve?
+ST: ok
+
+@186 narracao id=8410 alinh=id
+JP: おいおいおいおい！
+EN: Hey, hey, hey, hey!
+HB: Ei, ei, ei, ei!
+ES: Hey, hey, hey, hey!
+PT: Ei, ei, ei, ei!
+ST: ok
+
+@187 narracao id=8411 alinh=id
+JP: 桐乃のやつ、幾らなんでも言いすぎじゃねえか？
+EN: Kirino, you are going way too far.
+HB: Kirino, você está indo longe demais.
+ES: Kirino, te estás pasando demasiado.
+PT: A Kirino não tá passando muito do ponto, não?
+ST: ok
+
+@188 fala id=13454 locutor=京介 alinh=id
+JP: 桐乃！
+EN: Kyousuke「Kirino!」
+HB: Kyousuke「Kirino!」
+ES: 「¡Kirino!」
+PT: Kirino!
+ST: ok

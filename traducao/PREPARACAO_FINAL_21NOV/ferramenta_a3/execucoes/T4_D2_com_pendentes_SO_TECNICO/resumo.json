@@ -1,0 +1,25 @@
+{
+ "modo": "simulacao",
+ "disco": "2",
+ "iso_base": "build/fase14/raiz/build/iso_teste/F14_candidata_recursos.iso",
+ "manifesto": "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/MANIFESTO_IMAGENS_FINAIS_21NOV.tsv",
+ "filtro": null,
+ "linhas_do_disco": 214,
+ "entram": 214,
+ "fora_por_estado": 0,
+ "chaves_prontas": 217,
+ "entradas_resdat": 351,
+ "entradas_first": 1,
+ "entradas_ja_iguais": 0,
+ "arquivos_iso_alterados": [
+  "/PSP_GAME/INSDIR/FONTE.PGF",
+  "/PSP_GAME/INSDIR/RES.DAT",
+  "/PSP_GAME/PIC1.PNG",
+  "/PSP_GAME/USRDIR/envpsp.dat",
+  "/PSP_GAME/USRDIR/first.dat"
+ ],
+ "divergencias": [
+  "linha 526 ISO:PSP_GAME/PIC1.PNG: o mesmo arquivo da base também está em ['/PSP_GAME/INSDIR/PIC1.PNG']; o manifesto só cobre /PSP_GAME/PIC1.PNG — decidir se troca os dois"
+ ],
+ "resultado": "ABORTARIA"
+}

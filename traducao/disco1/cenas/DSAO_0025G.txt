@@ -1,0 +1,163 @@
+# CENA DSAO_0025G
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・公園で接触でござる
+EN: Saori Route ・ Contact at the Park
+HB: Rota Saori ・ Contato no Parque
+ES: Ruta de Saori · Contacto En El Parque
+PT: Rota Saori · Do contato no parque
+ST: ok
+
+@11 fala id=17255 locutor=沙織 alinh=id
+JP: はい？
+EN: Saori「Yes?」
+HB: Saori「Sim?」
+ES: 「¿Sí?」
+PT: Sim?
+ST: ok
+
+@20 fala id=12973 locutor=京介 alinh=id
+JP: おおおおおおおおおおおお！？
+EN: Kyousuke「Ohhhhhhhhhhhhhh?!」
+HB: Kyousuke「Ohhhhhhhhhhhhhh?!」
+ES: 「¡Ooooooooooooooh?!」
+PT: Ooooooooooooh!?
+ST: ok
+
+@22 fala id=12974 locutor=京介 alinh=id
+JP: ど、どちらサマですかああああああああ！？
+EN: Kyousuke「M-May I know who is thisssss?!」
+HB: Kyousuke「P-Posso saber quem é?!」
+ES: 「¿P-Puedo saber quién es esta persona?!!」
+PT: Q-quem é a senhoritaaaaaaa!?
+ST: ok
+
+@23 narracao id=8115 alinh=id
+JP: 沙織に似てるけど、沙織じゃねえ！
+EN: She looks like Saori, but she's not Saori!
+HB: Ela se parece com a Saori, mas não é a Saori!
+ES: Se parece a Saori, pero no es Saori!
+PT: Parece a Saori, mas não é a Saori!
+ST: ok
+
+@24 narracao id=8116 alinh=id
+JP: だって、ぐるぐる眼鏡じゃないもん！！
+EN: Because there's no swirly glasses!!
+HB: Porque não tem óculos de redemoinho!!
+ES: ¡Porque no hay lentes giratorios!!
+PT: Porque ela não tá de óculos espiral!!
+ST: ok
+
+@25 fala id=17256 locutor=沙織 alinh=id
+JP: あ、あのっ………
+EN: Saori「Er, erm...」
+HB: Saori「Er, erm...」
+ES: 「E-Eh, em...」
+PT: É, é que...!
+ST: ok
+
+@26 narracao id=8117 alinh=id
+JP: ──いや、落ち着け京介
+EN: Wait, calm down, Kyousuke.
+HB: Espere, acalme-se, Kyousuke.
+ES: Espera, cálmate, Kyousuke.
+PT: —Não, calma, Kyousuke.
+ST: ok
+
+@27 narracao id=8118 alinh=id
+JP: ぐるぐる眼鏡を掛けてないだけであって背格好も服装も雰囲気も、沙織そのもの……？
+EN: Although she's not wearing the swirly glasses, she＿has Saori's height, clothes and feel...?
+HB: Embora ela não esteja usando os óculos de remoinho,＿ela tem a altura, a roupa e o corpo de Saori...?
+ES: Aunque no lleva los lentes giratorios, tiene la altura, la ropa＿y la sensación de Saori...?
+PT: Tirando os óculos espiral, a altura, a roupa e o jeito são da Saori, sem tirar nem pôr...?
+ST: ok
+
+@28 fala id=12975 locutor=京介 alinh=id
+JP: もしやこれは……沙織のドッペルゲンガー！？
+EN: Kyousuke「Could it be that... you're Saori's doppelganger?!」
+HB: Kyousuke「Será que... você é o sósia da Saori?!」
+ES: 「¡¿Podría ser que... eres el doppelganger de Saori?!」
+PT: Será que isto é... a doppelgänger da Saori!?
+ST: ok
+
+@29 fala id=17257 locutor=沙織 alinh=id
+JP: きょ、京介さん、落ち着いてください。わたくし──沙織です
+EN: Saori「Kyo-Kyousuke-san, calm down please. I am... Saori.」
+HB: Saori「Kyo-Kyousuke-san, calma por favor. Eu sou...＿Saori.」
+ES: 「Kyo-Kyousuke-san, por favor cálmate. Yo soy... Saori.」
+PT: Kyo-Kyousuke-san, acalme-se, por favor. Sou eu — a Saori.
+NT: Sem os óculos, a Saori fala no modo 'dama' (わたくし, 京介さん); volta ao samurai no @41.
+ST: ok
+
+@38 fala id=12976 locutor=京介 alinh=id
+JP: ……は！？
+EN: Kyousuke「*gasp*」
+HB: Kyousuke「*gasp*」
+ES: 「*jadeo*」
+PT: ......Ah!?
+ST: ok
+
+@39 fala id=12977 locutor=京介 alinh=id
+JP: ……なんだ、沙織か
+EN: Kyousuke「Oh, so it's Saori.」
+HB: Kyousuke「Ah, então é Saori.」
+ES: 「Oh, entonces es Saori.」
+PT: ......Ah, é só a Saori.
+ST: ok
+
+@41 fala id=17258 locutor=沙織 alinh=id
+JP: 失敬な！　なんだとはなんでありますか！
+EN: Saori「How rude! What is this!」
+HB: Saori「Que rude! O que é isso!」
+ES: 「¡Qué grosero! ¿Qué es esto!」
+PT: Que indelicadeza! Como assim, "é só"!?
+ST: ok
+
+@47 fala id=17259 locutor=沙織 alinh=id
+JP: 京介氏は、眼鏡を掛けていない拙者は、ニセモノとでも言いたいでござるか？
+EN: Saori「Are thou trying to say that the glass-less me is a＿fake?」
+HB: Saori「Você está tentando dizer que o eu sem oculos＿é uma farsa?」
+ES: 「¿Estás diciendo que yo sin los lentes soy una falsa?」
+PT: Kyousuke-shi quer dizer que esta humilde pessoa sem óculos é uma impostora?
+ST: ok
+
+@48 fala id=12978 locutor=京介 alinh=id
+JP: いや、そういうわけじゃねーんだけど……。久しぶりにその、おまえの素顔を見ちまったからさ……
+EN: Kyousuke「No, it's not like that... Just that it's been a long time＿since I've seen your real face.」
+HB: Kyousuke「Não, não é isso... Só que faz muito tempo que eu＿não vejo seu verdadeiro rosto.」
+ES: 「No, no es eso... Solo que ha pasado mucho tiempo desde＿que vi tu rostro real.」
+PT: Não, não é isso... É que fazia tempo que eu não via o seu rosto assim, ao natural...
+ST: ok
+
+@49 narracao id=8119 alinh=id
+JP: まさか本人を目の前にして
+EN: I can't just blurt out:
+HB: Eu não posso simplesmente deixar escapar:
+ES: No puedo simplemente soltar:
+PT: Logo na frente da própria pessoa,
+ST: ok
+
+@50 narracao id=8120 alinh=id
+JP: 『眼鏡無しの沙織は美人過ぎて心臓に悪い！』
+EN: "Saori without glasses is so beautiful that my heart＿couldn't take it!"
+HB: "Saori sem óculos é tão bonito que meu coração não＿aguentou"!
+ES: «¡Saori sin lentes es tan hermosa que mi corazón no pudo＿soportarlo!»
+PT: "A Saori sem óculos é bonita demais, faz mal pro coração!"
+ST: ok
+
+@51 narracao id=8121 alinh=id
+JP: ──などとは、言えるわけがないわけで……
+EN: ...right in front of the person herself.
+HB: ...bem na frente da própria pessoa.
+ES: ...justo en frente de la persona misma.
+PT: —não tem como eu dizer uma coisa dessas...
+ST: ok
+
+@57 fala id=17260 locutor=沙織 alinh=id
+JP: まあ、それはともかく拙者が聞きたいのは──
+EN: Saori「Well, putting that aside, what I want to ask is...」
+HB: Saori「Bem, deixando isso de lado, o que eu quero＿perguntar é...」
+ES: 「Bueno, dejando eso de lado, lo que quiero preguntar es...」
+PT: Bem, seja como for, o que esta humilde pessoa quer saber é—
+ST: ok

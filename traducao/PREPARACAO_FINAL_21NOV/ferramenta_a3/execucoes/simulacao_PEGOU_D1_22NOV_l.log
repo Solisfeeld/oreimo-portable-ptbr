@@ -1,0 +1,19 @@
+{
+ "modo": "simulacao",
+ "disco": "1",
+ "iso_base": "entrega/Oreimo_Disco1_PTBR.iso",
+ "manifesto": "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/MANIFESTO_IMAGENS_FINAIS_22NOV_l.tsv",
+ "filtro": "^CUT_ORN(0[1-9]|[1-3][0-9]|4[0-689]|5[0-9]|6[0-4])\\.gim$",
+ "linhas_do_disco": 63,
+ "entram": 63,
+ "fora_por_estado": 0,
+ "chaves_prontas": 63,
+ "entradas_resdat": 129,
+ "entradas_first": 0,
+ "entradas_ja_iguais": 0,
+ "arquivos_iso_alterados": [
+  "/PSP_GAME/INSDIR/RES.DAT",
+  "/PSP_GAME/USRDIR/first.dat"
+ ],
+ "resultado": "OK"
+}

@@ -1,0 +1,643 @@
+{
+ "iso": "/home/mike/Documentos/Oreimo/build/iso_teste/Oreimo_D2_f13_insp_f13__KIFK_0012A.iso",
+ "cadeia": [
+  "_KIFK_0012A",
+  "_KIFK_0013A"
+ ],
+ "auto": [],
+ "escolher": [],
+ "replicas": [],
+ "foco": [
+  "_KIFK_0012A:378-385",
+  "_KIFK_0012A:405-412"
+ ],
+ "ate": [
+  "_KIFK_0013A:3"
+ ],
+ "inicializacao": "OK",
+ "trocas_de_cena": [
+  {
+   "t": 214.6,
+   "de": "_KIFK_0012A",
+   "ultimo_bloco": 410,
+   "para": "_KIFK_0013A",
+   "primeiro_bloco": 1
+  }
+ ],
+ "escolhas": [],
+ "replicas_feitas": [],
+ "caixas": [
+  {
+   "ordem": 0,
+   "cena": "_KIFK_0012A",
+   "bloco": 380,
+   "t": 114.6,
+   "estavel": true,
+   "captura": "0000__KIFK_0012A_b0380.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 1,
+   "cena": "_KIFK_0012A",
+   "bloco": 381,
+   "t": 120.4,
+   "estavel": true,
+   "captura": "0001__KIFK_0012A_b0381.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 2,
+   "cena": "_KIFK_0012A",
+   "bloco": 382,
+   "t": 128.0,
+   "estavel": true,
+   "captura": "0002__KIFK_0012A_b0382.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 3,
+   "cena": "_KIFK_0012A",
+   "bloco": 383,
+   "t": 132.8,
+   "estavel": true,
+   "captura": "0003__KIFK_0012A_b0383.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 4,
+   "cena": "_KIFK_0012A",
+   "bloco": 384,
+   "t": 138.1,
+   "estavel": true,
+   "captura": "0004__KIFK_0012A_b0384.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 5,
+   "cena": "_KIFK_0012A",
+   "bloco": 385,
+   "t": 146.5,
+   "estavel": true,
+   "captura": "0005__KIFK_0012A_b0385.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 6,
+   "cena": "_KIFK_0012A",
+   "bloco": 405,
+   "t": 179.1,
+   "estavel": true,
+   "captura": "0006__KIFK_0012A_b0405.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 7,
+   "cena": "_KIFK_0012A",
+   "bloco": 406,
+   "t": 186.2,
+   "estavel": true,
+   "captura": "0007__KIFK_0012A_b0406.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 8,
+   "cena": "_KIFK_0012A",
+   "bloco": 407,
+   "t": 191.1,
+   "estavel": true,
+   "captura": "0008__KIFK_0012A_b0407.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 9,
+   "cena": "_KIFK_0012A",
+   "bloco": 408,
+   "t": 198.2,
+   "estavel": true,
+   "captura": "0009__KIFK_0012A_b0408.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 10,
+   "cena": "_KIFK_0012A",
+   "bloco": 409,
+   "t": 203.5,
+   "estavel": true,
+   "captura": "0010__KIFK_0012A_b0409.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 11,
+   "cena": "_KIFK_0012A",
+   "bloco": 410,
+   "t": 211.6,
+   "estavel": true,
+   "captura": "0011__KIFK_0012A_b0410.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "trilha": [
+  {
+   "t": 0.0,
+   "cena": "_KIFK_0012A",
+   "bloco": 1
+  },
+  {
+   "t": 0.8,
+   "cena": "_KIFK_0012A",
+   "bloco": 13
+  },
+  {
+   "t": 1.9,
+   "cena": "_KIFK_0012A",
+   "bloco": 14
+  },
+  {
+   "t": 3.5,
+   "cena": "_KIFK_0012A",
+   "bloco": 15
+  },
+  {
+   "t": 5.5,
+   "cena": "_KIFK_0012A",
+   "bloco": 31
+  },
+  {
+   "t": 7.4,
+   "cena": "_KIFK_0012A",
+   "bloco": 33
+  },
+  {
+   "t": 8.9,
+   "cena": "_KIFK_0012A",
+   "bloco": 35
+  },
+  {
+   "t": 11.0,
+   "cena": "_KIFK_0012A",
+   "bloco": 48
+  },
+  {
+   "t": 12.0,
+   "cena": "_KIFK_0012A",
+   "bloco": 49
+  },
+  {
+   "t": 13.6,
+   "cena": "_KIFK_0012A",
+   "bloco": 50
+  },
+  {
+   "t": 15.2,
+   "cena": "_KIFK_0012A",
+   "bloco": 51
+  },
+  {
+   "t": 16.5,
+   "cena": "_KIFK_0012A",
+   "bloco": 67
+  },
+  {
+   "t": 18.8,
+   "cena": "_KIFK_0012A",
+   "bloco": 80
+  },
+  {
+   "t": 19.9,
+   "cena": "_KIFK_0012A",
+   "bloco": 81
+  },
+  {
+   "t": 21.4,
+   "cena": "_KIFK_0012A",
+   "bloco": 82
+  },
+  {
+   "t": 26.9,
+   "cena": "_KIFK_0012A",
+   "bloco": 93
+  },
+  {
+   "t": 28.5,
+   "cena": "_KIFK_0012A",
+   "bloco": 94
+  },
+  {
+   "t": 29.3,
+   "cena": "_KIFK_0012A",
+   "bloco": 95
+  },
+  {
+   "t": 30.8,
+   "cena": "_KIFK_0012A",
+   "bloco": 96
+  },
+  {
+   "t": 32.4,
+   "cena": "_KIFK_0012A",
+   "bloco": 97
+  },
+  {
+   "t": 33.2,
+   "cena": "_KIFK_0012A",
+   "bloco": 98
+  },
+  {
+   "t": 34.7,
+   "cena": "_KIFK_0012A",
+   "bloco": 99
+  },
+  {
+   "t": 36.3,
+   "cena": "_KIFK_0012A",
+   "bloco": 100
+  },
+  {
+   "t": 37.9,
+   "cena": "_KIFK_0012A",
+   "bloco": 101
+  },
+  {
+   "t": 39.5,
+   "cena": "_KIFK_0012A",
+   "bloco": 102
+  },
+  {
+   "t": 41.0,
+   "cena": "_KIFK_0012A",
+   "bloco": 103
+  },
+  {
+   "t": 42.6,
+   "cena": "_KIFK_0012A",
+   "bloco": 104
+  },
+  {
+   "t": 44.2,
+   "cena": "_KIFK_0012A",
+   "bloco": 105
+  },
+  {
+   "t": 45.7,
+   "cena": "_KIFK_0012A",
+   "bloco": 106
+  },
+  {
+   "t": 47.3,
+   "cena": "_KIFK_0012A",
+   "bloco": 107
+  },
+  {
+   "t": 48.9,
+   "cena": "_KIFK_0012A",
+   "bloco": 108
+  },
+  {
+   "t": 50.4,
+   "cena": "_KIFK_0012A",
+   "bloco": 109
+  },
+  {
+   "t": 52.0,
+   "cena": "_KIFK_0012A",
+   "bloco": 110
+  },
+  {
+   "t": 53.6,
+   "cena": "_KIFK_0012A",
+   "bloco": 111
+  },
+  {
+   "t": 55.1,
+   "cena": "_KIFK_0012A",
+   "bloco": 112
+  },
+  {
+   "t": 56.7,
+   "cena": "_KIFK_0012A",
+   "bloco": 113
+  },
+  {
+   "t": 58.3,
+   "cena": "_KIFK_0012A",
+   "bloco": 114
+  },
+  {
+   "t": 59.8,
+   "cena": "_KIFK_0012A",
+   "bloco": 115
+  },
+  {
+   "t": 61.9,
+   "cena": "_KIFK_0012A",
+   "bloco": 119
+  },
+  {
+   "t": 63.4,
+   "cena": "_KIFK_0012A",
+   "bloco": 137
+  },
+  {
+   "t": 65.3,
+   "cena": "_KIFK_0012A",
+   "bloco": 138
+  },
+  {
+   "t": 67.6,
+   "cena": "_KIFK_0012A",
+   "bloco": 157
+  },
+  {
+   "t": 70.0,
+   "cena": "_KIFK_0012A",
+   "bloco": 176
+  },
+  {
+   "t": 72.3,
+   "cena": "_KIFK_0012A",
+   "bloco": 190
+  },
+  {
+   "t": 74.9,
+   "cena": "_KIFK_0012A",
+   "bloco": 206
+  },
+  {
+   "t": 108.5,
+   "cena": "_KIFK_0012A",
+   "bloco": 380
+  },
+  {
+   "t": 115.2,
+   "cena": "_KIFK_0012A",
+   "bloco": 381
+  },
+  {
+   "t": 120.9,
+   "cena": "_KIFK_0012A",
+   "bloco": 382
+  },
+  {
+   "t": 128.5,
+   "cena": "_KIFK_0012A",
+   "bloco": 383
+  },
+  {
+   "t": 133.3,
+   "cena": "_KIFK_0012A",
+   "bloco": 384
+  },
+  {
+   "t": 138.6,
+   "cena": "_KIFK_0012A",
+   "bloco": 385
+  },
+  {
+   "t": 147.1,
+   "cena": "_KIFK_0012A",
+   "bloco": 386
+  },
+  {
+   "t": 148.4,
+   "cena": "_KIFK_0012A",
+   "bloco": 387
+  },
+  {
+   "t": 149.9,
+   "cena": "_KIFK_0012A",
+   "bloco": 388
+  },
+  {
+   "t": 151.5,
+   "cena": "_KIFK_0012A",
+   "bloco": 389
+  },
+  {
+   "t": 153.1,
+   "cena": "_KIFK_0012A",
+   "bloco": 390
+  },
+  {
+   "t": 154.6,
+   "cena": "_KIFK_0012A",
+   "bloco": 391
+  },
+  {
+   "t": 156.2,
+   "cena": "_KIFK_0012A",
+   "bloco": 392
+  },
+  {
+   "t": 157.0,
+   "cena": "_KIFK_0012A",
+   "bloco": 393
+  },
+  {
+   "t": 158.5,
+   "cena": "_KIFK_0012A",
+   "bloco": 394
+  },
+  {
+   "t": 160.1,
+   "cena": "_KIFK_0012A",
+   "bloco": 395
+  },
+  {
+   "t": 161.6,
+   "cena": "_KIFK_0012A",
+   "bloco": 396
+  },
+  {
+   "t": 163.2,
+   "cena": "_KIFK_0012A",
+   "bloco": 397
+  },
+  {
+   "t": 164.8,
+   "cena": "_KIFK_0012A",
+   "bloco": 398
+  },
+  {
+   "t": 166.3,
+   "cena": "_KIFK_0012A",
+   "bloco": 399
+  },
+  {
+   "t": 167.9,
+   "cena": "_KIFK_0012A",
+   "bloco": 400
+  },
+  {
+   "t": 169.5,
+   "cena": "_KIFK_0012A",
+   "bloco": 401
+  },
+  {
+   "t": 171.0,
+   "cena": "_KIFK_0012A",
+   "bloco": 402
+  },
+  {
+   "t": 172.6,
+   "cena": "_KIFK_0012A",
+   "bloco": 403
+  },
+  {
+   "t": 174.2,
+   "cena": "_KIFK_0012A",
+   "bloco": 404
+  },
+  {
+   "t": 175.7,
+   "cena": "_KIFK_0012A",
+   "bloco": 405
+  },
+  {
+   "t": 179.7,
+   "cena": "_KIFK_0012A",
+   "bloco": 406
+  },
+  {
+   "t": 186.8,
+   "cena": "_KIFK_0012A",
+   "bloco": 407
+  },
+  {
+   "t": 191.6,
+   "cena": "_KIFK_0012A",
+   "bloco": 408
+  },
+  {
+   "t": 198.7,
+   "cena": "_KIFK_0012A",
+   "bloco": 409
+  },
+  {
+   "t": 204.0,
+   "cena": "_KIFK_0012A",
+   "bloco": 410
+  },
+  {
+   "t": 214.6,
+   "cena": "_KIFK_0013A",
+   "bloco": 1
+  },
+  {
+   "t": 216.2,
+   "cena": "_KIFK_0013A",
+   "bloco": 20
+  }
+ ],
+ "icones": [
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 380,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 381,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 382,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 383,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 384,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 385,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 405,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 406,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 407,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 408,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 409,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_KIFK_0012A",
+   "bloco": 410,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "fim": "ate",
+ "duracao_s": 216.2
+}

@@ -1,0 +1,396 @@
+# CENA AKYO_0138T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 出発前夜の狂想曲
+EN: The Rhapsody of the Departure Eve
+HB: Rapsódia da Véspera da Partida
+ES: La Rapsodia de la Víspera de la Partida
+PT: Rapsódia na véspera da partida
+ST: ok
+
+@31 fala id=1809 locutor=桐乃 alinh=id
+JP: はい、これ
+EN: Kirino「Right, this is for you.」
+HB: Kirino「Certo, isso é para você.」
+ES: 「Correcto, esto es para ti.」
+PT: Pronto, toma.
+ST: ok
+
+@32 fala id=5785 locutor=京介 alinh=id
+JP: な、なんだこれ？　なんかズラーッと書いてあるけど
+EN: Kyousuke「W-What's this? It's kinda blackened with ink.」
+HB: Kyousuke「O-o que é isso? Está meio escurecido com tinta.」
+ES: 「Q-¿Qué es esto? Está algo ennegrecido con tinta.」
+PT: Q-que é isso? Tem uma lista enorme escrita aqui.
+ST: ok
+
+@36 fala id=1810 locutor=桐乃 alinh=id
+JP: お土産リスト。これ全部お願いね。一つでも忘れてたら、その時は──
+EN: Kirino「It's a list of souvenirs, I want all of them. If you＿forget any one of them...」
+HB: Kirino「É uma lista de lembranças, eu quero todas elas.＿Se você esquecer qualquer uma delas...」
+ES: 「Es una lista de recuerdos, los quiero todos.＿Si olvidas cualquiera de ellos...」
+PT: A lista de lembrancinhas. Quero tudo isso. Se esquecer uma só, aí—
+ST: ok
+
+@39 fala id=5786 locutor=京介 alinh=id
+JP: こ、こんなに！
+EN: Kyousuke「S-So many!」
+HB: Kyousuke「Tantas!」
+ES: 「¡T-Tantos!」
+PT: T-tudo isso!
+ST: ok
+
+@44 fala id=1811 locutor=桐乃 alinh=id
+JP: 『これだけ？』でしょ？　なんか不満あんの？
+EN: Kirino「You mean "So few". Is there anything you're＿unhappy with?」
+HB: Kirino「Você quer dizer "tão poucas". Tem alguma coisa＿com que você não esteja satisfeito?」
+ES: 「Quieres decir «tan pocos». ¿Hay algo con lo＿que estés infeliz?」
+PT: Você quis dizer "só isso?", né? Tem alguma reclamação?
+ST: ok
+
+@46 fala id=5787 locutor=京介 alinh=id
+JP: 不満ありありだよ！　なんでこんな買ってこなきゃいけねーんだ！？
+EN: Kyousuke「Of course there is! Why do I have to buy so many＿things?!」
+HB: Kyousuke「Claro que há! Por que tenho que comprar tantas＿coisas?!」
+ES: 「¡Por supuesto que lo hay! ¡¿Por qué tengo＿que comprar tantas cosas?!」
+PT: Reclamação é o que não falta! Por que eu tenho que comprar tanta coisa?!
+ST: ok
+
+@50 fala id=5788 locutor=京介 alinh=id
+JP: で、出来るだけ、善処する、今日この頃……です
+EN: Kyousuke「I-I'll see what I can do about it... when the time＿comes.」
+HB: Kyousuke「Vou ver o que posso fazer sobre isso... quando＿chegar a hora.」
+ES: 「V-Veré qué puedo hacer al respecto... cuando＿llegue el momento.」
+PT: V-vou me empenhar, na medida do possível, nos dias que correm... sim.
+NT: 善処する、今日この頃: linguagem de político (evasiva) com fecho estranho; tom imitado.
+ST: ok
+
+@54 fala id=1812 locutor=桐乃 alinh=id
+JP: 善処ってなに？
+EN: Kirino「"I'll see"? What do you mean?」
+HB: Kirino「"Eu verei"? O que você quer dizer?」
+ES: 「¿«Veré»? ¿Qué quieres decir?」
+PT: "Me empenhar" como?
+ST: ok
+
+@61 fala id=1813 locutor=桐乃 alinh=id
+JP: あのさあ、こっちは『しすしす』のコンプ遅らせてあげたり、譲ってあげてんじゃん
+EN: Kirino「You know, I already gave you some leeway by＿extending your deadline to complete "SisSis", didn't＿I?」
+HB: Kirino「Você sabe, eu já lhe dei alguma flexibilidade ao＿prorrogar seu prazo para completar o "SisSis",＿não foi?」
+ES: 「Sabes, ya te di un margen al extender tu fecha＿límite para completar «SisSis», ¿no?」
+PT: Escuta, eu já te dei mais prazo pra zerar "SisSis", já fiz concessão, não fiz?
+ST: ok
+
+@62 fala id=5789 locutor=京介 alinh=id
+JP: それとこれとはちげーだろ！
+EN: Kyousuke「Those are two different things!」
+HB: Kyousuke「São duas coisas diferentes!」
+ES: 「¡Esas son dos cosas diferentes!」
+PT: Uma coisa não tem nada a ver com a outra!
+ST: ok
+
+@68 fala id=1814 locutor=桐乃 alinh=id
+JP: ふーん。あんたさー、あれもこれも無理ってどういうこと？
+EN: Kirino「Huu. Are you saying that there's no way to＿accomplish both of them?」
+HB: Kirino「Huu. Você está dizendo que não há como realizar＿os dois?」
+ES: 「Huu. ¿Estás diciendo que no hay forma＿de lograr ambas?」
+PT: Hmm. Que história é essa de que nem uma coisa nem outra dá?
+ST: ok
+
+@71 fala id=5790 locutor=京介 alinh=id
+JP: それは、こっちの台詞だっつーの！
+EN: Kyousuke「That's exactly what I mean!」
+HB: Kyousuke「É exatamente isso que quero dizer!」
+ES: 「¡Exactamente eso es lo que quiero decir!」
+PT: Quem devia dizer isso sou eu!
+ST: ok
+
+@72 fala id=5791 locutor=京介 alinh=id
+JP: なんで俺がこんな大量のお土産を買ってこなきゃいけねーんだ？
+EN: Kyousuke「Why do I need to bring back so many souvenirs?」
+HB: Kyousuke「Por que preciso trazer tantos suvenires?」
+ES: 「¿Por qué necesito traer tantos recuerdos?」
+PT: Por que eu tenho que trazer essa montanha de lembrancinhas?
+ST: ok
+
+@73 fala id=5792 locutor=京介 alinh=id
+JP: いや、買ってくることぐらいはいいけど、せめて頼み方ってもんがあるだろ？
+EN: Kyousuke「No, bringing back souvenirs is fine, but at least ask＿properly!」
+HB: Kyousuke「Não, trazer suvenires está bem, mas pelo menos＿pergunte corretamente!」
+ES: 「No, traer recuerdos está bien, ¡pero al menos＿pide apropiadamente!」
+PT: Não, até tudo bem trazer, mas pelo menos tem um jeito certo de pedir, né?
+ST: ok
+
+@77 fala id=1815 locutor=桐乃 alinh=id
+JP: 買ってきて
+EN: Kirino「Buy them for me.」
+HB: Kirino「Compre-os para mim.」
+ES: 「Cómpramelos.」
+PT: Traz pra mim.
+ST: ok
+
+@78 fala id=5793 locutor=京介 alinh=id
+JP: あのなぁ……
+EN: Kyousuke「You know...」
+HB: Kyousuke「Sabe...」
+ES: 「Sabes...」
+PT: Olha aqui...
+ST: ok
+
+@82 fala id=1816 locutor=桐乃 alinh=id
+JP: だから、拒否権とかないんだけど？
+EN: Kirino「You don't have any right to object.」
+HB: Kirino「Você não tem o direito de se opor.」
+ES: 「No tienes ningún derecho a objetar.」
+PT: Tô dizendo que você não tem direito de recusar.
+ST: ok
+
+@86 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「.........」
+HB: Kyousuke「.........」
+ES: 「.........」
+PT: ............
+ST: ok
+
+@90 fala id=1817 locutor=桐乃 alinh=id
+JP: じゃ、オッケーってことで
+EN: Kirino「I'll take that as an agreement.」
+HB: Kirino「Vou considerar isso um acordo.」
+ES: 「Tomaré eso como un acuerdo.」
+PT: Então tá combinado.
+ST: ok
+
+@97 fala id=1818 locutor=桐乃 alinh=id
+JP: ま、こんな可愛くて？　ナイスバディで？　頭脳明晰なあたしの言うことを聞くのは当たり前でしょ？
+EN: Kirino「Well, it's a given to listen to the cute, sexy, bright＿me's request, right?」
+HB: Kirino「Bem, é um privilégio ouvir o pedido da bonitinha,＿sexy e brilhante eu, certo?」
+ES: 「Bueno, es un hecho escuchar la petición de＿la linda, sexy y brillante yo, ¿verdad?」
+PT: Bom, é óbvio que você tem que obedecer a mim, tão fofa? Com esse corpão? E inteligentíssima, né?
+ST: ok
+
+@100 fala id=5794 locutor=京介 alinh=id
+JP: 俺にだって都合くらいあんだぞ！
+EN: Kyousuke「It's not convenient for me you know!」
+HB: Kyousuke「Não é conveniente para mim, você sabe!」
+ES: 「¡No es conveniente para mí, sabes!」
+PT: Eu também tenho os meus compromissos, viu!
+ST: ok
+
+@101 fala id=5795 locutor=京介 alinh=id
+JP: 修学旅行なんだから、自由時間だって限られてるわけだ
+EN: Kyousuke「This is a school trip, so I have limited free time.」
+HB: Kyousuke「Esta é uma viagem escolar, então tenho tempo＿livre limitado.」
+ES: 「Este es un viaje escolar, así que tengo tiempo＿libre limitado.」
+PT: É uma viagem escolar, o tempo livre é limitado.
+ST: ok
+
+@102 fala id=5796 locutor=京介 alinh=id
+JP: 大量の土産を頼まれても、全部コンプできるか怪しいぞ？
+EN: Kyousuke「It's unlikely that I can buy them all since there's so＿many!」
+HB: Kyousuke「É improvável que eu consiga comprar todos, já＿que são tantos!」
+ES: 「¡Es improbable que pueda comprarlos todos ya＿que son tantos!」
+PT: Com uma pilha dessas de pedidos, duvido que dê pra comprar tudo.
+ST: ok
+
+@107 fala id=1819 locutor=桐乃 alinh=id
+JP: 都合くらい自分でなんとかして。あたしは関係ないし
+EN: Kirino「You'll manage somehow; it has nothing to do with＿me.」
+HB: Kirino「De alguma forma, isso não tem nada a ver comigo.」
+ES: 「Te las arreglarás de alguna manera; no tiene＿nada que ver conmigo.」
+PT: Seus compromissos você resolve. Eu não tenho nada com isso.
+ST: ok
+
+@108 fala id=5797 locutor=京介 alinh=id
+JP: 出来るだけのことはしてくっから、それで満足しろよ
+EN: Kyousuke「I'll do what I can, so deal with it.」
+HB: Kyousuke「Farei o que puder, então lide com isso.」
+ES: 「Haré lo que pueda, así que aguanta.」
+PT: Vou fazer o que der, então se contente com isso.
+ST: ok
+
+@112 fala id=1820 locutor=桐乃 alinh=id
+JP: 約束しなさいよ
+EN: Kirino「Promise me.」
+HB: Kirino「Promete-me.」
+ES: 「Prométemelo.」
+PT: Promete.
+ST: ok
+
+@113 narracao id=6622 alinh=id
+JP: しつけーよ！
+EN: How persistent!
+HB: Que persistente!
+ES: ¡Qué persistente!
+PT: Que insistência!
+ST: ok
+
+@118 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「.........」
+HB: Kyousuke「.........」
+ES: 「.........」
+PT: ............
+ST: ok
+
+@123 fala id=1821 locutor=桐乃 alinh=id
+JP: なに無視してくれちゃってんの？　キモッ
+EN: Kirino「Why are you staring blankly at me? Gross.」
+HB: Kirino「Por que você está me encarando descaradamente?＿Que nojo.」
+ES: 「¿Por qué me miras fijamente? Asqueroso.」
+PT: Por que tá me ignorando? Que nojo.
+ST: ok
+
+@124 fala id=5798 locutor=京介 alinh=id
+JP: 唖然としてんの！　びっくりしてんの！
+EN: Kyousuke「I'm dumbfounded! Shocked!」
+HB: Kyousuke「Estou pasmo! Chocado!」
+ES: 「¡Estoy estupefacto! ¡Impactado!」
+PT: Tô pasmo! Tô chocado!
+ST: ok
+
+@129 fala id=1822 locutor=桐乃 alinh=id
+JP: とにかく、約束だから
+EN: Kirino「Anyway, it's a promise.」
+HB: Kirino「De qualquer forma, é uma promessa.」
+ES: 「De todos modos, es una promesa.」
+PT: Enfim, tá prometido.
+ST: ok
+
+@133 fala id=1823 locutor=桐乃 alinh=id
+JP: 無理とか言わない。あたしが完璧すぎて卑屈になるのはわかるけど、そういうのいらないから
+EN: Kirino「I'm not too unreasonable. I fully understand that＿you feel inferior to the perfect me, but there's no＿need to be like this.」
+HB: Kirino「Eu não sou muito irracional. Entendo perfeitamente＿que você se sinta inferior ao meu eu perfeito, mas＿não há necessidade de ser assim.」
+ES: 「No soy demasiado irrazonable. Entiendo＿completamente que te sientes inferior a la＿perfecta yo... pero no hay necesidad de estar así.」
+PT: Nada de dizer que é impossível. Eu sei que você se sente inferior porque eu sou perfeita demais, mas não precisa disso.
+ST: ok
+
+@136 fala id=5799 locutor=京介 alinh=id
+JP: どこが完璧だよ！
+EN: Kyousuke「How are you perfect!」
+HB: Kyousuke「Como você é perfeita!」
+ES: 「¡¿Cómo eres perfecta?!」
+PT: Perfeita onde?!
+ST: ok
+
+@141 fala id=1824 locutor=桐乃 alinh=id
+JP: ま、とにかく頼んだから。ヨロシク
+EN: Kirino「Well, I'll leave it to you anyway. Please take care of＿it.」
+HB: Kirino「Bem, vou deixar isso para você de qualquer maneira.＿Por favor, cuide disso.」
+ES: 「Bueno, de todos modos te lo dejo a ti.＿Por favor, encárgate de ello.」
+PT: Bom, enfim, tô contando com você. Valeu.
+ST: ok
+
+@142 fala id=5800 locutor=京介 alinh=id
+JP: ……わかったよ
+EN: Kyousuke「...I get it.」
+HB: Kyousuke「...Entendo.」
+ES: 「...Entiendo.」
+PT: ......Tá bom.
+ST: ok
+
+@147 narracao id=6623 alinh=id
+JP: だめだ……言葉が全然通じね～
+EN: It's useless... My words won't get through at all.
+HB: É inútil... Minhas palavras não passam de jeito＿nenhum.
+ES: Es inútil... Mis palabras no le llegan en absoluto.
+PT: Não adianta... ela não entende nada do que eu falo~
+ST: ok
+
+@150 fala id=1825 locutor=桐乃 alinh=id
+JP: ま、とにかく頼んだから
+EN: Kirino「Anyway, I'm counting on you.」
+HB: Kirino「De qualquer forma, conto com você.」
+ES: 「De todos modos, cuento contigo.」
+PT: Bom, enfim, tô contando com você.
+ST: ok
+
+@151 fala id=5801 locutor=京介 alinh=id
+JP: へいへい、頼まれましたよ
+EN: Kyousuke「Yeah yeah, I'm being counted on.」
+HB: Kyousuke「Sim, sim, estou sendo considerado.」
+ES: 「Sí sí, estoy siendo contado.」
+PT: Tá, tá, pode contar.
+ST: ok
+
+@156 fala id=1826 locutor=桐乃 alinh=id
+JP: 唖然？
+EN: Kirino「Dumbfounded?」
+HB: Kirino「Estonteado?」
+ES: 「¿Estupefacto?」
+PT: Pasmo?
+ST: ok
+
+@160 fala id=1827 locutor=桐乃 alinh=id
+JP: ああ、あたしが凄すぎて驚いたってこと？
+EN: Kirino「Ah, did my awesomeness take you by surprise?」
+HB: Kirino「Ah, minha grandiosidade te pegou de surpresa?」
+ES: 「Ah, ¿mi increíbleza te tomó por sorpresa?」
+PT: Ah, quer dizer que ficou surpreso porque eu sou incrível demais?
+ST: ok
+
+@163 fala id=5802 locutor=京介 alinh=id
+JP: いまの文脈からどうしてそうなる！？
+EN: Kyousuke「How did it change like that from what we were＿talking about?!」
+HB: Kyousuke「Como isso mudou em relação ao que estávamos＿falando?!」
+ES: 「¡¿Cómo cambió así de lo que estábamos＿hablando?!」
+PT: Como é que você tira isso desse contexto?!
+ST: ok
+
+@167 fala id=1828 locutor=桐乃 alinh=id
+JP: 大声を上げるところが証拠。はいはい。とにかく頼んだから。ヨロシク。以上
+EN: Kirino「Your loud voice is proof enough. Fine, I'm counting＿on you. Thanks. That's all.」
+HB: Kirino「Sua voz elevada é prova suficiente. Muito bem,＿conto com você. Obrigada. É tudo.」
+ES: 「Tu voz fuerte es prueba suficiente. Bien, cuento＿contigo. Gracias. Eso es todo.」
+PT: Gritar desse jeito é a prova. Tá, tá. Enfim, tô contando com você. Valeu. Fim.
+ST: ok
+
+@168 fala id=5803 locutor=京介 alinh=id
+JP: はぁ……ったく、しょーがねーなぁ
+EN: Kyousuke「Huh... Damn, I don't have a choice...」
+HB: Kyousuke「Huh... Droga, eu não tenho escolha...」
+ES: 「Huh... Maldición, no tengo opción...」
+PT: Haa... Francamente, não tem jeito.
+ST: ok
+
+@173 narracao id=6624 alinh=id
+JP: もう突っ込み疲れたわ、俺は……
+EN: I'm too tired to retort anymore...
+HB: Estou muito cansado para responder mais...
+ES: Estoy demasiado cansado para replicar más...
+PT: Já cansei de dar réplica...
+ST: ok
+
+@178 fala id=1829 locutor=桐乃 alinh=id
+JP: だからなに無視してんの！？
+EN: Kirino「So, why are you just staring blankly?!」
+HB: Kirino「Então, por que você está apenas com esse olhar＿fixo?!」
+ES: 「¡Entonces, ¿por qué solo estás mirando＿fijamente?!」
+PT: Já falei, por que tá me ignorando?!
+ST: ok
+
+@179 narracao id=6625 alinh=id
+JP: なんとでも言え、このドＳが
+EN: Whatever you say, you big S.
+HB: O que quer que você diga, seu grande S.
+ES: Lo que digas, gran S.
+PT: Fala o que quiser, sua sádica de carteirinha.
+NT: ドＳ = sádica ao extremo.
+ST: ok
+
+@182 fala id=1830 locutor=桐乃 alinh=id
+JP: わかった。無言は承諾とみなすから
+EN: Kirino「I get it; silence is consent.」
+HB: Kirino「Entendo; silêncio é consentimento.」
+ES: 「Lo entiendo; el silencio es consentimiento.」
+PT: Entendi. Quem cala consente.
+ST: ok
+
+@183 fala id=5804 locutor=京介 alinh=id
+JP: わ～～～～ったよ！　くっそが～～～！
+EN: Kyousuke「I～～～～ get it! Damn it...!」
+HB: Kyousuke「Eu～～～～ entendi! Droga...!」
+ES: 「¡Ent～～～～iendo! ¡Maldición...!」
+PT: Já entendiiiii! Droga~~~!
+ST: ok

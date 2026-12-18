@@ -1,0 +1,745 @@
+# CENA DSAO_0005A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・不可解すぎるでござる
+EN: Saori Route · It's Too Weird
+HB: Rota Saori · É Muito Estranho
+ES: Ruta de Saori · Es Demasiado Raro
+PT: Rota Saori · Inexplicável demais, deveras
+ST: ok
+
+@24 fala id=15431 locutor=京介 alinh=id
+JP: うーん……
+EN: Kyousuke「Hmm...」
+HB: Kyousuke「Hmm...」
+ES: 「Hmm...」
+PT: Hmmm...
+ST: ok
+
+@25 fala id=18095 locutor=沙織 alinh=id
+JP: 京介氏、何を悩んでいるでござるか？
+EN: Saori「Kyousuke-shi, what seems to be worrying you?」
+HB: Saori「Kyosuke, com o que você está preocupado?」
+ES: 「Kyousuke-shi, ¿qué parece estar preocupándote?」
+PT: Kyousuke-shi, o que o aflige?
+ST: ok
+
+@27 fala id=15432 locutor=京介 alinh=id
+JP: 悩んでるっつーかなんつーか……
+EN: Kyousuke「It's not a worry... how do I put it...」
+HB: Kyousuke「Não é uma preocupação... como posso dizer...」
+ES: 「No es una preocupación... cómo decirlo...」
+PT: Não é bem aflição, é que...
+ST: ok
+
+@28 narracao id=7953 alinh=id
+JP: 正直、話にまったくついていけてないだけだ
+EN: Honestly, I can't follow her at all.
+HB: Honestamente, não consigo segui-la.
+ES: Honestamente, no puedo seguirle el ritmo en absoluto.
+PT: Pra ser sincero, eu só não tô conseguindo acompanhar a conversa.
+ST: ok
+
+@29 narracao id=7954 alinh=id
+JP: でも、ここは話を合わせておいた方がいいのか？
+EN: But, is it really a good idea to clarify things?
+HB: Mas, é realmente uma boa ideia esclarecer as coisas?
+ES: Pero, ¿es realmente buena idea aclarar las cosas?
+PT: Mas será que é melhor eu fingir que tô entendendo?
+NT: EN errou; JP: 話を合わせる = concordar/fingir que acompanha.
+ST: ok
+
+@30 narracao id=7955 alinh=id
+JP: いや、君子危うしに近寄るべからず。今はもう少し、様子を見てみよう
+EN: No, A wise man keeps away from danger. I'll keep an＿eye out for her reaction.
+HB: Não, um homem sábio se mantém longe do perigo.＿Vou ficar de olho na reação dela.
+ES: No, un hombre sabio se mantiene alejado del peligro. Vigilaré＿su reacción.
+PT: Não: homem prudente não se aproxima do perigo. Por enquanto, vou observar mais um pouco.
+NT: 君子危うきに近寄らず (provérbio).
+ST: ok
+
+@31 narracao id=7956 alinh=id
+JP: とりあえず──
+EN: Anyway
+HB: De qualquer forma
+ES: De todos modos
+PT: Por ora—
+ST: ok
+
+@33 fala id=15433 locutor=京介 alinh=id
+JP: おまえの気持ちはすげえ嬉しいよ。うん。でも……
+EN: Kyousuke「I'm really glad that you feel that way, yeah, but...」
+HB: Kyousuke「Estou muito feliz que você se sinta assim,＿sim, mas...」
+ES: 「Estoy realmente contento de que te sientas así, sí, pero...」
+PT: Fico muito feliz com o seu gesto. Sério. Mas...
+ST: ok
+
+@39 fala id=18096 locutor=沙織 alinh=id
+JP: 然様でござるか！
+EN: Saori「Are you indeed?!」
+HB: Saori「Você está mesmo?!」
+ES: 「¿¿De verdad?!」
+PT: É mesmo!?
+ST: ok
+
+@45 fala id=18097 locutor=沙織 alinh=id
+JP: 京介氏が喜んでくださるなら、拙者も万々歳！
+EN: Saori「If you find it acceptable, then I too shall rejoice!」
+HB: Saori「Se você achar aceitável, então eu também me＿alegrarei!」
+ES: 「¡Si lo encuentras aceptable, entonces yo también＿me regocijaré!」
+PT: Se Kyousuke-shi fica contente, esta humilde pessoa também se rejubila!
+ST: ok
+
+@46 fala id=15434 locutor=京介 alinh=id
+JP: ちょっ、まだ受け取るとは言ってないだろ？
+EN: Kyousuke「Wait! I haven't agreed to it yet, right?」
+HB: Kyousuke「Espere! Ainda não concordei, certo?」
+ES: 「¡Espera! Todavía no he aceptado, ¿verdad?」
+PT: Ei, eu ainda não disse que vou aceitar, né?
+ST: ok
+
+@54 narracao id=7957 alinh=id
+JP: ここまで話して、俺にはわかったことがある
+EN: Having said all that, I understood something.
+HB: Tendo dito tudo isso, eu entendi uma coisa.
+ES: Habiendo dicho todo eso, entendí algo.
+PT: Depois de conversar até aqui, uma coisa eu entendi.
+ST: ok
+
+@56 narracao id=7959 alinh=id
+JP: 沙織の行動は不可解すぎる……
+EN: Saori's actions were too mysterious...
+HB: As ações de Saori eram muito misteriosas...
+ES: Las acciones de Saori eran demasiado misteriosas...
+PT: O comportamento da Saori é inexplicável demais...
+ST: ok
+
+@57 narracao id=7960 alinh=id
+JP: ……いや、だって！　急にオタグッズ受け取れって言われても……なぁ？
+EN: What is this! Suddenly wanting me to take these＿otaku goods... right?
+HB: O que é isto! Querendo de repente que eu leve estas＿mercadorias de otaku... certo?
+ES: ¿Qué es esto! ¿De repente querer que tome estos artículos＿otaku...? ¿verdad?
+PT: ......Não, mas sério! Do nada mandar eu aceitar produtos otaku... né?
+ST: ok
+
+@58 narracao id=7961 alinh=id
+JP: さて、俺はどうしたもんかね？
+EN: Well then, what should I do?
+HB: Bem, então, o que devo fazer?
+ES: Bueno entonces, ¿qué debería hacer?
+PT: Bom, e agora, o que eu faço?
+ST: ok
+
+@59 narracao id=7962 alinh=id
+JP: 沙織のこの様子じゃ、説得らしい説得は無理な気もするが……
+EN: Looks like it's impossible to persuade her in her＿current condition...
+HB: Parece que é impossível convencê-la em sua condição＿atual...
+ES: Parece que es imposible persuadirla en su condición actual...
+PT: Do jeito que a Saori tá, acho que convencer, de verdade, não vai rolar...
+ST: ok
+
+@61 fala id=12723 locutor=京介 alinh=id
+JP: えーと、まあ……自分でもなに言っていいかわかんねーけど……
+EN: Kyousuke「Err, well... I don't know what I should say, but...」
+HB: Kyousuke「Err, bem... não sei o que devo dizer, mas...」
+ES: 「Err, bueno... no sé qué debería decir, pero...」
+PT: Hã, bom... nem eu sei direito o que dizer, mas...
+ST: ok
+
+@67 fala id=17106 locutor=沙織 alinh=id
+JP: けど？
+EN: Saori「But?」
+HB: Saori「Mas?」
+ES: 「¿Pero?」
+PT: Mas?
+ST: ok
+
+@68 fala id=12724 locutor=京介 alinh=id
+JP: 俺から言えることはただ一つ！
+EN: Kyousuke「I have one thing to say!」
+HB: Kyousuke「Eu tenho uma coisa a dizer!」
+ES: 「¡Tengo una cosa que decir!」
+PT: Só tenho uma coisa a dizer!
+ST: ok
+
+@69 fala id=12725 locutor=京介 alinh=id
+JP: とにかく無理！　無理なモンは無理！！
+EN: Kyousuke「Impossible! Something that's impossible is＿impossible!!」
+HB: Kyousuke「Impossível! Algo que é impossível é impossível!!」
+ES: 「¡Imposible! ¡Algo que es imposible es imposible!!」
+PT: Não dá, e pronto! O que não dá, não dá!!
+ST: ok
+
+@79 fala id=17107 locutor=沙織 alinh=id
+JP: ああ！？　京介氏！！？
+EN: Saori「Wha-!? Kyousuke-shi!!?」
+HB: Saori「O qu-!? Kyousuke-shi!!?」
+ES: 「¡¿Qué-!? ¡¿Kyousuke-shi!!?」
+PT: Ah!? Kyousuke-shi!!?
+ST: ok
+
+@85 fala id=12726 locutor=京介 alinh=id
+JP: はぁ、はぁ、はぁ……
+EN: Kyousuke「Huff, huff, huff...」
+HB: Kyousuke「Huff, huff, huff...」
+ES: 「Huff, huff, huff...」
+PT: Haah, haah, haah...
+ST: ok
+
+@86 fala id=12727 locutor=京介 alinh=id
+JP: ここまで来れば、さすがに追いつけねーだろ……
+EN: Kyousuke「She couldn't follow me so far...!」
+HB: Kyousuke「Ela não pode me seguir até agora...!」
+ES: 「¡No ha podido seguirme hasta ahora...!」
+PT: Até aqui, ela não vai conseguir me alcançar...
+ST: ok
+
+@92 fala id=17108 locutor=沙織 alinh=id
+JP: きょ～す～け～氏～
+EN: Saori「Kyou-su-ke-shi-」
+HB: Saori「Kyou-su-ke-shi-」
+ES: 「Kyou-su-ke-shi-」
+PT: Kyou～su～ke～shi～
+ST: ok
+
+@95 fala id=12728 locutor=京介 alinh=id
+JP: うわあああああああ！？
+EN: Kyousuke「AAHHHHH!?」
+HB: Kyousuke「AAHHHHH!?」
+ES: 「¡¿AAAHHHHH!?」
+PT: Uaaaaaaaah!?
+ST: ok
+
+@96 fala id=12729 locutor=京介 alinh=id
+JP: どっから現れたんだ！　バケモンかおまえは！
+EN: Kyousuke「Where did you come from! Are you a monster?!」
+HB: Kyousuke「De onde você veio! Você é um monstro?!」
+ES: 「¿De dónde saliste! ¿Eres un monstruo?!」
+PT: De onde você surgiu!? Você é algum monstro!?
+ST: ok
+
+@98 fala id=17109 locutor=沙織 alinh=id
+JP: フ……。通常フィールドでの、拙者とのエンカウント率を侮ってはいけませぬぞ？
+EN: Saori「Hmph... did you underestimate the probability of a＿chance encounter with me?」
+HB: Saori「Hmph... você subestimou a probabilidade de um＿encontro casual comigo?」
+ES: 「Hmph... ¿subestimaste la probabilidad de un encuentro＿casual conmigo?」
+PT: Hmph... não subestime a taxa de encontro com esta humilde pessoa no mapa comum, hein?
+ST: ok
+
+@99 fala id=12730 locutor=京介 alinh=id
+JP: モンスターなの？　ＲＰＧとかに出てくるモンスターなの？
+EN: Kyousuke「Are you a monster? Like monsters that pop up in＿an RPG?」
+HB: Kyousuke「Você é um monstro? Como monstros que aparecem＿em um RPG?」
+ES: 「¿Eres un monstruo? ¿Como los monstruos que aparecen＿en un RPG?」
+PT: Você é monstro? Tipo esses de RPG?
+ST: ok
+
+@105 fala id=17110 locutor=沙織 alinh=id
+JP: まあまあ。冗談はこれくらいにしておきまして……
+EN: Saori「Now now, let's leave the joke there...」
+HB: Saori「Agora vamos deixar a brincadeira ai...」
+ES: 「Bien bien, dejemos la broma ahí...」
+PT: Ora, ora. Deixemos as brincadeiras por aqui...
+ST: ok
+
+@106 fala id=12731 locutor=京介 alinh=id
+JP: ……やっぱり、受け取れって言うんだろ？
+EN: Kyousuke「...You still want me to take it after all?」
+HB: Kyousuke「...Você ainda quer que eu pegue, afinal?」
+ES: 「...¿Aun así quieres que lo tome después de todo?」
+PT: ......Você vai continuar insistindo pra eu aceitar, né?
+ST: ok
+
+@108 fala id=17111 locutor=沙織 alinh=id
+JP: お察しの通り！
+EN: Saori「That's precisely correct!」
+HB: Saori「Isso é precisamente correto!」
+ES: 「¡Eso es precisamente correcto!」
+PT: Exatamente como imagina!
+ST: ok
+
+@110 fala id=17112 locutor=沙織 alinh=id
+JP: お願いします！　これは京介氏にしか、頼めないことなのでござる！
+EN: Saori「Please! I cannot entrust this matter to anyone but＿you!」
+HB: Saori「Por favor! Não posso confiar este assunto a ninguém＿além de você!」
+ES: 「¡Por favor! ¡No puedo confiarle este asunto a nadie más＿que a ti!」
+PT: Por favor! Isto é algo que só posso pedir a Kyousuke-shi!
+ST: ok
+
+@111 fala id=12732 locutor=京介 alinh=id
+JP: ううむ……
+EN: Kyousuke「Hmm...」
+HB: Kyousuke「Hmm...」
+ES: 「Hmm...」
+PT: Hmmm...
+ST: ok
+
+@112 fala id=12733 locutor=京介 alinh=id
+JP: つーか、おまえさ
+EN: Kyousuke「But, you know...」
+HB: Kyousuke「Mas, sabe...」
+ES: 「Pero, sabes...」
+PT: Aliás, ô, você...
+ST: ok
+
+@123 fala id=12734 locutor=京介 alinh=id
+JP: 本当に大事なものなら、余計手放しちゃダメだろ
+EN: Kyousuke「But if it's really that important, you shouldn't just＿get rid of it.」
+HB: Kyousuke「Mas se é realmente tão importante, você não deve＿simplesmente se livrar dele.」
+ES: 「Pero si es realmente tan importante, no deberías＿simplemente deshacerte de ello.」
+PT: Se é algo realmente importante, aí é que você não pode se desfazer.
+ST: ok
+
+@124 fala id=12735 locutor=京介 alinh=id
+JP: いらなくなったつーならわかる。でも、おまえはコレクションが大事で大事で仕方ねーはずだ
+EN: Kyousuke「I'd understand if you didn't need it anymore, but＿your collection is like your life, right?」
+HB: Kyousuke「Eu entenderia se você não precisasse mais, mas sua＿coleção é como sua vida, certo?」
+ES: 「Entendería si ya no lo necesitaras, pero tu colección es＿como tu vida, ¿verdad?」
+PT: Se você não quisesse mais, eu entenderia. Mas você deve dar um valor imenso pra essa coleção.
+ST: ok
+
+@125 fala id=12736 locutor=京介 alinh=id
+JP: それを俺が受け取るわけにはいかねーよ
+EN: Kyousuke「There's no reason for you to give it to me.」
+HB: Kyousuke「Não há nenhuma razão para você me dar.」
+ES: 「No hay razón para que me lo des.」
+PT: Não tem como eu aceitar isso.
+ST: ok
+
+@127 fala id=17113 locutor=沙織 alinh=id
+JP: 京介氏がこのコレクションを拙者だと思って、大事に大事に扱ってくれれば──
+EN: Saori「If you could just accept this collection as if it were＿myself and treat it with great care...」
+HB: Saori「Se você pudesse aceitar esta coleção como se fosse＿eu e tratá-la com muito cuidado...」
+ES: 「Si pudieras aceptar esta colección como si fuera yo misma＿y tratarla con gran cuidado...」
+PT: Se Kyousuke-shi tratar esta coleção com todo o carinho, como se fosse esta humilde pessoa—
+ST: ok
+
+@133 fala id=17114 locutor=沙織 alinh=id
+JP: そう、拙者だと思って毎日挨拶を交わしたり、毎日一緒にお風呂に入ったり……
+EN: Saori「Yes, think of it as me, greet it everyday, take baths＿together everyday...」
+HB: Saori「Sim, pense nisso como eu, cumprimente-o todos os＿dias, tome banho juntos todos os dias...」
+ES: 「Sí, piensa en ello como yo, salúdalo todos los días, báñense＿juntos todos los días...」
+PT: Isso, como se fosse eu: cumprimentando-a todos os dias, tomando banho junto todos os dias...
+ST: ok
+
+@134 fala id=12737 locutor=京介 alinh=id
+JP: それも色々と問題あるよな！？
+EN: Kyousuke「There'd be plenty of problems with that too!」
+HB: Kyousuke「Haveria muitos problemas com isso também!」
+ES: 「¡También habría muchos problemas con eso!」
+PT: Isso também tem um monte de problemas, né!?
+ST: ok
+
+@136 fala id=17115 locutor=沙織 alinh=id
+JP: はっはっは！　拙者はむしろ大歓迎でござる！
+EN: Saori「Hahaha, on the contrary, I'd welcome that!」
+HB: Saori「Hahaha, pelo contrário, eu gostaria muito que isso＿acontecesse!」
+ES: 「¡Jajaja, al contrario, eso sería bienvenido!」
+PT: Hahaha! Esta humilde pessoa, pelo contrário, acharia ótimo!
+ST: ok
+
+@137 fala id=12738 locutor=京介 alinh=id
+JP: ジョークでももっとましなこと言え。おまえのジョークは、親父のセクハラ臭がすんだって
+EN: Kyousuke「Even if it's just a joke, pick something less＿questionable! Your jokes stink of an old man's＿sexual harassment.」
+HB: Kyousuke「Mesmo que seja apenas uma brincadeira, escolha algo＿menos questionável! Suas piadas cheiram a assédio＿sexual de um velho.」
+ES: 「¡Incluso si es solo una broma, elige algo menos＿cuestionable! Tus bromas apestan a acoso sexual de viejo.」
+PT: Mesmo de brincadeira, fala alguma coisa melhor. Suas piadas têm cheiro de assédio de tiozão.
+ST: ok
+
+@143 fala id=17116 locutor=沙織 alinh=id
+JP: とにかく！　京介氏が受け取ってくだされば、問題ありません！
+EN: Saori「Anyway! There wouldn't be any problems if you just＿accepted it!」
+HB: Saori「De qualquer forma! Não haveria nenhum problema＿se você simplesmente aceitasse!」
+ES: 「¡De todos modos! No habría ningún problema si solo＿lo aceptaras!」
+PT: Seja como for! Se Kyousuke-shi aceitar, não haverá problema algum!
+ST: ok
+
+@144 fala id=17117 locutor=沙織 alinh=id
+JP: ささっ！　どうぞお納めくだされ！
+EN: Saori「Here, here, take it already!」
+HB: Saori「Aqui, aqui, pegue já!」
+ES: 「Aquí, aquí, ¡tómalo ya!」
+PT: Vamos! Por favor, aceite!
+ST: ok
+
+@145 fala id=12739 locutor=京介 alinh=id
+JP: 越後屋の黄金のお菓子じゃねーんだ！　ンなモン受け取れっか！
+EN: Kyousuke「It's not like it's Echigoya's golden candy, why would I＿take such a thing!」
+HB: Kyousuke「Não é como se fosse o doce de ouro de Echigoya,＿por que eu pegaria uma coisa dessas!」
+ES: 「No es como si fuera el caramelo dorado de Echigoya, ¿por＿qué tomaría tal cosa!」
+PT: Isso não é o "docinho dourado" do Echigoya! Como é que eu vou aceitar uma coisa dessas!
+NT: Referência a jidaigeki: o mercador Echigoya suborna o magistrado com 'doces dourados' (ouro escondido).
+ST: ok
+
+@147 fala id=17118 locutor=沙織 alinh=id
+JP: 受け取ってくーだーさーれー！
+EN: Saori「Take-it-please!」
+HB: Saori「Pegue-o-por favor!」
+ES: 「¡Tómalo-por-favor!」
+PT: A～cei～te～, por fa～vor!
+ST: ok
+
+@148 fala id=12740 locutor=京介 alinh=id
+JP: いらん！！
+EN: Kyousuke「I don't NEED it!」
+HB: Kyousuke「Eu não PRECISO disso!」
+ES: 「¡No lo NECESITO!」
+PT: Não quero!!
+ST: ok
+
+@154 fala id=17119 locutor=沙織 alinh=id
+JP: あ～～～～れ～～～～！　殿が御無体を！！
+EN: Saori「Ah------ Why-----! Milord is being unreasonable!」
+HB: Saori「Ah------ Por que-----! Milord está sendo＿irracional!」
+ES: 「¡Ah------! ¡¿Por qué-----! ¡El amo está siendo irrazonable!」
+PT: Aaaaai～～～～! Que crueldade, meu senhor!!
+NT: あ～れ～、殿が御無体を = grito clichê de jidaigeki (donzela e senhor feudal).
+ST: ok
+
+@155 fala id=12741 locutor=京介 alinh=id
+JP: ばっ……！　こんな場所で変な声出すんじゃねえ！
+EN: Kyousuke「H-Hey! Don't make weird noises in public!」
+HB: Kyousuke「E-Ei! Não faça barulhos estranhos em público!」
+ES: 「¡O-Oye! ¡No hagas ruidos raros en público!」
+PT: Pa...! Não solta uns gritos estranhos num lugar desses!
+ST: ok
+
+@156 narracao id=7963 alinh=id
+JP: クッ……このまま押し問答を続けても埒が明かねえ！
+EN: Tch...We're not making any progress with this＿argument.
+HB: Tch... Não estamos fazendo nenhum progresso＿com esse argumento.
+ES: Tch... No estamos haciendo ningún progreso con esta＿discusión.
+PT: Ngh... continuar nesse bate-boca não vai levar a lugar nenhum!
+ST: ok
+
+@157 narracao id=7964 alinh=id
+JP: かくなる上は……！
+EN: Now that it's come to this...!
+HB: Agora que chegou a isso...!
+ES: ¡Ahora que hemos llegado a esto...!
+PT: Sendo assim...!
+ST: ok
+
+@159 fala id=12742 locutor=京介 alinh=id
+JP: あ！　あんなところに実物大のガ○ダムが！？
+EN: Kyousuke「Wow, where did that life-size Gundam came from?」
+HB: Kyousuke「Uau, de onde veio aquele Gundam em tamanho real?」
+ES: 「Wow, ¿de dónde salió ese Gundam de tamaño real?」
+PT: Ah! Olha um Gu○dam em tamanho real ali!?
+ST: ok
+
+@166 fala id=17120 locutor=沙織 alinh=id
+JP: え！？　ど、どこです！？　どこでござるか！？
+EN: Saori「What!? Where? Where is it?」
+HB: Saori「O que!? Onde? Cadê?」
+ES: 「¿¡Qué!? ¿Dónde? ¿Dónde está?」
+PT: Hã!? O-onde!? Onde está!?
+ST: ok
+
+@167 fala id=12743 locutor=京介 alinh=id
+JP: 今だ！
+EN: Kyousuke「Now or never!」
+HB: Kyousuke「Agora ou nunca!」
+ES: 「¡Ahora o nunca!」
+PT: Agora!
+ST: ok
+
+@176 fala id=16633 locutor=メイド alinh=id
+JP: いってらっしゃいませ、ご主人様☆
+EN: Maid「Come back again master☆」
+HB: Maid「Volte novamente mestre☆」
+ES: 「Vuelve otra vez, amo☆」
+PT: Volte sempre, mestre☆
+ST: ok
+
+@177 fala id=17121 locutor=沙織 alinh=id
+JP: し、しまった！？　今のは罠でござるか！
+EN: Saori「D-Darn it! A ruse just now!」
+HB: Saori「D-Droga! Um ardil agora!」
+ES: 「¡M-Maldición! ¡Fue un ardid!」
+PT: R-raios!? Aquilo era uma armadilha!
+ST: ok
+
+@178 fala id=17122 locutor=沙織 alinh=id
+JP: 京介氏、お待ちくだされ～！
+EN: Saori「Kyousuke-shi! Wait for me!」
+HB: Saori「Kyousuke-shi! Espere por mim!」
+ES: 「¡Kyousuke-shi! ¡Espérame!」
+PT: Kyousuke-shi, espere～!
+ST: ok
+
+@184 fala id=12744 locutor=京介 alinh=id
+JP: はぁ、はぁ、はぁ……
+EN: Kyousuke「Huff, huff, huff...」
+HB: Kyousuke「Huff, huff, huff...」
+ES: 「Huff, huff, huff...」
+PT: Haah, haah, haah...
+ST: ok
+
+@185 fala id=12745 locutor=京介 alinh=id
+JP: ここまで逃げれば、さすがの沙織も追いつけねーだろ
+EN: Kyousuke「Fleeing this far, even Saori won't be able to chase＿after me.」
+HB: Kyousuke「Fugindo até aqui, nem mesmo Saori será capaz＿de me perseguir.」
+ES: 「Huyendo hasta aquí, ni siquiera Saori podrá perseguirme.」
+PT: Fugindo até aqui, nem a Saori vai conseguir me alcançar.
+ST: ok
+
+@186 fala id=12746 locutor=京介 alinh=id
+JP: あいつ、どう見ても体力無さそうだしなぁ……
+EN: Kyousuke「Oh well, she doesn't look like the athletic type.」
+HB: Kyousuke「Bem, ela não parece ser do tipo atlético.」
+ES: 「Oh bueno, no parece del tipo atlético.」
+PT: Aquela ali, olhando bem, não parece ter muito fôlego...
+ST: ok
+
+@192 fala id=17123 locutor=沙織 alinh=id
+JP: そうは問屋が卸しませぬぞ、京介氏！
+EN: Saori「You can't sell wholesale to a wholesaler,＿Kyousuke-shi!」
+HB: Saori「Você não pode vender por atacado para um＿atacadista, Kyousuke-shi!」
+ES: 「¡No puedes vender al por mayor a un mayorista,＿Kyousuke-shi!」
+PT: Não vai ser tão fácil assim, Kyousuke-shi!
+NT: そうは問屋が卸さない (expressão: 'não vai ser tão fácil'). EN traduziu literal.
+ST: ok
+
+@193 fala id=12747 locutor=京介 alinh=id
+JP: さ、沙織！？
+EN: Kyousuke「Sa-Saori!?」
+HB: Kyousuke「Sa-Saori!?」
+ES: 「¡¿Sa-Saori!?」
+PT: S-Saori!?
+ST: ok
+
+@194 fala id=12748 locutor=京介 alinh=id
+JP: つーかおまえ、今どっからわいて出た？
+EN: Kyousuke「Where did you even come from!?」
+HB: Kyousuke「De onde você veio!?」
+ES: 「¿¡De dónde saliste siquiera!?」
+PT: Aliás, de onde você brotou agora?
+ST: ok
+
+@200 fala id=17124 locutor=沙織 alinh=id
+JP: それは、企業秘密ということで①　
+EN: Saori「That is a trade secret①.」
+HB: Saori「Isso é um segredo comercial①.」
+ES: 「Eso es un secreto comercial①.」
+PT: Isso é segredo industrial①
+NT: ① mantido do JP (símbolo da fonte).
+ST: ok
+
+@201 narracao id=7965 alinh=id
+JP: 立てた人差し指を口に押し当て、にんまりと微笑む沙織
+EN: With her index finger pressing against her lips, she＿grinned at me.
+HB: Com o dedo indicador pressionado contra os lábios,＿ela sorriu para mim.
+ES: Con su dedo índice presionando sus labios, me sonrió.
+PT: Encostando o indicador nos lábios, a Saori abre um sorriso maroto.
+ST: ok
+
+@202 narracao id=7966 alinh=id
+JP: ぐるぐる眼鏡のデカ女にされても、実に萌えない仕草である
+EN: That gesture's moe even when a girl wearing huge＿swirly glasses does it.
+HB: Esse gesto é moe mesmo quando uma garota usando＿enormes óculos o faz.
+ES: Ese gesto es moe incluso cuando lo hace una chica usando＿unos enormes lentes giratorios.
+PT: Vindo de uma grandalhona de óculos espiral, o gesto não tem nada de moe.
+ST: ok
+
+@204 fala id=17125 locutor=沙織 alinh=id
+JP: 京介氏、どうしても受け取ってはもらえませんか？
+EN: Saori「Kyousuke-shi, you cannot take it no matter what?」
+HB: Saori「Kyousuke-shi, você não pode aceitar,＿não importa o quê?」
+ES: 「Kyousuke-shi, ¿no puedes aceptarlo sin importar qué?」
+PT: Kyousuke-shi, não há mesmo jeito de aceitar?
+ST: ok
+
+@205 fala id=12749 locutor=京介 alinh=id
+JP: だって、おまえの大事なモンなんだろ？
+EN: Kyousuke「As I've said, isn't it supposed to be important stuff＿for you?」
+HB: Kyousuke「Como eu disse, não deveria ser uma coisa＿importante para você?」
+ES: 「Como he dicho, ¿no se supone que son cosas importantes＿para ti?」
+PT: Mas é coisa importante pra você, não é?
+ST: ok
+
+@206 fala id=12750 locutor=京介 alinh=id
+JP: ってかなんで俺なんだよ。桐乃や黒猫じゃ駄目なのか？
+EN: Kyousuke「And why did you have to pick me? Couldn't it have＿been Kirino or Kuroneko?」
+HB: Kyousuke「E por que você teve que me escolher?＿Não poderia ter sido Kirino ou Kuroneko?」
+ES: 「¿Y por qué tuviste que elegirme a mí? ¿No podrían haber＿sido Kirino o Kuroneko?」
+PT: Aliás, por que eu? A Kirino ou a Kuroneko não servem?
+ST: ok
+
+@212 fala id=17126 locutor=沙織 alinh=id
+JP: きりりん氏には以前、好意とは言えプラモをデコ装飾して渡されたことがありまして……
+EN: Saori「I gave Kiririn-shi a figure out of goodwill in the past,＿and she ended up adding decorations to it...」
+HB: Saori「Eu dei a Kiririn-shi uma figura de boa vontade no＿passado, e ela acabou adicionando decorações＿a ela...」
+ES: 「Le di a Kiririn-shi una figura por buena voluntad en＿el pasado, y terminó añadiéndole decoraciones...」
+PT: Certa vez, Kiririn-shi, por boa vontade, é verdade, me deu um plastimodelo todo decorado...
+NT: EN inverteu; JP: Kirino é que decorou o plastimodelo e o deu à Saori.
+ST: ok
+
+@213 fala id=17127 locutor=沙織 alinh=id
+JP: また同じようなことがあると思うと少し恐ろしくもあり、切なくもあり……
+EN: Saori「Sadly, I am afraid the same thing might happen＿again...」
+HB: Saori「Infelizmente, temo que a mesma coisa possa acontecer＿novamente...」
+ES: 「Tristemente, me temo que lo mismo＿podría volver a pasar...」
+PT: Pensar que algo assim pudesse se repetir me dá um pouco de medo, e também um aperto no coração...
+ST: ok
+
+@215 fala id=17128 locutor=沙織 alinh=id
+JP: 黒猫氏の家では、『部屋に置き場所がない』とのことでござる
+EN: Saori「As for Kuroneko-shi, she says there's no space in＿her room to store it.」
+HB: Saori「Quanto a Kuroneko-shi, ela diz que não há espaço em＿seu quarto para guardá-lo.」
+ES: 「En cuanto a Kuroneko-shi, dice que no hay espacio en＿su habitación para guardarlo.」
+PT: Na casa de Kuroneko-shi, dizem que "não há espaço no quarto".
+ST: ok
+
+@216 fala id=12751 locutor=京介 alinh=id
+JP: なるほど……
+EN: Kyousuke「I see...」
+HB: Kyousuke「Entendo...」
+ES: 「Ya veo...」
+PT: Entendi...
+ST: ok
+
+@222 fala id=17129 locutor=沙織 alinh=id
+JP: ですから、どうしても京介氏に受け取ってもらいたいと思う所存
+EN: Saori「That's why, I intend on having you accept it no＿matter what.」
+HB: Saori「É por isso que pretendo que você aceite,＿não importa o quê.」
+ES: 「Por eso, tengo la intención de que lo aceptes sin importar＿qué.」
+PT: Por isso, é minha intenção que Kyousuke-shi as aceite, custe o que custar.
+ST: ok
+
+@223 fala id=12752 locutor=京介 alinh=id
+JP: うーむ……
+EN: Kyousuke「Hmm....」
+HB: Kyousuke「Hmm....」
+ES: 「Hmm....」
+PT: Hmmm...
+ST: ok
+
+@224 fala id=12753 locutor=京介 alinh=id
+JP: わかった。そこまで言うなら受け取ってやる
+EN: Kyousuke「Okay. If you're going this far, I'll take it.」
+HB: Kyousuke「Ok. Se você está indo tão longe, eu vou levá-lo.」
+ES: 「Está bien. Si vas a llegar tan lejos, lo tomaré.」
+PT: Tá bom. Se você insiste tanto, eu aceito.
+ST: ok
+
+@226 fala id=17130 locutor=沙織 alinh=id
+JP: ほ、本当でござるか！？
+EN: Saori「R-Really?!」
+HB: Saori「S-Sério?!」
+ES: 「¡¿D-De verdad?!」
+PT: D-de verdade!?
+ST: ok
+
+@227 fala id=12754 locutor=京介 alinh=id
+JP: ああ。ただし、条件がある
+EN: Kyousuke「Yes. However, I have a condition.」
+HB: Kyousuke「Sim. No entanto, tenho uma condição.」
+ES: 「Sí. Sin embargo, tengo una condición.」
+PT: Sim. Mas com uma condição.
+ST: ok
+
+@228 fala id=12755 locutor=京介 alinh=id
+JP: これはおまえのモンなんだから、預かっとく。必要になったら、いつでも取りに来い
+EN: Kyousuke「Since this is your stuff, I'll only holding onto it for＿you. When you need it back, you can come get it any＿time.」
+HB: Kyousuke「Já que este é o seu material, eu só vou guardá-lo＿para você. Quando você precisar dele de volta,＿você pode vir buscá-lo a qualquer momento.」
+ES: 「Ya que son tus cosas, solo las guardaré por ti. Cuando＿las necesites de vuelta, puedes venir a buscarlas cuando＿quieras.」
+PT: Isso é seu, então eu vou guardar pra você. Quando precisar, pode vir buscar quando quiser.
+ST: ok
+
+@234 fala id=17131 locutor=沙織 alinh=id
+JP: あ、ありがたき幸せでござる！
+EN: Saori「B-Blissful gratitude!」
+HB: Saori「B-Bendita gratidão!」
+ES: 「¡A-Agradecimiento dichoso!」
+PT: É uma felicidade sem par!
+ST: ok
+
+@235 fala id=12756 locutor=京介 alinh=id
+JP: おう。おまえの熱意と魂、確かに受け取ったぜ
+EN: Kyousuke「Yeah, I'll accept your passion and soul.」
+HB: Kyousuke「Sim, eu vou aceitar sua paixão e alma.」
+ES: 「Sí, aceptaré tu pasión y tu alma.」
+PT: Tá. O seu entusiasmo e a sua alma, recebi direitinho.
+ST: ok
+
+@237 fala id=17132 locutor=沙織 alinh=id
+JP: ははぁ！　かたじけない！
+EN: Saori「Haha! I am indebted to you!」
+HB: Saori「Haha! Estou em dívida com você!」
+ES: 「¡Jeje! ¡Estoy en deuda contigo!」
+PT: Ha! Sou-lhe muito grata!
+ST: ok
+
+@238 fala id=12757 locutor=京介 alinh=id
+JP: あ……
+EN: Kyousuke「Ah...」
+HB: Kyousuke「Ah...」
+ES: 「Ah...」
+PT: Ah...
+ST: ok
+
+@239 fala id=12758 locutor=京介 alinh=id
+JP: 俺、メイド喫茶の勘定払ってねえ……！
+EN: Kyousuke「I haven't paid my share for the maid cafe...!」
+HB: Kyousuke「Não paguei minha parte no café de empregada...!」
+ES: 「¡No he pagado mi parte del café de sirvientas...!」
+PT: Eu não paguei a conta do maid café...!
+ST: ok
+
+@241 fala id=17133 locutor=沙織 alinh=id
+JP: そこはちゃんと、拙者が立て替えておきましたのでお気になさらず！
+EN: Saori「I took care of it for you, so rest assured.」
+HB: Saori「Eu cuidei disso para você, então fique tranquilo.」
+ES: 「Me encargué de eso por ti, así que tranquilo.」
+PT: Quanto a isso, esta humilde pessoa já adiantou o pagamento; não se preocupe!
+ST: ok
+
+@242 fala id=12759 locutor=京介 alinh=id
+JP: マジか！　気ぃ使わせちまって悪いな
+EN: Kyousuke「Really? Sorry about that.」
+HB: Kyousuke「Sério? Desculpe por isso.」
+ES: 「¿En serio? Lo siento por eso.」
+PT: Sério!? Foi mal te fazer se incomodar.
+ST: ok
+
+@243 fala id=12760 locutor=京介 alinh=id
+JP: これだけあれば足りるか？
+EN: Kyousuke「Is this much enough?」
+HB: Kyousuke「Isso é o suficiente?」
+ES: 「¿Es suficiente esta cantidad?」
+PT: Isso aqui dá?
+ST: ok
+
+@249 fala id=17134 locutor=沙織 alinh=id
+JP: いえいえ、今日はお願いを聞いてもらいましたから、お代は結構
+EN: Saori「It's all right. You helped me a lot today, so don't＿worry about the money.」
+HB: Saori「Está tudo bem. Você me ajudou muito hoje,＿então não se preocupe com o dinheiro.」
+ES: 「Está bien. Me ayudaste mucho hoy, así que no te preocupes＿por el dinero.」
+PT: Não, não; hoje atendeu ao meu pedido, então não precisa pagar.
+ST: ok
+
+@250 fala id=17135 locutor=沙織 alinh=id
+JP: その代わりグッズのこと、大事にしてほしいでござる
+EN: Saori「In return, please take good care of the goods.」
+HB: Saori「Em troca, por favor, cuide bem das mercadorias.」
+ES: 「A cambio, por favor cuida bien de los artículos.」
+PT: Em troca, quero que cuide bem dos produtos.
+ST: ok
+
+@251 fala id=12761 locutor=京介 alinh=id
+JP: ああ、わかったよ
+EN: Kyousuke「Alright, I got it.」
+HB: Kyousuke「Tudo bem, entendi.」
+ES: 「Muy bien, entendido.」
+PT: Tá, pode deixar.
+ST: ok
+
+@253 fala id=17136 locutor=沙織 alinh=id
+JP: それでは京介氏、また
+EN: Saori「Well then Kyousuke-shi, see you.」
+HB: Saori「Bem, então Kyousuke-shi, até mais.」
+ES: 「Entonces, Kyousuke-shi, nos vemos.」
+PT: Então, Kyousuke-shi, até mais.
+ST: ok

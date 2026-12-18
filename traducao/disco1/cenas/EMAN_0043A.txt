@@ -1,0 +1,431 @@
+# CENA EMAN_0043A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 麻奈実編・テンパる彼女
+EN: Manami Route ・ Hasty Girlfriend
+HB: Rota Manami ・ Namorada apressada
+ES: Ruta de Manami · Novia Impulsiva
+PT: Rota Manami · A namorada atrapalhada
+NT: テンパる = ficar atrapalhado/em pânico.
+ST: ok
+
+@16 fala id=16188 locutor=麻奈実 alinh=id
+JP: きょうちゃん……わた、わたし、ででで……
+EN: Manami「Kyou-chan... I-I-I... Da-Da-Da...」
+HB: Manami「Kyou-chan... E-E-Eu... EN-EN-EN..」
+ES: 「Kyou-chan... Y-Y-Yo... Da-Da-Da...」
+PT: Kyou-chan... e-eu, e-e-en...
+ST: ok
+
+@18 fala id=16189 locutor=麻奈実 alinh=id
+JP: でぇと、したいの！
+EN: Manami「I want to go on a date with you!」
+HB: Manami「Eu quero ir a um encontro com você!」
+ES: 「¡Quiero ir a una cita contigo!」
+PT: eu queria ter um encontrinho!
+NT: でぇと = pronúncia fofa/insegura de デート ('encontrinho').
+ST: ok
+
+@19 fala locutor=京介 alinh=seq
+JP: ………………
+EN: Kyousuke「......」
+HB: Kyousuke「......」
+ES: 「......」
+PT: ..................
+NT: reaproveitado de AKYO_0025A@130 (havia 2 versões)
+ST: ok
+
+@20 narracao id=8794 alinh=id
+JP: …………そうきたか
+EN: So, it's come to this...
+HB: Então, chegou a isso...
+ES: Así que, a esto hemos llegado...
+PT: ............Então é isso.
+ST: ok
+
+@21 narracao id=8795 alinh=id
+JP: ……まあ、弁当作って、腕組んで帰ったら、次はそうなるわなぁ……
+EN: ...Well, bento making, going home holding arms... this＿is the obvious next step...
+HB: ...Bem, fazer bento, ir para casa de braços dados...＿esse é o próximo passo óbvio...
+ES: ...Bueno, hacer bentos, ir a casa tomados del brazo... este es＿el obvio siguiente paso...
+PT: ......Bom, depois de fazer marmita e voltar de braço dado, o próximo passo é esse mesmo...
+ST: ok
+
+@27 fala id=16190 locutor=麻奈実 alinh=id
+JP: 今も、一緒に帰ってるし、これも一つのでぇとだと思うんだけど……もしよかったら、家と学校の通り道じゃないところに、お出かけしたいなぁって……
+EN: Manami「Even now, going home together, which I guess it's＿kind of dating, but... I'd like to go somewhere that＿isn't school or home...」
+HB: Manami「Mesmo agora, indo para casa juntos, o que eu acho＿que é meio namoro, mas... eu gostaria de ir a algum＿lugar que não fosse a escola ou a casa...」
+ES: 「Incluso ahora, ir a casa juntos, que supongo que es un tipo＿de cita, pero... me gustaría ir a algún lugar que no sea＿la escuela o mi casa...」
+PT: Agora a gente também volta junto, e acho que isso é um tipo de encontro, mas... se você quiser, queria sair pra algum lugar que não seja o caminho de casa e da escola...
+ST: ok
+
+@28 fala id=12206 locutor=京介 alinh=id
+JP: ……わあったよ。了解だ、麻奈実
+EN: Kyousuke「Oh, I see. Yeah, sure thing Manami.」
+HB: Kyousuke「Oh, entendo. Sim, com certeza Manami.」
+ES: 「Oh, ya veo. Sí, claro Manami.」
+PT: ......Tá bom. Entendido, Manami.
+ST: ok
+
+@30 fala id=16191 locutor=麻奈実 alinh=id
+JP: ……ほ、ほんと？
+EN: Manami「...R-Really?」
+HB: Manami「...S-Sério?」
+ES: 「...¿R-Really?」
+PT: ......S-sério?
+ST: ok
+
+@31 fala id=12207 locutor=京介 alinh=id
+JP: ああ。デート、だな？　行きたいところはあるのか？
+EN: Kyousuke「Yeah, so a date? Is there somewhere you'd like to＿go?」
+HB: Kyousuke「Sim, então um encontro? Existe algum lugar que você＿gostaria de ir?」
+ES: 「Sí, ¿entonces una cita? ¿Hay algún lugar al que te gustaría＿ir?」
+PT: É. Um encontro, né? Tem algum lugar aonde você queira ir?
+ST: ok
+
+@37 fala id=16192 locutor=麻奈実 alinh=id
+JP: すー、はーっ、え、えーとね
+EN: Manami「Phew... Ahhh... Um... Well...」
+HB: Manami「Ufa... Ahhh... Hum... Bem...」
+ES: 「Phew... Ahhh... Um... Bueno...」
+PT: Fuuu, haaa, é, hã...
+ST: ok
+
+@38 narracao id=8796 alinh=id
+JP: 麻奈実が深呼吸してる間に、ちらりと財布を確認
+EN: In between Manami's breaths, I covertly check for＿my wallet.
+HB: Entre as respirações de Manami, secretamente＿verifico minha carteira.
+ES: Entre las respiraciones de Manami, reviso a escondidas＿mi cartera.
+PT: Enquanto a Manami respira fundo, dou uma conferida discreta na carteira.
+ST: ok
+
+@39 narracao id=8797 alinh=id
+JP: これは間違っても、どこへでも連れてってやるなんて言えない
+EN: Even if I'm supposed to, I can't just say something＿like "I'll take you anywhere."
+HB: Mesmo que eu deva, não posso simplesmente dizer＿algo como "Levo você a qualquer lugar".
+ES: Incluso si se supone que debo hacerlo, no puedo＿simplemente decir algo como «Te llevaré a cualquier lugar».
+PT: De jeito nenhum dá pra dizer "te levo aonde você quiser".
+ST: ok
+
+@40 fala id=12208 locutor=京介 alinh=id
+JP: ……ごめん。あんまり、金掛かるところにはつれてけねーけど
+EN: Kyousuke「...Sorry. I can't really take you anywhere expensive...」
+HB: Kyousuke「...Desculpe. Eu realmente não posso te levar a＿nenhum lugar caro...」
+ES: 「...Lo siento. Realmente no puedo llevarte a ningún lugar＿caro...」
+PT: ......Desculpa. Não dá pra te levar num lugar muito caro, mas...
+ST: ok
+
+@42 fala id=16193 locutor=麻奈実 alinh=id
+JP: だったら──
+EN: Manami「In that case...」
+HB: Manami「Nesse caso...」
+ES: 「En ese caso...」
+PT: Então—
+ST: ok
+
+@57 narracao id=8798 alinh=id
+JP: ──って、ホントにここでいいのかよ
+EN: Hey, are you really fine with this?
+HB: Ei, você está realmente bem com isso?
+ES: Oye, ¿de verdad estás bien con esto?
+PT: —Tem certeza de que aqui tá bom?
+ST: ok
+
+@58 fala id=16194 locutor=麻奈実 alinh=id
+JP: えへへ、公園だ～。きょうちゃん、一緒に来てくれてありがと～
+EN: Manami「Ehehe, the park! Kyou-chan, thanks for coming with＿me!」
+HB: Manami「Hehe, o parque! Kyou-chan, obrigada por vir＿comigo!」
+ES: 「Ehehe, ¡el parque! Kyou-chan, ¡gracias por acompañarme!」
+PT: Ehehe, o parque～. Kyou-chan, obrigada por vir comigo～
+ST: ok
+
+@59 fala id=12209 locutor=京介 alinh=id
+JP: なあ、麻奈実。たしかに、微妙に家と学校の帰り道からはずれてはいるけどよ……
+EN: Kyousuke「Say, Manami. Sure, this is slightly different than＿school or home, but...」
+HB: Kyousuke「Digo, Manami. Claro, isso é um pouco diferente＿da escola ou de casa, mas...」
+ES: 「Oye, Manami. Claro, esto es un poco diferente de la escuela＿o mi casa, pero...」
+PT: Escuta, Manami. É verdade que sai um pouquinho do caminho de casa e da escola, mas...
+ST: ok
+
+@65 fala id=16195 locutor=麻奈実 alinh=id
+JP: うん。来たかったからいいんだよ
+EN: Manami「Yes! Since I wanted to come here, it's fine!」
+HB: Manami「Sim! Já que eu queria vir aqui, tudo bem!」
+ES: 「¡Sí! ¡Ya que quería venir aquí, está bien!」
+PT: Uhum. Eu queria vir aqui, então tá ótimo.
+ST: ok
+
+@66 narracao id=8799 alinh=id
+JP: ……こいつ、もしかして俺の財布の具合、見てたのか？
+EN: ...She didn't happen to see the state of my wallet,＿did she?
+HB: ...Ela não viu o estado da minha carteira, viu?
+ES: ...¿No habrá visto por casualidad el estado de mi cartera,＿verdad?
+PT: ......Será que ela reparou no estado da minha carteira?
+ST: ok
+
+@67 fala id=12210 locutor=京介 alinh=id
+JP: 本当に、ここでいいのか……？
+EN: Kyousuke「Is this really ok...?」
+HB: Kyousuke「Está mesmo tudo bem...?」
+ES: 「¿Está bien esto de verdad...?」
+PT: Tem certeza mesmo de que aqui tá bom...?
+ST: ok
+
+@70 fala id=12211 locutor=京介 alinh=id
+JP: おわわっ
+EN: Kyousuke「AWHA-!」
+HB: Kyousuke「AWHA-!」
+ES: 「¡AWHA-!」
+PT: Uoh, uoh!
+ST: ok
+
+@72 fala id=16196 locutor=麻奈実 alinh=id
+JP: わたし、すっごく楽しいんだよ～
+EN: Manami「I'm having tons of fun～!」
+HB: Manami「Estou me divertindo muito～!」
+ES: 「¡Estoy pasándola genial～!」
+PT: Eu tô me divertindo um montão～
+ST: ok
+
+@73 fala id=12212 locutor=京介 alinh=id
+JP: あー、はいはい。わかったよ、わかった
+EN: Kyousuke「Ahh, okay okay, I got it.」
+HB: Kyousuke「Ahh, tudo bem, entendi.」
+ES: 「Ahh, está bien está bien, lo entiendo.」
+PT: Ah, tá, tá. Entendi, entendi.
+ST: ok
+
+@76 narracao id=8800 alinh=id
+JP: かと言って、延々と公園内をぐるぐる歩きまわるわけにもいかねえ
+EN: Even so, it's not like we can just walk around the＿park in circles forever.
+HB: Mesmo assim, não é como se pudéssemos andar em＿círculos pelo parque para sempre.
+ES: Aun así, no es como si pudiéramos simplemente caminar＿alrededor del parque en círculos para siempre.
+PT: Mas também não dá pra ficar andando em círculos pelo parque pra sempre.
+ST: ok
+
+@77 narracao id=8801 alinh=id
+JP: ちょっと歩いたところに、ちょうどいい木陰ができてるベンチを見つけた
+EN: After walking for a bit, we found a bench sitting＿nicely in the shade.
+HB: Depois de caminhar um pouco, encontramos um banco＿bem à sombra.
+ES: Después de caminar un poco, encontramos una banca＿acomodada agradablemente bajo la sombra.
+PT: Andando um pouco, achei um banco numa sombra boa de árvore.
+ST: ok
+
+@78 narracao id=8803 alinh=id
+JP: 俺と麻奈実は、ひとまずそこに並んで座ったんだが──
+EN: Manami and I sat next to each other for a moment,＿but...
+HB: Manami e eu sentamos lado a lado por um momento,＿mas...
+ES: Manami y yo nos sentamos uno al lado del otro por＿un momento, pero...
+PT: Eu e a Manami sentamos lado a lado ali, por ora, mas—
+ST: ok
+
+@79 fala id=12213 locutor=京介 alinh=id
+JP: ……麻奈実？
+EN: Kyousuke「...Manami?」
+HB: Kyousuke「...Manami?」
+ES: 「...¿Manami?」
+PT: ......Manami?
+ST: ok
+
+@80 narracao id=8804 alinh=id
+JP: きゅっ、と麻奈実が俺の制服のすそを掴んだ
+EN: Manami suddenly grabbed the edge of my uniform.
+HB: Manami de repente agarrou a ponta do meu uniforme.
+ES: Manami de repente agarró el borde de mi uniforme.
+PT: A Manami segurou de leve a barra do meu uniforme.
+ST: ok
+
+@85 fala id=16197 locutor=麻奈実 alinh=id
+JP: うう……あの……えと……
+EN: Manami「Hmm... Well.. Errr...」
+HB: Manami「Hmm... Bem.. Errr...」
+ES: 「Hmm... Bueno.. Errr...」
+PT: Uuu... é... hã...
+ST: ok
+
+@86 fala id=12214 locutor=京介 alinh=id
+JP: どうした？　でぇとしないのか？
+EN: Kyousuke「What's wrong? Aren't we on a date?」
+HB: Kyousuke「O que foi? Não estamos em um encontro?」
+ES: 「¿Qué pasa? ¿No estamos en una cita?」
+PT: Que foi? Não vamos ter o encontrinho?
+ST: ok
+
+@92 fala id=16198 locutor=麻奈実 alinh=id
+JP: あ……あ、あそこ……
+EN: Manami「Ah... O-Over there...」
+HB: Manami「Ah... Ali...」
+ES: 「Ah... A-Allá...」
+PT: A... a-ali...
+ST: ok
+
+@93 fala id=12215 locutor=京介 alinh=id
+JP: あそこ？
+EN: Kyousuke「Over there?」
+HB: Kyousuke「Lá?」
+ES: 「¿Allá?」
+PT: Ali?
+ST: ok
+
+@94 fala id=12216 locutor=京介 alinh=id
+JP: う、うぇっ！？
+EN: Kyousuke「Uh-UEH!」
+HB: Kyousuke「Uh-UEH!」
+ES: 「Uh-¡UEH!」
+PT: U-ué!?
+ST: ok
+
+@95 narracao id=8805 alinh=id
+JP: 全ての謎がすっきり解決した。麻奈実が見ていたもの、それは──
+EN: And that's when I solved the riddle. The thing＿Manami was looking at was...
+HB: E foi aí que resolvi o enigma. A coisa que Manami＿estava olhando era...
+ES: Y fue entonces cuando resolví el acertijo. Lo que Manami＿estaba mirando era...
+PT: Todos os mistérios se resolveram de uma vez. O que a Manami tava olhando era—
+ST: ok
+
+@96 narracao id=8806 alinh=id
+JP: 別のベンチに座ってる一組のカップル
+EN: Another couple sitting on another bench.
+HB: Outro casal sentado em outro banco.
+ES: Otra pareja sentada en otra banca.
+PT: um casal sentado em outro banco.
+ST: ok
+
+@97 narracao id=8807 alinh=id
+JP: ヤツらは思いっきり、猛烈に、熱々に抱き合いながら──
+EN: Without restraint, while embracing each other＿intensely, with burning passion they were...
+HB: Sem restrições, enquanto se abraçavam intensamente,＿com paixão ardente...
+ES: Sin restricción, mientras se abrazaban intensamente,＿con pasión ardiente estaban...
+PT: Os dois, se agarrando com toda a força, com toda a paixão—
+ST: ok
+
+@98 narracao id=8808 alinh=id
+JP: キスしてる。現在進行形でお熱いのを……
+EN: Kissing. As in passionately kissing right in front of＿us, in the present tense.
+HB: Beijando. Como no beijo apaixonado bem na nossa＿frente, no tempo presente.
+ES: Beso. Es decir, besándose apasionadamente justo frente＿a nosotros, en tiempo presente.
+PT: tão se beijando. Um beijo quente, ao vivo, em tempo real...
+NT: Revisão: お熱いの = 'quente'; tirado 'caliente'.
+ST: ok
+
+@101 narracao id=8809 alinh=id
+JP: これはなんちゅー気まずい場面なんだ……
+EN: This is getting really awkward...
+HB: Isso está ficando muito estranho...
+ES: Esto se está poniendo realmente incómodo...
+PT: Que situação mais constrangedora...
+ST: ok
+
+@102 narracao id=8810 alinh=id
+JP: とっととこの場から離れるが、吉。絶対そうだ
+EN: We gotta get away from here!
+HB: Temos que sair daqui!
+ES: ¡Tenemos que salir de aquí!
+PT: O melhor é sair daqui de fininho. Com certeza.
+ST: ok
+
+@103 fala id=12217 locutor=京介 alinh=id
+JP: お、おい、行くぞ。そーっと行けばバレないだろ
+EN: Kyousuke「H-Hey, let's go. If we sneak away now, they won't＿notice.」
+HB: Kyousuke「E-ei, vamos. Se fugirmos agora,＿eles não vão notar.」
+ES: 「H-Hey, vamos. Si nos escabullimos ahora, no se darán＿cuenta.」
+PT: E-ei, vamos. Indo de mansinho, eles nem percebem.
+ST: ok
+
+@108 fala id=12218 locutor=京介 alinh=id
+JP: ……って、えええええええ！？
+EN: Kyousuke「...Wait, EEEEEEEh!?」
+HB: Kyousuke「...Espere, EEEEEEEh!?」
+ES: 「...Espera, ¡¿EEEEEEh!?」
+PT: ......Peraí, hãããããã!?
+ST: ok
+
+@114 fala id=16199 locutor=麻奈実 alinh=id
+JP: ……んぅ～……
+EN: Manami「...Nyuu...」
+HB: Manami「...Nyuu...」
+ES: 「...Nyuu...」
+PT: ......Nnn～...
+ST: ok
+
+@115 fala id=12219 locutor=京介 alinh=id
+JP: ど、どうしたんだよ？
+EN: Kyousuke「W-What is it?」
+HB: Kyousuke「O-O que é?」
+ES: 「¿Q-Qué pasa?」
+PT: O-o que foi?
+ST: ok
+
+@121 fala id=16200 locutor=麻奈実 alinh=id
+JP: ……え、えと……
+EN: Manami「...W-Well...」
+HB: Manami「...B-Bem...」
+ES: 「...B-Bueno...」
+PT: ......É, é que...
+ST: ok
+
+@122 fala id=12220 locutor=京介 alinh=id
+JP: お邪魔にならないように行くぞ、ほら
+EN: Kyousuke「Let's not bother them. Come on, let's go.」
+HB: Kyousuke「Não vamos incomodá-los. Venha, vamos.」
+ES: 「No los molestemos. Vamos, vámonos.」
+PT: Vamos, sem atrapalhar os dois.
+ST: ok
+
+@128 fala id=16201 locutor=麻奈実 alinh=id
+JP: きょ、きょうちゃんっ
+EN: Manami「Ky-Kyou-chan...」
+HB: Manami「Ky-Kyou-chan...」
+ES: 「Ky-Kyou-chan...」
+PT: K-Kyou-chan.
+ST: ok
+
+@129 narracao id=8811 alinh=id
+JP: ぎゅっ……ってええええ？
+EN: Gulp... EEEEEH?!
+HB: Gulp... EEEEEH?!
+ES: Gulp... ¿¡EEEEEH?!
+PT: Aperto... peraí, hãããã?
+ST: ok
+
+@130 narracao id=8812 alinh=id
+JP: 立ち上がろうとした俺の制服の袖口を、麻奈実が掴んでて……それで……
+EN: As I stand up, Manami grabs the collar of my＿uniform... And then...
+HB: Enquanto me levanto, Manami agarra a gola do meu＿uniforme... E então...
+ES: Cuando me levanto, Manami agarra el cuello de mi uniforme...＿Y entonces...
+PT: A Manami segurava a manga do meu uniforme, enquanto eu tentava levantar... e aí...
+ST: ok
+
+@136 fala id=16202 locutor=麻奈実 alinh=id
+JP: きょ、きょうちゃん……わたしたち
+EN: Manami「Ky-Kyou-chan... We...」
+HB: Manami「Ky-Kyou-chan... Nós...」
+ES: 「Ky-Kyou-chan... Nosotros...」
+PT: K-Kyou-chan... a gente...
+ST: ok
+
+@137 fala id=16203 locutor=麻奈実 alinh=id
+JP: わたしたち、付き合っているんだよね……？
+EN: Manami「We're... a couple, right...?」
+HB: Manami「Nós somos... um casal, certo...?」
+ES: 「Somos... una pareja, ¿verdad...?」
+PT: a gente tá namorando, né...?
+ST: ok
+
+@138 fala id=12221 locutor=京介 alinh=id
+JP: ──！！
+EN: Kyousuke「*gasp*...!!」
+HB: Kyousuke「*gasp*...!!」
+ES: 「*jadeo*...!!」
+PT: —!!
+NT: reaproveitado de EMAN_0030A@96
+ST: ok
+
+@140 fala id=16204 locutor=麻奈実 alinh=id
+JP: ……もー……
+EN: Manami「...Geez...」
+HB: Manami「...Caramba...」
+ES: 「...Dios...」
+PT: ......Poxa...
+ST: ok

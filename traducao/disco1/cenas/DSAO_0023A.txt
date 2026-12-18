@@ -1,0 +1,628 @@
+# CENA DSAO_0023A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・忍法隠れ蓑でござる
+EN: Saori Route ・ Ninja Art: Straw Raincoat of Invisibility
+HB: Rota Saori ・ Arte Ninja: Capa de Chuva de Palha de Invisibilidade
+ES: Ruta de Saori · Arte Ninja: Capa De Invisibilidad
+PT: Rota Saori · Da arte ninja do manto da invisibilidade
+NT: 隠れ蓑 = manto (capa de palha) da invisibilidade; sentido figurado de 'esconder-se'.
+ST: ok
+
+@12 narracao id=8051 alinh=id
+JP: 学校からまっすぐ帰宅した俺は、早速沙織に電話を掛けた
+EN: I went straight home from school, and immediately＿called Saori.
+HB: Fui direto da escola para casa e imediatamente＿liguei para Saori.
+ES: Fui directo a casa desde la escuela, e inmediatamente llamé＿a Saori.
+PT: Voltei direto da escola pra casa e liguei na hora pra Saori.
+ST: ok
+
+@13 narracao id=8052 alinh=id
+JP: 退院祝いと、さりげなく桐乃にアバターアイテムを渡したことを聞こうと思ったのだが……
+EN: I thought I'd congratulate her on leaving the＿hospital and casually inquire about that Avatar Item＿she gave to Kirino.
+HB: Pensei em parabenizá-la por deixar o hospital e＿casualmente perguntar sobre aquele Item de Avatar＿que ela deu a Kirino.
+ES: Pensé en felicitarla por salir del hospital y preguntar＿casualmente sobre ese Avatar Item que le dio a Kirino.
+PT: Pensei em dar os parabéns pela alta e perguntar, como quem não quer nada, sobre o item de avatar que ela deu pra Kirino, mas...
+ST: ok
+
+@17 fala id=12903 locutor=京介 alinh=id
+JP: このタイミングで切るとかあいつマジＫＹ！
+EN: Kyousuke「Cutting the line at such a timing, she really unable＿to read the mood!」
+HB: Kyousuke「Cortando a frase em tal momento, ela realmente não＿consegue ler o clima!」
+ES: 「¡Cortando la llamada en ese momento, ella realmente＿no sabe leer el ambiente!」
+PT: Desligar logo agora? Ela é muito sem noção!
+NT: ＫＹ = 空気読めない (sem noção).
+ST: ok
+
+@18 fala id=12904 locutor=京介 alinh=id
+JP: 即効リダイヤルだ、バジーナこのやろっ
+EN: Kyousuke「I'm immediately redialing; take that, Bajeena!」
+HB: Kyousuke「Estou imediatamente rediscando isso, Bajeena!」
+ES: 「Estoy marcando de nuevo de inmediato; ¡toma esto,＿Bajeena!」
+PT: Rediscando na hora! Bajeena, sua...!
+ST: ok
+
+@19 fala id=1109 locutor=電子音 alinh=id
+JP: 『お掛けになった電話番号は、現在電波の──』
+EN: Speakers「The number you dialed is currently unavailable...」
+HB: Speakers「O número que você discou não está disponível no＿momento...」
+ES: 「El número que marcaste no está disponible actualmente...」
+PT: "O número para o qual você ligou encontra-se fora da área de—"
+ST: ok
+
+@20 fala id=12905 locutor=京介 alinh=id
+JP: ……………………繋がらねえ
+EN: Kyousuke「...I can't get through.」
+HB: Kyousuke「...Eu não consigo ligar.」
+ES: 「...No puedo comunicarme.」
+PT: ........................Não completa.
+ST: ok
+
+@31 fala id=12906 locutor=京介 alinh=id
+JP: それなら、今度はチャットだ！
+EN: Kyousuke「If that's the case, I'll try online chat!」
+HB: Kyousuke「Se for o caso, vou tentar o chat online!」
+ES: 「Si ese es el caso, ¡probaré con el chat en línea!」
+PT: Então, agora é pelo chat!
+ST: ok
+
+@33 fala id=12907 locutor=京介 alinh=id
+JP: えーと……『沙織！　おまえに聞きたいことがあるんだが』と……
+EN: Kyousuke「Uh... "Saori! I have something to ask you."」
+HB: Kyousuke「Uh... "Saori! Eu tenho algo para lhe perguntar."」
+ES: 「Uh... «¡Saori! Tengo algo que preguntarte.»」
+PT: Vejamos... "Saori! Queria te perguntar uma coisa"...
+ST: ok
+
+@37 fala id=12908 locutor=京介 alinh=id
+JP: なになに……
+EN: Kyousuke「Let's see here...」
+HB: Kyousuke「Deixe-me ver aqui...」
+ES: 「Veamos aquí...」
+PT: Vejamos...
+ST: ok
+
+@38 fala id=12909 locutor=京介 alinh=id
+JP: 『はて？　わたくしの３サイズでしたらもうご存知なのでは＠ω＠；』
+EN: Kyousuke「Ah? Don't you already know my 3 sizes? ＠ω＠;」
+HB: Kyousuke「Ah? Você ainda não conhece meus 3 tamanhos? ＠ω＠;」
+ES: 「¿Ah? ¿Ya no conoces mis 3 medidas? ＠ω＠;」
+PT: "Ué? As minhas três medidas, você já não sabe? ＠ω＠;"
+NT: No chat, a Saori usa o modo 'dama' (わたくし, 京介さん).
+ST: ok
+
+@39 fala id=12910 locutor=京介 alinh=id
+JP: 聞いてねーよ！
+EN: Kyousuke「I'm not asking about that!」
+HB: Kyousuke「Eu não estou perguntando sobre isso!」
+ES: 「¡No estoy preguntando eso!」
+PT: Não perguntei isso!
+ST: ok
+
+@40 narracao id=8054 alinh=id
+JP: ちなみにこの『聞いてねーよ』は、『聞きたいことがある』に対しての返信であって、沙織の３サイズは聞いたこと……あったりする
+EN: By the way, this "I'm not asking about that!" is a＿reply on my "I have something to ask you". About＿Saori's 3 sizes, I... do want to hear about them.
+HB: Aliás, este "Eu não estou perguntando isso" é uma＿resposta ao meu "Eu tenho algo a perguntar". Sobre＿os 3 tamanhos da Saori, eu... quero ouvir sobre eles.
+ES: Por cierto, este «¡No estoy preguntando eso!» es＿una respuesta a mi «tengo algo que preguntarte». Sobre＿las medidas de Saori, yo... sí quiero escucharlas.
+PT: Aliás, esse "não perguntei isso" é resposta ao "queria te perguntar uma coisa"; quanto às três medidas da Saori... até que eu já ouvi, sim.
+NT: EN errou; JP 聞いたこと……あったりする = já ouvi (as medidas).
+ST: ok
+
+@42 fala id=12911 locutor=京介 alinh=id
+JP: 『そうじゃなくて、』
+EN: Kyousuke「"It's not that."」
+HB: Kyousuke「"Não é isso."」
+ES: 「«No es eso.»」
+PT: "Não é isso."
+ST: ok
+
+@43 fala id=12912 locutor=京介 alinh=id
+JP: 『おまえ今、悩みとかあったりするんじゃねーの？』
+EN: Kyousuke「"Don't you have some troubles at the moment?"」
+HB: Kyousuke「"Você não tem alguns problemas no momento?"」
+ES: 「«¿No tienes algunos problemas en este momento?»」
+PT: "Você não tá com algum problema agora, não?"
+ST: ok
+
+@45 narracao alinh=seq
+JP: ……
+EN: ...
+HB: ...
+ES: ...
+PT: ......
+ST: ok
+
+@46 narracao id=8055 alinh=id
+JP: …………はぁ
+EN: ......*sigh*
+HB: ......*suspiro*
+ES: ......*suspiro*
+PT: ............Haa.
+ST: ok
+
+@47 narracao id=8057 alinh=id
+JP: ……………………ううーん
+EN: .........Hmm.
+HB: .........Hmm.
+ES: .........Hmm.
+PT: ........................Hmmmm.
+ST: ok
+
+@48 fala id=12913 locutor=京介 alinh=id
+JP: タイピングに不慣れな俺と違って、いつも即レスの沙織にしちゃ珍しく長考だな
+EN: Kyousuke「Unlike me who's inexperienced at typing, Saori is＿usually able to reply immediately, it's rare for her to＿take so long.」
+HB: Kyousuke「Ao contrário de mim, que sou inexperiente na＿digitação, Saori geralmente consegue responder＿imediatamente, é raro ela demorar tanto.」
+ES: 「A diferencia de mí, que soy inexperto escribiendo, Saori＿usualmente puede responder de inmediato, es raro que le＿tome tanto tiempo.」
+PT: Diferente de mim, que não levo jeito pra digitar, a Saori sempre responde na hora; é raro ela demorar tanto.
+ST: ok
+
+@50 fala id=12914 locutor=京介 alinh=id
+JP: お、返ってきた！
+EN: Kyousuke「Oh, she replied!」
+HB: Kyousuke「Oh, ela respondeu!」
+ES: 「Oh, ¡respondió!」
+PT: Opa, respondeu!
+ST: ok
+
+@51 fala id=12915 locutor=京介 alinh=id
+JP: 『申し訳ございません、京介さん！』
+EN: Kyousuke「"My deepest apologies, Kyousuke-san!"」
+HB: Kyousuke「"Minhas desculpas, Kyousuke-san!"」
+ES: 「«¡Mis más profundas disculpas, Kyousuke-san!»」
+PT: "Mil perdões, Kyousuke-san!"
+ST: ok
+
+@52 fala id=12916 locutor=京介 alinh=id
+JP: 『わたくし急用が入りましたので、これで失礼させていただきます！』
+EN: Kyousuke「"Something urgent cropped up, so you'll have to＿excuse me!"」
+HB: Kyousuke「"Algo urgente surgiu, então você vai ter que me＿desculpar!"」
+ES: 「«¡Surgió algo urgente, así que tendrás que disculparme!»」
+PT: "Surgiu um compromisso urgente, então peço licença para me retirar!"
+ST: ok
+
+@53 fala id=12917 locutor=京介 alinh=id
+JP: ──って、オイ！
+EN: Kyousuke「...Wait, hey!」
+HB: Kyousuke「...Espere, ei!」
+ES: 「...Espera, ¡oye!」
+PT: —Ei, peraí!
+ST: ok
+
+@54 fala id=12918 locutor=京介 alinh=id
+JP: ログアウトしました……って、あんにゃろ、逃げやがったな？
+EN: Kyousuke「She logged out... wait, she just weaseled out on me!」
+HB: Kyousuke「Ela se desconectou... espere, ela só fugiu!」
+ES: 「Se desconectó... espera, ¡acaba de esquivarme!」
+PT: "Desconectou"... aquela danada, fugiu, foi?
+ST: ok
+
+@55 fala id=12919 locutor=京介 alinh=id
+JP: ……でも、ちょっと待てよ
+EN: Kyousuke「But, hold on.」
+HB: Kyousuke「Mas, espere.」
+ES: 「Pero, espera.」
+PT: ......Mas, espera um pouco.
+ST: ok
+
+@56 fala id=12920 locutor=京介 alinh=id
+JP: 逃げるくらいなら、最初の返信に時間が掛かったのは何だったんだ？
+EN: Kyousuke「If she was going to leave when I asked, then why did＿she spend so much time on the first reply?」
+HB: Kyousuke「Se ela ia embora quando eu perguntei, então＿por que ela gastou tanto tempo na primeira＿resposta?」
+ES: 「Si iba a irse cuando pregunté, entonces ¿por qué pasó＿tanto tiempo en la primera respuesta?」
+PT: Se era pra fugir, por que demorou tanto na primeira resposta?
+ST: ok
+
+@57 fala id=12921 locutor=京介 alinh=id
+JP: 本当は俺に何かを打ち明けようとしてたのか？
+EN: Kyousuke「Did she actually have something to confess?」
+HB: Kyousuke「Ela realmente tinha algo a confessar?」
+ES: 「¿Acaso tenía algo que confesar?」
+PT: Será que, na verdade, ela ia me contar alguma coisa?
+ST: ok
+
+@58 fala id=12922 locutor=京介 alinh=id
+JP: レス待たずに落ちるのも沙織らしくねーし……
+EN: Kyousuke「It's also unlike her to log off before waiting for a＿reply.」
+HB: Kyousuke「Também é diferente dela fazer log off antes de＿esperar por uma resposta.」
+ES: 「También es inusual que se desconecte antes de esperar＿una respuesta.」
+PT: Sair sem esperar resposta também não é a cara da Saori...
+ST: ok
+
+@59 fala id=12923 locutor=京介 alinh=id
+JP: もしかして、家で何かあったのか？
+EN: Kyousuke「Could it be that something happened at her house?」
+HB: Kyousuke「Será que algo aconteceu na casa dela?」
+ES: 「¿Podría ser que algo pasó en su casa?」
+PT: Será que aconteceu alguma coisa na casa dela?
+ST: ok
+
+@60 narracao id=8058 alinh=id
+JP: 試しに沙織の携帯に電話を掛けてみる
+EN: Let's try calling her cellphone.
+HB: Vamos tentar ligar para o celular dela.
+ES: Intentemos llamar a su celular.
+PT: Tento ligar pro celular da Saori.
+ST: ok
+
+@61 narracao id=8059 alinh=id
+JP: 案の定、電源を切っているようで通じなかった──
+EN: As expected, her phone is switched off and I can't＿get through...
+HB: Como esperado, o telefone dela está desligado e＿não consigo falar...
+ES: Como era de esperarse, su teléfono está apagado y no puedo＿comunicarme...
+PT: Como eu esperava, parece estar desligado, e não completa—
+ST: ok
+
+@74 narracao id=8060 alinh=id
+JP: はー……。なんつーか、煮え切らねえなぁ……
+EN: *sigh*... Why can't she just be straight with me...
+HB: *suspiro*... Por que ela não pode simplesmente＿ser direta comigo...
+ES: *suspiro*... ¿Por qué no puede simplemente ser directa＿conmigo...
+PT: Haa... Sei lá, ela fica nessa enrolação...
+ST: ok
+
+@79 fala id=2907 locutor=桐乃 alinh=id
+JP: ……あいつ、どうなの？
+EN: Kirino「...How is she?」
+HB: Kirino「...Como ela está?」
+ES: 「...¿Cómo está ella?」
+PT: ......E aquela lá, como tá?
+ST: ok
+
+@80 fala id=12924 locutor=京介 alinh=id
+JP: あいつって？
+EN: Kyousuke「Who?」
+HB: Kyousuke「Quem?」
+ES: 「¿Quién?」
+PT: Aquela lá quem?
+ST: ok
+
+@82 fala id=2908 locutor=桐乃 alinh=id
+JP: あいつよあいつ。あのぐるぐる眼鏡
+EN: Kirino「I'm talking about her. That swirly glasses.」
+HB: Kirino「Estou falando dela. Aquela de óculos de＿redemoinho.」
+ES: 「Estoy hablando de ella. Esa de los lentes giratorios.」
+PT: Aquela lá, aquela! A dos óculos espiral.
+ST: ok
+
+@83 narracao id=8061 alinh=id
+JP: 読んでいた雑誌から顔を上げ、桐乃がこっちを睨んでくる
+EN: Kirino raised her eyes above the magazine she was＿reading, and glared over here.
+HB: Kirino ergueu os olhos acima da revista que estava＿lendo e olhou para cá.
+ES: Kirino levantó la vista por encima de la revista que estaba＿leyendo, y me miró fijamente hacia aquí.
+PT: Levantando o rosto da revista que lia, a Kirino me encara feio.
+ST: ok
+
+@89 fala id=2909 locutor=桐乃 alinh=id
+JP: ちょっと、シスカリの対戦で詰まってるところがあってさ
+EN: Kirino「It's just that I got stuck in one of the fights in＿Siscaly.」
+HB: Kirino「É que fiquei preso em uma das lutas em Siscaly.」
+ES: 「Es solo que me quedé atascada en una de las peleas＿de Siscaly.」
+PT: É que eu travei numa luta de Siscaly.
+ST: ok
+
+@90 fala id=2910 locutor=桐乃 alinh=id
+JP: あの黒いやつに聞くの《も癪だ：　しゃく　》し、でかいのにメールしてみたんだけど……
+EN: Kirino「I don't like to ask that black one, and I tried sending＿an email to the huge one...」
+HB: Kirino「Não gosto de pedir para aquela obscura, e tentei＿enviar um e-mail para a enorme...」
+ES: 「No me gusta preguntarle a esa negra, e intenté enviar＿un correo a la enorme...」
+PT: Perguntar pra aquela de preto é humilhante, então mandei mensagem pra grandona, mas...
+NT: でかいの = 'a grandona' (Kirino sobre a Saori); 黒いやつ = 'aquela de preto'.
+ST: ok
+
+@91 fala id=2911 locutor=桐乃 alinh=id
+JP: 返事ないし、電話通じないし……何様なの、あいつ？
+EN: Kirino「I didn't get a reply and I couldn't get any calls＿through... Who does she think she is?」
+HB: Kirino「Eu não recebi uma resposta e não consegui nenhuma＿ligação... Quem ela pensa que é?」
+ES: 「No recibí una respuesta y no pude hacer ninguna llamada...＿¿Quién se cree que es?」
+PT: nada de resposta, e o telefone não completa... Quem ela pensa que é?
+ST: ok
+
+@92 narracao id=8062 alinh=id
+JP: まだ何も聞いちゃいねーのに、沙織への《愚：ぐ》《痴：ち》をベラベラと零していく桐乃
+EN: Kirino continued grumbling on about Saori,＿although I didn't ask a single thing.
+HB: Kirino continuou resmungando sobre Saori,＿embora eu não perguntasse nada.
+ES: Kirino continuó refunfuñando sobre Saori, aunque＿no pregunté ni una sola cosa.
+PT: Eu nem perguntei nada ainda, e a Kirino desanda a reclamar da Saori.
+ST: ok
+
+@93 narracao id=8063 alinh=id
+JP: 『勝手にすれば？』なんて無責任なことを言っていたが、桐乃なりに沙織を心配していたのかもしんねーな
+EN: Even though Kirino said "Do whatever you want" in＿an irresponsible manner, she's probably worried＿about Saori in her own way.
+HB: Embora Kirino tenha dito "Faça o que quiser" de＿maneira irresponsável, ela provavelmente está＿preocupada com Saori à sua maneira.
+ES: Aunque Kirino dijo «Haz lo que quieras» de una manera＿irresponsable, probablemente esté preocupada por Saori a＿su manera.
+PT: Ela disse um "faz o que quiser" todo irresponsável, mas, do jeito dela, devia estar preocupada com a Saori.
+ST: ok
+
+@94 fala id=12925 locutor=京介 alinh=id
+JP: 俺も電話とチャットで連絡取ろうとしたけど、ダメだった
+EN: Kyousuke「I tried calling and chatting with her online too, but it＿didn't work.」
+HB: Kyousuke「Tentei ligar e conversar com ela online também,＿mas não funcionou.」
+ES: 「Yo también intenté llamarla y chatear con ella en línea, pero＿no funcionó.」
+PT: Eu também tentei falar com ela por telefone e pelo chat, mas não deu.
+ST: ok
+
+@95 fala id=12926 locutor=京介 alinh=id
+JP: なんか隠してるのは、間違いねーと思うんだけどな
+EN: Kyousuke「She's no doubt hiding something.」
+HB: Kyousuke「Ela sem dúvida está escondendo alguma coisa.」
+ES: 「Ella sin duda está escondiendo algo.」
+PT: Que ela tá escondendo alguma coisa, isso eu acho que é certo.
+ST: ok
+
+@101 fala id=2912 locutor=桐乃 alinh=id
+JP: ふーん？　でもま、色々試してはいるんだ？
+EN: Kirino「Hmm? But you tried several ways.」
+HB: Kirino「Hum? Mas você tentou de várias maneiras.」
+ES: 「¿Hmm? Pero intentaste varias maneras.」
+PT: Hmm? Mas, pelo menos, você tá tentando de vários jeitos, é?
+ST: ok
+
+@103 fala id=2913 locutor=桐乃 alinh=id
+JP: 【仏の顔も三度まで】って言うじゃん。また試してみれば？
+EN: Kirino「Even 【Buddha's tranquil face only lasts until the＿third time】, so perhaps try again?」
+HB: Kirino「Mesmo 【O rosto tranquilo de Buda dura apenas até a＿terceira vez】, então talvez tente novamente?」
+ES: 「Incluso 【la cara tranquila de Buda solo dura hasta＿la tercera vez】, ¿así que tal vez lo intentes de nuevo?」
+PT: Não dizem que 【Nem Buda aguenta mais de três vezes】? Tenta de novo, ué.
+NT: Termo O.R.E. 仏の顔も三度まで (provérbio: a paciência tem limite) = 'Nem Buda aguenta mais de três vezes'. @206 liga com 三度目の正直 ('a terceira vez é a da sorte').
+ST: ok
+
+@104 fala id=12927 locutor=京介 alinh=id
+JP: 試してみればって……手伝ってくんねーの？
+EN: Kyousuke「Try again... Why don't you help me?」
+HB: Kyousuke「Tente novamente... Por que você não me ajuda?」
+ES: 「¿Intentar de nuevo...? ¿Por qué no me ayudas?」
+PT: Tenta de novo... Você não vai me ajudar?
+ST: ok
+
+@110 fala id=2914 locutor=桐乃 alinh=id
+JP: あんたが勝手にやってることでしょ？　…………あたしは関係ないもん
+EN: Kirino「It's something you want to do yourself, right? ...It＿has nothing to do with me.」
+HB: Kirino「É algo que você quer fazer sozinha, certo?＿...Não tem nada a ver comigo.」
+ES: 「Es algo que quieres hacer tú mismo, ¿verdad? ...No tiene＿nada que ver conmigo.」
+PT: Não é coisa que você tá fazendo por conta própria? ............Não tem nada a ver comigo.
+ST: ok
+
+@111 fala id=12928 locutor=京介 alinh=id
+JP: ……自分だって沙織のこと、心配してるくせに
+EN: Kyousuke「...Despite the fact you're also worrying about her.」
+HB: Kyousuke「...Apesar do fato de você também estar preocupado＿com ela.」
+ES: 「...A pesar de que también estás preocupada por ella.」
+PT: ......E você, toda preocupada com a Saori também.
+ST: ok
+
+@117 fala id=2915 locutor=桐乃 alinh=id
+JP: なにか言った？
+EN: Kirino「You said something?」
+HB: Kirino「Você disse algo?」
+ES: 「¿Dijiste algo?」
+PT: Disse alguma coisa?
+ST: ok
+
+@118 fala id=12929 locutor=京介 alinh=id
+JP: いや、別に？
+EN: Kyousuke「No, nothing!」
+HB: Kyousuke「Não, nada!」
+ES: 「No, ¡nada!」
+PT: Não, nada?
+ST: ok
+
+@127 narracao id=8064 alinh=id
+JP: こりゃ、まだ二日前に啖呵切ったことを気にしてんな
+EN: Looks like she's still bearing a grudge from what I＿said two days ago.
+HB: Parece que ela ainda guarda rancor pelo que eu disse＿há dois dias.
+ES: Parece que todavía guarda rencor por lo que dije hace dos días.
+PT: Pelo visto, ela ainda tá encucada com o bate-boca de dois dias atrás.
+NT: Revisão: 啖呵切った sem sujeito (foi a bravata do Kyousuke em DSAO_0020A @81); 'desaforo' sugeria ofensa dela → 'bate-boca' neutro.
+ST: ok
+
+@128 narracao id=8065 alinh=id
+JP: ま、この様子なら桐乃からも沙織にアプローチ掛け続けるだろうし、放っておいても大丈夫だろ
+EN: Well, this way, she'll continue to approach Saori, so＿it's okay to leave it like this.
+HB: Bom, assim ela vai continuar se aproximando da＿Saori, então tudo bem deixar assim.
+ES: Bueno, así, ella continuará acercándose a Saori, así que está＿bien dejarlo así.
+PT: Bom, desse jeito, a Kirino também vai continuar tentando falar com a Saori; dá pra deixar quieto.
+ST: ok
+
+@129 fala id=12930 locutor=京介 alinh=id
+JP: じゃ、こっちの結果はあとで伝えてやっから
+EN: Kyousuke「So I'll inform you once I get results.」
+HB: Kyousuke「Assim, informarei quando obtiver resultados.」
+ES: 「Así que te informaré una vez que obtenga resultados.」
+PT: Então, depois eu te conto o que eu descobrir.
+ST: ok
+
+@130 fala id=12931 locutor=京介 alinh=id
+JP: いい子にして待ってろ
+EN: Kyousuke「Wait here like a good child.」
+HB: Kyousuke「Espere aqui como uma boa criança.」
+ES: 「Espera aquí como una buena niña.」
+PT: Espera direitinho, como uma boa menina.
+ST: ok
+
+@137 narracao id=8066 alinh=id
+JP: なんとなく、桐乃の頭にぽんぽんと手を置く
+EN: I don't know why, but I patted Kirino's head.
+HB: Não sei por que, mas acariciei a cabeça de Kirino.
+ES: No sé por qué, pero acaricié la cabeza de Kirino.
+PT: Meio sem pensar, dou uns tapinhas na cabeça da Kirino.
+ST: ok
+
+@138 narracao id=8068 alinh=id
+JP: この気持ちに理由付けする必要があるっつーなら、おそらく兄心ってやつだと思う
+EN: If I had to give a reason for this, it's probably＿because of being an elder brother.
+HB: Se eu tivesse que dar uma razão para isso,＿provavelmente seria por ser um irmão mais velho.
+ES: Si tuviera que dar una razón para esto, probablemente es＿por ser un hermano mayor.
+PT: Se precisa de um motivo pra esse sentimento, deve ser essa tal de coisa de irmão mais velho.
+ST: ok
+
+@139 fala id=2916 locutor=桐乃 alinh=id
+JP: うん……わかった……
+EN: Kirino「Okay... I got it...」
+HB: Kirino「Certo... Entendi...」
+ES: 「Está bien... Lo entiendo...」
+PT: Tá... entendi...
+ST: ok
+
+@141 fala id=2917 locutor=桐乃 alinh=id
+JP: ……………………へ？
+EN: Kirino「......Eh?」
+HB: Kirino「......Eh?」
+ES: 「......¿Eh?」
+PT: ........................Hã?
+ST: ok
+
+@142 fala id=12932 locutor=京介 alinh=id
+JP: どうした？
+EN: Kyousuke「What is it?」
+HB: Kyousuke「O que é?」
+ES: 「¿Qué pasa?」
+PT: Que foi?
+NT: reaproveitado de AKYO_0081A@70
+ST: ok
+
+@148 fala id=2918 locutor=桐乃 alinh=id
+JP: なっ、なっ、な──
+EN: Kirino「Wh-Wh-Wh...」
+HB: Kirino「O-O-Oq...」
+ES: 「¿Q-Q-Q...」
+PT: Q-q-que—
+ST: ok
+
+@154 fala id=2919 locutor=桐乃 alinh=id
+JP: なっ、なに人の頭、かってに撫でてんの！？
+EN: Kirino「Wh-Why are you patting someone's head like that?!」
+HB: Kirino「P-Por que você está acariciando a cabeça de＿alguém assim?!」
+ES: 「¿¡Q-Por qué estás acariciando la cabeza de alguien así?!」
+PT: Q-que história é essa de ficar fazendo carinho na cabeça dos outros!?
+ST: ok
+
+@159 fala id=12933 locutor=京介 alinh=id
+JP: いてェっ！？
+EN: Kyousuke「Ouch?!」
+HB: Kyousuke「Ai?!」
+ES: 「¡¿Ouch?!」
+PT: Aiii!?
+ST: ok
+
+@164 narracao id=8069 alinh=id
+JP: ちょっと頭触っただけでここまで怒ることなくね？
+EN: I only touched your head a little! You don't have to＿get so angry!
+HB: Só toquei um pouco na sua cabeça!＿Você não precisa ficar tão brava!
+ES: ¡Solo toqué tu cabeza un poco! ¡No tienes que enojarte tanto!
+PT: Não precisa ficar tão brava só porque eu encostei de leve na sua cabeça, né?
+ST: ok
+
+@165 narracao id=8070 alinh=id
+JP: 俺、一応おまえの兄貴なんですけど！
+EN: I'm just trying to be your elder brother for once!
+HB: Só estou tentando ser seu irmão mais velho＿pelo menos uma vez!
+ES: ¡Solo estoy tratando de ser tu hermano mayor por una vez!
+PT: Afinal, eu sou o seu irmão, sabia!
+ST: ok
+
+@171 fala id=2920 locutor=桐乃 alinh=id
+JP: あーもぉー！　セット崩れたじゃん！
+EN: Kirino「Ah geez! You messed up my hair!」
+HB: Kirino「Ah nossa! Você bagunçou meu cabelo!」
+ES: 「¡Ah Dios! ¡Me desordenaste el cabello!」
+PT: Aaah, droga! Desmanchou o meu cabelo!
+ST: ok
+
+@172 fala id=12934 locutor=京介 alinh=id
+JP: そこまで嫌がるこたぁねーだろ？
+EN: Kyousuke「Do you really need to hate it that much?!」
+HB: Kyousuke「Você realmente precisa odiar tanto isso?!」
+ES: 「¿¡Realmente necesitas odiarlo tanto?!」
+PT: Não precisa odiar tanto assim, né?
+ST: ok
+
+@178 fala id=2921 locutor=桐乃 alinh=id
+JP: ふん……
+EN: Kirino「Hmph...」
+HB: Kirino「Hmph...」
+ES: 「Hmph...」
+PT: Hmph...
+NT: reaproveitado de AKYO_0051A@162
+ST: ok
+
+@182 narracao id=8071 alinh=id
+JP: 桐乃は雑誌をテーブルに置くなり、そのままリビングから立ち去ろうとした
+EN: Kirino put the magazine on the table, and left the＿living room.
+HB: Kirino colocou a revista na mesa e saiu da sala.
+ES: Kirino puso la revista sobre la mesa, y salió de la sala de estar.
+PT: A Kirino largou a revista na mesa e foi saindo da sala.
+ST: ok
+
+@183 narracao id=8072 alinh=id
+JP: ──が、俺の横を通り過ぎようとしたとき
+EN: ...But, as she passed by me...
+HB: ...Mas, quando ela passou por mim...
+ES: ...Pero, mientras pasaba a mi lado...
+PT: —só que, ao passar do meu lado...
+ST: ok
+
+@189 fala id=2922 locutor=桐乃 alinh=id
+JP: ねえ……
+EN: Kirino「Hey...」
+HB: Kirino「Ei...」
+ES: 「Oye...」
+PT: Escuta...
+NT: reaproveitado de BKIR_0125A@96
+ST: ok
+
+@190 fala id=12935 locutor=京介 alinh=id
+JP: ん？
+EN: Kyousuke「Hmm?」
+HB: Kyousuke「Hmm?」
+ES: 「¿Hmm?」
+PT: Hm?
+ST: ok
+
+@192 fala id=2923 locutor=桐乃 alinh=id
+JP: また……何かあったら、教えて
+EN: Kirino「If anything happens again... tell me...」
+HB: Kirino「Se alguma coisa acontecer de novo... diga-me...」
+ES: 「Si algo pasa de nuevo... dímelo...」
+PT: se... acontecer mais alguma coisa, me conta.
+ST: ok
+
+@202 fala id=12936 locutor=京介 alinh=id
+JP: 実の兄には触れられただけで拒否るくせに連絡つかねー友達は心配するわけね……
+EN: Kyousuke「Rejecting her brother's touch, but still worrying＿about not being able to contact her friend...」
+HB: Kyousuke「Rejeitando o toque do irmão, mas ainda preocupada＿em não conseguir entrar em contato com a amiga...」
+ES: 「Rechazando el toque de su hermano, pero todavía＿preocupándose por no poder contactar a su amiga...」
+PT: O próprio irmão, é só encostar que ela rejeita, mas a amiga que não atende, ela fica preocupada...
+ST: ok
+
+@203 narracao id=8073 alinh=id
+JP: はー、ほんっと可愛くねーの
+EN: Ah... She's really not cute.
+HB: Ah... Ela realmente não é fofa.
+ES: Ah... Ella realmente no es linda.
+PT: Haa, ela não tem nada de fofa, mesmo.
+ST: ok
+
+@204 narracao id=8074 alinh=id
+JP: ……だけどさ、それが俺の妹なんだから、仕方ねーよな
+EN: ...But she's my sister, so it can't be helped.
+HB: ...Mas ela é minha irmã, então não há nada que＿possa ser feito.
+ES: ...Pero es mi hermana, así que no se puede evitar.
+PT: ......Mas, afinal, essa é a minha irmã; fazer o quê.
+ST: ok
+
+@205 fala id=12937 locutor=京介 alinh=id
+JP: ……仏の顔も三度まで、か
+EN: Kyousuke「..Even Buddha's tranquil face only lasts until the＿third time, huh.」
+HB: Kyousuke「..Mesmo o rosto tranquilo de Buda só dura até a＿terceira vez, hein.」
+ES: 「..Incluso la cara tranquila de Buda solo dura hasta la tercera＿vez, eh.」
+PT: ......"Nem Buda aguenta mais de três vezes", é?
+ST: ok
+
+@206 narracao id=8075 alinh=id
+JP: 三度目の正直っつー言葉もあるし、明日もう一回チャレンジしてみっか
+EN: It's also said that the third time's the charm, so＿perhaps I'll try again tomorrow.
+HB: Também dizem que a terceira vez é o charme, então＿talvez eu tente de novo amanhã.
+ES: También se dice que a la tercera va la vencida, así que tal vez＿lo intente de nuevo mañana.
+PT: Também dizem que a terceira vez é a da sorte; amanhã vou tentar mais uma vez.
+ST: ok

@@ -1,0 +1,163 @@
+{
+ "ORN149 isolado": {
+  "contagens_ao": {
+   "linhas_do_disco": 3,
+   "entram": 3,
+   "fora_por_estado": 0,
+   "chaves_prontas": 3,
+   "entradas_resdat": 4,
+   "entradas_first": 0,
+   "entradas_ja_iguais": 0,
+   "resultado": "OK"
+  },
+  "contagens_ap": {
+   "linhas_do_disco": 3,
+   "entram": 3,
+   "fora_por_estado": 0,
+   "chaves_prontas": 3,
+   "entradas_resdat": 4,
+   "entradas_first": 0,
+   "entradas_ja_iguais": 0,
+   "resultado": "OK"
+  },
+  "divergencias_ao": [],
+  "divergencias_ap": [],
+  "contagens_iguais": true,
+  "fora_por_estado_igual": true,
+  "substituicoes_mesmas_linhas": true,
+  "substituicoes_alteradas": [
+   "482",
+   "550",
+   "551"
+  ],
+  "substituicoes_alteradas_so_ORN149": true,
+  "ORN149_validacao_ap": {
+   "482": {
+    "recurso": "CUT_ORN149.gim",
+    "md5_ok": "True",
+    "sha256_ok": "True",
+    "dim_pt": "128x128",
+    "dim_jp": "128x128",
+    "formato_gim_jp": "5",
+    "ciclo_px_visiveis": "0",
+    "resultado": "PRONTO"
+   },
+   "550": {
+    "recurso": "image_ornament/ORN149.gim",
+    "md5_ok": "True",
+    "sha256_ok": "True",
+    "dim_pt": "128x128",
+    "dim_jp": "128x128",
+    "formato_gim_jp": "5",
+    "ciclo_px_visiveis": "0",
+    "resultado": "PRONTO"
+   },
+   "551": {
+    "recurso": "image_main/ORN149.gim",
+    "md5_ok": "True",
+    "sha256_ok": "True",
+    "dim_pt": "64x48",
+    "dim_jp": "64x48",
+    "formato_gim_jp": "5",
+    "ciclo_px_visiveis": "0",
+    "resultado": "PRONTO"
+   }
+  },
+  "entradas_mesmas": true,
+  "entradas_alteradas": [
+   "image_cutin/CUT_ORN149.gim",
+   "image_main/ORN149.gim",
+   "image_ornament/ORN149.gim",
+   "script/_GSEN_0011A/000/002image_cutin/CUT_ORN149.gim"
+  ],
+  "entradas_alteradas_so_ORN149": true,
+  "sha256_depois_ap_ORN149": {
+   "image_cutin/CUT_ORN149.gim": "068fc502d67e6aa1bb464ff5187905a49cc59d9a7f597c1498de093d0035302c",
+   "image_main/ORN149.gim": "4046b8d703fd5af3a56481bc9ba1c1726485a3d64609d52c0f326a17f9001b3e",
+   "image_ornament/ORN149.gim": "8a2f3004756f64eefbb1bfff9a0b95727b0acceda314265606606ceb6db69e6a",
+   "script/_GSEN_0011A/000/002image_cutin/CUT_ORN149.gim": "068fc502d67e6aa1bb464ff5187905a49cc59d9a7f597c1498de093d0035302c"
+  },
+  "ok": true
+ },
+ "D2 completo --hud": {
+  "contagens_ao": {
+   "linhas_do_disco": 237,
+   "entram": 232,
+   "fora_por_estado": 5,
+   "chaves_prontas": 236,
+   "entradas_resdat": 371,
+   "entradas_first": 4,
+   "entradas_ja_iguais": 0,
+   "resultado": "OK"
+  },
+  "contagens_ap": {
+   "linhas_do_disco": 237,
+   "entram": 232,
+   "fora_por_estado": 5,
+   "chaves_prontas": 236,
+   "entradas_resdat": 371,
+   "entradas_first": 4,
+   "entradas_ja_iguais": 0,
+   "resultado": "OK"
+  },
+  "divergencias_ao": [],
+  "divergencias_ap": [],
+  "contagens_iguais": true,
+  "fora_por_estado_igual": true,
+  "substituicoes_mesmas_linhas": true,
+  "substituicoes_alteradas": [
+   "482",
+   "550",
+   "551"
+  ],
+  "substituicoes_alteradas_so_ORN149": true,
+  "ORN149_validacao_ap": {
+   "482": {
+    "recurso": "CUT_ORN149.gim",
+    "md5_ok": "True",
+    "sha256_ok": "True",
+    "dim_pt": "128x128",
+    "dim_jp": "128x128",
+    "formato_gim_jp": "5",
+    "ciclo_px_visiveis": "0",
+    "resultado": "PRONTO"
+   },
+   "550": {
+    "recurso": "image_ornament/ORN149.gim",
+    "md5_ok": "True",
+    "sha256_ok": "True",
+    "dim_pt": "128x128",
+    "dim_jp": "128x128",
+    "formato_gim_jp": "5",
+    "ciclo_px_visiveis": "0",
+    "resultado": "PRONTO"
+   },
+   "551": {
+    "recurso": "image_main/ORN149.gim",
+    "md5_ok": "True",
+    "sha256_ok": "True",
+    "dim_pt": "64x48",
+    "dim_jp": "64x48",
+    "formato_gim_jp": "5",
+    "ciclo_px_visiveis": "0",
+    "resultado": "PRONTO"
+   }
+  },
+  "entradas_mesmas": true,
+  "entradas_alteradas": [
+   "image_cutin/CUT_ORN149.gim",
+   "image_main/ORN149.gim",
+   "image_ornament/ORN149.gim",
+   "script/_GSEN_0011A/000/002image_cutin/CUT_ORN149.gim"
+  ],
+  "entradas_alteradas_so_ORN149": true,
+  "sha256_depois_ap_ORN149": {
+   "image_cutin/CUT_ORN149.gim": "068fc502d67e6aa1bb464ff5187905a49cc59d9a7f597c1498de093d0035302c",
+   "image_main/ORN149.gim": "4046b8d703fd5af3a56481bc9ba1c1726485a3d64609d52c0f326a17f9001b3e",
+   "image_ornament/ORN149.gim": "8a2f3004756f64eefbb1bfff9a0b95727b0acceda314265606606ceb6db69e6a",
+   "script/_GSEN_0011A/000/002image_cutin/CUT_ORN149.gim": "068fc502d67e6aa1bb464ff5187905a49cc59d9a7f597c1498de093d0035302c"
+  },
+  "ok": true
+ },
+ "ok": true
+}

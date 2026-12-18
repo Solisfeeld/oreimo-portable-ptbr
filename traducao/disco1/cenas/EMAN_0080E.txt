@@ -1,0 +1,834 @@
+# CENA EMAN_0080E
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 麻奈実編・この夏の留守番
+EN: Manami Route ・ Summer House-sitting
+HB: Rota Manami ・ Hospedagem em casa de verão
+ES: Ruta de Manami · Cuidando La Casa En Verano
+PT: Rota Manami · Cuidando da casa neste verão
+ST: ok
+
+@13 fala id=18181 locutor=佳乃 alinh=id
+JP: 京介ーっ、じゃあ留守番頼むわね！
+EN: Yoshino「Kyousuke, watch the house while we're gone!」
+HB: Yoshino「Kyousuke, vigie a casa enquanto estivermos fora!」
+ES: 「Kyousuke, ¡cuida la casa mientras no estamos!」
+PT: Kyousukeee, então cuida da casa, tá!
+ST: ok
+
+@14 fala id=12607 locutor=京介 alinh=id
+JP: おう～、旅行楽しんできな
+EN: Kyousuke「Roger that! Have fun on your trip!」
+HB: Kyousuke「Entendido! Divirta-se em sua viagem!」
+ES: 「¡Entendido! ¡Diviértanse en su viaje!」
+PT: Táá～, aproveitem a viagem.
+ST: ok
+
+@15 fala id=18182 locutor=佳乃 alinh=id
+JP: もちろんよ！　じゃ、お父さん、行きましょうか
+EN: Yoshino「Of course! Well then Dear, shall we?」
+HB: Yoshino「Claro! Bem, então querida, vamos?」
+ES: 「¡Por supuesto! Bueno entonces querido, ¿vamos?」
+PT: Claro! Então, querido, vamos?
+ST: ok
+
+@17 fala id=12608 locutor=京介 alinh=id
+JP: あー……あっと
+EN: Kyousuke「Aaaah, *stretch*.」
+HB: Kyousuke「Aaaah, *stretch*.」
+ES: 「Aaaah, *estiramiento*.」
+PT: Aaah... upa.
+ST: ok
+
+@19 narracao id=9102 alinh=id
+JP: ──例の紅白饅頭事件から、少したって
+EN: Soon after the manjuu incident...
+HB: Logo após o incidente do manjuu...
+ES: Poco después del incidente del manjuu...
+PT: —Algum tempo depois do incidente do manju vermelho e branco,
+ST: ok
+
+@20 narracao id=9103 alinh=id
+JP: 俺と麻奈実、何も変わらない毎日を……送っていた
+EN: Manami and I, we spent our days together, each one＿the same as the one before.
+HB: Manami e eu passamos nossos dias juntos,＿cada um igual ao anterior.
+ES: Manami y yo, pasábamos nuestros días juntos, cada uno＿igual que el anterior.
+PT: eu e a Manami seguíamos com os nossos dias, sem nada de diferente.
+ST: ok
+
+@21 narracao id=9104 alinh=id
+JP: うん。幼馴染みで、学校行くのも帰るのも一緒で
+EN: Yup. Going to and coming back from school＿together... As childhood friends.
+HB: Sim. Indo e voltando da escola juntos...＿Como amigos de infância.
+ES: Sip. Ir y volver de la escuela juntos... Como amigos de＿la infancia.
+PT: É. Amigos de infância, indo e voltando juntos da escola,
+ST: ok
+
+@22 narracao id=9105 alinh=id
+JP: のほほんと笑ってやがって、イミねー話とかして
+EN: With her casual giggles... and her meaningless＿chitchat...
+HB: Com suas risadinhas casuais... e sua conversa＿sem sentido...
+ES: Con sus risitas casuales... y su cháchara sin sentido...
+PT: ela sorrindo, tranquila, falando de coisas sem sentido...
+ST: ok
+
+@23 narracao id=9106 alinh=id
+JP: 『婚約』なんて言葉、すんげー大げさな気がするくらいに
+EN: How a word like "engaged" can blow things out of＿proportion.
+HB: Como uma palavra como "noivado" pode explodir＿as coisas fora de proporção.
+ES: Cómo una palabra como «comprometidos» puede inflar＿las cosas fuera de proporción.
+PT: a ponto de a palavra "noivado" parecer exagerada demais.
+ST: ok
+
+@24 narracao id=9107 alinh=id
+JP: ──でも、な
+EN: But, yeah...
+HB: Mas, sim...
+ES: Pero, sí...
+PT: —Mas, olha...
+ST: ok
+
+@26 fala id=12609 locutor=京介 alinh=id
+JP: はーい！　お袋か？
+EN: Kyousuke「Yeah? Mom?」
+HB: Kyousuke「Sim? Mãe?」
+ES: 「¿Sí? ¿Mamá?」
+PT: Táá! Mãe?
+ST: ok
+
+@27 fala id=16492 locutor=麻奈実 alinh=id
+JP: ちがうよ、きょうちゃん
+EN: Manami「Wrong, Kyou-chan!」
+HB: Manami「Errado, Kyou-chan!」
+ES: 「¡Mal, Kyou-chan!」
+PT: Não, Kyou-chan.
+ST: ok
+
+@28 fala id=12610 locutor=京介 alinh=id
+JP: 麻奈実か。鍵あいてっから、勝手にあがってこいよ
+EN: Kyousuke「Oh, Manami? It's unlocked, just come on in.」
+HB: Kyousuke「Ah, Manami? Está destrancado, é só entrar.」
+ES: 「Oh, ¿Manami? Está abierto, solo entra.」
+PT: Ah, a Manami. Tá aberto; pode entrar.
+ST: ok
+
+@29 fala id=16493 locutor=麻奈実 alinh=id
+JP: はーい
+EN: Manami「Coming～」
+HB: Manami「Entrando～」
+ES: 「Voy～」
+PT: Táá.
+ST: ok
+
+@35 fala id=16494 locutor=麻奈実 alinh=id
+JP: もお～、きょうちゃんちゃんと戸締りしておかないと、あぶないよ？
+EN: Manami「Geez, Kyou-chan, it's dangerous if you don't＿properly lock the door～」
+HB: Manami「Nossa, Kyou-chan, é perigoso se você não trancar a＿porta corretamente～」
+ES: 「Dios, Kyou-chan, es peligroso si no cierras bien la puerta＿con llave～」
+PT: Poxa～, Kyou-chan, se não trancar a porta direito, é perigoso, viu?
+ST: ok
+
+@36 fala id=12611 locutor=京介 alinh=id
+JP: そういうおまえん家だって、しょっちゅう開けっ放しじゃねーか
+EN: Kyousuke「Hearing that coming from you... Don't you also leave＿it open most of the time?」
+HB: Kyousuke「Ouvir isso vindo de você... Você também não deixa＿aberto a maior parte do tempo?」
+ES: 「Escuchar eso viniendo de ti... ¿No la dejas también abierta＿la mayor parte del tiempo?」
+PT: A sua casa também vive aberta, né?
+ST: ok
+
+@42 fala id=16495 locutor=麻奈実 alinh=id
+JP: わたしの家は、お店やってるんだもん～
+EN: Manami「That's because my house is also a shop～」
+HB: Manami「Isso porque minha casa também é uma loja～」
+ES: 「Eso es porque mi casa también es una tienda～」
+PT: É que a minha casa é loja～
+ST: ok
+
+@43 fala id=12612 locutor=京介 alinh=id
+JP: それもそっか
+EN: Kyousuke「Oh, that makes sense...」
+HB: Kyousuke「Oh, faz sentido...」
+ES: 「Oh, eso tiene sentido...」
+PT: Isso é verdade.
+ST: ok
+
+@45 fala id=16496 locutor=麻奈実 alinh=id
+JP: そうだよ～。ふふふっ
+EN: Manami「That's right～ Teeheehee...」
+HB: Manami「Isso mesmo～ Teeheehee...」
+ES: 「Así es～ Jijiji...」
+PT: É, sim～. Fufufu.
+ST: ok
+
+@61 fala id=16497 locutor=麻奈実 alinh=id
+JP: ほふ……っ
+EN: Manami「Phew...」
+HB: Manami「Ufa...」
+ES: 「Phew...」
+PT: Ufa......
+ST: ok
+
+@62 fala id=12613 locutor=京介 alinh=id
+JP: おいおい、もんのすげーくつろいだ顔だな
+EN: Kyousuke「Hey hey, well you sure look right at home.」
+HB: Kyousuke「Ei, ei, bem, você com certeza parece em casa.」
+ES: 「Oye oye, bueno, sí que te ves como en tu casa.」
+PT: Ei, ei, que cara mais relaxada.
+ST: ok
+
+@63 fala id=16498 locutor=麻奈実 alinh=id
+JP: あ、だ、だめだった？
+EN: Manami「Ah... I-is that bad?」
+HB: Manami「Ah... I-isso é ruim?」
+ES: 「Ah... ¿E-está mal?」
+PT: Ah, n-não pode?
+ST: ok
+
+@64 fala id=12614 locutor=京介 alinh=id
+JP: だめってわけじゃねーけどな
+EN: Kyousuke「Why would it be?」
+HB: Kyousuke「Por que seria?」
+ES: 「¿Por qué lo estaría?」
+PT: Não é que não pode.
+ST: ok
+
+@65 fala id=16499 locutor=麻奈実 alinh=id
+JP: きょうちゃんのお家のそふぁー気持ちいいんだもん
+EN: Manami「Your sofa is just so comfortable.」
+HB: Manami「Seu sofá é tão confortável.」
+ES: 「Tu sofá es tan cómodo.」
+PT: É que o sofá da sua casa é tão gostoso.
+ST: ok
+
+@66 fala id=12615 locutor=京介 alinh=id
+JP: そうか？
+EN: Kyousuke「Oh yeah?」
+HB: Kyousuke「Oh sim?」
+ES: 「¿Oh sí?」
+PT: É?
+NT: reaproveitado de BKIR_0058A@35
+ST: ok
+
+@67 fala id=16500 locutor=麻奈実 alinh=id
+JP: うん。疲れた時に座ったら、すぐに眠っちゃいそう……ふわぁ～
+EN: Manami「Yeah. If I sit there when I'm tired, I'll probably fall＿right asleep... *yawn*」
+HB: Manami「Sim. Se eu sentar lá quando estiver cansada,＿provavelmente vou cair no sono... *bocejo*」
+ES: 「Sí. Si me siento ahí cuando estoy cansada, probablemente＿me quede dormida al instante... *bostezo*」
+PT: Uhum. Sentando quando tô cansada, parece que pego no sono na hora... fuaa～
+ST: ok
+
+@68 fala id=12616 locutor=京介 alinh=id
+JP: って、疲れてるのかよ
+EN: Kyousuke「Are you saying you're tired?」
+HB: Kyousuke「Você está dizendo que está cansada?」
+ES: 「¿Estás diciendo que estás cansada?」
+PT: Peraí, você tá cansada?
+ST: ok
+
+@69 fala id=16501 locutor=麻奈実 alinh=id
+JP: うん、ちょっとだけ……朝から特別注文のお饅頭、作るの手伝ってたの……
+EN: Manami「Yes, just a little... This morning I helped with a＿special manjuu order...」
+HB: Manami「Sim, só um pouco... Hoje de manhã ajudei com um＿pedido especial de manjuu...」
+ES: 「Sí, solo un poco... Esta mañana ayudé con un pedido＿especial de manjuu...」
+PT: Uhum, um pouquinho... desde cedo tava ajudando a fazer um pedido especial de manju...
+ST: ok
+
+@70 fala id=12617 locutor=京介 alinh=id
+JP: そりゃ、お疲れさん
+EN: Kyousuke「Oh, good job.」
+HB: Kyousuke「Oh, Bom trabalho.」
+ES: 「Oh, buen trabajo.」
+PT: Então, bom trabalho.
+ST: ok
+
+@71 fala id=16502 locutor=麻奈実 alinh=id
+JP: えへへ、ありがと
+EN: Manami「Hehe, thank you.」
+HB: Manami「Hehe, obrigada.」
+ES: 「Jeje, gracias.」
+PT: Ehehe, obrigada.
+ST: ok
+
+@72 fala id=16503 locutor=麻奈実 alinh=id
+JP: ……おじさんたちは、もう？
+EN: Manami「Are your parents already gone?」
+HB: Manami「Seus pais já saíram?」
+ES: 「¿Tus padres ya se fueron?」
+PT: ......Os seus pais já foram?
+ST: ok
+
+@73 fala id=12618 locutor=京介 alinh=id
+JP: おう、麻奈実と入れ違いで出かけた
+EN: Kyousuke「Yeah, they left right before you came.」
+HB: Kyousuke「Sim, eles saíram logo antes de você chegar.」
+ES: 「Sí, se fueron justo antes de que vinieras.」
+PT: Já; saíram bem na hora em que você chegou.
+ST: ok
+
+@74 fala id=16504 locutor=麻奈実 alinh=id
+JP: そっか～。結構遠いから、大変だよね
+EN: Manami「I see～. Seems like a lot of trouble, since it's so far＿away.」
+HB: Manami「Entendo～. Parece um grande problema,＿já que é tão distante.」
+ES: 「Ya veo～. Parece mucho problema, ya que está tan lejos.」
+PT: Ah, é～. É bem longe, deve ser cansativo, né.
+ST: ok
+
+@75 fala id=12619 locutor=京介 alinh=id
+JP: まあな
+EN: Kyousuke「I guess.」
+HB: Kyousuke「Acho que sim.」
+ES: 「Supongo.」
+PT: Bom, é.
+ST: ok
+
+@76 fala id=16505 locutor=麻奈実 alinh=id
+JP: でも、お２人とも桐乃ちゃんに会いにいくの、すっごく楽しみにしてたみたいだよ？
+EN: Manami「Though, both of them seemed like they really＿looked forward to seeing Kirino-chan!」
+HB: Manami「No entanto, os dois pareciam realmente＿ansiosos para ver Kirino-chan!」
+ES: 「Aunque, ambos parecían realmente emocionados de ver＿a Kirino-chan!」
+PT: Mas parece que os dois tavam muito animados pra ver a Kirino-chan, sabia?
+ST: ok
+
+@77 fala id=16506 locutor=麻奈実 alinh=id
+JP: うちのお母さんにも、嬉しそうにお話してたんだって
+EN: Manami「They also seemed delighted when talking to my＿mom!」
+HB: Manami「Eles também pareciam encantados ao conversar com＿minha mãe!」
+ES: 「También parecían encantados cuando hablaban con＿mi mamá!」
+PT: Dizem que contaram pra minha mãe, todos contentes.
+ST: ok
+
+@78 fala id=12620 locutor=京介 alinh=id
+JP: へえ？　まあ、久しぶりに親子水入らずってやつだからなあ
+EN: Kyousuke「Oh? Well, it's been a while since they were able to＿see her in person.」
+HB: Kyousuke「Oh? Bem, já faz um tempo desde que eles puderam＿vê-la pessoalmente.」
+ES: 「¿Oh? Bueno, ha pasado un tiempo desde que pudieron＿verla en persona.」
+PT: É? Bom, faz tempo que pais e filha não ficam juntos, né.
+ST: ok
+
+@79 fala id=16507 locutor=麻奈実 alinh=id
+JP: えへへ、だね。でもきょうちゃんは行かなくてよかったの？
+EN: Manami「Hehe, I know, right? But are you fine not going?」
+HB: Manami「Hehe, eu sei, certo? Mas você está bem em não ir?」
+ES: 「Jeje, ¿sabes? Pero, ¿no estás bien tú al no ir?」
+PT: Ehehe, né. Mas tudo bem você não ir, Kyou-chan?
+ST: ok
+
+@80 fala id=12621 locutor=京介 alinh=id
+JP: んー……まあな。留守番もいるし
+EN: Kyousuke「Hm... I guess. I have to watch the house too.」
+HB: Kyousuke「Hm... Acho que sim. Eu também tenho que cuidar da＿casa.」
+ES: 「Hm... Supongo. También tengo que cuidar la casa.」
+PT: Hmm... bom, é. Alguém tem que cuidar da casa.
+ST: ok
+
+@81 narracao id=9108 alinh=id
+JP: ──って言うのは、ちょっと建前だ
+EN: Truthfully speaking, it's just a facade.
+HB: Sinceramente falando, é apenas uma fachada.
+ES: Hablando con verdad, es solo una fachada.
+PT: —Isso é meio desculpa.
+ST: ok
+
+@82 narracao id=9109 alinh=id
+JP: もちろん親父もお袋も、俺が一緒に行くもんだと思ってた。留守番するって言ったのは、俺からだ
+EN: Obviously, my parents thought I would come. The＿whole "watching the house" thing came from me.
+HB: Obviamente, meus pais pensaram que eu viria.＿A coisa toda de "cuidar da casa" veio de mim.
+ES: Obviamente, mis padres pensaron que iría. Todo el asunto＿de «cuidar la casa» salió de mí.
+PT: Claro que o meu pai e a minha mãe achavam que eu ia junto. Quem disse que ia ficar cuidando da casa fui eu.
+ST: ok
+
+@83 fala id=16508 locutor=麻奈実 alinh=id
+JP: 向こうで頑張ってるんだろうね、桐乃ちゃん
+EN: Manami「Kirino is doing her best on her side too.」
+HB: Manami「Kirino também está fazendo o seu melhor＿do seu lado.」
+ES: 「Kirino está haciendo su mejor＿esfuerzo de su lado también.」
+PT: A Kirino-chan deve estar se esforçando lá, né.
+ST: ok
+
+@84 fala id=12622 locutor=京介 alinh=id
+JP: だろうな、あいつのことだから
+EN: Kyousuke「Yeah, that's just how she is.」
+HB: Kyousuke「Sim, é assim que ela é.」
+ES: 「Sí, así es ella.」
+PT: Deve, conhecendo ela.
+ST: ok
+
+@85 fala id=16509 locutor=麻奈実 alinh=id
+JP: ほんとにすごいね
+EN: Manami「It's really impressive.」
+HB: Manami「É realmente impressionante.」
+ES: 「Es realmente impresionante.」
+PT: Ela é incrível mesmo.
+ST: ok
+
+@86 narracao id=9111 alinh=id
+JP: 麻奈実には何も言ってない
+EN: I didn't say anything to Manami.
+HB: Eu não disse nada para Manami.
+ES: No le dije nada a Manami.
+PT: Pra Manami eu não disse nada.
+ST: ok
+
+@87 narracao id=9112 alinh=id
+JP: てか、うちの両親ですら、あのことは知らない。俺と桐乃ん中だけの秘密っていうワケじゃねーけど……さ
+EN: Even our parents don't know. It's not like it's only a＿secret between me and Kirino, but...
+HB: Nem nossos pais sabem. Não é como se fosse apenas＿um segredo entre mim e Kirino, mas...
+ES: Incluso nuestros padres no lo saben. No es como si fuera＿solo un secreto entre Kirino y yo, pero...
+PT: Aliás, nem os meus pais sabem daquilo. Não que seja um segredo só meu e da Kirino, mas...
+ST: ok
+
+@104 fala id=12623 locutor=京介 alinh=id
+JP: ちょ、ちょっ、桐乃？　ど、どうしたんだよ
+EN: Kyousuke「Wa-wait, Kirino? W-What are you doing?」
+HB: Kyousuke「E-Espera, Kirino? O-O que você está fazendo?」
+ES: 「¿Es-Espera, Kirino? ¿Q-Qué estás haciendo?」
+PT: E-ei, ei, Kirino? O-o que foi isso?
+ST: ok
+
+@106 fala id=2836 locutor=桐乃 alinh=id
+JP: ……見てわかんない？
+EN: Kirino「Can't you tell?」
+HB: Kirino「Você não pode dizer?」
+ES: 「¿No puedes verlo?」
+PT: ......Não dá pra ver?
+ST: ok
+
+@107 fala id=12624 locutor=京介 alinh=id
+JP: わかんないのって……おまえ。それ……旅行にでも行くのか？
+EN: Kyousuke「"Can't I tell..." Are you going on a trip?」
+HB: Kyousuke「"Não pode dizer..." Você vai viajar?」
+ES: 「«¿No puedo verlo...» ¿Vas a irte de viaje?」
+PT: Não dá pra ver... você... isso aí... vai viajar?
+ST: ok
+
+@109 fala id=2837 locutor=桐乃 alinh=id
+JP: 旅行？　こんな時季に、どこへ旅行へ行くっていうの？
+EN: Kirino「A trip? Where would I go for a trip in this season?」
+HB: Kirino「Uma viagem? Onde eu iria para uma viagem nesta＿temporada?」
+ES: 「¿Un viaje? ¿A dónde iría de viaje en esta temporada?」
+PT: Viajar? Nesta época, viajar pra onde?
+ST: ok
+
+@110 fala id=12625 locutor=京介 alinh=id
+JP: じゃなきゃ、この大荷物……
+EN: Kyousuke「Then what about this huge luggage...」
+HB: Kyousuke「E essa bagagem enorme...」
+ES: 「Entonces, ¿qué pasa con este equipaje enorme...」
+PT: Senão, essa bagagem enorme...
+ST: ok
+
+@117 fala id=2838 locutor=桐乃 alinh=id
+JP: ……留学、するの
+EN: Kirino「I'm studying... abroad.」
+HB: Kirino「Vou estudar... no exterior.」
+ES: 「Voy a estudiar... al extranjero.」
+PT: ......Vou fazer intercâmbio.
+NT: 留学 = intercâmbio (estudo no exterior; como no anime/LN).
+ST: ok
+
+@118 fala id=12626 locutor=京介 alinh=id
+JP: ははははははい！？
+EN: Kyousuke「S-S-Say that again?!」
+HB: Kyousuke「Como?!」
+ES: 「¿¡D-D-Dilo otra vez?!」
+PT: C-c-c-como é!?
+ST: ok
+
+@119 fala id=2839 locutor=桐乃 alinh=id
+JP: もうお父さんもお母さんも了解してる
+EN: Kirino「I already got mom and dad's permission.」
+HB: Kirino「Eu já tenho a permissão da mamãe e do papai.」
+ES: 「Ya obtuve el permiso de mamá y papá.」
+PT: O pai e a mãe já concordaram.
+ST: ok
+
+@120 fala id=12627 locutor=京介 alinh=id
+JP: 待て、留学なんつー話、俺はなーんも聞いてないぞ？
+EN: Kyousuke「Wait! I never heard anything about you studying＿abroad!」
+HB: Kyousuke「Espere! Eu nunca ouvi nada sobre você estudar no＿exterior!」
+ES: 「¡Espera! ¡Nunca escuché nada sobre que fueras a estudiar＿al extranjero!」
+PT: Espera, ninguém me falou nada dessa história de intercâmbio!
+ST: ok
+
+@122 fala id=2840 locutor=桐乃 alinh=id
+JP: ……なんで、あんたに言わなきゃいけないわけ？
+EN: Kirino「...Why would I need to tell you?」
+HB: Kirino「...Por que eu precisaria te contar?」
+ES: 「...¿Por qué tendría que decírtelo?」
+PT: ......Por que eu tinha que te contar?
+ST: ok
+
+@123 fala id=12628 locutor=京介 alinh=id
+JP: 言わなきゃいけないって、そりゃ、でも……
+EN: Kyousuke「It's not that you "need" to tell me but...」
+HB: Kyousuke「Não é que você "precisa" me dizer, mas...」
+ES: 「No es que «tengas» que decírmelo pero...」
+PT: Ter que contar, não, mas...
+ST: ok
+
+@124 narracao id=9113 alinh=id
+JP: い、一体どうしたんだ？
+EN: T-The heck happened?
+HB: O-O que diabos aconteceu?
+ES: ¿Q-Qué demonios pasó?
+PT: O-o que aconteceu, afinal?
+ST: ok
+
+@125 narracao id=9114 alinh=id
+JP: 留学だなんて、突然すぎんだろ？
+EN: Going abroad... That's way too sudden!
+HB: Ir para o exterior... Isso é muito repentino!
+ES: ¿Irse al extranjero...? ¡Eso es demasiado repentino!
+PT: Intercâmbio assim, de repente demais, né?
+ST: ok
+
+@132 fala id=2841 locutor=桐乃 alinh=id
+JP: あたしがいない間、部屋に入ったらぶっ殺すから
+EN: Kirino「If you enter my room while I'm not here, I'll totally＿kill you.」
+HB: Kirino「Se você entrar no meu quarto enquanto eu não＿estiver aqui, eu vou te matar totalmente.」
+ES: 「Si entras a mi habitación mientras no estoy, te mataré.」
+PT: Se entrar no meu quarto enquanto eu tiver fora, eu te mato.
+ST: ok
+
+@133 fala id=12629 locutor=京介 alinh=id
+JP: はいんねーよ
+EN: Kyousuke「I won't.」
+HB: Kyousuke「Eu não vou.」
+ES: 「No lo haré.」
+PT: Não vou entrar.
+ST: ok
+
+@140 fala id=2842 locutor=桐乃 alinh=id
+JP: あんただけじゃないからね
+EN: Kirino「Not just you, okay?」
+HB: Kirino「Não só você, ok?」
+ES: 「No solo tú, ¿de acuerdo?」
+PT: E não é só você, tá?
+ST: ok
+
+@141 fala id=12630 locutor=京介 alinh=id
+JP: ……え？
+EN: Kyousuke「Huh?」
+HB: Kyousuke「Hã?」
+ES: 「¿Huh?」
+PT: ......Hã?
+NT: reaproveitado de EMAN_0048A@17
+ST: ok
+
+@148 fala id=2843 locutor=桐乃 alinh=id
+JP: あの地味女も、絶対入れないで
+EN: Kirino「That plain girl definitely can't either.」
+HB: Kirino「Aquela garota simples definitivamente＿também não pode.」
+ES: 「Esa chica sencilla definitivamente tampoco puede.」
+PT: Aquela sem-graça também, nem pensar deixar entrar.
+ST: ok
+
+@155 fala id=2844 locutor=桐乃 alinh=id
+JP: おせっかい焼きの地味女のことだから、お掃除しましょなんて言いながら入ってくるに決まってるでしょ？
+EN: Kirino「That plain girl is really nosy. So it's obvious that＿she'll try to enter by saying something like "I'll do＿the cleaning".」
+HB: Kirino「Essa garota simples é realmente intrometida.＿Então é óbvio que ela vai tentar entrar dizendo＿algo como "vou fazer a limpeza".」
+ES: 「Esa chica sencilla es realmente entrometida. Así que es＿obvio que intentará entrar diciendo algo como «Haré＿la limpieza».」
+PT: Intrometida do jeito que ela é, com certeza vai entrar dizendo "vou fazer uma faxina", né?
+ST: ok
+
+@162 fala id=2845 locutor=桐乃 alinh=id
+JP: そうならないよう、監視しておくように。それがあんたの役目
+EN: Kirino「To make sure it doesn't happen, it's your job to＿keep an eye on her.」
+HB: Kirino「Para garantir que isso não aconteça, é seu＿trabalho ficar de olho nela.」
+ES: 「Para asegurarte de que no pase, es tu trabajo mantenerle＿un ojo encima.」
+PT: Pra isso não acontecer, fica de olho. Essa é a sua função.
+ST: ok
+
+@163 fala id=12631 locutor=京介 alinh=id
+JP: お、おい、ちょっと待てよ！　おまえ、ま、まさか……
+EN: Kyousuke「H-Hey, wait a second! Are you saying that...」
+HB: Kyousuke「E-Ei, espere um segundo! Você está dizendo que...」
+ES: 「H-Hey, espera un segundo! ¿Estás diciendo que...」
+PT: E-ei, espera aí! Não vai me dizer que...
+ST: ok
+
+@164 fala id=12632 locutor=京介 alinh=id
+JP: まさか、急に留学に行くって……
+EN: Kyousuke「That the reason for your studying abroad is...」
+HB: Kyousuke「Que o motivo de você estudar no exterior é...」
+ES: 「¿Que la razón de tu estudio en el extranjero es...」
+PT: não vai me dizer que esse intercâmbio repentino é...
+ST: ok
+
+@166 fala id=2846 locutor=桐乃 alinh=id
+JP: あ、バカでも理解できた？
+EN: Kirino「Ah, even an idiot like you figured it out, huh?」
+HB: Kirino「Ah, até um idiota como você percebeu, hein?」
+ES: 「Ah, ¿hasta un idiota como tú lo descubrió, huh?」
+PT: Ah, até um burro entendeu?
+ST: ok
+
+@174 fala id=2847 locutor=桐乃 alinh=id
+JP: あの地味女をお《義：ね》《姉：え》さんと呼ぶ日が来るくらいだったら、こんな家、出て行ってやる！
+EN: Kirino「If the day ever comes where I have to call that plain＿girl "Older Sister", then I'll be leaving this family!」
+HB: Kirino「Se chegar o dia em que eu tiver que chamar aquela＿garota simples de "irmã mais velha", então estarei＿deixando esta família!」
+ES: 「Si llega el día en que tenga que llamar a esa chica sencilla＿«Hermana Mayor», ¡entonces me iré de esta familia!」
+PT: Se chegar o dia em que eu tenha que chamar aquela sem-graça de cunhada, eu saio desta casa!
+NT: お義姉さん = cunhada.
+ST: ok
+
+@175 fala id=12633 locutor=京介 alinh=id
+JP: ……えええええ！？
+EN: Kyousuke「Ehhhhhh?!」
+HB: Kyousuke「Ehhhhhh?!」
+ES: 「¡¿Ehhhhhh?!」
+PT: ......Hããããã!?
+ST: ok
+
+@187 narracao id=9115 alinh=id
+JP: ……で、本当に行っちまったんだよな、桐乃のやつ
+EN: And so, Kirino really left...
+HB: E assim, Kirino realmente partiu...
+ES: Y así, Kirino realmente se fue...
+PT: ......E ela foi mesmo, a Kirino.
+ST: ok
+
+@188 narracao id=9116 alinh=id
+JP: 本当に行動力だけはハンパねえ。いつだって、そうだったんだけどさ
+EN: Her motive for doing so was quite odd. "When" she＿says... Well, it almost did happen but...
+HB: Seu motivo para fazer isso era bastante estranho.＿"Quando" ela diz... Bem, quase aconteceu, mas...
+ES: Su motivo para hacerlo era bastante extraño. «Cuando»,＿dice... Bueno, casi pasó pero...
+PT: Iniciativa, isso ela tem de sobra. Sempre teve.
+NT: EN errou; JP 行動力だけはハンパねえ = a iniciativa dela é fora do comum.
+ST: ok
+
+@189 narracao id=9117 alinh=id
+JP: あまりにも、突然じゃねーか？　でもあいつが決めたことを曲げるなんて、ありえない
+EN: Wasn't that way too sudden? Once she's made up＿her mind on something though, there's no going＿back.
+HB: Isso não foi muito repentino? Uma vez que ela se＿decide sobre algo, porém, não há como voltar atrás.
+ES: ¿No fue demasiado repentino? Sin embargo, una vez que＿se decide en algo, no hay vuelta atrás.
+PT: Não foi de repente demais? Mas a Kirino voltar atrás numa decisão é impossível.
+ST: ok
+
+@190 narracao id=9118 alinh=id
+JP: 実際、俺にそう言った時には何もかもの手続きを終えた後だった
+EN: In fact, when she told me about it, all the＿preparations were already done.
+HB: Na verdade, quando ela me contou sobre isso,＿todos os preparativos já estavam feitos.
+ES: De hecho, cuando me lo contó, todos los preparativos ya＿estaban hechos.
+PT: Na real, quando ela me contou, todos os trâmites já tavam concluídos.
+ST: ok
+
+@191 fala id=16510 locutor=麻奈実 alinh=id
+JP: ……すう、すう
+EN: Manami「*Zzzzzz*」
+HB: Manami「*Zzzzzz*」
+ES: 「*Zzzzzz*」
+PT: ......Zzz, zzz.
+ST: ok
+
+@192 fala id=12634 locutor=京介 alinh=id
+JP: ん？　麻奈実？
+EN: Kyousuke「Hm? Manami?」
+HB: Kyousuke「Hm? Manami?」
+ES: 「¿Hm? ¿Manami?」
+PT: Hm? Manami?
+ST: ok
+
+@193 fala id=16511 locutor=麻奈実 alinh=id
+JP: ……うん……おきてる……きょう、ちゃ……ん
+EN: Manami「Gnnuu... I'm awake... Kyou... chan... *Zzzz*」
+HB: Manami「Gnnuu... estou acordada... Kyou... chan... *Zzzz*」
+ES: 「Gnnuu... Estoy despierta... Kyou... chan... *Zzzz*」
+PT: ......Hum... tô acordada... Kyou... cha... n.
+ST: ok
+
+@194 fala id=12635 locutor=京介 alinh=id
+JP: 寝てるだろ
+EN: Kyousuke「She's asleep alright.」
+HB: Kyousuke「Ela está dormindo bem.」
+ES: 「Está dormida, está claro.」
+PT: Tá dormindo, né.
+ST: ok
+
+@195 fala id=16512 locutor=麻奈実 alinh=id
+JP: う……すうー……すう……きょうちゃ……
+EN: Manami「Gnn... *Zzzzzzzzzzzz*... Kyou-chan...」
+HB: Manami「Gnn... *Zzzzzzzzzzzz*... Kyou-chan...」
+ES: 「Gnn... *Zzzzzzzzzzzz*... Kyou-chan...」
+PT: U... zzzz... zzz... Kyou-cha...
+ST: ok
+
+@196 fala id=12636 locutor=京介 alinh=id
+JP: わーった、おやすみ
+EN: Kyousuke「Yeah yeah, sleep tight.」
+HB: Kyousuke「Sim, sim, durma bem.」
+ES: 「Sí sí, duerme bien.」
+PT: Tá bom, boa noite.
+ST: ok
+
+@197 narracao id=9119 alinh=id
+JP: 麻奈実の寝顔、なーんかやけににやにやしてやがる。なんかうまいモンでも食べてる夢、見てるんだろうか
+EN: Manami's sleeping face, grinning like an idiot eating＿something delicious... I wonder what she's dreaming＿about?
+HB: O rosto adormecido de Manami, sorrindo como uma＿idiota comendo algo delicioso... Eu me pergunto＿o que ela está sonhando?
+ES: La cara dormida de Manami, sonriendo como una idiota＿comiendo algo delicioso... Me pregunto con qué estará＿soñando?
+PT: A cara da Manami dormindo tá toda sorridente. Será que tá sonhando que come alguma coisa gostosa?
+ST: ok
+
+@198 narracao id=9120 alinh=id
+JP: ま、どんな夢でも、麻奈実なら楽しそうだよな
+EN: Well, no matter the dream, if it's Manami's it must＿be quite pleasant.
+HB: Bem, não importa o sonho, se é do Manami,＿deve ser bastante agradável.
+ES: Bueno, no importa el sueño, si es de Manami debe ser＿bastante agradable.
+PT: Bom, seja qual for o sonho, sendo a Manami, deve ser divertido.
+ST: ok
+
+@199 fala id=12637 locutor=京介 alinh=id
+JP: はあ～、でも、俺これじゃ動けないな
+EN: Kyousuke「Ahhhh～. But I can't move with her in the way.」
+HB: Kyousuke「Ahhhh～. Mas eu não posso me mexer com ela no＿caminho.」
+ES: 「Ahhhh～. Pero no puedo moverme con ella en el camino.」
+PT: Haa～, mas assim eu não consigo me mexer.
+ST: ok
+
+@200 narracao id=9122 alinh=id
+JP: がらん、としてる。そう言うのがきっと一番ぴったりくるな
+EN: Empty... That word perfectly describes it.
+HB: Vazio... Essa palavra descreve perfeitamente.
+ES: Vacío... Esa palabra lo describe perfectamente.
+PT: Vazia. É a palavra que combina melhor.
+ST: ok
+
+@201 narracao id=9123 alinh=id
+JP: 親父もお袋も出かけてて、桐乃もいない
+EN: Mom and Dad are gone, Kirino's not here either.
+HB: Mamãe e papai se foram, Kirino também não está aqui.
+ES: Mamá y papá se fueron, Kirino tampoco está aquí.
+PT: O meu pai e a minha mãe saíram, e a Kirino também não tá.
+ST: ok
+
+@202 narracao id=9124 alinh=id
+JP: 今までだって、そういう時間はいくらでもあったけどさ。なんだろう、これって
+EN: This has happened many times before. But why...
+HB: Isso já aconteceu muitas vezes antes.＿Mas por que...
+ES: Esto ha pasado muchas veces antes. Pero, ¿por qué...
+PT: Já teve um monte de momentos assim antes. Mas o que é isso?
+ST: ok
+
+@206 narracao id=12638 alinh=id
+JP: 桐乃がいないってだけで、なんだか物足らない
+EN: Kirino not being here, it's almost like something's＿missing.
+HB: Kirino não estando aqui, é quase como se algo＿estivesse faltando.
+ES: Kirino no estando aquí, es casi como si faltara algo.
+PT: Só porque a Kirino não tá, parece que falta alguma coisa.
+ST: ok
+
+@207 narracao id=12639 alinh=id
+JP: ……って気がするんだよな
+EN: ...I guess I'm worried.
+HB: ...Acho que estou preocupado.
+ES: ...Supongo que estoy preocupado.
+PT: ......É o que eu sinto, sabe.
+NT: EN errou ('I'm worried').
+ST: ok
+
+@208 narracao id=12640 alinh=id
+JP: あのうるさくって、ドＳで、人のことを虫ケラ扱いするような言葉
+EN: That annoying, sadistic girl that treats people like＿insects.
+HB: Aquela garota chata e sádica que trata as＿pessoas como insetos.
+ES: Esa molesta y sádica chica que trata a la gente como insectos.
+PT: Aquelas palavras barulhentas, supersádicas, que tratam os outros feito inseto.
+NT: Revisão: o núcleo do JP é 言葉 (as palavras da Kirino), não a pessoa.
+ST: ok
+
+@209 narracao id=12641 alinh=id
+JP: なんだろ、何かが足りない。なんて贅沢なのかもしれねーな
+EN: Why... does it feel like something's missing? I guess＿I should take this as a luxury.
+HB: Por que... parece que está faltando alguma coisa?＿Acho que devo encarar isso como um luxo.
+ES: ¿Por qué... se siente como si faltara algo? Supongo＿que debería tomarlo como un lujo.
+PT: Sei lá, falta alguma coisa. Talvez seja luxo meu.
+ST: ok
+
+@213 fala id=16513 locutor=麻奈実 alinh=id
+JP: きょうちゃん……おいしいの……ほら……
+EN: Manami「Kyou-chan... it's delicious... here...」
+HB: Manami「Kyou-chan... está delicioso... aqui...」
+ES: 「Kyou-chan... está delicioso... aquí...」
+PT: Kyou-chan... tá gostoso... olha...
+ST: ok
+
+@214 fala id=12642 locutor=京介 alinh=id
+JP: ……やれやれ
+EN: Kyousuke「...Good grief.」
+HB: Kyousuke「...Minha nossa.」
+ES: 「...Cielos.」
+PT: ......Francamente.
+ST: ok
+
+@215 fala id=16514 locutor=麻奈実 alinh=id
+JP: ……うん、きょうちゃんといっしょ……うれしい……すう……
+EN: Manami「Hmm... being with Kyou-chan... heehee... so happy...＿*Zzz*」
+HB: Manami「Hmm... estar com Kyou-chan... heehee... tão feliz...＿*Zzz*」
+ES: 「Hmm... estar con Kyou-chan... jeje... tan feliz... *Zzz*」
+PT: ......Uhum, com o Kyou-chan... que bom... zzz...
+ST: ok
+
+@216 narracao id=12643 alinh=id
+JP: 幸せそうな寝顔の麻奈実の頭を、わしわしとなでてみる。なんだかやけにほっとした
+EN: I try patting Manami's sleeping head, and for some＿reason it soothes me.
+HB: Tento acariciar a cabeça adormecida de Manami e,＿por algum motivo, isso me acalma.
+ES: Intento acariciar la cabeza dormida de Manami, y por alguna＿razón me calma.
+PT: Faço um carinho bagunçado na cabeça da Manami, dormindo com cara de feliz. Sei lá por quê, me senti muito aliviado.
+ST: ok
+
+@217 fala id=12644 locutor=京介 alinh=id
+JP: ──あ、そうか
+EN: Kyousuke「Ah. That's it.」
+HB: Kyousuke「Ah. É isso.」
+ES: 「Ah. Eso es.」
+PT: —Ah, então é isso.
+ST: ok
+
+@218 fala id=12645 locutor=京介 alinh=id
+JP: 何かを得るためには、何かを失なわきゃならねえってことか
+EN: Kyousuke「You win some, you lose some, is that it?」
+HB: Kyousuke「Para ganhar algo você tem que perder algo, é isso?」
+ES: 「Unas veces se gana y otras se pierde, ¿es así?」
+PT: Pra ganhar alguma coisa, é preciso perder outra.
+ST: ok
+
+@219 fala id=16515 locutor=麻奈実 alinh=id
+JP: ……きょうちゃん
+EN: Manami「Kyou-chan...」
+HB: Manami「Kyou-chan...」
+ES: 「Kyou-chan...」
+PT: ......Kyou-chan.
+NT: reaproveitado de EMAN_0040T@114
+ST: ok
+
+@220 fala id=12646 locutor=京介 alinh=id
+JP: ん、おやすみ
+EN: Kyousuke「Yes, good night.」
+HB: Kyousuke「Sim, boa noite.」
+ES: 「Sí, buenas noches.」
+PT: Hm, boa noite.
+ST: ok
+
+@221 fala id=16516 locutor=麻奈実 alinh=id
+JP: ……すう
+EN: Manami「*Zzz*」
+HB: Manami「*Zzz*」
+ES: 「*Zzz*」
+PT: ......Zzz.
+ST: ok
+
+@253 aviso alinh=seq
+JP: オプションに『ツーショット弾幕』が追加されました
+EN: "TwoShot Barrage" is now available in options
+HB: "TwoShot Barrage" is now available in options
+PT: "Comentários na Conversa a Dois" foi adicionado às Opções.
+NT: reaproveitado de BKIR_0109E@95
+ST: ok
+
+@255 aviso alinh=seq
+JP: オプションに『ツーショットヒント』が追加されました
+EN: "TwoShot Hint" is now available in options
+HB: "TwoShot Hint" is now available in options
+PT: "Dicas da Conversa a Dois" foi adicionado às Opções.
+NT: reaproveitado de BKIR_0109E@97
+ST: ok

@@ -1,0 +1,286 @@
+# CENA DSAO_0030G
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・妙案でござる
+EN: Saori Route ・ A Brillant Idea
+HB: Rota Saori・Uma ideia brilhante
+ES: Ruta de Saori · Una Idea Brillante
+PT: Rota Saori · Da ideia brilhante
+ST: ok
+
+@17 fala id=17387 locutor=沙織 alinh=id
+JP: 理解してもらう、ですか……
+EN: Saori「Have him understand my otaku hobby...」
+HB: Saori「Faça com que ele entenda meu hobby otaku...」
+ES: 「Hacer que entienda mi hobby otaku...」
+PT: Fazê-lo entender, é...
+ST: ok
+
+@18 fala id=17388 locutor=沙織 alinh=id
+JP: それは考え付かなかった案ですが、はたして京介氏には何か策があるでござるか？
+EN: Saori「I haven't thought of that before, but do you have a＿plan in mind?」
+HB: Saori「Eu não pensei nisso antes, mas você tem um plano＿em mente?」
+ES: 「No había pensado en eso antes, pero ¿tienes un plan＿en mente?」
+PT: É uma ideia que não me ocorreu, mas, afinal, Kyousuke-shi tem algum plano?
+ST: ok
+
+@19 fala id=13108 locutor=京介 alinh=id
+JP: いや、ノーアイディアだ
+EN: Kyousuke「Nope, no idea.」
+HB: Kyousuke「Não, não faço ideia.」
+ES: 「No, no tengo ni idea.」
+PT: Não, nenhuma ideia.
+ST: ok
+
+@20 fala locutor=沙織 alinh=seq
+JP: ……………………
+EN: Saori「............」
+HB: Saori「............」
+ES: 「............」
+PT: ........................
+ST: ok
+
+@26 fala id=17389 locutor=沙織 alinh=id
+JP: 京介氏のそういった包み隠さないところ、拙者は気に入っているでござるよ
+EN: Saori「I like that honest facet of yours, Kyousuke-shi.」
+HB: Saori「Eu gosto dessa sua face honesta, Kyousuke-shi.」
+ES: 「Me gusta esa faceta honesta tuya, Kyousuke-shi.」
+PT: Esse seu jeito de não esconder nada, Kyousuke-shi, esta humilde pessoa aprecia, sabia?
+ST: ok
+
+@27 narracao id=8162 alinh=id
+JP: だったら何故、俺から顔を逸らすんだ？
+EN: Then why are you looking away?
+HB: Então por que você está olhando para longe?
+ES: Entonces, ¿por qué estás mirando hacia otro lado?
+PT: Então por que você desvia o rosto de mim?
+ST: ok
+
+@29 fala id=17390 locutor=沙織 alinh=id
+JP: うーん……理解、理解、理解……
+EN: Saori「Hmm... make him understand, make him understand,＿make him understand...」
+HB: Saori「Hmm... Faça-o entender, faça-o entender,＿faça-o entender...」
+ES: 「Hmm... hacer que entienda, hacer que entienda, hacer＿que entienda...」
+PT: Hmm... entender, entender, entender...
+ST: ok
+
+@35 fala id=17391 locutor=沙織 alinh=id
+JP: お、おお、おおおお！？
+EN: Saori「Oh, ohhh, ohhhhhh?!」
+HB: Saori「Oh, ohhh, ohhhhhh?!」
+ES: 「Oh, ohhh, ¿ohhhhhh?!」
+PT: O-oh, ooh, ooooh!?
+ST: ok
+
+@36 fala id=13109 locutor=京介 alinh=id
+JP: どうした？
+EN: Kyousuke「What is it?」
+HB: Kyousuke「O que é?」
+ES: 「¿Qué pasa?」
+PT: Que foi?
+NT: reaproveitado de DSAO_0023A@142
+ST: ok
+
+@42 fala id=17392 locutor=沙織 alinh=id
+JP: 急に妙案が閃きましたぞ
+EN: Saori「A great idea suddenly flashed in my mind.」
+HB: Saori「Uma grande ideia de repente brilhou em minha＿mente.」
+ES: 「Una gran idea de repente destelló en mi mente.」
+PT: De repente, tive uma ideia brilhante.
+ST: ok
+
+@43 fala id=13110 locutor=京介 alinh=id
+JP: よし、聞かせてくれ
+EN: Kyousuke「All right, let's hear it.」
+HB: Kyousuke「Tudo bem, vamos ouvi-lo.」
+ES: 「Muy bien, escuchémosla.」
+PT: Ótimo, me conta.
+ST: ok
+
+@45 fala id=17393 locutor=沙織 alinh=id
+JP: あいつかまつった！
+EN: Saori「Understood!」
+HB: Saori「Entendido!」
+ES: 「¡Entendido!」
+PT: Às suas ordens!
+NT: あいつかまつった (corruptela de あい承った/仕った, fala samurai) = 'às suas ordens'.
+ST: ok
+
+@53 narracao id=8163 alinh=id
+JP: ちょ、いきなり耳元に口寄せて……？
+EN: Wait, she suddenly placed her mouth close to my＿ear...?
+HB: Espere, ela de repente colocou a boca perto do＿meu ouvido...?
+ES: Espera, ¿de repente puso su boca cerca de mi oído...?
+PT: E-ei, encostando a boca no meu ouvido assim, do nada...?
+ST: ok
+
+@54 narracao id=8164 alinh=id
+JP: あ……！　そ、そこは……！
+EN: Ah...! T-That's...!
+HB: Ah...! I-Isso é...!
+ES: ¡Ah...! ¡E-Eso es...!
+PT: Ah...! A-aí não...!
+ST: ok
+
+@56 fala id=17394 locutor=沙織 alinh=id
+JP: まずは拙者が京介氏のお力をお借りして……
+EN: Saori「First, I'll need to borrow your help...」
+HB: Saori「Primeiro, vou precisar da sua ajuda emprestada...」
+ES: 「Primero, necesitaré pedir prestada tu ayuda...」
+PT: Primeiro, esta humilde pessoa conta com a ajuda de Kyousuke-shi...
+ST: ok
+
+@57 narracao id=8165 alinh=id
+JP: み、耳が擽ってぇ……
+EN: M-My ear is getting ticklish...
+HB: M-Minha orelha está coçando...
+ES: M-Mi oído se está volviendo cosquilloso...
+PT: Q-que cócegas no ouvido...
+ST: ok
+
+@59 fala id=17395 locutor=沙織 alinh=id
+JP: 次に、拙者がこの美貌を駆使して京介氏のモノを……
+EN: Saori「Next, on Kyousuke-shi's thing, I'll use my good＿looks...」
+HB: Saori「Em seguida, nas coisas de Kyousuke-shi, vou usar＿minha boa aparência...」
+ES: 「Después, sobre la cosa de Kyousuke-shi, usaré mi buena＿apariencia...」
+PT: Em seguida, usando toda a sua beleza, esta humilde pessoa pega a coisa de Kyousuke-shi...
+NT: Duplo sentido proposital (京介氏のモノ = 'a coisa de Kyousuke-shi'); revelado no @78 (a coleção).
+ST: ok
+
+@60 narracao id=8167 alinh=id
+JP: し、しかもこの感触……
+EN: A-And this feeling...
+HB: E-E esse sentimento...
+ES: ¿Y-Y esta sensación...?
+PT: E-e, ainda por cima, essa sensação...
+ST: ok
+
+@61 fala id=17396 locutor=沙織 alinh=id
+JP: 朝露に濡れた蕾の如き清らかな唇で……
+EN: Saori「And using these lips that are pure as a flower bud＿whetted with morning dew...」
+HB: Saori「E usando esses lábios que são puros como um botão＿de flor aguçado com o orvalho da manhã...」
+ES: 「Y usando estos labios que son puros como un capullo＿de flor humedecido con el rocío de la mañana...」
+PT: com lábios puros como um botão de flor molhado pelo orvalho da manhã...
+ST: ok
+
+@62 narracao id=8168 alinh=id
+JP: この、腕に当たる柔らかい感触は……？
+EN: This soft feeling on my arm is...?
+HB: Essa sensação suave no meu braço é...?
+ES: ¿Esta sensación suave en mi brazo es...?
+PT: Essa coisa macia encostando no meu braço é...?
+ST: ok
+
+@63 fala id=17397 locutor=沙織 alinh=id
+JP: しっとりと細長い指を曲線に這わせて……
+EN: Saori「And curving these long and slender fingers＿around...」
+HB: Saori「E curvando esses dedos longos e finos ao redor...」
+ES: 「Y curvando estos dedos largos y esbeltos alrededor...」
+PT: desliza os dedos longos e delicados pelas curvas...
+ST: ok
+
+@64 narracao id=8169 alinh=id
+JP: や、ヤバイ……めっちゃ当たってきてる……
+EN: T-This is bad... Completely pierced through my＿heart...
+HB: I-Isso é ruim... Perfurou completamente meu＿coração...
+ES: E-Esto es malo... Completamente perforado a través de＿mi corazón...
+PT: I-isso é perigoso... tá encostando pra valer...
+NT: EN errou; JP めっちゃ当たってきてる = (o peito dela) está encostando muito.
+ST: ok
+
+@65 fala id=17398 locutor=沙織 alinh=id
+JP: 熱を孕んだ《体躯：たいく》にそっと口付けを……
+EN: Saori「Kissing the hot and excited body...」
+HB: Saori「Beijando o corpo quente e excitado...」
+ES: 「Besando el cuerpo caliente y excitado...」
+PT: e dá um beijo suave no corpo cheio de calor...
+ST: ok
+
+@66 fala id=13111 locutor=京介 alinh=id
+JP: ──って、おまえはなんの話をしてんだよ？
+EN: Kyousuke「...Wait, what kind of things are you saying?」
+HB: Kyousuke「...Espere, que tipo de coisas você está dizendo?」
+ES: 「...Espera, ¿qué clase de cosas estás diciendo?」
+PT: —peraí, do que você tá falando?
+ST: ok
+
+@77 fala id=17399 locutor=沙織 alinh=id
+JP: なにって……
+EN: Saori「What kind...」
+HB: Saori「Que tipo...」
+ES: 「¿Qué clase...」
+PT: Do quê...?
+ST: ok
+
+@78 fala id=17400 locutor=沙織 alinh=id
+JP: 拙者のオタク魂を伝えるべく、コレクション一つ一つに接吻するシナリオを組み立てたのですが──
+EN: Saori「I'm making up a scenario to show my otaku soul,＿where I kiss my collection one at a time...」
+HB: Saori「Estou inventando um cenário para mostrar minha＿alma otaku, onde beijo minha coleção uma de cada＿vez...」
+ES: 「Estoy inventando un escenario para mostrar mi alma otaku,＿donde beso mi colección una por una...」
+PT: Montei um roteiro em que beijo cada peça da coleção, para transmitir a minha alma otaku, mas—
+ST: ok
+
+@84 fala id=17401 locutor=沙織 alinh=id
+JP: 何か問題でも？
+EN: Saori「Is there a problem?」
+HB: Saori「Há algum problema?」
+ES: 「¿Hay algún problema?」
+PT: Algum problema?
+ST: ok
+
+@85 fala id=13112 locutor=京介 alinh=id
+JP: 官能小説でも読んでるのかと思ったよ！
+EN: Kyousuke「I thought you were reading an erotic story!」
+HB: Kyousuke「Eu pensei que você estava lendo uma história＿erótica」
+ES: 「¡Pensé que estabas leyendo una historia erótica!」
+PT: Achei que você tava lendo um romance erótico!
+ST: ok
+
+@86 narracao id=8170 alinh=id
+JP: 何かヤバイことでもすんじゃねーかって、勘違いした青少年たちのドキドキを返せよ！
+EN: Don't do these kinds of dangerous stuff! And pay＿back the feelings of young men who misunderstood＿it!
+HB: Não faça esse tipo de coisas perigosas! E devolva＿os sentimentos dos jovens que entenderam errado!
+ES: ¡No hagas estas cosas peligrosas! Y págales los sentimientos＿a los jóvenes que lo malinterpretaron!
+PT: Devolve a emoção dos jovens que acharam que ia rolar alguma coisa perigosa!
+ST: ok
+
+@87 fala id=13113 locutor=京介 alinh=id
+JP: とりあえず、今のは却下！　没案だ！
+EN: Kyousuke「Anyway, I reject! Not accepted!」
+HB: Kyousuke「Enfim, eu rejeito! Não aceito!」
+ES: 「De todos modos, ¡lo rechazo! ¡No aceptado!」
+PT: De todo modo, essa tá rejeitada! Ideia descartada!
+ST: ok
+
+@93 fala id=17402 locutor=沙織 alinh=id
+JP: 然様でござるか
+EN: Saori「Is that so...」
+HB: Saori「É assim mesmo...」
+ES: 「¿Es así...」
+PT: É mesmo?
+ST: ok
+
+@95 fala id=17403 locutor=沙織 alinh=id
+JP: 拙者としましては、そこそこイイ線いってると思ったのでござるが……
+EN: Saori「In my opinion, I was on the right track...」
+HB: Saori「Na minha opinião, estava no caminho certo...」
+ES: 「En mi opinión, iba por el camino correcto...」
+PT: Na opinião desta humilde pessoa, estava num caminho razoavelmente bom...
+ST: ok
+
+@96 fala id=13114 locutor=京介 alinh=id
+JP: オタク知識が無い奴に過剰なアピールしたって、気味悪がられるだけだろ
+EN: Kyousuke「If you overdo it, you will only disgust someone who＿knows nothing about otaku.」
+HB: Kyousuke「Se você exagerar, só vai enojar alguém que não＿sabe nada sobre otaku.」
+ES: 「Si lo exageras, solo disgustarás a alguien que no sabe nada＿de otaku.」
+PT: Fazer apelo exagerado pra quem não entende nada de otaku só vai assustar.
+ST: ok
+
+@97 fala id=13115 locutor=京介 alinh=id
+JP: そうじゃなくて、もっと正攻法をだな……
+EN: Kyousuke「Rather than that, do something more proper.」
+HB: Kyousuke「Em vez disso, faça algo mais adequado.」
+ES: 「En lugar de eso, haz algo más apropiado.」
+PT: Não é isso; tem que ser algo mais direto ao ponto...
+ST: ok

@@ -1,0 +1,476 @@
+# CENA _CKUR_0025E
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: ゲームセット
+EN: Game Set
+ES: Game Set
+PT: Game set
+NT: ゲームセット = 'game set' (fim de partida), como no JP. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@10 narracao alinh=seq
+JP: 平手打ちを食らって以来、黒猫からの連絡はない。＿何度か電話をかけたが、会ってくれる気配もなかった。＿黒猫の家にも、なんとなく行き辛かった。
+EN: Ever since her slap, Kuroneko cut off all contact. No＿matter how many times I called, there was no sign that＿she wanted to meet. It's tough for me to visit her too.
+PT: Desde o tapa, a Kuroneko não me procurou. Liguei algumas vezes, mas ela não dava sinal de querer me ver. Ir à casa dela também ficou difícil, sei lá.
+NT: reformulada para caber em 1 caixa, sem mudar o sentido (auditoria de caixas 04/11) | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@11 narracao alinh=seq
+JP: あの日以降──黒猫のことを知りたくて、黒い服を着てみたり、彼女の好きなアニメを見たりしていた。
+EN: Thereafter, wanting to understand Kuroneko more,＿I wore only black and watched her favorite anime.
+PT: Desde aquele dia — querendo entender a Kuroneko, eu passei a usar roupa preta e a ver os animes de que ela gostava.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@12 narracao alinh=seq
+JP: 彼女の言動を真似てみれば、考えていることが判るかもと、あえて中二言葉を使ってみたりもした。
+EN: I felt that if I imitated her, I may be able to＿understand what she's thinking. I even started to＿speak Chuunibyou.
+PT: Achando que, se imitasse o jeito dela, ia entender o que ela pensa, eu até passei a usar de propósito o linguajar chuuni.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@13 narracao alinh=seq
+JP: 最初はまったく慣れなかった中二言葉がだんだん馴染んでくるころには、とうに季節は秋を過ぎていた。
+EN: At first it was really strange, but I got used to＿Chuunibyou speech eventually. In a blink of an eye,＿Fall has already passed.
+PT: Quando o linguajar chuuni, que no começo não me caía nada bem, foi ficando natural, o outono já tinha passado fazia tempo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@14 narracao alinh=seq
+JP: そうして、数ヶ月が過ぎ──。
+EN: And with that, several months had passed.
+ES: Y con eso, varios meses habían pasado.
+PT: E assim, passaram-se alguns meses—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 narracao alinh=seq
+JP: 俺は今日も、自らの聖域へと向かっていた。
+EN: Today, I head to my holy grounds yet again.
+ES: Hoy, voy hacia mis terrenos sagrados una vez más.
+PT: Hoje, mais uma vez, eu seguia para o meu santuário.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 narracao alinh=seq
+JP: 建物中に満ちる喧しいほどのゲームの音。暗い照明。黒猫との在りし日を捨てきれず、けれどなにも考えたくない俺には、うってつけの場所だ。
+EN: The building filled with noisy games. Faint illumination. Unable＿to discard the memories of my time with Kuroneko, I actively＿avoid a solution, so this is the most suitable place for me.
+PT: O barulho dos jogos enchendo o prédio. A luz fraca. Pra mim, que não largava os dias com a Kuroneko mas não queria pensar em nada, era o lugar perfeito.
+NT: reformulada para caber em 1 caixa, sem mudar o sentido (auditoria de caixas 04/11) | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@26 fala id=4494 locutor=京介 alinh=id
+JP: ……くっ
+EN: Kyousuke「...Heh.」
+ES: 「...Je.」
+PT: ......Heh.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 narracao alinh=seq
+JP: 思わず零れた笑みは、俺の《霊力：エナジー》をたぎらせる。
+EN: I can't help but smile, my spiritual energy gushes＿forth.
+PT: O sorriso que escapa sem querer faz ferver a minha energia espiritual.
+NT: 《霊力：エナジー》 → 'energia espiritual'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 fala id=4495 locutor=京介 alinh=id
+JP: ククク……感じるぞ……闇の気配を……
+EN: Kyousuke「Hehehe... I can feel it... The presence of darkness...」
+ES: 「Jejeje... Puedo sentirlo... La presencia de la oscuridad...」
+PT: Kukuku...... Estou sentindo...... a presença das trevas......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@29 narracao alinh=seq
+JP: この場所に満ちる暗黒の瘴気が、そのまま活力になっていくのを感じる。……足はそのまま、格闘ゲームコーナーへ。
+EN: This place filled with darkness and miasma, I feel it＿becoming my energy. I walk to the fighting game＿section.
+PT: Sinto o miasma sombrio que enche este lugar virar energia para mim. ......E os pés seguem direto para a área dos jogos de luta.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@30 fala id=2969 locutor=フェイト alinh=id
+JP: あら、京介くん。ついにきみもこちらの世界へ来てしまったのね……？
+EN: Fate「Oh hey, Kyousuke-kun. You have finally come to this＿world too, huh...?」
+PT: Ora, Kyousuke-kun. Finalmente você também veio para este mundo......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 narracao alinh=seq
+JP: その途中、俺はかつてすれ違ったはず《の友に：　ソウルメイト　》出会った。
+EN: On the way, I met someone who was unmistakably＿my former soulmate.
+PT: No caminho, encontrei a alma gêmea com quem eu já tinha cruzado antes.
+NT: 《の友に：ソウルメイト》 (rubi deslocado) → 'a alma gêmea'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 fala id=4496 locutor=京介 alinh=id
+JP: フェイトさん……
+EN: Kyousuke「Fate-san...」
+ES: 「Fate-san...」
+PT: Fate-san......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 fala id=2970 locutor=フェイト alinh=id
+JP: ここは闇に飲まれた負け犬たちの巣窟……歓迎するわ
+EN: Fate「I welcome you... to this den for losers who were＿consumed by the darkness.」
+PT: Este é o covil dos perdedores engolidos pelas trevas...... seja bem-vindo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 fala id=4497 locutor=京介 alinh=id
+JP: ふっ、負け犬？　……否。今の俺は、高貴なる闇の皇子……この暗黒の中こそが、我が居場所……
+EN: Kyousuke「Heh... Loser? No. Right now, I have become the＿Prince of Darkness... This darkness is where I belong...」
+PT: Hmpf, perdedores? ......Não. O eu de agora é o nobre príncipe das trevas...... é nesta escuridão que fica o meu lugar......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 fala id=2971 locutor=フェイト alinh=id
+JP: ……うん、まあ、吹っ切れたっていうか――随分とぶっ飛んだね。残念な感じに
+EN: Fate「...Okay, well, that all aside, you seem to have＿changed quite a bit. How regrettable.」
+PT: ......É, bom, você se desencanou — ou melhor, endoidou de vez. Do jeito triste.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 narracao alinh=seq
+JP: 正直、あんたにだけは言われたくねえと思ったが……まあ、今の俺も同じようなもんか。
+EN: Honestly, she's the only one I didn't want to hear＿that from, but... Whatever. We're on the same boat＿now.
+PT: Sinceramente, pensei que logo ela não podia falar isso de mim...... mas, bom, o eu de agora não é muito diferente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 fala id=4498 locutor=京介 alinh=id
+JP: 今日も──狩りの時間だな？
+EN: Kyousuke「Is today the period of harvest as well?」
+ES: 「Es hoy también el período de cosecha?」
+PT: Hoje, mais uma vez — é hora da caçada?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 fala id=2972 locutor=フェイト alinh=id
+JP: ええ。もう少しで掴めそうなの……｛125：目押しの極意が……！｝
+EN: Fate「Yes. I'm close to getting reaping my＿rewards... ｛125：Witness my skill...!｝」
+PT: Sim. Falta pouco para eu pegar...... ｛125：o segredo do timing perfeito......!｝
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@39 narracao alinh=seq
+JP: フェイトさんはその目に野心を滾らせなが《ら、狩場へ：　スロットコーナー　》と歩いていった。
+EN: Fate's eyes seethed with ambition while walking＿towards the hunting grounds (slot machine corner).
+PT: Com os olhos fervendo de ambição, a Fate-san seguiu para o seu campo de caça: a área dos caça-níqueis.
+NT: 《ら、狩場へ：スロットコーナー》: campo de caça = a área dos caça-níqueis. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 narracao alinh=seq
+JP: 俺も、俺の居るべき場所に向かわないとな。
+EN: I should be heading towards my battlefield as well.
+ES: Yo también debería dirigirme hacia mi campo de batalla.
+PT: Eu também tenho que ir para o lugar onde devo estar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@41 fala id=4499 locutor=京介 alinh=id
+JP: 今日は――ここにするか
+EN: Kyousuke「I'll claim this spot today.」
+ES: 「Hoy reclamaré este lugar.」
+PT: Hoje — vai ser aqui.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@42 narracao alinh=seq
+JP: たくさんの金と時間が、俺を一人の《戦士：ゲーマー》にしていた。
+EN: With loads of money and time, I embarked on the＿warrior's (gamer) journey, alone.
+PT: Muito dinheiro e muito tempo tinham feito de mim um guerreiro dos games.
+NT: 《戦士：ゲーマー》 → 'guerreiro dos games'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 narracao alinh=seq
+JP: とはいえ、凄腕と呼ばれる連中には遠く及ばない。それでもいい。今の俺には悠久に等しい時間があるのだから……
+EN: That said, I'm still far from the ranks of the elite.＿But it's fine. Right now, I have all the time in the＿world.
+PT: Mesmo assim, estou longe dos caras que chamam de fenômenos. Mas tudo bem. Agora eu tenho um tempo quase eterno......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@44 fala id=4500 locutor=京介 alinh=id
+JP: さあ、今日はどこまで粘れるか……
+EN: Kyousuke「Now then, how far can I hold out today...」
+ES: 「Ahora bien, hasta dónde aguantaré hoy...」
+PT: Muito bem, até onde vou aguentar hoje......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 narracao alinh=seq
+JP: ゲームがスタートする。＿ゲームオーバー。＿コインを投入。
+EN: Game Start. Game Over. Insert Coin.
+ES: Game Start. Game Over. Insert Coin.
+PT: O jogo começa. Game over. Insiro a ficha.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 narracao alinh=seq
+JP: 一連の動作が延々と繰り返される。
+EN: I endlessly repeat this chain of actions.
+ES: Repito infinitamente esta cadena de acciones.
+PT: A mesma sequência se repete sem fim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 fala id=4564 locutor=オタク１ alinh=id
+JP: あんた、また来たのか。歓迎するぜ
+EN: Otaku 1「Here again? I welcome you.」
+ES: 「Otra vez por aquí? Te doy la bienvenida.」
+PT: Você de novo? Seja bem-vindo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@48 fala id=4501 locutor=京介 alinh=id
+JP: そんなことより、始めようぜ。夜の闇よりもなお暗い、魔の宴を……
+EN: Kyousuke「Cut the pleasantries and let us begin. Darker than＿the still of midnight, the devil's banquet...」
+PT: Mais importante, vamos começar. O banquete demoníaco, mais escuro que as trevas da noite......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@49 fala id=4565 locutor=オタク１ alinh=id
+JP: 勿論だ。今日こそ勝ち越させてもらうぜ！
+EN: Otaku 1「Of course. I'm going to win today!」
+ES: 「Por supuesto. Hoy voy a ganar!」
+PT: Claro. Hoje eu vou ficar no lucro!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@50 fala id=4502 locutor=京介 alinh=id
+JP: ふっ、この俺の《暗黒物質：ダークマター》を前に戦慄するがいい……！
+EN: Kyousuke「Hmph, tremble before the presence of my Dark＿Matter...!」
+PT: Hmpf, trema diante da minha matéria escura......!
+NT: 《暗黒物質：ダークマター》 → 'matéria escura'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@51 fala id=4566 locutor=オタク１ alinh=id
+JP: ……うん、なんていうか、そのノリにだけはついて行けねえけどな
+EN: Otaku 1「...Yeah, you know what, that's the kind of Chuuni I＿can't keep up with.」
+PT: ......É, sei lá, só nessa onda aí eu não consigo acompanhar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@52 narracao alinh=seq
+JP: 随分と通っているせいか、近頃は戦友も増えた。
+EN: Perhaps it was from my regular attendance, but I＿have gained more comrades-in-arms lately.
+PT: Talvez por eu vir tanto aqui, ultimamente fiz mais companheiros de batalha.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@53 fala id=4567 locutor=オタク１ alinh=id
+JP: おい、あそこにいるのって……
+EN: Otaku 1「Hey, that person there is...」
+ES: 「Oye, esa persona de ahí es...」
+PT: Ei, aquela ali é......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@58 narracao alinh=seq
+JP: 近くにたむろしていたヤツの声に、顔を上げる。そこには、一人の《女戦士：アマゾネス》が立っていた。
+EN: I raise my head because of the commotion. There＿lies the solitary Amazoness.
+PT: Ao ouvir a voz de um cara que estava por perto, levantei o rosto. Ali estava uma amazona.
+NT: 《女戦士：アマゾネス》 → 'amazona'; locutor 'fairy' (gênero feminino pelo texto: 女戦士). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@59 narracao alinh=seq
+JP: なんでも、このゲーセンで百人抜きを達成した猛者だという。
+EN: I am told she is a woman of valor who had＿successfully defeated 100 people in a row.
+PT: Dizem que é uma fera que derrotou cem desafiantes seguidos neste fliperama.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@65 fala id=2964 locutor=fairy alinh=id
+JP: どうだ、腕は上がったか？
+EN: fairy「How about it, have you gotten better?」
+ES: 「Qué tal, has mejorado?」
+PT: E então, melhorou?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@66 fala id=4503 locutor=京介 alinh=id
+JP: ええ、まあ
+EN: Kyousuke「Yeah, somewhat.」
+ES: 「Sí, más o menos.」
+PT: Bom, mais ou menos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@67 narracao alinh=seq
+JP: 名前は知らない。ただ、時々手合わせをしてもらっている相手だ。
+EN: I don't know her name. However, I have played a＿couple of games against her.
+PT: Não sei o nome dela. Só sei que às vezes ela joga contra mim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@68 narracao alinh=seq
+JP: 自信満々の態度の通りの凄腕で、勝てたことは一度もない。
+EN: She's as good as her brimming with confidence＿attitude leads on. I haven't won a single match＿against her.
+PT: É fenomenal, tão confiante quanto parece, e eu nunca ganhei dela.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 narracao alinh=seq
+JP: ……もしかしたら、黒猫が探していたのはこの人だったのかもしれない、とふと思い、俺は首を振る。
+EN: ...Perhaps she may have been the person Kuroneko＿was searching for, but upon thinking about that, I＿hastily shook my head.
+PT: ......Talvez fosse ela a pessoa que a Kuroneko procurava, pensei de repente, e balancei a cabeça.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 fala id=4504 locutor=京介 alinh=id
+JP: なぜ、俺に構う？
+EN: Kyousuke「Why are you so concerned about me?」
+ES: 「Por qué te preocupas tanto por mí?」
+PT: Por que você se importa comigo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@71 narracao alinh=seq
+JP: そんな風に聞いたこともあった。
+EN: That phrase was said once in my distant past.
+ES: Esa frase fue dicha una vez en mi pasado distante.
+PT: Já perguntei isso também.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=2965 locutor=fairy alinh=id
+JP: なに、そのいじけた態度が妹に似ていてな。放っておくのも寝覚めが悪い
+EN: fairy「Well, that timid attitude kinda reminds me of my＿little sister. If I leave you alone, I wouldn't be able＿to sleep at night.」
+PT: Nada, é que esse seu jeito emburrado lembra a minha irmã. Deixar pra lá me tiraria o sono.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@74 narracao alinh=seq
+JP: そのたびに、《女戦士：アマゾネス》はいつもそんな風に言って《嗤：わら》う。
+EN: Each time I ask, Amazoness always responds like＿that while laughing.
+PT: E, toda vez, a amazona dizia isso e ria com desdém.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 fala id=4568 locutor=オタク１ alinh=id
+JP: おい、止めておけ！　俺たちじゃどうあがいてもその人には勝てない！
+EN: Otaku 1「Hey, knock it off! No matter how much we＿struggle, we can't win against her!」
+PT: Ei, para com isso! Nós não temos como ganhar dela, faça o que fizer!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 fala id=4505 locutor=京介 alinh=id
+JP: わかっている。だが、疼くんだ。この俺の右手に眠《る獣が：　ケルベロス　》……
+EN: Kyousuke「I know. But, it's aching. My right hand's throbbing＿with the sleeping monster Cerberus...」
+PT: Eu sei. Mas lateja. A fera que dorme na minha mão direita......
+NT: 《る獣が：ケルベロス》 (rubi Cérbero) → 'a fera'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@78 fala id=2966 locutor=fairy alinh=id
+JP: ふっ、よかろう。新たなる『闇の皇子』よ。貴様の真価を見せてみろ！
+EN: fairy「Hmph, very well. Show me your true power,＿newborn Prince of Darkness!」
+PT: Hmpf, muito bem. Novo "príncipe das trevas", mostre-me o seu verdadeiro valor!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@79 fala id=4569 locutor=オタク１ alinh=id
+JP: ……なあ、時々俺、こうして合いの手を入れてるのが虚しくなってくるんだが
+EN: Otaku 1「...You know, sometimes, it's just not worth it for me＿to interrupt.」
+PT: ......Escuta, às vezes me dá um vazio ficar fazendo esses comentários.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@80 fala id=4506 locutor=京介 alinh=id
+JP: ならば、お前もこちら側にくればいい。己の欲望のままに……！
+EN: Kyousuke「Well then, you too should come to this side. Give＿into your lust...!」
+PT: Então venha você também para o lado de cá. Entregue-se aos seus desejos......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 narracao alinh=seq
+JP: 聞いてくれる相手のいないツッコミなど、滑稽なだけ。＿ならば、堕ちられるところまで堕ちるまでだ……
+EN: Without a partner to react to, my words are＿ridiculous. In that case, I'll continue to fall...
+PT: Comentário sem ninguém para ouvir é só ridículo. Então, é cair até onde der......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@87 fala id=2967 locutor=fairy alinh=id
+JP: さあ、やるからには全力だっ！　掛かってこい！
+EN: fairy「Now, fight me with all your might! Come at me!」
+ES: 「Ahora, péleme con todas tus fuerzas! Ven por mí!」
+PT: Vamos lá, já que é pra lutar, é com tudo! Pode vir!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@88 fala id=4507 locutor=京介 alinh=id
+JP: ふっ、今日こそ吠え面かかせてやる！
+EN: Kyousuke「Heh, I'll reduce you to tears today!」
+ES: 「Je, hoy te reduciré a lágrimas!」
+PT: Hmpf, hoje eu vou te fazer chorar!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@89 narracao alinh=seq
+JP: 俺はニヤリと嗤い、筐体に向かう。
+EN: While sneering, I walked towards the cabinet.
+ES: Mientras sonreía con burla, caminé hacia la máquina.
+PT: Sorrio com desdém e me viro para o gabinete.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@102 narracao alinh=seq
+JP: そう、俺はこのまま突き進む。この果てしなく《続く長い道程：　ワインディングロード》を……
+EN: That's right, I push onward. On this eternal winding＿road...
+PT: Isso, eu vou seguir assim. Por este caminho longo e sinuoso, sem fim......
+NT: 《続く長い道程：ワインディングロード》 → 'caminho longo e sinuoso'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@103 narracao alinh=seq
+JP: ふと、俺なにやってんだ、と正気に返ることもある。が
+EN: Suddenly, I asked myself "What the heck am I＿doing?", coming to my senses in a split second. But.
+PT: Às vezes eu volto a mim e penso: o que eu tô fazendo? Mas
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@104 fala id=4508 locutor=京介 alinh=id
+JP: ……
+EN: Kyousuke「...」
+ES: 「...」
+PT: ......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@105 narracao alinh=seq
+JP: ローディング中の一瞬の闇。
+EN: In a moment within the loading screen's darkness.
+ES: En un momento dentro de la oscuridad de la pantalla de carga.
+PT: A escuridão de um instante, durante o carregamento.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@106 narracao alinh=seq
+JP: そこに映る《黒猫：まぼろし》の虚ろな目が、心のまだ新鮮な部分に＿突き刺さる。
+EN: There lies a reflected illusion of Kuroneko with＿vacant eyes, piercing deeply into the parts of my＿heart that still remains fresh.
+PT: Os olhos vazios da ilusão da Kuroneko, refletidos ali, cravam-se na parte ainda fresca do meu coração.
+NT: 《黒猫：まぼろし》 → 'a ilusão da Kuroneko'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@107 fala id=4509 locutor=京介 alinh=id
+JP: ……それが、どうした……
+EN: Kyousuke「...Well, what of it...」
+ES: 「...Bueno, y qué...」
+PT: ......E daí......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@108 fala id=4510 locutor=京介 alinh=id
+JP: 俺は堕天し《た獣…：　ケルベロス　》…闇こそが俺の居場所だ……
+EN: Kyousuke「I am the beast fallen from heaven, Cerberus... The＿darkness is where I belong.」
+PT: Eu sou a fera que caiu...... a escuridão é o meu lugar......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@109 narracao alinh=seq
+JP: そう呟き、俺は再びコインを投入した。
+EN: As I muttered, I insert yet another coin.
+ES: Mientras murmuraba, inserto otra moneda más.
+PT: Murmuro isso e insiro mais uma ficha.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

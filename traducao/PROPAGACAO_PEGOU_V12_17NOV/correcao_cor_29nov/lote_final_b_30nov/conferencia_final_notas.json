@@ -1,0 +1,8 @@
+{
+ "resumo": "117/117: PNG→GIM→PNG 0 px; paleta ≤ 256; faixa (excesso da paleta) ≤ 0,09; geometria idêntica nas 117 e entre os discos; D2 54/54 sem alerta.",
+ "alertas_explicados": {
+  "D1 CUT_ORN22, 29, 56 (arte externa/borda/alfa)": "pixels a 5–7 px da letra nova = SOMBRA do P, que andou 1 px para a esquerda (decisão do 'e' +1 px); a sombra do D1 (σ 0,7, amp 0,97) alcança além da margem de 5 px da conferência; Δ da composição 3–38 níveis = mudança real da sombra, não arredondamento; não é sombra voltando pela borda (nada vem do lado direito).",
+  "D1 CUT_ORN9, 16, 54 (resíduo)": "resíduo médio 6,1–7,3 = o mesmo da etapa polida (6,2–7,4) e muito abaixo do aprovado original (20–26): limite da medida no verde translúcido do D1, não resíduo novo."
+ },
+ "primeira_rodada_descartada": "lote_final_30nov/ (mesmas camadas): a montagem trocava pixels com diferença de composição de 1 nível (arredondamento) → cores da arte saíam da paleta fixa (D1 22: 253,0,0 → 255,0,0) e caudas α 1–3; refeita com limiar de 3 níveis (pegou_e_largo_pos_lote_30nov.py)."
+}

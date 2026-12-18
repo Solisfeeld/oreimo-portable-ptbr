@@ -1,0 +1,23 @@
+{
+ "modo": "simulacao",
+ "disco": "2",
+ "iso_base": "build/fase14/raiz/build/iso_teste/F14_candidata_recursos.iso",
+ "manifesto": "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/MANIFESTO_IMAGENS_FINAIS_21NOV.tsv",
+ "filtro": null,
+ "linhas_do_disco": 214,
+ "entram": 179,
+ "fora_por_estado": 35,
+ "chaves_prontas": 180,
+ "entradas_resdat": 307,
+ "entradas_first": 0,
+ "entradas_ja_iguais": 0,
+ "arquivos_iso_alterados": [
+  "/PSP_GAME/INSDIR/RES.DAT",
+  "/PSP_GAME/USRDIR/envpsp.dat",
+  "/PSP_GAME/USRDIR/first.dat"
+ ],
+ "divergencias": [
+  "linha 366 bd_zano.gim: bd_zano.gim: dimensões 32x120 ≠ JP 16x120"
+ ],
+ "resultado": "ABORTARIA"
+}

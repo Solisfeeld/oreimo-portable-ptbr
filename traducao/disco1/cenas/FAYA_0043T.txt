@@ -1,0 +1,358 @@
+# CENA FAYA_0043T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: あやせ編・修羅場編
+EN: Ayase Route ・ Carnage Arc
+HB: Rota Ayase ・ Arco da Carnificina
+ES: Ruta de Ayase · El Arco De La Masacre
+PT: Rota Ayase · O barraco
+ST: ok
+
+@33 fala id=853 locutor=あやせ alinh=id
+JP: 桐乃……あの……これにはね？　わけがあって
+EN: Ayase「Kirino, um... There's a reason for this.」
+HB: Ayase「Kirino, um... Há uma razão para isso.」
+ES: 「Kirino, um... Hay una razón para esto.」
+PT: Kirino... é que... isso tem um motivo, sabe?
+ST: ok
+
+@36 fala id=3162 locutor=桐乃 alinh=id
+JP: それは後で聞く
+EN: Kirino「We'll get to that later.」
+HB: Kirino「Nós vamos chegar a isso mais tarde.」
+ES: 「Eso lo veremos después.」
+PT: Isso eu ouço depois.
+ST: ok
+
+@41 fala id=3163 locutor=桐乃 alinh=id
+JP: とりあえず最初に確認しておくケド
+EN: Kirino「First, I have to confirm something.」
+HB: Kirino「Primeiro, tenho que confirmar uma coisa.」
+ES: 「Primero, tengo que confirmar algo.」
+PT: Primeiro, deixa eu confirmar uma coisa.
+ST: ok
+
+@48 fala id=3164 locutor=桐乃 alinh=id
+JP: あんたたち、マジで付き合ってるわけ？
+EN: Kirino「Are you two actually dating?」
+HB: Kirino「Vocês dois estão realmente namorando?」
+ES: 「¿De verdad están saliendo ustedes dos?」
+PT: Vocês tão namorando mesmo?
+ST: ok
+
+@51 fala id=14473 locutor=京介 alinh=id
+JP: ああ、そうだよ。付き合ってる
+EN: Kyousuke「Yeah, that's right. We are.」
+HB: Kyousuke「Sim, é isso mesmo. Nós estamos.」
+ES: 「Sí, eso es correcto. Lo estamos.」
+PT: É, isso mesmo. A gente tá namorando.
+NT: @51 e @56–@60: respostas alternativas (ramos).
+ST: ok
+
+@56 fala id=14474 locutor=京介 alinh=id
+JP: …………それは……その……
+EN: Kyousuke「About that... Uh...」
+HB: Kyousuke「Sobre isso... Uh...」
+ES: 「Sobre eso... Uh...」
+PT: ............Isso... é que...
+ST: ok
+
+@59 fala id=3165 locutor=桐乃 alinh=id
+JP: ちゃんと答えて！
+EN: Kirino「Just answer!」
+HB: Kirino「Apenas responda!」
+ES: 「¡Solo responde!」
+PT: Responde direito!
+ST: ok
+
+@60 fala id=14475 locutor=京介 alinh=id
+JP: ……俺とあやせは、付き合ってる
+EN: Kyousuke「...We're dating.」
+HB: Kyousuke「...Nós estamos namorando.」
+ES: 「...Estamos saliendo.」
+PT: ......Eu e a Ayase tamos namorando.
+ST: ok
+
+@67 fala id=3166 locutor=桐乃 alinh=id
+JP: …………ほんとに？　ほんとに付き合ってんの？
+EN: Kirino「...Really? You're really dating?」
+HB: Kirino「...Sério? Você está realmente namorando?」
+ES: 「...¿En serio? ¿De verdad están saliendo?」
+PT: ............Sério? Sério que vocês tão namorando?
+ST: ok
+
+@72 fala id=3167 locutor=桐乃 alinh=id
+JP: 実はウソなんじゃないの？
+EN: Kirino「You're lying, aren't you?」
+HB: Kirino「Você está mentindo, não é?」
+ES: 「Estás mintiendo, ¿verdad?」
+PT: Na verdade é mentira, né?
+ST: ok
+
+@77 fala id=3168 locutor=桐乃 alinh=id
+JP: だって、あんたとあやせが……なんて、ありえないし
+EN: Kirino「I mean, you and Ayase... That can't be.」
+HB: Kirino「Quer dizer, você e Ayase... Isso não pode ser.」
+ES: 「Digo, tú y Ayase... Eso no puede ser.」
+PT: Porque você e a Ayase... isso é impossível.
+ST: ok
+
+@84 fala id=3169 locutor=桐乃 alinh=id
+JP: ……あたしをビックリさせるための、ウソなんでしょ？　そうだよね？
+EN: Kirino「...You're just lying to give me a scare, right?」
+HB: Kirino「...Você só está mentindo para me dar um＿susto, certo?」
+ES: 「...Solo estás mintiendo para asustarme, ¿verdad?」
+PT: ......É mentira pra me assustar, né? Né?
+ST: ok
+
+@90 fala id=14476 locutor=京介 alinh=id
+JP: ウソじゃない。俺とあやせは、付き合ってる
+EN: Kyousuke「It's not a lie. We're really dating.」
+HB: Kyousuke「Não é mentira. Estamos realmente namorando.」
+ES: 「No es una mentira. Realmente estamos saliendo.」
+PT: Não é mentira. Eu e a Ayase tamos namorando.
+ST: ok
+
+@93 fala id=3170 locutor=桐乃 alinh=id
+JP: ……うっそだぁ
+EN: Kirino「...You're lying.」
+HB: Kirino「...Você está mentindo.」
+ES: 「...Estás mintiendo.」
+PT: ......Mentiiira.
+ST: ok
+
+@98 fala locutor=京介 alinh=seq
+JP: ………………
+EN: Kyousuke「......」
+HB: Kyousuke「......」
+ES: 「......」
+PT: ..................
+NT: reaproveitado de FAYA_0000A@20
+ST: ok
+
+@103 fala id=3171 locutor=桐乃 alinh=id
+JP: なんとか言ってよッ！！
+EN: Kirino「Say something!」
+HB: Kirino「Diga alguma coisa!」
+ES: 「¡Di algo!」
+PT: Fala alguma coisa!!
+ST: ok
+
+@105 fala id=14477 locutor=京介 alinh=id
+JP: ウソじゃねえ。何度だって言うぜ、俺たちは付き合ってる。あやせが最近付き合い悪かったのも、俺と遊んでたからだ
+EN: Kyousuke「It's not a lie. I'll say this as many times as I have to:＿We're dating. The reason you haven't seen her＿much lately is because she's been out with me.」
+HB: Kyousuke「Não é mentira. Direi quantas vezes for preciso:＿Nós estamos namorando. A razão pela qual você não a＿tem visto ultimamente é porque ela tem saído comigo.」
+ES: 「No es una mentira. Lo diré tantas veces como sea necesario:＿estamos saliendo. La razón por la que no la has visto mucho＿últimamente es porque ha estado fuera conmigo.」
+PT: Não é mentira. Digo quantas vezes for preciso: a gente tá namorando. A Ayase não tava saindo com você ultimamente porque tava saindo comigo.
+ST: ok
+
+@108 fala id=3172 locutor=桐乃 alinh=id
+JP: ……っ
+EN: Kirino「...」
+HB: Kirino「...」
+ES: 「...」
+PT: ......Ngh.
+ST: ok
+
+@112 fala id=14478 locutor=京介 alinh=id
+JP: 悪かったよ、黙ってて
+EN: Kyousuke「Sorry for keeping it from you.」
+HB: Kyousuke「Desculpe por esconder isso de você.」
+ES: 「Perdón por ocultártelo.」
+PT: Desculpa ter escondido.
+ST: ok
+
+@117 fala id=3173 locutor=桐乃 alinh=id
+JP: ……あやせ……ほんとなの？
+EN: Kirino「Ayase... Is that really true?」
+HB: Kirino「Ayase... Isso é realmente verdade?」
+ES: 「Ayase... ¿Eso es realmente verdad?」
+PT: ......Ayase... é verdade?
+ST: ok
+
+@118 fala id=854 locutor=あやせ alinh=id
+JP: ……うん
+EN: Ayase「...Yes.」
+HB: Ayase「...Sim.」
+ES: 「...Sí.」
+PT: ......É.
+ST: ok
+
+@119 fala id=855 locutor=あやせ alinh=id
+JP: わたし……お兄さんと、付き合ってるの
+EN: Ayase「I'm dating Onii-san.」
+HB: Ayase「Estou namorando Onii-san.」
+ES: 「Estoy saliendo con Onii-san.」
+PT: Eu... estou namorando o Onii-san.
+ST: ok
+
+@124 fala id=3174 locutor=桐乃 alinh=id
+JP: ……やっぱり……本当なんだ
+EN: Kirino「So it really is true.」
+HB: Kirino「Então realmente é verdade.」
+ES: 「Así que realmente es verdad.」
+PT: ......Então... é verdade mesmo.
+ST: ok
+
+@125 fala id=856 locutor=あやせ alinh=id
+JP: あの、今日にでも、ちゃんと話そうと思ってたんだよ？
+EN: Ayase「Actually, we were going to tell you today.」
+HB: Ayase「Na verdade, nós íamos lhe contar hoje.」
+ES: 「En realidad, íbamos a decírtelo hoy.」
+PT: É que eu ia contar direitinho hoje mesmo, sabe?
+ST: ok
+
+@129 fala id=3175 locutor=桐乃 alinh=id
+JP: ……どーだか
+EN: Kirino「...I wonder.」
+HB: Kirino「...Me pergunto.」
+ES: 「...Lo dudo.」
+PT: ......Sei.
+ST: ok
+
+@134 fala id=3176 locutor=桐乃 alinh=id
+JP: で？　……いつから？　いつから、付き合ってんの？
+EN: Kirino「Well? Since when? When did you start dating?」
+HB: KirinoBem? Desde quando? Quando você começou a namorar?」
+ES: 「¿Bueno? ¿Desde cuándo? ¿Cuándo empezaron a salir?」
+PT: E aí? ......Desde quando? Desde quando vocês tão namorando?
+ST: ok
+
+@135 fala id=14479 locutor=京介 alinh=id
+JP: 一緒に【夏コミ】に行った帰りに……あやせに告白されて……それからだ
+EN: Kyousuke「On our way back from 【Summer Comiket】, Ayase＿confessed to me and it just happened.」
+HB: Kyousuke「No caminho de volta do 【Comiket de Verão】, Ayase＿confessou para mim e simplesmente aconteceu.」
+ES: 「De camino de vuelta del 【Comiket de Verano】, Ayase＿se me confesó y simplemente pasó.」
+PT: Na volta da 【Comiket de verão】, a que a gente foi junto... a Ayase se declarou... e desde então.
+ST: ok
+
+@139 fala id=3177 locutor=桐乃 alinh=id
+JP: ……………………
+EN: Kirino「......」
+HB: Kirino「......」
+ES: 「......」
+PT: ........................
+NT: reaproveitado de FAYA_0005A@226
+ST: ok
+
+@144 fala id=3178 locutor=桐乃 alinh=id
+JP: ……そもそも、なんで二人で【夏コミ】なんて行ったわけ？
+EN: Kirino「And why did you even go to 【Summer Comiket】＿together in the first place?」
+HB: Kirino「E por que vocês foram ao 【Comiket de Verão】＿juntos em primeiro lugar?」
+ES: 「¿Y por qué fueron juntos al 【Comiket de Verano】＿en primer lugar?」
+PT: ......Aliás, por que vocês foram juntos à 【Comiket de verão】?
+ST: ok
+
+@145 fala id=14480 locutor=京介 alinh=id
+JP: あやせが、おまえの趣味を少しでも理解できるようになりたいって悩んでたから、連れて行ったんだよ
+EN: Kyousuke「Ayase has been worrying about you and wanted to＿understand your hobbies a bit better, so I took her＿there.」
+HB: Kyousuke「Ayase tem se preocupado com você e queria entender＿um pouco melhor seus hobbies, então eu a levei lá.」
+ES: 「Ayase ha estado preocupándose por ti y quería entender＿un poco mejor tus aficiones, así que la llevé allí.」
+PT: A Ayase tava aflita porque queria entender pelo menos um pouco o seu hobby, então eu levei ela.
+ST: ok
+
+@149 fala id=3179 locutor=桐乃 alinh=id
+JP: ……納得できない
+EN: Kirino「I can't accept it.」
+HB: Kirino「Eu não posso aceitar isso.」
+ES: 「No puedo aceptarlo.」
+PT: ......Não dá pra aceitar.
+ST: ok
+
+@150 fala id=14481 locutor=京介 alinh=id
+JP: 何が
+EN: Kyousuke「What?」
+HB: Kyousuke「O que?」
+ES: 「¿Qué?」
+PT: O quê?
+ST: ok
+
+@153 fala id=3180 locutor=桐乃 alinh=id
+JP: 夏コミでコクられたってことは……その前から好きだったってことでしょ？　なんでそうなんの？
+EN: Kirino「If she confessed during Summer Comiket... She＿must've already liked you before that, right? How＿could that be?」
+HB: Kirino「Se ela confessou durante o Comiket de Verão...＿Ela já devia gostar de você antes disso, certo?＿Como isso é possível?」
+ES: 「Si se confesó durante el Comiket de Verano... Debió＿de gustarle antes de eso, ¿verdad? ¿Cómo es posible?」
+PT: Se ela se declarou na Comiket de verão... quer dizer que já gostava antes, né? Como isso foi acontecer?
+ST: ok
+
+@157 fala id=3181 locutor=桐乃 alinh=id
+JP: あやせって……こいつのこと、嫌いだったはずじゃん
+EN: Kirino「Ayase, didn't you say you hated this guy?」
+HB: Kirino「Ayase, você não disse que odiava esse cara?」
+ES: 「Ayase, ¿no dijiste que odiabas a este tipo?」
+PT: A Ayase... odiava esse aí, não odiava?
+ST: ok
+
+@159 fala id=3182 locutor=桐乃 alinh=id
+JP: シスコンのド変態だーって、いつも言ってたじゃん
+EN: Kirino「Weren't you always going on about how he's some＿perverted siscon?」
+HB: Kirino「Você não estava sempre falando sobre como ele＿é um siscon pervertido?」
+ES: 「¿No ibas siempre contando que es un pervertido siscon?」
+PT: Não vivia dizendo que ele era um siscon supermegapervertido?
+ST: ok
+
+@165 fala id=3183 locutor=桐乃 alinh=id
+JP: なのになんで……いきなり付き合ってるとか、そういう話になるわけ？　おかしいでしょ
+EN: Kirino「Then why... Why did you suddenly end up dating?＿Isn't that weird?」
+HB: Kirino「Então por que... Por que de repente vocês＿acabaram namorando? Isso não é estranho?」
+ES: 「Entonces, ¿por qué... por qué terminaron saliendo＿de repente? ¿No es eso raro?」
+PT: E aí, por quê... de repente essa história de namoro? Tá estranho, né?
+ST: ok
+
+@169 fala id=3184 locutor=桐乃 alinh=id
+JP: あやせ……ずっとあたしに、ウソ吐いてたってこと？
+EN: Kirino「Ayase, have you been lying to me?」
+HB: Kirino「Ayase, você está mentindo para mim?」
+ES: 「Ayase, ¿me has estado mintiendo?」
+PT: Ayase... você mentiu pra mim esse tempo todo?
+ST: ok
+
+@170 fala id=857 locutor=あやせ alinh=id
+JP: 違う！　そんなわけないよ……桐乃
+EN: Ayase「No! It's not like that... Kirino...」
+HB: Ayase「Não! Não é assim... Kirino...」
+ES: 「¡No! No es así... Kirino...」
+PT: Não! Claro que não... Kirino.
+ST: ok
+
+@171 fala id=14482 locutor=京介 alinh=id
+JP: あやせを責めるな。なに怒ってんだおまえは
+EN: Kyousuke「It's not Ayase's fault. Why are you so angry?」
+HB: Kyousuke「Não é culpa de Ayase. Por que você está tão brava?」
+ES: 「No es culpa de Ayase. ¿Por qué estás tan enojada?」
+PT: Não culpa a Ayase. Por que você tá tão brava?
+ST: ok
+
+@178 fala id=3185 locutor=桐乃 alinh=id
+JP: はあ！？
+EN: Kirino「Huh?!」
+HB: Kirino「Hã?!」
+ES: 「¡¿Huh?!」
+PT: Hã!?
+NT: reaproveitado de AKYO_0035A@225
+ST: ok
+
+@179 narracao id=9555 alinh=id
+JP: ……何かがおかしい。話がどこかズレているような気がする
+EN: Something's wrong. Something about this＿conversation is totally off.
+HB: Algo de errado. Alguma coisa nesta conversa＿está totalmente errada.
+ES: Algo está mal. Hay algo en esta conversación que está＿totalmente fuera de lugar.
+PT: ......Tem alguma coisa estranha. Parece que a conversa tá desencontrada.
+ST: ok
+
+@180 narracao id=9556 alinh=id
+JP: こいつはあやせを俺に取られるのが悔しくて、嫉妬しているわけだろ？　だよな？
+EN: She's jealous and unhappy that I've taken Ayase＿away from her, right?
+HB: Ela está com ciúmes e infeliz por eu ter tirado＿Ayase dela, certo?
+ES: Está celosa y molesta de que le haya quitado a Ayase, ¿verdad?
+PT: Ela tá com ciúme porque eu "roubei" a Ayase, né? Né?
+ST: ok
+
+@181 narracao id=9557 alinh=id
+JP: だというのに、桐乃があやせを重点的に責めているのは……偶然か？
+EN: Is it just a coincidence that she's putting most of＿the blame on Ayase?
+HB: É apenas uma coincidência que ela está colocando＿a maior parte da culpa em Ayase?
+ES: ¿Es solo una coincidencia que esté poniendo la mayor parte＿de la culpa en Ayase?
+PT: Mas a Kirino tá culpando principalmente a Ayase... é coincidência?
+ST: ok

@@ -1,0 +1,133 @@
+# CENA BKIR_0065A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹に手助けしないわけがない
+EN: Kirino Route · There's No Way I Wouldn't Help My Little Sister
+HB: Rota Kirino · De jeito nenhum eu não ajudaria minha irmãzinha
+ES: Ruta de Kirino · Es Imposible Que Yo No Ayude A Mi Hermanita
+PT: Rota Kirino · Não tem como eu não ajudar minha irmã
+ST: ok
+
+@23 fala id=3724 locutor=桐乃 alinh=id
+JP: ったく……
+EN: Kirino「Good grief...」
+HB: Kirino「Minha nossa...」
+ES: 「Dios mío...」
+PT: Francamente...
+ST: ok
+
+@24 narracao id=7006 alinh=id
+JP: やべ……しつこく言いすぎちまったな……
+EN: Crap... I said too much...
+HB: Merda... falei demais...
+ES: Mierda... Dije demasiado...
+PT: Ferrou... insisti demais...
+ST: ok
+
+@25 narracao id=7007 alinh=id
+JP: 桐乃のやつ、ちょっと機嫌損ねちまってる感じだ
+EN: This girl, she seems to be in a bit of a bad mood.
+HB: Essa garota, ela parece estar de mau humor.
+ES: Esta chica, parece estar de un mal humor.
+PT: A Kirino parece meio mal-humorada.
+ST: ok
+
+@26 fala id=15414 locutor=京介 alinh=id
+JP: あのー……桐乃さん？
+EN: Kyousuke「Umm... Kirino-san?」
+HB: Kyousuke「Umm... Kirino-san?」
+ES: 「Umm... ¿Kirino-san?」
+PT: Hum... dona Kirino?
+NT: 桐乃さん: tratamento falsamente polido → 'dona Kirino'.
+ST: ok
+
+@28 fala id=15415 locutor=京介 alinh=id
+JP: 気が乗らないのはわかる。でもここは俺に免じて……この通り！
+EN: Kyousuke「I understand that you don't want to do this. But＿humor me here...Like this!」
+HB: Kyousuke「Eu entendo que você não quer fazer isso. Mas me＿entretenha aqui... Assim!」
+ES: 「Entiendo que no quieras hacer esto. Pero compláceme＿aquí...¡Así!」
+PT: Eu sei que você não tá a fim. Mas faz isso por mim... olha aqui, tô implorando!
+NT: この通り = gesto de súplica (mãos juntas/reverência).
+ST: ok
+
+@31 fala id=2130 locutor=桐乃 alinh=id
+JP: ああ、もうわかった！　やればいいんでしょやれば！
+EN: Kirino「Ahh, I get it! It'll be fine if I do it, right?!」
+HB: Kirino「Ahhh entendi! Vai ficar tudo bem se eu fizer isso,＿certo?!」
+ES: 「Ahh, ¡lo entiendo! ¡Estará bien si lo hago, verdad?!」
+PT: Aaah, tá bom, já entendi! É só fazer, né, fazer!
+ST: ok
+
+@32 fala id=8956 locutor=京介 alinh=id
+JP: はぁ……はぁ……わ、わかればいいんだ……よ……
+EN: Kyousuke「*gasp*...*gasp*... I-It's good that you understand...」
+HB: Kyousuke「*gasp*...*gasp*... Que bom que você entendeu...」
+ES: 「*jadeo*...*jadeo*... E-Es bueno que entiendas...」
+PT: Haa... haa... a-ainda bem que você entendeu...
+ST: ok
+
+@43 fala id=2131 locutor=桐乃 alinh=id
+JP: 言っとくけど、あたしの記憶が変だとか、そういう話はしないからね
+EN: Kirino「I'll say this up front, I won't say anything like my＿memories have changed.」
+HB: Kirino「Vou dizer isso de cara, não vou dizer nada como se＿minhas memórias tivessem mudado.」
+ES: 「Lo diré de antemano, no diré nada como que mis recuerdos＿han cambiado.」
+PT: Já vou avisando: não vou falar nada sobre a minha memória estar estranha, ouviu?
+ST: ok
+
+@44 fala id=8967 locutor=京介 alinh=id
+JP: でも、あいつらとおまえの共通の話題っていったら、オタク趣味しかないわけだし、話してるうちにバレると思うぞ
+EN: Kyousuke「However, if they talk about their regular topics with＿you, I think you'll be exposed when you speak since＿it'll be nothing but otaku stuff.」
+HB: Kyousuke「Porém, se elas falarem com você sobre seus tópicos＿regulares, acho que você será exposta quando falar,＿já que não será nada além de coisas otaku.」
+ES: 「Sin embargo, si hablan de sus temas habituales contigo,＿creo que te expondrás cuando hables, ya que no será más＿que cosas de otaku.」
+PT: Mas o único assunto em comum entre elas e você é o hobby otaku; conversando, acho que você vai se entregar.
+ST: ok
+
+@46 fala id=2132 locutor=桐乃 alinh=id
+JP: だったらやんない
+EN: Kirino「If that's the case, then I'm not doing it.」
+HB: Kirino「Se for esse o caso, então não vou fazer isso.」
+ES: 「Si ese es el caso, entonces no lo haré.」
+PT: Então eu não faço.
+ST: ok
+
+@47 fala id=8978 locutor=京介 alinh=id
+JP: ……わかった。危ないところは俺がフォローするから、とりあえず座っとけ
+EN: Kyousuke「...I get it. I'll follow-up at dangerous spots, so for now＿just sit.」
+HB: Kyousuke「...Entendo. Vou seguir em pontos perigosos, então,＿por enquanto, apenas sente-se.」
+ES: 「...Entiendo. Haré seguimiento en los puntos peligrosos, así＿que por ahora solo siéntate.」
+PT: ......Tá bom. Nas partes perigosas eu te dou cobertura, então senta aí.
+ST: ok
+
+@48 narracao id=7008 alinh=id
+JP: それに、桐乃が自分たちのことを忘れたことを知ったらあいつらもショックを受けるだろうしな
+EN: Besides, if they found out that Kirino had forgotten＿all about them, they would be shocked.
+HB: Além disso, se descobrissem que Kirino tinha＿esquecido tudo sobre elas, ficariam chocadas.
+ES: Además, si descubrieran que Kirino las olvidó por completo,＿se sorprenderían.
+PT: Além disso, se souberem que a Kirino esqueceu delas, as duas vão ficar chocadas.
+ST: ok
+
+@49 narracao id=7009 alinh=id
+JP: できれば、二人に気付かれる前に、桐乃の記憶を取り戻しておきたいんだけど……
+EN: If possible, I would like to get Kirino's memories＿back before they notice...
+HB: Se possível, gostaria de recuperar as memórias de＿Kirino antes que elas percebam...
+ES: Si es posible, me gustaría recuperar los recuerdos de Kirino＿antes de que se den cuenta...
+PT: Se possível, queria recuperar a memória da Kirino antes que as duas percebam...
+ST: ok
+
+@50 fala id=8989 locutor=京介 alinh=id
+JP: それじゃ、とりあえず俺の京都土産を分けてやる、みたいな感じで自然に話を切り出してみてくれ
+EN: Kyousuke「Well then, for the time being, break the ice by＿naturally bringing up things like their thoughts on＿the Kyoto souvenirs I distributed.」
+HB: Kyousuke「Bem, então, por enquanto, quebre o gelo trazendo＿naturalmente coisas como seus pensamentos sobre os＿souvenirs de Kyoto que eu distribuí.」
+ES: 「Bueno entonces, por el momento, rompe el hielo＿mencionando naturalmente cosas como sus opiniones sobre＿los recuerdos de Kioto que repartí.」
+PT: Então, pra começar, puxa o assunto naturalmente, tipo: "vou repartir as lembrancinhas de Kyoto do meu irmão".
+NT: EN errou o sentido; JP: 俺の京都土産を分けてやる、みたいな感じで = como pretexto para repartir as lembrancinhas dele.
+ST: ok
+
+@56 fala id=2133 locutor=桐乃 alinh=id
+JP: チッ……偉そうに
+EN: Kirino「Tch... you're so full of yourself.」
+HB: Kirino「Tch... você é tão cheio de si.」
+ES: 「Tch... eres tan engreído.」
+PT: Tsc... todo cheio de si.
+ST: ok

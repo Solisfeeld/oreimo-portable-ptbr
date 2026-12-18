@@ -1,0 +1,300 @@
+# CENA CKUR_0038A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・ベルフェゴールの入れ知恵
+EN: Kuroneko Route · Belphegor's Suggestion
+HB: Rota Kuroneko · Sugestão de Belphegor
+ES: Ruta de Kuroneko · La Sugerencia De Belphegor
+PT: Rota Kuroneko · O conselho da Belphegor
+ST: ok
+
+@27 fala id=15801 locutor=麻奈実 alinh=id
+JP: ……行っちゃったね、黒猫さん
+EN: Manami「...So Kuroneko-san left.」
+HB: Manami「...Então Kuroneko-san foi embora.」
+ES: 「...Así que Kuroneko-san se fue.」
+PT: ......Ela foi embora, a Kuroneko-san.
+ST: ok
+
+@28 fala id=10967 locutor=京介 alinh=id
+JP: ああ、そうだな
+EN: Kyousuke「Yeah, that's right.」
+HB: Kyousuke「Sim, isso mesmo.」
+ES: 「Sí, así es.」
+PT: É, foi.
+ST: ok
+
+@30 fala id=15802 locutor=麻奈実 alinh=id
+JP: ねえ、きょうちゃん……
+EN: Manami「Say, Kyou-chan...」
+HB: Manami「Diga, Kyou-chan...」
+ES: 「Dime, Kyou-chan...」
+PT: Escuta, Kyou-chan...
+ST: ok
+
+@36 fala id=15803 locutor=麻奈実 alinh=id
+JP: ……なんだかちょっと……黒猫さんの様子、おかしくなかった……？
+EN: Manami「...Doesn't it feel like... Kuroneko-san was acting a bit＿strange?」
+HB: Manami「...Não parece que... Kuroneko-san estava agindo um＿pouco estranha?」
+ES: 「...¿No se siente como si... Kuroneko-san estuviera actuando＿un poco rara?」
+PT: ......Você não achou... a Kuroneko-san meio estranha...?
+ST: ok
+
+@37 fala id=10968 locutor=京介 alinh=id
+JP: だよな！　絶対おかしかったよな！　おまえもそう思うか！
+EN: Kyousuke「I know, right? She was definitely acting strange!＿You thought so too?」
+HB: Kyousuke「Eu sei, certo? Ela definitivamente estava agindo de＿forma estranha! Você pensou assim também?」
+ES: 「¿Cierto? ¡Definitivamente estaba actuando rara! ¿Tú también＿lo pensaste?」
+PT: Né! Ela tava estranha, com certeza! Você também achou!
+ST: ok
+
+@43 fala id=15804 locutor=麻奈実 alinh=id
+JP: ん、うん。きょうちゃんをわざと避けてたように……見えたかな
+EN: Manami「Y-Yeah, it looks like she is... avoiding you on＿purpose.」
+HB: Manami「S-Sim, parece que ela está... evitando você de＿propósito.」
+ES: 「S-Sí, parece que ella está... evitándote a propósito.」
+PT: U-uhum. Pareceu que... ela tava te evitando de propósito.
+ST: ok
+
+@44 fala id=10969 locutor=京介 alinh=id
+JP: やっぱりそうか……
+EN: Kyousuke「So that's how it is...」
+HB: Kyousuke「Então é assim...」
+ES: 「Así que es así...」
+PT: Eu sabia...
+ST: ok
+
+@50 fala id=15805 locutor=麻奈実 alinh=id
+JP: きょうちゃん。黒猫さんに……何かしたの？
+EN: Manami「Kyou-chan, have you done anything... to＿Kuroneko-san?」
+HB: Manami「Kyou-chan, você fez alguma coisa... para＿Kuroneko-san?」
+ES: 「Kyou-chan, ¿has hecho algo... a Kuroneko-san?」
+PT: Kyou-chan. Você fez... alguma coisa pra Kuroneko-san?
+ST: ok
+
+@51 fala id=10970 locutor=京介 alinh=id
+JP: してないって！　何もしてない！　──と思う！
+EN: Kyousuke「I didn't! Nothing at all! I think...」
+HB: Kyousuke「Eu não! Nada mesmo! Eu acho...」
+ES: 「¡No lo hice! ¡Nada en absoluto! Creo...」
+PT: Não fiz! Não fiz nada! — eu acho!
+ST: ok
+
+@57 fala id=15806 locutor=麻奈実 alinh=id
+JP: じゃあ、どうしてあんな風に避けたりするんだろう？　何か理由があるはずだよね？
+EN: Manami「Then why is she avoiding you like that? I'm sure＿that there's a reason for it.」
+HB: Manami「Então por que ela está te evitando assim?＿Tenho certeza de que há uma razão para isso.」
+ES: 「Entonces, ¿por qué te evita así? Estoy segura de que hay＿una razón para ello.」
+PT: Então por que ela tá te evitando assim? Deve ter algum motivo, né?
+ST: ok
+
+@58 fala id=10971 locutor=京介 alinh=id
+JP: ああ
+EN: Kyousuke「Well...」
+HB: Kyousuke「Bem...」
+ES: 「Bueno...」
+PT: É.
+ST: ok
+
+@59 fala id=10972 locutor=京介 alinh=id
+JP: なぁ、麻奈実。自分で気づいてないだけかもしれないから聞きたいんだけどよ。俺、いま黒猫と話してるとき……何か、失言したか？
+EN: Kyousuke「Hey, Manami... I want to ask you since I might not＿have realized it myself... Did I say anything wrong to＿Kuroneko just now?」
+HB: Kyousuke「Ei, Manami... Eu quero perguntar a você, já que＿talvez eu mesmo não tenha percebido... Eu disse＿algo errado para Kuroneko agora?」
+ES: 「Oye, Manami... Quiero preguntarte ya que podría＿no haberme dado cuenta yo mismo... ¿Dije algo mal a Kuroneko＿hace un momento?」
+PT: Escuta, Manami. Talvez eu não tenha percebido, então pergunto: agora há pouco, com a Kuroneko... falei alguma besteira?
+ST: ok
+
+@67 fala id=15807 locutor=麻奈実 alinh=id
+JP: ううん、そんなことない
+EN: Manami「Nope, nothing of that sort.」
+HB: Manami「Não, nada desse tipo.」
+ES: 「No, nada de ese tipo.」
+PT: Não, nada disso.
+ST: ok
+
+@73 fala id=15808 locutor=麻奈実 alinh=id
+JP: さっきのきょうちゃん、すごく優しい先輩だったよ
+EN: Manami「You were a very kind senpai just now.」
+HB: Manami「Você foi um senpai muito gentil agora mesmo.」
+ES: 「Fuiste un senpai muy amable hace un momento.」
+PT: Agora há pouco você foi um veterano muito gentil.
+ST: ok
+
+@74 fala id=10973 locutor=京介 alinh=id
+JP: そ、そっか？　ふはは、照れるな
+EN: Kyousuke「R-Really? Hehe, I'm kinda embarrassed!」
+HB: Kyousuke「S-Sério? Hehe, estou meio envergonhado!」
+ES: 「¿E-En serio? Jeje, ¡estoy algo avergonzado!」
+PT: É-é mesmo? Hahá, assim eu fico sem graça.
+ST: ok
+
+@81 fala id=15809 locutor=麻奈実 alinh=id
+JP: ……うーん、わりと、してたかな？
+EN: Manami「....Hmmm, actually, maybe you did?」
+HB: Manami「....Hmmm, na verdade, talvez você tenha?」
+ES: 「....Hmmm, en realidad, ¿quizás sí?」
+PT: ......Hum, até que falou um pouco, sim?
+NT: Ramo alternativo à resposta de @67.
+ST: ok
+
+@82 fala id=10974 locutor=京介 alinh=id
+JP: ……え？　マジで？
+EN: Kyousuke「...Eh? Really?」
+HB: Kyousuke「...Eh? Sério?」
+ES: 「...¿Eh? ¿En serio?」
+PT: ......Hã? Sério?
+ST: ok
+
+@88 fala id=15810 locutor=麻奈実 alinh=id
+JP: でも、あれくらいならいつもどおりだから──黒猫さんがきょうちゃんを避ける理由は、別にあると思う
+EN: Manami「But that was nothing out of the ordinary for you. I＿think that Kuroneko-san is avoiding you for some＿other reason.」
+HB: Manami「Mas isso não era nada fora do comum para você.＿Acho que Kuroneko-san está evitando você por＿algum outro motivo.」
+ES: 「Pero eso no fue nada fuera de lo común para ti. Creo＿que Kuroneko-san te está evitando por alguna otra razón.」
+PT: Mas aquilo é o normal do Kyou-chan — acho que a Kuroneko-san tá te evitando por outro motivo.
+ST: ok
+
+@89 fala id=10975 locutor=京介 alinh=id
+JP: フォローになってねえ！
+EN: Kyousuke「You're not helping me at all with that!」
+HB: Kyousuke「Você não está me ajudando em nada com isso!」
+ES: 「¡No me estás ayudando nada con eso!」
+PT: Isso não ajuda nada!
+ST: ok
+
+@91 narracao id=7494 alinh=id
+JP: 黒猫が俺を拒絶する理由か……
+EN: A reason why Kuroneko would reject me...
+HB: Uma razão pela qual Kuroneko me rejeitaria...
+ES: Una razón por la que Kuroneko me rechazaría...
+PT: O motivo de a Kuroneko me rejeitar...
+ST: ok
+
+@92 fala id=10976 locutor=京介 alinh=id
+JP: ……心当たりがないぞ
+EN: Kyousuke「I don't have the slightest clue...」
+HB: Kyousuke「Não tenho a menor ideia...」
+ES: 「No tengo la menor idea...」
+PT: ......Não faço ideia.
+ST: ok
+
+@93 fala id=10977 locutor=京介 alinh=id
+JP: ……どうすりゃいいんだ
+EN: Kyousuke「What should I do?」
+HB: Kyousuke「O que devo fazer?」
+ES: 「¿Qué debería hacer?」
+PT: ......O que é que eu faço.
+ST: ok
+
+@99 fala id=15811 locutor=麻奈実 alinh=id
+JP: 桐乃ちゃんに相談してみたら？
+EN: Manami「How about asking Kirino-chan for advice?」
+HB: Manami「Que tal pedir conselhos a Kirino-chan?」
+ES: 「¿Qué tal si le pides un consejo a Kirino-chan?」
+PT: Por que não pede conselho pra Kirino-chan?
+ST: ok
+
+@100 fala id=10978 locutor=京介 alinh=id
+JP: はあ！？
+EN: Kyousuke「Huh?!」
+HB: Kyousuke「Hã?!」
+ES: 「¡¿Huh?!」
+PT: Hã!?
+ST: ok
+
+@101 fala id=10979 locutor=京介 alinh=id
+JP: な、なんでそこで桐乃が出てくるんだよ？
+EN: Kyousuke「W-What does Kirino have to do with this?」
+HB: Kyousuke「O-O que Kirino tem a ver com isso?」
+ES: 「¿Q-Qué tiene que ver Kirino con esto?」
+PT: P-por que a Kirino entra nessa história?
+ST: ok
+
+@107 fala id=15812 locutor=麻奈実 alinh=id
+JP: だって、桐乃ちゃんと黒猫さんは、すごく仲がいいんでしょ？
+EN: Manami「After all, don't Kirino-chan and Kuroneko-san get＿along really well?」
+HB: Manami「Afinal, Kirino-chan e Kuroneko-san não se dão＿muito bem?」
+ES: 「Después de todo, ¿no se llevan muy bien Kirino-chan＿y Kuroneko-san?」
+PT: Ué, a Kirino-chan e a Kuroneko-san não são superamigas?
+ST: ok
+
+@113 fala id=15813 locutor=麻奈実 alinh=id
+JP: だったら、黒猫さんの様子がおかしい理由も、知ってるかもしれないよ
+EN: Manami「That's why she might know the reason why＿Kuroneko-san is acting so strange.」
+HB: Manami「Por isso ela pode saber a razão pela qual＿Kuroneko-san está agindo de forma tão＿estranha.」
+ES: 「Por eso ella podría saber la razón por la que Kuroneko-san＿está actuando tan rara.」
+PT: Então ela pode saber por que a Kuroneko-san tá estranha.
+ST: ok
+
+@114 fala id=10980 locutor=京介 alinh=id
+JP: ……………………確かに
+EN: Kyousuke「Hm... That's true.」
+HB: Kyousuke「Hmm... É verdade.」
+ES: 「Hm... Es verdad.」
+PT: ........................É verdade.
+ST: ok
+
+@115 narracao id=7495 alinh=id
+JP: ……でも、あいつに頼み事をするのは、気が進まねえ
+EN: ...But I'm reluctant to ask her for help.
+HB: ...Mas estou relutante em pedir ajuda a ela.
+ES: ...Pero me da cosa pedirle ayuda.
+PT: ......Mas pedir favor praquela lá não me anima nem um pouco.
+ST: ok
+
+@121 fala id=15814 locutor=麻奈実 alinh=id
+JP: ねぇ、きょうちゃん
+EN: Manami「Hey, Kyou-chan.」
+HB: Manami「Ei, Kyou-chan.」
+ES: 「Oye, Kyou-chan.」
+PT: Escuta, Kyou-chan.
+ST: ok
+
+@122 fala id=10981 locutor=京介 alinh=id
+JP: ん？
+EN: Kyousuke「Hmm?」
+HB: Kyousuke「Hmm?」
+ES: 「¿Hmm?」
+PT: Hm?
+ST: ok
+
+@128 fala id=15815 locutor=麻奈実 alinh=id
+JP: わたし……きょうちゃんのこと、応援してるよ
+EN: Manami「I... will support you, Kyou-chan.」
+HB: Manami「Eu... vou te apoiar, Kyou-chan.」
+ES: 「Yo... te apoyaré, Kyou-chan.」
+PT: Eu... tô torcendo por você, Kyou-chan.
+ST: ok
+
+@129 fala id=10982 locutor=京介 alinh=id
+JP: あ、ああ。さんきゅ
+EN: Kyousuke「O-Oh, thank you.」
+HB: Kyousuke「O-Oh, obrigado.」
+ES: 「O-Oh, gracias.」
+PT: A-ah, tá. Valeu.
+ST: ok
+
+@135 fala id=15816 locutor=麻奈実 alinh=id
+JP: うん
+EN: Manami「Yeah!」
+HB: Manami「Sim!」
+ES: 「¡Sí!」
+PT: Uhum.
+ST: ok
+
+@141 fala id=15817 locutor=麻奈実 alinh=id
+JP: がんばって、“先輩”
+EN: Manami「Good luck, "senpai"!」
+HB: Manami「Boa sorte, "senpai"!」
+ES: 「¡Buena suerte, «senpai»!」
+PT: Força, "senpai".
+NT: Manami brinca chamando-o de 'senpai' (como a Kuroneko).
+ST: ok
+
+@142 fala id=10983 locutor=京介 alinh=id
+JP: おまえに言われちゃしょうがないな
+EN: Kyousuke「I can't help it once you call me that.」
+HB: Kyousuke「Não posso evitar quando você me chama assim.」
+ES: 「No puedo evitarlo cuando me llamas así.」
+PT: Se é você que diz, não tem jeito.
+ST: ok

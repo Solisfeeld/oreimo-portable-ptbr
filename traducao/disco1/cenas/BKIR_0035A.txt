@@ -1,0 +1,173 @@
+# CENA BKIR_0035A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹が自分を疑うわけがない
+EN: Kirino Route · There's No Way My Little Sister Doubts Herself
+HB: Rota Kirino · Não há como minha irmãzinha duvidar de si mesma
+ES: Ruta de Kirino · Es Imposible Que Mi Hermanita Se Cuestiona＿A Sí Misma
+PT: Rota Kirino · Não tem como minha irmã duvidar de si mesma
+ST: ok
+
+@16 fala id=2043 locutor=桐乃 alinh=id
+JP: もういい加減にしろっつーの！
+EN: Kirino「Enough already!」
+HB: Kirino「Já basta!」
+ES: 「¡Basta ya!」
+PT: Chega, já falei!
+ST: ok
+
+@17 fala id=7708 locutor=京介 alinh=id
+JP: おまえこそいい加減に思い出せって！
+EN: Kyousuke「You too, it's about time you remembered!」
+HB: Kyousuke「Você também, está na hora de lembrar!」
+ES: 「Tú también, ¡ya es hora de que lo recuerdes!」
+PT: Você é que tem que lembrar logo!
+ST: ok
+
+@19 fala id=2044 locutor=桐乃 alinh=id
+JP: ていうかさ、冷静に考れば、キモオタ趣味だけ忘れるとかありえなくない？
+EN: Kirino「Rather, if we were to think about it calmly, is it＿really possible for me to lose only the memories of＿my gross otaku hobbies?」
+HB: Kirino「Ao invés disso, se pensarmos nisso com calma, é＿realmente possível que eu perca apenas as memórias＿dos meus hobbies nojentos de otaku?」
+ES: 「Más bien, si lo pensáramos con calma, ¿es realmente＿posible que yo pierda solo los recuerdos de mis asquerosas＿aficiones otaku?」
+PT: Aliás, pensando com calma, esquecer só esse hobby nojento de otaku não é impossível?
+NT: Revisão: キモオタ趣味 = hobby de otaku nojento; 'otaku nojenta' atribuía o adjetivo a Kirino.
+ST: ok
+
+@20 fala id=7719 locutor=京介 alinh=id
+JP: はぁ？
+EN: Kyousuke「Huh?」
+HB: Kyousuke「Hã?」
+ES: 「¿Huh?」
+PT: Hã?
+ST: ok
+
+@22 fala id=2045 locutor=桐乃 alinh=id
+JP: そもそも眉目秀麗にして文武両道、日本で今もっとも輝いてる中学生と言っても何ら過言じゃないこのあた……はぁはぁ……
+EN: Kirino「Furthermore, it wouldn't be an exaggeration to call＿me Japan's beautiful, multi-talented and most＿dazzling middle schooler right now and...*gasp gasp*」
+HB: Kirino「Além disso, não seria exagero me chamar de a linda,＿multitalentosa e deslumbrante estudante do ensino＿médio agora e... *Uff uff*」
+ES: 「Además, no sería una exageración llamarme la más bella,＿multi-talentosa y deslumbrante estudiante de secundaria＿de Japón ahora y...*jadeo jadeo*」
+PT: Pra começar, eu, que sem exagero nenhum posso ser chamada de linda, craque nos estudos e nos esportes, a aluna do fundamental mais brilhante do Japão hoje... haa, haa...
+NT: Fala cortada no JP (このあた… = 'esta aqui'); Kirino perde o fôlego.
+ST: ok
+
+@28 fala id=2046 locutor=桐乃 alinh=id
+JP: あ、あたしがキモオタ趣味に走るっていう設定がそもそもどーかしてるじゃん！
+EN: Kirino「I-Isn't it just strange that I would lean towards＿gross otaku hobbies!?」
+HB: Kirino「Não é estranho que eu me incline para hobbies＿otakus nojentos!?」
+ES: 「¿N-No es simplemente extraño que yo me incline hacia＿asquerosas aficiones otaku!?」
+PT: E-eu cair num hobby nojento de otaku? Esse enredo já é absurdo, né!
+NT: Revisão: idem @19.
+ST: ok
+
+@29 fala id=7730 locutor=京介 alinh=id
+JP: どーかしてるのはおまえの頭だ！　よく息継ぎ必要なほど自分をヨイショできるな！？
+EN: Kyousuke「The thing that's strange is your brain! To think that＿you could praise yourself until you need a＿breather!?」
+HB: Kyousuke「O que é estranho é seu cérebro! Pensar que você＿poderia se enaltecer até precisar de um＿respirador!?」
+ES: 「¡Lo extraño es tu cerebro! ¡¿Pensar que pudieras elogiarte＿hasta necesitar un respiro?!」
+PT: Absurda é a sua cabeça! Como você consegue se bajular a ponto de precisar tomar fôlego!?
+ST: ok
+
+@35 fala id=2047 locutor=桐乃 alinh=id
+JP: だって全部本当のことでしょ？
+EN: Kirino「Because it's all true, right?」
+HB: Kirino「Porque é tudo verdade, certo?」
+ES: 「Porque es todo cierto, ¿no?」
+PT: Mas é tudo verdade, né?
+ST: ok
+
+@36 fala id=7741 locutor=京介 alinh=id
+JP: 確かに
+EN: Kyousuke「Certainly.」
+HB: Kyousuke「Certamente.」
+ES: 「Ciertamente.」
+PT: Isso é.
+NT: 確かに: Kyousuke concorda (piada).
+ST: ok
+
+@42 fala id=2048 locutor=桐乃 alinh=id
+JP: そう！　つまり全部あんたの自作自演なの！　ほら、さっさと正直に吐きなさい。今ならこの家から出て行くだけで許してあげるから
+EN: Kirino「That's right! In other words, all these things must＿be yours! Come on, hurry up and tell the truth. If＿you do so now, you'll only need to leave this family」
+EN: Kirino「to obtain my forgiveness.」
+HB: Kirino「Isso mesmo! Em outras palavras, todas essas coisas＿devem ser suas! Vamos, apresse-se e diga a verdade.＿Se você fizer isso agora, só precisará deixar esta」
+HB: Kirino「família para obter meu perdão.」
+ES: 「¡Eso es correcto! En otras palabras, ¡todas estas cosas＿deben ser tuyas! Vamos, apúrate y di la verdad. Si lo haces＿ahora, solo necesitarás dejar esta familia」
+ES: 「para obtener mi perdón.」
+PT: Isso! Ou seja, é tudo armação sua! Vai, confessa logo. Se confessar agora, eu te perdoo: é só sair desta casa.
+NT: 自作自演 = armação feita por ele mesmo.
+ST: ok
+
+@43 fala id=7752 locutor=京介 alinh=id
+JP: 全然許してないじゃん！
+EN: Kyousuke「That isn't forgiveness at all!」
+HB: Kyousuke「Isso não é perdão de jeito nenhum!」
+ES: 「¡Eso no es perdón en absoluto!」
+PT: Isso não é perdão nenhum!
+ST: ok
+
+@44 fala id=7763 locutor=京介 alinh=id
+JP: 自作自演でもねえ。疑うなら、親父に聞いてみろ
+EN: Kyousuke「These aren't mine. You can ask Dad if you have＿doubts.」
+HB: Kyousuke「Isso não é meu. Você pode perguntar ao pai se você＿tiver dúvidas.」
+ES: 「Estas no son mías. Puedes preguntarle a Papá si tienes＿dudas.」
+PT: E não é armação nenhuma. Se duvida, pergunta pro pai.
+ST: ok
+
+@50 fala id=2049 locutor=桐乃 alinh=id
+JP: そんなの……無理だって
+EN: Kirino「That's... impossible.」
+HB: Kirino「Isso é impossível.」
+ES: 「Eso es... imposible.」
+PT: Isso... não dá.
+ST: ok
+
+@56 fala id=2050 locutor=桐乃 alinh=id
+JP: いいから、もう出てってよ！
+EN: Kirino「Enough, leave!」
+HB: Kirino「Chega, saia!」
+ES: 「¡Basta, vete!」
+PT: Chega, sai daqui!
+ST: ok
+
+@71 fala id=7774 locutor=京介 alinh=id
+JP: チッ……結局、昨日と同じオチかよ
+EN: Kyousuke「Tch... In the end, it's the same as yesterday.」
+HB: Kyousuke「Tch... No final, é o mesmo de ontem.」
+ES: 「Tch... Al final, es lo mismo que ayer.」
+PT: Tsc... no fim, o mesmo desfecho de ontem.
+ST: ok
+
+@72 narracao id=6950 alinh=id
+JP: しかし、困ったことになったぞ
+EN: However, this has become troublesome.
+HB: No entanto, isso se tornou problemático.
+ES: Sin embargo, esto se ha vuelto problemático.
+PT: Mas a coisa complicou.
+ST: ok
+
+@73 narracao id=6951 alinh=id
+JP: 今んとこ桐乃の中の俺は、度を越したシスコンで変態のキモオタ野郎だもんな
+EN: Kirino's current impression of me has become that＿of an extreme siscon and perverted otaku bastard.
+HB: A impressão atual de Kirino sobre mim tornou-se a de＿um siscon extremo e um bastardo otaku pervertido.
+ES: La impresión actual de Kirino sobre mí se ha convertido en＿la de un siscon extremo y bastardo otaku pervertido.
+PT: Por enquanto, pra Kirino, eu sou um siscon sem limites, um otaku nojento e pervertido.
+ST: ok
+
+@74 narracao id=6952 alinh=id
+JP: まぁ、逆にここまでくれば何も怖くないか。どっかのシスコンと違って、俺は妹が大嫌いだし、嫌われたって何の問題もない
+EN: Well, on the other hand, there's nothing to be afraid＿of now that I've come this far. Unlike siscons＿elsewhere, I really hate my little sister, so I don't
+EN: really have a problem with being hated by her.
+HB: Bem, por outro lado, não há nada a temer agora que＿cheguei até aqui. Ao contrário dos siscons em＿outros lugares, eu realmente odeio
+HB: minha irmãzinha, por isso não tenho nenhum problema＿em ser odiada por ela.
+ES: Bueno, por otro lado, no hay nada que temer ahora que he＿llegado tan lejos. A diferencia de otros siscons, de verdad＿odio a mi hermanita, así que no
+ES: realmente tengo un problema con que ella me odie.
+PT: Bom, por outro lado, chegando a esse ponto, não tenho mais nada a temer. Diferente de certos siscons por aí, eu odeio minha irmã; ser odiado por ela não é problema nenhum.
+ST: ok
+
+@75 narracao id=6953 alinh=id
+JP: ……やれやれ、どうしたものやら
+EN: ...Good grief, what should I do about this?
+HB: ...Meu Deus, o que devo fazer sobre isso?
+ES: ...Dios mío, ¿qué debería hacer al respecto?
+PT: ......Ai, ai, o que é que eu faço?
+ST: ok

@@ -1,0 +1,278 @@
+# CENA CKUR_0000A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・黒猫への供物
+EN: Kuroneko Route · Offering to Kuroneko
+HB: Rota Kuroneko · Oferenda a Kuroneko
+ES: Ruta de Kuroneko · Ofrenda Para Kuroneko
+PT: Rota Kuroneko · Oferenda para a Kuroneko
+NT: 黒猫編 = Rota Kuroneko (padrão dos títulos de rota).
+ST: ok
+
+@9 narracao id=7451 alinh=id
+JP: 修学旅行もどうにか無事に終わって、俺たちはようやく慣れ親しんだ地元に戻ってきた
+EN: As the trip ended peacefully, we finally came back＿to our familiar hometown.
+HB: Como a viagem terminou pacificamente, finalmente＿voltamos para nossa cidade natal familiar.
+ES: Cuando el viaje terminó en paz, finalmente volvimos a nuestro＿querido pueblo.
+PT: A viagem escolar terminou bem, de algum jeito, e finalmente voltamos à nossa cidade de sempre.
+NT: Revisão: 慣れ親しんだ地元 = a cidade familiar, de sempre ('velha cidade' soava estranho).
+ST: ok
+
+@18 fala id=15775 locutor=麻奈実 alinh=id
+JP: きょうちゃん、お土産たくさん買ったねえ
+EN: Manami「Kyou-chan, you really bought a lot of souvenirs.」
+HB: Manami「Kyou-chan, você realmente comprou muitos＿souvenirs.」
+ES: 「Kyou-chan, de verdad compraste muchos recuerdos.」
+PT: Kyou-chan, você comprou um monte de lembrancinha, hein.
+ST: ok
+
+@19 fala id=10871 locutor=京介 alinh=id
+JP: ああ。買ってかねえとお袋に何されるか、わかったもんじゃねえからな
+EN: Kyousuke「Yeah, if I didn't get these, I don't know how I would＿be treated by my mother.」
+HB: Kyousuke「Sim, se eu não ganhasse isso, não sei como＿seria tratado por minha mãe.」
+ES: 「Sí, si no los traía, no sé cómo me trataría mi madre.」
+PT: É. Se eu não levasse, sabe-se lá o que a minha mãe ia fazer comigo.
+ST: ok
+
+@28 fala id=15776 locutor=麻奈実 alinh=id
+JP: じゃあそのお土産、みんなお家のなんだ？
+EN: Manami「So then, those souvenirs are for your family?」
+HB: Manami「Então essas lembrancinhas são para sua＿família?」
+ES: 「Entonces, ¿esos recuerdos son para tu familia?」
+PT: Então essas lembrancinhas são todas pra sua casa?
+ST: ok
+
+@30 fala id=10872 locutor=京介 alinh=id
+JP: まあな。他には、黒猫にも買ってきた
+EN: Kyousuke「Yeah. I also bought some for Kuroneko.」
+HB: Kyousuke「Sim. Eu também comprei alguns para Kuroneko.」
+ES: 「Sí. También compré algunos para Kuroneko.」
+PT: Mais ou menos. Também comprei pra Kuroneko.
+ST: ok
+
+@31 fala id=15777 locutor=麻奈実 alinh=id
+JP: 黒猫さんと、仲いいもんね
+EN: Manami「You're getting along with Kuroneko-san.」
+HB: Manami「Você está se dando bem com Kuroneko-san.」
+ES: 「Te llevas bien con Kuroneko-san.」
+PT: Você e a Kuroneko-san se dão bem, né.
+ST: ok
+
+@32 fala id=10873 locutor=京介 alinh=id
+JP: いや、そういうんじゃなくてよ。旅行前にちょっと、迷惑かけちまったからな……
+EN: Kyousuke「It's not that, just that I gave her some trouble＿before the trip...」
+HB: Kyousuke「Não é isso, só que lhe dei alguns problemas＿antes da viagem...」
+ES: 「No es eso, es solo que le di algunos problemas antes＿del viaje...」
+PT: Não, não é nada disso. É que antes da viagem eu dei um pouco de trabalho pra ela...
+ST: ok
+
+@38 fala id=15778 locutor=麻奈実 alinh=id
+JP: めーわく？
+EN: Manami「Trouble?」
+HB: Manami「Problemas?」
+ES: 「¿Problemas?」
+PT: Trabalho?
+ST: ok
+
+@39 fala id=10874 locutor=京介 alinh=id
+JP: ゲームの大会に一緒に出場して、黒猫に助けてもらったんだ
+EN: Kyousuke「We teamed up during the game tournament and＿Kuroneko really helped me.」
+HB: Kyousuke「Nós nos unimos para jogar em equipe durante o＿torneio e Kuroneko realmente me ajudou.」
+ES: 「Formamos equipo durante el torneo de juegos y Kuroneko＿me ayudó de verdad.」
+PT: A gente entrou junto num torneio de videogame e a Kuroneko me ajudou.
+ST: ok
+
+@40 narracao id=7452 alinh=id
+JP: 土産のリクエストもされたしな。まあ、されなくても買って来るつもりではあったんだけどさ
+EN: It's a souvenir that she asked for, though I intended＿to buy it even if she didn't ask.
+HB: É um souvenir que ela pediu, embora eu pretendesse＿comprá-lo mesmo que ela não pedisse.
+ES: Es un recuerdo que ella pidió, aunque tenía la intención＿de comprarlo incluso si no lo hubiera pedido.
+PT: E ela também me pediu lembrancinha. Bom, mesmo se não pedisse, eu ia trazer.
+ST: ok
+
+@42 fala id=10875 locutor=京介 alinh=id
+JP: お詫びって訳でもねえけどさ。……まあ、いちおうな
+EN: Kyousuke「It's not a very good apology. But, well...」
+HB: Kyousuke「Não é um pedido de desculpas muito bom.＿Mas, bem...」
+ES: 「No es una muy buena disculpa. Pero, bueno...」
+PT: Não chega a ser um pedido de desculpas. ......Mas, bom, é o mínimo.
+ST: ok
+
+@48 fala id=15779 locutor=麻奈実 alinh=id
+JP: そっかあ……黒猫さんは、【かわいい後輩】だもんね
+EN: Manami「I see... It's because Kuroneko-san is a 【Cute Junior】.」
+HB: Manami「Entendo... É porque Kuroneko-san é uma＿【Kohai Fofa】.」
+ES: 「Ya veo... Es porque Kuroneko-san es una 【Kohai Linda】.」
+PT: Entendi... afinal, a Kuroneko-san é uma 【Caloura fofa】, né.
+NT: 【かわいい後輩】 [provisório]: 'Caloura fofa' (palavra-chave O.R.E.).
+ST: ok
+
+@49 fala id=10876 locutor=京介 alinh=id
+JP: ぶっ！　かわいいって……
+EN: Kyousuke「Guh! "Cute..."」
+HB: Kyousuke「Guh! "Fofa..."」
+ES: 「¡Guh! «Linda...»」
+PT: Pff! F-fofa...
+ST: ok
+
+@50 narracao id=7453 alinh=id
+JP: 改まってこいつにそんなこと言われると、妙に恥ずかしいな……
+EN: It sounds strangely embarrassing when she says it...
+HB: Soa estranhamente embaraçoso quando ela＿diz isso...
+ES: Suena extrañamente embarazoso cuando ella lo dice...
+PT: Ouvir isso assim, com todas as letras, da boca dela dá uma vergonha estranha...
+ST: ok
+
+@51 fala id=10877 locutor=京介 alinh=id
+JP: まあ、確かに目をかけてやりたくなる存在だけどな
+EN: Kyousuke「Well, she's certainly the kind to catch one's eye.」
+HB: Kyousuke「Bem, ela é certamente do tipo que chama a atenção.」
+ES: 「Bueno, ciertamente es del tipo que llama la atención.」
+PT: Bom, é verdade que ela é do tipo que dá vontade de cuidar.
+ST: ok
+
+@52 fala id=10878 locutor=京介 alinh=id
+JP: あいつ、しっかりしてるように見えて、意外と抜けてるところあるし
+EN: Kyousuke「She does have some surprisingly good traits if you＿look closely.」
+HB: Kyousuke「Ela tem algumas características surpreendentemente＿boas se você olhar de perto.」
+ES: 「Tiene algunas cualidades sorprendentemente buenas si＿la miras de cerca.」
+PT: Ela parece tão segura de si, mas é desligada de um jeito que surpreende.
+NT: EN errou; JP: 意外と抜けてるところある = é desligada/atrapalhada às vezes.
+ST: ok
+
+@58 fala id=15780 locutor=麻奈実 alinh=id
+JP: ふふ。すっかり面倒見のイイ先輩なんだね、きょうちゃんは
+EN: Manami「Ehehe, Kyou-chan is a good senior who takes care＿of everything.」
+HB: Manami「Hehe, Kyou-chan é um bom veterano que cuida de＿tudo.」
+ES: 「Ehehe, Kyou-chan es un buen senpai que se preocupa＿por todo.」
+PT: Hihi. Virou um veterano que cuida bem dos outros, né, Kyou-chan.
+ST: ok
+
+@59 fala id=10879 locutor=京介 alinh=id
+JP: うっせえ
+EN: Kyousuke「Quiet.」
+HB: Kyousuke「Calada.」
+ES: 「Cállate.」
+PT: Cala a boca.
+ST: ok
+
+@72 fala id=10880 locutor=京介 alinh=id
+JP: 安倍清明ゆかりのアイテムを、ね……
+EN: Kyousuke「An Abe no Seimei-related item, huh....」
+HB: Kyousuke「Um item relacionado a Abe no Seimei, hein...」
+ES: 「Un artículo relacionado con Abe no Seimei, huh....」
+PT: Um item ligado ao Abe no Seimei, né...
+ST: ok
+
+@78 fala id=15781 locutor=麻奈実 alinh=id
+JP: あ～。きょうちゃん、五芒星グッズ買ってたもんね～
+EN: Manami「Ah Kyou-chan, you bought a pentagram.」
+HB: Manami「Ah Kyou-chan, você comprou um pentagrama.」
+ES: 「Ah Kyou-chan, compraste un pentagrama.」
+PT: Ah~, você comprou aquele artigo de pentagrama, né, Kyou-chan~
+ST: ok
+
+@79 fala id=10881 locutor=京介 alinh=id
+JP: 本人が集めてるって言ってたからさ
+EN: Kyousuke「Because she said she was collecting them.」
+HB: Kyousuke「Porque ela disse que estava coletando-os.」
+ES: 「Porque dijo que los estaba coleccionando.」
+PT: Ela disse que coleciona essas coisas.
+ST: ok
+
+@81 fala id=15782 locutor=麻奈実 alinh=id
+JP: さすがきょうちゃん。黒猫さんのこと、よく知ってるんだね～
+EN: Manami「As expected from Kyou-chan. You really＿understand Kuroneko-san.」
+HB: Manami「Como esperado de Kyou-chan.Você realmente entende＿Kuroneko-san.」
+ES: 「Como se esperaba de Kyou-chan. De verdad entiendes＿a Kuroneko-san.」
+PT: É o Kyou-chan. Você conhece bem a Kuroneko-san, hein~
+ST: ok
+
+@82 fala id=10882 locutor=京介 alinh=id
+JP: そんなことねえよ
+EN: Kyousuke「That's not true.」
+HB: Kyousuke「Isso não é verdade.」
+ES: 「Eso no es verdad.」
+PT: Nada a ver.
+ST: ok
+
+@88 fala id=15783 locutor=麻奈実 alinh=id
+JP: 照れなくてもいいのに～
+EN: Manami「You don't have to be embarrassed～」
+HB: Manami「Você não precisa se envergonhar ～」
+ES: 「No tienes que avergonzarte～」
+PT: Não precisa ficar com vergonha~
+ST: ok
+
+@89 fala id=10883 locutor=京介 alinh=id
+JP: ……照れてねえ
+EN: Kyousuke「...I'm not!」
+HB: Kyousuke「...Eu não estou!」
+ES: 「...¡No lo estoy!」
+PT: ......Não tô com vergonha.
+ST: ok
+
+@90 narracao id=7454 alinh=id
+JP: でも実際──俺、黒猫のことって、ろくに知らないんだよなあ……
+EN: But, to be honest- I really don't know that much＿about Kuroneko.
+HB: Mas, para ser honesto, eu realmente não sei muito＿sobre Kuroneko.
+ES: Pero, para ser honesto... en realidad no sé tanto sobre＿Kuroneko.
+PT: Mas, na verdade — eu mal conheço a Kuroneko...
+ST: ok
+
+@91 narracao id=7456 alinh=id
+JP: 土産……ホントに、これでよかったのか？
+EN: Was it... right to buy this souvenir?
+HB: Foi... certo comprar esta lembrança?
+ES: ¿Estuvo... bien comprar este recuerdo?
+PT: Será que a lembrancinha... tá bom mesmo assim?
+ST: ok
+
+@92 narracao id=7457 alinh=id
+JP: ま、いまさら言ってもしょうがねえんだけどさ
+EN: Well, it's not like I can do anything about it now.
+HB: Bem, não é como se eu pudesse fazer algo sobre isso＿agora.
+ES: Bueno, no es como si pudiera hacer algo al respecto ahora.
+PT: Bom, a essa altura não adianta pensar nisso.
+ST: ok
+
+@109 fala id=15784 locutor=麻奈実 alinh=id
+JP: それじゃあね、きょうちゃん
+EN: Manami「Then, I'll be seeing you, Kyou-chan.」
+HB: Manami「Então, até mais, Kyou-chan.」
+ES: 「Entonces, nos vemos, Kyou-chan.」
+PT: Então tchau, Kyou-chan.
+ST: ok
+
+@110 fala id=10884 locutor=京介 alinh=id
+JP: おう
+EN: Kyousuke「Yeah.」
+HB: Kyousuke「Sim.」
+ES: 「Sí.」
+PT: Tchau.
+ST: ok
+
+@116 fala id=15785 locutor=麻奈実 alinh=id
+JP: 黒猫さん、お土産喜んでくれるといいね
+EN: Manami「It would be good if Kuroneko-san likes the souvenir.」
+HB: Manami「Seria bom se Kuroneko-san gostasse do souvenir.」
+ES: 「Sería bueno si a Kuroneko-san le gusta el recuerdo.」
+PT: Tomara que a Kuroneko-san goste da lembrancinha.
+ST: ok
+
+@117 fala id=10885 locutor=京介 alinh=id
+JP: ……そうだな。んじゃ、また明日
+EN: Kyousuke「...Yeah. Well then, see you tomorrow.」
+HB: Kyousuke「...Sim. Bem, então, até amanhã.」
+ES: 「...Sí. Bueno entonces, nos vemos mañana.」
+PT: ......É. Bom, até amanhã.
+ST: ok
+
+@119 fala id=15786 locutor=麻奈実 alinh=id
+JP: うん、また明日
+EN: Manami「Yeah! See you tomorrow.」
+HB: Manami「Sim! Vejo você amanhã.」
+ES: 「¡Sí! Nos vemos mañana.」
+PT: Uhum, até amanhã.
+ST: ok

@@ -1,0 +1,1239 @@
+# CENA DSAO_0029A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・京介氏が疑わしいのでござる
+EN: Saori Route ・ Kyousuke-shi is Suspicious
+HB: Rota Saori ・ Kyousuke-shi é suspeito
+ES: Ruta de Saori · Kyousuke-shi Es Sospechoso
+PT: Rota Saori · Kyousuke-shi é deveras suspeito
+ST: ok
+
+@17 fala id=17332 locutor=沙織 alinh=id
+JP: ひょっとして、京介氏……
+EN: Saori「Could it be, Kyousuke-shi...」
+HB: Saori「Poderia ser, Kyousuke-shi...」
+ES: 「¿Podría ser, Kyousuke-shi...」
+PT: Por acaso, Kyousuke-shi...
+ST: ok
+
+@23 fala id=17333 locutor=沙織 alinh=id
+JP: 拙者のことを疑ってはござらんか？
+EN: Saori「That you're doubting me?」
+HB: Saori「Que você está duvidando de mim?」
+ES: 「¿Que me estás dudando?」
+PT: não estaria desconfiando desta humilde pessoa?
+ST: ok
+
+@24 fala id=13044 locutor=京介 alinh=id
+JP: そ、そんなことねーよ。俺はただ、おまえのことが心配なんだって
+EN: Kyousuke「N-No such thing. I'm just worried about you.」
+HB: Kyousuke「N-Não é isso. Só estou preocupado com você.」
+ES: 「N-No es tal cosa. Solo estoy preocupado por ti.」
+PT: N-não é nada disso. Eu só tô preocupado com você.
+ST: ok
+
+@25 fala id=13045 locutor=京介 alinh=id
+JP: おまえは俺が興味本位で毎晩電話したり、チャットで待ち伏せしたり……
+EN: Kyousuke「Do you really think that I've been calling you and＿waiting for you in chatrooms out of mere＿curiosity...?」
+HB: Kyousuke「Você realmente acha que eu tenho ligado para você＿e esperando por você em salas de bate-papo por mera＿curiosidade...?」
+ES: 「¿De verdad piensas que te he estado llamando y esperando＿en los chats por mera curiosidad...?」
+PT: Você acha que eu ligo toda noite, fico de tocaia no chat...
+ST: ok
+
+@26 fala id=13046 locutor=京介 alinh=id
+JP: こうして人様の約束に取って代わって、待ち合わせの場所に現れるとでも思ってんのか？
+EN: Kyousuke「Replacing someone on their appointment, showing＿in their stead at the meeting place?」
+HB: Kyousuke「Substituir alguém em sua nomeação, comparecendo em＿seu lugar no local da reunião?」
+ES: 「¿Reemplazando a alguien en su cita, presentándome en＿su lugar en el lugar de encuentro?」
+PT: e apareço no ponto de encontro no lugar do compromisso dos outros só por curiosidade?
+ST: ok
+
+@32 fala id=17334 locutor=沙織 alinh=id
+JP: ええ
+EN: Saori「Yes.」
+HB: Saori「Sim.」
+ES: 「Sí.」
+PT: Acho.
+ST: ok
+
+@35 fala id=13047 locutor=京介 alinh=id
+JP: 即答！？
+EN: Kyousuke「An instant reply?!」
+HB: Kyousuke「Uma resposta instantânea?!」
+ES: 「¡¿Una respuesta instantánea?!」
+PT: Na lata!?
+ST: ok
+
+@41 fala id=17335 locutor=沙織 alinh=id
+JP: 別に興味本位が悪いとは言ってません。拙者に興味を持って頂けるのは、至極光栄なことでござる
+EN: Saori「I didn't say it's bad to do it out of mere curiosity. I＿am extremely honored by that.」
+HB: Saori「Eu não disse que é ruim fazer isso por mera＿curiosidade. Estou extremamente honrado com isso.」
+ES: 「No dije que sea malo hacerlo por mera curiosidad.＿Me siento extremadamente honrada por eso.」
+PT: Não disse que curiosidade é algo ruim. Que se interessem por esta humilde pessoa é uma honra imensa.
+ST: ok
+
+@42 fala id=13048 locutor=京介 alinh=id
+JP: それなら、何で話してくれないんだ？
+EN: Kyousuke「Then, why aren't you talking to me?」
+HB: Kyousuke「Então, por que você não está falando comigo?」
+ES: 「Entonces, ¿por qué no me hablas?」
+PT: Então, por que você não me conta?
+ST: ok
+
+@48 fala id=17336 locutor=沙織 alinh=id
+JP: 京介氏は拙者が前に、メイド喫茶で言ったことを覚えていますか？
+EN: Saori「Do you still remember what I said to you at the maid＿cafe back then?」
+HB: Saori「Você ainda se lembra do que eu lhe disse no café＿de empregada naquela ocasião?」
+ES: 「¿Aún recuerdas lo que te dije en el maid café en aquel＿entonces?」
+PT: Kyousuke-shi se lembra do que esta humilde pessoa disse antes, no maid café?
+ST: ok
+
+@50 fala id=17337 locutor=沙織 alinh=id
+JP: お見合いをすることになった、と──
+EN: Saori「I had to go for an marriage interview, and...」
+HB: Saori「Eu tive que ir para uma entrevista de＿casamento, e...」
+ES: 「Tenía que ir a una entrevista de matrimonio, y...」
+PT: Que ia participar de um encontro arranjado—
+NT: お見合い = 'encontro arranjado' (termo O.R.E.).
+ST: ok
+
+@53 narracao id=8128 alinh=id
+JP: お見合い──
+EN: Marriage interview...
+HB: Entrevista de casamento...
+ES: Entrevista de matrimonio...
+PT: Encontro arranjado—
+ST: ok
+
+@54 narracao id=8129 alinh=id
+JP: そういや、シスカリ大会のあと秋葉原に行ったとき、沙織がそんなことをぽろりと漏らしてたっけ
+EN: That's right. We went to Akihabara after the Siscaly＿tournament, and she spilled that inadvertently.
+HB: É isso mesmo. Fomos a Akihabara depois do torneio de＿Siscaly, e ela derramou isso inadvertidamente.
+ES: Así es. Fuimos a Akihabara después del torneo de Siscaly, y＿lo soltó sin querer.
+PT: É mesmo, quando a gente foi a Akihabara depois do torneio de Siscaly, a Saori deixou escapar uma coisa assim.
+ST: ok
+
+@55 narracao id=8130 alinh=id
+JP: そのお見合いとやらが、ここ最近の沙織の心労になってたのか？
+EN: This marriage interview, is that what Saori was＿anxious about recently?
+HB: Esta entrevista de casamento, é sobre isso que Saori＿estava ansiosa recentemente?
+ES: Esta entrevista de matrimonio, ¿es lo que tenía a Saori＿ansiosa últimamente?
+PT: Será que esse tal encontro arranjado é que vinha afligindo a Saori ultimamente?
+ST: ok
+
+@56 narracao id=8131 alinh=id
+JP: でも、あのときの沙織はなんて言ってた？
+EN: But what did she say at that time?
+HB: Mas o que ela disse naquela hora?
+ES: ¿Pero qué dijo en ese momento?
+PT: Mas o que foi mesmo que a Saori disse naquela hora?
+ST: ok
+
+@57 narracao id=8132 alinh=id
+JP: 沙織は冗談だって、笑ってなかったか？
+EN: She laughed it off as if it was a joke, didn't she?
+HB: Ela riu como se fosse uma piada, não foi?
+ES: Se rió como si fuera una broma, ¿verdad?
+PT: Ela não riu, dizendo que era brincadeira?
+ST: ok
+
+@59 narracao id=8134 alinh=id
+JP: なんか声を掛けるべきなんだろうけど、適当な言葉が浮かばねえ……
+EN: It feels like I should say something, but I can't think＿of anything suitable to say...
+HB: Parece que devo dizer algo, mas não consigo pensar＿em nada adequado para dizer...
+ES: Siento que debería decir algo, pero no puedo pensar en nada＿apropiado para decir...
+PT: Eu devia dizer alguma coisa, mas não me vem nenhuma palavra adequada...
+ST: ok
+
+@60 narracao id=8135 alinh=id
+JP: 見た目こそデカいが、沙織は俺より年下の女の子だしな
+EN: Saori may look huge, but she's actually younger＿than me.
+HB: Saori pode parecer grande, mas na verdade ela é mais＿jovem do que eu.
+ES: Saori puede parecer enorme, pero en realidad es más joven＿que yo.
+PT: Pode ser grandona, mas a Saori é uma garota mais nova que eu.
+ST: ok
+
+@61 narracao id=8136 alinh=id
+JP: そのくせ、俺の知らない世界を垣間見てんだ
+EN: Despite that, I got a glimpse of a world that is＿unknown to me.
+HB: Apesar disso, tive um vislumbre de um mundo que é＿desconhecido para mim.
+ES: A pesar de eso, vislumbré un mundo que me es desconocido.
+PT: E, mesmo assim, já vislumbra um mundo que eu nem conheço.
+ST: ok
+
+@62 narracao id=8137 alinh=id
+JP: きっと、心細い思いをしたんだろうよ
+EN: Surely, she must feel disheartened.
+HB: Certamente, ela deve se sentir desanimada.
+ES: Seguramente, debe sentirse desanimada.
+PT: Com certeza deve ter se sentido desamparada.
+ST: ok
+
+@64 fala id=13049 locutor=京介 alinh=id
+JP: おまえ、あの時は『ただの人生経験』って言ってなかったか？
+EN: Kyousuke「At that time, didn't you say it was just a "life＿experience"?」
+HB: Kyousuke「Naquela ocasião, você não disse que era apenas uma＿"experiência de vida"?」
+ES: 「En ese momento, ¿no dijiste que era solo una «experiencia＿de vida»?」
+PT: Naquela hora, você não disse que era "só uma experiência de vida"?
+ST: ok
+
+@70 fala id=17338 locutor=沙織 alinh=id
+JP: ただの人生経験にしようと思っていた──
+EN: Saori「I thought it would just be a life experience.」
+HB: Saori「Achei que seria apenas uma experiência de vida.」
+ES: 「Pensé que solo sería una experiencia de vida.」
+PT: Eu pretendia que fosse só uma experiência de vida—
+ST: ok
+
+@76 fala id=17339 locutor=沙織 alinh=id
+JP: ──とでも、言うべきでしょうか
+EN: Saori「Even so, I should have said it.」
+HB: Saori「Mesmo assim, eu deveria ter dito isso.」
+ES: 「Aun así, debería haberlo dicho.」
+PT: —é o que eu deveria dizer, talvez.
+ST: ok
+
+@77 narracao id=8138 alinh=id
+JP: だったら、そんな寂しそうに笑うんじゃねーよ……
+EN: In that case, don't make such a sad smile...
+HB: Nesse caso, não faça um sorriso tão triste...
+ES: En ese caso, no pongas una sonrisa tan triste...
+PT: Então não sorri desse jeito tão triste...
+ST: ok
+
+@79 fala id=13050 locutor=京介 alinh=id
+JP: つーか、お見合いってガチ話だったのか……
+EN: Kyousuke「You mean, that marriage interview is a serious＿thing...?」
+HB: Kyousuke「Quer dizer que aquela entrevista de casamento é＿coisa séria...?」
+ES: 「¿Quieres decir que esa entrevista de matrimonio es algo＿serio...?」
+PT: Aliás, o encontro arranjado era pra valer, então...
+ST: ok
+
+@81 fala id=17340 locutor=沙織 alinh=id
+JP: ガチもガチも大真面目でござる
+EN: Saori「Really really very serious.」
+HB: Saori「Realmente muito sério.」
+ES: 「Muy, muy seria.」
+PT: Pra valer, e com toda a seriedade do mundo.
+ST: ok
+
+@82 fala id=13051 locutor=京介 alinh=id
+JP: でも、たかがお見合いだろ？
+EN: Kyousuke「But, it was only a marriage interview, right?」
+HB: Kyousuke「Mas, foi apenas uma entrevista de casamento,＿certo?」
+ES: 「Pero, solo fue una entrevista de matrimonio, ¿verdad?」
+PT: Mas é só um encontro arranjado, né?
+ST: ok
+
+@83 fala id=13052 locutor=京介 alinh=id
+JP: 身を固めるってわけじゃねーし、断っちまえばなんとかなるんじゃ……
+EN: Kyousuke「It's not like you have to settle down; if you end up＿rejecting it, it'll work out...」
+HB: Kyousuke「Não é como se você tivesse que se acomodar, se você＿acabar rejeitando, vai dar certo...」
+ES: 「No es como si tuvieras que sentar cabeza; si terminas＿rechazándola, se resolverá...」
+PT: Não quer dizer que você vai se casar; se recusar, dá tudo certo, não dá...?
+ST: ok
+
+@89 fala locutor=沙織 alinh=seq
+JP: ……………………
+EN: Saori「............」
+HB: Saori「............」
+ES: 「............」
+PT: ........................
+ST: ok
+
+@90 fala id=13053 locutor=京介 alinh=id
+JP: え、なにその沈黙
+EN: Kyousuke「Eh, what's with the silence?」
+HB: Kyousuke「Eh, por que o silêncio?」
+ES: 「Eh, ¿qué pasa con ese silencio?」
+PT: Hã, que silêncio é esse?
+ST: ok
+
+@91 fala id=17341 locutor=沙織 alinh=id
+JP: 実は──
+EN: Saori「Actually...」
+HB: Saori「Na verdade...」
+ES: 「En realidad...」
+PT: Na verdade—
+ST: ok
+
+@92 fala id=17342 locutor=沙織 alinh=id
+JP: 両親の面目を潰すわけにはいかず、婚約……した……でござる
+EN: Saori「I have to uphold the honor of my parents, so... I'm...＿getting engaged.」
+HB: Saori「Tenho que defender a honra dos meus pais, então...＿estou... ficando noiva.」
+ES: 「Tengo que mantener el honor de mis padres, así que... me...＿voy a comprometer.」
+PT: não podendo manchar a reputação dos meus pais, eu... fiquei... noiva.
+ST: ok
+
+@93 fala id=13054 locutor=京介 alinh=id
+JP: ……………………マジでおじゃるか
+EN: Kyousuke「...............Are thou serious?」
+HB: Kyousuke「..............Você está falando sério?」
+ES: 「...............¿Estás hablando en serio?」
+PT: ..................Falas sério, vossa mercê?
+NT: おじゃる = fala de nobre da corte (paródia): 'vossa mercê'.
+ST: ok
+
+@99 fala id=17343 locutor=沙織 alinh=id
+JP: マジでおじゃる
+EN: Saori「I am serious.」
+HB: Saori「Eu estou sério.」
+ES: 「Lo digo en serio.」
+PT: Falo sério, vossa mercê.
+ST: ok
+
+@100 fala id=13055 locutor=京介 alinh=id
+JP: で、でも、まだ本決まりってわけじゃ……？
+EN: Kyousuke「B-But, nothing's finalized yet...?」
+HB: Kyousuke「M-Mas, nada está finalizado ainda...?」
+ES: 「P-Pero, ¿nada está finalizado todavía...?」
+PT: M-mas ainda não tá decidido de vez, né...?
+ST: ok
+
+@101 fala id=17344 locutor=沙織 alinh=id
+JP: ……もう、式場の予約まで済ませてしまったでござる
+EN: Saori「...Even the reservations for the ceremonial hall＿have been placed.」
+HB: Saori「...Até as reservas para o salão cerimonial foram＿feitas.」
+ES: 「...Incluso las reservas para la sala de ceremonias ya se han＿hecho.」
+PT: ......Até a reserva do salão da cerimônia já foi feita.
+ST: ok
+
+@102 fala id=13056 locutor=京介 alinh=id
+JP: …………マジかよ
+EN: Kyousuke「Seriously...?」
+HB: Kyousuke「Sério...?」
+ES: 「¿En serio...?」
+PT: ............Tá de brincadeira...
+ST: ok
+
+@108 fala id=17345 locutor=沙織 alinh=id
+JP: 京介氏……誠に言いにくいのでござるが……
+EN: Saori「Kyousuke-shi... It's really hard to say, but...」
+HB: Saori「Kyousuke-shi... É muito difícil dizer, mas...」
+ES: 「Kyousuke-shi... Es realmente difícil de decir, pero...」
+PT: Kyousuke-shi... é realmente difícil de dizer, mas...
+ST: ok
+
+@109 fala id=17346 locutor=沙織 alinh=id
+JP: 一つ、人生相談があるのでござる
+EN: Saori「I'd like to have this Life Consultation for once.」
+HB: Saori「Eu gostaria de ter esta Consulta de Vida pela＿primeira vez.」
+ES: 「Me gustaría tener esta Consulta de Vida por una vez.」
+PT: esta humilde pessoa precisa de um conselho de vida.
+NT: 人生相談 = 'conselho de vida' (bordão da série).
+ST: ok
+
+@110 narracao id=8139 alinh=id
+JP: 薄々予感はしていたことだが、ついに沙織にまで人生相談をされるとはなあ……
+EN: I had a little premonition about this, but I never＿expected even Saori would ask for a life＿consultation in the end...
+HB: Eu tive uma pequena premonição sobre isso,＿mas nunca esperei que Saori pedisse uma consulta＿de vida no final...
+ES: Tuve un pequeño presentimiento sobre esto, pero nunca＿esperé que incluso Saori terminara pidiendo una consulta＿de vida...
+PT: Eu já pressentia vagamente, mas quem diria que até a Saori ia me pedir um conselho de vida...
+ST: ok
+
+@111 fala id=13057 locutor=京介 alinh=id
+JP: おう。とりあえず話してみろ
+EN: Kyousuke「Okay. You'll have to explain this first.」
+HB: Kyousuke「Ok. Você terá que explicar isto primeiro.」
+ES: 「Está bien. Tendrás que explicar esto primero.」
+PT: Tá. Primeiro, me conta.
+ST: ok
+
+@112 fala id=17347 locutor=沙織 alinh=id
+JP: 実は、その婚約者からオタク趣味をやめるように言われましてな
+EN: Saori「Actually, my fiance said that he wanted me to drop＿my otaku hobby.」
+HB: Saori「Na verdade, meu noivo disse que queria que eu＿abandonasse meu hobby otaku.」
+ES: 「En realidad, mi prometido dijo que quería que dejara＿mi hobby otaku.」
+PT: Na verdade, o noivo me pediu para largar o hobby otaku.
+ST: ok
+
+@113 fala id=17348 locutor=沙織 alinh=id
+JP: 拙者もほとほと困っているのでござる
+EN: Saori「I too am kind of bothered by that.」
+HB: Saori「Também estou meio incomodada com isso.」
+ES: 「Yo también estoy un poco molesta por eso.」
+PT: E esta humilde pessoa está completamente sem saída.
+ST: ok
+
+@114 fala id=13058 locutor=京介 alinh=id
+JP: なるほどね……
+EN: Kyousuke「I see...」
+HB: Kyousuke「Entendo...」
+ES: 「Ya veo...」
+PT: Entendi...
+ST: ok
+
+@115 fala id=13059 locutor=京介 alinh=id
+JP: でも、おまえんちって結構裕福じゃなかったっけ？
+EN: Kyousuke「But your family is pretty wealthy, isn't it?」
+HB: Kyousuke「Mas sua família é muito rica, não é?」
+ES: 「Pero tu familia es bastante adinerada, ¿no?」
+PT: Mas a sua família não é bem rica?
+ST: ok
+
+@116 fala id=13060 locutor=京介 alinh=id
+JP: 趣味をやめろなんつー無茶な要求、断れねーの？
+EN: Kyousuke「Couldn't you just turn down the request to stop＿your hobby?」
+HB: Kyousuke「Você não poderia simplesmente recusar o pedido＿para interromper seu hobby?」
+ES: 「¿No podrías simplemente rechazar la petición de dejar＿tu hobby?」
+PT: Não dá pra recusar um pedido absurdo desses, de largar o hobby?
+ST: ok
+
+@117 fala id=17349 locutor=沙織 alinh=id
+JP: 今回のお見合い相手は、さる上場企業の御曹司の方
+EN: Saori「The person in this marriage interview is the son of＿a family who owns a big listed company.」
+HB: Saori「A pessoa nesta entrevista de casamento é filho＿de uma família que possui uma grande empresa＿listada.」
+ES: 「La persona de esta entrevista de matrimonio es el hijo de＿una familia dueña de una gran empresa que cotiza en bolsa.」
+PT: Desta vez, o pretendente do encontro arranjado é o herdeiro de uma certa empresa de capital aberto.
+ST: ok
+
+@118 fala id=17350 locutor=沙織 alinh=id
+JP: 会社での業務実績はすこぶる良く、人当たりも良いし、知性を感じさせる話術も魅力的で……
+EN: Saori「He's doing very well in his career, is very＿well-mannered, and his speech is＿intelligent-sounding and charming...」
+HB: Saori「Ele está indo muito bem em sua carreira, é muito＿bem-educado, e seu discurso é inteligente e＿charmoso...」
+ES: 「Le va muy bien en su carrera, es muy educado, y＿su discurso suena inteligente y encantador...」
+PT: Tem um desempenho excelente na empresa, é simpático e a conversa dele, que transmite inteligência, também é encantadora...
+ST: ok
+
+@119 fala id=17351 locutor=沙織 alinh=id
+JP: しかも、将来的な年収は数十億になるとか……
+EN: Saori「Furthermore, his future annual income would be＿tens of millions.」
+HB: Saori「Além disso, sua renda anual futura seria de dezenas＿de milhões.」
+ES: 「Además, su ingreso anual futuro sería de decenas＿de millones.」
+PT: E, ainda por cima, dizem que a renda anual dele vai chegar a bilhões...
+ST: ok
+
+@120 fala id=13061 locutor=京介 alinh=id
+JP: うおおおお……マジかよ……！
+EN: Kyousuke「Whoa... That can't be real...!」
+HB: Kyousuke「Uau... Isso não pode ser real...!」
+ES: 「Guau... ¡Eso no puede ser real...!」
+PT: Uooooh... sério isso...!
+ST: ok
+
+@121 narracao id=8140 alinh=id
+JP: それってあれだろ？　一種の玉の輿ってやつだろ？
+EN: That's that, right? The one of a kind treasure?
+HB: É isso, certo? O tesouro único?
+ES: Eso es eso, ¿verdad? ¿El tesoro único en su tipo?
+PT: Isso é aquilo, né? Tipo tirar a sorte grande no casamento, né?
+NT: 玉の輿 = casar com alguém rico. Revisão: 'golpe do baú' (pejorativo, interesse calculista) → 'tirar a sorte grande no casamento'.
+ST: ok
+
+@122 narracao id=8141 alinh=id
+JP: つーか男の俺ですら、この好条件にドキドキするんだ
+EN: Even though I'm a man, those qualities are making＿my heart beat faster.
+HB: Embora eu seja um homem, essas qualidades estão＿fazendo meu coração bater mais rápido.
+ES: Aunque soy un hombre, esas cualidades están haciendo＿que mi corazón lata más rápido.
+PT: Aliás, se até eu, que sou homem, fico com o coração acelerado com condições tão boas,
+ST: ok
+
+@123 narracao id=8142 alinh=id
+JP: 女にとっちゃ、ストライクゾーンまっしぐらなんじゃねーの？
+EN: So wouldn't a woman rush straight for it?
+HB: Então uma mulher não correria direto para ele?
+ES: ¿Entonces no correría una mujer directo hacia ello?
+PT: pra uma mulher, isso não é bem no meio da zona de strike?
+ST: ok
+
+@124 fala id=17352 locutor=沙織 alinh=id
+JP: でも、歳は今年４０になるそうですぞ
+EN: Saori「But he's almost 40.」
+HB: Saori「Mas ele tem quase 40.」
+ES: 「Pero él tiene casi 40.」
+PT: Mas dizem que ele faz 40 anos este ano.
+ST: ok
+
+@125 fala id=13062 locutor=京介 alinh=id
+JP: ギリギリアウトじゃねーか！
+EN: Kyousuke「That's the bit that rules out everything!」
+HB: Kyousuke「Essa é a parte que exclui tudo!」
+ES: 「¡Eso es lo que lo descarta todo!」
+PT: Aí já foi pra fora, por pouco!
+ST: ok
+
+@127 fala id=17353 locutor=沙織 alinh=id
+JP: 恋愛に歳の差は関係ないと……
+EN: Saori「Age doesn't matter in love...」
+HB: Saori「A idade não importa no amor...」
+ES: 「La edad no importa en el amor...」
+PT: No amor, a diferença de idade não importa...
+ST: ok
+
+@128 fala id=13063 locutor=京介 alinh=id
+JP: いや、そうかもしんねーけどさ
+EN: Kyousuke「That may be true, but...」
+HB: Kyousuke「Isso pode ser verdade, mas...」
+ES: 「Eso puede ser cierto, pero...」
+PT: Não, até pode ser, mas...
+ST: ok
+
+@129 fala id=13064 locutor=京介 alinh=id
+JP: だって、お見合いだろ？　愛も恋も始まってねーじゃん
+EN: Kyousuke「But this is an marriage interview, right? Any＿affection and love haven't even started.」
+HB: Kyousuke「Mas esta é uma entrevista de casamento, certo?＿Qualquer carinho e amor ainda nem começou.」
+ES: 「Pero esto es una entrevista de matrimonio, ¿verdad?＿Cualquier afecto y amor ni siquiera han comenzado.」
+PT: É encontro arranjado, né? Nem amor, nem paixão começou ainda.
+ST: ok
+
+@130 fala id=17354 locutor=沙織 alinh=id
+JP: それでも、両親の面子があるため話を受けるしかなかったのでござる
+EN: Saori「Still, I have to accept for the sake of my parents'＿honor.」
+HB: Saori「Ainda assim, tenho que aceitar pelo bem da honra＿de meus pais.」
+ES: 「Aun así, tengo que aceptar por el honor de mis padres.」
+PT: Mesmo assim, por causa da honra dos meus pais, não tive escolha a não ser aceitar a proposta.
+ST: ok
+
+@131 narracao id=8143 alinh=id
+JP: 両親の面子、か……
+EN: Parents' honor, huh...
+HB: Honra dos pais, hein...
+ES: El honor de los padres, huh...
+PT: A honra dos pais, é...
+ST: ok
+
+@132 narracao id=8145 alinh=id
+JP: 俺にはよくわかんねー世界だけど、沙織には沙織の家の事情ってもんがあんだろ
+EN: It isn't a world I'm familiar with; for Saori, it's a＿family matter.
+HB: Não é um mundo que eu conheça para Saori,＿é um assunto de família.
+ES: No es un mundo que me sea familiar; para Saori, es un asunto＿de familia.
+PT: É um mundo que eu não entendo direito, mas a Saori tem lá as circunstâncias da família dela.
+ST: ok
+
+@141 fala id=17355 locutor=沙織 alinh=id
+JP: 彼からは『すべてのオタクグッズを処分してくれ』と、言われたのでござるが……
+EN: Saori「He told me to dispose of all my otaku goods, but...」
+HB: Saori「Ele me disse para me desfazer de todos os meus＿bens otaku, mas...」
+ES: 「Me dijo que me deshiciera de todos mis artículos otaku,＿pero...」
+PT: Ele me disse para "me desfazer de todos os produtos otaku", mas...
+ST: ok
+
+@143 fala id=17356 locutor=沙織 alinh=id
+JP: どうしても、思い出が詰まった宝物たちを手放すことができませんでした
+EN: Saori「No matter what, I couldn't bear to throw away the＿treasures filled with memories.」
+HB: Saori「Não importa o que aconteça, eu não suportaria＿jogar fora os tesouros cheios de memórias.」
+ES: 「De ninguna manera, no pude soportar tirar los tesoros＿llenos de recuerdos.」
+PT: de jeito nenhum consegui abrir mão dos tesouros repletos de lembranças.
+ST: ok
+
+@144 fala id=13065 locutor=京介 alinh=id
+JP: それで俺や桐乃にグッズを渡したのか？
+EN: Kyousuke「Because of that, you passed those goods to Kirino＿and me?」
+HB: Kyousuke「Por causa disso, você passou essas mercadorias＿para Kirino e para mim?」
+ES: 「¿Por eso, le pasaste esos artículos a Kirino y a mí?」
+PT: Foi por isso que você passou os produtos pra mim e pra Kirino?
+ST: ok
+
+@150 fala id=17357 locutor=沙織 alinh=id
+JP: はい……
+EN: Saori「Yes...」
+HB: Saori「Sim...」
+ES: 「Sí...」
+PT: Sim...
+ST: ok
+
+@151 fala id=17358 locutor=沙織 alinh=id
+JP: 京介氏やきりりん氏なら、拙者の思いを託せると思いました故──
+EN: Saori「If it's Kyousuke-shi and Kiririn-shi, I thought I could＿entrust my memories to you.」
+HB: Saori「Se for Kyousuke-shi e Kiririn-shi, pensei que＿poderia confiar minhas memórias a você.」
+ES: 「Si es Kyousuke-shi y Kiririn-shi, pensé que podría confiarles＿mis recuerdos.」
+PT: Pensei que, a Kyousuke-shi e a Kiririn-shi, eu poderia confiar os meus sentimentos—
+ST: ok
+
+@157 fala id=17359 locutor=沙織 alinh=id
+JP: ですが、お二人を戸惑わせるようなことをして今でも申し訳ないと思っているでござる
+EN: Saori「However, I'm really sorry for causing both of you＿trouble.」
+HB: Saori「No entanto, sinto muito por causar problemas a＿vocês dois.」
+ES: 「Sin embargo, realmente lamento haberles causado＿problemas a ambos.」
+PT: Porém, até agora lamento ter feito algo que deixou vocês dois confusos.
+ST: ok
+
+@158 fala id=13066 locutor=京介 alinh=id
+JP: いや、俺たちを信頼してくれてたってことだろ？
+EN: Kyousuke「Nope, you did it because you trusted us, right?」
+HB: Kyousuke「Não, você fez isso porque confiou em nós, certo?」
+ES: 「No, lo hiciste porque confías en nosotros, ¿verdad?」
+PT: Não, isso quer dizer que você confiou na gente, né?
+ST: ok
+
+@159 fala id=13067 locutor=京介 alinh=id
+JP: そういうのは迷惑とか思わねーからさ
+EN: Kyousuke「Then it isn't considered a bother.」
+HB: Kyousuke「Então não é considerado um incômodo.」
+ES: 「Entonces no se considera una molestia.」
+PT: Uma coisa dessas eu não acho que seja incômodo.
+ST: ok
+
+@161 fala id=17360 locutor=沙織 alinh=id
+JP: ……かたじけない
+EN: Saori「...I am very grateful.」
+HB: Saori「...Estou muito agradecida.」
+ES: 「...Estoy muy agradecida.」
+PT: ......Sou-lhe grata.
+ST: ok
+
+@162 fala id=13068 locutor=京介 alinh=id
+JP: だが、婚約については……
+EN: Kyousuke「But, regarding the engagement...」
+HB: Kyousuke「Mas, em relação ao noivado...」
+ES: 「Pero, con respecto al compromiso...」
+PT: Mas, quanto ao noivado...
+ST: ok
+
+@163 fala id=13069 locutor=京介 alinh=id
+JP: 悪いけど、こればっかりは何も言えねえ
+EN: Kyousuke「I'm sorry, but I can't say anything about it.」
+HB: Kyousuke「Sinto muito, mas não posso dizer nada sobre isso.」
+ES: 「Lo siento, pero no puedo decir nada al respecto.」
+PT: foi mal, mas sobre isso eu não posso dizer nada.
+ST: ok
+
+@165 narracao id=8146 alinh=id
+JP: 婚約ともなると、当人同士の話になっちまうからな
+EN: If they are engaged, then it's an issue between the＿two.
+HB: Se eles estão noivos, então é um problema＿entre os dois.
+ES: Si están comprometidos, entonces es un problema entre＿los dos.
+PT: Noivado já é assunto entre os dois envolvidos.
+ST: ok
+
+@166 narracao id=8147 alinh=id
+JP: 幾ら信頼されているからと言って、俺は部外者だ。でしゃばっていい話じゃねえ
+EN: No matter how much she trusts me, I'm an outsider.＿It's not good to intrude.
+HB: Não importa o quanto ela confie em mim, sou um＿estranho. Não é bom se intrometer.
+ES: No importa cuánto confíe en mí, soy un extraño. No es bueno＿entrometerme.
+PT: Por mais que ela confie em mim, eu sou de fora. Não é coisa em que eu deva me intrometer.
+ST: ok
+
+@167 narracao id=8148 alinh=id
+JP: こういうことは、お互いの意思主張で決めることだろ
+EN: This should be a matter of mutual agreement.
+HB: Isso deve ser uma questão de acordo mútuo.
+ES: Esto debería ser un asunto de mutuo acuerdo.
+PT: Isso é algo que se decide com cada um dizendo o que quer.
+ST: ok
+
+@170 fala id=13070 locutor=京介 alinh=id
+JP: だが、仮にも将来を約束し、生涯を添い遂げる伴侶の趣味を全否定するっつーのは納得できねえ
+EN: Kyousuke「But, even after getting married, completely＿rejecting your lifelong partner's hobby is something＿that I can't accept.」
+HB: Kyousuke「Mas, mesmo depois de se casar, rejeitar＿completamente o hobby de seu companheiro de vida＿é algo que eu não posso aceitar.」
+ES: 「Pero, incluso después de casarse, rechazar por completo＿el hobby de tu compañero de vida es algo que no puedo＿aceptar.」
+PT: Mas rejeitar por completo o hobby da companheira com quem se promete o futuro e se passa a vida inteira... isso eu não aceito.
+ST: ok
+
+@172 fala id=17361 locutor=沙織 alinh=id
+JP: 京介氏……？
+EN: Saori「Kyousuke-shi...?」
+HB: Saori「Kyousuke-shi...?」
+ES: 「¿Kyousuke-shi...?」
+PT: Kyousuke-shi...?
+ST: ok
+
+@173 fala id=13071 locutor=京介 alinh=id
+JP: 結婚……だぞ？
+EN: Kyousuke「It's marriage... right?」
+HB: Kyousuke「É casamento... certo?」
+ES: 「Es matrimonio... ¿verdad?」
+PT: É... casamento, sabia?
+ST: ok
+
+@174 fala id=13072 locutor=京介 alinh=id
+JP: 生半可な気持ちで付き合うのとは訳が違う
+EN: Kyousuke「It's completely different from a casual date.」
+HB: Kyousuke「É completamente diferente de um encontro casual.」
+ES: 「Es completamente diferente de una cita casual.」
+PT: É bem diferente de namorar por namorar.
+ST: ok
+
+@175 fala id=13073 locutor=京介 alinh=id
+JP: おまえはこれから一生、旦那のいいなりになって生きるつもりか？
+EN: Kyousuke「Do you plan to live the rest of your life as dictated＿by your husband?」
+HB: Kyousuke「Você planeja viver o resto de sua vida conforme＿ditado por seu marido?」
+ES: 「¿Planeas vivir el resto de tu vida como lo dicte tu esposo?」
+PT: Você pretende passar o resto da vida fazendo tudo o que o marido mandar?
+ST: ok
+
+@181 fala id=17362 locutor=沙織 alinh=id
+JP: それは……
+EN: Saori「That's...」
+HB: Saori「Isso...」
+ES: 「Eso es...」
+PT: Isso...
+ST: ok
+
+@187 fala id=17363 locutor=沙織 alinh=id
+JP: それは、やっぱり嫌でござる……！
+EN: Saori「That's something I definitely don't want...!」
+HB: Saori「Isso é algo que eu definitivamente não quero...!」
+ES: 「¡Eso es algo que definitivamente no quiero...!」
+PT: Isso, de fato, eu não quero...!
+ST: ok
+
+@188 fala id=13074 locutor=京介 alinh=id
+JP: なら決まりだ。沙織の宝を俺が受け取るわけにはいかねえ
+EN: Kyousuke「Then it's decided. I shouldn't be the one keeping＿your treasures.」
+HB: Kyousuke「Então está decidido. Eu não deveria ser o único a＿manter seus tesouros.」
+ES: 「Entonces está decidido. No debería ser yo quien guarde tus＿tesoros.」
+PT: Então tá decidido. Eu não posso aceitar os tesouros da Saori.
+ST: ok
+
+@189 fala id=13075 locutor=京介 alinh=id
+JP: その婚約者様とやらにおまえのオタク趣味を理解してもらおうぜ！
+EN: Kyousuke「You should have your fiance understand your otaku＿hobby!」
+HB: Kyousuke「Você deve fazer com que seu noivo entenda seu＿hobby otaku!」
+ES: 「¡Deberías hacer que tu prometido＿entienda tu hobby otaku!」
+PT: Vamos fazer esse tal senhor noivo entender o seu hobby otaku!
+ST: ok
+
+@205 fala id=17364 locutor=沙織 alinh=id
+JP: ん？　何か言いたそうな顔をしているでござるな？
+EN: Saori「Hmm? You look like you have something to say?」
+HB: Saori「Hum? Parece que você tem algo a dizer?」
+ES: 「¿Hmm? Parece que tienes algo que decir?」
+PT: Hm? Está com cara de quem quer dizer alguma coisa?
+ST: ok
+
+@206 fala id=13076 locutor=京介 alinh=id
+JP: そりゃ、言いたいことは山ほどあるけどよ……
+EN: Kyousuke「Well, I have a mountain full of them.」
+HB: Kyousuke「Bem, eu tenho uma montanha cheia deles.」
+ES: 「Bueno, tengo una montaña llena de ellos.」
+PT: Bom, coisa pra dizer eu tenho de monte...
+ST: ok
+
+@208 narracao id=8149 alinh=id
+JP: そういや、沙織は俺からの土産を断るときにも酷く悲しそうな顔をしていたっけ
+EN: Come to think of it, when Saori rejected my gifts,＿she looked really dejected.
+HB: Pensando bem, quando Saori rejeitou meus presentes,＿ela parecia realmente abatida.
+ES: Hablando de eso, cuando Saori rechazó mis regalos, se veía＿realmente abatida.
+PT: Falando nisso, quando a Saori recusou a minha lembrancinha, ela também fez uma cara muito triste.
+ST: ok
+
+@209 narracao id=8150 alinh=id
+JP: ──これからずっと、プラモを受け取ることはできないとかなんとか……
+EN: ...Surely from then on, it would be impossible to get＿more figures...
+HB: ...Com certeza dali em diante, seria impossível＿conseguir mais figuras...
+ES: ...Seguramente a partir de entonces, sería imposible conseguir＿más figuras...
+PT: —algo como nunca, jamais, poder receber o plastimodelo...
+ST: ok
+
+@210 narracao id=8151 alinh=id
+JP: あれって、お見合いがあったから出てきた言葉なのか？
+EN: Is that a result of the marriage interview?
+HB: Isso é resultado da entrevista de casamento?
+ES: ¿Es eso un resultado de la entrevista de matrimonio?
+PT: Será que aquilo foi por causa do encontro arranjado?
+ST: ok
+
+@211 narracao id=8152 alinh=id
+JP: 沙織は何かしらの覚悟をしている、ということなのか？
+EN: Did Saori come to a resolution of sorts?
+HB: Saori chegou a uma espécie de resolução?
+ES: ¿Saori llegó a una especie de resolución?
+PT: Quer dizer que a Saori tá decidida a alguma coisa?
+ST: ok
+
+@218 fala id=13077 locutor=京介 alinh=id
+JP: おまえが未来永劫叶わないとか言ってたのって……
+EN: Kyousuke「You said, a future that will never be granted...」
+HB: Kyousuke「Você disse, um futuro que nunca será concedido...」
+ES: 「Dijiste, un futuro que nunca se te concederá...」
+PT: Aquilo que você disse, de ser impossível por toda a eternidade...
+ST: ok
+
+@219 fala id=13078 locutor=京介 alinh=id
+JP: もしかして、このことなのか？
+EN: Kyousuke「Were you referring to this?」
+HB: Kyousuke「Você estava se referindo a isso?」
+ES: 「¿Te referías a esto?」
+PT: era sobre isso?
+ST: ok
+
+@221 fala id=17365 locutor=沙織 alinh=id
+JP: ……そのとおりです
+EN: Saori「Yes, I was.」
+HB: Saori「Sim, eu estava.」
+ES: 「Sí, me refería.」
+PT: ......Exatamente.
+ST: ok
+
+@222 fala id=17366 locutor=沙織 alinh=id
+JP: 実はお見合い相手から、オタク趣味を卒業するように言われました
+EN: Saori「I was told to leave my otaku hobby behind by my＿marriage prospect.」
+HB: Saori「Disseram-me para deixar meu hobby otaku para trás＿por causa de minha perspectiva de casamento.」
+ES: 「Me dijeron que dejara mi hobby otaku por mi pretendiente＿matrimonial.」
+PT: Na verdade, o pretendente me pediu para me formar do hobby otaku.
+NT: @229–@242 repetem @117–@130 (ramos diferentes).
+ST: ok
+
+@223 fala id=13079 locutor=京介 alinh=id
+JP: やっぱり……
+EN: Kyousuke「As I thought...」
+HB: Kyousuke「Como eu pensava...」
+ES: 「Como pensé...」
+PT: Eu sabia...
+ST: ok
+
+@229 fala id=17367 locutor=沙織 alinh=id
+JP: 今回のお見合い相手は、さる上場企業の御曹司の方
+EN: Saori「The person in this marriage interview is the son of＿a family who owns a big listed company.」
+HB: Saori「A pessoa nesta entrevista de casamento é filho de＿uma família que possui uma grande empresa listada.」
+ES: 「La persona de esta entrevista de matrimonio es el hijo de＿una familia dueña de una gran empresa que cotiza en bolsa.」
+PT: Desta vez, o pretendente do encontro arranjado é o herdeiro de uma certa empresa de capital aberto.
+ST: ok
+
+@230 fala id=17368 locutor=沙織 alinh=id
+JP: 会社での業務実績はすこぶる良く、人当たりも良いし、知性を感じさせる話術も魅力的で……
+EN: Saori「He's doing very well in his career, is very＿well-mannered, and his speech is＿intelligent-sounding and charming...」
+HB: Saori「Ele está indo muito bem em sua carreira, é muito＿bem-educado, e seu discurso é inteligente e＿charmoso...」
+ES: 「Le va muy bien en su carrera, es muy educado, y＿su discurso suena inteligente y encantador...」
+PT: Tem um desempenho excelente na empresa, é simpático e a conversa dele, que transmite inteligência, também é encantadora...
+ST: ok
+
+@231 fala id=17369 locutor=沙織 alinh=id
+JP: しかも、将来的な年収は数十億になるとか……
+EN: Saori「Furthermore, his future annual income would be＿tens of millions.」
+HB: Saori「Além disso, sua renda anual futura seria de dezenas＿de milhões.」
+ES: 「Además, su ingreso anual futuro sería de decenas＿de millones.」
+PT: E, ainda por cima, dizem que a renda anual dele vai chegar a bilhões...
+ST: ok
+
+@232 fala id=13080 locutor=京介 alinh=id
+JP: うおおおお……マジかよ……！
+EN: Kyousuke「Whoa... That can't be real...!」
+HB: Kyousuke「Uau... Isso não pode ser real...!」
+ES: 「Guau... ¡Eso no puede ser real...!」
+PT: Uooooh... sério isso...!
+ST: ok
+
+@233 narracao id=8153 alinh=id
+JP: それってあれだろ？　一種の玉の輿ってやつだろ？
+EN: That's that, right? The one of a kind treasure?
+HB: É isso, certo? O tesouro único?
+ES: Eso es eso, ¿verdad? ¿El tesoro único en su tipo?
+PT: Isso é aquilo, né? Tipo tirar a sorte grande no casamento, né?
+NT: 玉の輿 = casar com alguém rico. Revisão: 'golpe do baú' (pejorativo, interesse calculista) → 'tirar a sorte grande no casamento'.
+ST: ok
+
+@234 narracao id=8154 alinh=id
+JP: つーか男の俺ですら、この好条件にドキドキするんだ
+EN: Even though I'm a man, those qualities are making＿my heart beat faster.
+HB: Embora eu seja um homem, essas qualidades estão＿fazendo meu coração bater mais rápido.
+ES: Aunque soy un hombre, esas cualidades están haciendo＿que mi corazón lata más rápido.
+PT: Aliás, se até eu, que sou homem, fico com o coração acelerado com condições tão boas,
+ST: ok
+
+@235 narracao id=8156 alinh=id
+JP: 女にとっちゃ、ストライクゾーンまっしぐらなんじゃねーの？
+EN: So wouldn't a woman rush straight for it?
+HB: Então uma mulher não correria direto para ele?
+ES: ¿Entonces no correría una mujer directo hacia ello?
+PT: pra uma mulher, isso não é bem no meio da zona de strike?
+ST: ok
+
+@236 fala id=17370 locutor=沙織 alinh=id
+JP: でも、歳は今年４０になるそうですぞ
+EN: Saori「But he's almost 40.」
+HB: Saori「Mas ele tem quase 40.」
+ES: 「Pero él tiene casi 40.」
+PT: Mas dizem que ele faz 40 anos este ano.
+ST: ok
+
+@237 fala id=13081 locutor=京介 alinh=id
+JP: ギリギリアウトじゃねーか！
+EN: Kyousuke「That's the bit that rules out everything!」
+HB: Kyousuke「Essa é a parte que exclui tudo!」
+ES: 「¡Eso es lo que lo descarta todo!」
+PT: Aí já foi pra fora, por pouco!
+ST: ok
+
+@239 fala id=17371 locutor=沙織 alinh=id
+JP: 恋愛に歳の差は関係ないと……
+EN: Saori「Age doesn't matter in love...」
+HB: Saori「A idade não importa no amor...」
+ES: 「La edad no importa en el amor...」
+PT: No amor, a diferença de idade não importa...
+ST: ok
+
+@240 fala id=13082 locutor=京介 alinh=id
+JP: いや、そうかもしんねーけどさ
+EN: Kyousuke「That may be true, but...」
+HB: Kyousuke「Isso pode ser verdade, mas...」
+ES: 「Eso puede ser cierto, pero...」
+PT: Não, até pode ser, mas...
+ST: ok
+
+@241 fala id=13083 locutor=京介 alinh=id
+JP: だって、お見合いだろ？　愛も恋も始まってねーじゃん
+EN: Kyousuke「But this is an marriage interview, right? Any＿affection and love haven't even started.」
+HB: Kyousuke「Mas esta é uma entrevista de casamento, certo?＿Qualquer carinho e amor ainda nem começou.」
+ES: 「Pero esto es una entrevista de matrimonio, ¿verdad?＿Cualquier afecto y amor ni siquiera han comenzado.」
+PT: É encontro arranjado, né? Nem amor, nem paixão começou ainda.
+ST: ok
+
+@242 fala id=17372 locutor=沙織 alinh=id
+JP: それでも、両親の面子があるため話を受けるしかなかったのでござる
+EN: Saori「Still, I have to accept for the sake of my parents'＿honor.」
+HB: Saori「Ainda assim, tenho que aceitar pelo bem da honra＿de meus pais.」
+ES: 「Aun así, tengo que aceptar por el honor de mis padres.」
+PT: Mesmo assim, por causa da honra dos meus pais, não tive escolha a não ser aceitar a proposta.
+ST: ok
+
+@247 narracao id=8157 alinh=id
+JP: 沙織は息をするのも辛そうに、俯いて黙り込んでしまった
+EN: Saori fell silent with a painful sigh.
+HB: Saori caiu em silêncio com um suspiro doloroso.
+ES: Saori cayó en silencio con un suspiro de dolor.
+PT: Como se até respirar doesse, a Saori baixou a cabeça e se calou.
+ST: ok
+
+@248 narracao id=8158 alinh=id
+JP: ここで俺は、ある一つの可能性に辿りつく
+EN: This is where I reached a possibility.
+HB: Foi aqui que cheguei a uma possibilidade.
+ES: Aquí es donde llegué a una posibilidad.
+PT: Aí, eu chego a uma possibilidade.
+ST: ok
+
+@249 narracao id=8159 alinh=id
+JP: 沙織は、お見合い相手が現れたことによって、本当に好きな相手と結ばれないと嘆いているのでは？
+EN: Due to the appearance of her marriage prospect,＿Saori grieves the fact that she won't be able to＿marry the one she really loves?
+HB: Devido à aparência de sua perspectiva de casamento,＿Saori lamenta o fato de não poder se casar com＿quem ela realmente ama?
+ES: ¿Debido a la aparición de su pretendiente matrimonial, Saori＿lamenta el hecho de que no podrá casarse con quien＿realmente ama?
+PT: Será que a Saori está sofrendo porque, com o aparecimento do pretendente, não vai poder ficar com quem ama de verdade?
+ST: ok
+
+@250 narracao id=8160 alinh=id
+JP: だからこそ、沙織は今まで俺に頑なに、内情を打ち明けまいとしているんじゃ？
+EN: And thus, she stubbornly refused to confide to me＿about those private circumstances?
+HB: E assim, ela teimosamente se recusou a confiar＿em mim sobre essas circunstâncias privadas?
+ES: ¿Y por eso, se negó obstinadamente a confiarme esas＿circunstancias privadas?
+PT: Será que é justamente por isso que a Saori se recusou, teimosa, a me contar o que se passava?
+ST: ok
+
+@255 fala id=17373 locutor=沙織 alinh=id
+JP: ──と、たまにはこういう冗談も面白いでござろう！
+EN: Saori「Well, that kind of joke is interesting from time to＿time!」
+HB: Saori「Bem, esse tipo de piada é interessante de vez em＿quando!」
+ES: 「¡Bueno, ese tipo de broma es＿interesante de vez en cuando!」
+PT: —e, de vez em quando, uma piada assim também tem graça, não é?
+NT: @255 aparece num ramo diferente (a Saori diz que era piada).
+ST: ok
+
+@257 fala id=13084 locutor=京介 alinh=id
+JP: ちくしょう！　まるで現代のロミオとジュリエットじゃねーか！
+EN: Kyousuke「Damn it! That's like a modern day Romeo and Juliet!」
+HB: Kyousuke「Caramba! Isso é como um Romeu e Julieta moderno!」
+ES: 「¡Maldición! ¡Eso es como un Romeo y Julieta moderno!」
+PT: Droga! Isso é um Romeu e Julieta dos tempos modernos!
+ST: ok
+
+@259 fala id=17374 locutor=沙織 alinh=id
+JP: …………は？
+EN: Saori「......Huh?」
+HB: Saori「......Hã?」
+ES: 「......¿Huh?」
+PT: ............Hã?
+ST: ok
+
+@261 fala id=17375 locutor=沙織 alinh=id
+JP: えーと、京介氏……？　つかぬことをお聞きしますが……
+EN: Saori「Err, Kyousuke-shi...? It's an abrupt question, but...」
+HB: Saori「Err, Kyousuke-shi...? É uma pergunta abrupta,＿mas...」
+ES: 「Em, ¿Kyousuke-shi...? Es una pregunta abrupta, pero...」
+PT: Hã, Kyousuke-shi...? Perdoe a pergunta repentina, mas...
+ST: ok
+
+@267 fala id=17376 locutor=沙織 alinh=id
+JP: 今の話を聞いて、いったいどこからロミオとジュリエットが出てきたでござるか？
+EN: Saori「Listening to the conversation, just where did you＿pull that Romeo and Juliet from?」
+HB: Saori「Ouvindo a conversa, de onde você tirou aquele＿Romeu e Julieta?」
+ES: 「Escuchando la conversación, ¿de dónde sacaste ese Romeo＿y Julieta?」
+PT: ouvindo esta conversa, de onde, afinal, saiu Romeu e Julieta?
+ST: ok
+
+@268 fala id=13085 locutor=京介 alinh=id
+JP: いや、何も言わずとも俺にはわかっている
+EN: Kyousuke「No, you don't have to say anything, I understand.」
+HB: Kyousuke「Não, você não precisa dizer nada, eu entendo.」
+ES: 「No, no tienes que decir nada, lo entiendo.」
+PT: Não, não precisa dizer nada, eu entendo.
+ST: ok
+
+@269 fala id=13086 locutor=京介 alinh=id
+JP: とりあえず俺に任せておけ。要はおまえがお見合いを失敗すりゃいいんだろ？
+EN: Kyousuke「Leave it to me for now. You just have to fail the＿marriage interview, right?」
+HB: Kyousuke「Deixe comigo por enquanto. Você apenas tem que＿falhar na entrevista de casamento, certo?」
+ES: 「Déjalo por mí por ahora. Solo tienes que fallar la entrevista＿de matrimonio, ¿verdad?」
+PT: Por ora, deixa comigo. Resumindo, é só fazer esse encontro arranjado dar errado, né?
+NT: Revisão: お見合いを失敗すりゃいい = fazer o encontro fracassar ('se dar mal' sugeria prejuízo para ela).
+ST: ok
+
+@275 fala id=17377 locutor=沙織 alinh=id
+JP: きょ、京介氏！　声が大きい！
+EN: Saori「Kyou-Kyousuke-shi! Your voice is too loud!」
+HB: Saori「Kyou-Kyousuke-shi! Sua voz é muito alta!」
+ES: 「¡Kyou-Kyousuke-shi! ¡Tu voz es demasiado alta!」
+PT: Kyo-Kyousuke-shi! A voz está alta!
+ST: ok
+
+@276 fala id=13087 locutor=京介 alinh=id
+JP: これが黙っていられるかってんだ！
+EN: Kyousuke「Do you think I can stay silent about this?!」
+HB: Kyousuke「Você acha que posso ficar calado sobre isso?!」
+ES: 「¿Crees que puedo quedarme callado sobre esto?!」
+PT: E como é que eu vou ficar quieto!?
+ST: ok
+
+@277 fala id=13088 locutor=京介 alinh=id
+JP: 沙織はお見合い相手が好きなのか？　愛してるのか？
+EN: Kyousuke「Do you like this marriage prospect? Do you love＿him?!」
+HB: Kyousuke「Você gosta dessa perspectiva de casamento?＿Você o ama?!」
+ES: 「¿Te gusta este pretendiente matrimonial? ¡¿Lo amas?!」
+PT: Você gosta do pretendente? Você ama ele?
+ST: ok
+
+@279 fala id=17378 locutor=沙織 alinh=id
+JP: それは……
+EN: Saori「That's...」
+HB: Saori「Isso...」
+ES: 「Eso es...」
+PT: Isso...
+ST: ok
+
+@280 fala id=13089 locutor=京介 alinh=id
+JP: よし、決定だ。今からそいつのところに案内してくれ
+EN: Kyousuke「Okay, it's decided. Now guide me this guy's house.」
+HB: Kyousuke「Ok, está decidido. Agora me guie até a casa＿desse cara.」
+ES: 「Está bien, está decidido. Ahora guíame a la casa de este＿tipo.」
+PT: Pronto, tá decidido. Me leva agora até esse cara.
+ST: ok
+
+@282 fala id=17379 locutor=沙織 alinh=id
+JP: ええ！？
+EN: Saori「Eeeh?!」
+HB: Saori「Eeeh?!」
+ES: 「¿Eeeh?!」
+PT: Hã!?
+ST: ok
+
+@299 fala id=13090 locutor=京介 alinh=id
+JP: だがな、沙織。結婚だぞ？
+EN: Kyousuke「But, Saori. It's marriage, right?」
+HB: Kyousuke「Mas, Saori. É um casamento, certo?」
+ES: 「Pero, Saori. Es matrimonio, ¿verdad?」
+PT: Mas, Saori, é casamento, sabia?
+ST: ok
+
+@300 fala id=13091 locutor=京介 alinh=id
+JP: ただ、付き合うってだけじゃねーんだ
+EN: Kyousuke「It's not just going out with someone.」
+HB: Kyousuke「Não é só sair com alguém.」
+ES: 「No es solo salir con alguien.」
+PT: Não é só namorar.
+ST: ok
+
+@302 fala id=17380 locutor=沙織 alinh=id
+JP: それは……承知の上でござる
+EN: Saori「This... is deliberate.」
+HB: Saori「Isso... é deliberado.」
+ES: 「Esto... es deliberado.」
+PT: Isso... eu sei muito bem.
+NT: EN errou ('deliberate'); JP 承知の上 = estou ciente.
+ST: ok
+
+@304 fala id=13092 locutor=京介 alinh=id
+JP: おまえはこれから一生、旦那の言うことを聞いてメイドみたいに生きるつもりか？
+EN: Kyousuke「Do you mean that you intend to live the rest of your＿life as a maid listening to the orders of her master?」
+HB: Kyousuke「Quer dizer que pretende viver o resto de sua vida＿como uma criada ouvindo as ordens de seu mestre?」
+ES: 「¿Quieres decir que pretendes vivir el resto de tu vida como＿una criada escuchando las órdenes de su amo?」
+PT: Você pretende passar a vida inteira obedecendo ao marido, feito uma empregada?
+ST: ok
+
+@305 fala id=13093 locutor=京介 alinh=id
+JP: 自分の気持ちに嘘ついて、親のために人生をふいにしちまうのか？
+EN: Kyousuke「Are you going to lie about your feelings and blow＿your life for your parents' sake?」
+HB: Kyousuke「Você vai mentir sobre seus sentimentos e estragar＿sua vida por causa de seus pais?」
+ES: 「¿Vas a mentir sobre tus sentimientos y arruinar tu vida＿por el bien de tus padres?」
+PT: Vai mentir pros seus próprios sentimentos e jogar a vida fora pelos seus pais?
+ST: ok
+
+@306 fala id=13094 locutor=京介 alinh=id
+JP: おまえの人生、それでいいのか！？
+EN: Kyousuke「Are you fine with such a life?!」
+HB: Kyousuke「Você está bem com essa vida?!」
+ES: 「¿Estás bien con una vida así?!」
+PT: A sua vida, você tá bem com isso!?
+ST: ok
+
+@313 fala id=17381 locutor=沙織 alinh=id
+JP: それは……それは呑めない条件でござる！
+EN: Saori「I... I can't accept those conditions!」
+HB: Saori「Eu... eu não posso aceitar essas condições!」
+ES: 「Yo... ¡No puedo aceptar esas condiciones!」
+PT: Isso... essa é uma condição que não posso aceitar!
+ST: ok
+
+@314 fala id=13095 locutor=京介 alinh=id
+JP: なら決まりだ
+EN: Kyousuke「Then it's decided!」
+HB: Kyousuke「Então está decidido!」
+ES: 「¡Entonces está decidido!」
+PT: Então tá decidido.
+ST: ok
+
+@315 fala id=13096 locutor=京介 alinh=id
+JP: おまえの宝は、やっぱ受け取ることはできねえ
+EN: Kyousuke「In the end, I can't accept your treasure.」
+HB: Kyousuke「No fim, não posso aceitar seu tesouro.」
+ES: 「Al final, no puedo aceptar tu tesoro.」
+PT: Os seus tesouros, eu não posso aceitar mesmo.
+ST: ok
+
+@316 fala id=13097 locutor=京介 alinh=id
+JP: その婚約者様とやらにオタク趣味をわかってもらおうぜ！
+EN: Kyousuke「He'll have to understand about your otaku hobby!」
+HB: Kyousuke「Ele vai ter que entender sobre o seu hobby otaku!」
+ES: 「¡Él tendrá que entender tu hobby otaku!」
+PT: Vamos fazer esse tal senhor noivo entender o hobby otaku!
+ST: ok
+
+@327 fala id=13098 locutor=京介 alinh=id
+JP: これから未来永劫、オタク趣味を封じて生きるつもりかよ！？
+EN: Kyousuke「Do you plan to live the rest of your life while sealing＿your otaku hobby away?!」
+HB: Kyousuke「Você planeja viver o resto de sua vida enquanto＿sela seu hobby otaku?!」
+ES: 「¿Planeas vivir el resto de tu vida＿sellando tu hobby otaku?!」
+PT: Você pretende viver daqui pra frente, por toda a eternidade, trancando o hobby otaku!?
+ST: ok
+
+@329 fala id=17382 locutor=沙織 alinh=id
+JP: …………はい
+EN: Saori「Yes...」
+HB: Saori「Sim...」
+ES: 「Sí...」
+PT: ............Sim.
+ST: ok
+
+@330 narracao id=8161 alinh=id
+JP: 『はい』って……。本当にそれでいいのか？
+EN: "Yes," you say... Is that really fine with you?
+HB: "Sim", você diz... Tudo bem para você?
+ES: «Sí», dices... ¿Eso está realmente bien para ti?
+PT: "Sim"... Tem certeza de que é isso mesmo?
+ST: ok
+
+@331 fala id=13099 locutor=京介 alinh=id
+JP: おまえは自分の生き方をそんなに簡単に諦められるもんなのかよ
+EN: Kyousuke「Can you really give up on your way of life so easily?」
+HB: Kyousuke「Você pode realmente desistir do seu modo de vida＿tão facilmente?」
+ES: 「¿Puedes realmente renunciar a tu forma de vida tan＿fácilmente?」
+PT: Dá pra desistir assim, tão fácil, do seu jeito de viver?
+ST: ok
+
+@332 fala id=13100 locutor=京介 alinh=id
+JP: おまえにとってオタク趣味は、婚約者が現れたぐらいで捨てられるモンだったのか？
+EN: Kyousuke「Is the appearance of a marriage prospect enough＿for you to throw away your otaku hobby?」
+HB: Kyousuke「A aparência de uma perspectiva de casamento é＿suficiente para você jogar fora seu hobby otaku?」
+ES: 「¿Es suficiente la aparición de un pretendiente matrimonial＿para que tires tu hobby otaku?」
+PT: Pra você, o hobby otaku era coisa que se joga fora só porque apareceu um noivo?
+ST: ok
+
+@333 fala id=13101 locutor=京介 alinh=id
+JP: 桐乃や黒猫と出会ったきっかけを、捨てちまってもいのかよ！？
+EN: Kyousuke「Is it fine to throw away the trigger behind Kirino＿and Kuroneko's encounter?!」
+HB: Kyousuke「Vale a pena jogar fora o gatilho por trás do＿encontro de Kirino e Kuroneko?!」
+ES: 「¿Está bien tirar el detonante detrás del encuentro de Kirino＿y Kuroneko?!」
+PT: Tudo bem jogar fora aquilo que te fez conhecer a Kirino e a Kuroneko!?
+ST: ok
+
+@339 fala locutor=沙織 alinh=seq
+JP: …………
+EN: Saori「...」
+HB: Saori「...」
+ES: 「...」
+PT: ............
+NT: reaproveitado de DSAO_0000A@117
+ST: ok
+
+@340 fala id=13102 locutor=京介 alinh=id
+JP: 俯いて黙ったままじゃなんも伝わんねーよ
+EN: Kyousuke「Don't simply follow in silence with your head low.」
+HB: Kyousuke「Não siga simplesmente em silêncio com a cabeça＿baixa.」
+ES: 「No te limites a seguir en silencio con la cabeza baja.」
+PT: De cabeça baixa e calada, não dá pra entender nada.
+ST: ok
+
+@341 fala id=17383 locutor=沙織 alinh=id
+JP: でも……
+EN: Saori「But...」
+HB: Saori「Mas...」
+ES: 「Pero...」
+PT: Mas...
+NT: reaproveitado de DSAO_0026T@420
+ST: ok
+
+@342 fala id=13103 locutor=京介 alinh=id
+JP: これだけ言ってもわからんのか？
+EN: Kyousuke「Don't you understand after this?」
+HB: Kyousuke「Você não entende depois disso?」
+ES: 「¿No entiendes después de esto?」
+PT: Mesmo eu dizendo tudo isso, você não entende?
+ST: ok
+
+@344 fala id=13104 locutor=京介 alinh=id
+JP: なら、俺が直接言ってやる
+EN: Kyousuke「In that case, I'll say it directly.」
+HB: Kyousuke「Nesse caso, direi diretamente.」
+ES: 「En ese caso, lo diré directamente.」
+PT: Então eu mesmo vou dizer.
+ST: ok
+
+@351 fala id=17384 locutor=沙織 alinh=id
+JP: ええ！？
+EN: Saori「EEEH?!」
+HB: Saori「EEEH?!」
+ES: 「¡¿EEEH?!」
+PT: Hã!?
+ST: ok
+
+@352 fala id=13105 locutor=京介 alinh=id
+JP: 俺をその婚約者様とやらのところへ連れて行け。今すぐだ
+EN: Kyousuke「Take me to that marriage prospect's house. Right＿away.」
+HB: Kyousuke「Leve-me até a casa daquele potencial matrimonial.＿Imediatamente.」
+ES: 「Llévame a la casa de ese pretendiente matrimonial. Ahora＿mismo.」
+PT: Me leva até esse tal senhor noivo. Agora mesmo.
+ST: ok
+
+@358 fala id=17385 locutor=沙織 alinh=id
+JP: 京介氏！　それは無茶が過ぎるでござるよ！！
+EN: Saori「Kyousuke-shi! This is much too reckless!」
+HB: Saori「Kyousuke-shi! Isso é muito imprudente!」
+ES: 「¡Kyousuke-shi! ¡Esto es demasiado imprudente!」
+PT: Kyousuke-shi! Isso já é imprudência demais!!
+ST: ok
+
+@359 fala id=13106 locutor=京介 alinh=id
+JP: うるせえ！　思い立ったが吉日だ！
+EN: Kyousuke「Shush! Today, I made up my mind!」
+HB: Kyousuke「Silêncio! Hoje eu me decidi!」
+ES: 「¡Shhh! ¡Hoy, tomé una decisión!」
+PT: Cala a boca! Não se deixa pra amanhã o que se decide hoje!
+NT: 思い立ったが吉日 (provérbio).
+ST: ok
+
+@360 fala id=13107 locutor=京介 alinh=id
+JP: いざ、出陣じゃ！！
+EN: Kyousuke「Ready, GO!!」
+HB: Kyousuke「Pronto, vamos!」
+ES: 「Listos, ¡VAMOS!!」
+PT: Avante, à batalha!!
+ST: ok
+
+@366 fala id=17386 locutor=沙織 alinh=id
+JP: あ～～～～れ～～～～！！
+EN: Saori「THEEEEEEE-HECKKKKKK」
+HB: Saori「THEEEEEEE-HECKKKKKK」
+ES: 「¡QUEEEEEEÉÉ-EEEH」
+PT: Aaaaaai～～～～!!
+NT: あ～れ～ = grito clichê de jidaigeki (como em DSAO_0005A @154).
+ST: ok

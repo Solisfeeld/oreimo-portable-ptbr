@@ -1,0 +1,155 @@
+{
+ "execucao": "f11__GSEN_0011A_sem_record",
+ "iso_sha256": "501e8d7e5873230ec45172d516530369f480f29a3f334112cdb259446499f5c1",
+ "fim": "ate",
+ "duracao_s": 129.1,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-09_22:51:52; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-09_22:55:10",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [],
+ "escolhas": [],
+ "replicas": [],
+ "trilha": {
+  "_GSEN_0011A": [
+   13,
+   19,
+   20,
+   22,
+   23,
+   29,
+   33,
+   34,
+   40,
+   43,
+   46,
+   51,
+   55,
+   60,
+   61,
+   67,
+   68,
+   70,
+   71,
+   77,
+   79,
+   85,
+   86,
+   88,
+   89,
+   90,
+   92,
+   93,
+   99,
+   104,
+   105,
+   114,
+   115,
+   116,
+   122,
+   123,
+   124,
+   126,
+   127,
+   129,
+   130,
+   139,
+   140,
+   161,
+   163,
+   173,
+   174,
+   175,
+   180,
+   181,
+   190,
+   191,
+   284,
+   285
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 173,
+   "esq": 312,
+   "dir": 0,
+   "janela_1301": 172
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 174,
+   "esq": 312,
+   "dir": 0,
+   "janela_1301": 172
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 175,
+   "esq": 312,
+   "dir": 0,
+   "janela_1301": 172
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 180,
+   "esq": 312,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 181,
+   "esq": 312,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 190,
+   "esq": 318,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 191,
+   "esq": 318,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 284,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_GSEN_0011A",
+   "idx_jp": 279,
+   "tipo": "caixa_continuacao",
+   "blocos": [
+    279,
+    280
+   ],
+   "caixas": [
+    {
+     "bloco": 279,
+     "na_trilha": false,
+     "capturada": false
+    },
+    {
+     "bloco": 280,
+     "na_trilha": false,
+     "capturada": false
+    }
+   ]
+  }
+ ]
+}

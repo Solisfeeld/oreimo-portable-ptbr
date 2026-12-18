@@ -1,0 +1,127 @@
+--- ferramentas/oreimo_script.py (oficial)
++++ ferramentas/oreimo_script.py (experimental Fase 9)
+@@ -1,6 +1,9 @@
+ #!/usr/bin/env python3
+ """Biblioteca central do projeto Oreimo PT-BR: RES.DAT -> cenas -> OBJ -> blocos.
+ 
++CÓPIA EXPERIMENTAL (Fase 9) de ferramentas/oreimo_script.py — NÃO é o código oficial. Única mudança: o bloco 1301
++(todas as opções; contagem em falas) em build_obj/_remapear_1301. Diff: records_1301.diff.
++
+ Somente biblioteca padrão + oreimo_core (módulos vendorizados do projeto
+ espanhol, ver oreimo_core/ORIGEM.md). Documentação dos formatos: FORMATOS.md.
+ 
+@@ -16,7 +19,10 @@
+   (104/105/103/1600/1700 só existem na cena de depuração AASTARTPOINT.)
+ * Alguns blocos guardam ÍNDICES DE BLOCO (posição do bloco na lista):
+       702 @+6        destino de salto
+-      1301 @+14      início de janela (+18 = quantidade de blocos)
++      1301           janela de Record: u32 @+6 = n opções; opção k: @+10+12k Record,
++                     @+14+12k destino (índice de bloco), @+18+12k contagem = nº de FALAS
++                     após o 1301 em que a opção é aceita (0 = não oferecida); o salto ao
++                     destino ocorre ao fim dessas falas (confirmado na ISO JP, Fase 8)
+       1400 @+14,+18  início/fim de janela
+   Inserir/remover blocos exige remapear esses campos (feito em build_obj).
+ """
+@@ -50,7 +56,58 @@
+     702: (6,),
+     1400: (14, 18),
+ }
+-RANGE_FIELDS = {1301: (14, 18)}  # (início, quantidade)
++RANGE_FIELDS = {1301: (14, 18)}  # (início, quantidade) — mantido só por compatibilidade; o 1301 é tratado
++                                 # por _remapear_1301 (todas as opções; contagem em falas)
++FALA_TYPES = (100, 104)          # blocos que contam como fala na janela do 1301 (104 só em AASTARTPOINT)
++
++
++def _remapear_1301(raw: bytearray, new_i: int, blocks: list, m, orig_types: tuple, completo: bool) -> None:
++    """Remapeia TODAS as opções de um bloco 1301 já posicionado em new_i.
++
++    destino (+14+12k): m(destino), como os demais índices de bloco.
++    contagem (+18+12k) = nº de falas após o 1301 em que a opção é aceita (Fase 8):
++      0 continua 0;
++      c > 0: a janela original termina na c-ésima fala ORIGINAL após o 1301 (numeração orig_index, pelos tipos
++      originais em orig_types); a nova contagem é o nº de falas emitidas desde o 1301 até esse ponto, inclusive
++      continuações inseridas (orig_index None) e excluindo falas originais removidas. Blocos que não são fala
++      não contam. Sem orig_types (Obj montado à mão), vale a regra só-inserção e exige que nada tenha sido removido.
++    """
++    n = _u32(raw, 6)
++    if n < 1 or 10 + 12 * n > len(raw):
++        raise ValueError(f"1301 com nº de opções inválido: {n} (bloco de {len(raw)} bytes)")
++    i0 = blocks[new_i].orig_index
++    for k in range(n):
++        fd, fc = 14 + 12 * k, 18 + 12 * k
++        struct.pack_into("<I", raw, fd, m(_u32(raw, fd)))
++        c = _u32(raw, fc)
++        if not c:
++            continue
++        novo = 0
++        if orig_types and i0 is not None:
++            falas = [j for j in range(i0 + 1, len(orig_types)) if orig_types[j] in FALA_TYPES]
++            fim = falas[c - 1] if len(falas) >= c else len(orig_types) - 1
++            for bj in blocks[new_i + 1:]:
++                if bj.orig_index is not None and bj.orig_index > fim:
++                    break
++                if bj.type in FALA_TYPES:
++                    novo += 1
++            novo += max(0, c - len(falas))      # janela original além do fim da cena: preserva o excedente
++        else:
++            if not completo:
++                raise ValueError("contagem de 1301 sem orig_types e com blocos originais removidos: não suportado")
++            vistos = 0
++            for bj in blocks[new_i + 1:]:
++                if bj.type not in FALA_TYPES:
++                    continue
++                if bj.orig_index is not None:
++                    vistos += 1
++                    if vistos > c:
++                        break
++                novo += 1
++            if vistos < c:
++                novo += c - vistos
++        struct.pack_into("<I", raw, fc, novo)
++
+ 
+ DEBUG_SCENES = ("AASTARTPOINT",)
+ 
+@@ -77,6 +134,7 @@
+ class Obj:
+     header: bytes
+     blocks: list[Block] = field(default_factory=list)
++    orig_types: tuple = ()        # tipos dos blocos do OBJ lido (numeração orig_index); usado pelo 1301
+ 
+     def text_blocks(self, types=GAME_TEXT_TYPES):
+         return [(i, b) for i, b in enumerate(self.blocks) if b.type in types]
+@@ -110,6 +168,7 @@
+                 blk.msg_id = struct.unpack_from("<H", raw, 7)[0]
+         res.blocks.append(blk)
+         pos += blen
++    res.orig_types = tuple(b.type for b in res.blocks)
+     if pos != len(obj):
+         raise ValueError(f"OBJ tem {len(obj) - pos} bytes sobrando")
+     return res
+@@ -149,8 +208,9 @@
+         later = [k for k in remap if k > v]
+         return remap[min(later)] if later else len(o.blocks)
+ 
++    completo = set(range(n_orig)) <= remap.keys()   # nenhum bloco original removido
+     out = bytearray(o.header)
+-    for b in o.blocks:
++    for new_i, b in enumerate(o.blocks):
+         raw = b.raw
+         if b.type in TEXT_LAYOUT and b.dirty:
+             off, _ = TEXT_LAYOUT[b.type]
+@@ -159,13 +219,8 @@
+             raw = bytearray(raw)
+             for f in INDEX_FIELDS.get(b.type, ()):
+                 struct.pack_into("<I", raw, f, m(_u32(raw, f)))
+-            if b.type in RANGE_FIELDS:
+-                fs, fc = RANGE_FIELDS[b.type]
+-                start, cnt = _u32(raw, fs), _u32(raw, fc)
+-                ns = m(start)
+-                struct.pack_into("<I", raw, fs, ns)
+-                if cnt:
+-                    struct.pack_into("<I", raw, fc, m(start + cnt) - ns)
++            if b.type == 1301:
++                _remapear_1301(raw, new_i, o.blocks, m, getattr(o, "orig_types", ()), completo)
+             raw = bytes(raw)
+         out += raw
+     struct.pack_into("<I", out, 0, len(o.blocks))

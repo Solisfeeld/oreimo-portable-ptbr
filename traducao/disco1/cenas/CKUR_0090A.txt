@@ -1,0 +1,172 @@
+# CENA CKUR_0090A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・放課後の遭遇
+EN: Kuroneko Route · After School Encounter
+HB: Rota Kuroneko · Encontro Depois da Escola
+ES: Ruta de Kuroneko · Encuentro Después De La Escuela
+PT: Rota Kuroneko · Encontro depois da aula
+ST: ok
+
+@16 narracao id=7608 alinh=id
+JP: こ、今度こそ……！　昼休みは煮え湯を飲まされたからな……！
+EN: T-This time I must...! I was given a hard time during＿lunch break but this...!
+HB: D-Desta vez eu devo...! Foi difícil para mim＿durante a pausa para o almoço, mas isso...!
+ES: ¡E-Esta vez debo...! Me hicieron pasar un mal rato durante＿el descanso del almuerzo pero esto...!
+PT: D-desta vez...! Na hora do almoço, ela me fez de bobo...!
+ST: ok
+
+@17 narracao id=7610 alinh=id
+JP: 今度こそ決着をつけさせてもらうぜ、黒猫！
+EN: I'll definitely settle it this time, Kuroneko!
+HB: Eu definitivamente vou resolver isso desta vez,＿Kuroneko!
+ES: ¡Definitivamente lo resolveré esta vez, Kuroneko!
+PT: Desta vez a gente resolve isso, Kuroneko!
+ST: ok
+
+@19 narracao id=7611 alinh=id
+JP: どうせ教室に行ったって無駄だ。なら──
+EN: It's useless going to her classroom after all. In that＿case...
+HB: Afinal de contas, é inútil ir à sala de aula dela.＿Nesse caso...
+ES: Es inútil ir a su salón después de todo. En ese caso...
+PT: Ir até a sala dela não adianta. Então—
+ST: ok
+
+@20 fala id=11194 locutor=京介 alinh=id
+JP: 部室だ！
+EN: Kyousuke「The clubroom!」
+HB: Kyousuke「A sala do clube!」
+ES: 「¡El salón del club!」
+PT: A sala do clube!
+ST: ok
+
+@31 fala id=11195 locutor=京介 alinh=id
+JP: うむむむむ……
+EN: Kyousuke「Hmm...」
+HB: Kyousuke「Hmm...」
+ES: 「Hmm...」
+PT: Hmmmm...
+ST: ok
+
+@32 fala id=11196 locutor=京介 alinh=id
+JP: こねえし……黒猫……
+EN: Kyousuke「So she didn't come... Kuroneko...」
+HB: Kyousuke「Então ela não veio... Kuroneko...」
+ES: 「Así que no vino... Kuroneko...」
+PT: Não veio... a Kuroneko...
+ST: ok
+
+@33 fala id=11197 locutor=京介 alinh=id
+JP: くそ……こうなったら……
+EN: Kyousuke「Damn it... if it comes to this...」
+HB: Kyousuke「Droga... se chegar a isso...」
+ES: 「Maldición... si llega a esto...」
+PT: Droga... então...
+ST: ok
+
+@34 fala id=11198 locutor=京介 alinh=id
+JP: なあ、最近、五更って部活に来てる？
+EN: Kyousuke「Excuse me, did Gokou come for club activities＿recently?」
+HB: Kyousuke「Com licença, Gokou veio para as atividades do＿clube recentemente?」
+ES: 「Disculpe, ¿Gokou vino a las actividades del club＿recientemente?」
+PT: Escuta, a Gokou tem vindo ao clube ultimamente?
+ST: ok
+
+@35 fala id=18138 locutor=生徒 alinh=id
+JP: いえ……最近は、【部室】にも顔を出してませんが……
+EN: Student「Nope... She hasn't been appearing at the＿【Clubroom】 lately...」
+HB: Student「Não... Ela não tem aparecido na 【Sala do Clube】＿ultimamente...」
+ES: 「No... No ha estado apareciendo en el 【Salón del Club】＿últimamente...」
+PT: Não... ultimamente ela nem tem aparecido na 【Sala do clube】...
+NT: 【部室】 [provisório]: 'Sala do clube' (palavra-chave O.R.E.).
+ST: ok
+
+@44 fala id=11199 locutor=京介 alinh=id
+JP: となると……
+EN: Kyousuke「I see...」
+HB: Kyousuke「I see...」
+ES: 「Ya veo...」
+PT: Então...
+ST: ok
+
+@45 fala id=18139 locutor=生徒 alinh=id
+JP: いつも放課後になるとすぐ帰っているみたいなので、いまごろは【昇降口】にいるんじゃ……
+EN: Student「She always goes home immediately after school, so＿she should probably be at the 【Shoe Rack】 by now...」
+HB: Student「Ela sempre vai para casa imediatamente depois da＿escola, então ela provavelmente deveria estar na＿【Sapateira】 agora...」
+ES: 「Siempre se va a casa inmediatamente después de la escuela,＿así que probablemente ya debería estar en los 【Casilleros＿de Zapatos】...」
+PT: Parece que ela sempre vai embora logo depois da aula, então a essa hora deve estar na 【Entrada da escola】...
+NT: 【昇降口】 [provisório]: 'Entrada da escola' (onde ficam as sapateiras; = nome do cenário na interface).
+ST: ok
+
+@54 fala id=11200 locutor=京介 alinh=id
+JP: ありがとう！
+EN: Kyousuke「Thank you!」
+HB: Kyousuke「Obrigado!」
+ES: 「¡Gracias!」
+PT: Obrigado!
+ST: ok
+
+@64 narracao id=7612 alinh=id
+JP: 黒猫の靴は、まだあるな……
+EN: Kuroneko's shoes are still around...
+HB: Os sapatos de Kuroneko ainda estão por aqui...
+ES: Los zapatos de Kuroneko todavía están por aquí...
+PT: Os sapatos da Kuroneko ainda tão aqui...
+ST: ok
+
+@65 narracao id=7613 alinh=id
+JP: 勝った！　これで必ず、黒猫はここに来る
+EN: Victory! This way, she'll definitely come here!
+HB: Vitória! Assim, com certeza ela virá para cá!
+ES: ¡Victoria! De esta manera, definitivamente vendrá aquí!
+PT: Venci! Assim ela vai passar por aqui, com certeza.
+ST: ok
+
+@66 narracao id=7614 alinh=id
+JP: あとはここで、待つだけだ
+EN: All I have to do is to wait here.
+HB: Tudo o que tenho a fazer é esperar aqui.
+ES: Todo lo que tengo que hacer es esperar aquí.
+PT: Agora é só esperar.
+ST: ok
+
+@81 fala id=11201 locutor=京介 alinh=id
+JP: よお、待ってたぜ
+EN: Kyousuke「Yo, I've been waiting for you.」
+HB: Kyousuke「Ei, eu estive esperando por você.」
+ES: 「Hola, te estaba esperando.」
+PT: E aí, tava te esperando.
+ST: ok
+
+@82 fala id=4214 locutor=黒猫 alinh=id
+JP: …………………………さよなら
+EN: Kuroneko「......Goodbye.」
+HB: Kuroneko「......Adeus.」
+ES: 「......Adiós.」
+PT: ..............................Adeus.
+ST: ok
+
+@86 fala id=11202 locutor=京介 alinh=id
+JP: おい待てって
+EN: Kyousuke「Hey, hold it there!」
+HB: Kyousuke「Ei, espera aí!」
+ES: 「¡Oye, espérate!」
+PT: Ei, espera aí.
+ST: ok
+
+@91 fala id=4215 locutor=黒猫 alinh=id
+JP: …………くっ
+EN: Kuroneko「Kuh...」
+HB: Kuroneko「Kuh...」
+ES: 「Kuh...」
+PT: ............Tsc.
+ST: ok
+
+@92 fala id=11203 locutor=京介 alinh=id
+JP: さて…………
+EN: Kyousuke「Well then...」
+HB: Kyousuke「Bem então...」
+ES: 「Bueno entonces...」
+PT: Bom............
+ST: ok

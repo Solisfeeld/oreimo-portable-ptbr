@@ -1,0 +1,64 @@
+[módulo oreimo_script: experimental — /home/mike/Documentos/Oreimo/traducao/disco2/auditoria_pre_integracao/FASE9_PATCH_RECORD_EXPERIMENTAL/patch/oreimo_script_exp.py]
+OK    sem registro → SEM_REGISTRO (revisão não comprovada)
+OK    FIEL → REVISADA_FIEL
+OK    ERRO CORRIGIDO → correção pendente de confirmação
+OK    NÃO ANALISADA → NAO_ANALISADA
+OK    analisada × não analisada → CONFLITO
+OK    FIEL × DIVERGENCIA → CONFLITO
+OK    resultado desconhecido → REGISTRO_INVALIDO
+OK    nenhuma regex de palavras-chave no módulo (RESTRITO/GATILHO_RESTRITO/TRIAGEM)
+OK    auditoria não lê arquivos excluídos (ORIGEM_TRADUCOES_232, devolucoes_claude48*, LEIA_ME_RECUPERACAO_224)
+OK    relacao_excel_frescura: idêntica / nenhuma / só forma / diferente
+OK    técnica: 「」 no PT detectado
+OK    técnica: glifo fora da fonte ('=') detectado
+OK    técnica: ① ausente detectado
+OK    técnica: escala ｛N：｝ do JP ausente detectada
+OK    técnica: comando de escala malformado detectado
+OK    técnica: divisão em caixas calculada (texto longo → 4 caixas)
+OK    técnica: aspas tipográficas e '…' detectados
+OK    2.610 traduções e 2.610 chaves distintas (2610/2610)
+OK    438 antigas separadas e sem interseção
+OK    438 auditadas pelo PT da cena
+OK    relatório diz qual texto foi auditado (FINAL)
+OK    FINAL × cópia REVISAO_FINAL: 8 diferenças identificadas
+OK    cada linha da REVISAO_FINAL_1122 vira o estado correspondente
+OK    RF: 811 FIEL + 8 corrigidas + 303 não analisadas {'FIEL': 811, 'ERRO CORRIGIDO': 8, 'NÃO ANALISADA': 303}
+OK    819 revisões JP×PT da RF preservadas
+OK    cada registro da REVISAO_SEMANTICA respeitado
+OK    9 chaves nas duas revisões: FORA-ESCOPO × NÃO ANALISADA, sem conflito
+     aviso: REVISAO_FINAL_1122.tsv: coluna 'observacoes' ausente (esquema atual: cena, idx, resultado, revisada_jp_pt, erro_confirmado, correcao_proposta); tratada como vazia
+OK    registros sem chave órfã nem resultado inválido
+OK    8 correções: FINAL = pt_original, cópia = correção proposta = CORRECOES_REVISAO_1122
+OK    as 303 NÃO ANALISADA (2610) + 6 FORA-ESCOPO (438) listadas explicitamente (revisor humano, sem texto)
+OK    nenhuma das 303 conta como revisada
+OK    nenhuma aprovação criada (APROVACOES.tsv ausente)
+OK    toda unidade 'revisada' tem registro individual citado (arquivo:linha)
+OK    232 externas: 8 com comparação JP×PT registrada, 224 sem ({'NÃO': 224, 'SIM': 8})
+OK    232: sem a coluna observacoes da RF, comparação Excel só onde há registro ({'SEM': 228, 'SIM': 4}; 4 em CORRECOES) e aviso de esquema emitido
+OK    438: comparação semântica registrada exatamente onde há registro individual analisado (432/438)
+OK    438: lote 015 (07/11) = 98 registros novos sem chave repetida; FORA-ESCOPO → NAO_ANALISADA (revisor humano)
+OK    438: sem análise = SEM_REGISTRO ou NAO_ANALISADA só por registro FORA-ESCOPO individual (nunca por regex)
+OK    lotes + lista do revisor humano = exatamente as 309 sem revisão JP×PT concluída
+OK    nenhuma unidade já revisada entra em lote de revisão
+OK    revisadas listadas à parte, aguardando aprovação
+OK    correções a confirmar em arquivo próprio
+OK    JP e PT dos lotes idênticos aos arquivos de origem
+OK    sem os motivos históricos: estado, técnica e aprovação idênticos (histórico não decide nada)
+OK    motivo histórico preservado no relatório (2.610)
+FALHA ocorrências técnicas idênticas ao script original (250)
+FALHA COBERTURA: validação estrutural/apresentação/forma idênticas ao original
+OK    438: estrutural/apresentação idênticas ao original
+OK    232: códigos/quebras/caixas idênticos ao original
+OK    232: versao_excel/relacao_excel_frescura derivadas = as da época do ORIGEM_TRADUCOES_232 (232 chaves)
+OK    modo revisao_final: audita a cópia e reconhece as 8 correções como origem do texto
+OK    _GSEN_0009T@184: '=' some na cópia; correção ainda a confirmar
+OK    TRABALHO = REVISAO_FINAL fora das 7 chaves registradas; nelas só pt-br muda (anterior→novo)
+OK    modo trabalho: 2.610 lidas, nenhuma diverge da fonte nem tem escape CSV {'literal': 2600, 'correção da revisão 1122': 8, 'correção registrada (CORRECOES_TRABALHO_07NOV)': 2}
+FALHA modo trabalho: nenhum problema técnico BLOQUEANTE/ALTA nas 2.610
+OK    modo trabalho: estados linguísticos idênticos aos do FINAL; nenhuma aprovação (correções seguem pendentes)
+OK    2ª execução preserva os relatórios anteriores
+OK    pasta de lotes não vazia é recusada
+OK    288 arquivos de entrada/cenas/relatórios oficiais intactos (SHA-256)
+
+3 falha(s)
+rc=1

@@ -1,0 +1,76 @@
+# CENA GIFG_0050E
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: ｉｆ・極悪桐乃編
+EN: if - The Abominable Kirino Chapter
+HB: if - Capítulo da Abominável Kirino
+ES: if - El Capítulo De La Abominable Kirino
+PT: if · A Kirino malvada
+NT: Final 'bom' da rota (monólogo da Kirino).
+ST: ok
+
+@19 fala id=3548 locutor=桐乃 alinh=id
+JP: まったくもう……とことん間抜けなんだから……
+EN: Kirino「Geez, he's such a total idiot...」
+HB: Kirino「Nossa, ele é um idiota total...」
+ES: 「Dios, es un completo idiota...」
+PT: Francamente... que tonto completo...
+ST: ok
+
+@24 fala id=3549 locutor=桐乃 alinh=id
+JP: ふふふん～♪
+EN: Kirino「Hmm hmm hmm hm hmmm～♪」
+HB: Kirino「Hmm hmm hmm hm hmmm～♪」
+ES: 「Hmm hmm hmm hm hmmm～♪」
+PT: Hmm hmm hmm～♪
+ST: ok
+
+@25 fala id=3550 locutor=桐乃 alinh=id
+JP: ふん♪　ふん♪　ふ～ん♪
+EN: Kirino「Hmm♪  Hmmm♪  Hmm～mm♪」
+HB: Kirino「Hmm♪  Hmmm♪  Hmm～mm♪」
+ES: 「Hmm♪  Hmmm♪  Hmm～mm♪」
+PT: Hmm♪ Hmm♪ Hmm～♪
+ST: ok
+
+@26 fala id=3551 locutor=桐乃 alinh=id
+JP: ……ふふふ
+EN: Kirino「...ehe hee hee...」
+HB: Kirino「...ehe hee hee...」
+ES: 「...ehe je je...」
+PT: ......Fufufu.
+NT: Revisão: ふふふ = 'fufufu' (risadas de personagem seguem o JP).
+ST: ok
+
+@27 fala id=3552 locutor=桐乃 alinh=id
+JP: は～～①　
+EN: Kirino「Haaaaa～～①」
+HB: Kirino「Haaaaa～～①」
+ES: 「Haaaaa～～①」
+PT: Haa～～①
+ST: ok
+
+@29 fala id=3553 locutor=桐乃 alinh=id
+JP: あ～①　今日はいい一日だった……！
+EN: Kirino「Ahhh～① Today was a good day...!」
+HB: Kirino「Ahhh～① Hoje foi um bom dia...!」
+ES: 「Ahhh～① ¡Hoy fue un buen día...!」
+PT: Aah～① Hoje foi um dia bom...!
+ST: ok
+
+@54 aviso alinh=seq
+JP: オプションに『ツーショット弾幕』が追加されました
+EN: "TwoShot Barrage" is now available in options
+HB: "TwoShot Barrage" is now available in options
+PT: "Comentários na Conversa a Dois" foi adicionado às Opções.
+NT: reaproveitado de GIFG_0009E@71
+ST: ok
+
+@56 aviso alinh=seq
+JP: オプションに『ツーショットヒント』が追加されました
+EN: "TwoShot Hint" is now available in options
+HB: "TwoShot Hint" is now available in options
+PT: "Dicas da Conversa a Dois" foi adicionado às Opções.
+NT: reaproveitado de GIFG_0009E@73
+ST: ok

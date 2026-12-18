@@ -1,0 +1,358 @@
+# CENA CKUR_0045A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・約束の日
+EN: Kuroneko Route · The Promised Day
+HB: Rota Kuroneko · O Dia Prometido
+ES: Ruta de Kuroneko · El Día Prometido
+PT: Rota Kuroneko · O dia prometido
+ST: ok
+
+@34 fala id=3725 locutor=桐乃 alinh=id
+JP: ──って、なんであんたに話さなきゃいけないわけ？
+EN: Kirino「...Wait, why do I have to talk to you about this?」
+HB: Kirino「...Espere, por que eu tenho que falar com você＿sobre isso?」
+ES: 「...Espera, ¿por qué tengo que hablar contigo sobre esto?」
+PT: —Peraí, por que eu tenho que contar isso pra você?
+ST: ok
+
+@35 fala id=15416 locutor=京介 alinh=id
+JP: …………は？
+EN: Kyousuke「...Huh?」
+HB: Kyousuke「...Hã?」
+ES: 「...¿Huh?」
+PT: ............Hã?
+ST: ok
+
+@41 fala id=3726 locutor=桐乃 alinh=id
+JP: 自分に非があると思うなら、普通は自分で解決するべきじゃん
+EN: Kirino「If you think you're at fault, normally you should deal＿with it yourself.」
+HB: Kirino「Se você acha que está errado, normalmente você＿mesmo deve lidar com isso.」
+ES: 「Si crees que es tu culpa, normalmente deberías lidiar＿con ello tú mismo.」
+PT: Se você acha que a culpa é sua, o normal é resolver sozinho, né.
+ST: ok
+
+@43 fala id=15417 locutor=京介 alinh=id
+JP: そりゃそうだけど……それでどうにもならないから、おまえに聞いてるんだろ？
+EN: Kyousuke「Well, that's true, but... I'm at my wits' end, which is＿why I'm asking you!」
+HB: Kyousuke「Bem, isso é verdade, mas... Estou no meu limite,＿e é por isso que estou perguntando a você!」
+ES: 「Bueno, eso es verdad, pero... estoy en el límite de mis＿fuerzas, ¡por eso te lo pido!」
+PT: Isso é verdade, mas... como não tô conseguindo, tô perguntando pra você, ué.
+ST: ok
+
+@44 narracao id=7501 alinh=id
+JP: まずいな……さっきの話で桐乃の機嫌を損ねちまったみたいだ
+EN: Crap... The conversation earlier put her in a bad＿mood.
+HB: Droga... A conversa anterior a deixou de mau humor.
+ES: Mierda... La conversación de antes la puso de mal humor.
+PT: Ferrou... a conversa de agora há pouco deixou a Kirino de mau humor.
+ST: ok
+
+@50 fala id=3727 locutor=桐乃 alinh=id
+JP: まあ、今回のところは仕方ないから話すけどさ──
+EN: Kirino「Well, I'll talk since there's no helping it this time.」
+HB: Kirino「Bem, eu vou falar já que não há como evitar desta＿vez.」
+ES: 「Bueno, hablaré ya que esta vez no hay más remedio.」
+PT: Bom, desta vez não tem jeito, então eu conto—
+ST: ok
+
+@56 fala id=15418 locutor=京介 alinh=id
+JP: なあ、頼むよ。俺だけじゃどうしようもないんだ
+EN: Kyousuke「Please, I'm begging you, I can't do anything just by＿myself.」
+HB: Kyousuke「Por favor, eu imploro, não posso fazer nada＿sozinho.」
+ES: 「Por favor, te lo ruego, no puedo hacer nada solo.」
+PT: Escuta, por favor. Sozinho eu não consigo.
+ST: ok
+
+@57 fala id=15419 locutor=京介 alinh=id
+JP: おまえの力が必要なんだよ。この通りだ！
+EN: Kyousuke「I need your help! Please!」
+HB: Kyousuke「Eu preciso da sua ajuda! Por favor!」
+ES: 「¡Necesito tu ayuda! ¡Por favor!」
+PT: Eu preciso da sua ajuda. Tô te implorando!
+ST: ok
+
+@63 fala id=3728 locutor=桐乃 alinh=id
+JP: ま……まあ、そこまで言われちゃ、話してあげないこともないけど？
+EN: Kirino「W-Well... If you put it that way, I guess I can't say no.」
+HB: Kirino「B-Bem... Se você coloca dessa forma, acho que não＿posso dizer não.」
+ES: 「B-Bueno... Si lo pones así, supongo que no puedo decir＿que no.」
+PT: B-bom... já que você insiste tanto, até posso contar, né?
+ST: ok
+
+@80 fala id=4106 locutor=黒猫 alinh=id
+JP: 約束の日が迫っているわ
+EN: Kuroneko「The promised day is drawing near.」
+HB: Kuroneko「O dia prometido se aproxima.」
+ES: 「El día prometido se acerca.」
+PT: O dia prometido se aproxima.
+ST: ok
+
+@87 fala id=2640 locutor=桐乃 alinh=id
+JP: はい？
+EN: Kirino「Huh?」
+HB: Kirino「Hã?」
+ES: 「¿Huh?」
+PT: Hã?
+ST: ok
+
+@88 fala id=4107 locutor=黒猫 alinh=id
+JP: “使命”を果たすまで……あなたのような下界の者と、戯れる暇はないのよ
+EN: Kuroneko「Until I accomplish my 'mission'... I have no time to＿play with mortals like you.」
+HB: Kuroneko「Até eu cumprir minha 'missão'... não tenho tempo＿para brincar com mortais como você.」
+ES: 「Hasta que cumpla mi 'misión'... no tengo tiempo para jugar＿con mortales como tú.」
+PT: Até cumprir a minha "missão"... não tenho tempo para brincar com seres do mundo inferior como você.
+NT: 下界の者 = seres do mundo inferior (chuuni).
+ST: ok
+
+@89 fala id=4108 locutor=黒猫 alinh=id
+JP: すべてが終わるまで、もはや会うことも無いでしょう
+EN: Kuroneko「We will no longer meet until this is all over.」
+HB: Kuroneko「Não nos encontraremos mais até que tudo isso＿acabe.」
+ES: 「Ya no nos veremos hasta que todo esto termine.」
+PT: Até que tudo termine, não voltaremos a nos ver.
+ST: ok
+
+@96 fala id=2641 locutor=桐乃 alinh=id
+JP: はあ？　ちょ、何言ってんのあんた
+EN: Kirino「Huh? W-Wait, what are you saying?」
+HB: Kirino「Hã? E-espere, o que você está dizendo?」
+ES: 「¿Huh? E-Espera, ¿qué estás diciendo?」
+PT: Hã? Pe-peraí, o que você tá dizendo?
+ST: ok
+
+@97 fala id=4109 locutor=黒猫 alinh=id
+JP: じゃ、そういうことだから
+EN: Kuroneko「This is all I have to say.」
+HB: Kuroneko「Isso é tudo que tenho a dizer.」
+ES: 「Esto es todo lo que tengo que decir.」
+PT: Bem, é isso.
+ST: ok
+
+@104 fala id=2642 locutor=桐乃 alinh=id
+JP: あっ、ちょっと！　待ちなさ……
+EN: Kirino「Ah, wait! Hold up...」
+HB: Kirino「Ah, espere! Um momento...」
+ES: 「Ah, ¡espera! Espera...」
+PT: Ah, ei! Espera...
+ST: ok
+
+@108 fala id=2643 locutor=桐乃 alinh=id
+JP: んな………………
+EN: Kirino「Wha...」
+HB: Kirino「O que...」
+ES: 「¿Qué...」
+PT: Q..................
+ST: ok
+
+@128 fala id=11005 locutor=京介 alinh=id
+JP: なんだ、それ？
+EN: Kyousuke「What was that about?」
+HB: Kyousuke「O que foi isso?」
+ES: 「¿Qué fue eso?」
+PT: Que história é essa?
+ST: ok
+
+@134 fala id=2644 locutor=桐乃 alinh=id
+JP: あたしにわかるわけないじゃん
+EN: Kirino「I don't get it either.」
+HB: Kirino「Eu também não entendo.」
+ES: 「Yo tampoco lo entiendo.」
+PT: E eu é que vou saber?
+ST: ok
+
+@135 fala id=11006 locutor=京介 alinh=id
+JP: ……ま、そりゃそうだわな
+EN: Kyousuke「Well, I guessed as much.」
+HB: Kyousuke「Bem, era o que eu pensava.」
+ES: 「Bueno, lo supuse.」
+PT: ......É, também, né.
+ST: ok
+
+@136 narracao id=7502 alinh=id
+JP: たぶん、『大事な用事があるからしばらくは遊べない』って意味だと思うんだけど……
+EN: I think she probably meant "I have something＿important to do so I don't have time to play for a＿while."
+HB: Acho que ela provavelmente quis dizer "Tenho algo＿importante para fazer, então não tenho tempo para＿jogar por um tempo".
+ES: Creo que probablemente quiso decir «tengo algo importante＿que hacer, así que no tengo tiempo para jugar por＿un tiempo».
+PT: Acho que ela quis dizer "tenho um compromisso importante, então não vou poder sair por um tempo"...
+ST: ok
+
+@137 narracao id=7503 alinh=id
+JP: 桐乃の立場からすりゃ、親友に相手してもらえなくなるんだもんな。そりゃ、不機嫌にもなるか
+EN: From Kirino's point of view, it means she won't be＿able to hang out with her anymore. She's unhappy＿about it.
+HB: Do ponto de vista de Kirino, isso significa que ela＿não poderá mais sair com ela. Ela está infeliz com＿isso.
+ES: Desde el punto de vista de Kirino, significa que no podrá salir＿con ella más. Está molesta por eso.
+PT: Do ponto de vista da Kirino, a melhor amiga não vai mais dar atenção pra ela. Claro que fica emburrada.
+NT: 親友 = melhor amiga (Kuroneko).
+ST: ok
+
+@143 fala id=2645 locutor=桐乃 alinh=id
+JP: あんた、なんかムカつくこと考えてない？
+EN: Kirino「You're not thinking of something that would irritate＿me, are you?」
+HB: Kirino「Você não está pensando em algo que me irritaria,＿está?」
+ES: 「No estás pensando en algo＿que me vaya a irritar, ¿verdad?」
+PT: Você não tá pensando alguma coisa irritante?
+ST: ok
+
+@144 fala id=11007 locutor=京介 alinh=id
+JP: いや？　そんなことねーぞ
+EN: Kyousuke「Nope, nothing like that.」
+HB: Kyousuke「Não, nada disso.」
+ES: 「No, nada de eso.」
+PT: Não? Nada disso.
+ST: ok
+
+@150 fala id=2646 locutor=桐乃 alinh=id
+JP: なんとなく予想つくけど……口に出したら、怒るから
+EN: Kirino「As you've probably guessed... I will get angry if you＿dare say it.」
+HB: Kirino「Como você provavelmente já adivinhou... Vou ficar＿com raiva se você ousar dizer isso.」
+ES: 「Como habrás adivinado...＿Me enojaré si te atreves a decirlo.」
+PT: Eu até imagino o que é... mas, se falar, eu fico brava.
+ST: ok
+
+@151 narracao id=7504 alinh=id
+JP: 安心しろ、俺もそんな命知らずじゃない
+EN: No worries, I'm not so reckless.
+HB: Não se preocupe, não sou tão imprudente.
+ES: No te preocupes, no soy tan imprudente.
+PT: Fica tranquila, eu não sou tão suicida assim.
+ST: ok
+
+@152 narracao id=7505 alinh=id
+JP: ──にしても、わかったのは黒猫に用事があるってことだけか……
+EN: Still, all I understood is that Kuroneko is busy with＿something...
+HB: Ainda assim, tudo que entendi é que Kuroneko está＿ocupada com algo...
+ES: Aun así, todo lo que entendí es que Kuroneko está ocupada＿con algo...
+PT: —Mesmo assim, só deu pra saber que a Kuroneko tem um compromisso...
+ST: ok
+
+@153 narracao id=7506 alinh=id
+JP: 俺が避けられてるってのと、どう繋がるんだ？
+EN: How is that related to her with avoiding me?
+HB: Como isso está relacionado a ela em me evitar?
+ES: ¿Cómo se relaciona eso con que me evite?
+PT: O que isso tem a ver com ela me evitar?
+ST: ok
+
+@159 fala id=2647 locutor=桐乃 alinh=id
+JP: あたし、思うんだけど──
+EN: Kirino「I've been thinking...」
+HB: Kirino「Eu estive pensando...」
+ES: 「He estado pensando...」
+PT: Eu acho que—
+ST: ok
+
+@165 fala id=2648 locutor=桐乃 alinh=id
+JP: ……あいつ、何かきっと【大事な目的】があるんだと思う
+EN: Kirino「I think she has some 【Important Goal】 in mind.」
+HB: Kirino「Acho que ela tem em mente algum＿【Objetivo importante】.」
+ES: 「Creo que tiene alguna 【Meta Importante】 en mente.」
+PT: ......ela tem algum 【Objetivo importante】, com certeza.
+NT: 【大事な目的】 [provisório]: 'Objetivo importante' (palavra-chave O.R.E.).
+ST: ok
+
+@166 fala id=11008 locutor=京介 alinh=id
+JP: どういうことだ、それ
+EN: Kyousuke「What do you mean by that?」
+HB: Kyousuke「O que você quer dizer com isso?」
+ES: 「¿Qué quieres decir con eso?」
+PT: Como assim?
+ST: ok
+
+@172 fala id=2649 locutor=桐乃 alinh=id
+JP: よくわかんないけど、その目的を一人で達成しようとしてる気がする
+EN: Kirino「I'm not sure, but I get the feeling she's trying to＿reach it all by herself.」
+HB: Kirino「Não tenho certeza, mas tenho a sensação de que ela＿está tentando alcançá-lo sozinha.」
+ES: 「No estoy segura, pero tengo la sensación de que está＿tratando de lograrla completamente sola.」
+PT: Não sei direito, mas tenho a impressão de que ela tá tentando cumprir esse objetivo sozinha.
+ST: ok
+
+@174 fala id=2650 locutor=桐乃 alinh=id
+JP: ふん、何一人で肩に力を入れてるんだっての。まったく、何もできやしないくせに、粋がっちゃってさ
+EN: Kirino「Hmph, why is she putting in so much effort alone?＿Seriously, putting on airs when she can't do＿anything.」
+HB: Kirino「Hmph, por que ela está se esforçando tanto sozinha?＿Sério, fazendo pose quando ela não pode fazer nada.」
+ES: 「Hmph, ¿por qué se está esforzando tanto sola? En serio,＿presumiendo cuando no puede hacer nada.」
+PT: Hmpf, toda tensa, carregando tudo sozinha. Francamente, não consegue fazer nada e fica se achando.
+ST: ok
+
+@175 narracao id=7507 alinh=id
+JP: なるほど、大体わかってきたぞ
+EN: I see, I think I mostly get it now.
+HB: Entendo, acho que entendi melhor agora.
+ES: Ya veo, creo que ya lo entiendo casi todo.
+PT: Entendi, tô começando a sacar.
+ST: ok
+
+@176 narracao id=7508 alinh=id
+JP: 黒猫は一人で何かをしようとしてる。まだ推測だけど、誰かに迷惑を掛けたくないから、わざと人を遠ざけるような真似までして……
+EN: Kuroneko's trying to do something on her own. It's＿just a guess, but she doesn't want to bother others＿and hence distanced herself.
+HB: Kuroneko está tentando fazer algo por conta própria.＿É apenas um palpite, mas ela não quer incomodar os＿outros e, portanto, se distanciou.
+ES: Kuroneko está tratando de hacer algo por su cuenta. Es solo＿una suposición, pero no quiere molestar a los demás y＿por eso se distanció.
+PT: A Kuroneko quer fazer algo sozinha. É só um palpite, mas, pra não dar trabalho a ninguém, ela tá até afastando as pessoas de propósito...
+ST: ok
+
+@178 fala id=2651 locutor=桐乃 alinh=id
+JP: じーっ………………
+EN: Kirino「*stare*」
+HB: Kirino「*encarada*」
+ES: 「*mirando fijamente*」
+PT: Hmm..................
+NT: じーっ = olhar fixo (onomatopeia).
+ST: ok
+
+@179 fala id=11009 locutor=京介 alinh=id
+JP: な、なんだよ……？
+EN: Kyousuke「W-What...?」
+HB: Kyousuke「O-O que...?」
+ES: 「¿Q-Qué...?」
+PT: Q-que foi...?
+ST: ok
+
+@185 fala id=2652 locutor=桐乃 alinh=id
+JP: あたしが話かけたって、どうせまた喧嘩になるだけだし……
+EN: Kirino「We'd only end up quarreling if I were to talk to her...」
+HB: Kirino「Só acabaríamos brigando se eu falasse com ela...」
+ES: 「Solo terminaríamos peleando si yo hablara con ella...」
+PT: Se eu falar com ela, só vai dar briga de novo...
+ST: ok
+
+@186 fala id=2653 locutor=桐乃 alinh=id
+JP: ……あんた、どうにかしてよ
+EN: Kirino「...You, do something...」
+HB: Kirino「...Você, faça alguma coisa...」
+ES: 「...Tú, haz algo...」
+PT: ......Você, dá um jeito nisso.
+ST: ok
+
+@188 fala id=2654 locutor=桐乃 alinh=id
+JP: あたしもあんたの人生相談……聞いてあげたでしょ？
+EN: Kirino「I heard you out, with that... Life Counseling, right?」
+HB: Kirino「Eu ouvi você, com isso... Aconselhamento de vida,＿certo?」
+ES: 「Te escuché, ¿con eso de... la Consejería de Vida, verdad?」
+PT: Eu também ouvi o seu conselho de vida... não ouvi?
+ST: ok
+
+@189 fala id=11010 locutor=京介 alinh=id
+JP: そうだな
+EN: Kyousuke「That's right.」
+HB: Kyousuke「Isso mesmo.」
+ES: 「Así es.」
+PT: É verdade.
+ST: ok
+
+@190 fala id=11011 locutor=京介 alinh=id
+JP: なんとかするさ、任せとけ
+EN: Kyousuke「I'll think of something, so leave it to me.」
+HB: Kyousuke「Vou pensar em algo, então deixe comigo.」
+ES: 「Pensaré en algo, así que déjamelo a mí.」
+PT: Eu dou um jeito, deixa comigo.
+ST: ok
+
+@196 fala id=2655 locutor=桐乃 alinh=id
+JP: ……フン
+EN: Kirino「...Hmph.」
+HB: Kirino「...Hmph.」
+ES: 「...Hmph.」
+PT: ......Hmpf.
+ST: ok

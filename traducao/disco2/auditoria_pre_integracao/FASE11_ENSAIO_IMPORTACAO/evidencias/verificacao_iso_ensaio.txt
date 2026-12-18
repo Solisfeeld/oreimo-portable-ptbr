@@ -1,0 +1,10 @@
+ISO do ensaio: /home/mike/Documentos/Oreimo/build/fase11/raiz/build/iso_teste/F11_ensaio_importacao.iso — 1,499,793,408 bytes — SHA-256 89d5c7fe5e9a1f8944926daab7f8020cf184f333daf5543937a18e24b654dcf4
+arquivos internos: referência F10 32, ensaio 32; iguais em nome: True
+registros de diretório que mudam: {'/PSP_GAME/INSDIR/RES.DAT': {'length': (205619200, 205627392)}}
+arquivos internos com conteúdo diferente: ['/PSP_GAME/INSDIR/RES.DAT', '/PSP_GAME/USRDIR/first.dat']
+RES.DAT: entradas de topo fora de script/ diferentes: ['main_resource']; nomes iguais: True
+arquivos internos dessas entradas que diferem: {'main_resource': ['main_resource/main_resource_data/flowmap/map.dat']} (esperado: só o fluxograma, que usa os títulos de cena)
+cenas com OBJ diferente da Fase 10: 130; = as 130 cenas que receberam PT: True
+OBJ da ISO = build em memória: sim, 269/269
+oráculo (702/1400/todas as opções do 1301) na ISO do ensaio: 0 inconsistências []
+RESULTADO PÓS-BUILD: OK

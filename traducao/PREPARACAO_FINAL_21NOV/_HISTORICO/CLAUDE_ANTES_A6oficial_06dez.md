@@ -1,0 +1,239 @@
+# CLAUDE.md — Projeto Oreimo PT-BR (PSP, 2 discos)
+
+Tradução brasileira nova de *Ore no Imouto ga Konna ni Kawaii Wake ga Nai
+Portable ga Tsuzuku Wake ga Nai*, **a partir do japonês**. Leia antes de agir:
+`STATUS.md` (onde paramos), `FORMATOS.md` (formatos), `GLOSSARIO.md` (estilo).
+
+## Estado vigente e retomada (atualizado em 06/12/2026)
+
+* **Começar por:** `PROMPT_RETOMADA_06DEZ.md` (raiz) → `traducao/PREPARACAO_FINAL_21NOV/CHECKPOINT_06DEZ.md` →
+  `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_GLOBAL_D1_D2_06DEZ.md` (estado de P01–P11 e AG01–AG11; §6 = decisões pendentes do Mike) →
+  `traducao/PREPARACAO_FINAL_21NOV/REPASSE_COMPLETO_PROJETO_06DEZ.md` (mudanças desde 04/12) → `REPASSE_COMPLETO_PROJETO_04DEZ.md`
+  (estrutura e ferramentas, continua válido) → topo de `INDICE_PENDENCIAS_01DEZ.md`. Os de 04/12 e anteriores são histórico.
+* **Etapa D (06/12) — investigação, nada formalizado:** nenhuma ISO, manifesto (22NOV_ap continua vigente), A3, executável ou arquivo
+  vigente do D1 alterado. Candidatas em pastas separadas sob `traducao/AUDITORIA_GLOBAL_06DEZ/` (lettering os_icon CAND3, P05/P10 paleta,
+  P11 sg_auto_skip D1/D2, P08 e P07 textuais, AG06 Dicas). Confirmados no jogo: P04, P07 (ramo B), P08, P10 (D2, OpenGL 2×), AG06.
+  Ocorrências: `AG/OCORRENCIAS_06DEZ.tsv`; cobertura: `AG/COBERTURA_JOGO_D1_D2.tsv`. AG11: 2.567 unidades vazias nos arquivos de cena do
+  D2 que estão em PT na ISO só por herança da F14; um build novo só a partir das cenas usaria a reserva EN (não testado).
+* **PPSSPP isolado:** checkpoints `build/checkpoints/D2_22NOV_ap_slot01…05_*` (cartão com os slots 01–05); config em software 1×;
+  lições de navegação em `PROMPT_RETOMADA_06DEZ.md`. **Espaço livre: 3,5 GB (06/12)**: uma ISO nova (1,7 GB) cabe, mas com pouca folga.
+* **Manifesto gráfico vigente:** `traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/MANIFESTO_IMAGENS_FINAIS_22NOV_ap.tsv` (sha256 293772fa…), A3
+  `traducao/PREPARACAO_FINAL_21NOV/ferramenta_a3/` com `PADRAO = "22NOV_ap"` (04/12: 22NOV_ao com só as linhas 482/550/551 do ORN149 trocadas
+  pela A27m4; testes 32/32 + 5 regressões em `testes/`: anel_continuo, faixa_branca, fundo_bordas, residuo_verde, acabamento_contorno;
+  simulações D2 3/0/4 e 232/5/371/4). Próximo manifesto: 22NOV_aq. Nenhuma ISO gerada com o 22NOV_ap.
+* **ORN149 PODRE — ENCERRADO (Mike, 04/12):** A27m4 aprovada definitivamente nos 3 formatos, cut-in A (B só experimental), pasta
+  `IF/candidatas/d2/records/ORN149_definitivos_A27m4_04dez/` (ícone 4ea60f65…/cf1c4e66…, pequeno 9a4d6f67…/eaed456c…, cut-in A
+  cdf09385…/6673d48b…). **Nenhuma nova intervenção gráfica no ORN149 está autorizada.** **Formalizada no 22NOV_ap** (`FORMALIZACAO_22NOV_ap.md`). J = formalizada no 22NOV_ao, substituída;
+  K3.2 = aprovada e superada; A27m2 = aprovada artisticamente; A27m3 = candidata superada. Histórico e métodos: LEIA-ME/RELATORIO_TECNICO da
+  pasta e `traducao/PREPARACAO_FINAL_21NOV/CONHECIMENTO_ORN149_04DEZ.md`.
+  ATENÇÃO: na coluna aprovacao_visual a A3 lê "CANDIDATA|aguarda|conferir|pendente|derivado" como PENDENTE — o texto de aprovação deve substituir o antigo.
+* **ISO de teste D2 (autorizada 04/12) — etapa B do `CHECKPOINT_04DEZ.md`:** `build/iso_teste/Oreimo_D2_teste_ORN149_22NOV_ap.iso`
+  (A3, manifesto completo 22NOV_ap + `--hud` sobre a F14; md5 0bd94f1d…) **GERADA E VALIDADA** (E1–E6 OK; `ORN149_definitivos_A27m4_04dez/ISO_TESTE_D2_22NOV_ap.md`).
+  **Teste do ORN149 no PPSSPP pelo Mike: NÃO realizado** (roteiro no PROCEDIMENTO §2). `testes/verificar_recursos_finais.py` é do D1 (refs fixas);
+  no D2 usar `IF/scripts/verificar_recursos_finais_D2_04dez.py` comparando com a F14 (procedimento: `ORN149_definitivos_A27m4_04dez/PROCEDIMENTO_PPSSPP_ORN149.md`). Depois:
+  pequeno + cut-in do ORN120 (formalização), ORN126, bd_thelp01; 14 candidatas de degraus pontuais em balões D2 (`candidatas/d2/degraus_01dez/`).
+* **Risco:** `ferramentas/tukkomi.py` corrige o contorno dos balões por padrão desde 30/11. Um build do Disco 1 precisa de
+  `OREIMO_ANEL_LEGADO=1` enquanto as 119 correções do D1 não forem autorizadas.
+
+## Documentação contínua (regra permanente do Mike, 04/12/2026)
+
+* Toda etapa significativa é documentada **imediatamente após a conclusão**, sem esperar o fim da sessão: aprovações, correções, scripts
+  alterados, candidatas, consolidações, formalizações, testes, regressões, descobertas técnicas, mudanças de manifesto ou da A3, ISOs
+  geradas, pendências novas, decisões do Mike e resultados no jogo.
+* STATUS.md, o checkpoint, o repasse (`REPASSE_COMPLETO_PROJETO_<data>.md`), o prompt de retomada e o topo do INDICE_PENDENCIAS acompanham
+  o estado real. Backup em `traducao/PREPARACAO_FINAL_21NOV/_HISTORICO/` antes de editar.
+* Operação longa = passos com checkpoint persistente (`traducao/PREPARACAO_FINAL_21NOV/CHECKPOINT_<data>.md`) registrando: concluído,
+  iniciado, não executado, aprovado, dependente de aprovação, arquivos modificados e próximo comando/procedimento seguro.
+* Nunca registrar como concluída uma etapa em andamento. Nunca usar caminhos do scratchpad/temporários como referência em documentos.
+
+## Regras permanentes
+
+1. **Nunca** modificar, mover ou sobrescrever os originais: as 4 ISOs, os CSVs
+   da raiz, `extrair_oreimo_gpda.py`, os .zip, `oreimo-es-main/`. Tudo que é
+   gerado vai para `build/`, `traducao/`, `testes/` (e `entrega/` para as ISOs finais).
+2. Pedir autorização antes de operações destrutivas ou fora do diretório do
+   projeto (ex.: configuração do PPSSPP do usuário).
+3. Não declarar nada "validado" sem o teste correspondente. Testes visuais
+   são feitos pelo Mike no PPSSPP: dizer exatamente qual ISO abrir e qual cena olhar.
+4. **Disco 2 autorizado pelo Mike em 03/11/2026.** O Disco 1 fica intocado (`entrega/Oreimo_Disco1_PTBR.iso`, md5 53eab298…):
+   inconsistências dele só são registradas. Disco 2 só em ISOs de teste até a aprovação; nada público (site, README, Release, Archive) sem nova autorização.
+5. Não versionar nem publicar ISOs, RES.DAT ou textos do jogo (direitos autorais). Publicação pública só pela pasta separada
+   montada por `ferramentas/publicacao/preparar.py` (lista explícita) e auditada por `auditar.py`; push, tag ou release só com aprovação explícita do Mike.
+6. Pouco espaço em disco (~9 GB livres em 14/10/2026): cada ISO tem 1,4 GB.
+   Apagar ISOs de teste antigas em `build/iso_teste/` quando forem substituídas
+   (são reprodutíveis).
+7. Código: Python 3 só com biblioteca padrão (Pillow/numpy disponíveis se
+   necessário para imagens). Rodar Python que lê dados do jogo normalmente;
+   os módulos de `oreimo-es-main` foram copiados para `ferramentas/oreimo_core/`
+   (licença CC BY-NC-SA 4.0 — ver `ORIGEM.md`).
+
+## Entrega final (decisão definitiva do Mike, 17/10/2026)
+
+* **Produto final = ISO completa já traduzida**, não patch `.xdelta`:
+  `Oreimo_Disco1_PTBR.iso` e `Oreimo_Disco2_PTBR.iso`, que abrem no PPSSPP já em PT-BR, sem
+  aplicar patch nem substituir arquivos. Usar o mesmo pipeline das ISOs de teste (`construir.py`).
+* A ISO só está finalizada quando não houver conteúdo traduzível pendente (diálogos, escolhas,
+  menus, interface, imagens, legendas) nem problemas relevantes abertos nos testes.
+
+## Regras de tradução
+
+* Fonte = JP. Referências por unidade no arquivo de cena: EN, HB (HanabiWorks)
+  e ES (projeto espanhol `oreimo-es-main`). Peso: JP > EN > ES > HB (ver hierarquia abaixo).
+  HB e ES foram feitas a partir do EN e podem herdar os mesmos erros. Quando divergem, investigar; registrar em NT:.
+* Fidelidade: não omitir nem acrescentar informação; preservar humor, ironia,
+  registro, jeito de falar de cada personagem (GLOSSARIO.md §4).
+* Não resolver falta de espaço cortando conteúdo: o construtor cria caixas de
+  continuação automaticamente; reformular só se ficar uma palavra órfã.
+* Não atribuir gênero gramatical sem base no original; registrar dúvidas com
+  `ST: duvida` e `NT:` explicando.
+* Toda decisão de termo recorrente vai para GLOSSARIO.md.
+* **Registro (padrão definitivo do Mike, 19/10):** fiel ao JP, natural em PT-BR, coerente com cada
+  personagem — nem formalidade artificial, nem memes/gírias brasileiras inventadas. Oreimo tem otakus,
+  sarcasmo, humor e comentários de internet: preservar. **Nenhuma substituição global**: cada termo é
+  decidido pelo JP, por quem fala, pela relação entre os personagens e pelo padrão do jogo (GLOSSARIO).
+  - Risadas de internet do original (ｗ, ｗｗｗ, ｗｗｗｗ — Barrage, chats, narração/fala em tom de internet):
+    "k"/"kkk"/"kkkk" são equivalentes fiéis; não trocar por "hahaha" para formalizar; não acrescentar
+    risada que não exista; preservar deboche/ironia/surpresa e a intensidade.
+  - "Mano", "Aniki", "waifu" etc. não são proibidos nem obrigatórios: valem quando correspondem ao JP e
+    ao registro (ver GLOSSARIO §1b). Termo japonês mantido não é automaticamente mais fiel.
+  - Memes brasileiros só se forem equivalentes da piada original; senão, recriar a piada em PT comum.
+* **Quebra de linha (17/10; largura 480 desde 19/10):** cada linha deve levar o maior trecho natural que couber
+  (limite **480 unidades** — termina antes das estrelas da caixa; o Histórico usa escala 0,75/largura 490 via
+  `traducao/disco1/sistema/envpsp_numeros.tsv`, FORMATOS §6/§6b); não equilibrar linhas nem quebrar em vírgula/ponto quando ainda
+  há espaço; evitar só quebras ruins (preposição/artigo no fim, expressão ou nome partido, palavra
+  solta). Implementado em `quebra.py` (`Layout.lines`).
+
+### Imagens com texto — padrão de qualidade profissional (exigência do Mike, 19/10)
+
+O resultado tem de parecer localização oficial: quem nunca viu o JP não deve perceber a troca.
+* **Antes de editar**, analisar o original JP: tipografia, peso, tamanho, espaçamento, alinhamento, cores,
+  contornos, sombras, transparência, perspectiva, efeitos e a relação com o resto da arte. Preservar a
+  identidade visual de Oreimo; não reinventar. Base = recursos originais extraídos da ISO JP.
+* **Composição (regra importantíssima)**: decidir e registrar para cada recurso se é (1) **bilíngue
+  intencional** (JP e inglês como camadas distintas → trocar SÓ o inglês pelo PT, sem tocar no JP) ou
+  (2) **peça gráfica única** (JP+inglês formam um só título → recriar uma única composição PT coesa, sem
+  separar em dois blocos). Ex.: 「ツーショット開始 / Two shot start」 é peça única → "Início da Conversa a Dois",
+  nunca "Conversa a Dois" + "início". Se o original comunica uma ideia, o PT comunica uma ideia visual.
+* **Tipografia (prioridade máxima)**: fonte visualmente compatível (não só "suporta acentos"), mesmo peso,
+  contornos/sombras com direção, cor e suavidade do original, kerning e entrelinha ajustados, acentos sem
+  corte; sem distorcer horizontalmente nem encolher demais para caber. Fontes livres em `ferramentas/fontes/`
+  (OFL; ver LEIA-ME).
+* **Fundos**: remover o texto JP de forma limpa (sem restos, sem retângulos chapados sobre gradiente/padrão);
+  reconstruir com técnica adequada (OpenCV inpaint em `build/venv`, perfis de gradiente, máscaras);
+  preservar os pixels originais fora da região editada.
+* **Tradução**: direto do JP, mesma fidelidade dos diálogos (EN > ES como auxiliares); compactar sem omitir;
+  antes de reformular, tentar composição/quebra; nada de abreviações apertadas.
+* **Resolução**: manter dimensões, coordenadas (atlas recortados por coordenadas fixas), alfa e formato
+  (P8 do JP); avaliar em 480×272, sem borrão/serrilhado/artefato de quantização.
+* **Validação**: comparação lado a lado JP × PT na mesma escala (1:1 e ampliada) + conferência no PPSSPP;
+  refazer quando parecer improvisado. Registro em `traducao/disco1/sistema/imagens_qa.tsv` (origem, JP, PT,
+  composição, técnica, estado PENDENTE / EM EDIÇÃO / EM REVISÃO / APROVADO / INCONCLUSIVO). Nada é APROVADO
+  só por ter sido convertido: exige revisão visual real. Tudo reproduzível por script a partir dos originais.
+* Não alterar ilustrações/decoração sem texto a traduzir; não usar geração automática de imagens.
+* Vídeos com texto: tratados à parte (`ferramentas/video_pmf.py`), preservando imagem, áudio e sincronia.
+
+### Pronomes, sujeitos e referências (regra permanente — prioridade máxima)
+
+O japonês omite sujeito, objeto e pronomes com frequência. Em PT, **quem faz cada
+ação, quem sente cada emoção e a quem cada fala se refere** têm de sair do original,
+nunca de um palpite.
+
+Antes de fixar sujeito/pronome numa frase ambígua, considerar, nesta ordem (hierarquia definida pelo Mike, 19/10):
+1. **o japonês original — referência principal e definitiva**: o JP da unidade, as falas anteriores e posteriores,
+   quem fala e com quem, o contexto da cena (incl. ramificações/Conversa a Dois) e o **áudio JP**, quando houver;
+2. **o inglês** (tradução manual — maior peso entre as auxiliares, mas removeu conteúdo e mudou a estrutura de cenas);
+3. **o espanhol** (`oreimo-es-main`, referência adicional; feito a partir do EN);
+4. **a HanabiWorks PT-BR** (menor confiabilidade: tradução automática e dependente do EN).
+Nenhuma referência é presumida correta. Duas traduções podem concordar porque uma usou a outra: concordância não
+substitui a análise do JP. Tradução própria, direto do JP; não copiar expressões do EN/ES.
+**Pesquisa externa (autorizada pelo Mike, 19/10)**: internet, YouTube, wikis, fóruns JP e vídeos de gameplay como fonte
+**complementar** para dúvidas concretas (linguísticas e técnicas). Só vale como evidência a cena exata (mesmo jogo,
+mesma ramificação); registrar link + minuto + conclusão. Ausência de resultado não confirma nada. Referência útil:
+vídeo JP sem comentários da rota Kirino (1º jogo) https://www.youtube.com/watch?v=kNEFkLcRcKs (capítulos na descrição).
+
+Atenção especial a: ele/ela, dele/dela; eu/você/nós/eles; sujeitos e objetos
+omitidos; singular × plural; gênero gramatical e concordância (inclusive
+adjetivos e particípios: "cansado/cansada"); relações familiares e formas de
+tratamento; referências a personagens citados antes; mudança de sujeito sem aviso
+(ex.: narração de Kyousuke → ação de outra pessoa na mesma frase).
+
+Sem evidência suficiente: usar construção natural que **preserve a ambiguidade**
+(sujeito oculto, voz passiva, "a pessoa", reformulação) — nunca inventar pronome nem
+atribuir ação sem confirmação. Ambiguidade realmente não resolvida: `ST: duvida` +
+`NT:` com as hipóteses, e seguir em frente (não paralisa o projeto).
+
+Revisão linguística (toda cena, antes de passar de `rev1` para `ok`):
+* conferir cada ele/ela/dele/dela/o/a/lhe e cada verbo com sujeito oculto contra o JP;
+* conferir concordância de gênero de adjetivos/particípios com quem fala ou é descrito;
+* comparar com EN e ES nas unidades em que o PT escolheu um sujeito que o JP não diz;
+* `python3 ferramentas/revisar_pronomes.py --cena <CENA>` lista as unidades suspeitas.
+
+## Fluxo de trabalho
+
+```bash
+# (uma vez) extrair arquivos das ISOs -> build/extraido/disco1_{jp,en}/
+python3 ferramentas/isofs.py extrair "<ISO>" /PSP_GAME/INSDIR/RES.DAT build/extraido/disco1_en/RES.DAT
+python3 ferramentas/isofs.py extrair "<ISO>" /PSP_GAME/USRDIR/first.dat build/extraido/disco1_en/first.dat
+# (idem para disco1_jp; ver STATUS.md)
+
+python3 ferramentas/alinhar.py                 # (re)gera traducao/disco1/cenas/*.txt sem perder PT
+python3 ferramentas/espanhol.py                # acrescenta as referências ES:
+#   -> editar as linhas PT:/NT:/ST: dos arquivos de cena
+python3 ferramentas/construir.py --saida build/iso_teste/<nome>.iso   # cenas com PT + envpsp PT (padrão)
+python3 testes/teste_roundtrip_disco1.py       # regressão do pipeline (35 verificações)
+python3 testes/verificar_recursos_finais.py <iso>   # texturas, áudio, ids de voz, saltos e manifesto dos aprovados
+```
+
+### Testes visuais automáticos (PPSSPP isolado, sem janela, sem som)
+
+```bash
+ISO=$(realpath build/iso_teste/<iso>.iso)
+ferramentas/ppsspp/rodar_ppsspp.sh $ISO ferramentas/ppsspp/cenarios/teste_cena.py \
+    testes/visuais/<execução> --iso "$ISO" --cenas AKYO_0000A AKYO_0010A --novo-jogo
+python3 ferramentas/ppsspp/folha_contato.py testes/visuais/<execução>/caixas 4
+```
+* Nunca usar a config pessoal do PPSSPP; o lançador redefine XDG_* dentro do sandbox e
+  aborta (código 99) se a config pessoal mudar.
+* "OK" do oráculo não dispensa revisão visual das capturas (folha de contato).
+* **Checkpoints** (save do jogo no memory stick isolado, `build/checkpoints/<NOME>/`):
+  `--checkpoint NOME` começa do save (sem refazer o prólogo); `--salvar-checkpoint NOME` salva ao
+  terminar. Criar: `cenarios/teste_checkpoint.py --ate-caixa N`. O checkpoint guarda o md5 do OBJ da
+  cena; se a tradução mudar o nº de caixas, o roteiro confere o oráculo e marca INCONCLUSIVO se não
+  bater. Nunca apagar checkpoints sem verificar se ainda servem.
+* Depois de cada lote: `python3 ferramentas/verificar.py` e `python3 ferramentas/sincronizar_envpsp.py`
+  (copia títulos de cena e termos O.R.E. para o envpsp.tsv).
+* Divisão de caixas: `python3 ferramentas/auditar_caixas.py` e `python3 testes/teste_quebra.py`
+  depois de cada lote traduzido; reformular fielmente as falas `REFORMULAR?` quando possível.
+* **ISO de inspeção** (só teste, nunca no patch): `construir.py --inspecao CENA --dir-saida build/saida_inspecao
+  --saida build/iso_teste/Oreimo_D1_inspecao_<X>.iso` põe o OBJ de CENA no lugar de AKYO_0000A; depois
+  `teste_cena.py --cenas AKYO_0000A --novo-jogo` percorre essa cena (rotas sem jogar o caminho todo).
+* Rodapés/margens da interface: `cenarios/teste_rodapes.py --checkpoint NOME`.
+* Áudio, sincronia de voz e animações = teste manual do Mike.
+* Rodar testes longos com `run_in_background` (o shell mata processos com `&`). **Um teste do PPSSPP por vez**:
+  esperar a notificação do anterior antes de lançar outro (o lançador tem trava `flock` e aborta com código 98).
+
+### Arquivos de cena (`traducao/discoN/cenas/<CENA>.txt`)
+
+* `@N` = índice do bloco no OBJ **japonês** (chave estável). Não editar
+  cabeçalhos nem JP/EN/HB (são regenerados).
+* `PT:` só o texto, **sem nome e sem 「」**. `＿` força quebra de linha;
+  `¶` força nova caixa. Sem marcadores, a quebra é automática (480 unidades, 3 linhas por caixa).
+* **Imagens com texto** (balões de réplica, menus, cut-ins, minigame, aviso de ficção): textos em
+  `traducao/disco1/sistema/tukkomi.tsv` e `ferramentas/imagens_texto.py`; entram no build automaticamente
+  (`construir.py`, `--sem-imagens` desliga). Ver FORMATOS §8.
+* **Gravação de vídeo+áudio de uma cena** (conferência do Mike): `ferramentas/iso_gravacao_jp.py CENA <iso>`
+  (JP original; `--base build/saida_X` para PT) + `OREIMO_GRAVAR=1 rodar_ppsspp.sh ... gravar_cena.py
+  --replica-em <blocos 1400> --ate-bloco N`. Réplica da Conversa a Dois = **□**.
+* `ST:` estado: `rev1` (1ª versão), `duvida`, `ok` (revisada).
+
+## Estrutura
+
+```
+ferramentas/   isofs.py (ISO), oreimo_script.py (RES.DAT/OBJ), alinhar.py,
+               tradfile.py (formato de cena), construir.py (build), oreimo_core/ (vendorizado)
+traducao/      nomes.tsv, disco1/cenas/*.txt, disco1/alinhamento.csv
+testes/        teste_roundtrip_disco1.py
+build/         extraido/ (arquivos das ISOs), saida/, iso_teste/   (descartável)
+entrega/       ISOs finais: Oreimo_Disco1_PTBR.iso, Oreimo_Disco2_PTBR.iso (nunca versionar/publicar)
+docs/          material de apoio
+```

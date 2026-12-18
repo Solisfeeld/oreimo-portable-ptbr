@@ -1,0 +1,268 @@
+{
+ "execucao": "f11__GSEN_0015A_linear",
+ "iso_sha256": "c51e932117bee2119a7394b88bc7f781369d03e7f63cad4514791362a66e81df",
+ "fim": "ate",
+ "duracao_s": 28.7,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-09_22:08:52; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-09_22:10:44",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [],
+ "escolhas": [],
+ "replicas": [],
+ "trilha": {
+  "_GSEN_0015A": [
+   11,
+   12,
+   13,
+   14,
+   16
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_GSEN_0015A",
+   "bloco": 11,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0015A",
+   "bloco": 12,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0015A",
+   "bloco": 13,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0015A",
+   "bloco": 14,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_GSEN_0015A",
+   "idx_jp": 11,
+   "tipo": "caixa_continuacao",
+   "blocos": [
+    11,
+    12
+   ],
+   "caixas": [
+    {
+     "bloco": 11,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0000__GSEN_0015A_b0011.png",
+     "estavel": true,
+     "medida": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 3,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 64,
+        "x_fim": 376,
+        "x_fim_previsto": 379.2,
+        "desvio_bruto_px": -3.2,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": -3.2,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": false
+       },
+       {
+        "linha": 2,
+        "x_ini": 64,
+        "x_fim": 378,
+        "x_fim_previsto": 377.7,
+        "desvio_bruto_px": 0.3,
+        "correcao_ultimo_glifo": 0.1,
+        "desvio_px": 0.2,
+        "espacos_previstos": 6,
+        "espacos_alinhados": 6,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 3,
+        "x_ini": 64,
+        "x_fim": 194,
+        "x_fim_previsto": 194.2,
+        "desvio_bruto_px": -0.2,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": -0.4,
+        "espacos_previstos": 3,
+        "espacos_alinhados": 3,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 0
+     },
+     "placa": {
+      "locutor_obj": null,
+      "dif_outra_caixa_da_mesma_fala": 0,
+      "pixels_nome": 0,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 13,
+      "dif_min_outro_locutor": null,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0000__GSEN_0015A_b0011.png",
+     "medida_ultimo_quadro": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 3,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 64,
+        "x_fim": 376,
+        "x_fim_previsto": 379.2,
+        "desvio_bruto_px": -3.2,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": -3.2,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": false
+       },
+       {
+        "linha": 2,
+        "x_ini": 64,
+        "x_fim": 378,
+        "x_fim_previsto": 377.7,
+        "desvio_bruto_px": 0.3,
+        "correcao_ultimo_glifo": 0.1,
+        "desvio_px": 0.2,
+        "espacos_previstos": 6,
+        "espacos_alinhados": 6,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 3,
+        "x_ini": 64,
+        "x_fim": 194,
+        "x_fim_previsto": 194.2,
+        "desvio_bruto_px": -0.2,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": -0.4,
+        "espacos_previstos": 3,
+        "espacos_alinhados": 3,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 0
+     }
+    },
+    {
+     "bloco": 12,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0001__GSEN_0015A_b0012.png",
+     "estavel": true,
+     "medida": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 64,
+        "x_fim": 421,
+        "x_fim_previsto": 420.4,
+        "desvio_bruto_px": 0.6,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": 0.6,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 64,
+        "x_fim": 243,
+        "x_fim_previsto": 242.9,
+        "desvio_bruto_px": 0.1,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": -0.1,
+        "espacos_previstos": 3,
+        "espacos_alinhados": 3,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 0
+     },
+     "placa": {
+      "locutor_obj": null,
+      "dif_outra_caixa_da_mesma_fala": 0,
+      "pixels_nome": 0,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 13,
+      "dif_min_outro_locutor": null,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0001__GSEN_0015A_b0012.png",
+     "medida_ultimo_quadro": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 64,
+        "x_fim": 421,
+        "x_fim_previsto": 420.4,
+        "desvio_bruto_px": 0.6,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": 0.6,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 64,
+        "x_fim": 243,
+        "x_fim_previsto": 242.9,
+        "desvio_bruto_px": 0.1,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": -0.1,
+        "espacos_previstos": 3,
+        "espacos_alinhados": 3,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 0
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,601 @@
+# CENA CKUR_0050A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・螺旋眼鏡の言葉
+EN: Kuroneko Route · Swirly Glasses' Words
+HB: Rota Kuroneko · Palavras dos Óculos Redemoinhos
+ES: Ruta de Kuroneko · Las Palabras De Las Gafas Remolino
+PT: Rota Kuroneko · As palavras dos óculos de espiral
+ST: ok
+
+@13 fala id=11012 locutor=京介 alinh=id
+JP: さてと、そんじゃまずは──
+EN: Kyousuke「Well then, first of all...」
+HB: Kyousuke「Pois bem, antes de tudo...」
+ES: 「Bueno entonces, primero que nada...」
+PT: Bom, então, primeiro—
+ST: ok
+
+@16 fala id=11013 locutor=京介 alinh=id
+JP: 頼むぜ、沙織！
+EN: Kyousuke「I'm counting on you, Saori!」
+HB: Kyousuke「Estou contando com você, Saori!」
+ES: 「¡Cuento contigo, Saori!」
+PT: Conto com você, Saori!
+ST: ok
+
+@37 fala id=16971 locutor=沙織 alinh=id
+JP: 黒猫氏のご様子、でござるか……
+EN: Saori「So it's about Kuroneko-shi's situation...」
+HB: Saori「Então é sobre a situação de Kuroneko-shi...」
+ES: 「Así que es sobre la situación de Kuroneko-shi...」
+PT: O estado de Kuroneko-shi, é...
+ST: ok
+
+@38 fala id=11014 locutor=京介 alinh=id
+JP: おう。なんか、心当たりとかないか？
+EN: Kyousuke「Yeah, do you happen to know anything?」
+HB: Kyousuke「Sim, por acaso você sabe de alguma coisa?」
+ES: 「Sí, ¿sabes algo al respecto?」
+PT: É. Você tem alguma ideia?
+ST: ok
+
+@39 fala id=16972 locutor=沙織 alinh=id
+JP: そうですなあ……夏コミの原稿が忙しい、とは聞いておりましたが
+EN: Saori「Let's see... I heard she's busy working on her＿manuscript for the upcoming Summer Comiket.」
+HB: Saori「Vejamos... Ouvi dizer que ela está ocupada＿trabalhando em seu manuscrito para o próximo＿Comiket de Verão.」
+ES: 「Veamos... Escuché que está ocupada trabajando en＿su manuscrito para el próximo Comiket de Verano.」
+PT: Vejamos... ouvi dizer que ela está atarefada com o manuscrito da Comiket de Verão.
+ST: ok
+
+@40 fala id=16973 locutor=沙織 alinh=id
+JP: それで、しばらくはまともに連絡も取れなくなると仰っておりました
+EN: Saori「And that's why there won't be any contact for a＿while.」
+HB: Saori「E é por isso que não haverá nenhum contato＿por um tempo.」
+ES: 「Y por eso no habrá contacto por un tiempo.」
+PT: E que, por isso, por um tempo ficaria difícil manter contato.
+ST: ok
+
+@41 fala id=11015 locutor=京介 alinh=id
+JP: なるほど、夏コミの原稿か
+EN: Kyousuke「I see, working on her manuscript for Summer＿Comiket, huh.」
+HB: Kyousuke「Entendo, trabalhando em seu manuscrito para o＿Comiket de Verão, hum.」
+ES: 「Ya veo, trabajando en su manuscrito para el Comiket＿de Verano, huh.」
+PT: Entendi, o manuscrito da Comiket de Verão.
+ST: ok
+
+@42 fala id=16974 locutor=沙織 alinh=id
+JP: 例年、この時期にはサークル参加者が極限まで睡眠時間を削ることになりますからな
+EN: Saori「Every year, many circle participants lose sleep just＿to finish their work in time for this event.」
+HB: Saori「Todos os anos, muitos participantes do círculo＿perdem o sono apenas para terminar seu trabalho a＿tempo para este evento.」
+ES: 「Cada año, muchos participantes de círculos pierden＿el sueño solo para terminar su trabajo a tiempo para este＿evento.」
+PT: Todo ano, nesta época, quem participa com círculo corta o sono ao extremo.
+ST: ok
+
+@43 fala id=16975 locutor=沙織 alinh=id
+JP: まさに追い込みの時期でござる
+EN: Saori「Surely, it's the final stage of preparations.」
+HB: Saori「Certamente, é a etapa final dos preparativos.」
+ES: 「Seguramente, es la etapa final de los preparativos.」
+PT: É justamente a reta final.
+ST: ok
+
+@44 fala id=11016 locutor=京介 alinh=id
+JP: なるほど……
+EN: Kyousuke「I see...」
+HB: Kyousuke「Entendo...」
+ES: 「Ya veo...」
+PT: Entendi...
+ST: ok
+
+@45 narracao id=7509 alinh=id
+JP: そりゃ桐乃には意味不明だよな。サークル参加の申し込みをしたことがないんだから
+EN: No wonder Kirino doesn't understand, she never＿joined a circle to participate before...
+HB: Não é à toa que Kirino não entende, ela nunca se＿juntou a um círculo para participar antes...
+ES: No es de extrañar que Kirino no lo entienda, nunca se unió＿a un círculo para participar antes...
+PT: Claro que a Kirino não entende. Ela nunca se inscreveu pra participar com um círculo.
+ST: ok
+
+@46 fala id=16976 locutor=沙織 alinh=id
+JP: しかし京介氏の話を聞いておりますと、原稿というだけではない様子でござるな
+EN: Saori「However, after hearing from you, it appears that＿that's not the case.」
+HB: Saori「No entanto, depois de ouvir de você, parece que＿esse não é o caso.」
+ES: 「Sin embargo, después de escucharte, parece que ese no es＿el caso.」
+PT: Contudo, ouvindo o relato de Kyousuke-shi, parece que não se trata só do manuscrito.
+ST: ok
+
+@47 fala id=11017 locutor=京介 alinh=id
+JP: やっぱり、そう思うか？
+EN: Kyousuke「You think so too?」
+HB: Kyousuke「Você também acha?」
+ES: 「¿Tú también lo piensas?」
+PT: Você também acha?
+ST: ok
+
+@48 fala id=16977 locutor=沙織 alinh=id
+JP: ですが、こちらから言えるのは、この程度
+EN: Saori「However, that's about all I can say so far.」
+HB: Saori「No entanto, isso é tudo o que posso dizer até＿agora.」
+ES: 「Sin embargo, eso es casi todo lo que puedo decir＿por ahora.」
+PT: Porém, o que esta humilde pessoa pode dizer é só isso.
+ST: ok
+
+@49 fala id=16978 locutor=沙織 alinh=id
+JP: 黒猫氏の一大事とあっては、拙者も力になりたいのですが──
+EN: Saori「I'd also like to help Kuroneko-shi with her endeavor,＿but...」
+HB: Saori「Eu também gostaria de ajudar Kuroneko-shi com＿seu projeto, mas...」
+ES: 「También me gustaría ayudar a Kuroneko-shi con＿su empresa, pero...」
+PT: Em se tratando de um grande problema de Kuroneko-shi, esta humilde pessoa também gostaria de ajudar, mas—
+ST: ok
+
+@50 fala id=16979 locutor=沙織 alinh=id
+JP: 申し訳ございませぬ。何分、拙者もちと立て込んでおりまして……
+EN: Saori「I too, am very busy. Please accept my deepest＿apologies...」
+HB: Saori「Eu também estou muito ocupada. Por favor, aceite＿minhas mais profundas desculpas...」
+ES: 「Yo también, estoy muy ocupada. Por favor acepta mis más＿profundas disculpas...」
+PT: Rogo que me perdoe. Acontece que esta humilde pessoa também anda um tanto atarefada...
+ST: ok
+
+@51 fala id=11018 locutor=京介 alinh=id
+JP: もしかして、そっちも何か厄介事か？
+EN: Kyousuke「Are you also bothered by something?」
+HB: Kyousuke「Você também está ocupada com alguma coisa?」
+ES: 「¿Tú también tienes algo que te preocupa?」
+PT: Será que você também tá com algum problema?
+ST: ok
+
+@52 fala id=16980 locutor=沙織 alinh=id
+JP: いえその！　い、いわゆる家庭の事情でござるよ
+EN: Saori「N-No! I-It's just the so-called 'family matters'.」
+HB: Saori「N-Não! S-São apenas os chamados 'assuntos de＿família'.」
+ES: 「¡N-No! E-Es solo los llamados 'asuntos familiares'.」
+PT: Não, é que! S-são os chamados assuntos de família.
+ST: ok
+
+@53 fala id=11019 locutor=京介 alinh=id
+JP: そうか……俺に、何か力になれることがあるか？
+EN: Kyousuke「I see... then is there anything I can help with?」
+HB: Kyousuke「Entendo... então, há algo em que eu possa ajudar?」
+ES: 「Ya veo... entonces, ¿hay algo con lo que pueda ayudar?」
+PT: Entendi... tem alguma coisa em que eu possa ajudar?
+ST: ok
+
+@54 fala id=16981 locutor=沙織 alinh=id
+JP: 大丈夫でござる。京介氏は、黒猫氏を助けてあげてくだされ
+EN: Saori「It's all right. Please help Kuroneko-shi instead.」
+HB: Saori「Está tudo bem. Em vez disso, ajude Kuroneko-shi.」
+ES: 「Está bien. Por favor ayuda a Kuroneko-shi en su lugar.」
+PT: Está tudo bem. Kyousuke-shi, por favor, ajude Kuroneko-shi.
+ST: ok
+
+@55 fala id=11020 locutor=京介 alinh=id
+JP: ……わかった。こっちは任せろ
+EN: Kyousuke「Got it, leave it to me.」
+HB: Kyousuke「Entendi, deixa comigo.」
+ES: 「Entendido, déjamelo a mí.」
+PT: ......Tá bom. Pode deixar comigo.
+ST: ok
+
+@57 fala id=16982 locutor=沙織 alinh=id
+JP: かたじけない、京介氏
+EN: Saori「You have my gratitude, Kyousuke-shi.」
+HB: Saori「Você tem minha gratidão, Kyousuke-shi.」
+ES: 「Te estoy agradecida, Kyousuke-shi.」
+PT: Fico-lhe muito grata, Kyousuke-shi.
+NT: かたじけない: agradecimento arcaico (registro da Saori).
+ST: ok
+
+@58 narracao id=7511 alinh=id
+JP: 沙織の性格じゃ、友達に異変があったって時に何もできないのは辛いんだろうな……。人一倍、友達を大切にするやつだしよ
+EN: Given Saori's personality, it must be rough on her＿if she's unable to do anything when something＿happens to her friends... Compared to others, she
+EN: really treasures her friends.
+HB: Dada a personalidade de Saori, deve ser duro para＿ela ser incapaz de fazer alguma coisa quando algo＿acontece com seus amigos... Em comparação
+HB: com outros, ela realmente valoriza seus amigos.
+ES: Dada la personalidad de Saori, debe ser duro para ella si＿no puede hacer nada cuando algo le pasa a sus amigas...＿Comparado con otros, ella
+ES: realmente valora a sus amigas.
+PT: Do jeito que a Saori é, não poder fazer nada quando acontece algo com uma amiga deve ser difícil... Ela valoriza os amigos mais que ninguém.
+NT: 友達 genérico → 'os amigos'; 友達に異変 = com uma amiga (Kuroneko).
+ST: ok
+
+@59 narracao id=7512 alinh=id
+JP: 俺としても、心配だけかけさせて、なのに何もさせないってのは嫌なんだが……
+EN: Myself, I hate when all I can do is show concern...＿And yet...
+HB: Eu mesmo, odeio quando tudo o que posso fazer é＿mostrar preocupação... E ainda assim...
+ES: Yo mismo, odio cuando todo lo que puedo hacer es mostrar＿preocupación... Y aun así...
+PT: E eu também não gosto de só deixar ela preocupada sem deixar ela fazer nada, mas...
+ST: ok
+
+@60 narracao id=7513 alinh=id
+JP: とはいえ、これ以上何か沙織に聞けることなんて……
+EN: Nonetheless, I can't ask her to do more...
+HB: No entanto, não posso pedir a ela que faça mais...
+ES: No obstante, no puedo pedirle que haga más...
+PT: Mesmo assim, o que mais eu poderia perguntar pra Saori...
+ST: ok
+
+@62 fala id=11021 locutor=京介 alinh=id
+JP: 気にすんな。おまえはおまえのことを優先しろ
+EN: Kyousuke「Don't worry about it. You have to put yourself first.」
+HB: Kyousuke「Não se preocupe com isso. Você tem que se colocar＿em primeiro lugar.」
+ES: 「No te preocupes por eso.＿Tienes que ponerte a ti primero.」
+PT: Não liga. Cuida das suas coisas primeiro.
+ST: ok
+
+@63 fala id=16983 locutor=沙織 alinh=id
+JP: そう言ってくださると、少しは気が楽になりますな
+EN: Saori「It lightens my mood a bit to hear you say that.」
+HB: Saori「Melhora um pouco meu humor ouvir você dizer isso.」
+ES: 「Me aligera un poco el ánimo escucharte decir eso.」
+PT: Ouvir isso deixa esta humilde pessoa um pouco mais tranquila.
+ST: ok
+
+@64 fala id=16984 locutor=沙織 alinh=id
+JP: そういえば、きりりん氏はこの件に関わっていないのですか？
+EN: Saori「Now that I think about it, isn't Kiririn-shi related to＿this matter?」
+HB: Saori「Agora que penso nisso, Kiririn-shi não está＿relacionada a esse assunto?」
+ES: 「Ahora que lo pienso, ¿no está Kiririn-shi relacionada＿con este asunto?」
+PT: Falando nisso, Kiririn-shi não está envolvida nisso?
+ST: ok
+
+@65 fala id=11022 locutor=京介 alinh=id
+JP: 桐乃も黒猫に避けられてて、落ち込んでたよ
+EN: Kyousuke「She was feeling down about being ignored by＿Kuroneko.」
+HB: Kyousuke「Ela estava se sentindo para baixo por ter sido＿ignorada por Kuroneko.」
+ES: 「Se sentía mal por ser ignorada por Kuroneko.」
+PT: A Kirino também tá sendo evitada pela Kuroneko, ficou chateada.
+ST: ok
+
+@66 fala id=11023 locutor=京介 alinh=id
+JP: 実はおまえより先に、桐乃に相談してみたんだ
+EN: Kyousuke「To be honest, I asked Kirino for advice before＿coming to you.」
+HB: Kyousuke「Para ser sincero, pedi conselhos a Kirino antes＿de vir até você.」
+ES: 「Para ser honesto, le pedí consejo a Kirino antes de venir＿contigo.」
+PT: Na verdade, antes de você, eu pedi conselho pra Kirino.
+ST: ok
+
+@67 fala id=16985 locutor=沙織 alinh=id
+JP: なんと、京介氏が、きりりん氏に？
+EN: Saori「Preposterous, you asking Kiririn-shi?」
+HB: Saori「Absurdo, você está perguntando a Kiririn-shi?」
+ES: 「Prepostero, tú pidiéndole consejo a Kiririn-shi?」
+PT: Que espanto! Kyousuke-shi, a Kiririn-shi?
+ST: ok
+
+@68 fala id=11024 locutor=京介 alinh=id
+JP: ああ、俺が黒猫を構い過ぎててキモいみたいなことを言ってやがった
+EN: Kyousuke「Yes, I asked her if I was being overly considerate＿and now Kuroneko thinks I'm creepy or something＿like that.」
+HB: Kyousuke「Sim, eu perguntei a ela se eu estava sendo＿excessivamente atencioso e agora Kuroneko me acha＿assustador ou algo assim.」
+ES: 「Sí, le pregunté si estaba siendo demasiado considerado＿y ahora Kuroneko piensa que soy asqueroso o algo así.」
+PT: É. Ela falou umas coisas tipo que eu dou atenção demais pra Kuroneko e fico nojento.
+ST: ok
+
+@69 fala id=11025 locutor=京介 alinh=id
+JP: でも、あいつに言わせりゃ、黒猫は俺に構われるのは嫌じゃないんだとさ。だからあんたがなんとかしろって命令された
+EN: Kyousuke「But, from what she said, Kuroneko doesn't mind＿that at all. That's why she ordered me to resolve it＿myself.」
+HB: Kyousuke「Mas, pelo que ela disse, Kuroneko não se importa＿nem um pouco com isso. É por isso que ela me＿ordenou que resolvesse sozinho.」
+ES: 「Pero, por lo que dijo, a Kuroneko no le importa eso＿en absoluto. Por eso me ordenó resolverlo yo mismo.」
+PT: Mas, segundo ela, a Kuroneko não se incomoda com a minha atenção. Por isso mandou eu dar um jeito.
+ST: ok
+
+@70 fala id=16986 locutor=沙織 alinh=id
+JP: ふむふむ、なるほどなるほど
+EN: Saori「I see, I see. I understand.」
+HB: Saori「Entendo, entendo. Eu entendo.」
+ES: 「Ya veo, ya veo. Lo entiendo.」
+PT: Hum, hum, entendo, entendo.
+ST: ok
+
+@71 fala id=16987 locutor=沙織 alinh=id
+JP: なら、結論は一つしかありませぬな
+EN: Saori「Then, there is only one conclusion.」
+HB: Saori「Então, há apenas uma conclusão.」
+ES: 「Entonces, solo hay una conclusión.」
+PT: Então só há uma conclusão.
+ST: ok
+
+@74 narracao id=7514 alinh=id
+JP: そうだ、桐乃の言ってたあれ、沙織にも聞いてみるか
+EN: Right, that thing Kirino mentioned, I might as well＿ask Saori about it too.
+HB: Certo, aquela coisa que Kirino mencionou, eu＿poderia muito bem perguntar a Saori sobre＿isso também.
+ES: Cierto, esa cosa que Kirino mencionó, más vale que también＿le pregunte a Saori sobre eso.
+PT: É mesmo, vou perguntar pra Saori aquilo que a Kirino disse.
+ST: ok
+
+@75 fala id=11026 locutor=京介 alinh=id
+JP: なあ、黒猫の大事な目的って、なんだかわかるか？
+EN: Kyousuke「Say, do you know anything about Kuroneko and any＿important goal she might have?」
+HB: Kyousuke「Diga, você sabe alguma coisa sobre Kuroneko e＿qualquer objetivo importante que ela possa ter?」
+ES: 「Dime, ¿sabes algo sobre Kuroneko y alguna meta＿importante que pueda tener?」
+PT: Escuta, você sabe qual seria o objetivo importante da Kuroneko?
+ST: ok
+
+@76 fala id=16988 locutor=沙織 alinh=id
+JP: はて？　拙者にはとんと……
+EN: Saori「Well! I don't really...」
+HB: Saori「Bem! Eu realmente não...」
+ES: 「¡Bueno! No realmente...」
+PT: Hã? Esta humilde pessoa não faz a menor ideia...
+ST: ok
+
+@77 fala id=11027 locutor=京介 alinh=id
+JP: そっか、そうだよな……
+EN: Kyousuke「I see, I thought so...」
+HB: Kyousuke「Entendo, eu pensei que sim...」
+ES: 「Ya veo, pensé que sería así...」
+PT: Ah, é, imaginei...
+ST: ok
+
+@78 fala id=16989 locutor=沙織 alinh=id
+JP: ……京介氏。その『大事な目的』とは、どなたがおっしゃったもので？
+EN: Saori「Kyousuke-shi... Who told you about this "important＿goal"?」
+HB: Saori「Kyousuke-shi... Quem te contou sobre esse＿"objetivo importante"?」
+ES: 「Kyousuke-shi... ¿Quién te habló sobre esta 'meta＿importante'?」
+PT: ......Kyousuke-shi. Esse "objetivo importante", quem foi que mencionou?
+ST: ok
+
+@79 fala id=11028 locutor=京介 alinh=id
+JP: 桐乃だけど……
+EN: Kyousuke「It was Kirino...」
+HB: Kyousuke「Foi Kirino...」
+ES: 「Fue Kirino...」
+PT: A Kirino...
+ST: ok
+
+@80 fala id=16990 locutor=沙織 alinh=id
+JP: なるほどなるほど。そうでござったか
+EN: Saori「I see, I see. So that's how it is.」
+HB: Saori「Entendo, Então é assim.」
+ES: 「Ya veo, ya veo. Así que así es.」
+PT: Entendo, entendo. Então foi isso.
+ST: ok
+
+@81 fala id=11029 locutor=京介 alinh=id
+JP: どうしたんだ？　なにか、心当たりでもあったのか？
+EN: Kyousuke「What's the matter? Do you happen to know＿something?」
+HB: Kyousuke「Qual é o problema? Por acaso você sabe de algo?」
+ES: 「¿Qué pasa? ¿Sabes algo al respecto?」
+PT: Que foi? Lembrou de alguma coisa?
+ST: ok
+
+@82 fala id=16991 locutor=沙織 alinh=id
+JP: いえいえ。ただ、京介氏にはその言葉が引っかかったと？
+EN: Saori「Not at all. Just that, did those words stick to your＿mind?」
+HB: Saori「De forma alguma. Somente isso, será que essas＿palavras ficaram na sua mente?」
+ES: 「En absoluto. Solo que, ¿esas palabras se te quedaron en＿la mente?」
+PT: Não, não. É só que essa palavra ficou na cabeça de Kyousuke-shi?
+ST: ok
+
+@83 fala id=11030 locutor=京介 alinh=id
+JP: お、おう……そりゃ、まあな
+EN: Kyousuke「Y-Yeah... well, kind of.」
+HB: Kyousuke「S-Sim... bem, mais ou menos.」
+ES: 「S-Sí... bueno, algo así.」
+PT: T-tá... bom, mais ou menos.
+ST: ok
+
+@84 fala id=16992 locutor=沙織 alinh=id
+JP: ふふふ……
+EN: Saori「Huhuhu...」
+HB: Saori「Huhuhu...」
+ES: 「Huhuhu...」
+PT: Fufufu...
+ST: ok
+
+@85 narracao id=7515 alinh=id
+JP: なんだ、この不気味な笑いは
+EN: What's with her weird laughter?
+HB: Qual é o motivo dessa risada esquisita?
+ES: ¿Qué pasa con su risa extraña?
+PT: Que risada sinistra é essa?
+ST: ok
+
+@87 fala id=16993 locutor=沙織 alinh=id
+JP: 拙者の長年培った脳細胞が、この件は京介氏にお任せするのがベストだと、告げているでござる
+EN: Saori「These matured brain cells of mine are telling me＿that it would be best to let you handle this situation＿by yourself.」
+HB: Saori「Essas minhas células cerebrais amadurecidas estão＿me dizendo que seria melhor deixar você lidar com＿essa situação sozinho.」
+ES: 「Estas maduras células cerebrales mías me están diciendo＿que sería mejor dejar que manejes esta situación tú mismo.」
+PT: As células cerebrais cultivadas por esta humilde pessoa ao longo de anos dizem que o melhor é deixar este caso com Kyousuke-shi.
+ST: ok
+
+@88 fala id=11031 locutor=京介 alinh=id
+JP: へ？
+EN: Kyousuke「Eh?」
+HB: Kyousuke「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@89 fala id=16994 locutor=沙織 alinh=id
+JP: 近くにいることのできない拙者には、あれこれ口を出すことしかできませぬ
+EN: Saori「Seeing as I cannot partake in this, all I can do is＿make wild guesses.」
+HB: Saori「Já que não posso participar disso, tudo o que＿posso fazer é adivinhar.」
+ES: 「Visto que no puedo participar en esto, todo lo que puedo＿hacer es hacer conjeturas a ciegas.」
+PT: Esta humilde pessoa, que não pode estar por perto, só pode dar palpites.
+ST: ok
+
+@90 fala id=11032 locutor=京介 alinh=id
+JP: ん、ああ。それもそうだが……
+EN: Kyousuke「Oh, well, I guess so...」
+HB: Kyousuke「Oh, bem, acho que sim...」
+ES: 「Oh, bueno, supongo que sí...」
+PT: Hm, ah. Isso também é verdade, mas...
+ST: ok
+
+@91 fala id=16995 locutor=沙織 alinh=id
+JP: いつものように現場の京介氏が、一発どかーんとぶちかましてくだされ！
+EN: Saori「Then remain as you are and go all out with a bang!」
+HB: Saori「Então permaneçam como estão e saiam todos com um＿estrondo!」
+ES: 「Entonces quédate como estás y ve a por todas con estilo!」
+PT: Como sempre, Kyousuke-shi, que está lá no campo de batalha, mande ver com tudo!
+ST: ok
+
+@92 fala id=16996 locutor=沙織 alinh=id
+JP: ……黒猫氏も、京介氏が踏み込んでくだされば、きっと喜ばれましょう
+EN: Saori「...I'm sure Kuroneko-shi will be delighted if you put＿your step forward.」
+HB: Saori「...Tenho certeza que Kuroneko-shi ficará encantada＿se você der um passo à frente.」
+ES: 「...Estoy segura de que Kuroneko-shi se alegrará si das＿un paso adelante.」
+PT: ......Kuroneko-shi também, se Kyousuke-shi tomar a iniciativa, com certeza vai ficar contente.
+ST: ok
+
+@93 fala id=11033 locutor=京介 alinh=id
+JP: ……意味がわからん
+EN: Kyousuke「I don't get it.」
+HB: Kyousuke「Eu não entendo.」
+ES: 「No lo entiendo.」
+PT: ......Não entendi.
+ST: ok
+
+@94 fala id=16997 locutor=沙織 alinh=id
+JP: 今はそうでしょう。時に、別件でお話が
+EN: Saori「We'll leave it at here for now. Let's talk about＿something else.」
+HB: Saori「Vamos deixar isso como está por enquanto.＿Vamos falar sobre outra coisa.」
+ES: 「Lo dejaremos aquí por ahora. Hablemos de otra cosa.」
+PT: Por ora, é assim mesmo. A propósito, há outro assunto.
+ST: ok
+
+@95 fala id=11034 locutor=京介 alinh=id
+JP: いや今は黒猫の話を──
+EN: Kyousuke「But regarding Kuroneko...」
+HB: Kyousuke「Mas em relação a Kuroneko...」
+ES: 「Pero en cuanto a Kuroneko...」
+PT: Não, agora a gente tá falando da Kuroneko—
+ST: ok
+
+@96 fala id=16998 locutor=沙織 alinh=id
+JP: まあまあ、聞けば納得するかもでござる
+EN: Saori「Now now, maybe you'll agree after listening.」
+HB: Saori「Agora, talvez você concorde depois de ouvir.」
+ES: 「Ya, ya, quizás estés de acuerdo después de escuchar.」
+PT: Ora, ora, ouvindo, talvez concorde.
+ST: ok
+
+@97 fala id=16999 locutor=沙織 alinh=id
+JP: 実は拙者、身辺が立て込んでいるのは事実でござるが、その合間をぬって、黒猫氏と明日約束したでござる
+EN: Saori「While it is true that I have stuff to do, I promised＿Kuroneko-shi to meet her tomorrow.」
+HB: Saori「Embora seja verdade que tenho coisas para fazer,＿prometi a Kuroneko-shi que a encontraria amanhã.」
+ES: 「Aunque es verdad que tengo cosas que hacer, le prometí＿a Kuroneko-shi reunirme con ella mañana.」
+PT: Esta humilde pessoa anda atarefada, é fato, mas, numa brecha, combinei com Kuroneko-shi de nos vermos amanhã.
+ST: ok
+
+@98 fala id=11035 locutor=京介 alinh=id
+JP: おっ？　何するんだ？
+EN: Kyousuke「Oh? What for?」
+HB: Kyousuke「Oh? Para quê?」
+ES: 「¿Oh? ¿Para qué?」
+PT: Opa? Pra fazer o quê?
+ST: ok
+
+@99 fala id=17000 locutor=沙織 alinh=id
+JP: コミケに出す同人誌の準備に備えて画材巡りをば
+EN: Saori「We're going to buy art supplies for preparing＿doujinshi to be sold at Comiket.」
+HB: Saori「Vamos comprar materiais de arte para preparar＿doujinshi para serem vendidos na Comiket.」
+ES: 「Vamos a comprar materiales de arte para preparar＿los doujinshi que se venderán en el Comiket.」
+PT: Uma ronda pelas lojas de material de desenho, em preparação para o doujinshi da Comiket.
+ST: ok
+
+@100 fala id=17001 locutor=沙織 alinh=id
+JP: 『あとで不足して困るより一緒に買ってシェアしようではござらんか』……と
+EN: Saori「"It would be problematic if you ran out later, so how＿about going together?" is what I told her.」
+HB: Saori「"Seria problemático se vocês saíssem correndo＿mais tarde, então que tal irmos juntos", foi＿o que eu lhe disse.」
+ES: 「«Sería problemático si te quedaras sin ellos más tarde, así＿que ¿qué tal si vamos juntas?» es lo que le dije.」
+PT: "Em vez de faltar depois, por que não compramos juntas e dividimos?"... foi o que eu disse.
+NT: 一緒に買ってシェア: Saori e Kuroneko → 'compramos juntas'.
+ST: ok
+
+@101 fala id=11036 locutor=京介 alinh=id
+JP: ははあ……
+EN: Kyousuke「Ahah...」
+HB: Kyousuke「Ahah...」
+ES: 「Ahah...」
+PT: Ahá...
+ST: ok
+
+@102 narracao id=7516 alinh=id
+JP: さすが沙織だ
+EN: As expected from Saori.
+HB: Como esperado de Saori.
+ES: Como se esperaba de Saori.
+PT: É a Saori mesmo.
+ST: ok
+
+@103 fala id=11037 locutor=京介 alinh=id
+JP: そういうことなら、俺も一緒に行かせてくれ
+EN: Kyousuke「In that case, allow me to go along with you.」
+HB: Kyousuke「Nesse caso, permita-me ir junto com você.」
+ES: 「En ese caso, permíteme ir con ustedes.」
+PT: Se é assim, me deixa ir junto.
+ST: ok
+
+@104 narracao id=7517 alinh=id
+JP: 黒猫と話ができるチャンスだもんな
+EN: This could be a chance for me to speak with＿Kuroneko.
+HB: Esta pode ser uma chance para eu falar com＿Kuroneko.
+ES: Esto podría ser una oportunidad para hablar con Kuroneko.
+PT: É uma chance de falar com a Kuroneko.
+ST: ok
+
+@105 fala id=17002 locutor=沙織 alinh=id
+JP: ふふふ。そう言うと思ったでござる
+EN: Saori「Hehehe, I thought you'd say that.」
+HB: Saori「Hehehe, pensei que você diria isso.」
+ES: 「Jejeje, pensé que dirías eso.」
+PT: Fufufu. Sabia que diria isso.
+ST: ok
+
+@106 fala id=11038 locutor=京介 alinh=id
+JP: じゃあ……
+EN: Kyousuke「Then...」
+HB: Kyousuke「Então...」
+ES: 「Entonces...」
+PT: Então...
+ST: ok
+
+@107 fala id=17003 locutor=沙織 alinh=id
+JP: ええ。もちろん、大歓迎でござる。じゃあ、明日、アキバ集合でよいでござるか？
+EN: Saori「Yeah, we would love to have you. We'll meet at＿Akihabara tomorrow then?」
+HB: Saori「Sim, nós adoraríamos ter você. Nos encontraremos＿em Akihabara amanhã então?」
+ES: 「Sí, nos encantaría que vinieras. ¿Nos vemos en Akihabara＿mañana entonces?」
+PT: Sim. Claro, será muito bem-vindo. Então, amanhã, encontro em Akiba, pode ser?
+ST: ok
+
+@108 fala id=11039 locutor=京介 alinh=id
+JP: おう！　感謝するぜ
+EN: Kyousuke「Yeah! Thanks a lot!」
+HB: Kyousuke「Sim! Muito obrigado!」
+ES: 「¡Sí! ¡Muchas gracias!」
+PT: Fechado! Valeu mesmo!
+ST: ok
+
+@109 fala id=17004 locutor=沙織 alinh=id
+JP: なんのなんの。拙者は隙を見て、お二人が話せる場を作ってみるでござる。京介氏はその時に……
+EN: Saori「Don't mention it, I'll create the opportunity for you＿two to talk, so when that happens...」
+HB: Saori「Não mencione isso, vou criar a oportunidade para＿vocês dois conversarem, então quando isso＿acontecer...」
+ES: 「No lo menciones, crearé la oportunidad para que ustedes＿dos hablen, así que cuando eso pase...」
+PT: Imagine. Esta humilde pessoa vai aproveitar uma brecha para criar um momento para os dois conversarem. Nessa hora, Kyousuke-shi...
+ST: ok
+
+@110 fala id=11040 locutor=京介 alinh=id
+JP: 皆まで言うな。お前が与えてくれたチャンス、生かしてみせるぜ
+EN: Kyousuke「No need to say more! I'll try and make the most use＿out of it!」
+HB: Kyousuke「Não precisa dizer mais nada! Vou tentar aproveitar＿ao máximo!」
+ES: 「¡No necesitas decir más! ¡Intentaré sacarle el mayor＿provecho!」
+PT: Nem precisa terminar. A chance que você me der, eu vou aproveitar.
+ST: ok
+
+@111 fala id=17005 locutor=沙織 alinh=id
+JP: しっかりがんばるでござるよ。それでは京介氏、ご武運を！
+EN: Saori「You must do your best, Kyousuke-shi, good fortune＿to you!」
+HB: Saori「Você deve dar o seu melhor, Kyousuke-shi, boa sorte＿para você!」
+ES: 「Debes dar lo mejor de ti, Kyousuke-shi, ¡buena fortuna＿para ti!」
+PT: Dê o seu melhor. Então, Kyousuke-shi, boa sorte na batalha!
+NT: ご武運を = boa sorte na batalha (arcaico).
+ST: ok
+
+@116 fala id=11041 locutor=京介 alinh=id
+JP: ……よし。明日は勝負だ！
+EN: Kyousuke「...All right. Tomorrow is the showdown!」
+HB: Kyousuke「...Tudo bem. Amanhã é o confronto!」
+ES: 「...De acuerdo. ¡Mañana es el enfrentamiento!」
+PT: ......Beleza. Amanhã é o dia decisivo!
+ST: ok

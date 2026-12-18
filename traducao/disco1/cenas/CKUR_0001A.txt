@@ -1,0 +1,245 @@
+# CENA CKUR_0001A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・黒猫への供物
+EN: Kuroneko Route · Offering to Kuroneko
+HB: Rota Kuroneko · Oferenda a Kuroneko
+ES: Ruta de Kuroneko · Ofrenda Para Kuroneko
+PT: Rota Kuroneko · Oferenda para a Kuroneko
+ST: ok
+
+@12 fala id=10886 locutor=京介 alinh=id
+JP: 疲れた～……
+EN: Kyousuke「I'm beat...」
+HB: Kyousuke「Estou exausto...」
+ES: 「Estoy agotado...」
+PT: Que cansaço~...
+ST: ok
+
+@23 narracao id=7458 alinh=id
+JP: もうマジ無理。ねみぃ……
+EN: I can't take it anymore... Sleepy...
+HB: Não aguento mais... Que sono...
+ES: Ya no puedo más... Tengo sueño...
+PT: Não dá mais, sério. Que sono...
+ST: ok
+
+@28 narracao id=7459 alinh=id
+JP: って、そういや……
+EN: Wait, that reminds me...
+HB: Espere, isso me lembra...
+ES: Espera, eso me recuerda...
+PT: Ah, falando nisso...
+ST: ok
+
+@31 narracao id=7460 alinh=id
+JP: せっかく土産買ってきたんだ。黒猫に連絡取っておくか？
+EN: I went out of my way to buy that souvenir. Should I＿call Kuroneko to let her know?
+HB: Eu me esforcei para comprar esse souvenir.＿Devo ligar para Kuroneko para informá-la?
+ES: Me tomé la molestia de comprar ese recuerdo. ¿Debería＿llamar a Kuroneko para avisarle?
+PT: Eu me dei ao trabalho de comprar a lembrancinha. Será que aviso a Kuroneko?
+ST: ok
+
+@41 fala id=10887 locutor=京介 alinh=id
+JP: よしっ！　そうと決めたら、さっさと電話すっか
+EN: Kyousuke「Okay! Now that it's decided, I'll call her right away.」
+HB: Kyousuke「Ok! Agora que está decidido, vou ligar para＿ela imediatamente.」
+ES: 「¡De acuerdo! Ya que está＿decidido, la llamaré de inmediato.」
+PT: Beleza! Decidido, vou ligar logo.
+ST: ok
+
+@47 fala id=1106 locutor=電子音 alinh=id
+JP: ただいま、電話に出ることができません……
+EN: Speakers「I am currently unable to answer your call...」
+HB: Speakers「No momento não consigo atender sua ligação...」
+ES: 「En este momento no puedo contestar tu llamada...」
+PT: No momento, não é possível atender a ligação...
+NT: 電子音 = gravação da operadora.
+ST: ok
+
+@48 fala id=10888 locutor=京介 alinh=id
+JP: 留守電か……
+EN: Kyousuke「Answering machine, huh...」
+HB: Kyousuke「Secretária eletrônica, hein...」
+ES: 「Contestadora, huh...」
+PT: Caixa postal, é...
+ST: ok
+
+@50 fala id=1107 locutor=電子音 alinh=id
+JP: ご用件のある方は『ピー』という発信音の後に……
+EN: Speakers「To leave a message, please state it after the＿'BEEP'...」
+HB: Speakers「Para deixar uma mensagem, por favor, diga-o após o＿'BEEP'...」
+ES: 「Para dejar un mensaje, por favor grábate después＿del 'BEEP'...」
+PT: Deixe sua mensagem após o sinal...
+ST: ok
+
+@51 narracao id=7461 alinh=id
+JP: 何か言った方がいいか？　でも、どーせ明日学校で会うだろうしなあ
+EN: Should I say something? But, I'll be meeting her＿during school tomorrow anyway.
+HB: Devo dizer algo? Mas, eu vou encontrá-la amanhã＿durante a escola de qualquer maneira.
+ES: ¿Debería decir algo? Pero, me encontraré con ella mañana＿en la escuela de todos modos.
+PT: Será que eu falo alguma coisa? Mas amanhã a gente se vê na escola mesmo...
+ST: ok
+
+@52 narracao id=7462 alinh=id
+JP: 五芒星グッズなんて、持ち歩いても邪魔にはなんねーけど……
+EN: It's not like carrying that pentagram around is a＿bother...
+HB: Não é como se carregar esse pentagrama por aí fosse＿um incômodo...
+ES: No es como si cargar ese pentagrama fuera una molestia...
+PT: Andar com um artigo de pentagrama não atrapalha, mas...
+ST: ok
+
+@53 fala id=10896 locutor=京介 alinh=id
+JP: ま、いっか
+EN: Kyousuke「Well, whatever.」
+HB: Kyousuke「Bem, tanto faz.」
+ES: 「Bueno, como sea.」
+PT: Bom, tanto faz.
+ST: ok
+
+@54 fala id=10897 locutor=京介 alinh=id
+JP: どうせ明日も学校だ。会った時で、十分だろ
+EN: Kyousuke「Since we can meet at school tomorrow, I'll just pass＿it to her then.」
+HB: Kyousuke「Já que podemos nos encontrar na escola amanhã, vou informá-la então.」
+ES: 「Ya que podemos vernos en la escuela mañana, se lo daré＿entonces.」
+PT: Amanhã tem aula mesmo. Quando a gente se encontrar já tá ótimo.
+ST: ok
+
+@57 narracao id=7463 alinh=id
+JP: こういうのも礼儀ってもんか？　しょうがねえ、吹き込んどくか……
+EN: But this is considered courtesy, right? No way＿around it, let's leave her a message.
+HB: Mas isso é considerado cortesia, certo? Sem jeito,＿vamos deixar uma mensagem para ela.
+ES: Pero esto se considera cortesía, ¿no? No hay forma＿de evitarlo, démosle un mensaje.
+PT: Será que isso faz parte da boa educação? Fazer o quê, vou gravar...
+ST: ok
+
+@58 fala id=10889 locutor=京介 alinh=id
+JP: ええと、京介だけど……
+EN: Kyousuke「Eeehm, it's Kyousuke...」
+HB: Kyousuke「Eeehm, é o Kyousuke...」
+ES: 「Eeehm, es Kyousuke...」
+PT: Hum, aqui é o Kyousuke...
+ST: ok
+
+@59 fala id=10890 locutor=京介 alinh=id
+JP: コホン。あー、頼まれた土産、ほら、安倍清明の。買ってきたんだ
+EN: Kyousuke「*cough* Ah, the souvenir we talked about, you＿know, the Abe no Seimei thing. I bought it.」
+HB: Kyousuke「*tosse* Ah, o souvenir de que falamos, você sabe,＿a coisa do Abe no Seimei. Eu comprei isso.」
+ES: 「*tose* Ah, el recuerdo del que hablamos, ya sabes, lo＿de Abe no Seimei. Lo compré.」
+PT: Hum, hum. Ah, a lembrancinha que você pediu, sabe, a do Abe no Seimei. Comprei.
+ST: ok
+
+@60 fala id=10891 locutor=京介 alinh=id
+JP: いつ渡せばいい？　連絡、頼むわ
+EN: Kyousuke「When should I give it to you? Please contact me＿soon.」
+HB: Kyousuke「Quando eu devo dar a você? Por favor, entre em＿contato comigo em breve.」
+ES: 「¿Cuándo debería dártelo? Por favor contáctame pronto.」
+PT: Quando eu te entrego? Me dá um retorno.
+ST: ok
+
+@61 fala id=10892 locutor=京介 alinh=id
+JP: えーっと……んじゃ、そういうことで
+EN: Kyousuke「Eeehm... Well, that's it.」
+HB: Kyousuke「Eeehm... Bem, é isso.」
+ES: 「Eeehm... Bueno, eso es todo.」
+PT: Hum... então, é isso.
+ST: ok
+
+@65 narracao id=7464 alinh=id
+JP: これでよし
+EN: That should do it.
+HB: Isso deve resolver.
+ES: Eso debería bastar.
+PT: Pronto.
+ST: ok
+
+@66 narracao id=7465 alinh=id
+JP: 留守電って……なんか照れくさいぜ
+EN: Leaving a message is kind of... embarrassing.
+HB: Deixar uma mensagem é meio... embaraçoso.
+ES: Dejar un mensaje es como que... embarazoso.
+PT: Caixa postal... dá uma vergonha, sei lá.
+ST: ok
+
+@68 fala id=10893 locutor=京介 alinh=id
+JP: ……メール？
+EN: Kyousuke「...A message?」
+HB: Kyousuke「...Uma mensagem?」
+ES: 「...¿Un mensaje?」
+PT: ......Mensagem?
+ST: ok
+
+@72 fala id=4045 locutor=黒猫 alinh=id
+JP: 会ったときで
+EN: Kuroneko「When we meet.」
+HB: Kuroneko「Quando nos conhecemos.」
+ES: 「Cuando nos veamos.」
+PT: Quando nos encontrarmos.
+ST: ok
+
+@73 fala id=10894 locutor=京介 alinh=id
+JP: ──早。あの野郎、いるんなら電話取れよ
+EN: Kyousuke「Fast-- That girl, if you're at home, then pick up the＿phone!」
+HB: Kyousuke「Rápido-- Essa garota, se você estiver em casa,＿então atenda o telefone!」
+ES: 「¡Qué rápido-- Esa chica, si estás en casa, ¡entonces contesta＿el teléfono!」
+PT: —Rápida. Essa aí, se tá aí, atende o telefone!
+NT: あの野郎 = 'essa aí' (Kuroneko).
+ST: ok
+
+@77 fala id=4046 locutor=黒猫 alinh=id
+JP: いま、手が離せないの
+EN: Kuroneko「I'm in the middle of something right now.」
+HB: Kuroneko「Estou no meio de algo agora.」
+ES: 「Estoy en medio de algo ahora mismo.」
+PT: Agora estou com as mãos ocupadas.
+ST: ok
+
+@78 fala id=10895 locutor=京介 alinh=id
+JP: はいはい
+EN: Kyousuke「Got it, got it.」
+HB: Kyousuke「Entendi, entendi.」
+ES: 「Entendido, entendido.」
+PT: Tá, tá.
+ST: ok
+
+@79 narracao id=7467 alinh=id
+JP: 独り言にメールで返信してくるとは……やるじゃねえか
+EN: To answer my monologue with a message... you're＿good.
+HB: Para responder ao meu monólogo com uma mensagem...＿você é boa.
+ES: Contestar mi monólogo con un mensaje... eres buena.
+PT: Responder o meu resmungo sozinho por mensagem... nada mal.
+NT: 独り言 = os resmungos que ele gravou na caixa postal.
+ST: ok
+
+@80 narracao id=7468 alinh=id
+JP: ……料理でもしてんのかもな
+EN: ...She's probably cooking.
+HB: ...Ela provavelmente está cozinhando.
+ES: ...Probablemente está cocinando.
+PT: ......Talvez esteja cozinhando.
+ST: ok
+
+@88 narracao id=7469 alinh=id
+JP: 俺はこのまま眠っちまったんだが……
+EN: I initially planned to sleep...
+HB: Eu inicialmente planejei dormir...
+ES: Inicialmente planeaba dormir...
+PT: E eu acabei pegando no sono assim...
+ST: ok
+
+@89 narracao id=7470 alinh=id
+JP: そのあとすぐに、桐乃に蹴り起こされ、寝ぼけているところお土産をせびられ……
+EN: But I was immediately kicked awake by Kirino,＿pestering me to give her souvenirs instead of＿dozing off...
+HB: Mas fui imediatamente acordado por Kirino, me＿importunando para lhe dar os souvenirs,＿em vez de adormecer...
+ES: Pero fui despertado inmediatamente a patadas por Kirino,＿insistiéndome que le diera los recuerdos en vez de quedarme＿dormitando...
+PT: logo depois, a Kirino me acordou com um chute e, eu ainda meio dormindo, veio cobrar a lembrancinha...
+ST: ok
+
+@90 narracao id=7471 alinh=id
+JP: まあ、家に帰ってきたんだなって、実感はあったよ
+EN: Well, that really made me feel like I'm finally back＿home.
+HB: Bem, isso realmente me fez sentir como se estivesse＿finalmente de volta em casa.
+ES: Bueno, eso realmente me hizo sentir que por fin estoy＿de vuelta en casa.
+PT: Bom, aí deu pra sentir que eu tinha voltado pra casa.
+ST: ok

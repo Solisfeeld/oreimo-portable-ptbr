@@ -1,0 +1,463 @@
+# CENA CKUR_0125T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・黒猫の補佐
+EN: Kuroneko Route · Kuroneko's Assistant
+HB: Rota Kuroneko - Assistente de Kuroneko
+ES: Ruta de Kuroneko · La Asistente De Kuroneko
+PT: Rota Kuroneko · Assistente da Kuroneko
+ST: ok
+
+@33 fala id=4519 locutor=黒猫 alinh=id
+JP: まったく、あなたには幻滅したわ
+EN: Kuroneko「Good grief, you're a lost cause.」
+HB: Kuroneko「Minha nossa, você é uma causa perdida.」
+ES: 「Por Dios, eres un caso perdido.」
+PT: Francamente, você me decepcionou.
+ST: ok
+
+@34 fala id=11525 locutor=京介 alinh=id
+JP: えっ？　な、なんで！？
+EN: Kyousuke「Eh? W-Why!?」
+HB: Kyousuke「Eh? P-Por quê!?」
+ES: 「¿Eh? ¿P-Por qué!?」
+PT: Hã? P-por quê!?
+ST: ok
+
+@37 fala id=4520 locutor=黒猫 alinh=id
+JP: 人をなんだかんだと説得して、本来の目的はこれだったというわけ？
+EN: Kuroneko「You thought of ways to persuade someone, but this＿is your real goal?」
+HB: Kuroneko「Você pensou em maneiras de persuadir alguém,＿mas este é o seu objetivo real?」
+ES: 「Pensaste en maneras de persuadir a alguien, pero ¿ese es＿tu verdadero objetivo?」
+PT: Convenceu a pessoa com um papo e outro, e o verdadeiro objetivo era este?
+ST: ok
+
+@42 fala id=4521 locutor=黒猫 alinh=id
+JP: 私も、舐められたものね
+EN: Kuroneko「I've been belittled.」
+HB: Kuroneko「Tenho sido menosprezada.」
+ES: 「He sido menospreciada.」
+PT: Fui bem subestimada, hein.
+NT: Revisão: 舐められたものね (passiva, singular) — 'me subestimaram' sugeria várias pessoas.
+ST: ok
+
+@43 fala id=11526 locutor=京介 alinh=id
+JP: ……はい？
+EN: Kyousuke「...Huh?」
+HB: Kyousuke「...Huh?」
+ES: 「...¿Huh?」
+PT: ......Hã?
+ST: ok
+
+@47 fala id=4522 locutor=黒猫 alinh=id
+JP: あなたみたいな人を、いきなり妹に会わせるわけないでしょう？
+EN: Kuroneko「There's no way I would allow a person like you to＿suddenly meet my sisters.」
+HB: Kuroneko「Não há como eu permitir que uma pessoa como você＿conheça minhas irmãs de repente.」
+ES: 「De ninguna manera permitiría que una persona como tú＿conozca a mis hermanas de repente.」
+PT: É claro que eu não ia deixar alguém como você conhecer as minhas irmãs assim de repente.
+ST: ok
+
+@50 fala id=11527 locutor=京介 alinh=id
+JP: 妹がいるよなって、ただ普通に聞いただけだろ？
+EN: Kyousuke「I just asked a simple question, whether your sisters＿are around or not?」
+HB: Kyousuke「Eu só fiz uma simples pergunta, se suas irmãs＿estão por perto ou não?」
+ES: 「Solo hice una pregunta simple, ¿si tus hermanas están o＿no por aquí?」
+PT: Eu só perguntei normalmente se as suas irmãs tavam aí, ué?
+ST: ok
+
+@53 fala id=4523 locutor=黒猫 alinh=id
+JP: 表面的にはそうね。だけど……
+EN: Kuroneko「That seems to be the case on the surface,＿however...」
+HB: Kuroneko「Parece ser esse o caso superficialmente,＿no entanto.」
+ES: 「Eso parece ser el caso en la superficie, sin embargo...」
+PT: Na superfície, sim. Mas...
+ST: ok
+
+@58 fala id=11528 locutor=京介 alinh=id
+JP: ……なぁ。なんで、そこまで警戒してるんだ？
+EN: Kyousuke「...Hey, why are you being so cautious?」
+HB: Kyousuke「...Ei, por que você está sendo tão cautelosa?」
+ES: 「...Oye, ¿por qué eres tan cauteloso?」
+PT: ......Escuta. Por que tanta desconfiança?
+ST: ok
+
+@61 fala id=4524 locutor=黒猫 alinh=id
+JP: 当たり前でしょう？
+EN: Kuroneko「Isn't that to be expected?」
+HB: Kuroneko「Isso não é de se esperar?」
+ES: 「¿No es algo esperable?」
+PT: Não é óbvio?
+ST: ok
+
+@65 fala id=4525 locutor=黒猫 alinh=id
+JP: さっきあなたの発言で、ハッキリしてしまったからよ
+EN: Kuroneko「From your speech earlier, you have already given＿yourself away rather clearly.」
+HB: Kuroneko「Pelo seu discurso anterior, você já se＿entregou claramente.」
+ES: 「Por tu forma de hablar hace un momento, ya te has＿delatado bastante claramente.」
+PT: Porque a sua fala de agora há pouco deixou bem claro.
+ST: ok
+
+@66 fala id=11529 locutor=京介 alinh=id
+JP: なにがだよ？
+EN: Kyousuke「What have I given away?」
+HB: Kyousuke「O que eu fiz?」
+ES: 「¿Qué he delatado?」
+PT: Claro o quê?
+ST: ok
+
+@70 fala id=4526 locutor=黒猫 alinh=id
+JP: ……あなたに、本物の妹属性があるということが
+EN: Kuroneko「...You are a true siscon.」
+HB: Kuroneko「...Você é um verdadeiro siscon.」
+ES: 「...Eres un auténtico siscon.」
+PT: ......Que você tem uma queda genuína por irmãzinhas.
+NT: 妹属性 = 'atributo irmãzinha' (gosto/fetiche por irmãs) → 'queda genuína por irmãzinhas'.
+ST: ok
+
+@73 fala id=11530 locutor=京介 alinh=id
+JP: ないから！　リアルに妹がいるやつには、１００％そんなもんないから！
+EN: Kyousuke「I'm not! A person with a real sister, there's a 100%＿chance of them not being a siscon!」
+HB: Kyousuke「Eu não sou! Uma pessoa com irmã de verdade tem＿100% de chance dela não ser siscon!」
+ES: 「¡No lo soy! Una persona con una hermana real, hay＿un 100% de probabilidad de que no sea un siscon!」
+PT: Não tenho! Quem tem irmã na vida real não tem isso, 100%!
+ST: ok
+
+@77 fala id=4527 locutor=黒猫 alinh=id
+JP: あら？　それは、実妹が対象から外れるというだけではないの？
+EN: Kuroneko「Oh my? That means you only exclude your very own＿sister?」
+HB: Kuroneko「Oh meu? Isso significa que você só exclui sua＿própria irmã?」
+ES: 「¿Vaya? ¿Eso significa que solo excluyes a tu propia＿hermana?」
+PT: Ora? Isso não quer dizer só que a irmã de sangue fica fora do alvo?
+ST: ok
+
+@78 fala id=11531 locutor=京介 alinh=id
+JP: そうじゃねーよ。すべての妹キャラが外れるんだよ
+EN: Kyousuke「Not that. All sister-related characters are excluded.」
+HB: Kyousuke「Não é isso. Todos os personagens relacionados a＿irmãs são excluídos.」
+ES: 「No es eso. Todos los personajes relacionados＿con hermanitas están excluidos.」
+PT: Não é isso. Todas as personagens de irmãzinha ficam fora.
+ST: ok
+
+@81 fala id=4528 locutor=黒猫 alinh=id
+JP: そこでキャラなどと言っては、説得力の欠片もなくなるというものではなくて？
+EN: Kuroneko「You do know that you're not being persuasive at all＿by using game characters as an example, do you?」
+HB: Kuroneko「Você sabe que não está sendo persuasivo usando＿personagens de jogos como exemplo, não é?」
+ES: 「Sabes que no estás siendo nada persuasivo usando＿personajes de juegos como ejemplo, ¿verdad?」
+PT: Falar em "personagens" aí não tira toda a credibilidade?
+ST: ok
+
+@85 fala id=11532 locutor=京介 alinh=id
+JP: ……本気で言ってんなら呆れるぞ
+EN: Kyousuke「...You're hopeless if you really mean that.」
+HB: Kyousuke「...Não há esperança se você realmente está＿falando sério.」
+ES: 「...Eres desesperanzadora si realmente lo dices en serio.」
+PT: ......Se você tá falando sério, eu fico pasmo.
+ST: ok
+
+@90 fala id=4529 locutor=黒猫 alinh=id
+JP: 半分冗談よ
+EN: Kuroneko「I'm half-joking.」
+HB: Kuroneko「Estou meio brincando.」
+ES: 「Estoy medio bromeando.」
+PT: Metade é brincadeira.
+ST: ok
+
+@91 fala id=11533 locutor=京介 alinh=id
+JP: 全部じゃねえのかよ！？
+EN: Kyousuke「Not all of it?!」
+HB: Kyousuke「Não é tudo?!」
+ES: 「¡¿No todo?!」
+PT: Não é tudo!?
+ST: ok
+
+@94 fala id=4530 locutor=黒猫 alinh=id
+JP: 半分は本気よ
+EN: Kuroneko「Half of it is serious.」
+HB: Kuroneko「Metade disso é sério.」
+ES: 「La mitad va en serio.」
+PT: A outra metade é sério.
+ST: ok
+
+@95 fala id=11534 locutor=京介 alinh=id
+JP: ……俺って、そんなにシスコンに見える？
+EN: Kyousuke「...Do I really look like a siscon?」
+HB: Kyousuke「...Eu realmente pareço um siscon?」
+ES: 「...¿Realmente parezco un siscon?」
+PT: ......Eu pareço tão siscon assim?
+ST: ok
+
+@99 fala id=4531 locutor=黒猫 alinh=id
+JP: ええ、相当ね
+EN: Kuroneko「Yes, you do.」
+HB: Kuroneko「Sim, você parece.」
+ES: 「Sí, lo pareces.」
+PT: Sim, bastante.
+ST: ok
+
+@102 fala id=4532 locutor=黒猫 alinh=id
+JP: だから、妹たちとは会わせたくないの
+EN: Kuroneko「That's why I do not wish to let you meet my sisters.」
+HB: Kuroneko「É por isso que não quero deixar você conhecer＿minhas irmãs.」
+ES: 「Por eso no deseo que conozcas a mis hermanas.」
+PT: Por isso não quero que você conheça as minhas irmãs.
+ST: ok
+
+@103 fala id=11535 locutor=京介 alinh=id
+JP: それってつまり──
+EN: Kyousuke「So that means...」
+HB: Kyousuke「Então, isso significa...」
+ES: 「Eso significa...」
+PT: Ou seja—
+ST: ok
+
+@104 fala id=11536 locutor=京介 alinh=id
+JP: ……おまえの妹、そんなにカワイイのか？
+EN: Kyousuke「...Are your sisters really that cute?」
+HB: Kyousuke「...Suas irmãs são realmente tão fofas?」
+ES: 「...¿Tus hermanas son realmente tan lindas?」
+PT: ......as suas irmãs são tão fofas assim?
+ST: ok
+
+@109 fala id=4533 locutor=黒猫 alinh=id
+JP: ……軽蔑するわ
+EN: Kuroneko「...I despise you.」
+HB: Kuroneko「...Eu desprezo você.」
+ES: 「...Te desprecio.」
+PT: ......Eu o desprezo.
+ST: ok
+
+@110 fala id=11537 locutor=京介 alinh=id
+JP: すみませんでした
+EN: Kyousuke「I'm terribly sorry.」
+HB: Kyousuke「Sinto muito.」
+ES: 「Lo lamento muchísimo.」
+PT: Desculpa.
+ST: ok
+
+@116 fala id=4534 locutor=黒猫 alinh=id
+JP: 私は姉として、妹を守る義務があるのよ。だから、妹たちには出かけてもらったわ
+EN: Kuroneko「As the elder sister, I'm obliged to take care of my＿sisters. That's why I allowed my sisters to go out.」
+HB: Kuroneko「Como irmã mais velha, sou obrigada a cuidar das＿minhas irmãs. Por isso permiti que minhas irmãs＿saíssem.」
+ES: 「Como hermana mayor, estoy obligada a cuidar de mis＿hermanas. Por eso permití que mis hermanas salieran.」
+PT: Como irmã mais velha, tenho o dever de proteger as minhas irmãs. Por isso, pedi que saíssem.
+ST: ok
+
+@117 fala id=11538 locutor=京介 alinh=id
+JP: そっか……。ちゃんと『お姉ちゃん』してんだな
+EN: Kyousuke「Is that so... They properly call you 'onee-chan',＿right?」
+HB: Kyousuke「É assim... Elas chamam você apropriadamente de＿"onee-chan", certo?」
+ES: 「¿En serio... Te llaman 'onee-chan' correctamente, ¿verdad?」
+PT: Ah, é... Você é mesmo uma "irmã mais velha" de verdade, né.
+NT: EN errou; JP: ちゃんと『お姉ちゃん』してんだな = você é mesmo uma irmã mais velha de verdade.
+ST: ok
+
+@121 fala id=4535 locutor=黒猫 alinh=id
+JP: 当然でしょう
+EN: Kuroneko「Of course.」
+HB: Kuroneko「Claro.」
+ES: 「Por supuesto.」
+PT: Naturalmente.
+ST: ok
+
+@124 fala id=4536 locutor=黒猫 alinh=id
+JP: だからあなたのような変態を、妹たちに近づけるわけにはいかないの
+EN: Kuroneko「So how could I allow a pervert like you to get close＿to my little sisters?」
+HB: Kuroneko「Então como eu poderia permitir que um pervertido＿como você se aproximasse de minhas irmãszinhas?」
+ES: 「Entonces, ¿cómo podría permitir que un pervertido como tú＿se acerque a mis hermanitas?」
+PT: Por isso, não posso deixar um pervertido como você chegar perto das minhas irmãs.
+ST: ok
+
+@127 fala id=11539 locutor=京介 alinh=id
+JP: 人を危険人物扱いすんな
+EN: Kyousuke「Don't take me for some dangerous person.」
+HB: Kyousuke「Não me trate como uma pessoa perigosa.」
+ES: 「No me tomes por alguna persona peligrosa.」
+PT: Não me trata como uma pessoa perigosa.
+ST: ok
+
+@128 fala id=11540 locutor=京介 alinh=id
+JP: いい話してたんじゃなかったのか、今
+EN: Kyousuke「Aren't we chatting pretty nicely right now though?」
+HB: Kyousuke「Não estamos conversando muito bem agora?」
+ES: 「¿Acaso no estamos charlando＿bastante bien ahora mismo?」
+PT: A gente não tava tendo uma conversa bonita agora há pouco?
+ST: ok
+
+@133 fala id=4537 locutor=黒猫 alinh=id
+JP: ……それは申し訳ないと思うわ。だけど仕方ないの
+EN: Kuroneko「...I'm sorry about that. But this can't be helped.」
+HB: Kuroneko「...Sinto muito por isso. Mas isto não pode ser＿evitado.」
+ES: 「...Lo siento por eso. Pero no se puede evitar.」
+PT: ......Lamento por isso. Mas não tem jeito.
+ST: ok
+
+@134 fala id=11541 locutor=京介 alinh=id
+JP: なにが仕方ないんだよ？
+EN: Kyousuke「What can't be helped?」
+HB: Kyousuke「O que não pode ser evitado?」
+ES: 「¿Qué no se puede evitar?」
+PT: Não tem jeito o quê?
+ST: ok
+
+@138 fala id=4538 locutor=黒猫 alinh=id
+JP: あなたの危険人物認定よ。証拠は挙がってしまったのだから。諦めなさい
+EN: Kuroneko「You are confirmed to be a dangerous person. Proof＿of this already surfaced. Please give up.」
+HB: Kuroneko「Está confirmado que você é uma pessoa perigosa.＿A prova disso já veio à tona. Por favor, desista.」
+ES: 「Estás confirmado como una persona peligrosa. La prueba＿de esto ya salió a la luz. Por favor, ríndete.」
+PT: Você foi declarado pessoa perigosa. As provas apareceram. Conforme-se.
+ST: ok
+
+@139 fala id=11542 locutor=京介 alinh=id
+JP: うっ……
+EN: Kyousuke「Guh...」
+HB: Kyousuke「Guh...」
+ES: 「Guh...」
+PT: Urgh...
+ST: ok
+
+@142 fala id=4539 locutor=黒猫 alinh=id
+JP: ……でもね
+EN: Kuroneko「...However.」
+HB: Kuroneko「...No entanto.」
+ES: 「...Sin embargo.」
+PT: ......Mas, sabe...
+ST: ok
+
+@147 fala id=11543 locutor=京介 alinh=id
+JP: ……変態ときましたか
+EN: Kyousuke「...So I'm being treated as a pervert.」
+HB: Kyousuke「...Então estou sendo tratado como um pervertido.」
+ES: 「...Así que me tratan como un pervertido.」
+PT: ......Agora é pervertido, é?
+ST: ok
+
+@151 fala id=4540 locutor=黒猫 alinh=id
+JP: ええ。残念だけど
+EN: Kuroneko「Yes, unfortunately.」
+HB: Kuroneko「Sim, Infelizmente.」
+ES: 「Sí, desafortunadamente.」
+PT: Sim. Infelizmente.
+ST: ok
+
+@152 fala id=11544 locutor=京介 alinh=id
+JP: ……俺、そんなに信用ない？
+EN: Kyousuke「...Am I really that untrustworthy?」
+HB: Kyousuke「...Sou realmente assim tão pouco confiável?」
+ES: 「...¿Realmente soy tan poco confiable?」
+PT: ......Eu não tenho mesmo crédito nenhum?
+ST: ok
+
+@157 fala id=4541 locutor=黒猫 alinh=id
+JP: この件に関しては、まったくないわ
+EN: Kuroneko「If it's related to this matter, you're not trustworthy＿at all.」
+HB: Kuroneko「Se estiver relacionado a este assunto, você não é＿de modo algum digno de confiança.」
+ES: 「Si se relaciona con este asunto, no eres nada confiable.」
+PT: Neste assunto, nenhum.
+ST: ok
+
+@162 fala id=4542 locutor=黒猫 alinh=id
+JP: そもそもあなたは、妹に会うために来たのかしら？　本来の用事は？
+EN: Kuroneko「To begin with, did you really come here just to see＿my sisters? How about the original purpose?」
+HB: Kuroneko「Para começar, você realmente veio aqui só para ver＿minhas irmãs? É o propósito original?」
+ES: 「Para empezar, ¿viniste realmente aquí solo para ver a mis＿hermanas? ¿Y qué hay del propósito original?」
+PT: Pra começar, você veio para ver as minhas irmãs? Qual era o verdadeiro compromisso?
+ST: ok
+
+@165 fala id=11545 locutor=京介 alinh=id
+JP: いやっ！　でも……そうでした。お手伝い、です……
+EN: Kyousuke「Ah! But... yes. I'm here to help...」
+HB: Kyousuke「Ah! mas... sim. Eu estou aqui para ajudar...」
+ES: 「¡Ah! Pero... sí. Estoy aquí para ayudar...」
+PT: Não! Mas... é verdade. Ajudar... era isso...
+ST: ok
+
+@167 fala id=4543 locutor=黒猫 alinh=id
+JP: わかればいいわ。ほら、さっさと始めましょう
+EN: Kuroneko「It's good that you know. Look, it's time we start＿working.」
+HB: Kuroneko「É bom que você saiba. Olha, é hora de começarmos a＿trabalhar.」
+ES: 「Es bueno que lo sepas. Mira, es hora de comenzar＿a trabajar.」
+PT: Se entendeu, ótimo. Vamos, comecemos logo.
+ST: ok
+
+@172 fala id=11546 locutor=京介 alinh=id
+JP: あ……そ、そうでした……
+EN: Kyousuke「Ah... That, that's right...」
+HB: Kyousuke「Ah... Isso mesmo...」
+ES: 「Ah... E-Eso, es verdad...」
+PT: Ah... é-é verdade...
+ST: ok
+
+@175 fala id=4544 locutor=黒猫 alinh=id
+JP: ふん……いいこと？　妹のことは忘れなさい。わかったかしら？
+EN: Kuroneko「Hmph... Good boy. Forget about my little sisters. Got＿it?」
+HB: Kuroneko「Hmph... Bom menino. Esqueça minhas irmãzinhas.＿Entendido?」
+ES: 「Hmph... Buen chico. Olvídate de mis hermanitas.＿¿Entendido?」
+PT: Hmph... entendeu bem? Esqueça as minhas irmãs. Ficou claro?
+NT: EN errou ('Good boy'); いいこと？ = 'entendeu bem?'.
+ST: ok
+
+@181 fala id=4545 locutor=黒猫 alinh=id
+JP: それに、今日の目的は違うでしょう？
+EN: Kuroneko「Furthermore, that isn't the objective today, is it?」
+HB: Kuroneko「Além disso, esse não é o objetivo hoje, não é?」
+ES: 「Además, ese no es el objetivo de hoy, ¿verdad?」
+PT: Além disso, o objetivo de hoje é outro, não é?
+ST: ok
+
+@184 fala id=11547 locutor=京介 alinh=id
+JP: ……たしかに、そうだった
+EN: Kyousuke「...Indeed it isn't.」
+HB: Kyousuke「...De fato, não é.」
+ES: 「...En efecto, no lo es.」
+PT: ......É verdade, era.
+ST: ok
+
+@186 fala id=4546 locutor=黒猫 alinh=id
+JP: くれぐれも見失わないで
+EN: Kuroneko「Don't lose sight of it again.」
+HB: Kuroneko「Não o perca de vista novamente.」
+ES: 「No lo pierdas de vista de nuevo.」
+PT: Não o perca de vista, de jeito nenhum.
+ST: ok
+
+@187 fala id=11548 locutor=京介 alinh=id
+JP: くっ……はい。スミマセンデシタ……
+EN: Kyousuke「Guh... Yes. I'm terribly sorry.」
+HB: Kyousuke「Guh... Sim. Sinto muito.」
+ES: 「Guh... Sí. Lo lamento muchísimo.」
+PT: Urgh... sim. Desculpe-me...
+NT: スミマセンデシタ em katakana: desculpa mecânica.
+ST: ok
+
+@192 fala id=4547 locutor=黒猫 alinh=id
+JP: ふ、ふん……家に誰もいないと言ったのに、落胆するなんて
+EN: Kuroneko「H-Hmph... You look dejected after I said nobody was＿at home.」
+HB: Kuroneko「H-Hmph... Você pareceu desanimado depois que eu＿disse que ninguém estava em casa.」
+ES: 「H-Hmph... Te ves decaído después de que dije que＿no había nadie en casa.」
+PT: H-hmph... eu disse que não tinha ninguém em casa e você ficou desapontado...
+ST: ok
+
+@198 fala id=4548 locutor=黒猫 alinh=id
+JP: ……私と二人きりが、イヤなの？
+EN: Kuroneko「...Don't you wish to be alone with me, just the two of＿us?」
+HB: Kuroneko「...Você não quer ficar sozinho comigo,＿só nós dois?」
+ES: 「...¿No deseas estar a solas conmigo, solo nosotros dos?」
+PT: ......Você não quer ficar a sós comigo?
+ST: ok
+
+@199 fala id=11549 locutor=京介 alinh=id
+JP: そ、そんなことないって
+EN: Kyousuke「N-Nothing of that sort.」
+HB: Kyousuke「N-Nada desse tipo.」
+ES: 「N-Nada de eso.」
+PT: N-nada disso.
+ST: ok
+
+@203 fala id=4549 locutor=黒猫 alinh=id
+JP: ……そ、そう。ならいいわ
+EN: Kuroneko「...I-Is that so. That's good.」
+HB: Kuroneko「...É mesmo. Isso é bom.」
+ES: 「...¿E-Es así. Qué bien.」
+PT: ......E-entendo. Então está bem.
+ST: ok

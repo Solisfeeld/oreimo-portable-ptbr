@@ -1,0 +1,1007 @@
+# CENA FAYA_0044A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: あやせ編・修羅場編
+EN: Ayase Route ・ Carnage Arc
+HB: Rota Ayase ・ Arco da Carnificina
+ES: Ruta de Ayase · El Arco De La Masacre
+PT: Rota Ayase · O barraco
+ST: ok
+
+@15 fala id=3186 locutor=桐乃 alinh=id
+JP: ……地味子はこのこと知ってんの？　あんたが、あやせと付き合ってるって……
+EN: Kirino「Does the plain girl know? That you're dating...」
+HB: Kirino「A garota simples sabe? Que você está namorando...」
+ES: 「¿La chica común y corriente lo sabe? Que estás saliendo...」
+PT: ......A Sem-graça sabe disso? Que você tá namorando a Ayase...
+ST: ok
+
+@16 fala id=14483 locutor=京介 alinh=id
+JP: 地味子って言うな
+EN: Kyousuke「Don't call her that.」
+HB: Kyousuke「Não a chame assim.」
+ES: 「No la llames así.」
+PT: Não chama ela de Sem-graça.
+ST: ok
+
+@20 fala id=3187 locutor=桐乃 alinh=id
+JP: ──まなちゃんはこのこと知ってるのかっつってんの！
+EN: Kirino「I'm asking if Mana-chan knows about this!」
+HB: Kirino「Estou perguntando se Mana-chan sabe disso!」
+ES: 「¡Te estoy preguntando si Mana-chan sabe sobre esto!」
+PT: —Tô perguntando se a Mana-chan sabe disso!
+NT: まなちゃん = 'Mana-chan' (apelido de infância da Manami).
+ST: ok
+
+@21 fala id=14484 locutor=京介 alinh=id
+JP: ……おまえ
+EN: Kyousuke「You...」
+HB: Kyousuke「Você...」
+ES: 「Tú...」
+PT: ......Você...
+ST: ok
+
+@22 narracao id=9558 alinh=id
+JP: 『まなちゃん』というのは、麻奈実のことだ。桐乃がまだ小さかったころ、そう呼んでいた……気がする
+EN: "Mana-chan". Isn't that what Kirino used to call＿Manami when we were kids?
+HB: "Mana-chan". Não é assim que Kirino costumava chamar＿Manami quando éramos crianças?
+ES: «Mana-chan». ¿No es así como Kirino solía llamar a Manami＿cuando éramos niños?
+PT: "Mana-chan" é a Manami. Quando a Kirino era pequena, ela chamava assim... acho.
+ST: ok
+
+@23 narracao id=9559 alinh=id
+JP: こいつ……覚えてたのか？　それとも……咄嗟に昔の呼び方が、出てきただけか？
+EN: Does she even remember that? Or did she＿unconsciously call her that?
+HB: Ela ainda se lembra disso? Ou ela inconscientemente＿a chamou assim?
+ES: ¿De verdad lo recuerda? ¿O la llamó inconscientemente?
+PT: Será que ela lembrava? Ou... o apelido antigo saiu por reflexo?
+ST: ok
+
+@24 fala id=14485 locutor=京介 alinh=id
+JP: 俺とあやせが付き合ってること、麻奈実は知ってるよ
+EN: Kyousuke「Manami knows about us dating.」
+HB: Kyousuke「Manami sabe sobre nosso namoro.」
+ES: 「Manami sabe que estamos saliendo.」
+PT: A Manami sabe que eu tô namorando a Ayase.
+ST: ok
+
+@26 fala id=3188 locutor=桐乃 alinh=id
+JP: ……マジで？
+EN: Kirino「Seriously?」
+HB: Kirino「Sério?」
+ES: 「¿En serio?」
+PT: ......Sério?
+ST: ok
+
+@27 fala id=14486 locutor=京介 alinh=id
+JP: ああ。そんでもって、応援してくれてる
+EN: Kyousuke「Yeah. Not only that, we have her support.」
+HB: Kyousuke「Sim. Não só isso, temos o apoio dela.」
+ES: 「Sí. No solo eso, tenemos su apoyo.」
+PT: É. E mais: ela tá torcendo pela gente.
+ST: ok
+
+@33 fala id=3189 locutor=桐乃 alinh=id
+JP: ウソ！　そんなわけない！！
+EN: Kirino「Lies! That can't be!」
+HB: Kirino「Mentiras! Isso não pode ser!」
+ES: 「¡Mentiras! ¡Eso no puede ser!」
+PT: Mentira! Não pode ser!!
+ST: ok
+
+@34 fala id=14487 locutor=京介 alinh=id
+JP: ウソじゃねえって。つうかなんでここで麻奈実の話が出てくるんだ？　関係ないだろ？
+EN: Kyousuke「It's not a lie. And why bring up Manami? She's got＿nothing to do with this.」
+HB: Kyousuke「Não é mentira. E por que mencionar Manami?＿Ela não tem nada a ver com isso.」
+ES: 「No es una mentira. ¿Y por qué mencionar a Manami? Ella＿no tiene nada que ver con esto.」
+PT: Não é mentira. Aliás, por que a Manami entra nessa história? Não tem nada a ver, né?
+ST: ok
+
+@35 fala id=3190 locutor=桐乃 alinh=id
+JP: あるよ！　関係あるに決まってんじゃん！　だって……だって……
+EN: Kirino「She has! She definitely has! Because...」
+HB: Kirino「Ela tem! Ela definitivamente tem! Porque...」
+ES: 「¡Sí tiene! ¡Definitivamente tiene! Porque...」
+PT: Tem, sim! Claro que tem a ver! Porque... porque...
+ST: ok
+
+@41 fala id=858 locutor=あやせ alinh=id
+JP: 桐乃……これ
+EN: Ayase「Kirino... Here.」
+HB: Ayase「Kirino... Aqui.」
+ES: 「Kirino... Aquí.」
+PT: Kirino... toma.
+ST: ok
+
+@43 fala id=3191 locutor=桐乃 alinh=id
+JP: ──え？
+EN: Kirino「Eh?」
+HB: Kirino「Eh?」
+ES: 「¿Eh?」
+PT: —Hã?
+ST: ok
+
+@45 fala id=859 locutor=あやせ alinh=id
+JP: お姉さん……麻奈実さんと、電話、繋がってるから
+EN: Ayase「I called Onee-san... Manami-san.」
+HB: Ayase「Liguei para Onee-san... Manami-san.」
+ES: 「Llamé a Onee-san... Manami-san.」
+PT: A Onee-san... a Manami-san tá na linha.
+NT: お姉さん = 'Onee-san' (Ayase → Manami).
+ST: ok
+
+@51 fala id=3192 locutor=桐乃 alinh=id
+JP: なんであやせが……はい、代わりました
+EN: Kirino「Why would Ayase... Yes, it's me.」
+HB: Kirino「Por que Ayase... Sim, sou eu.」
+ES: 「¿Por qué llamaría Ayase...? Sí, soy yo.」
+PT: Por que a Ayase... alô, pode falar.
+ST: ok
+
+@56 narracao id=9560 alinh=id
+JP: 桐乃はあやせから携帯を受け取り、耳に当てた
+EN: Kirino took the phone and placed it to her ear.
+HB: Kirino pegou o telefone e o colocou no ouvido.
+ES: Kirino tomó el teléfono y se lo puso al oído.
+PT: A Kirino pegou o celular da Ayase e levou ao ouvido.
+ST: ok
+
+@57 fala id=3193 locutor=桐乃 alinh=id
+JP: ……はあ？
+EN: Kirino「Huh?」
+HB: Kirino「Hã?」
+ES: 「¿Huh?」
+PT: ......Hã?
+NT: reaproveitado de BKIR_0004T@36
+ST: ok
+
+@58 fala id=3194 locutor=桐乃 alinh=id
+JP: ちょ、なんでそうなんの？　ウソでしょ？
+EN: Kirino「Wait, how did that happen? Is this a joke?」
+HB: Kirino「Espere, como isso aconteceu? Isso é uma piada?」
+ES: 「Espera, ¿cómo pasó eso? ¿Es una broma?」
+PT: Ei, por que isso? É mentira, né?
+ST: ok
+
+@59 narracao id=9562 alinh=id
+JP: 麻奈実と桐乃……どんな話をしてるんだ？　想像もつかない……
+EN: I can't even begin to imagine what Manami and＿Kirino are talking about.
+HB: Não consigo nem imaginar do que Manami e Kirino＿estão falando.
+ES: No puedo ni empezar a imaginar de qué están hablando＿Manami y Kirino.
+PT: A Manami e a Kirino... do que será que tão falando? Não faço ideia...
+ST: ok
+
+@60 fala locutor=桐乃 alinh=seq
+JP: ……………………
+EN: Kirino「......」
+HB: Kirino「......」
+ES: 「......」
+PT: ........................
+NT: reaproveitado de FAYA_0005A@226
+ST: ok
+
+@61 fala locutor=桐乃 alinh=seq
+JP: ……………………
+EN: Kirino「......」
+HB: Kirino「......」
+ES: 「......」
+PT: ........................
+NT: reaproveitado de FAYA_0005A@226
+ST: ok
+
+@62 fala id=3195 locutor=桐乃 alinh=id
+JP: …………どこまでお人好しなわけ？　信じらんない……
+EN: Kirino「How soft-hearted can you be? I can't believe this...」
+HB: Kirino「Quão insensível você pode ser? Eu não posso＿acreditar nisso...」
+ES: 「¿Qué tan blando de corazón puedes ser? No puedo creer＿esto...」
+PT: ............Até onde vai essa sua bondade? Não dá pra acreditar...
+ST: ok
+
+@63 fala id=3196 locutor=桐乃 alinh=id
+JP: …………ッ～～～～～～
+EN: Kirino「Grr...」
+HB: Kirino「Grr...」
+ES: 「Grr...」
+PT: ............Ngh～～～～～～
+ST: ok
+
+@64 fala id=3197 locutor=桐乃 alinh=id
+JP: じゃあ勝手にしろばか！！　いつもいつも、邪魔ばっかして……ッ！　──あんたなんか、大ッ嫌い！！
+EN: Kirino「Fine, do what you want, idiot! You're always getting＿in the way! I hate you!」
+HB: Kirino「Tudo bem, faça o que quiser, idiota! Você está＿sempre atrapalhando! Te odeio!」
+ES: 「¡Está bien, haz lo que quieras, idiota! ¡Siempre te estás＿metiendo en el camino! ¡Te odio!」
+PT: Então faz o que quiser, sua boba!! Sempre, sempre atrapalhando...! —Eu te odeio!!
+ST: ok
+
+@74 fala id=14488 locutor=京介 alinh=id
+JP: 痛ッ！？
+EN: Kyousuke「Ouch!」
+HB: Kyousuke「Ai!」
+ES: 「¡Ouch!」
+PT: Ai!?
+ST: ok
+
+@75 narracao id=9563 alinh=id
+JP: 桐乃のやつ、携帯を俺の顔面にぶつけてきやがった！
+EN: She actually threw the phone right in my face!
+HB: Ela realmente jogou o telefone bem na minha cara!
+ES: ¡De verdad me tiró el teléfono directamente a la cara!
+PT: A Kirino jogou o celular na minha cara!
+ST: ok
+
+@76 fala id=14489 locutor=京介 alinh=id
+JP: って～……おい、麻奈実？
+EN: Kyousuke「That hurt... Hey, Manami?」
+HB: Kyousuke「Isso doeu... Ei, Manami?」
+ES: 「Eso dolió... Oye, ¿Manami?」
+PT: Aiai... ei, Manami?
+ST: ok
+
+@77 fala id=16541 locutor=麻奈実 alinh=id
+JP: うん……
+EN: Manami「Yes.」
+HB: Manami「Sim.」
+ES: 「Sí.」
+PT: Uhum...
+NT: reaproveitado de EMAN_0054A@83
+ST: ok
+
+@78 fala id=14490 locutor=京介 alinh=id
+JP: ……桐乃と、どんな話……したんだ？
+EN: Kyousuke「What exactly did you tell Kirino?」
+HB: Kyousuke「O que exatamente você disse a Kirino?」
+ES: 「¿Qué exactamente le dijiste a Kirino?」
+PT: ......O que você conversou... com a Kirino?
+ST: ok
+
+@79 fala id=16542 locutor=麻奈実 alinh=id
+JP: ……秘密
+EN: Manami「It's a secret.」
+HB: Manami「É um segredo.」
+ES: 「Es un secreto.」
+PT: ......Segredo.
+ST: ok
+
+@80 fala id=16543 locutor=麻奈実 alinh=id
+JP: ねぇ、きょうちゃん
+EN: Manami「Kyou-chan, you know...」
+HB: Manami「Kyo-chan, você sabe...」
+ES: 「Kyou-chan, sabes...」
+PT: Ei, Kyou-chan.
+NT: reaproveitado de CKUR_0038A@121
+ST: ok
+
+@81 fala id=14491 locutor=京介 alinh=id
+JP: ん？
+EN: Kyousuke「Hmm?」
+HB: Kyousuke「Hmm?」
+ES: 「¿Hmm?」
+PT: Hm?
+ST: ok
+
+@82 fala id=16544 locutor=麻奈実 alinh=id
+JP: わたしは、いつだって、きょうちゃんの味方だよ
+EN: Manami「I'll always be on your side, Kyou-chan.」
+HB: Manami「Estarei sempre do seu lado, Kyou-chan.」
+ES: 「Siempre estaré de tu lado, Kyou-chan.」
+PT: eu sempre vou estar do seu lado.
+ST: ok
+
+@83 fala id=16545 locutor=麻奈実 alinh=id
+JP: だから、がんばって
+EN: Manami「So don't give up.」
+HB: Manami「Então não desista.」
+ES: 「Así que no te rindas.」
+PT: Por isso, força.
+ST: ok
+
+@87 narracao id=9564 alinh=id
+JP: ……麻奈実
+EN: Manami...
+HB: Manami...
+ES: Manami...
+PT: ......Manami.
+ST: ok
+
+@88 narracao id=9565 alinh=id
+JP: ………………もしも
+EN: If...
+HB: Se...
+ES: Si...
+PT: ..................E se
+ST: ok
+
+@89 narracao id=9566 alinh=id
+JP: ……もしもこれが、逆の立場だったら──俺は麻奈実に、同じ台詞を言ってやれただろうか？
+EN: ...If she were in my shoes, would I say the same to＿her?
+HB: ...Se ela estivesse no meu lugar,＿eu diria o mesmo para ela?
+ES: ...Si ella estuviera en mi lugar, ¿le diría yo lo mismo?
+PT: ......e se fosse o contrário— será que eu conseguiria dizer a mesma coisa pra Manami?
+ST: ok
+
+@90 fala id=14492 locutor=京介 alinh=id
+JP: がんばるに……決まってんだろ
+EN: Kyousuke「I'll... definitely do my best.」
+HB: Kyousuke「Eu... definitivamente farei o meu melhor.」
+ES: 「Yo... definitivamente haré mi mejor esfuerzo.」
+PT: Claro que eu... vou me esforçar.
+ST: ok
+
+@91 narracao id=9567 alinh=id
+JP: あいつは、最高の幼馴染みだ。いままでも、そしてこれからも
+EN: She's the best childhood friend you could ask for.＿That's always been true, and it'll stay that way.
+HB: Ela é a melhor amiga de infância que você poderia＿desejar. Isso sempre foi verdade, e vai continuar＿assim.
+ES: Es la mejor amiga de la infancia que podrías pedir. Siempre＿ha sido así, y así seguirá siendo.
+PT: Ela é a melhor amiga de infância do mundo. Sempre foi, e sempre vai ser.
+ST: ok
+
+@92 narracao id=9568 alinh=id
+JP: 俺が目を離した隙に、桐乃とあやせが至近距離で対峙していた
+EN: While I wasn't looking, Kirino and Ayase has locked＿in a close confrontation.
+HB: Enquanto eu não estava olhando, Kirino e Ayase＿travaram um confronto próximo.
+ES: Mientras no estaba mirando, Kirino y Ayase se han enfrascado＿en una confrontación cercana.
+PT: Enquanto eu me distraí, a Kirino e a Ayase se encaravam a um palmo de distância.
+ST: ok
+
+@110 fala id=860 locutor=あやせ alinh=id
+JP: 桐乃──わたしの話を聞いて
+EN: Ayase「Kirino, please listen to me.」
+HB: Ayase「Kirino, por favor, me escute.」
+ES: 「Kirino, por favor escúchame.」
+PT: Kirino— me escuta.
+ST: ok
+
+@111 fala id=3198 locutor=桐乃 alinh=id
+JP: うっさい、話かけんな
+EN: Kirino「Shut up. Don't talk to me.」
+HB: Kirino「Cale-se. Não fale comigo.」
+ES: 「Cállate. No me hables.」
+PT: Cala a boca, não fala comigo.
+ST: ok
+
+@113 fala id=3199 locutor=桐乃 alinh=id
+JP: ……から
+EN: Kirino「It's...」
+HB: Kirino「Isso...」
+ES: 「Es...」
+PT: ......que
+ST: ok
+
+@116 fala id=3200 locutor=桐乃 alinh=id
+JP: あたしは絶対、認めないから！
+EN: Kirino「It's unacceptable!」
+HB: Kirino「É inaceitável!」
+ES: 「¡Es inaceptable!」
+PT: eu nunca vou aceitar!
+ST: ok
+
+@124 fala id=3201 locutor=桐乃 alinh=id
+JP: あんたたちが恋人になるなんて、そんなの絶対ダメ！！
+EN: Kirino「You two just can't become lovers!」
+HB: Kirino「Vocês dois simplesmente não podem se＿tornar namorados!」
+ES: 「¡Ustedes dos simplemente no pueden convertirse＿en amantes!」
+PT: Vocês dois virarem namorados, isso não pode de jeito nenhum!!
+ST: ok
+
+@125 fala id=861 locutor=あやせ alinh=id
+JP: 理由は？
+EN: Ayase「Why?」
+HB: Ayase「Por que?」
+ES: 「¿Por qué?」
+PT: Por quê?
+ST: ok
+
+@126 fala id=3202 locutor=桐乃 alinh=id
+JP: はあ！？
+EN: Kirino「Huh?!」
+HB: Kirino「Hã?!」
+ES: 「¡¿Huh?!」
+PT: Hã!?
+NT: reaproveitado de AKYO_0035A@225
+ST: ok
+
+@127 fala id=862 locutor=あやせ alinh=id
+JP: 認められない理由を言えって言ってるの！
+EN: Ayase「Why can't you accept it?」
+HB: Ayase「Por que você não pode aceitar isso?」
+ES: 「¿Por qué no puedes aceptarlo?」
+PT: Estou dizendo para você me dar o motivo de não aceitar!
+ST: ok
+
+@128 fala id=3203 locutor=桐乃 alinh=id
+JP: そんなの、なんだっていいでしょ！
+EN: Kirino「That doesn't matter!」
+HB: Kirino「Isso não importa!」
+ES: 「¡Eso no importa!」
+PT: Isso não importa!
+ST: ok
+
+@129 fala id=863 locutor=あやせ alinh=id
+JP: よくない！
+EN: Ayase「It does!」
+HB: Ayase「É importante!」
+ES: 「¡Sí importa!」
+PT: Importa, sim!
+ST: ok
+
+@130 fala id=3204 locutor=桐乃 alinh=id
+JP: ……あんたが変な男とくっついたらイヤだから、反対してあげてるんでしょ
+EN: Kirino「I just don't want you getting close to some weird＿guy, that's why.」
+HB: Kirino「Só não quero que você se aproxime de um cara＿esquisito, é por isso.」
+ES: 「Es solo que no quiero que te acerques a algún tipo raro,＿por eso.」
+PT: ......Eu não quero que você fique com um cara esquisito, por isso tô me opondo, ué.
+ST: ok
+
+@131 fala id=864 locutor=あやせ alinh=id
+JP: ウソ吐かないで！　なんでこんなときまでウソを吐くの！？
+EN: Ayase「Don't lie! Why are you still telling lies?!」
+HB: Ayase「Não minta! Por que você ainda está contando＿mentiras?!」
+ES: 「¡No mientas! ¡¿Por qué sigues contando mentiras?!」
+PT: Não minta! Por que você mente até numa hora dessas!?
+ST: ok
+
+@132 fala id=3205 locutor=桐乃 alinh=id
+JP: 何がウソだって！？
+EN: Kirino「What lies?!」
+HB: Kirino「Que mentiras?!」
+ES: 「¡¿Qué mentiras?!」
+PT: Que mentira!?
+ST: ok
+
+@133 fala id=865 locutor=あやせ alinh=id
+JP: 桐乃は！
+EN: Ayase「Kirino!」
+HB: Ayase「Kirino!」
+ES: 「¡Kirino!」
+PT: A Kirino!
+ST: ok
+
+@134 fala id=866 locutor=あやせ alinh=id
+JP: 桐乃は！！　お兄さんをわたしに取られるのがイヤなだけでしょ！
+EN: Ayase「You... You just don't want me to take Onii-san away＿from you, isn't that right?」
+HB: Ayase「Você... Você só não quer que eu tire o＿Onii-san de você, não é?」
+ES: 「Tú... ¡Tú simplemente no quieres que le quite a Onii-san,＿¿verdad?!」
+PT: A Kirino!! Só não quer que eu tire o Onii-san dela!
+ST: ok
+
+@135 fala id=3206 locutor=桐乃 alinh=id
+JP: 違う！！　ばかなこと言うな！！
+EN: Kirino「No! Don't say such stupid things!」
+HB: Kirino「Não! Não diga essas coisas estúpidas!」
+ES: 「¡No! ¡No digas cosas tan estúpidas!」
+PT: Não é isso!! Não fala besteira!!
+ST: ok
+
+@136 fala id=3207 locutor=桐乃 alinh=id
+JP: 違う！　違う違う違う違うッ！！　そんなわけない！！　あたし……あたしは────
+EN: Kirino「No... No no no no! It's not like that! I... I...」
+HB: Kirino「Não não não não não! Não é desse jeito! eu... eu...」
+ES: 「No... No no no no! ¡No es así! Yo... yo...」
+PT: Não é! Não, não, não, não!! Não tem como! Eu... eu—
+ST: ok
+
+@137 fala id=3208 locutor=桐乃 alinh=id
+JP: ──兄貴なんて大ッ嫌い！！　大ッ嫌い！　大大大大大ッ～～～嫌い！
+EN: Kirino「I hate my brother! I hate him! I totally hate him!!」
+HB: Kirino「Eu odeio meu irmão! Eu o odeio!＿Eu o odeio totalmente!!」
+ES: 「¡Odio a mi hermano! ¡Lo odio! ¡Lo odio totalmente!」
+PT: —eu odeio o meu irmão!! Odeio! Odeio, odeio, odeio, odeiooo!
+ST: ok
+
+@138 fala id=3209 locutor=桐乃 alinh=id
+JP: だけどあたしの兄貴なの！！　せっかく、せっかく……また話せるようになった兄貴なの！！　もう二度と……絶対誰にも渡さないッ！！！
+EN: Kirino「But he's still my brother! Finally... I finally got back＿on speaking terms with him. I... I won't hand him＿over to anyone ever again!」
+HB: Kirino「Mas ele ainda é meu irmão! Finalmente... finalmente＿voltei a falar com ele. Eu... eu não vou entregá-lo＿a ninguém nunca mais!」
+ES: 「¡Pero sigue siendo mi hermano! Finalmente... finalmente＿volví a hablar con él. Yo... no lo entregaré a nadie jamás!」
+PT: Mas ele é o meu irmão!! O irmão com quem, finalmente, finalmente... voltei a conversar!! Nunca mais... vou entregar ele pra ninguém!!!
+ST: ok
+
+@139 fala id=3210 locutor=桐乃 alinh=id
+JP: それがあたしの気持ち！！　なんか文句あるッ！？
+EN: Kirino「That's how I feel! Got a problem with that?!」
+HB: Kirino「É como eu me sinto! Tem algum problema com isso?!」
+ES: 「¡Así es como me siento! ¿¡Tienes＿algún problema con eso?!」
+PT: É isso que eu sinto!! Algum problema!?
+ST: ok
+
+@140 fala locutor=あやせ alinh=seq
+JP: ────
+EN: Ayase「...」
+HB: Ayase「...」
+ES: 「...」
+PT: ————
+NT: reaproveitado de FAYA_0002A@203
+ST: ok
+
+@155 fala id=14493 locutor=京介 alinh=id
+JP: き、桐乃……
+EN: Kyousuke「K-Kirino...」
+HB: Kyousuke「K-Kirino...」
+ES: 「K-Kirino...」
+PT: K-Kirino...
+ST: ok
+
+@160 fala id=3211 locutor=桐乃 alinh=id
+JP: はあ、はあ、はあ……チッ
+EN: Kirino「*pant* *pant* ...Tch.」
+HB: Kirino「*pant* *pant* ...Tch.」
+ES: 「*jadeo* *jadeo* ...Tch.」
+PT: Haah, haah, haah... tsc.
+ST: ok
+
+@166 fala id=3212 locutor=桐乃 alinh=id
+JP: ……なに？　言いたいことあんなら言えば？
+EN: Kirino「What? Got something to say?」
+HB: Kirino「O que? Tem algo a dizer?」
+ES: 「¿Qué? ¿Tienes algo que decir?」
+PT: ......Que foi? Se tem algo pra dizer, diz.
+ST: ok
+
+@169 fala id=14494 locutor=京介 alinh=id
+JP: ……いや
+EN: Kyousuke「Well...」
+HB: Kyousuke「Bem...」
+ES: 「Bueno...」
+PT: ......Não.
+ST: ok
+
+@170 fala id=14495 locutor=京介 alinh=id
+JP: おまえに彼氏ができたら、きっと俺も、似たようなこと言うだろうなって……思った
+EN: Kyousuke「I was just thinking, if you'd gotten a boyfriend, I＿would probably say something similar... I guess.」
+HB: Kyousuke「Estava pensando, se você tivesse arranjado um＿namorado, provavelmente diria algo semelhante.＿Eu acho.」
+ES: 「Solo estaba pensando, si tú hubieras conseguido un novio,＿probablemente diría algo similar... Supongo.」
+PT: Pensei que, se você arranjasse um namorado, eu também ia dizer algo parecido.
+ST: ok
+
+@176 fala id=3213 locutor=桐乃 alinh=id
+JP: え……？
+EN: Kirino「Eh?」
+HB: Kirino「Eh?」
+ES: 「¿Eh?」
+PT: Hã...?
+NT: reaproveitado de BKIR_0048T@31
+ST: ok
+
+@177 fala id=14496 locutor=京介 alinh=id
+JP: この際だから、正直に言わせてもらう。俺だって、おまえのことなんか大嫌いだよ。ずっとずっと大嫌いだった
+EN: Kyousuke「Considering the situation, let me be frank. I hate＿you. I've always hated you.」
+HB: Kyousuke「Considerando a situação, deixe-me ser franco.＿Te odeio. Eu sempre te odiei.」
+ES: 「Considerando la situación, déjame ser franco. Te odio.＿Siempre te he odiado.」
+PT: Já que chegamos a isso, vou ser sincero. Eu também te odeio. Sempre, sempre te odiei.
+ST: ok
+
+@179 fala id=3214 locutor=桐乃 alinh=id
+JP: ……っ。──あっそ！
+EN: Kirino「...Oh, yeah?」
+HB: Kirino「...Oh, sim?」
+ES: 「...¿Oh, sí?」
+PT: ......Ngh. —Ah, é!
+ST: ok
+
+@180 fala id=14497 locutor=京介 alinh=id
+JP: けど……おまえは俺の妹だ。せっかくまた話せるようになった、妹なんだ
+EN: Kyousuke「But... You are my sister. My sister, with whom I've＿finally gotten back on speaking terms with.」
+HB: Kyousuke「Mas... Você é minha irmã. Minha irmã, com quem＿finalmente voltei a falar.」
+ES: 「Pero... Eres mi hermana. Mi hermana, con quien finalmente＿he vuelto a hablar.」
+PT: Mas... você é a minha irmã. A irmã com quem eu, finalmente, voltei a conversar.
+ST: ok
+
+@181 fala id=14498 locutor=京介 alinh=id
+JP: ──そんなおまえを、他の男に取られるなんて死んでも嫌だ。考えただけでブチ殺したくなる
+EN: Kyousuke「That's why I'd rather die than let some man take＿you away. Just thinking of it makes me want to kill＿the man.」
+HB: Kyousuke「É por isso que prefiro morrer a deixar que algum＿homem te leve embora. Só de pensar nisso me dá＿vontade de matar o homem.」
+ES: 「Por eso preferiría morir antes que dejar que algún hombre＿te arrebate. Solo de pensarlo me dan ganas de matar＿al hombre.」
+PT: —Deixar outro cara levar você, nem morto. Só de pensar, dá vontade de matar.
+ST: ok
+
+@193 fala id=14499 locutor=京介 alinh=id
+JP: ──それがおまえの気持ちなんだろ？
+EN: Kyousuke「That's how you really feel, isn't it?」
+HB: Kyousuke「É assim que você realmente se sente, não é?」
+ES: 「Así es como realmente te sientes, ¿no?」
+PT: —É isso que você sente, né?
+ST: ok
+
+@199 fala id=3215 locutor=桐乃 alinh=id
+JP: ……うん
+EN: Kirino「Yeah.」
+HB: Kirino「Sim.」
+ES: 「Sí.」
+PT: ......É.
+ST: ok
+
+@200 fala id=14500 locutor=京介 alinh=id
+JP: ──なら、お互い様だわな
+EN: Kyousuke「Then it's mutual.」
+HB: Kyousuke「Então é mútuo.」
+ES: 「Entonces es mutuo.」
+PT: —Então tamos quites.
+ST: ok
+
+@208 fala locutor=京介 alinh=seq
+JP: ………………
+EN: Kyousuke「......」
+HB: Kyousuke「......」
+ES: 「......」
+PT: ..................
+NT: reaproveitado de FAYA_0000A@20
+ST: ok
+
+@217 fala id=14501 locutor=京介 alinh=id
+JP: あやせ……俺は決めたぞ
+EN: Kyousuke「Ayase, I've decided.」
+HB: Kyousuke「Ayase, Eu decidi.」
+ES: 「Ayase, lo he decidido.」
+PT: Ayase... eu já decidi.
+ST: ok
+
+@223 fala id=867 locutor=あやせ alinh=id
+JP: 何を言うか、もう想像が付きましたけど……聞きましょう
+EN: Ayase「I think I know what you're going to say, but I'll listen.」
+HB: Ayase「Acho que sei o que você vai dizer, mas vou ouvir.」
+ES: 「Creo que sé lo que vas a decir, pero te escucharé.」
+PT: Já imagino o que vai dizer, mas... vou ouvir.
+ST: ok
+
+@225 fala id=14502 locutor=京介 alinh=id
+JP: おまえと別れる
+EN: Kyousuke「I'm breaking up with you.」
+HB: Kyousuke「Eu estou terminando com você.」
+ES: 「Voy a terminar contigo.」
+PT: Vou terminar com você.
+ST: ok
+
+@232 fala id=868 locutor=あやせ alinh=id
+JP: ………………そう……ですか
+EN: Ayase「I... see.」
+HB: Ayase「Eu... entendo.」
+ES: 「Ya... veo.」
+PT: ..................Entendo.
+ST: ok
+
+@233 fala id=3216 locutor=桐乃 alinh=id
+JP: ちょ……あ、あんた……！？
+EN: Kirino「Wait... W-What?!」
+HB: Kirino「Espera... O-O quê?!」
+ES: 「Espera... ¿Q-Qué?!」
+PT: Ei... v-você...!?
+ST: ok
+
+@234 fala id=14503 locutor=京介 alinh=id
+JP: ──いいから。おまえは少し黙ってろ
+EN: Kyousuke「It's fine, just be quiet.」
+HB: Kyousuke「Está tudo bem, apenas fique quieto.」
+ES: 「Está bien, solo quédate callada.」
+PT: —Deixa. Fica quieta um pouco.
+ST: ok
+
+@239 fala id=869 locutor=あやせ alinh=id
+JP: ……ふ……フフ……フフフフ……
+EN: Ayase「...Heh... Hehe... Hehehehe...」
+HB: Ayase「...Heh... Hehe... Hehehehe...」
+ES: 「...Jeh... Jeje... Jejejeje...」
+PT: ......Fu... fufu... fufufufu...
+ST: ok
+
+@240 fala id=870 locutor=あやせ alinh=id
+JP: お兄さんは私より…………桐乃を優先すると？
+EN: Ayase「Onii-san... You prioritize Kirino over me?」
+HB: Ayase「Onii-san... Você prioriza Kirino sobre mim?」
+ES: 「Onii-san... ¿Pones a Kirino por encima de mí?」
+PT: O Onii-san vai priorizar a Kirino... em vez de mim?
+ST: ok
+
+@241 fala id=14504 locutor=京介 alinh=id
+JP: そうだ
+EN: Kyousuke「Yeah.」
+HB: Kyousuke「Sim.」
+ES: 「Sí.」
+PT: Vou.
+ST: ok
+
+@245 fala id=871 locutor=あやせ alinh=id
+JP: い、妹のわがままに付き合って……恋人と別れると？
+EN: Ayase「G-Going along with your sister's selfishness... and＿breaking up with your lover?」
+HB: Ayase「A-Aceitar o egoísmo de sua irmã... e terminar＿com sua namorada?」
+ES: 「¿C-Cediendo a los caprichos de tu hermana... y terminando＿con tu amante?」
+PT: V-vai fazer a vontade da irmã... e terminar com a namorada?
+ST: ok
+
+@246 fala id=14505 locutor=京介 alinh=id
+JP: そうだ
+EN: Kyousuke「Yeah.」
+HB: Kyousuke「Sim.」
+ES: 「Sí.」
+PT: Vou.
+ST: ok
+
+@248 fala id=872 locutor=あやせ alinh=id
+JP: ……なるほど。よく……わかりました
+EN: Ayase「I see. I... understand.」
+HB: Ayase「Já entendi. Eu... entendo.」
+ES: 「Ya veo. Yo... entiendo.」
+PT: ......Entendo. Entendi... muito bem.
+ST: ok
+
+@262 fala id=873 locutor=あやせ alinh=id
+JP: ──とんだシスコンですね。でも、それでこそ、お兄さんです
+EN: Ayase「You really are a hopeless siscon. But that's just like＿you, Onii-san.」
+HB: Ayase「Você é realmente um siscon sem esperança.＿Mas é assim que você é, Onii-san.」
+ES: 「Realmente eres un siscon sin remedio. Pero así eres tú,＿Onii-san.」
+PT: —Que siscon sem remédio. Mas é isso que faz o Onii-san ser o Onii-san.
+ST: ok
+
+@263 fala id=874 locutor=あやせ alinh=id
+JP: ──別れましょう
+EN: Ayase「Let's break up.」
+HB: Ayase「Vamos terminar.」
+ES: 「Terminemos.」
+PT: —Vamos terminar.
+ST: ok
+
+@264 fala id=14506 locutor=京介 alinh=id
+JP: 悪いな
+EN: Kyousuke「I'm sorry.」
+HB: Kyousuke「Desculpa.」
+ES: 「Lo siento.」
+PT: Desculpa.
+ST: ok
+
+@266 fala id=875 locutor=あやせ alinh=id
+JP: 謝ることなんてありませんよ。私としても、桐乃をないがしろにしてまで、お兄さんと付き合うことはできませんから
+EN: Ayase「There's no need to apologize. I can't ignore Kirino＿just to go out with Onii-san either.」
+HB: Ayase「Não precisa se desculpar. Também não posso ignorar＿Kirino só para sair com Onii-san.」
+ES: 「No hay necesidad de disculparte. Yo tampoco puedo＿ignorar a Kirino solo para salir con Onii-san.」
+PT: Não há o que desculpar. Eu também não poderia namorar o Onii-san deixando a Kirino de lado.
+ST: ok
+
+@275 fala id=3217 locutor=桐乃 alinh=id
+JP: ……あやせ──
+EN: Kirino「Ayase...」
+HB: Kirino「Ayase...」
+ES: 「Ayase...」
+PT: ......Ayase—
+ST: ok
+
+@277 fala id=876 locutor=あやせ alinh=id
+JP: だーめ
+EN: Ayase「Don't.」
+HB: Ayase「Não.」
+ES: 「No.」
+PT: Nã-nã-não.
+ST: ok
+
+@279 fala id=3218 locutor=桐乃 alinh=id
+JP: えっ
+EN: Kirino「Eh?」
+HB: Kirino「Eh?」
+ES: 「¿Eh?」
+PT: Hã.
+ST: ok
+
+@285 fala id=877 locutor=あやせ alinh=id
+JP: 桐乃はそんなこと、私に言っちゃだめ
+EN: Ayase「Don't say what you were about to say.」
+HB: Ayase「Não diga o que você estava prestes a dizer.」
+ES: 「No digas lo que estabas a punto de decir.」
+PT: Isso a Kirino não pode me dizer.
+ST: ok
+
+@287 fala id=878 locutor=あやせ alinh=id
+JP: それに──勘違いしないでくださいね、二人とも
+EN: Ayase「And... Please don't misunderstand, you two.」
+HB: Ayase「E... Por favor, não entendam mal, vocês dois.」
+ES: 「Y... Por favor no malinterpreten, ustedes dos.」
+PT: E também— não me entendam mal, vocês dois.
+ST: ok
+
+@288 fala id=879 locutor=あやせ alinh=id
+JP: わたし、お兄さんのこと……諦めたわけじゃ……ありませんから
+EN: Ayase「I haven't... given up on Onii-san.」
+HB: Ayase「Eu não... desisti de Onii-san.」
+ES: 「Yo no he... renunciado a Onii-san.」
+PT: Eu... não desisti do Onii-san.
+ST: ok
+
+@289 fala id=880 locutor=あやせ alinh=id
+JP: 桐乃、知ってる？
+EN: Ayase「Kirino, didn't you know?」
+HB: Ayase「Kirino, você não sabia?」
+ES: 「Kirino, ¿no lo sabías?」
+PT: Kirino, sabia?
+ST: ok
+
+@291 fala id=881 locutor=あやせ alinh=id
+JP: ──兄妹って、結婚できないんだよ？
+EN: Ayase「Siblings can't marry each other.」
+HB: Ayase「Irmãos não podem se casar.」
+ES: 「Los hermanos no pueden casarse entre sí.」
+PT: —Irmãos não podem se casar.
+ST: ok
+
+@299 fala id=3219 locutor=桐乃 alinh=id
+JP: なっ……
+EN: Kirino「Wha--」
+HB: Kirino「O que--」
+ES: 「Qué--」
+PT: Q-quê...
+ST: ok
+
+@301 fala id=3220 locutor=桐乃 alinh=id
+JP: は、はあ！？　なに言ってんの！？　そんな言い方したら、まるであたしが──！
+EN: Kirino「H-Huh?! What are you saying?! You're making it＿sound like I--」
+HB: Kirino「H-Hã?! O que você está dizendo?! Você está＿fazendo parecer que Eu--」
+ES: 「¡H-Huh?! ¡¿Qué estás diciendo?! ¡Lo estás haciendo sonar＿como si yo--」
+PT: H-hã!? Do que você tá falando!? Falando assim, parece até que eu—!
+ST: ok
+
+@303 fala id=882 locutor=あやせ alinh=id
+JP: ふふっ……そんなに慌てると、余計に誤解されちゃうよ
+EN: Ayase「Haha... If you get that flustered, you're going to＿make people misunderstand.」
+HB: Ayase「Haha... Se você ficar tão nervosa, você vai fazer＿as pessoas entenderem errado.」
+ES: 「Jaja... Si te pones tan nerviosa, vas a hacer que la gente＿malinterprete.」
+PT: Fufu... ficando nervosa assim, vão entender errado ainda mais.
+ST: ok
+
+@305 fala id=3221 locutor=桐乃 alinh=id
+JP: んぐ……！？
+EN: Kirino「Guh...」
+HB: Kirino「Guh...」
+ES: 「Guh...」
+PT: Ngh...!?
+ST: ok
+
+@311 fala id=883 locutor=あやせ alinh=id
+JP: 桐乃！　お兄さん！
+EN: Ayase「Kirino! Onii-san!」
+HB: Ayase「Kirino! Onii-san!」
+ES: 「¡Kirino! ¡Onii-san!」
+PT: Kirino! Onii-san!
+ST: ok
+
+@313 fala id=884 locutor=あやせ alinh=id
+JP: ──また、明日
+EN: Ayase「See you tomorrow!」
+HB: Ayase「Vejo vocês amanhã!」
+ES: 「¡Nos vemos mañana!」
+PT: —Até amanhã.
+ST: ok
+
+@319 fala id=14507 locutor=京介 alinh=id
+JP: ──ああ。また、明日
+EN: Kyousuke「Yeah, see you tomorrow.」
+HB: Kyousuke「Sim, até amanhã.」
+ES: 「Sí, nos vemos mañana.」
+PT: —É. Até amanhã.
+ST: ok
+
+@320 narracao id=9569 alinh=id
+JP: それ以上、俺たちに交わす言葉はなかった
+EN: Other than that, Ayase had nothing more to say.
+HB: Fora isso, Ayase não tinha mais nada a dizer.
+ES: Aparte de eso, Ayase no tenía nada más que decir.
+PT: Não houve mais nenhuma palavra entre nós.
+ST: ok
+
+@327 narracao id=9570 alinh=id
+JP: また明日──あやせは桐乃の友達として、いつものように何食わぬ顔で、家に遊びに来るのだろう
+EN: Tomorrow, Ayase would, as Kirino's friend, come＿over to our house to visit, acting as if nothing ever＿happened.
+HB: Amanhã, Ayase viria, como amiga de Kirino, a nossa＿casa para nos visitar, agindo como se nada＿tivesse acontecido.
+ES: Mañana, Ayase, como amiga de Kirino, vendría a nuestra casa＿de visita, actuando como si nada hubiera pasado.
+PT: Amanhã— a Ayase, como amiga da Kirino, vai vir lá em casa como sempre, como se nada tivesse acontecido.
+ST: ok
+
+@328 narracao id=9571 alinh=id
+JP: そんな彼女を俺は、何食わぬ顔で『いらっしゃい』と迎えるのだろう
+EN: I would welcome her into the house with a straight＿face.
+HB: Eu a receberia em casa com uma cara séria.
+ES: Yo la recibiría en casa con cara seria.
+PT: E eu vou recebê-la com um "entra", como se nada tivesse acontecido.
+ST: ok
+
+@329 narracao id=9573 alinh=id
+JP: 胸を刺す痛みを、堪えながら
+EN: All the while bearing this pain in my heart.
+HB: O tempo todo carregando essa dor em meu coração.
+ES: Todo mientras soporto este dolor en mi corazón.
+PT: Aguentando a dor que me espeta o peito.
+ST: ok
+
+@330 narracao id=9574 alinh=id
+JP: そういう選択を、俺はしたのだ
+EN: I made that choice.
+HB: Eu fiz essa escolha.
+ES: Tomé esa decisión.
+PT: Foi essa a escolha que eu fiz.
+ST: ok
+
+@331 fala id=14508 locutor=京介 alinh=id
+JP: ……帰るか、桐乃
+EN: Kyousuke「...Let's go home, Kirino.」
+HB: Kyousuke「...Vamos para casa, Kirino.」
+ES: 「...Vámonos a casa, Kirino.」
+PT: ......Vamos pra casa, Kirino.
+ST: ok
+
+@332 fala id=3222 locutor=桐乃 alinh=id
+JP: ……うん
+EN: Kirino「...Yeah.」
+HB: Kirino「...Sim.」
+ES: 「...Sí.」
+PT: ......Uhum.
+ST: ok
+
+@333 narracao id=9575 alinh=id
+JP: まったく、あやせの言うとおりだぜ
+EN: It's just as Ayase says.
+HB: É exatamente como Ayase diz.
+ES: Es tal como dice Ayase.
+PT: Francamente, é como a Ayase disse.
+ST: ok
+
+@334 narracao id=9576 alinh=id
+JP: 俺ってやつは──底抜けのシスコン野郎らしい
+EN: I really am a hopeless siscon.
+HB: Eu realmente sou um siscon sem esperança.
+ES: Realmente soy un siscon sin remedio.
+PT: Parece que eu sou— um siscon sem fundo.
+ST: ok
+
+@336 fala id=3223 locutor=桐乃 alinh=id
+JP: ──ごめんね、兄貴
+EN: Kirino「...Sorry, Aniki.」
+HB: Kirino「...Desculpa, Aniki.」
+ES: 「...Perdón, Aniki.」
+PT: —Desculpa, maninho.
+NT: 兄貴 = 'maninho' aqui (tom carinhoso do pedido de desculpa).
+ST: ok
+
+@337 narracao id=9577 alinh=id
+JP: 素直に謝る妹の顔を見て
+EN: Looking at my sister's sincerely apologetic face.
+HB: Olhando para o rosto sinceramente arrependido＿de minha irmã.
+ES: Mirando la cara sinceramente disculpándose de mi hermana.
+PT: Olhando o rosto da minha irmã, pedindo desculpas com sinceridade,
+ST: ok
+
+@338 narracao id=9578 alinh=id
+JP: 俺は、ついこう思っちまった
+EN: It got me thinking.
+HB: Isso me fez pensar.
+ES: Me puso a pensar.
+PT: acabei pensando:
+ST: ok
+
+@339 narracao id=9579 alinh=id
+JP: 俺の妹が、こんなに可愛いわけがない──ってな
+EN: My little sister can't be this cute.
+HB: Minha irmãzinha não pode ser tão fofa.
+ES: Mi hermanita no puede ser tan linda.
+PT: "Não tem como minha irmã ser tão fofa assim".
+NT: Título da série (GLOSSARIO).
+ST: ok
+
+@377 aviso alinh=seq
+JP: オプションに『ツーショット弾幕』が追加されました
+EN: "TwoShot Barrage" is now available in options
+HB: "TwoShot Barrage" is now available in options
+PT: "Comentários na Conversa a Dois" foi adicionado às Opções.
+NT: reaproveitado de BKIR_0109E@95
+ST: ok
+
+@379 aviso alinh=seq
+JP: オプションに『ツーショットヒント』が追加されました
+EN: "TwoShot Hint" is now available in options
+HB: "TwoShot Hint" is now available in options
+PT: "Dicas da Conversa a Dois" foi adicionado às Opções.
+NT: reaproveitado de BKIR_0109E@97
+ST: ok
+
+@382 aviso alinh=seq
+JP: O.R.E.『俺の妹がこんなに可愛いわけがない』は_『はじめから』を選択すると引き継いで使用できます
+EN: O.R.E "My Little Sister Can't Be This Cute"_can be used after you have started a New Game.
+HB: O.R.E "My Little Sister Can't Be This Cute"_can be used after you have started a New Game.
+PT: A O.R.E. "Não tem como minha irmã ser tão fofa assim"_pode ser usada ao escolher "Initial start".
+NT: Mesma mensagem de BKIR (O.R.E. levada para novo jogo).
+ST: ok

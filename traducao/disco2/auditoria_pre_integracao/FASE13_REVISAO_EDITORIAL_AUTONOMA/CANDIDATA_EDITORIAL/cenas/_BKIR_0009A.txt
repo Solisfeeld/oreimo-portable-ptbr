@@ -1,0 +1,332 @@
+# CENA _BKIR_0009A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: アキバでいちゃラブ！
+EN: Flirty Love in Akiba!
+ES: Amor Coqueto En Akiba
+PT: Namorico em Akiba!
+NT: いちゃラブ = namoro meloso → 'Namorico'.
+ST: rev1
+
+@10 narracao alinh=seq
+JP: 付き合った記念として、二人で行く場所。
+EN: In commemoration of our dating, the two of us＿went to a certain place.
+PT: O lugar aonde iríamos os dois para comemorar o começo do namoro.
+ST: rev1
+
+@11 narracao alinh=seq
+JP: 桐乃が喜びそうな場所、桐乃の好きな場所……
+EN: A place that Kirino enjoys and loves...
+ES: Un lugar que Kirino disfruta y ama...
+PT: Um lugar que deixasse Kirino feliz, um lugar de que ela gostasse...
+ST: rev1
+
+@12 narracao alinh=seq
+JP: 俺と桐乃の、想い出の場所。
+EN: A place filled with memories for both of us.
+ES: Un lugar lleno de recuerdos para ambos.
+PT: Um lugar cheio de lembranças minhas e dela.
+ST: rev1
+
+@13 narracao alinh=seq
+JP: 悩みに悩んだ末、俺が選んだデートスポットは――
+EN: The date location I chose after anguishing over it is...
+ES: El lugar de la cita que elegí tras angustiarme por ello es...
+PT: Depois de quebrar muito a cabeça, o lugar que eu escolhi para o encontro foi—
+ST: rev1
+
+@29 fala id=662 locutor=桐乃 alinh=id
+JP: アキバかあ――
+EN: Kirino「Akiba, huh...」
+ES: 「Akiba, eh...?」
+PT: Akiba, é—
+ST: rev1
+
+@30 fala id=2256 locutor=京介 alinh=id
+JP: まあ、ここだわな
+EN: Kyousuke「Well, nowhere but here.」
+ES: 「Bueno, no hay otro lugar más que este.」
+PT: Bom, só podia ser aqui.
+ST: rev1
+
+@31 narracao alinh=seq
+JP: 普通デートで行く場所かっつーと疑問だが
+EN: I’d have doubts about coming here if this were a＿normal date. But.
+PT: Se isso é lugar pra um encontro normal, é discutível, mas...
+NT: @31 e @36 formam uma frase partida em volta das falas @33/@35 ('...é discutível, mas... ela parece estar se divertindo').
+ST: rev1
+
+@33 fala id=663 locutor=桐乃 alinh=id
+JP: ゲームショップ、ゲーセン、ブックストアー
+EN: Kirino「Game shops, game centers, book stores.」
+ES: 「Tiendas de juegos, centros de juegos, librerías.」
+PT: Loja de games, fliperama, livraria.
+ST: rev1
+
+@35 fala id=664 locutor=桐乃 alinh=id
+JP: ねぇ、どこから回る？
+EN: Kirino「Hey, where should we start from?」
+ES: 「Oye, por dónde empezamos?」
+PT: Ei, por onde a gente começa?
+ST: rev1
+
+@36 narracao alinh=seq
+JP: 楽しそうにしてるしな。
+EN: She’s really enjoying herself.
+ES: Realmente lo está disfrutando.
+PT: ela parece estar se divertindo.
+ST: rev1
+
+@37 narracao alinh=seq
+JP: こういうのが、俺たちらしいのかもしんねえ。
+EN: A date like this just might be our style.
+ES: Una cita como esta bien podría ser nuestro estilo.
+PT: Talvez esse tipo de coisa seja a nossa cara.
+ST: rev1
+
+@38 fala id=2257 locutor=京介 alinh=id
+JP: 落ち着けって
+EN: Kyousuke「Calm down.」
+ES: 「Cálmate.」
+PT: Calma aí.
+ST: rev1
+
+@44 fala id=665 locutor=桐乃 alinh=id
+JP: だってさあ！
+EN: Kirino「But!」
+ES: 「Pero!」
+PT: Mas é que—!
+ST: rev1
+
+@45 fala id=2258 locutor=京介 alinh=id
+JP: ほら
+EN: Kyousuke「Come on, here.」
+ES: 「Vamos, toma.」
+PT: Toma.
+ST: rev1
+
+@46 narracao alinh=seq
+JP: 俺は右手を差し出した。
+EN: I hold out my right hand.
+ES: Extiendo mi mano derecha.
+PT: Eu estendi a mão direita.
+ST: rev1
+
+@52 fala id=666 locutor=桐乃 alinh=id
+JP: え？　なにこれ？
+EN: Kirino「Huh? What’s this?」
+ES: 「Eh? Qué es esto?」
+PT: Hã? O que é isso?
+ST: rev1
+
+@53 fala id=2259 locutor=京介 alinh=id
+JP: 手ぇ繋いで行こうぜ。その方が、恋人っぽいだろ
+EN: Kyousuke「Let’s walk while holding hands. That kind of thing＿makes us seem like lovers, right?」
+PT: Vamos de mãos dadas. Assim parece mais coisa de namorados, né?
+ST: rev1
+
+@55 fala id=667 locutor=桐乃 alinh=id
+JP: ――――お
+EN: Kirino「......O-」
+ES: 「......O-」
+PT: ————B...
+NT: ――――お começa o おっけー de @57: 'B...' de 'Beleza'.
+ST: rev1
+
+@57 fala id=668 locutor=桐乃 alinh=id
+JP: おっけー
+EN: Kirino「Okay.」
+ES: 「Okey.」
+PT: Beleza.
+ST: rev1
+
+@58 narracao alinh=seq
+JP: おずおずと手を握ってくる。
+EN: She timidly grasps my hand.
+ES: Ella timidamente toma mi mano.
+PT: Ela segura a minha mão, toda acanhada.
+ST: rev1
+
+@59 fala id=2260 locutor=京介 alinh=id
+JP: ……さすがに照れるな
+EN: Kyousuke「...As expected, this feels embarrassing.」
+ES: 「...Como esperaba, esto da vergüenza.」
+PT: ......Isso dá vergonha, hein.
+ST: rev1
+
+@65 fala id=669 locutor=桐乃 alinh=id
+JP: く、口に出していうなっ
+EN: Kirino「D-Don’t say it out loud.」
+ES: 「N-No lo digas en voz alta.」
+PT: N-não fala isso em voz alta!
+ST: rev1
+
+@66 narracao alinh=seq
+JP: むちゃくちゃ恥ずかしい。
+EN: Seriously, it's incredibly embarrassing.
+ES: En serio, esto es increíblemente vergonzoso.
+PT: É vergonhoso pra caramba.
+ST: rev1
+
+@67 narracao alinh=seq
+JP: まあ、でも、こういうのが恋人っぽいってことなのかもしれん。
+EN: Well, then again, this feeling might be more＿appropriate for lovers.
+PT: Bom, mas talvez seja isso que é coisa de namorados.
+ST: rev1
+
+@68 fala id=2261 locutor=京介 alinh=id
+JP: なーんか、妙な話だな
+EN: Kyousuke「You know, it’s strange.」
+ES: 「Sabes?, es extraño.」
+PT: Sei lá, é meio estranho.
+ST: rev1
+
+@74 fala id=670 locutor=桐乃 alinh=id
+JP: なにが？
+EN: Kirino「What is?」
+ES: 「Qué cosa?」
+PT: O quê?
+ST: rev1
+
+@75 fala id=2262 locutor=京介 alinh=id
+JP: 忘れたのか？　おまえと初めてここに来たときのこと
+EN: Kyousuke「Did you forget about the first time we came here＿together?」
+PT: Esqueceu? Da primeira vez que a gente veio aqui junto.
+ST: rev1
+
+@76 fala id=2263 locutor=京介 alinh=id
+JP: あんときおまえ――
+EN: Kyousuke「Back then, you--」
+ES: 「En aquel entonces, tú--」
+PT: Naquela hora, você—
+ST: rev1
+
+@93 fala id=671 locutor=桐乃 alinh=id
+JP: あんまそば寄んないで。デートしてると思われたらヤじゃん
+EN: Kirino「Don’t stand so close to me. People will think we’re＿on a date.」
+PT: Não chega muito perto. Vai ser chato se acharem que a gente tá num encontro.
+ST: rev1
+
+@109 fala id=2264 locutor=京介 alinh=id
+JP: そんなこと言ってやがったろ
+EN: Kyousuke「...said something like that.」
+ES: 「...dijiste algo así.」
+PT: disse uma coisa dessas, lembra?
+ST: rev1
+
+@111 fala id=672 locutor=桐乃 alinh=id
+JP: そんなこともあったね
+EN: Kirino「So something like that happened too.」
+ES: 「Ah, también pasó algo así.」
+PT: Teve isso também, né.
+ST: rev1
+
+@112 fala id=2265 locutor=京介 alinh=id
+JP: いまは、デートしてると思われても、イヤじゃねえの？
+EN: Kyousuke「Do you still hate it if people think we’re on a date＿now?」
+PT: E agora? Se acharem que a gente tá num encontro, não é chato?
+ST: rev1
+
+@114 fala id=673 locutor=桐乃 alinh=id
+JP: イヤだよ
+EN: Kirino「I hate it.」
+ES: 「Me molesta.」
+PT: É chato, sim.
+ST: rev1
+
+@116 fala id=2266 locutor=京介 alinh=id
+JP: ｛125：ええ！？｝
+EN: Kyousuke「｛125：Huuuh?!｝」
+ES: 「｛125：Huuuuh?!｝」
+PT: ｛125：Quê?!｝
+ST: rev1
+
+@117 fala id=2267 locutor=京介 alinh=id
+JP: ちょ、おまえそれ……彼氏に言う台詞じゃねえぞ！？
+EN: Kyousuke「Wait, you, that’s... not something you say to your＿boyfriend, you know?!」
+PT: Pe-peraí, isso aí... não é coisa que se diga pro namorado!
+ST: rev1
+
+@123 fala id=674 locutor=桐乃 alinh=id
+JP: イヤだけど……あんただから繋いであげてるの
+EN: Kirino「I do hate it, but. Since it’s with you, I’ll hold hands.」
+ES: 「Me molesta, pero. Como es contigo, tomaré tu mano.」
+PT: É chato, mas... é porque é você que eu tô de mão dada.
+NT: あんただから繋いであげてるの: 'é porque é você que eu tô de mão dada'.
+ST: rev1
+
+@124 fala id=2268 locutor=京介 alinh=id
+JP: ……解釈が難しいな
+EN: Kyousuke「...Your explanation is difficult to understand.」
+ES: 「...Tu explicación es difícil de entender.」
+PT: ......Difícil de interpretar.
+ST: rev1
+
+@125 fala id=2269 locutor=京介 alinh=id
+JP: ……万が一、いまのをおまえが照れ隠しで言っているのだとしたら、相手には絶対に伝わってないぞ
+EN: Kyousuke「...For example, if you said that to hide your＿embarrassment, the other person might＿misunderstand you.」
+PT: ......Se, por acaso, você disse isso pra disfarçar a vergonha, a outra pessoa nunca vai entender.
+ST: rev1
+
+@131 fala id=675 locutor=桐乃 alinh=id
+JP: はあ？　照れ隠しとか。んなわけないっての
+EN: Kirino「Haah? What do you mean, hide my＿embarrassment? That’s not it at all.」
+PT: Hã? Disfarçar a vergonha? Até parece.
+ST: rev1
+
+@132 fala id=2270 locutor=京介 alinh=id
+JP: そうっすか
+EN: Kyousuke「Oh really?」
+ES: 「Ah, sí?」
+PT: Ah, é?
+ST: rev1
+
+@133 narracao alinh=seq
+JP: どうやら本気で嫌がっていたらしい。
+EN: It seems she really does hate it.
+ES: Parece que de verdad le molesta.
+PT: Pelo visto, ela odeia de verdade.
+ST: rev1
+
+@134 narracao alinh=seq
+JP: 自分がこいつと付き合っていることが、段々と不思議になってきた。
+EN: It's gradually becoming strange how we ended up＿dating.
+PT: Tá começando a me parecer cada vez mais estranho eu estar namorando essa garota.
+ST: rev1
+
+@136 fala id=676 locutor=桐乃 alinh=id
+JP: あ、そだそだ
+EN: Kirino「Ah, that’s right.」
+ES: 「Ah, es verdad.」
+PT: Ah, é, é.
+ST: rev1
+
+@138 fala id=677 locutor=桐乃 alinh=id
+JP: あのさー
+EN: Kirino「Hey.」
+ES: 「Oye.」
+PT: Ei...
+ST: rev1
+
+@139 fala id=2271 locutor=京介 alinh=id
+JP: ん？
+EN: Kyousuke「Hmm?」
+ES: 「Hmm?」
+PT: Hm?
+ST: rev1
+
+@141 fala id=678 locutor=桐乃 alinh=id
+JP: …………あんたのこと、これからは“京介”って、呼ぶから
+EN: Kirino「......From now on, I’m going to call you "Kyousuke".」
+ES: 「......De ahora en adelante, voy a llamarte «Kyousuke».」
+PT: ............De agora em diante, eu vou te chamar de "Kyousuke".
+NT: Até aqui Kirino o chamava de あんた; o nome passa a ser usado como sinal de namoro.
+ST: rev1
+
+@147 fala id=679 locutor=桐乃 alinh=id
+JP: その方が、恋人っぽいでしょ？
+EN: Kirino「That makes us seem more like lovers, right?」
+ES: 「Eso nos hace parecer más unos novios, verdad?」
+PT: Assim parece mais coisa de namorados, né?
+ST: rev1

@@ -1,0 +1,91 @@
+# Decisões que dependem só de você — índice único (13/12/2026)
+
+Este índice junta tudo o que espera a sua decisão. Pode decidir agora, sem esperar os lotes de cobertura: nenhum item abaixo depende
+deles. Nada aqui foi aprovado, promovido ou aplicado.
+
+As imagens já existem e não foram geradas de novo. Cada pasta citada tem:
+- as folhas JP × EN × PT × candidata, em 1:1 e ampliadas;
+- as capturas reais do jogo;
+- o LEIA-ME do item.
+
+Abreviações: `C7` = `AG/CONFERENCIA_MIKE_07DEZ/itens/` (ZIP: `AG/CONFERENCIA_MIKE_07DEZ_v2.zip`); `N3` =
+`AG/CONFERENCIA_MIKE_07DEZ_COMPLEMENTO_N3/`; `ED` = `AG/CONFERENCIA_MIKE_12DEZ_EDITORIAL/`; `AG` = `traducao/AUDITORIA_GLOBAL_06DEZ`.
+
+**Estado em 14/12/2026, 22h34:** a auditoria funcional por fala dos dois discos está encerrada pelos critérios de 13/12.
+- D1: 18.472/18.475.
+- D2: 18.427/18.681 pela repetição; mais 251 fechadas por captura ou como código morto.
+- Restam 6 lacunas registradas abaixo do limite.
+- Detalhes: `AG/ROTAS_08DEZ/COBERTURA_FALAS_12DEZ/CLASSIFICACAO_LACUNAS_13DEZ.md` §7.2.
+
+Do lado técnico, não falta nada antes das suas decisões abaixo. São elas que destravam o manifesto 22NOV_aq e os builds finais.
+
+**15/12:** conferência definitiva iniciada. Pacote e índice item → material em `AG/CONFERENCIA_MIKE_15DEZ/INDICE.md`; o T-11 detalhado está em `AG/CONFERENCIA_MIKE_15DEZ/T11_revisao_editorial/`.
+
+**Como responder:** uma linha por item, por exemplo "D2-3: N2", "T-1: A", "X-1: reconstruir com E5+AG21+v6" ou "rejeito". Aplico
+só o que você autorizar. Depois vem o manifesto 22NOV_aq, a ISO de teste, a conferência no jogo e as regressões.
+
+---
+
+## 0. Decisão central do D1: D-D1 (destrava vários itens)
+
+> **14/12, 22h46 — DECIDIDO pelo Mike:** reconstruir com E5+AG21+v6, inicialmente como ISO de teste.
+> - Feito: `build/iso_teste/Oreimo_D1_TESTE_DD1_E5_AG21_v6_14dez.iso` (md5 1ea0b2ba…), bit a bit igual à EXP do D1.
+> - Relatório e promoção preparada: `AG/DD1_RECONSTRUCAO_D1_14DEZ/LEIA-ME.md`.
+> - **PROMOVIDA em 14/12, às 23h17, com a sua autorização:** entrega D1 = 1ea0b2ba; a anterior está em `backups/disco1/`.
+> - Os demais itens abaixo continuam pendentes, sem aprovação automática.
+
+| | |
+|---|---|
+| **Pergunta** | Reconstruir o D1 (entrega 53eab298) ou mantê-lo como está? Se reconstruir, com qual escopo? |
+| **Defeitos comprovados na entrega** | **AG21 (ALTA)**: no `BKIR_0107A`, o O.R.E. 28 salta para `BKIR_0109E` (reproduzido no jogo, s110). **AG16**: franja escura em 84 recursos. **Sem o `--hud`** ("CUIDADO!"). **AG04**: os_icon antigo, com letras borradas. **P11/AG03**: texto e degradê do modo pular. **bd_tbg** com o subtítulo antigo. **AG14**: 119 contornos de balão. Diferenças editoriais (ED 2, 3, 4b). |
+| **Já pronto** | ISO EXPERIMENTAL do D1 (`build/iso_teste/Oreimo_D1_TESTE_EXP_E5_07dez.iso`, md5 1ea0b2ba…). Nela, AG21 correto, E5 (84) e `--hud`. Validada no jogo (cut-ins, janela de Record, 34/34 finais, álbum 100 %). |
+| **Aprovar** | Monto o escopo que você escolher e faço o build e as regressões do `INDICE_PENDENCIAS` §7. A entrega antiga fica preservada até a troca. |
+| **Rejeitar** | A entrega segue com AG21 (uma opção da janela do BKIR_0107A leva à cena errada) e com os defeitos visuais acima. Os itens marcados "D1" abaixo ficam sem efeito. |
+| **Material** | `AG/AG21_BKIR_0107A_08DEZ/LEIA-ME.md`, `AG/ISO_EXP_D1_07DEZ/LEIA-ME.md`, `AG/CANDIDATAS_D1_07DEZ/LEIA-ME.md` §4, `C7/18_outras_pendencias/` |
+
+## 1. Recursos gráficos (entram no manifesto 22NOV_aq do D2 e, se o D1 for reconstruído, no D1)
+| id | item | situação comprovada | opções | se aprovar | se rejeitar | material |
+|---|---|---|---|---|---|---|
+| G-1 | **Transparências E5** | D2: 53 correções na EXP do D2, vistas no jogo; em OpenGL 2× a franja escura some sem halo novo. D1: 84 na EXP do D1, vistas no jogo. | lote todo, em parte ou nenhum | entram no 22NOV_aq (D2) e no build do D1 | a franja escura fica (só aparece em renderização ampliada) | `C7/01_transparencias_D1_D2/`, `N3/01_*` |
+| G-2 | **NOVO × NEW** | correção de transparência (vermelho) na EXP; no jogo fica igual ao NEW do JP | aprovar / não | entra no 22NOV_aq | fica o halo/linha (P05/P10) | `C7/02_NOVO_x_NEW/` |
+| G-3 | **ESCOLHER / USAR?** (D1 e D2) | v6 vigente; CAND3 N1, N2 e N4 prontas | v6, N1, N2 ou N4, por disco | troca no manifesto | fica a v6 (limpa) | `C7/03_ESCOLHER_USAR_N1_N2_N4/` |
+| G-4 | **USOU!!**, correção B (transparência) | geometria = original; a sua edição foi mantida | aprovar B / não | entra B | fica o defeito de transparência | `C7/04_USOU_pequeno_grande/` |
+| G-5 | **Indicadores Auto/Pular** (P11, D1 e D2) | texto 1 px fora da linha do JP (medido) | aprovar a candidata / não | entra no manifesto | fica o desvio de 1 px | `C7/05_indicadores_de_modo/` |
+| G-6 | **ORN120**, pequeno + cut-in | ícone já aprovado; o cut-in vigente tem a franja (versão corrigida pronta) | confirmar os derivados | formalizo | ficam os derivados atuais | `C7/06_ORN120/` |
+| G-7 | **ORN126**, posição | texto aprovado; na ISO ainda está o JP | escolher a posição (recuo) | entra no manifesto | o ORN126 fica em JP | `C7/07_ORN126/` |
+| G-8 | **ORN149**: avaliação visual, da animação e do áudio | A27m4 encerrada e formalizada; teste técnico feito | sua avaliação no PPSSPP | nada a mudar | — | `C7/08_ORN149_avaliacao/` |
+| G-9 | **bd_thelp01** (D1 e D2) | PT atual (construtor) × PT corrigida de 20/11 | escolher | entra a escolhida | fica a atual | `C7/09_bd_thelp01/` |
+| G-10 | **14 degraus** nos balões do D2 | candidatas de 01/12, sem problema de transparência | aplicar / não | entram no manifesto | ficam os degraus | `C7/10_14_degraus/` |
+| G-11 | **et_icon** + **bd_tbg V3 no D1** | et_icon corrigido (E5) na ISO; o D1 tem o subtítulo antigo | aprovar | entram | D1 com o subtítulo antigo | `C7/11_Extras_e_letreiros/` |
+| G-12 | **AG20**: "ersonagen" na pausa do minijogo | visto no jogo; a candidata mostra "Personagens" inteiro (ISO `build/iso_teste/Oreimo_D2_teste_AG20_07dez.iso`) | autorizar a correção de posição | entra no manifesto (D1 e D2) | fica "ersonagen" | `C7/19_AG20_Personagens_minijogo/`, `N3/19_AG20_D1/` |
+| G-13 | **「人生相談」 no ícone CENÁRIOS EXTRAS** (D2) | o kanji ficou em JP no ícone | A manter / B candidata PT | B exige autorizar a candidata | fica o kanji | `ED/LEIA-ME.md` §5 (+ 4 PNG) |
+
+## 2. Texto (cenas, envpsp, Extras)
+| id | item | situação | opções / recomendação técnica | se aprovar | se rejeitar | material |
+|---|---|---|---|---|---|---|
+| T-1 | `_JDAI_0001A`@169 "Ninguém quem?" (JP 誰に？) | eco truncado; não pergunta o que o JP pergunta | **A "Quem não pode saber?"** (recomendada) / B "Saber, quem?" / C "Por quem?" | troco 1 unidade | fica "Ninguém quem?" | `ED/LEIA-ME.md` §1 |
+| T-2 | "Aperte um botão." × "Pressione um botão" (D1) | o D2 já é uniforme | D1 3215 e 4545 → "Pressione um botão" | só com o build do D1 | D1 inconsistente | `ED` §2 |
+| T-3 | "Comentários das CGs 2" (D1) × "de CG 2" (D2) | inconsistência entre discos | D1 3213 → "Comentários de CG 2" | só com o build do D1 | fica | `ED` §3 |
+| T-4 | "Disc 2" e "Bônus de Integração" (D1 3214) | — | manter "Disc 2"; 3214 → "Bônus de conexão de dados" | só com o build do D1 | fica | `ED` §4 |
+| T-5 | **AG22**: texto ampliado ｛N：｝ que passa do pé da caixa (D2) | 7 caixas vistas em jogo normal: **5 cortadas** (`_GSEN_0025A`@20, `_JDAI_0003A`@254/@528, `_GSEN_0016A`@58, `_FAYA_0030A`@130) e 2 rentes e legíveis | (a) só as cortadas ou também as rentes; (b) forma: 1 = ¶ (2 caixas, mantém a escala do JP), 3 = escala menor (1 caixa, menos ênfase). A forma 2 (＿ como no JP) não resolve: o PT já amplia só o trecho do JP, e no `_GSEN_0025A`@20 o resultado ainda dá 400. Alturas calculadas para cada variante no §7. Recomendação técnica: forma 1 nos 5 casos (todas as caixas ≤ 300) | aplico, gero a ISO de teste e confiro as 5 no jogo | letras ou descendentes cortados nessas 5 caixas | `AG/AG22_altura_escala_07dez/LEIA-ME.md` §5–§7 (+ folhas de 13/12; variantes em `variantes_13dez/`) |
+| T-6 | **18 falas do tipo 104** | ST rev1; os ramos A, B e C foram vistos no jogo (18/18) | revisão editorial (JP × EN × PT) | passo para ok | ficam rev1 | `C7/12_18_falas_tipo104/` (`CONFERENCIA_TEXTUAL.md` §1) |
+| T-7 | **2 falas da cena de depuração** (`_AASTARTPOINT`) | em JP; não aparecem no jogo normal | traduzir / manter | traduzo | ficam em JP (invisíveis) | `C7/13_2_falas_depuracao/` |
+| T-8 | **Dicas O.R.E.** (AG06) | 13 redações + 1 quebra + 6 títulos longos do D1; simulações com a fonte calibrada | aprovar por item | aplico os itens aprovados | ficam as atuais | `C7/14_Dicas_ORE/` (`CONFERENCIA_TEXTUAL.md` §4–§7) |
+| T-9 | **P08**: Histórico do D2, "Trocar exibição" | problema visto no jogo | aprovar a proposta | aplico | fica fora da faixa | `C7/15_P08_Historico/` |
+| T-10 | **13 títulos do Álbum** do D2 em JP | reservados | traduzir / decidir | traduzo | ficam em JP | `C7/16_Album_13_titulos/` |
+| T-11 | **Revisão editorial** das unidades rev1: 2.567 da A6, 43 da V4; G4 14; G2 665 e G3 260 reservadas | importadas e conferidas tecnicamente; falta a sua aprovação editorial | aprovar como estão, por amostra, ou pedir revisão dirigida | passam a ok | ficam rev1 (não bloqueiam o build, mas a entrega final pede a sua palavra) | `C7/18_outras_pendencias/`, `PF/INVENTARIO_A6_2567.tsv` |
+
+## 3. Executável (EBOOT) — só com autorização explícita
+| id | item | situação | se aprovar | se rejeitar | material |
+|---|---|---|---|---|---|
+| E-1 | **P04**: はい/いいえ na janela "Voltar para esta fala?" (D1 e D2) | string fixa no EBOOT (D2 0x209e80, D1 0x20c530); proposta de bytes pronta | troco a string → "Sim/Não" (teste no jogo) | fica em japonês | `AG/P04_sim_nao/DIAGNOSTICO_P04.md` |
+| E-2 | **AG08**: datas AA/MM/DD nas telas Salvar/Carregar | igual ao JP; leitura ambígua no Brasil (26/12/06) | exige mudar o código que desenha a data (investigação + teste) | fica como no JP | `AG/AG08_formato_data/` |
+
+## 4. Limpeza que depende de você
+| id | item | situação |
+|---|---|---|
+| L-1 | ISOs `estavel_*`, `TESTE_sem_ingles` e `base_jp_fonte_aprovada` (≈ 9,8 GB) | conteúdo único e só em parte reprodutível; ficam até a sua decisão |
+
+---
+**Já resolvidos (não estão na pauta):** USOU!! (versão atual mantida), AG19 e AG19b, ramo C do tipo 104 (visto no jogo), `_JDAI`
+(998/998), os 64 finais, AG21 reproduzido, ORN149 (encerrado), P01/P06/AG15/AG17 (como no JP).

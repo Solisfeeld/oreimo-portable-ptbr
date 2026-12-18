@@ -1,0 +1,123 @@
+# CENA BKIR_0072A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹に手助けしないわけがない
+EN: Kirino Route · There's No Way I Wouldn't Help My Little Sister
+HB: Rota Kirino · De jeito nenhum eu não ajudaria minha irmãzinha
+ES: Ruta de Kirino · Es Imposible Que Yo No Ayude A Mi Hermanita
+PT: Rota Kirino · Não tem como eu não ajudar minha irmã
+ST: ok
+
+@12 narracao id=7039 alinh=id
+JP: 話がひと段落ついたところを見計らい、俺は急用ができたと言ってチャットから抜けた
+EN: Choosing to pause the conversation there for the＿time being, I said I had something urgent to do and＿left the chatroom.
+HB: Optei por interromper a conversa por enquanto, disse＿que tinha algo urgente a fazer e saí do chat.
+ES: Eligiendo pausar la conversación ahí por el momento, dije＿que tenía algo urgente que hacer y salí de la sala de chat.
+PT: Esperei a conversa dar uma pausa, disse que tinha um compromisso urgente e saí do chat.
+ST: ok
+
+@13 narracao id=7040 alinh=id
+JP: だいぶ怪しまれてはいたが、なんとか二人には悟られずに済んだと思う
+EN: Although they strongly suspected something, I＿don't think they've realized the truth yet.
+HB: Embora eles suspeitassem fortemente de algo, não＿acho que tenham percebido a verdade ainda.
+ES: Aunque sospecharon fuertemente algo, no creo que se hayan＿dado cuenta de la verdad todavía.
+PT: Elas desconfiaram bastante, mas acho que consegui evitar que percebessem.
+ST: ok
+
+@14 fala id=9286 locutor=京介 alinh=id
+JP: ふぅ……俺がいない間に何が起こったのか、だんだんわかってきたな
+EN: Kyousuke「Phew... I'm starting to understand what happened＿while I wasn't around.」
+HB: Kyousuke「Ufa... Estou começando a entender o que aconteceu＿enquanto eu não estava por perto.」
+ES: 「Uf... Estoy empezando a entender lo que pasó mientras yo＿no estaba.」
+PT: Ufa... tô começando a entender o que aconteceu enquanto eu tava fora.
+ST: ok
+
+@15 narracao id=7041 alinh=id
+JP: ここで沙織の話を踏まえて状況を整理してみる
+EN: I shall now assess the situation based on what Saori＿told me.
+HB: Agora devo avaliar a situação com base no que Saori＿me disse.
+ES: Ahora evaluaré la situación basándome en lo que Saori＿me contó.
+PT: Vou organizar a situação com base no que a Saori contou.
+ST: ok
+
+@16 narracao id=7042 alinh=id
+JP: ７月１４日のチャット中、桐乃になにかがあったようだ
+EN: It seems that something happened to Kirino on the＿14th of July while she was chatting.
+HB: Parece que algo aconteceu com Kirino no dia 14 de＿julho enquanto ela conversava.
+ES: Parece que algo le pasó a Kirino el 14 de julio mientras＿chateaba.
+PT: Parece que, no chat do dia 14 de julho, aconteceu alguma coisa com a Kirino.
+ST: ok
+
+@17 narracao id=7043 alinh=id
+JP: それまでは、桐乃はいつもと変わらなかった
+EN: Kirino was just like she always was until then.
+HB: Kirino era como sempre foi até então.
+ES: Kirino era tal como siempre hasta entonces.
+PT: Até então, a Kirino estava normal.
+ST: ok
+
+@18 narracao id=7044 alinh=id
+JP: そして７月１５日、俺が帰った時には既に桐乃はオタク関連のことを忘れていた
+EN: And on the 15th of July, she had already forgotten＿everything about being an otaku when I got home.
+HB: E no dia 15 de julho ela já tinha esquecido tudo＿sobre ser otaku quando cheguei em casa.
+ES: Y el 15 de julio, ya había olvidado todo sobre ser otaku＿cuando llegué a casa.
+PT: E, no dia 15 de julho, quando eu voltei, ela já tinha esquecido tudo o que era otaku.
+ST: ok
+
+@19 fala id=9297 locutor=京介 alinh=id
+JP: まぁ……考えるまでもなく、あのチャット中に何かがあったんだろうな
+EN: Kyousuke「Well... I can guess without giving it much thought.＿Something must have happened while she was in＿the chatroom back then.」
+HB: Kyousuke「Bem... Eu posso adivinhar sem pensar muito nisso.＿Algo deve ter acontecido enquanto ela estava na＿sala de bate papo naquela ocasião.」
+ES: 「Bueno... Puedo adivinarlo sin pensar mucho en ello. Algo＿debe haber pasado mientras ella estaba en la sala de chat＿en ese entonces.」
+PT: Bom... nem precisa pensar muito: alguma coisa aconteceu durante aquele chat.
+ST: ok
+
+@20 fala id=2158 locutor=？？？ alinh=id
+JP: 何かがあったって……なに……？
+EN: ???「Something happened, you say... What do you＿mean...?」
+HB: ???「Algo aconteceu, você diz... O que você quer＿dizer...?」
+ES: 「¿Algo pasó, dices...? ¿Qué quieres decir...?」
+PT: Aconteceu alguma coisa... o quê...?
+NT: ？？？ = Kirino (revelada em @27).
+ST: ok
+
+@22 fala id=9308 locutor=京介 alinh=id
+JP: うおわっ！？
+EN: Kyousuke「Uowah!?」
+HB: Kyousuke「Uowah!?」
+ES: 「¡¿Uowah?!」
+PT: Uoaa!?
+ST: ok
+
+@27 fala id=9319 locutor=京介 alinh=id
+JP: き、桐乃、いつからそこに？
+EN: Kyousuke「K-Kirino, when did you get here?」
+HB: Kyousuke「K-Kirino, quando você chegou aqui?」
+ES: 「K-Kirino, ¿cuándo llegaste aquí?」
+PT: K-Kirino, desde quando você tá aí?
+ST: ok
+
+@28 fala locutor=桐乃 alinh=seq
+JP: ……
+EN: Kirino「...」
+HB: Kirino「...」
+ES: 「...」
+PT: ...
+ST: ok
+
+@29 fala id=9330 locutor=京介 alinh=id
+JP: ちょ、おまえ大丈夫か？　すげー顔色悪いし……ちょっと震えてんじゃねえか？
+EN: Kyousuke「Hey, are you all right? Your face looks really pale...＿and aren't you shivering?」
+HB: Kyousuke「Ei, você está bem? Seu rosto está muito pálido...＿e você não está tremendo?」
+ES: 「Oye, ¿estás bien? Tu cara se ve muy pálida... y ¿no estás＿temblando?」
+PT: Ei, você tá bem? Tá pálida... e não tá tremendo um pouco?
+ST: ok
+
+@30 narracao id=7045 alinh=id
+JP: おいおい……こいつ、マジで大丈夫か
+EN: Hey hey... is she really okay?
+HB: Ei, ei... ela realmente está bem?
+ES: Oye oye... ¿de verdad está bien?
+PT: Ei, ei... ela tá bem mesmo?
+ST: ok

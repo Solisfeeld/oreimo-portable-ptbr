@@ -1,0 +1,325 @@
+# CENA BKIR_0010A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の部屋でデジャ・ヴュを見るわけがない
+EN: Kirino Route · There's No Way I Get Deja Vú In My Room
+HB: Rota Kirino · Não há como eu ter Deja Vú no meu quarto
+ES: Ruta de Kirino · Es Imposible Que Tenga Déjà Vú En＿Mi Habitación
+PT: Rota Kirino · Não tem como eu ter um déjà-vu no meu quarto
+NT: デジャ・ヴュ = déjà-vu (a cena repete a abertura do original: Kirino na cama dele de madrugada).
+ST: ok
+
+@11 fala id=6028 locutor=京介 alinh=id
+JP: だっ！？
+EN: Kyousuke「Wha-!?」
+HB: Kyousuke「O que-!?」
+ES: 「¡¿Qué-!?」
+PT: Uaa!?
+ST: ok
+
+@13 fala id=1869 locutor=桐乃 alinh=id
+JP: ……静かにして
+EN: Kirino「...Keep quiet.」
+HB: Kirino「...Fique quieto.」
+ES: 「...Quédate callado.」
+PT: ......Fica quieto.
+ST: ok
+
+@14 fala id=6029 locutor=京介 alinh=id
+JP: ……ぁ？
+EN: Kyousuke「...Ah?」
+HB: Kyousuke「...Ah?」
+ES: 「...¿Ah?」
+PT: ......Hã?
+ST: ok
+
+@24 narracao id=6836 alinh=id
+JP: あれ？　この展開……
+EN: Eh? This development...
+HB: Eh? Esse desenvolvimento...
+ES: ¿Eh? Este desarrollo...
+PT: Ué? Essa situação...
+ST: ok
+
+@25 fala id=6030 locutor=京介 alinh=id
+JP: お、おまえっ……
+EN: Kyousuke「Y-You...」
+HB: Kyousuke「V-você...」
+ES: 「T-Tú...」
+PT: V-você...
+ST: ok
+
+@26 fala id=1870 locutor=桐乃 alinh=id
+JP: 静かにしろって言ってるでしょ……いま何時だと思ってんの？
+EN: Kirino「Didn't I tell you to keep quiet... What do you think＿the time is now?」
+HB: Kirino「Eu não disse para você ficar quieto...＿Que horas você acha que são agora?」
+ES: 「¿No te dije que te callaras...? ¿Qué crees que hora es?」
+PT: Eu falei pra ficar quieto... Sabe que horas são?
+ST: ok
+
+@27 fala id=6031 locutor=京介 alinh=id
+JP: と……とりあえず、ベッドから下りろ……
+EN: Kyousuke「A-Anyway, get off the bed first...」
+HB: Kyousuke「De qualquer forma, saia da cama primeiro...」
+ES: 「D-De todos modos, primero sal de la cama...」
+PT: P-primeiro, sai da cama...
+ST: ok
+
+@28 fala id=1871 locutor=桐乃 alinh=id
+JP: ちっ
+EN: Kirino「Tch.」
+HB: Kirino「Tch.」
+ES: 「Tch.」
+PT: Tsc.
+ST: ok
+
+@38 fala id=6032 locutor=京介 alinh=id
+JP: で、どういうつもりだ？
+EN: Kyousuke「So, what are you trying to do?」
+HB: Kyousuke「Então, o que você está tentando fazer?」
+ES: 「Entonces, ¿qué intentas hacer?」
+PT: E aí, o que você tá querendo?
+ST: ok
+
+@39 fala id=1872 locutor=桐乃 alinh=id
+JP: …………話があるから、ちょっと来て
+EN: Kirino「...I have something to tell you, so come over.」
+HB: Kirino「...Eu tenho algo para te dizer, então venha.」
+ES: 「...Tengo algo que decirte, así que ven aquí.」
+PT: ............Preciso falar com você, vem cá um pouco.
+ST: ok
+
+@40 fala id=6033 locutor=京介 alinh=id
+JP: 話だぁ？　こんな時間にか？
+EN: Kyousuke「Something to tell me? At this time?」
+HB: Kyousuke「Algo a me dizer? A esta hora?」
+ES: 「¿Algo que decirme? ¿A esta hora?」
+PT: Falar? A essa hora?
+ST: ok
+
+@42 fala id=1873 locutor=桐乃 alinh=id
+JP: そう
+EN: Kirino「Yes.」
+HB: Kirino「Sim.」
+ES: 「Sí.」
+PT: É.
+ST: ok
+
+@43 fala id=6034 locutor=京介 alinh=id
+JP: すげー、眠いんだけどな、俺。……明日じゃ駄目か？
+EN: Kyousuke「I'm really tired, though... Can't it wait until＿tomorrow?」
+HB: Kyousuke「Mas estou muito cansado... Não dá para esperar＿até amanhã?」
+ES: 「Estoy realmente cansado, aunque... ¿No puede esperar＿hasta mañana?」
+PT: Eu tô morrendo de sono... Não pode ser amanhã?
+ST: ok
+
+@49 fala id=1874 locutor=桐乃 alinh=id
+JP: 明日じゃダメ。いまじゃないと
+EN: Kirino「Tomorrow won't do. It has to be right now.」
+HB: Kirino「Amanhã não serve. Tem que ser agora mesmo.」
+ES: 「Mañana no sirve. Tiene que ser ahora mismo.」
+PT: Amanhã não dá. Tem que ser agora.
+ST: ok
+
+@50 fala id=6035 locutor=京介 alinh=id
+JP: どうして？
+EN: Kyousuke「Why?」
+HB: Kyousuke「Porque?」
+ES: 「¿Por qué?」
+PT: Por quê?
+ST: ok
+
+@56 fala id=1875 locutor=桐乃 alinh=id
+JP: ……どうしても
+EN: Kirino「...It just has to, no matter what.」
+HB: Kirino「...Só tem de ser, não importa o que aconteça.」
+ES: 「...Tiene que ser, sin importar qué.」
+PT: ......Porque sim.
+ST: ok
+
+@57 narracao id=6837 alinh=id
+JP: はいはい。理由は言わない。主張も曲げない。どんだけわがままなんだよ、この女
+EN: Yes, yes. Not saying the reason. Nor bending her＿insistence. Just how selfish is this girl?
+HB: Sim, sim. Não dizendo a razão. Por dobrar sua＿insistência. Quão egoísta é esta garota?
+ES: Sí, sí. Sin decir la razón. Ni cediendo en su insistencia. ¿Qué＿tan egoísta es esta chica?
+PT: Tá, tá. Não diz o motivo. Não arreda o pé. Mas que garota mais mimada.
+ST: ok
+
+@58 narracao id=6838 alinh=id
+JP: ……一年前も、同じやり取りをした気がするな
+EN: ...It feels like we had this exact same exchange one＿year ago as well.
+HB: ...Parece que tivemos esta mesma discussão há＿exatamente um ano também.
+ES: ...Siento que tuvimos este mismo intercambio exacto hace＿un año también.
+PT: ......Tenho a impressão de que a gente teve essa mesma conversa um ano atrás.
+ST: ok
+
+@74 fala id=1876 locutor=桐乃 alinh=id
+JP: ちょっと待ってて
+EN: Kirino「Hold on for a bit.」
+HB: Kirino「Espere um pouco.」
+ES: 「Espera un momento.」
+PT: Espera um pouco.
+ST: ok
+
+@78 narracao id=6840 alinh=id
+JP: なんだ桐乃の奴、これ見よがしに秘密コレクションの収納スペースを開けて……
+EN: What's with that Kirino... It looks like she's revealing＿her secret collection...
+HB: O que há com aquela Kirino... Parece que ela＿está revelando sua coleção secreta...
+ES: ¿Qué pasa con esa Kirino...? Parece que está revelando＿su colección secreta...
+PT: Que é isso? A Kirino abrindo o esconderijo da coleção secreta bem na minha frente...
+ST: ok
+
+@79 narracao id=6841 alinh=id
+JP: 去年ならいざ知らず、今さらこれが何だっての？
+EN: I didn't know about it last year, but what does she＿want with it now?
+HB: Eu não sabia disso no ano passado, mas o que＿ela quer com isso agora?
+ES: No lo sabía el año pasado, pero ¿qué quiere con ella ahora?
+PT: Se fosse no ano passado, vá lá, mas o que isso tem de mais agora?
+ST: ok
+
+@80 narracao id=6842 alinh=id
+JP: ……まさか、今まで以上の危険アイテムを俺に見せようってんじゃねえだろうな
+EN: ...Could it be that she wants to show even more＿risqué items than the ones up till now?
+HB: ...Será que ela quer mostrar itens ainda mais＿ousados ​​do que os de até agora?
+ES: ...¿Podría ser que quiere mostrar artículos aún más atrevidos＿que los de hasta ahora?
+PT: ......Não vai me dizer que ela quer me mostrar coisas ainda mais perigosas que as de antes.
+ST: ok
+
+@86 fala id=1877 locutor=桐乃 alinh=id
+JP: 実は……これなんだけど……
+EN: Kirino「Actually... about these things...」
+HB: Kirino「Na verdade... sobre essas coisas...」
+ES: 「En realidad... sobre estas cosas...」
+PT: É que... é sobre isto aqui...
+ST: ok
+
+@87 narracao id=6843 alinh=id
+JP: 『これ』って……いつものオタグッズじゃねえか
+EN: "These things"... aren't they her usual otaku stuff?
+HB: "Essas coisas"... não são suas coisas normais＿de otaku?
+ES: «Estas cosas»... ¿no son sus cosas otaku de siempre?
+PT: "Isto aqui"... são os produtos otaku de sempre.
+ST: ok
+
+@88 narracao id=6844 alinh=id
+JP: というか、なんだその犯罪者を見るような目は？
+EN: Besides, what's with that glare in her eyes? It's like＿she's looking at a criminal.
+HB: Além disso, o que há com esse brilho nos olhos dela?＿É como se ela estivesse olhando para um criminoso.
+ES: Además, ¿qué es esa mirada en sus ojos? Es como si estuviera＿mirando a un criminal.
+PT: Aliás, que olhar é esse, como se estivesse vendo um criminoso?
+ST: ok
+
+@95 fala id=1878 locutor=桐乃 alinh=id
+JP: あ、電話
+EN: Kirino「Ah, the phone.」
+HB: Kirino「Ah, o telefone.」
+ES: 「Ah, el teléfono.」
+PT: Ah, o telefone.
+ST: ok
+
+@97 fala id=6036 locutor=京介 alinh=id
+JP: お、おぅ
+EN: Kyousuke「O-Okay.」
+HB: Kyousuke「O-Ok.」
+ES: 「O-Okay.」
+PT: T-tá.
+ST: ok
+
+@99 fala locutor=桐乃 alinh=seq
+JP: …………
+EN: Kirino「......」
+HB: Kirino「......」
+ES: 「......」
+PT: ............
+ST: ok
+
+@100 fala id=6037 locutor=京介 alinh=id
+JP: ……なに？
+EN: Kyousuke「...What?」
+HB: Kyousuke「...Que?」
+ES: 「...¿Qué?」
+PT: ......Que foi?
+ST: ok
+
+@102 fala id=1879 locutor=桐乃 alinh=id
+JP: ……部屋の中のもの、勝手にさわんないでよね
+EN: Kirino「...Don't freely touch the stuff in my room.」
+HB: Kirino「...Não toque livremente nas coisas do meu quarto.」
+ES: 「...No toques libremente las cosas de mi habitación.」
+PT: ......Não mexe nas coisas do meu quarto sem permissão, hein.
+ST: ok
+
+@110 fala id=6038 locutor=京介 alinh=id
+JP: どこまで信用ないんだ俺は……
+EN: Kyousuke「Am I really that untrustworthy...?」
+HB: Kyousuke「Eu sou realmente tão indigno de confiança...?」
+ES: 「¿Soy realmente tan poco confiable...?」
+PT: Até que ponto eu sou pouco confiável, afinal...
+NT: どこまで信用ないんだ俺は: sujeito = 俺 (Kyousuke se queixa da desconfiança dela).
+ST: ok
+
+@111 narracao id=6845 alinh=id
+JP: 幾ら兄妹ったって、プライバシーがあることくらい常識だ
+EN: We may be siblings, but it's common sense to allow＿each other some privacy at least.
+HB: Podemos ser irmãos, mas é senso comum permitir um ao＿outro pelo menos alguma privacidade.
+ES: Podemos ser hermanos, pero es sentido común permitirse＿un poco de privacidad al menos.
+PT: Mesmo sendo irmãos, respeitar a privacidade é o mínimo.
+ST: ok
+
+@112 narracao id=6846 alinh=id
+JP: そりゃ妹の部屋をじっくり見る機会なんかねえし？　ちょろーっとは気になったりしますけどね？
+EN: However, I don't get many chances to peer into my＿sister's room. So I'm slight-ly interested, you see...
+HB: No entanto, não tenho muitas chances de espiar o＿quarto da minha irmã. Estou um pouco interessado,＿sabe...
+ES: Sin embargo, no tengo muchas oportunidades de echar＿un vistazo a la habitación de mi hermana. Así que estoy＿un po-co interesado, ¿ves...
+PT: Bom, não é sempre que eu tenho chance de olhar o quarto da minha irmã com calma, né? Fico um pouquinho curioso, sim.
+ST: ok
+
+@113 narracao id=6847 alinh=id
+JP: …………ほんの少しだけだ。間違っても隠し収納スペースを漁ろうとか、そういう気はねえぞ？
+EN: ...Just a little. I have a feeling I might stumble upon＿some hidden cache if I sniff around.
+HB: ...Só um pouco. Tenho a sensação de que posso＿tropeçar em algum esconderijo se eu farejar por aí.
+ES: ...Solo un poco. Tengo el presentimiento de que podría＿toparme con algún escondite oculto si husmeo.
+PT: ............Só um pouquinho. Nem passa pela minha cabeça fuçar o esconderijo secreto, viu?
+NT: EN errou o sentido; JP: 間違っても…漁ろうとか、そういう気はねえぞ = nem passa pela cabeça fuçar.
+ST: ok
+
+@114 fala id=6039 locutor=京介 alinh=id
+JP: ……………………よし
+EN: Kyousuke「......All right.」
+HB: Kyousuke「......Tudo bem.」
+ES: 「......Está bien.」
+PT: ........................Beleza.
+ST: ok
+
+@122 fala id=6040 locutor=京介 alinh=id
+JP: あ…………
+EN: Kyousuke「Ah...」
+HB: Kyousuke「Ah...」
+ES: 「Ah...」
+PT: Ah............
+ST: ok
+
+@124 fala id=1880 locutor=桐乃 alinh=id
+JP: あたしがいない間、何もしてない？
+EN: Kirino「Did you do anything while I wasn't around?」
+HB: Kirino「Você fez alguma coisa enquanto eu não estava＿por perto?」
+ES: 「¿Hiciste algo mientras no estaba?」
+PT: Você não fez nada enquanto eu tava fora?
+ST: ok
+
+@125 fala id=6041 locutor=京介 alinh=id
+JP: してないって！
+EN: Kyousuke「Nothing at all!」
+HB: Kyousuke「Nada!」
+ES: 「¡Nada en absoluto!」
+PT: Não fiz nada!
+ST: ok
+
+@127 fala id=1881 locutor=桐乃 alinh=id
+JP: ならいいけど
+EN: Kirino「It'd be good if that were the case.」
+HB: Kirino「Seria bom se fosse assim.」
+ES: 「Sería bueno que así fuera.」
+PT: Então tá.
+ST: ok

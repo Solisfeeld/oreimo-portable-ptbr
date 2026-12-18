@@ -1,0 +1,425 @@
+{
+ "texto_auditado": {
+  "arquivo": "traducao/disco2/humana/TRADUCOES_CONSOLIDADAS_DISCO2_2610_FINAL.tsv",
+  "sha256": "1c8d9520803ea09a9e73cef38e3c1cbb675eb45534e3d5d8eac6599dea49a03b",
+  "outra_versao": "traducao/disco2/humana/TRADUCOES_CONSOLIDADAS_DISCO2_2610_REVISAO_FINAL.tsv",
+  "sha256_outra": "9c6f4bbbf0a83238ce91959a8b286e7ed48f8f858982b512b9c1c9b03a5aedcc",
+  "unidades_que_diferem": 8,
+  "chaves_que_diferem": [
+   "_BKIR_0026A@156",
+   "_CKUR_0000A@139",
+   "_GSEN_0009T@184",
+   "_GSEN_0025A@70",
+   "_FAYA_0006G@38",
+   "_LTAM_0002A@383",
+   "_LTAM_0002A@395",
+   "_KIFK_0021A@70"
+  ],
+  "as_438": "PT dos arquivos de cena"
+ },
+ "leitura_consolidado": {
+  "literal": 2605,
+  "escape CSV": 4,
+  "DIVERGE da fonte": 1
+ },
+ "unidades": 2610,
+ "chaves_distintas": 2610,
+ "origem": {
+  "Claude2": 2094,
+  "externa232": 232,
+  "Codex": 284
+ },
+ "redacao_por_registro_individual": {
+  "Claude2/com texto": 2092,
+  "externa232/sem texto (triagem individual)": 224,
+  "Codex/sem texto (triagem individual)": 77,
+  "Codex/com texto": 207,
+  "externa232/com texto": 8,
+  "Claude2/sem texto (triagem individual)": 2
+ },
+ "ocorrencias_2610_por_gravidade": {
+  "INFO": 100,
+  "BAIXA": 49,
+  "MEDIA": 28,
+  "BLOQUEANTE": 5,
+  "ALTA": 2
+ },
+ "ocorrencias_2610_linguisticas": {
+  "fora_do_escopo | MEDIA": 303,
+  "semantica | ALTA": 9,
+  "semantica | MEDIA": 2
+ },
+ "ocorrencias_2610_por_categoria": {
+  "caixa | ALTA": 1,
+  "caixa | MEDIA": 21,
+  "caixa/¶ | BAIXA": 1,
+  "caracteres | BLOQUEANTE": 1,
+  "caracteres | INFO": 2,
+  "consistencia | BAIXA": 11,
+  "escala | INFO": 4,
+  "fora_do_escopo | MEDIA": 303,
+  "formato_tsv | BLOQUEANTE": 4,
+  "largura | MEDIA": 3,
+  "nomes | BAIXA": 14,
+  "numeros | BAIXA": 5,
+  "origem | ALTA": 1,
+  "pontuacao | BAIXA": 2,
+  "proporcao | BAIXA": 16,
+  "quebra/＿ | INFO": 6,
+  "quebra/＿ | MEDIA": 4,
+  "semantica | ALTA": 9,
+  "semantica | MEDIA": 2,
+  "teste_visual | INFO": 87,
+  "titulo | INFO": 1
+ },
+ "unidades_2610_por_origem_e_gravidade_tecnica_max": {
+  "Claude2 | BAIXA": 27,
+  "Claude2 | BLOQUEANTE": 1,
+  "Claude2 | INFO": 68,
+  "Claude2 | MEDIA": 3,
+  "Claude2 | nenhuma": 1995,
+  "Codex | ALTA": 1,
+  "Codex | BAIXA": 5,
+  "Codex | BLOQUEANTE": 4,
+  "Codex | INFO": 10,
+  "Codex | nenhuma": 264,
+  "externa232 | ALTA": 1,
+  "externa232 | BAIXA": 11,
+  "externa232 | INFO": 9,
+  "externa232 | MEDIA": 21,
+  "externa232 | nenhuma": 190
+ },
+ "layout_2610": {
+  "caixas_1": 2552,
+  "caixas_extras_total": 24,
+  "caixas_2+": 24
+ },
+ "caixas_extras_por_origem": {
+  "externa232": 22,
+  "Claude2": 2
+ },
+ "unidades_por_descricao": {
+  "ALTA | \"=\" (U+003D) não existe na fonte do jogo (BLOQUEANTE na auditoria anterior); o JP usa \"＝\" ": {
+   "Claude2": 1
+  },
+  "ALTA | \"Pensei que queria gostar mais dela\" é construção artificial em PT; もっと好きになりたいと思った": {
+   "Claude2": 1
+  },
+  "ALTA | \"no maior meliante\" é erro lexical (meliante = criminoso); イチャイチャ = ficar de chamego/namor": {
+   "externa232": 1
+  },
+  "ALTA | divisão de caixa: CURTA (bloqueia no integrar)": {
+   "externa232": 1
+  },
+  "ALTA | idem @383 (repetição da mesma fala)": {
+   "externa232": 1
+  },
+  "ALTA | ordem \"Quer tanto assim ver?\" artificial em PT": {
+   "Claude2": 1
+  },
+  "ALTA | pt-br do consolidado difere da devolução de origem": {
+   "Codex": 1
+  },
+  "ALTA | ちゅー (fala infantil da Tamaki, do primário, na brincadeira de casinha) pede registro infant": {
+   "externa232": 1
+  },
+  "ALTA | わたしは、真面目なんですから = 'sou uma garota séria/direita' (não faz isso por safadeza). O PT do conso": {
+   "Codex": 1
+  },
+  "ALTA | 実際 = \"de fato/realmente\"; \"na prática\" atenua e soa artificial na réplica": {
+   "Claude2": 1
+  },
+  "ALTA | 少なくとも半分は願望 = \"pelo menos metade era desejo\"; o PT (\"a outra metade\") perdeu 少なくとも e a graç": {
+   "externa232": 1
+  },
+  "BAIXA | '…' (U+2026) no PT; as 16.376 integradas usam sempre '...'": {
+   "externa232": 2
+  },
+  "BAIXA | a mesma fala JP tem PT diferente em outra unidade das 2.610": {
+   "Claude2": 1,
+   "externa232": 8,
+   "Codex": 2
+  },
+  "BAIXA | nome 'Akagi' no PT sem forma correspondente no JP (sujeito explicitado?)": {
+   "Claude2": 1
+  },
+  "BAIXA | nome 'Kirino' no PT sem forma correspondente no JP (sujeito explicitado?)": {
+   "externa232": 1
+  },
+  "BAIXA | nome 'Kyousuke' no PT sem forma correspondente no JP (sujeito explicitado?)": {
+   "Claude2": 5
+  },
+  "BAIXA | nome do JP (あやせ → Ayase) não aparece no PT (pode ser pronome/vocativo omitido)": {
+   "Claude2": 4
+  },
+  "BAIXA | nome do JP (京介 → Kyousuke) não aparece no PT (pode ser pronome/vocativo omitido)": {
+   "Claude2": 2
+  },
+  "BAIXA | nome do JP (高坂 → Kousaka) não aparece no PT (pode ser pronome/vocativo omitido)": {
+   "externa232": 1
+  },
+  "BAIXA | números em algarismos diferem JP × PT (pode estar por extenso)": {
+   "Claude2": 2,
+   "externa232": 3
+  },
+  "BAIXA | proporção PT/JP atípica (sinal de possível omissão ou acréscimo)": {
+   "Claude2": 13,
+   "Codex": 3
+  },
+  "BAIXA | ¶ no PT força caixa nova (não existe no JP; as integradas não usam) — tecnicamente justifi": {
+   "Claude2": 1
+  },
+  "BLOQUEANTE | glifos fora da fonte do jogo": {
+   "Claude2": 1
+  },
+  "BLOQUEANTE | pt-br gravado com escape CSV (\"…\"\"…\"); lido por split de tab entraria com aspas extras. O ": {
+   "Codex": 4
+  },
+  "INFO | U+3000 dentro de emoticon idêntico ao do JP (token curto; não afeta a quebra)": {
+   "Claude2": 1
+  },
+  "INFO | efeito por caractere/sílaba (≥3 blocos encostados no JP): conferir animação": {
+   "externa232": 2,
+   "Codex": 1,
+   "Claude2": 1
+  },
+  "INFO | emoticon copiado do JP (caracteres japoneses/de meia largura fora do remapeamento)": {
+   "Claude2": 1
+  },
+  "INFO | título longo: o construtor quebra automaticamente em 2 linhas (Histórico)": {
+   "Codex": 1
+  },
+  "INFO | unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)": {
+   "Claude2": 69,
+   "externa232": 9,
+   "Codex": 9
+  },
+  "INFO | ＿ em fronteira de frase/pausa (mesmo uso das integradas que mantêm ＿)": {
+   "Claude2": 2,
+   "externa232": 4
+  },
+  "MEDIA | com ＿, a divisão em caixas é mecânica (a cada 3 linhas), sem a escolha por fim de frase": {
+   "externa232": 2
+  },
+  "MEDIA | divisão de caixa: MEIO": {
+   "externa232": 2
+  },
+  "MEDIA | divisão de caixa: REFORMULAR?": {
+   "externa232": 18,
+   "Claude2": 1
+  },
+  "MEDIA | gênero do 店員 sem base no JP: PT 'o vendedor'; o EN diz 'she' (@74 'as she retreated'); a u": {
+   "Claude2": 1
+  },
+  "MEDIA | linha passa da área segura (484) — pode encostar na 1ª estrelinha (x≈426)": {
+   "Claude2": 2,
+   "externa232": 1
+  },
+  "MEDIA | mesmo caso de @69: 'a expressão do vendedor... e ele se recolheu' — EN 'she'; JP sem gêner": {
+   "Claude2": 1
+  },
+  "MEDIA | os ＿ (em fronteira de frase) aumentam o nº de caixas": {
+   "externa232": 1
+  },
+  "MEDIA | registro individual: não analisada JP×PT (triagem de conteúdo) — revisor humano de japonês": {
+   "externa232": 224,
+   "Codex": 77,
+   "Claude2": 2
+  },
+  "MEDIA | ＿ no meio da frase (posição herdada do JP; quebra automática não usada)": {
+   "externa232": 1
+  }
+ },
+ "revisao_linguistica_2610": {
+  "REVISADA_FIEL": 2290,
+  "CORRECAO_PENDENTE": 9,
+  "REVISADA_FIEL_NOTA": 6,
+  "NAO_ANALISADA": 303,
+  "DUVIDA_PENDENTE": 2
+ },
+ "revisao_linguistica_2610_concluida": 2296,
+ "revisao_linguistica_2610_por_origem": {
+  "Claude2 | CORRECAO_PENDENTE": 4,
+  "Claude2 | DUVIDA_PENDENTE": 2,
+  "Claude2 | NAO_ANALISADA": 2,
+  "Claude2 | REVISADA_FIEL": 2080,
+  "Claude2 | REVISADA_FIEL_NOTA": 6,
+  "Codex | CORRECAO_PENDENTE": 1,
+  "Codex | NAO_ANALISADA": 77,
+  "Codex | REVISADA_FIEL": 206,
+  "externa232 | CORRECAO_PENDENTE": 4,
+  "externa232 | NAO_ANALISADA": 224,
+  "externa232 | REVISADA_FIEL": 4
+ },
+ "revisao_linguistica_2610_nao_analisada_por_triagem": 303,
+ "registros_de_revisao": {
+  "REVISAO_SEMANTICA.tsv": {
+   "existe": true,
+   "registros": 1837,
+   "por_conjunto": {
+    "2610": 1497,
+    "438": 340
+   },
+   "chaves_distintas": 1837,
+   "duplicadas": 0,
+   "fora_do_universo": [],
+   "por_resultado": {
+    "OK": 1817,
+    "OK-NOTA": 8,
+    "DIVERGENCIA": 1,
+    "DUVIDA": 2,
+    "FORA-ESCOPO": 9
+   }
+  },
+  "REVISAO_FINAL_1122.tsv": {
+   "existe": true,
+   "registros": 1122,
+   "por_conjunto": {
+    "2610": 1122
+   },
+   "chaves_distintas": 1122,
+   "duplicadas": 0,
+   "fora_do_universo": [],
+   "por_resultado": {
+    "NÃO ANALISADA": 303,
+    "FIEL": 811,
+    "ERRO CORRIGIDO": 8
+   }
+  },
+  "sobreposicao_SEM_x_RF": {
+   "chaves": 9,
+   "resultados": {
+    "FORA-ESCOPO × NÃO ANALISADA": 9
+   },
+   "estado_combinado": {
+    "NAO_ANALISADA": 9
+   }
+  },
+  "problemas": [
+   "REVISAO_FINAL_1122.tsv: coluna 'observacoes' ausente (esquema atual: cena, idx, resultado, revisada_jp_pt, erro_confirmado, correcao_proposta); tratada como vazia"
+  ]
+ },
+ "correcoes_revisao_1122": [
+  {
+   "chave": "_BKIR_0026A@156",
+   "final_igual_pt_original": true,
+   "copia_igual_correcao_proposta": true,
+   "correcoes_tsv_igual_proposta": true,
+   "texto_na_auditoria": "original (FINAL)"
+  },
+  {
+   "chave": "_CKUR_0000A@139",
+   "final_igual_pt_original": true,
+   "copia_igual_correcao_proposta": true,
+   "correcoes_tsv_igual_proposta": true,
+   "texto_na_auditoria": "original (FINAL)"
+  },
+  {
+   "chave": "_FAYA_0006G@38",
+   "final_igual_pt_original": true,
+   "copia_igual_correcao_proposta": true,
+   "correcoes_tsv_igual_proposta": true,
+   "texto_na_auditoria": "original (FINAL)"
+  },
+  {
+   "chave": "_GSEN_0009T@184",
+   "final_igual_pt_original": true,
+   "copia_igual_correcao_proposta": true,
+   "correcoes_tsv_igual_proposta": true,
+   "texto_na_auditoria": "original (FINAL)"
+  },
+  {
+   "chave": "_GSEN_0025A@70",
+   "final_igual_pt_original": true,
+   "copia_igual_correcao_proposta": true,
+   "correcoes_tsv_igual_proposta": true,
+   "texto_na_auditoria": "original (FINAL)"
+  },
+  {
+   "chave": "_KIFK_0021A@70",
+   "final_igual_pt_original": true,
+   "copia_igual_correcao_proposta": true,
+   "correcoes_tsv_igual_proposta": true,
+   "texto_na_auditoria": "original (FINAL)"
+  },
+  {
+   "chave": "_LTAM_0002A@383",
+   "final_igual_pt_original": true,
+   "copia_igual_correcao_proposta": true,
+   "correcoes_tsv_igual_proposta": true,
+   "texto_na_auditoria": "original (FINAL)"
+  },
+  {
+   "chave": "_LTAM_0002A@395",
+   "final_igual_pt_original": true,
+   "copia_igual_correcao_proposta": true,
+   "correcoes_tsv_igual_proposta": true,
+   "texto_na_auditoria": "original (FINAL)"
+  }
+ ],
+ "232": {
+  "excel_bloqueante": 130,
+  "excel_caixas_extras": 61,
+  "frescura_bloqueante": 0,
+  "frescura_caixas_extras": 22,
+  "revisao_NAO_ANALISADA": 224,
+  "comparacao_excel_SEM": 228,
+  "revisao_REVISADA_FIEL": 4,
+  "revisao_CORRECAO_PENDENTE": 4,
+  "comparacao_excel_SIM": 4
+ },
+ "438": {
+  "sem_triagem": 438,
+  "estado_REVISADA_FIEL": 338,
+  "estrutural_OK": 438,
+  "estado_SEM_REGISTRO": 98,
+  "estado_REVISADA_FIEL_NOTA": 2
+ },
+ "revisao_linguistica_438": {
+  "REVISADA_FIEL": 338,
+  "SEM_REGISTRO": 98,
+  "REVISADA_FIEL_NOTA": 2
+ },
+ "ocorrencias_438_por_descricao": {
+  "MEDIA | sem registro individual de revisão JP×PT (revisão não comprovada)": 98,
+  "INFO | ＿ em fronteira de frase/pausa (mesmo uso das integradas que mantêm ＿)": 5,
+  "INFO | unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)": 6,
+  "MEDIA | ＿ no meio da frase (posição herdada do JP; quebra automática não usada)": 2,
+  "BAIXA | nome do JP (京介 → Kyousuke) não aparece no PT (pode ser pronome/vocativo omitido)": 2,
+  "BAIXA | nome 'Kyousuke' no PT sem forma correspondente no JP (sujeito explicitado?)": 1,
+  "MEDIA | divisão de caixa: REFORMULAR?": 3,
+  "BAIXA | proporção PT/JP atípica (sinal de possível omissão ou acréscimo)": 1,
+  "BAIXA | números em algarismos diferem JP × PT (pode estar por extenso)": 1,
+  "INFO | efeito por caractere/sílaba (≥3 blocos encostados no JP): conferir animação": 1,
+  "MEDIA | linha passa da área segura (484) — pode encostar na 1ª estrelinha (x≈426)": 1
+ },
+ "aprovacoes": {
+  "arquivo": "APROVACOES.tsv ausente: nenhuma aprovação explícita registrada",
+  "aprovadas_2610": 0,
+  "aprovadas_438": 0
+ },
+ "observacao": "estado linguístico = só registros individuais (REVISAO_SEMANTICA.tsv, REVISAO_FINAL_1122.tsv); pendentes.tsv/origem/gatilhos = histórico e sinal de redação; aprovação = só APROVACOES.tsv",
+ "arquivos_protegidos": 492,
+ "arquivos_protegidos_alterados": [],
+ "sha256_consolidado": "1c8d9520803ea09a9e73cef38e3c1cbb675eb45534e3d5d8eac6599dea49a03b",
+ "relatorios_anteriores_preservados": [
+  "/home/mike/Documentos/Oreimo/traducao/disco2/auditoria_pre_integracao/_anteriores/20261107_160402/OCORRENCIAS.tsv",
+  "/home/mike/Documentos/Oreimo/traducao/disco2/auditoria_pre_integracao/_anteriores/20261107_160402/COBERTURA_AUDITORIA.tsv",
+  "/home/mike/Documentos/Oreimo/traducao/disco2/auditoria_pre_integracao/_anteriores/20261107_160402/ESTATISTICAS.json"
+ ],
+ "lotes": {
+  "texto_auditado_2610": "TRADUCOES_CONSOLIDADAS_DISCO2_2610_FINAL.tsv",
+  "texto_auditado_438": "PT da cena",
+  "revisao_pendente_com_texto": 98,
+  "lotes": 1,
+  "revisao_pendente_por_estado": {
+   "438:SEM_REGISTRO": 98
+  },
+  "revisao_pendente_revisor_humano": 303,
+  "correcoes_a_confirmar": 16,
+  "aguardando_aprovacao": 2636,
+  "aprovadas": 0,
+  "sem_arquivo_de_cena": [],
+  "pasta": "traducao/disco2/auditoria_pre_integracao/execucao_07nov/lotes_final"
+ }
+}

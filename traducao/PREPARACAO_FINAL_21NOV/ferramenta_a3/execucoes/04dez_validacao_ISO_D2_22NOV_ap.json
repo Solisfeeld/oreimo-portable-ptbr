@@ -1,0 +1,169 @@
+{
+ "E1": {
+  "iso": "build/iso_teste/Oreimo_D2_teste_ORN149_22NOV_ap.iso",
+  "tamanho": 1705205760,
+  "md5": "0bd94f1dc7af0ccd9188523ae30e639b",
+  "sha256": "a7e03d510409fdec897e9a9704b532838e0d377d053e38e3aeb6a396310a02f7",
+  "volume": {
+   "volume_id": "",
+   "volume_sectors": 832620,
+   "file_size": 1705205760,
+   "serial": "NPJH-50569"
+  },
+  "f14_volume": {
+   "volume_id": "",
+   "volume_sectors": 732321,
+   "file_size": 1499793408,
+   "serial": "NPJH-50569"
+  },
+  "f14_md5": "363bddc769817c5024432f439ce62971",
+  "f14_sha256": "d731d2ebc596a42094e9e91ebbb49bb0c12e918332fc5a54ccd25378d8c11f26"
+ },
+ "E2": {
+  "entradas_iso9660": 32,
+  "arquivos_diferentes_da_F14": [
+   "/PSP_GAME/ICON0.PNG",
+   "/PSP_GAME/INSDIR/FONTE.PGF",
+   "/PSP_GAME/INSDIR/ICON0.PNG",
+   "/PSP_GAME/INSDIR/PIC1.PNG",
+   "/PSP_GAME/INSDIR/RES.DAT",
+   "/PSP_GAME/PIC1.PNG",
+   "/PSP_GAME/USRDIR/envpsp.dat",
+   "/PSP_GAME/USRDIR/first.dat"
+  ],
+  "arquivos_alterados_segundo_a_A3": [
+   "/PSP_GAME/ICON0.PNG",
+   "/PSP_GAME/INSDIR/FONTE.PGF",
+   "/PSP_GAME/INSDIR/ICON0.PNG",
+   "/PSP_GAME/INSDIR/PIC1.PNG",
+   "/PSP_GAME/INSDIR/RES.DAT",
+   "/PSP_GAME/PIC1.PNG",
+   "/PSP_GAME/USRDIR/envpsp.dat",
+   "/PSP_GAME/USRDIR/first.dat"
+  ]
+ },
+ "E3": {
+  "folhas_iso": 5308,
+  "folhas_f14": 5308,
+  "mesmo_conjunto": true,
+  "folhas_diferentes": 376,
+  "entradas_relatorio": 375,
+  "entradas_nao_aplicadas": [],
+  "diferencas_fora_do_relatorio": [
+   "seekmap/res.map.gz"
+  ],
+  "sha256_divergente": [],
+  "relatorio_igual_simulacao": true,
+  "resumo_aplicacao": {
+   "modo": "aplicacao",
+   "manifesto": "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/MANIFESTO_IMAGENS_FINAIS_22NOV_ap.tsv",
+   "linhas_do_disco": 237,
+   "entram": 232,
+   "fora_por_estado": 5,
+   "entradas_resdat": 371,
+   "entradas_first": 4,
+   "divergencias": [],
+   "resultado": "OK"
+  }
+ },
+ "E4": {
+  "orn149": {
+   "image_ornament/ORN149.gim": {
+    "png": "ORN149_ornament.png",
+    "sha256_entrada": "8a2f3004756f64eefbb1bfff9a0b95727b0acceda314265606606ceb6db69e6a",
+    "gim": [
+     128,
+     128,
+     5
+    ],
+    "gim_jp": [
+     128,
+     128,
+     5
+    ],
+    "px_visiveis_diferentes_do_aprovado": 0,
+    "diferente_da_F14": true
+   },
+   "image_main/ORN149.gim": {
+    "png": "ORN149_main.png",
+    "sha256_entrada": "4046b8d703fd5af3a56481bc9ba1c1726485a3d64609d52c0f326a17f9001b3e",
+    "gim": [
+     64,
+     48,
+     5
+    ],
+    "gim_jp": [
+     64,
+     48,
+     5
+    ],
+    "px_visiveis_diferentes_do_aprovado": 0,
+    "diferente_da_F14": true
+   },
+   "image_cutin/CUT_ORN149.gim": {
+    "png": "CUT_ORN149.png",
+    "sha256_entrada": "068fc502d67e6aa1bb464ff5187905a49cc59d9a7f597c1498de093d0035302c",
+    "gim": [
+     128,
+     128,
+     5
+    ],
+    "gim_jp": [
+     128,
+     128,
+     5
+    ],
+    "px_visiveis_diferentes_do_aprovado": 0,
+    "diferente_da_F14": true
+   },
+   "script/_GSEN_0011A/000/002image_cutin/CUT_ORN149.gim": {
+    "png": "CUT_ORN149.png",
+    "sha256_entrada": "068fc502d67e6aa1bb464ff5187905a49cc59d9a7f597c1498de093d0035302c",
+    "gim": [
+     128,
+     128,
+     5
+    ],
+    "gim_jp": [
+     128,
+     128,
+     5
+    ],
+    "px_visiveis_diferentes_do_aprovado": 0,
+    "diferente_da_F14": true
+   }
+  },
+  "copias_cutin_identicas": true
+ },
+ "E5": {
+  "gims_iso": 13803,
+  "nao_decodificam_iso": [],
+  "dif_jp_iso": 3,
+  "gims_f14": 13803,
+  "nao_decodificam_f14": [],
+  "dif_jp_f14": 2,
+  "dif_jp_novas": [
+   "/image_block/game_sharing/bd_zano.gim: JP (16, 120, 5) × (32, 120, 5)"
+  ],
+  "dif_jp_exemplos": [
+   "/image_block/game_sharing/bd_zano.gim: JP (16, 120, 5) × (32, 120, 5)",
+   "/image_main/sg_hint_bad.gim: JP (64, 32, 4) × (64, 32, 5)",
+   "/image_main/sg_hint_good.gim: JP (64, 32, 4) × (64, 32, 5)"
+  ]
+ },
+ "E6": {
+  "envpsp_igual_F14": false,
+  "bytes_diferentes": 2,
+  "tamanho_igual": true,
+  "sha256": "984fd77b762838a70c0f41353b674db70b3a34f23041c7423dedea82bd194692"
+ },
+ "ok": {
+  "E1": true,
+  "E2": true,
+  "E3": false,
+  "E4": true,
+  "E5": false,
+  "E6": true
+ },
+ "resultado": "DIVERGE"
+}

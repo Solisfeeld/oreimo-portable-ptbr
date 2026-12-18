@@ -1,0 +1,798 @@
+# CENA CKUR_0168A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・束の間の安息
+EN: Kuroneko Route · A Brief Period of Respite
+HB: Rota Kuroneko · Um breve período de descanso
+ES: Ruta de Kuroneko · Un Breve Periodo De Respiro
+PT: Rota Kuroneko · Um breve descanso
+ST: ok
+
+@12 narracao id=7786 alinh=id
+JP: そうして、俺がいい感じに作業に集中しているときだった
+EN: And with that, I focused on continuing my work.
+HB: E com isso, foquei em continuar meu trabalho.
+ES: Y con eso, me concentré en continuar mi trabajo.
+PT: E foi quando eu tava bem concentrado no trabalho.
+ST: ok
+
+@13 fala id=1111 locutor=？？？ alinh=id
+JP: ただいまぁ～
+EN: ???「We're home～!」
+HB: ???「Chegamos em casa～!」
+ES: 「¡Llegamos～!」
+PT: Chegueeei~
+NT: ？？？ = irmãs da Kuroneko (Hinata e Tamaki); nomes.tsv: 姉 = 'Irmã mais velha', 妹 = 'Irmãzinha'.
+ST: ok
+
+@15 fala id=11644 locutor=京介 alinh=id
+JP: ん？
+EN: Kyousuke「Eh?」
+HB: Kyousuke「Eh?」
+ES: 「¿Eh?」
+PT: Hm?
+ST: ok
+
+@16 narracao id=7787 alinh=id
+JP: あれ、誰か帰ってきたのか？
+EN: Eh, did someone come home?
+HB: Eh, alguém voltou para casa?
+ES: Eh, ¿alguien llegó a casa?
+PT: Ué, alguém chegou?
+ST: ok
+
+@17 fala id=16685 locutor=？？？ alinh=id
+JP: おねぇちゃん、しらないおくつがありますよ？
+EN: ???「Sis, isn't that a pair of shoes that we've never seen＿before?」
+HB: ???「Mana, esse não é um par de sapatos que nunca vimos＿antes?」
+ES: 「Hermana, ¿no es un par de zapatos＿que nunca hemos visto?」
+PT: Onee-chan, tem uns sapatos que a gente não conhece, viu?
+NT: Revisão: おねぇちゃん (Tamaki → Hinata) = 'Onee-chan' (mesma convenção de Ruri-nee/Onii-chan; GLOSSARIO §4); ～ですよ → 'viu?'.
+ST: ok
+
+@18 fala id=16650 locutor=？？？ alinh=id
+JP: お、ほんとだ
+EN: ???「Ah, you're right.」
+HB: ???「Ah, você está certa.」
+ES: 「Ah, tienes razón.」
+PT: Opa, é mesmo.
+ST: ok
+
+@19 fala id=16651 locutor=？？？ alinh=id
+JP: ルリ姉ぇ～、誰か来てんの～？
+EN: ???「Ruri-nee～, did someone come over～?」
+HB: ???「Ruri-nee～, alguém veio～?」
+ES: 「¿Ruri-nee～, vino alguien～?」
+PT: Ruri-nee~, veio alguém aí~?
+NT: ルリ姉 = 'Ruri-nee' (Kuroneko = Gokou Ruri).
+ST: ok
+
+@21 fala id=11645 locutor=京介 alinh=id
+JP: まさか……黒猫の妹たちか！？
+EN: Kyousuke「Could it be... that they're Kuroneko's sisters!?」
+HB: Kyousuke「Será... que elas são irmãs de Kuroneko!?」
+ES: 「¿Podría ser... que son las hermanas de Kuroneko!?」
+PT: Não vai me dizer... que são as irmãs da Kuroneko!?
+ST: ok
+
+@25 fala id=1112 locutor=？？？ alinh=id
+JP: あっ
+EN: ???「Ah.」
+HB: ???「Ah.」
+ES: 「Ah.」
+PT: Ah.
+ST: ok
+
+@26 fala id=11646 locutor=京介 alinh=id
+JP: っと
+EN: Kyousuke「Ah...」
+HB: Kyousuke「Ah...」
+ES: 「Ah...」
+PT: Opa.
+ST: ok
+
+@34 fala id=11647 locutor=京介 alinh=id
+JP: ……お邪魔してます
+EN: Kyousuke「...Pardon the intrusion.」
+HB: Kyousuke「...Perdoe a intromissão.」
+ES: 「...Perdonen la intrusión.」
+PT: ......Com licença.
+ST: ok
+
+@35 fala id=16687 locutor=？？？ alinh=id
+JP: はぁい、おじゃまされてます
+EN: ???「Yes, we're glad to have you.」
+HB: ???「Sim, estamos felizes em recebê-lo.」
+ES: 「Sí, nos alegra tenerte.」
+PT: Siiim, fique à vontade.
+ST: ok
+
+@36 narracao id=7788 alinh=id
+JP: ……ぽわぽわして、かわいい子だ。ミニサイズの黒猫って感じ。幼稚園の年長さんくらいかな
+EN: ...Looks like a very energetic and cute child, just like＿a mini version of Kuroneko. She should still be in＿kindergarten, I think.
+HB: ...Parece uma criança muito enérgica e fofa, assim＿como uma mini versão de Kuroneko. Ela ainda deveria＿estar no jardim de infância, eu acho.
+ES: ...Parece una niña muy enérgica y linda, igual que una versión＿mini de Kuroneko. Debería estar todavía en el jardín＿de infantes, creo.
+PT: ......Uma menina fofa e meio aérea. Parece uma Kuroneko em miniatura. Deve estar no último ano do jardim de infância.
+ST: ok
+
+@37 fala id=16653 locutor=？？？ alinh=id
+JP: ……うわわ
+EN: ???「...Woah!」
+HB: ???「...Uau!」
+ES: 「...¡Woah!」
+PT: ......Uaaau.
+ST: ok
+
+@38 narracao id=7789 alinh=id
+JP: こっちの元気そうなのは、小学校高学年……くらい？　なんだかずいぶん驚いてるけど
+EN: This lively child should still be in elementary＿school... right? She looks really taken aback.
+HB: Esta criança animada ainda deveria estar na escola＿primária... certo? Ela parece realmente encantada.
+ES: Esta niña vivaz debería estar todavía en la primaria... ¿verdad?＿Se ve muy sorprendida.
+PT: Essa animada deve estar nos últimos anos do primário... será? Tá bem espantada, por algum motivo.
+ST: ok
+
+@39 fala id=16654 locutor=姉 alinh=id
+JP: ……か、か、かか
+EN: Older sis「...B-B-Bo...」
+HB: Older sis「...N-N-Na...」
+ES: 「...¿B-B-Ba...」
+PT: ......N-n-na, na...
+ST: ok
+
+@40 fala id=11648 locutor=京介 alinh=id
+JP: ？
+EN: Kyousuke「?」
+HB: Kyousuke「?」
+ES: 「¿?」
+PT: ?
+ST: ok
+
+@44 fala id=16655 locutor=姉 alinh=id
+JP: ルリ姉の彼氏だぁ──────────っ！！
+EN: Older sis「Ruri-nee's boyfriend-----------!」
+HB: Older sis「Namorado de Ruri-nee-----------!」
+ES: 「¡¡El novio de Ruri-nee-----------!!」
+PT: É o namorado da Ruri-neeeeeeeeeeeeeee!!
+ST: ok
+
+@45 fala id=11649 locutor=京介 alinh=id
+JP: ええっ！？
+EN: Kyousuke「Ehh!?」
+HB: Kyousuke「Ehh!?」
+ES: 「¡¿Ehh!?」
+PT: Quêêê!?
+ST: ok
+
+@46 fala id=16656 locutor=姉 alinh=id
+JP: すげぇ──っ！　ほんとにいた！！
+EN: Older sis「Wow---! She really got a boyfriend!!」
+HB: Older sis「Uau---! Ela realmente arrumou um namorado!!」
+ES: 「¡¡Guau---! ¡Realmente consiguió novio!!」
+PT: Incríveeel! Existe mesmo!!
+ST: ok
+
+@47 fala id=11650 locutor=京介 alinh=id
+JP: な、な、なっ……
+EN: Kyousuke「W-W-Wha...」
+HB: Kyousuke「O-O-O que...」
+ES: 「¿Q-Q-Qué...」
+PT: Q-q-quê...
+ST: ok
+
+@48 fala id=16657 locutor=姉 alinh=id
+JP: 最近なーんかアヤシイなーと思ってたんだっ！
+EN: Older sis「I've been thinking something's amiss recently!」
+HB: Older sis「Ultimamente tenho pensado que algo estava errado!」
+ES: 「¡He estado pensando que algo anda mal últimamente!」
+PT: Eu tava achando ela meio suspeita ultimamente!
+ST: ok
+
+@49 fala id=16658 locutor=姉 alinh=id
+JP: いきなり『今日はお外で遊んできなさい』とか、『……あと三時間……部屋から出たら魔王の呪いが降り注ぎ今夜のおかずが一品闇に消え去るわ』とか……
+EN: Older sis「Saying "go out and play today", "three hours...＿leaving the room will let you avoid being cursed by＿the Demon King to turn into tonight's dinner"... stuff」
+EN: Older sis「like that!」
+HB: Older sis「Dizer "saia e brinque hoje", "três horas... sair＿da sala vai deixar você evitar ser amaldiçoado pelo＿Rei Demônio para se transformar」
+HB: Older sis「no jantar de hoje à noite"... coisas assim!」
+ES: 「Diciendo «salgan a jugar hoy», «tres horas... salir de＿la habitación te evitará ser maldecida por el Rey Demonio＿para convertirte en la cena de esta noche»... cosas」
+ES: 「así!」
+PT: Do nada, "hoje vão brincar lá fora", ou "......por mais três horas... se saírem do quarto, a maldição do Rei Demônio cairá e um prato do jantar desaparecerá nas trevas"...
+NT: EN errou; JP: maldição do Rei Demônio e um prato do jantar sumindo nas trevas.
+ST: ok
+
+@50 fala id=16682 locutor=姉 alinh=id
+JP: こそこそこそこそさァー
+EN: Older sis「Sneaky peeky sneaky peeky～」
+HB: Older sis「Espreitadela sorrateira～」
+ES: 「Furtivo furtivo, furtivo furtivo～」
+PT: Toda escondidinha, escondidinha~
+ST: ok
+
+@51 fala id=16659 locutor=姉 alinh=id
+JP: そういうことだったんだぁ……へぇ～～～～～～っ
+EN: Older sis「So that's what's been going on... Ehehe～」
+HB: Older sis「Então é isso que tem acontecido... Ehehe～」
+ES: 「Así que eso es lo que estaba pasando... Ejeje～」
+PT: Então era isso... aaaah~~~~~~
+ST: ok
+
+@52 fala id=16688 locutor=妹 alinh=id
+JP: へぇ～～～～っ？
+EN: Little sis「Eh～～～～?」
+HB: Little sis「Eh～～～～?」
+ES: 「¿Eh～～～～?」
+PT: Aaaah~~~~?
+ST: ok
+
+@53 fala id=11651 locutor=京介 alinh=id
+JP: ち、違う！　君らは何か勘違いしてる！
+EN: Kyousuke「I-It's not like that! You're both mistaken!」
+HB: Kyousuke「N-Não é isso! Vocês duas estão enganadas!」
+ES: 「¡N-No es así! ¡Ambas están equivocadas!」
+PT: N-não! Vocês estão entendendo errado!
+ST: ok
+
+@54 fala id=11652 locutor=京介 alinh=id
+JP: 彼氏じゃないから
+EN: Kyousuke「I'm not her boyfriend!」
+HB: Kyousuke「Eu não sou o namorado dela!」
+ES: 「¡No soy su novio!」
+PT: Eu não sou namorado dela.
+ST: ok
+
+@55 fala id=16660 locutor=姉 alinh=id
+JP: え？　そうなの？
+EN: Older sis「Eh? Is that so?」
+HB: Older sis「Eh? É mesmo?」
+ES: 「¿Eh? ¿En serio?」
+PT: Hã? Não?
+ST: ok
+
+@56 fala id=11653 locutor=京介 alinh=id
+JP: ああ、俺は高坂京介。えーと、お姉さんとは同じ部活の仲間なんだ。よろしくな
+EN: Kyousuke「Yeah, I'm Kousaka Kyousuke. Uhh, I'm in the same＿club as your sister, pleased to meet you.」
+HB: Kyousuke「Sim, eu sou Kousaka Kyousuke. Uhh, estou no mesmo＿clube que sua irmã, prazer em conhecê-las.」
+ES: 「Sí, soy Kousaka Kyousuke. Umm, estoy en el mismo club＿que tu hermana, mucho gusto.」
+PT: Não. Eu sou o Kousaka Kyousuke. Hum, sou colega de clube da irmã de vocês. Muito prazer.
+ST: ok
+
+@57 fala id=16661 locutor=姉 alinh=id
+JP: うわ！　その名前知ってる！
+EN: Older sis「Woah! I've heard of that name before!」
+HB: Older sis「Uau! Já ouvi falar desse nome antes!」
+ES: 「¡Woah! ¡He escuchado ese nombre antes!」
+PT: Uau! Eu conheço esse nome!
+ST: ok
+
+@58 fala id=11654 locutor=京介 alinh=id
+JP: え？
+EN: Kyousuke「Eh?」
+HB: Kyousuke「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@59 fala id=16662 locutor=姉 alinh=id
+JP: ルリ姉といつも電話で喧嘩してる『ビッチさん』のお兄さんでしょ！？
+EN: Older sis「So you're the brother of that 'bitch' who always＿quarrels with Ruri-nee on the phone, right!?」
+HB: Older sis「Então você é o irmão daquela 'puta' que sempre＿briga com a Ruri-nee no telefone, certo!?」
+ES: 「¡¿Entonces eres el hermano de esa 'perra' que siempre＿se pelea con Ruri-nee por teléfono, verdad!?」
+PT: Você é o irmão da "Vadia", que vive brigando com a Ruri-nee no telefone, né!?
+NT: ビッチ = como Kuroneko chama a Kirino → 'Vadia'. [provisório]
+ST: ok
+
+@60 fala id=11655 locutor=京介 alinh=id
+JP: ああ、間違いなくそれは俺のことだ
+EN: Kyousuke「Yeah, that's me, no doubt about it.」
+HB: Kyousuke「Sim, sou eu, sem dúvida.」
+ES: 「Sí, soy yo, sin duda.」
+PT: É, sem dúvida nenhuma, sou eu.
+ST: ok
+
+@61 fala id=11656 locutor=京介 alinh=id
+JP: ……桐乃。おまえ、黒猫の妹たちに、えらい覚えられ方してんぞ？
+EN: Kyousuke「...Kirino. You're being remembered by Kuroneko's＿sisters in a very remarkable way, you know?」
+HB: Kyousuke「...Kirino. Você está sendo lembrado pelas irmãs de＿Kuroneko de uma forma muito marcante, sabia?」
+ES: 「...Kirino. Te están recordando de una manera muy notable＿por las hermanas de Kuroneko, ¿sabes?」
+PT: ......Kirino. As irmãs da Kuroneko lembram de você de um jeito e tanto, viu?
+ST: ok
+
+@62 fala id=16663 locutor=姉 alinh=id
+JP: えっと……ビッチお兄さんって呼んでもいい？
+EN: Older sis「Well... can I call you the bitch's brother?」
+HB: Older sis「Bem... posso chamá-lo de irmão da vadia?」
+ES: 「Bueno... ¿puedo llamarte el hermano de la perra?」
+PT: Hum... posso te chamar de irmão da Vadia?
+ST: ok
+
+@63 fala id=11657 locutor=京介 alinh=id
+JP: よくねえよ！　……他の呼び方にしてくれ
+EN: Kyousuke「Not good at all! ...Call me something else.」
+HB: Kyousuke「Definitivamente não! ...Chame-me de outra coisa.」
+ES: 「¡Para nada! ...Llámame de otra manera.」
+PT: Não pode! ......Me chama de outro jeito.
+ST: ok
+
+@64 fala id=16664 locutor=姉 alinh=id
+JP: えぇ～？　じゃあ……
+EN: Older sis「Ehh～? Well then...」
+HB: Older sis「Ehh～? Bem então...」
+ES: 「¿Ehh～? Bueno entonces...」
+PT: Ahh~? Então...
+ST: ok
+
+@65 fala id=16689 locutor=妹 alinh=id
+JP: おにぃちゃん
+EN: Little sis「Big brother.」
+HB: Little sis「Irmãozão.」
+ES: 「Hermano mayor.」
+PT: Onii-chan.
+NT: おにぃちゃん: Tamaki → 'Onii-chan'.
+ST: ok
+
+@66 fala id=11658 locutor=京介 alinh=id
+JP: え？
+EN: Kyousuke「Eh?」
+HB: Kyousuke「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@67 fala id=16690 locutor=妹 alinh=id
+JP: おにぃちゃん
+EN: Little sis「Big brother～」
+HB: Little sis「Irmãozão～」
+ES: 「Hermano mayor～」
+PT: Onii-chan.
+ST: ok
+
+@68 fala id=11659 locutor=京介 alinh=id
+JP: あ、ああ
+EN: Kyousuke「A-Ahh...」
+HB: Kyousuke「A-Ahh...」
+ES: 「A-Ahh...」
+PT: A-ah, tá.
+ST: ok
+
+@69 fala id=16691 locutor=妹 alinh=id
+JP: えへへ
+EN: Little sis「Ehehe.」
+HB: Little sis「Ehehe.」
+ES: 「Ejeje.」
+PT: Ehehe.
+ST: ok
+
+@70 narracao id=7790 alinh=id
+JP: かわいいなあ。家の妹とは大違いだぜ
+EN: How cute! She's completely different from my own＿sister.
+HB: Que fofo! Ela é completamente diferente da minha＿irmã.
+ES: ¡Qué linda! Es completamente diferente de mi propia hermana.
+PT: Que fofa. Bem diferente da irmã lá de casa.
+ST: ok
+
+@71 narracao id=7791 alinh=id
+JP: この家に桐乃を連れて来ちゃ、絶対駄目だな。大変なことになる……
+EN: I mustn't bring Kirino to this house, because＿something bad will happen...
+HB: Não devo trazer Kirino para esta casa,＿porque algo ruim vai acontecer...
+ES: No debo traer a Kirino a esta casa, porque algo malo pasará...
+PT: Trazer a Kirino nesta casa nem pensar. Ia dar problema...
+ST: ok
+
+@72 fala id=16665 locutor=姉 alinh=id
+JP: とりあえず高坂くんで
+EN: Older sis「I'll just call you Kousaka-kun for now.」
+HB: Older sis「Vou te chamar de Kousaka-kun por enquanto.」
+ES: 「Solo te llamaré Kousaka-kun por ahora.」
+PT: Por enquanto, Kousaka-kun.
+ST: ok
+
+@73 fala id=11660 locutor=京介 alinh=id
+JP: ま、そんなところだな
+EN: Kyousuke「Yeah, that will do.」
+HB: Kyousuke「Sim, isso serve.」
+ES: 「Sí, está bien.」
+PT: Bom, pode ser.
+ST: ok
+
+@74 fala id=16666 locutor=姉 alinh=id
+JP: ねぇねぇ、高坂くんはさ
+EN: Older sis「Hey, hey, Kousaka-kun.」
+HB: Older sis「Ei, ei, Kousaka-kun.」
+ES: 「Oye, oye, Kousaka-kun.」
+PT: Escuta, escuta, Kousaka-kun.
+ST: ok
+
+@75 fala id=11661 locutor=京介 alinh=id
+JP: ん？　なにかな？
+EN: Kyousuke「Hmm? What is it?」
+HB: Kyousuke「Hmm? O que é?」
+ES: 「¿Hmm? ¿Qué pasa?」
+PT: Hm? Que foi?
+ST: ok
+
+@76 narracao id=7792 alinh=id
+JP: ……馴れ馴れしいガキだぜ
+EN: ...This kid is being over-familiar.
+HB: ...Esta criança está sendo muito familiarizada.
+ES: ...Esta niña se está volviendo demasiado familiar.
+PT: ......Que pirralha folgada.
+ST: ok
+
+@77 fala id=16667 locutor=姉 alinh=id
+JP: ルリ姉とケッコンすんの？
+EN: Older sis「Will you get married to Ruri-nee?」
+HB: Older sis「Você vai se casar com Ruri-nee?」
+ES: 「¿Te casarás con Ruri-nee?」
+PT: Você vai casar com a Ruri-nee?
+ST: ok
+
+@78 fala id=11662 locutor=京介 alinh=id
+JP: ブッ
+EN: Kyousuke「*choke*」
+HB: Kyousuke「*sufoco*」
+ES: 「*atragantarse*」
+PT: Pff!
+ST: ok
+
+@80 fala id=11663 locutor=京介 alinh=id
+JP: な──なんでそうなる！　彼氏じゃないって言ったろ！？
+EN: Kyousuke「H-How is that possible! I said I'm not her boyfriend＿already, didn't I?」
+HB: Kyousuke「Como isso é possível! Eu disse que não sou o＿namorado dela, não disse?」
+ES: 「¡¿C-Cómo es posible! Ya dije que no soy su novio, ¿no?」
+PT: P-por que isso agora! Eu falei que não sou namorado dela!?
+ST: ok
+
+@81 fala id=16668 locutor=姉 alinh=id
+JP: えー？　だってぇ
+EN: Older sis「Eh～? But...」
+HB: Older sis「Eh～? Mas...」
+ES: 「¿Eh～? Pero...」
+PT: Ahh? Mas é que...
+ST: ok
+
+@82 fala id=16669 locutor=姉 alinh=id
+JP: この前、ルリ姉が、たぶん高坂くんのことだと思うんだけど──話してたよ？
+EN: Older sis「Ruri-nee did mention it before, I think she said it＿should be you, Kousaka-kun, right?」
+HB: Older sis「Ruri-nee mencionou isso antes, acho que ela disse＿que deveria ser você, Kousaka-kun, certo?」
+ES: 「Ruri-nee lo mencionó antes, creo que dijo que deberías ser＿tú, Kousaka-kun, ¿verdad?」
+PT: Outro dia a Ruri-nee falou, e acho que era de você, Kousaka-kun.
+ST: ok
+
+@83 fala id=11664 locutor=京介 alinh=id
+JP: ど、どんな風に？
+EN: Kyousuke「H-How was it said?」
+HB: Kyousuke「Como foi dito?」
+ES: 「¿C-Cómo lo dijo?」
+PT: F-falou como?
+ST: ok
+
+@84 fala id=16670 locutor=姉 alinh=id
+JP: 『……っふ……《莫：ば》《迦：か》にしないで頂戴。私にだって、＿“契り”を結んだ男くらい……いるわ』
+EN: Older sis「"...Hmph... don't take me for a fool. I, too, have a guy...＿that has formed a 'contract' with me."」
+HB: Older sis「"...Hmph... não me leve a mal. Eu também tenho um＿cara... que fez um 'contrato' comigo."」
+ES: 「«...Hmph... no me tomes por tonta. Yo también tengo a＿un chico... que ha formado un 'contrato' conmigo.»」
+PT: "......Hmph... não me subestime. Até eu tenho... um homem com quem selei um 'pacto'."
+NT: 契り = pacto/juramento (com conotação íntima, explorada em @89).
+ST: ok
+
+@85 fala id=16671 locutor=姉 alinh=id
+JP: 『現世に於ける彼の名は“京介”。かつて私が“黒き獣”だったとき、伴侶となるはずだった獣……』
+EN: Older sis「"His name in this world is 'Kyousuke'. While I was＿still the Black Beast in the past, he's a ferocious＿beast that once paired with me..."」
+HB: Older sis「"Seu nome neste mundo é 'Kyousuke'. Enquanto eu＿ainda era a Besta Negra no passado, ele é uma fera＿feroz que uma vez emparelhou comigo ..."」
+ES: 「«Su nombre en este mundo es 'Kyousuke'. Mientras yo era＿todavía la Bestia Negra en el pasado, él es una bestia feroz＿que una vez se emparejó conmigo...»」
+PT: "Seu nome neste mundo é 'Kyousuke'. A fera que deveria ter sido meu par quando eu era a 'Besta Negra'..."
+ST: ok
+
+@86 fala id=11665 locutor=京介 alinh=id
+JP: 自分の妹になに言ってんだあのバカ
+EN: Kyousuke「What did that fool tell her own sisters...?」
+HB: Kyousuke「O que aquela tola disse a suas próprias irmãs...?」
+ES: 「¿Qué le contó esa tonta a sus propias hermanas...?」
+PT: O que aquela idiota anda dizendo pras próprias irmãs...
+ST: ok
+
+@87 fala id=16672 locutor=姉 alinh=id
+JP: どーせ脳内彼氏か二次元彼氏のどっちかだと思ってたんだけど──
+EN: Older sis「Initially I assumed that boyfriend in her mind was＿2D...」
+HB: Older sis「Inicialmente eu assumi que o namorado em sua mente＿era 2D...」
+ES: 「Inicialmente asumí que ese novio en su mente era 2D...」
+PT: Eu achei que era namorado imaginário ou namorado 2D—
+ST: ok
+
+@88 fala id=11666 locutor=京介 alinh=id
+JP: おまえも大概ひどいな
+EN: Kyousuke「You're really too cruel.」
+HB: Kyousuke「Você é realmente muito cruel.」
+ES: 「Eres realmente demasiado cruel.」
+PT: Você também é bem cruel, hein.
+ST: ok
+
+@89 fala id=16673 locutor=姉 alinh=id
+JP: まさかホントに存在してたなんて！　マジびっくり！　で、で、でさ！　ってことは──“契り”って……そういうことでしょ？　ひゃぁぁ～～～～ん①　
+EN: Older sis「I didn't think you'd really exist! It really took me by＿surprise! S-S-So then! What was that 'contract'...＿what was it all about? Hyah～①」
+HB: Older sis「Eu não pensei que você realmente existiria! Sério＿me pegou de surpresa! E-E-Então! O que era aquele＿'contrato'... do que se tratava? Hyah～①」
+ES: 「¡No pensé que realmente existirías! ¡Realmente me tomó＿por sorpresa! ¡A-Así que entonces! ¿Qué era ese 'contrato'...?＿¿De qué se trataba? ¡Hyah～①」
+PT: Nem acredito que existia mesmo! Que susto! E-e-e aí! Então— "pacto"... é aquilo, né? Kyaaaaa~~~~①
+NT: ① = glifo especial da fonte (como no JP/EN).
+ST: ok
+
+@90 fala id=11667 locutor=京介 alinh=id
+JP: どんな想像したのか知らねえけど！　誤解だって！
+EN: Kyousuke「I don't know what you're imagining, but it's all a＿misunderstanding!」
+HB: Kyousuke「Não sei o que você está imaginando, mas é tudo um＿mal-entendido!」
+ES: 「No sé qué estás imaginando, ¡pero es todo＿un malentendido!」
+PT: Não sei o que você imaginou! Mas é um mal-entendido!
+NT: 27/10 auditoria (pedido do Mike): "mal-entendido" sem artigo como predicado soava truncado (mesmo caso do balão) (antes: "Não sei o que você imaginou! Mas é mal-entendido!")
+ST: ok
+
+@91 fala id=16674 locutor=姉 alinh=id
+JP: じゃあ“契り”ってなに？
+EN: Older sis「Then what was that 'contract' all about?」
+HB: Older sis「Então, o que era esse 'contrato'?」
+ES: 「Entonces, ¿de qué se trataba ese 'contrato'?」
+PT: Então o que é "pacto"?
+ST: ok
+
+@92 fala id=11668 locutor=京介 alinh=id
+JP: ……し、知らないよ
+EN: Kyousuke「...I-I don't know.」
+HB: Kyousuke「...Eu-eu não sei.」
+ES: 「...N-No sé.」
+PT: ......E-eu é que sei.
+ST: ok
+
+@93 fala id=16692 locutor=妹 alinh=id
+JP: ちゅーのことですよね？
+EN: Little sis「It's a kiss, right?」
+HB: Little sis「É um beijo, certo?」
+ES: 「Es un beso, ¿verdad?」
+PT: É beijinho, né?
+ST: ok
+
+@95 fala id=11669 locutor=京介 alinh=id
+JP: ！？！？！
+EN: Kyousuke「!?!?!」
+HB: Kyousuke「!?!?!」
+ES: 「¡?!?!」
+PT: !?!?!
+ST: ok
+
+@96 narracao id=7793 alinh=id
+JP: こ、この子──
+EN: T-This kid---
+HB: E-Esta criança...
+ES: E-Esta niña---
+PT: E-essa menina—
+ST: ok
+
+@101 fala id=4631 locutor=黒猫 alinh=id
+JP: な、何を騒いでいるの……あなたた──ち………………
+EN: Kuroneko「W-What was the ruckus all about... you---two...」
+HB: Kuroneko「Que alvoroço é esse... você... duas...」
+ES: 「¿Q-Qué era todo ese alboroto... u-ustedes---dos...」
+PT: O-o que é essa algazarra... vocês du—as..............
+ST: ok
+
+@102 fala id=16675 locutor=姉 alinh=id
+JP: あ、固まった
+EN: Older sis「Ah, she petrified.」
+HB: Older sis「Ah, ela ficou petrificada.」
+ES: 「Ah, se petrificó.」
+PT: Ah, travou.
+ST: ok
+
+@103 fala id=4632 locutor=黒猫 alinh=id
+JP: こ、これは……どういう
+EN: Kuroneko「T-This... what's the meaning of this.」
+HB: Kuroneko「I-Isto... qual é o significado disto.」
+ES: 「E-Esto... ¿cuál es el significado de esto?」
+PT: O-o que... significa isto...
+ST: ok
+
+@104 fala id=11670 locutor=京介 alinh=id
+JP: ……見ての通りだ
+EN: Kyousuke「...It is as you see.」
+HB: Kyousuke「...É como você vê.」
+ES: 「...Es como ves.」
+PT: ......É o que você tá vendo.
+ST: ok
+
+@105 fala id=4633 locutor=黒猫 alinh=id
+JP: ……！！　くっ……
+EN: Kuroneko「...!! Kuh...」
+HB: Kuroneko「...!! Kuh...」
+ES: 「...!! Kuh...」
+PT: ......!! Tsc...
+ST: ok
+
+@106 fala id=4634 locutor=黒猫 alinh=id
+JP: ふ……ククク……あなたたち……今日は夕方まで外で遊んで来なさい、と、言ったはずよね？　どうしてここにいるのかしら？
+EN: Kuroneko「Hu... Kukuku... You two... I said I allowed you two to＿play outdoors until evening, didn't I? Why are you＿two here?」
+HB: Kuroneko「Hu... Kukuku... Vocês duas... Eu disse que permiti＿que vocês duas brincassem ao ar livre até a noite,＿não foi? Por que vocês duas estão aqui?」
+ES: 「Hu... Kukuku... Ustedes dos... Les dije que les permitía jugar＿afuera hasta el atardecer, ¿no? ¿Por qué están aquí?」
+PT: Hu... kukuku... vocês duas... eu não disse que hoje era para brincarem lá fora até o fim da tarde? Por que estão aqui?
+ST: ok
+
+@107 fala id=16676 locutor=姉 alinh=id
+JP: だって外暑いんだもん。ねー？
+EN: Older sis「But it's hot outside, isn't it～?」
+HB: Older sis「Mas está calor lá fora, não é?」
+ES: 「Pero hace calor afuera, ¿no～?」
+PT: É que lá fora tá quente. Né?
+ST: ok
+
+@108 fala id=16693 locutor=妹 alinh=id
+JP: ねー？
+EN: Little sis「Isn't it～?」
+HB: Little sis「Não é?」
+ES: 「¿Verdad que sí～?」
+PT: Né?
+ST: ok
+
+@109 fala id=4635 locutor=黒猫 alinh=id
+JP: ふぅん……言い残すことは、それだけ？
+EN: Kuroneko「Hmm... is that all you have... to say?」
+HB: Kuroneko「Hmm... isso é tudo que você tem... a dizer?」
+ES: 「Hmm... ¿eso es todo lo que... tienen que decir?」
+PT: Hmm... é só isso que têm a dizer?
+ST: ok
+
+@113 fala id=16677 locutor=姉 alinh=id
+JP: やべールリ姉めっちゃ怒ってるよ……助けて高坂くん！
+EN: Older sis「Oh no! Ruri-nee is actually angry... Please save us,＿Kousaka-kun!」
+HB: Older sis「Oh não! Ruri-nee está zangada... Por favor,＿salve-nos, Kousaka-kun!」
+ES: 「¡Oh no! Ruri-nee está realmente enojada... ¡Por favor＿sálvanos, Kousaka-kun!」
+PT: Ferrou, a Ruri-nee tá furiosa... me salva, Kousaka-kun!
+ST: ok
+
+@114 fala id=16694 locutor=妹 alinh=id
+JP: たすけて～おにぃちゃん～
+EN: Little sis「Please save us～ Big brother～」
+HB: Little sis「Por favor, salve-nos～ Irmãozão～」
+ES: 「¡Por favor sálvanos～ Hermano mayor～」
+PT: Me salva~, Onii-chan~
+ST: ok
+
+@115 fala id=11671 locutor=京介 alinh=id
+JP: お、俺を盾にするな！
+EN: Kyousuke「D-Don't use me as a shield!」
+HB: Kyousuke「N-Não me use como escudo!」
+ES: 「¡N-No me usen como escudo!」
+PT: N-não me usa de escudo!
+ST: ok
+
+@116 fala id=4636 locutor=黒猫 alinh=id
+JP: あら……ずいぶん仲良くなったのね？
+EN: Kuroneko「Oh my.. You seem to be getting along with them＿pretty well.」
+HB: Kuroneko「Oh céus... Você parece estar se dando muito bem＿com elas.」
+ES: 「Vaya.. Parece que te llevas bastante bien con ellas.」
+PT: Ora... ficaram bem amiguinhos, não?
+ST: ok
+
+@117 fala id=11672 locutor=京介 alinh=id
+JP: ……なんとか宥めてくれよ。おまえらの姉ちゃんだろ？
+EN: Kyousuke「...Please think of something to calm her down, she's＿your elder sister, right?」
+HB: Kyousuke「...Por favor, pense em algo para acalmá-la,＿ela é sua irmã mais velha, certo?」
+ES: 「...Por favor piensa en algo para calmarla, es tu hermana＿mayor, ¿verdad?」
+PT: ......Dá um jeito de acalmar ela. Ela é a irmã mais velha de vocês, né?
+ST: ok
+
+@118 fala id=16678 locutor=姉 alinh=id
+JP: うしッ、任せて！
+EN: Older sis「All right, leave it to me!」
+HB: Older sis「Tudo bem, deixe comigo!」
+ES: 「¡Muy bien, déjamelo a mí!」
+PT: Beleza, deixa comigo!
+ST: ok
+
+@119 fala id=16679 locutor=姉 alinh=id
+JP: ルリ姉に質問！
+EN: Older sis「I have a question for Ruri-nee!」
+HB: Older sis「Eu tenho uma pergunta para Ruri-nee!」
+ES: 「¡Tengo una pregunta para Ruri-nee!」
+PT: Pergunta pra Ruri-nee!
+ST: ok
+
+@120 fala id=4637 locutor=黒猫 alinh=id
+JP: ……なに？
+EN: Kuroneko「...What?」
+HB: Kuroneko「...O que?」
+ES: 「...¿Qué?」
+PT: ......O quê?
+ST: ok
+
+@121 fala id=16680 locutor=姉 alinh=id
+JP: ルリ姉がお風呂上がりなのは、これから高坂くんと＿“契り”を結ぶつもりだったから？
+EN: Older sis「Did Ruri-nee take a bath with the intention to form＿a 'contract' with Kousaka-kun?」
+HB: Older sis「Ruri-nee tomou banho com a intenção de firmar um＿'contrato' com Kousaka-kun?」
+ES: 「¿Ruri-nee se bañó con la intención de formar un 'contrato'＿con Kousaka-kun?」
+PT: A Ruri-nee saiu do banho porque ia selar um "pacto" com o Kousaka-kun?
+ST: ok
+
+@122 fala id=4638 locutor=黒猫 alinh=id
+JP: なッ……
+EN: Kuroneko「Wh...」
+HB: Kuroneko「Qu...」
+ES: 「Qué...」
+PT: Q...
+ST: ok
+
+@123 fala id=16681 locutor=姉 alinh=id
+JP: にゅふふ、あたしたちが邪魔したから──それで怒ってるんでしょ！
+EN: Older sis「Ehehe, we disturbed you two unknowingly--- and＿that's why you're angry!」
+HB: Older sis「Ehehe, nós incomodamos vocês dois sem querer...＿e é por isso que vocês estão com raiva!」
+ES: 「Ejeje, la molestamos sin saberlo---＿¡y por eso estás enojada!」
+PT: Nhufufu, a gente atrapalhou — e é por isso que você tá brava, né!
+ST: ok
+
+@124 narracao id=7794 alinh=id
+JP: 信じらんねえ、火に油を注ぎやがった！
+EN: Unbelievable! This is adding fuel to the fire!
+HB: Inacreditável! Isso é colocar lenha na fogueira!
+ES: ¡Increíble! ¡Esto es echarle leña al fuego!
+PT: Não acredito, ela jogou gasolina no fogo!
+ST: ok
+
+@126 fala locutor=黒猫 alinh=seq
+JP: ………………
+EN: Kuroneko「............」
+HB: Kuroneko「............」
+ES: 「............」
+PT: ..................
+ST: ok
+
+@128 fala id=4639 locutor=黒猫 alinh=id
+JP: ……ふっ
+EN: Kuroneko「...Hmph.」
+HB: Kuroneko「...Hmph.」
+ES: 「...Hmph.」
+PT: ......Hmph.
+ST: ok
+
+@129 fala id=11673 locutor=京介 alinh=id
+JP: く、黒猫……？
+EN: Kyousuke「Ku-Kuroneko...?」
+HB: Kyousuke「Ku-Kuroneko...?」
+ES: 「¿Ku-Kuroneko...?」
+PT: K-Kuroneko...?
+ST: ok
+
+@130 fala id=4640 locutor=黒猫 alinh=id
+JP: ごめんなさい先輩。また、少し席を外させてもらうわ？
+EN: Kuroneko「I'm sorry about this, senpai. It seems like I'll have to＿excuse myself again.」
+HB: Kuroneko「Me desculpe por isso, senpai. Parece que vou ter＿que me desculpar novamente.」
+ES: 「Lo siento por esto, senpai. Parece que tendré＿que disculparme de nuevo.」
+PT: Desculpe, senpai. Vou me ausentar de novo um pouco.
+ST: ok
+
+@131 fala id=4641 locutor=黒猫 alinh=id
+JP: たったいま、妹に教育を施さなければいけなくなってしまったの
+EN: Kuroneko「I have no choice but to teach my sister a lesson＿right now.」
+HB: Kuroneko「Não tenho escolha a não ser ensinar uma lição à＿minha irmã agora.」
+ES: 「No tengo más remedio que darle una lección a mi hermana＿ahora mismo.」
+PT: Acabo de ter que dar uma lição na minha irmã.
+ST: ok
+
+@132 fala id=11674 locutor=京介 alinh=id
+JP: ……い、いってらっしゃい
+EN: Kyousuke「...G-Go ahead.」
+HB: Kyousuke「...V-Vá em frente.」
+ES: 「...A-Adelante.」
+PT: ......B-boa sorte.
+ST: ok
+
+@137 fala id=16683 locutor=姉 alinh=id
+JP: にゃ～～～～～～～～～～～～～～～っ
+EN: Older sis「Noooooooooo～～!」
+HB: Older sis「Nãoooooooooo～～!」
+ES: 「¡Noooooooo～～!」
+PT: Nyaaaaaaaaaaaaaaaaaaaaa~
+ST: ok
+
+@139 narracao id=7795 alinh=id
+JP: 怒れる黒猫姉さまは、マジでおっかなかった
+EN: An angered sister Kuroneko is truly terrifying.
+HB: Kuroneko, enraivecida, é verdadeiramente＿aterrorizante.
+ES: Una hermana Kuroneko enojada es realmente aterradora.
+PT: A irmã Kuroneko furiosa dava medo de verdade.
+ST: ok

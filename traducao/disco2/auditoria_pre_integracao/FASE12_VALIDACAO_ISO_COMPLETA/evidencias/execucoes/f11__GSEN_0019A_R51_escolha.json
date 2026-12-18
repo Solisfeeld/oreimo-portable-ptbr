@@ -1,0 +1,346 @@
+{
+ "execucao": "f11__GSEN_0019A_R51_escolha",
+ "iso_sha256": "5a0c2d1569d4b59220011bd58bd3f8e37c4eb592844bea52a989c63184a29111",
+ "fim": "ate",
+ "duracao_s": 175.5,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-09_21:36:23; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-09_21:40:44",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [],
+ "escolhas": [
+  {
+   "t": 37.8,
+   "cena": "_GSEN_0019A",
+   "bloco_1301": 40,
+   "opcoes_na_tela": 1,
+   "lado": "left",
+   "bloco_da_escolha": 41,
+   "bloco_depois": 41
+  }
+ ],
+ "replicas": [],
+ "trilha": {
+  "_GSEN_0019A": [
+   10,
+   11,
+   14,
+   15,
+   16,
+   17,
+   18,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   40,
+   41,
+   42,
+   43,
+   44,
+   56,
+   62,
+   63,
+   65,
+   66,
+   67,
+   80,
+   82,
+   83,
+   89,
+   91,
+   97,
+   99,
+   101,
+   102,
+   104,
+   106,
+   108,
+   109,
+   110,
+   111,
+   117,
+   118,
+   120,
+   121,
+   122,
+   199
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 41,
+   "esq": 312,
+   "dir": 0,
+   "janela_1301": 40
+  },
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 42,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": 40
+  },
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 43,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": 40
+  },
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 44,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": 40
+  },
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 106,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 108,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 109,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 110,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 111,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 117,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 118,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 120,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 121,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 122,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_GSEN_0019A",
+   "idx_jp": 110,
+   "tipo": "caixa_continuacao",
+   "blocos": [
+    110,
+    111
+   ],
+   "caixas": [
+    {
+     "bloco": 110,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0007__GSEN_0019A_b0110.png",
+     "estavel": true,
+     "medida": {
+      "locutor": "Makabe",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 365,
+        "x_fim_previsto": 364.7,
+        "desvio_bruto_px": 0.3,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": 0.1,
+        "espacos_previstos": 5,
+        "espacos_alinhados": 5,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 401,
+        "x_fim_previsto": 400.5,
+        "desvio_bruto_px": 0.5,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 0.9,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 466
+     },
+     "placa": {
+      "locutor_obj": "Makabe",
+      "dif_outra_caixa_da_mesma_fala": 0,
+      "pixels_nome": 466,
+      "dif_min_mesmo_locutor": 611,
+      "bloco_mais_parecido_mesmo_locutor": 118,
+      "dif_min_outro_locutor": 71,
+      "confere": false
+     },
+     "ultimo_quadro": "u/0007__GSEN_0019A_b0110.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Makabe",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 365,
+        "x_fim_previsto": 364.7,
+        "desvio_bruto_px": 0.3,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": 0.1,
+        "espacos_previstos": 5,
+        "espacos_alinhados": 5,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 401,
+        "x_fim_previsto": 400.5,
+        "desvio_bruto_px": 0.5,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 0.9,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 466
+     }
+    },
+    {
+     "bloco": 111,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0008__GSEN_0019A_b0111.png",
+     "estavel": true,
+     "medida": {
+      "locutor": "Makabe",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 363,
+        "x_fim_previsto": 362.4,
+        "desvio_bruto_px": 0.6,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 1.0,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 142,
+        "x_fim_previsto": 143.4,
+        "desvio_bruto_px": -1.4,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -1.0,
+        "espacos_previstos": 1,
+        "espacos_alinhados": 1,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 466
+     },
+     "placa": {
+      "locutor_obj": "Makabe",
+      "dif_outra_caixa_da_mesma_fala": 0,
+      "pixels_nome": 466,
+      "dif_min_mesmo_locutor": 611,
+      "bloco_mais_parecido_mesmo_locutor": 118,
+      "dif_min_outro_locutor": 71,
+      "confere": false
+     },
+     "ultimo_quadro": "u/0008__GSEN_0019A_b0111.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Makabe",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "erro": "linha sem tinta"
+       },
+       {
+        "linha": 2,
+        "erro": "linha sem tinta"
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 0
+     }
+    }
+   ]
+  }
+ ]
+}

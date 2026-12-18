@@ -1,0 +1,384 @@
+# CENA FAYA_0011T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: あやせ編・あやせとデート編
+EN: Ayase Route ・ Ayase's Date Arc
+HB: Rota Ayase ・ Arco de Encontro da Ayase
+ES: Ruta de Ayase · El Arco De La Cita De Ayase
+PT: Rota Ayase · O encontro com a Ayase
+ST: ok
+
+@37 fala id=469 locutor=あやせ alinh=id
+JP: あ、あのっ！
+EN: Ayase「Um...」
+HB: Ayase「Um...」
+ES: 「Um...」
+PT: É, é que!
+ST: ok
+
+@38 fala id=14017 locutor=京介 alinh=id
+JP: お、おう。なに？
+EN: Kyousuke「Y-Yeah, what is it?」
+HB: Kyousuke「S-Sim, o que é?」
+ES: 「S-Sí, ¿qué pasa?」
+PT: A-ah. O quê?
+ST: ok
+
+@43 fala id=470 locutor=あやせ alinh=id
+JP: その……『今日は』仕事に行かなきゃいけないんです
+EN: Ayase「Well... I have to work "today", but...」
+HB: Ayase「Bem... eu tenho que trabalhar "hoje", mas...」
+ES: 「Bueno... tengo que trabajar «hoy», pero...」
+PT: É que... "hoje" eu tenho que ir trabalhar.
+ST: ok
+
+@46 fala id=14018 locutor=京介 alinh=id
+JP: 今日は？
+EN: Kyousuke「Today?」
+HB: Kyousuke「Hoje?」
+ES: 「¿Hoy?」
+PT: Hoje?
+ST: ok
+
+@50 fala id=471 locutor=あやせ alinh=id
+JP: はい。だからその……わ、わたしに言わせるんですか？
+EN: Ayase「Yes, so... Do I really have to spell it out for you?」
+HB: Ayase「Sim, então... Eu realmente tenho que soletrar＿para você?」
+ES: 「Sí, entonces... ¿De verdad tengo que decírtelo con todas＿las palabras?」
+PT: Sim. Por isso, é... v-vai me fazer dizer?
+ST: ok
+
+@55 fala id=14019 locutor=京介 alinh=id
+JP: ？　それはさっきも聞いたけど？
+EN: Kyousuke「Well, you did say that earlier.」
+HB: Kyousuke「Bem, você disse isso antes.」
+ES: 「Bueno, dijiste eso antes.」
+PT: ? Isso você já disse agora há pouco, né?
+ST: ok
+
+@60 fala id=472 locutor=あやせ alinh=id
+JP: も、もう……鈍感ですね
+EN: Ayase「G-Geez, you're so dense.」
+HB: Ayase「C-Caramba, você é tão denso.」
+ES: 「D-Dios, eres tan denso.」
+PT: P-poxa... como é lerdo.
+ST: ok
+
+@66 fala id=473 locutor=あやせ alinh=id
+JP: え、えとですね……今日は忙しいけど、来週なら空いているんです
+EN: Ayase「Y-You see... While I'm busy today, I have some time＿off next week.」
+HB: Ayase「S-Sabe... Enquanto estou ocupada hoje,＿tenho folga na semana que vem.」
+ES: 「V-Ves... Mientras que hoy estoy ocupada, tengo algo＿de tiempo libre la próxima semana.」
+PT: É, é que... hoje estou ocupada, mas na semana que vem estou livre.
+ST: ok
+
+@69 fala id=14020 locutor=京介 alinh=id
+JP: へえ、よかったな
+EN: Kyousuke「Huh, good for you.」
+HB: Kyousuke「Hã, bom para você.」
+ES: 「Huh, qué bien por ti.」
+PT: Ah, que bom.
+ST: ok
+
+@70 fala id=14021 locutor=京介 alinh=id
+JP: せっかくの夏休みなんだ。たまにはゆっくり休めよ
+EN: Kyousuke「It's summer vacation after all, so it's nice to get＿some time off.」
+HB: Kyousuke「Afinal, são férias de verão, então é bom tirar＿uma folga.」
+ES: 「Después de todo es vacaciones de verano, así que es＿agradable tener algo de tiempo libre.」
+PT: São as férias de verão, afinal. Descansa bem, pra variar.
+ST: ok
+
+@75 fala id=474 locutor=あやせ alinh=id
+JP: ………………
+EN: Ayase「......」
+HB: Ayase「......」
+ES: 「......」
+PT: ..................
+NT: reaproveitado de FAYA_0000A@50
+ST: ok
+
+@79 fala id=475 locutor=あやせ alinh=id
+JP: ……お兄さん
+EN: Ayase「...Onii-san.」
+HB: Ayase「...Onii-san.」
+ES: 「...Onii-san.」
+PT: ......Onii-san.
+ST: ok
+
+@80 fala id=14022 locutor=京介 alinh=id
+JP: なんだ？
+EN: Kyousuke「What?」
+HB: Kyousuke「O que?」
+ES: 「¿Qué?」
+PT: Que foi?
+NT: reaproveitado de FAYA_0004A@254
+ST: ok
+
+@83 fala id=476 locutor=あやせ alinh=id
+JP: ばーか
+EN: Ayase「You stupid.」
+HB: Ayase「Seu estúpido.」
+ES: 「Eres estúpido.」
+PT: Bobo.
+ST: ok
+
+@84 fala id=14023 locutor=京介 alinh=id
+JP: ええ！？
+EN: Kyousuke「Eh?!」
+HB: Kyousuke「Eh?!」
+ES: 「¡¿Eh?!」
+PT: Hã!?
+NT: reaproveitado de FAYA_0005A@129
+ST: ok
+
+@88 fala id=14024 locutor=京介 alinh=id
+JP: ふーん……そうか、来週は暇なんだ
+EN: Kyousuke「Hmm... I see. You've got time off next week.」
+HB: Kyousuke「Hmm... entendi. Você tem folga na próxima semana.」
+ES: 「Hmm... Ya veo. Tienes tiempo libre la próxima semana.」
+PT: Hmm... entendi, você tá livre na semana que vem.
+ST: ok
+
+@94 fala id=477 locutor=あやせ alinh=id
+JP: は、はい
+EN: Ayase「Y-Yes.」
+HB: Ayase「S-Sim.」
+ES: 「S-Sí.」
+PT: S-sim.
+ST: ok
+
+@96 fala id=14025 locutor=京介 alinh=id
+JP: 桐乃と遊びにでも行くのか？
+EN: Kyousuke「You coming over to see Kirino?」
+HB: Kyousuke「Você vem ver Kirino?」
+ES: 「¿Vas a venir a ver a Kirino?」
+PT: Vai sair com a Kirino?
+ST: ok
+
+@101 fala id=478 locutor=あやせ alinh=id
+JP: ち、ちがっ！　あの……！
+EN: Ayase「N-No! I mean...」
+HB: Ayase「N-Não! Quero dizer...」
+ES: 「¡N-No! Digo...」
+PT: N-não é isso! É que...!
+ST: ok
+
+@109 fala id=479 locutor=あやせ alinh=id
+JP: だ、だから！　そ、その……お兄さんは来週の土曜日って暇ですか？
+EN: Ayase「A-Anyway! U-Um... Are you free next Saturday,＿Onii-san?」
+HB: Ayase「D-De qualquer forma! U-Um... Você está livre no＿próximo sábado, Onii-san?」
+ES: 「¡A-En fin! U-Um... ¿Estás libre＿el próximo sábado, Onii-san?」
+PT: P-por isso! É... o Onii-san está livre no sábado da semana que vem?
+ST: ok
+
+@111 fala id=14026 locutor=京介 alinh=id
+JP: え、土曜日！？
+EN: Kyousuke「Eh, on Saturday?!」
+HB: Kyousuke「Eh, no sábado?!」
+ES: 「¿Eh, el sábado?!」
+PT: Hã, sábado!?
+ST: ok
+
+@114 fala id=480 locutor=あやせ alinh=id
+JP: ……ダメならいいんですけど
+EN: Ayase「...It's fine if you aren't.」
+HB: Ayase「...Tudo bem se você não estiver.」
+ES: 「...Está bien si no lo estás.」
+PT: ......Se não puder, tudo bem.
+ST: ok
+
+@115 fala id=14027 locutor=京介 alinh=id
+JP: ヒマ！　超ヒマ！　呼吸するくらいしか予定がないくらいヒマだから！
+EN: Kyousuke「I am! I'm totally free! I have no plans other than＿breathing!」
+HB: Kyousuke「Eu estou! Estou totalmente livre! Não tenho＿planos além de respirar!」
+ES: 「¡Lo estoy! ¡Estoy totalmente libre! ¡No tengo planes aparte＿de respirar!」
+PT: Livre! Superlivre! Tão livre que o único compromisso que eu tenho é respirar!
+ST: ok
+
+@121 fala id=481 locutor=あやせ alinh=id
+JP: そ、そんなに勢いよく言わなくても……
+EN: Ayase「Y-You don't have to shout like that...」
+HB: Ayase「V-Você não precisa gritar assim...」
+ES: 「N-No tienes que gritar así...」
+PT: N-não precisa dizer com tanto entusiasmo...
+ST: ok
+
+@122 narracao id=9321 alinh=id
+JP: いかん引かれた
+EN: Crap, I lost myself.
+HB: Caramba, eu me perdi.
+ES: Maldición, perdí el control de mí mismo.
+PT: Droga, ela se assustou.
+ST: ok
+
+@123 fala id=14028 locutor=京介 alinh=id
+JP: で、でも、ずいぶん唐突だな？　どうしたんだ？
+EN: Kyousuke「A-Anyway, why this all of a sudden? Something＿happened?」
+HB: Kyousuke「E-Enfim, por que isso de repente? Algo aconteceu?」
+ES: 「A-De todos modos, ¿por qué＿esto de repente? ¿Pasó algo?」
+PT: M-mas foi bem do nada, hein? O que houve?
+ST: ok
+
+@128 fala id=14029 locutor=京介 alinh=id
+JP: え……まあ暇だけど？
+EN: Kyousuke「Eh... I guess I'm free.」
+HB: Kyousuke「Eh... Acho que estou livre.」
+ES: 「Eh... Supongo que estoy libre.」
+PT: Hã... bom, livre eu tô.
+ST: ok
+
+@133 fala id=482 locutor=あやせ alinh=id
+JP: じゃあ……わたしと会ってくれませんか？
+EN: Ayase「Well then... could you meet up with me?」
+HB: Ayase「Bem, então... você poderia se encontrar comigo?」
+ES: 「Entonces... ¿podrías reunirte conmigo?」
+PT: Então... poderia se encontrar comigo?
+ST: ok
+
+@141 fala id=483 locutor=あやせ alinh=id
+JP: その……この間のお礼がしたいし……ダメですか？
+EN: Ayase「Um... I wanted to thank you... Would you mind?」
+HB: Ayase「Hum... eu queria te agradecer...＿Você se importaria?」
+ES: 「Um... Quería agradecerte... ¿Te importaría?」
+PT: É que... quero agradecer pelo outro dia... não pode?
+ST: ok
+
+@144 fala id=14030 locutor=京介 alinh=id
+JP: ダメなわけないだろう
+EN: Kyousuke「Of course I wouldn't.」
+HB: Kyousuke「Claro que não.」
+ES: 「Por supuesto que no me importaría.」
+PT: Claro que pode.
+ST: ok
+
+@148 fala id=484 locutor=あやせ alinh=id
+JP: よかった
+EN: Ayase「Good.」
+HB: Ayase「Bom.」
+ES: 「Bien.」
+PT: Que bom.
+ST: ok
+
+@150 fala id=14031 locutor=京介 alinh=id
+JP: でも、お礼なんて、気にしなくていいんだぜ？
+EN: Kyousuke「But you don't really need to thank me.」
+HB: Kyousuke「Mas você realmente não precisa me agradecer.」
+ES: 「Pero realmente no necesitas agradecerme.」
+PT: Mas não precisa se preocupar com agradecimento, viu?
+ST: ok
+
+@151 fala id=14032 locutor=京介 alinh=id
+JP: 俺が好きでやったことなんだから
+EN: Kyousuke「I did what I did because I wanted to.」
+HB: Kyousuke「Fiz o que fiz porque quis.」
+ES: 「Hice lo que hice porque quería.」
+PT: Eu fiz porque quis.
+ST: ok
+
+@154 fala id=485 locutor=あやせ alinh=id
+JP: ……お兄さん
+EN: Ayase「Onii-san...」
+HB: Ayase「Onii-san...」
+ES: 「Onii-san...」
+PT: ......Onii-san.
+ST: ok
+
+@159 fala id=14033 locutor=京介 alinh=id
+JP: ……ごく
+EN: Kyousuke「*gulp*」
+HB: Kyousuke「*gulp*」
+ES: 「*tragar saliva*」
+PT: ......Glup.
+NT: reaproveitado de AKYO_0020T@142
+ST: ok
+
+@160 narracao id=9322 alinh=id
+JP: ……な……なんということだ……
+EN: ...W-What's going on here?
+HB: ...O-O que está acontecendo aqui?
+ES: ...¿Q-¿Qué está pasando aquí?
+PT: ......M-mas que coisa é essa......
+ST: ok
+
+@161 narracao id=9323 alinh=id
+JP: あまりのことに声が出ない
+EN: I can't say a word.
+HB: Não consigo dizer uma palavra.
+ES: No puedo decir ni una palabra.
+PT: É tanta coisa que nem consigo falar.
+ST: ok
+
+@165 fala id=486 locutor=あやせ alinh=id
+JP: やっぱり……だめですよね
+EN: Ayase「I see... I guess you can't then.」
+HB: Ayase「Entendo... Acho que então você não pode.」
+ES: 「Ya veo... Supongo que no puedes entonces.」
+PT: Então... não pode, não é?
+ST: ok
+
+@166 fala id=14034 locutor=京介 alinh=id
+JP: だ、だだだ、ダメじゃない！　行く！　絶対行くぜ！
+EN: Kyousuke「N-N-N-No! That's not it at all! I'll go! I'll definitely go!」
+HB: Kyousuke「N-N-N-Não! Não é nada disso! Eu irei!＿Eu definitivamente irei!」
+ES: 「¡N-N-N-No! ¡No es eso en absoluto! ¡Iré! ¡Definitivamente＿iré!」
+PT: P-p-p-pode, sim! Eu vou! Com certeza eu vou!
+ST: ok
+
+@170 fala id=487 locutor=あやせ alinh=id
+JP: そ、そうですか
+EN: Ayase「O-Okay.」
+HB: Ayase「O-Ok.」
+ES: 「E-Está bien.」
+PT: É-é mesmo?
+ST: ok
+
+@174 fala id=14035 locutor=京介 alinh=id
+JP: 楽しみにしてるぜ。あやせとのデート
+EN: Kyousuke「I'm looking forward to the date, Ayase.」
+HB: Kyousuke「Estou ansioso pelo encontro, Ayase.」
+ES: 「Estoy deseando que llegue la cita, Ayase.」
+PT: Tô ansioso. Pelo encontro com a Ayase.
+NT: デート = 'encontro' (romântico).
+ST: ok
+
+@179 fala id=488 locutor=あやせ alinh=id
+JP: で、デートって……
+EN: Ayase「D-Date?」
+HB: Ayase「E-Encontro?」
+ES: 「¿C-Cita?」
+PT: E-encontro...
+ST: ok
+
+@186 fala id=489 locutor=あやせ alinh=id
+JP: なに言ってるんですか……も、もぉ
+EN: Ayase「What are you saying, geez...」
+HB: Ayase「O que você está dizendo, nossa...」
+ES: 「Qué estás diciendo, dios...」
+PT: O que está dizendo... p-poxa.
+ST: ok
+
+@190 fala id=14036 locutor=京介 alinh=id
+JP: 楽しみにしてるぜ。あやせとのデート
+EN: Kyousuke「I'm looking forward to the date, Ayase.」
+HB: Kyousuke「Estou ansiosa pelo encontro, Ayase.」
+ES: 「Estoy deseando que llegue la cita, Ayase.」
+PT: Tô ansioso. Pelo encontro com a Ayase.
+NT: @186 e @202: reações alternativas (ramos).
+ST: ok
+
+@196 fala id=490 locutor=あやせ alinh=id
+JP: で、デートって……
+EN: Ayase「D-Date?」
+HB: Ayase「E-Encontro?」
+ES: 「¿C-Cita?」
+PT: E-encontro...
+ST: ok
+
+@202 fala id=491 locutor=あやせ alinh=id
+JP: 変なこと言わないでください。気持ち悪いです
+EN: Ayase「Please don't say such weird things. It's disgusting.」
+HB: Ayase「Por favor, não diga essas coisas estranhas.＿É nojento.」
+ES: 「Por favor, no digas cosas tan raras. Es asqueroso.」
+PT: Não diga coisas estranhas, por favor. É nojento.
+ST: ok

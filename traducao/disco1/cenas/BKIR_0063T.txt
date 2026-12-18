@@ -1,0 +1,453 @@
+# CENA BKIR_0063T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹に手助けしないわけがない
+EN: Kirino Route · There's No Way I Wouldn't Help My Little Sister
+HB: Rota Kirino · De jeito nenhum eu não ajudaria minha irmãzinha
+ES: Ruta de Kirino · Es Imposible Que Yo No Ayude A Mi Hermanita
+PT: Rota Kirino · Não tem como eu não ajudar minha irmã
+ST: ok
+
+@31 fala id=2101 locutor=桐乃 alinh=id
+JP: マジでやるの？
+EN: Kirino「Do I seriously have to do it?」
+HB: Kirino「Eu realmente tenho que fazer isso?」
+ES: 「¿De verdad tengo que hacerlo?」
+PT: Vou ter que fazer isso mesmo?
+ST: ok
+
+@32 fala id=8714 locutor=京介 alinh=id
+JP: のっけからやる気ねえな
+EN: Kyousuke「You haven't been very cooperative since the＿beginning.」
+HB: Kyousuke「Você não tem sido muito cooperativa desde o＿início.」
+ES: 「No has sido muy cooperativa desde el principio.」
+PT: Já começa sem vontade nenhuma, hein.
+ST: ok
+
+@37 fala id=2102 locutor=桐乃 alinh=id
+JP: 当たり前でしょ。だって、別にあたしは困ってないもん
+EN: Kirino「Of course. After all, I'm not troubled by it at all.」
+HB: Kirino「É claro. Afinal, não estou nem um pouco＿incomodada com isso.」
+ES: 「Por supuesto. Después de todo, no me preocupa＿en absoluto.」
+PT: É óbvio. Afinal, eu não tenho problema nenhum.
+ST: ok
+
+@40 fala id=8725 locutor=京介 alinh=id
+JP: おまえが困ってなくても、こっちが困ってるんだよ
+EN: Kyousuke「Even if you're not troubled, I am.」
+HB: Kyousuke「Mesmo que você não esteja com problemas, eu estou.」
+ES: 「Incluso si a ti no te preocupa, a mí sí.」
+PT: Você pode não ter problema, mas eu tenho.
+ST: ok
+
+@45 fala id=2103 locutor=桐乃 alinh=id
+JP: は？　あんたが困っても知ったことじゃないし
+EN: Kirino「Huh? You being troubled has nothing to do with＿me.」
+HB: Kirino「Hã? Você estar com problemas não tem nada a ver＿comigo.」
+ES: 「¿Huh? Que tú estés preocupado no tiene nada que ver＿conmigo.」
+PT: Hã? Seu problema não é da minha conta.
+ST: ok
+
+@48 fala id=2104 locutor=桐乃 alinh=id
+JP: あたしは、オタク趣味の記憶なんていらないっつーの
+EN: Kirino「I don't need any memories about having otaku＿hobbies.」
+HB: Kirino「Não preciso de nenhuma memória sobre ter hobbies＿de otaku.」
+ES: 「No necesito ningún recuerdo sobre tener aficiones otaku.」
+PT: Eu não preciso de lembrança nenhuma de hobby otaku.
+ST: ok
+
+@52 fala id=8736 locutor=京介 alinh=id
+JP: ……あっそ
+EN: Kyousuke「...Ah, is that so.」
+HB: Kyousuke「...Ah, é mesmo.」
+ES: 「...Ah, ¿es así?」
+PT: ......Ah, é.
+ST: ok
+
+@57 fala id=2105 locutor=桐乃 alinh=id
+JP: ちょ、ちょっと。なにその態度。あんたこそ、やる気なくない？
+EN: Kirino「H-Hold on. What's with that attitude of yours?＿Aren't you the one that isn't motivated?」
+HB: Kirino「E-Espere. O que há com essa sua atitude? Não é＿você que não está motivado?」
+ES: 「E-Espera. ¿Qué pasa con esa actitud tuya? ¿No eres tú＿el que no está motivado?」
+PT: P-peraí. Que atitude é essa? Você é que não parece com vontade, não?
+ST: ok
+
+@58 fala id=8747 locutor=京介 alinh=id
+JP: ……いや、あまりにもおまえにやる気がないから……どうしたもんかなってさ
+EN: Kyousuke「...No, it's because you're just not willing to do it... So＿I don't know what to do.」
+HB: Kyousuke「...Não, é porque você não está com vontade...＿Então não sei o que fazer.」
+ES: 「...No, es porque simplemente no estás dispuesta a hacerlo...＿Así que no sé qué hacer.」
+PT: ......Não, é que você tá com tão pouca vontade... que eu fiquei pensando no que fazer.
+ST: ok
+
+@63 fala id=2106 locutor=桐乃 alinh=id
+JP: や、やんないとは言ってないじゃん
+EN: Kirino「I-I didn't say I'm not doing it.」
+HB: Kirino「E-eu não disse que não vou fazer isso.」
+ES: 「N-No dije que no lo haré.」
+PT: E-eu não disse que não ia fazer.
+ST: ok
+
+@64 narracao id=7003 alinh=id
+JP: 相変わらずわけわからんやつだ。どっちだよ
+EN: As usual, I don't understand her at all. Which is it,＿then?
+HB: Como de costume, eu não a entendo de forma alguma.
+ES: Como siempre, no la entiendo en absoluto. Entonces, ¿cuál es?
+PT: Continua incompreensível como sempre. Afinal, é sim ou não?
+ST: ok
+
+@70 fala id=2107 locutor=桐乃 alinh=id
+JP: ていうかさぁ……記憶がないとかって、実は全部でっち上げなんでしょ？
+EN: Kirino「Come to think of it... this thing about memory loss,＿you actually fabricated all of it, right?」
+HB: Kirino「Pensando bem... essa coisa de perda de memória,＿você na verdade inventou tudo isso, certo?」
+ES: 「Ahora que lo pienso... esto de la pérdida de memoria,＿en realidad lo inventaste todo, ¿verdad?」
+PT: Aliás... essa história de perda de memória, na verdade é tudo invenção sua, né?
+ST: ok
+
+@75 fala id=2108 locutor=桐乃 alinh=id
+JP: そうよ、そうに決まってる！
+EN: Kirino「Yes, I'm sure that's it!」
+HB: Kirino「Sim, tenho certeza que é isso!」
+ES: 「¡Sí, estoy segura de que es eso!」
+PT: Isso, só pode ser isso!
+ST: ok
+
+@78 fala id=8758 locutor=京介 alinh=id
+JP: それが、困ったことに全部マジなんだよ！
+EN: Kyousuke「The problem is that all of it is true!」
+HB: Kyousuke「O problema é que tudo isso é verdade!」
+ES: 「¡El problema es que todo es verdad!」
+PT: O problema é que é tudo verdade!
+ST: ok
+
+@84 fala id=2109 locutor=桐乃 alinh=id
+JP: うう……何度も言われるとその気になってきそう……
+EN: Kirino「Guh... It feels that I'll start to think the same if you＿keep saying that...」
+HB: Kirino「Guh... Parece que vou começar a pensar o mesmo se＿você continuar dizendo isso...」
+ES: 「Guh... Siento que empezaré a pensar lo mismo si sigues＿diciendo eso...」
+PT: Uuh... de tanto você repetir, eu vou acabar acreditando...
+ST: ok
+
+@88 fala id=2110 locutor=桐乃 alinh=id
+JP: はっ！？　まさか、これが洗脳！？
+EN: Kirino「*gasp*?! Could this be brainwashing?!」
+HB: Kirino「*Uff*?! Isto poderia ser uma lavagem cerebral?!」
+ES: 「¡¿*jadeo*?! ¡¿Podría ser esto lavado de cerebro?!」
+PT: Ah!? Não vai me dizer que isso é lavagem cerebral!?
+ST: ok
+
+@89 fala id=8769 locutor=京介 alinh=id
+JP: ちげーよ！
+EN: Kyousuke「That's not it!」
+HB: Kyousuke「Não é isso!」
+ES: 「¡No es eso!」
+PT: Não é!
+ST: ok
+
+@94 fala id=8780 locutor=京介 alinh=id
+JP: い、いや……
+EN: Kyousuke「N-No...」
+HB: Kyousuke「N-Não...」
+ES: 「N-No...」
+PT: N-não...
+NT: Ramo alternativo (resposta hesitante, que Kirino aproveita em @97).
+ST: ok
+
+@97 fala id=2111 locutor=桐乃 alinh=id
+JP: あ！　いまつっかえた！　なんでそこでつっかえるわけ？
+EN: Kirino「Ah! You just stuttered! Why were you stuttering at＿that moment?」
+HB: Kirino「Ah! você acabou de gaguejar! Por que você estava＿gaguejando naquele momento?」
+ES: 「¡Ah! ¡Acabas de tartamudear! ¿Por qué tartamudeabas＿en ese momento?」
+PT: Ah! Agora você gaguejou! Por que gaguejou nessa hora?
+ST: ok
+
+@103 fala id=2112 locutor=桐乃 alinh=id
+JP: ほんといい加減にしてくんない？
+EN: Kirino「Isn't it about time you stop this?」
+HB: Kirino「Não é hora de você parar com isso?」
+ES: 「¿No es hora de que pares esto?」
+PT: Dá pra parar com isso de uma vez?
+ST: ok
+
+@104 fala id=8791 locutor=京介 alinh=id
+JP: ちょっと言葉を選んだだけでこれか！？　全部本当なんだって！
+EN: Kyousuke「I was just carefully choosing my words and yet＿you're reacting like this?! It's all real!」
+HB: Kyousuke「Eu estava apenas escolhendo cuidadosamente minhas＿palavras e mesmo assim você está reagindo assim...!＿Tudo isso é real!」
+ES: 「¡Solo estaba eligiendo cuidadosamente mis palabras y aún＿así reaccionas así?! ¡Todo es real!」
+PT: Só escolhi um pouco as palavras e você já reage assim!? É tudo verdade, já falei!
+ST: ok
+
+@107 fala id=2113 locutor=桐乃 alinh=id
+JP: あんたの言葉は、何言われても信じないけど
+EN: Kirino「I'm not going to believe your words, no matter what＿you say.」
+HB: Kirino「Não vou acreditar nas suas palavras, não importa＿o que você diga.」
+ES: 「No voy a creer tus palabras, no importa lo que digas.」
+PT: Seja lá o que você disser, eu não vou acreditar.
+ST: ok
+
+@108 narracao id=7005 alinh=id
+JP: じゃあ聞くんじゃねえよ！
+EN: Then why are you asking me?!
+HB: Então por que você está me perguntando?!
+ES: ¡Entonces por qué me estás preguntando?!
+PT: Então não pergunta!
+ST: ok
+
+@110 fala id=8802 locutor=京介 alinh=id
+JP: あのなぁ、おまえは自分の記憶が欠けてて気持ち悪くないのか？
+EN: Kyousuke「Hey, don't you feel terrible having some of your＿memories missing?」
+HB: Kyousuke「Ei, você não se sente mal por ter perdido algumas＿de suas memórias?」
+ES: 「Oye, ¿no te sientes terrible al tener algunos de tus＿recuerdos perdidos?」
+PT: Escuta, você não se sente mal com um pedaço da memória faltando?
+ST: ok
+
+@116 fala id=2114 locutor=桐乃 alinh=id
+JP: まー多少はそーゆーのもあるんだケドさー
+EN: Kirino「Well, I do feel that way a little.」
+HB: Kirino「Bem, eu me sinto um pouco assim.」
+ES: 「Bueno, sí me siento así un poco.」
+PT: Bom, um pouco eu me sinto, né.
+ST: ok
+
+@120 fala id=2115 locutor=桐乃 alinh=id
+JP: でも、それがオタクの記憶だったら未練ないってゆーかぁ
+EN: Kirino「However, I don't have any regrets if it's otaku＿memories.」
+HB: Kirino「No entanto, não me arrependo se forem memórias＿otaku.」
+ES: 「Sin embargo, no tengo ningún arrepentimiento si son＿recuerdos otaku.」
+PT: Mas, se for lembrança de otaku, tipo, não faz falta.
+ST: ok
+
+@123 fala id=8813 locutor=京介 alinh=id
+JP: おい桐乃。それは……マジで言ってんのか……？
+EN: Kyousuke「Hey Kirino. Are you... seriously saying that?」
+HB: Kyousuke「Ei, Kirino. Você está... dizendo isso seriamente?」
+ES: 「Oye Kirino. ¿Estás... diciendo eso en serio?」
+PT: Ei, Kirino. Você... tá falando sério...?
+ST: ok
+
+@128 fala id=2116 locutor=桐乃 alinh=id
+JP: 本気も本気、超マジだっての
+EN: Kirino「I'm seriously serious, super-serious.」
+HB: Kirino「Estou falando sério, super sério.」
+ES: 「Estoy seria, súper seria.」
+PT: Seríssimo, supersério.
+ST: ok
+
+@129 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「......」
+HB: Kyousuke「......」
+ES: 「......」
+PT: ............
+ST: ok
+
+@133 fala id=2117 locutor=桐乃 alinh=id
+JP: な、なに真剣な顔してんの……？　うわっめ、目まで潤ませんな！
+EN: Kirino「W-What's with the serious look...? Uwah, don't get all＿teary-eyed!」
+HB: Kirino「Por que o olhar sério...? Uwah, não fique com os＿olhos marejados!」
+ES: 「¿Q-Qué pasa con esa mirada seria...? Uwah, ¡no te pongas＿todo lloroso!」
+PT: Q-que cara séria é essa...? Uaa, n-não fica com o olho cheio d'água!
+ST: ok
+
+@138 fala id=8824 locutor=京介 alinh=id
+JP: ったく。いいか、記憶ってのは人格形成において重要な……
+EN: Kyousuke「Geez. Listen, memories are important to building＿your character...」
+HB: Kyousuke「Caramba. Ouça, as memórias são importantes para＿construir seu caráter...」
+ES: 「Dios. Escucha, los recuerdos son importantes para formar＿tu carácter...」
+PT: Francamente. Escuta, a memória é importante na formação da personalidade...
+ST: ok
+
+@141 fala id=2118 locutor=桐乃 alinh=id
+JP: テレビで丸暗記したようなゴタクを並べんな
+EN: Kirino「Don't lecture me with words you randomly＿memorized from watching TV.」
+HB: Kirino「Não me ensine com palavras que você decorou＿aleatoriamente ao assistir TV.」
+ES: 「No me sermonees con palabras que memorizaste al azar＿de ver la televisión.」
+PT: Não vem com essa ladainha decorada da TV.
+ST: ok
+
+@142 fala id=8835 locutor=京介 alinh=id
+JP: ……とにかくだな。記憶を諦めるってことは、おまえの人生の一部を諦めるってことだぞ？
+EN: Kyousuke「...Anyway. Isn't giving up your memories the same as＿giving up part of your life?」
+HB: Kyousuke「...De qualquer forma. Desistir de suas lembranças＿não é o mesmo que desistir de parte de sua vida?」
+ES: 「...De todos modos. ¿No es renunciar a tus recuerdos＿lo mismo que renunciar a parte de tu vida?」
+PT: ......Enfim. Desistir da memória é desistir de uma parte da sua vida, sabia?
+ST: ok
+
+@146 fala id=2119 locutor=桐乃 alinh=id
+JP: ハァ？　いちいち大げさじゃん？
+EN: Kirino「Huh? Aren't you exaggerating too much?」
+HB: Kirino「Hã? Você não está exagerando muito?」
+ES: 「¿Huh? ¿No estás exagerando demasiado?」
+PT: Hã? Que exagero, toda hora.
+ST: ok
+
+@148 fala id=8846 locutor=京介 alinh=id
+JP: なあ、５分だけでいい。気が乗らなかったすぐやめてもいい。だから二人とチャットしてくれよ
+EN: Kyousuke「Hey, just five minutes will do. If you don't like it, you＿can stop right away. So please chat with the two of＿them.」
+HB: Kyousuke「Apenas cinco minutos servirão. Se você não gostar,＿pode parar imediatamente. Então, por favor, converse＿com elas.」
+ES: 「Oye, solo cinco minutos bastarán. Si no te gusta, puedes＿parar de inmediato. Así que por favor chatea con las dos.」
+PT: Escuta, só cinco minutos. Se não estiver a fim, pode parar na hora. Então conversa com as duas no chat.
+ST: ok
+
+@152 fala id=2120 locutor=桐乃 alinh=id
+JP: ふん……もしイヤだって言ったら？
+EN: Kirino「Hmph... If I say I don't want to?」
+HB: Kirino「Hmph... Se eu disser que não quero?」
+ES: 「Hmph... ¿Y si digo que no quiero?」
+PT: Hmpf... e se eu disser que não quero?
+ST: ok
+
+@155 fala id=8857 locutor=京介 alinh=id
+JP: なに言ってんだ。さっさとパソコンの前に座れ
+EN: Kyousuke「What are you saying? Hurry up and sit in front of＿the computer.」
+HB: Kyousuke「O que você está dizendo? Apresse-se e sente-se na＿frente do computador.」
+ES: 「¿Qué estás diciendo? Apúrate y siéntate frente a＿la computadora.」
+PT: Que conversa é essa? Senta logo na frente do computador.
+ST: ok
+
+@159 fala id=2121 locutor=桐乃 alinh=id
+JP: な、なにそれ、命令？
+EN: Kirino「W-What's that supposed to be, an order?」
+HB: Kirino「O-O que isso deveria ser, uma ordem?」
+ES: 「¿Q-Qué se supone que es eso, una orden?」
+PT: Q-que é isso, uma ordem?
+ST: ok
+
+@160 fala id=8868 locutor=京介 alinh=id
+JP: 俺はなぁ、おまえが記憶を取り戻すためなら、何でもするんだよ
+EN: Kyousuke「I will do anything for the sake of recovering your＿memories.」
+HB: Kyousuke「Farei qualquer coisa para recuperar suas memórias.」
+ES: 「Haré cualquier cosa por el bien＿de recuperar tus recuerdos.」
+PT: Escuta: pra você recuperar a memória, eu faço qualquer coisa.
+ST: ok
+
+@165 fala id=2122 locutor=桐乃 alinh=id
+JP: な、なんでもって……
+EN: Kirino「A-Anything, you say...」
+HB: Kirino「Qualquer coisa, você diz...」
+ES: 「¿C-Cualquier cosa, dices...」
+PT: Q-qualquer coisa...
+ST: ok
+
+@169 fala id=2123 locutor=桐乃 alinh=id
+JP: チッ、変態のくせにいい度胸じゃん
+EN: Kirino「Tch, you've got some nerve even though you're a＿pervert.」
+HB: Kirino「Tch, você tem coragem mesmo sendo um pervertido.」
+ES: 「Tch, tienes mucha cara aunque seas un pervertido.」
+PT: Tsc, que coragem pra um pervertido.
+ST: ok
+
+@174 fala id=8879 locutor=京介 alinh=id
+JP: ……そうしたら、諦める
+EN: Kyousuke「...If you do that, I'll give up.」
+HB: Kyousuke「...Se você fizer isso, eu desisto.」
+ES: 「...Si haces eso, me rendiré.」
+PT: ......Aí eu desisto.
+NT: Ramo: 'se depois disso nada voltar' — sujeito/objeto implícitos; mantido vago.
+ST: ok
+
+@177 fala id=2124 locutor=桐乃 alinh=id
+JP: ……え？
+EN: Kirino「...Eh?」
+HB: Kirino「...Eh?」
+ES: 「...¿Eh?」
+PT: ......Hã?
+ST: ok
+
+@178 fala id=8890 locutor=京介 alinh=id
+JP: 今までのことが全部、俺の妄想だったって認めてやるよ
+EN: Kyousuke「I'll admit everything up until now was my delusion.」
+HB: Kyousuke「Admito que tudo até agora foi ilusão minha.」
+ES: 「Admitiré que todo hasta ahora fue mi delirio.」
+PT: Admito que tudo até agora foi delírio meu.
+ST: ok
+
+@179 fala id=8901 locutor=京介 alinh=id
+JP: 親に言うなり、通報するなり、好きにすればいい……。でもな、おまえが記憶を失ってんのは事実なんだ
+EN: Kyousuke「Telling our parents, handing me over to the police,＿do whatever you want... But, the fact that lost your＿memories is the truth.」
+HB: Kyousuke「Dizer aos nossos pais, entregar-me à polícia, fazer＿o que quiser... Mas, o fato de ter perdido suas＿memórias é a verdade.」
+ES: 「Decirles a nuestros padres, entregarme a la policía, haz＿lo que quieras... Pero, el hecho de que perdiste tus recuerdos es＿la verdad.」
+PT: Conta pros nossos pais, chama a polícia, faz o que quiser... Mas que você perdeu a memória é fato.
+ST: ok
+
+@184 fala id=2125 locutor=桐乃 alinh=id
+JP: ……チッ……また騙そうとして……
+EN: Kirino「...Tch... Trying to fool me again...」
+HB: Kirino「...Tch... Tentando me enganar de novo...」
+ES: 「...Tch... Tratando de engañarme otra vez...」
+PT: ......Tsc... tentando me enganar de novo...
+ST: ok
+
+@188 fala id=2126 locutor=桐乃 alinh=id
+JP: ……でも、まさかそこまで言うとはね
+EN: Kirino「...But, to think you would say that much.」
+HB: Kirino「...Mas, pensar que você diria tanto assim.」
+ES: 「...Pero, pensar que dirías tanto.」
+PT: ......Mas não achei que você fosse chegar a esse ponto.
+ST: ok
+
+@190 fala id=8912 locutor=京介 alinh=id
+JP: 大げさって……おまえには事の重大さが……
+EN: Kyousuke「Exaggerated, you say... It's something important to＿you...」
+HB: Kyousuke「Exagero, você diz... É algo importante para＿você...」
+ES: 「Exagerado, dices... Es algo importante para ti...」
+PT: Exagero...? A gravidade disso, pra você...
+NT: Fala interrompida no JP (おまえには事の重大さが……); não completar.
+ST: ok
+
+@195 fala id=2127 locutor=桐乃 alinh=id
+JP: もう説教は聞き飽きたっつーの。はい、解散～
+EN: Kirino「I'm tired of listening to your lectures. Okay, you're＿dismissed～」
+HB: Kirino「Estou cansado de ouvir suas palestras. Ok,＿você está dispensado～」
+ES: 「Estoy cansada de escuchar tus sermones. Bien, quedas＿despedido～」
+PT: Já cansei de sermão. Pronto, reunião encerrada~
+ST: ok
+
+@198 fala id=8923 locutor=京介 alinh=id
+JP: ……桐乃
+EN: Kyousuke「...Kirino.」
+HB: Kyousuke「...Kirino.」
+ES: 「...Kirino.」
+PT: ......Kirino.
+ST: ok
+
+@202 fala id=2128 locutor=桐乃 alinh=id
+JP: しつこいってば
+EN: Kirino「You're annoying!」
+HB: Kirino「Você é irritante!」
+ES: 「¡Eres molesto!」
+PT: Que chato, já falei.
+ST: ok
+
+@203 fala id=8934 locutor=京介 alinh=id
+JP: 頼むから！　桐乃！
+EN: Kyousuke「I beg you! Kirino!」
+HB: Kyousuke「Eu te imploro! Kirino!」
+ES: 「¡Te lo ruego! ¡Kirino!」
+PT: Por favor! Kirino!
+ST: ok
+
+@207 fala locutor=桐乃 alinh=seq
+JP: …………
+EN: Kirino「.........」
+HB: Kirino「.........」
+ES: 「.........」
+PT: ............
+ST: ok
+
+@208 fala id=8945 locutor=京介 alinh=id
+JP: ……ごくり
+EN: Kyousuke「...*gulp*」
+HB: Kyousuke「...*gulp*」
+ES: 「...*gulp*」
+PT: ......Glup.
+ST: ok
+
+@213 fala id=2129 locutor=桐乃 alinh=id
+JP: あーもう……わかったってば！
+EN: Kirino「Ah geez... I get it!」
+HB: Kirino「Ah céus... Eu entendi!」
+ES: 「Ah Dios... ¡Entiendo!」
+PT: Aaah... tá bom, já entendi!
+ST: ok

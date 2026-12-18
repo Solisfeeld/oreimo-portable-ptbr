@@ -1,0 +1,516 @@
+# CENA AKYO_0143T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 到着★京の都
+EN: Arrival ★ City of Kyoto
+HB: Chegada ★ Cidade de Kyoto
+ES: Llegada ★ Ciudad de Kioto
+PT: Chegada ★ Antiga capital Kyoto
+ST: ok
+
+@32 fala id=15591 locutor=麻奈実 alinh=id
+JP: きょうちゃん……大丈夫？
+EN: Manami「Are you all right, Kyou-chan?」
+HB: Manami「Você está bem, Kyou-chan?」
+ES: 「¿Estás bien, Kyou-chan?」
+PT: Kyou-chan... tá tudo bem?
+ST: ok
+
+@33 fala id=5821 locutor=京介 alinh=id
+JP: 大丈夫……大丈夫……ふわぁぁぁぁ
+EN: Kyousuke「I'm all right... All right... *yawn*」
+HB: Kyousuke「Eu estou bem... Tudo bem... *bocejo*」
+ES: 「Estoy bien... Bien... *bostezo*」
+PT: Tá... tá tudo bem... fuaaaaah
+ST: ok
+
+@37 fala id=15592 locutor=麻奈実 alinh=id
+JP: やっぱり昨日あんまり寝てないんだ？　言ってくれれば新幹線の中で膝枕とかしてあげたよ？
+EN: Manami「So you really didn't sleep much last night? I would＿have lent you my lap as a pillow on the bullet train＿if you asked.」
+HB: Manami「Então você realmente não dormiu muito na noite＿passada? Eu teria lhe emprestado meu colo como＿travesseiro no trem-bala se você perguntasse.」
+ES: 「Entonces de verdad no dormiste mucho anoche,＿¿verdad? Te habría prestado mi regazo como＿almohada en el tren bala si lo hubieras pedido.」
+PT: Você não dormiu quase nada ontem, né? Se tivesse pedido, eu te emprestava o colo de travesseiro no trem-bala.
+ST: ok
+
+@40 fala id=5822 locutor=京介 alinh=id
+JP: いや、さすがにそれは
+EN: Kyousuke「No, better not do that.」
+HB: Kyousuke「Não, melhor não fazer isso.」
+ES: 「No, mejor no hagas eso.」
+PT: Não, isso já é demais.
+ST: ok
+
+@44 fala id=15593 locutor=麻奈実 alinh=id
+JP: だってこれからが修学旅行の本番なのに寝不足なんて
+EN: Manami「But the school trip is about to start and you're＿sleepy...」
+HB: Manami「Mas a viagem escolar está prestes a começar e＿você está com sono...」
+ES: 「Pero el viaje escolar está por empezar y tienes＿sueño...」
+PT: Mas a parte boa da viagem escolar começa agora, e você com sono...
+ST: ok
+
+@45 narracao id=6651 alinh=id
+JP: たしかに、麻奈実の膝枕があればぐっすり寝れたかもな……
+EN: Of course, I would've been able to sleep soundly if I＿used Manami's lap...
+HB: Claro, eu teria conseguido dormir profundamente＿se usasse o colo de Manami...
+ES: Por supuesto, habría podido dormir＿profundamente si usara el regazo de Manami...
+PT: Bom, é verdade que, no colo da Manami, eu talvez dormisse que nem pedra...
+ST: ok
+
+@49 fala id=15594 locutor=麻奈実 alinh=id
+JP: それに、京都の夏ってひどく蒸し暑いってガイドブックに書いてあったし
+EN: Manami「Also, it's written in the guidebook that Kyoto is＿awfully hot during summer.」
+HB: Manami「Além disso, está escrito no guia que Kyoto é＿muito quente durante o verão.」
+ES: 「Además, está escrito en la guía que Kioto es＿terriblemente caluroso durante el verano.」
+PT: E o guia de viagem dizia que o verão em Kyoto é abafado demais.
+ST: ok
+
+@54 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「.........」
+HB: Kyousuke「.........」
+ES: 「.........」
+PT: ............
+ST: ok
+
+@58 fala id=15595 locutor=麻奈実 alinh=id
+JP: ……きょうちゃん？
+EN: Manami「...Kyou-chan?」
+HB: Manami「...Kyou-chan?」
+ES: 「...¿Kyou-chan?」
+PT: ......Kyou-chan?
+ST: ok
+
+@59 fala id=5823 locutor=京介 alinh=id
+JP: ……ＺＺＺＺＺ
+EN: Kyousuke「...ZZZZZ」
+HB: Kyousuke「...ZZZZZ」
+ES: 「...ZZZZZ」
+PT: ......ZZZZZ
+ST: ok
+
+@63 fala id=15596 locutor=麻奈実 alinh=id
+JP: きょうちゃん、立ったまま寝てるの！？
+EN: Manami「Kyou-chan! You can sleep even while standing?!」
+HB: Manami「Kyou-chan! Você pode dormir mesmo em pé?!」
+ES: 「¡Kyou-chan! ¡¿Puedes dormir incluso de pie?!」
+PT: Kyou-chan, você tá dormindo em pé?!
+ST: ok
+
+@64 fala id=5824 locutor=京介 alinh=id
+JP: んあ！？　いかんいかん！
+EN: Kyousuke「Uwoh! Not good, not good!」
+HB: Kyousuke「Uwoh! Nada bom, nada bom!」
+ES: 「¡Uwoh! ¡Nada bien, nada bien!」
+PT: Hã!? Assim não, assim não!
+ST: ok
+
+@70 fala id=15597 locutor=麻奈実 alinh=id
+JP: ほら、日差しも強いし、途中で気分悪くなったら言ってね
+EN: Manami「See, the sun is intense. If you feel unwell on the＿way, do tell me!」
+HB: Manami「Veja, o sol está intenso. Se você se sentir＿mal no caminho, me diga!」
+ES: 「Mira, el sol es intenso. ¡Si te sientes mal en＿el camino, dímelo!」
+PT: Olha, o sol tá forte; se passar mal no caminho, me avisa, tá?
+ST: ok
+
+@71 fala id=5825 locutor=京介 alinh=id
+JP: おう、サンキュ
+EN: Kyousuke「Yeah, thank you.」
+HB: Kyousuke「Sim obrigado.」
+ES: 「Sí, gracias.」
+PT: Tá, valeu.
+ST: ok
+
+@76 fala id=15598 locutor=麻奈実 alinh=id
+JP: わたし、氷砂糖持って来てるから。疲れに効くんだよ
+EN: Manami「I brought some rock candy, it helps with fatigue～」
+HB: Manami「Trouxe alguns cristais de açúcar, que ajudam＿com o cansaço～」
+ES: 「Traje un poco de dulce de roca, ayuda con＿la fatiga～」
+PT: Eu trouxe açúcar-cande. É bom pro cansaço.
+ST: ok
+
+@79 fala id=5826 locutor=京介 alinh=id
+JP: おばあちゃんの知恵袋かよ！
+EN: Kyousuke「More old lady's knowledge!」
+HB: Kyousuke「Mais conhecimento de senhora!」
+ES: 「¡Más conocimiento de abuela!」
+PT: Isso é receita de vó!
+NT: おばあちゃんの知恵袋 = sabedoria popular de avó.
+ST: ok
+
+@80 fala id=5827 locutor=京介 alinh=id
+JP: ……てか、よくそんなこと知ってるよなー
+EN: Kyousuke「...It's really astonishing that you know such stuff.」
+HB: Kyousuke「...É realmente surpreendente que você saiba＿dessas coisas.」
+ES: 「...Es realmente asombroso que sepas esas cosas.」
+PT: ......Pô, como você sabe dessas coisas, hein.
+ST: ok
+
+@84 fala id=15599 locutor=麻奈実 alinh=id
+JP: え？　え？　そうかな？
+EN: Manami「Eh? Eh? Is that so?」
+HB: Manami「Eh? Eh? É verdade?」
+ES: 「¿Eh? ¿Eh? ¿Es así?」
+PT: Hã? Hã? Será?
+ST: ok
+
+@91 fala id=5828 locutor=京介 alinh=id
+JP: ……は？　なんのこっちゃ？
+EN: Kyousuke「...Huh? What's with that?」
+HB: Kyousuke「...Hã? O que há com isso?」
+ES: 「...¿Huh? ¿Qué es eso?」
+PT: ......Hã? Do que você tá falando?
+ST: ok
+
+@95 fala id=15600 locutor=麻奈実 alinh=id
+JP: 疑ってる？　ホントだって！　おばあちゃんに聞いたんだもん！
+EN: Manami「You doubt it? It's true! Grandma told me that!」
+HB: Manami「Você duvida? É verdade! Vovó me disse isso!」
+ES: 「¿Lo dudas? ¡Es verdad! ¡Mi abuela me lo dijo!」
+PT: Tá duvidando? É verdade! Foi minha avó que me ensinou!
+ST: ok
+
+@100 fala id=15601 locutor=麻奈実 alinh=id
+JP: あと、今晩のお風呂のときのためにティーパックも持ってきたんだよ
+EN: Manami「Furthermore, I brought teabags to use in tonight's＿bath.」
+HB: Manami「Além disso, trouxe saquinhos de chá para usar＿no banho desta noite.」
+ES: 「Además, traje bolsitas de té para usar en＿el baño de esta noche.」
+PT: E também trouxe saquinhos de chá pra hora do banho hoje à noite.
+ST: ok
+
+@103 fala id=5829 locutor=京介 alinh=id
+JP: そんなもんどうすんだよ？
+EN: Kyousuke「What did you bring them for?」
+HB: Kyousuke「Para que você os trouxe?」
+ES: 「¿Para qué las trajiste?」
+PT: E pra que isso?
+ST: ok
+
+@106 fala id=15602 locutor=麻奈実 alinh=id
+JP: 知らないの？　紅茶には保湿成分が入ってるから、日焼けした肌に効果があるんだよ
+EN: Manami「Don't you know? Red tea has moisturizing＿components; it's great for skin that has been＿overexposed to the sunlight.」
+HB: Manami「Você não sabe? O chá vermelho tem componentes＿hidratantes e é ótimo para peles superexpostas＿ao sol.」
+ES: 「¿No sabes? El té rojo tiene componentes＿humectantes; es genial para la piel que ha sido＿sobreexpuesta a la luz solar.」
+PT: Não sabia? O chá preto tem propriedades hidratantes, é bom pra pele que pegou sol.
+ST: ok
+
+@107 fala id=5830 locutor=京介 alinh=id
+JP: それ……大浴場でやる気か？
+EN: Kyousuke「About that... you intend to use it in a public bath?」
+HB: Kyousuke「Sobre isso... você pretende usá-lo no banho＿público?」
+ES: 「Sobre eso... ¿tienes la intención de usarlo en＿un baño público?」
+PT: Isso aí... você vai fazer no ofurô coletivo?
+ST: ok
+
+@112 fala id=15603 locutor=麻奈実 alinh=id
+JP: ……そっか……
+EN: Manami「...That's right...」
+HB: Manami「...Isso mesmo...」
+ES: 「...Es cierto...」
+PT: ......É mesmo...
+ST: ok
+
+@115 fala id=15604 locutor=麻奈実 alinh=id
+JP: さすがにみんながいたら持って行けないよね？　ティーパックは
+EN: Manami「I guess I can't just use teabags when everyone's＿here～」
+HB: Manami「Acho que não posso usar saquinhos de chá quando todos＿estão aqui～」
+ES: 「Supongo que no puedo usar bolsitas de té＿cuando todos están aquí～」
+PT: Com todo mundo lá, não dá pra levar, né? O saquinho de chá.
+ST: ok
+
+@116 fala id=5831 locutor=京介 alinh=id
+JP: そこじゃねー！　大きさ！　湯船がデカイから！
+EN: Kyousuke「That's not the point! It's the space! The bath is too＿big!」
+HB: Kyousuke「Não é essa a questão! É o espaço! O banho é muito＿grande!」
+ES: 「¡Ese no es el punto! ¡Es el espacio! ¡El baño es＿demasiado grande!」
+PT: Não é isso! O tamanho! A banheira é enorme!
+NT: Kyousuke rebate o motivo: num ofurô coletivo enorme, um saquinho de chá não faria efeito.
+ST: ok
+
+@121 fala id=5832 locutor=京介 alinh=id
+JP: ……お風呂にティーパック？　わからん
+EN: Kyousuke「...Using teabags in the bath? I don't get it.」
+HB: Kyousuke「...Usando saquinhos de chá no banho?＿Eu não entendo.」
+ES: 「...¿Usar bolsitas de té en el baño? No＿lo entiendo.」
+PT: ......Saquinho de chá no banho? Não entendi.
+ST: ok
+
+@125 fala id=15605 locutor=麻奈実 alinh=id
+JP: ふふふ。用意いいでしょ～
+EN: Manami「Ehehe. I'm pretty well-prepared, aren't I?」
+HB: Manami「Ehehe. Estou muito bem preparada, não estou?」
+ES: 「Ehehe. Estoy bastante bien preparada, ¿no?」
+PT: Hihihi. Bem preparada, né~
+ST: ok
+
+@126 narracao id=6653 alinh=id
+JP: ま、深くは突っ込まないでやるか……
+EN: Well, I won't pry any further...
+HB: Bom, não vou mais insistir...
+ES: Bueno, no indagaré más...
+PT: Bom, melhor não insistir no assunto...
+ST: ok
+
+@127 fala id=5833 locutor=京介 alinh=id
+JP: とにかく、俺はなんとか平気だから
+EN: Kyousuke「Anyway, it doesn't concern me.」
+HB: Kyousuke「De qualquer forma, isso não me preocupa.」
+ES: 「De todos modos, no me concierne.」
+PT: Enfim, eu tô bem, de algum jeito.
+ST: ok
+
+@134 fala id=15606 locutor=麻奈実 alinh=id
+JP: じゃあ、きょうちゃんが使って、ティーパック
+EN: Manami「Then, Kyou-chan should use a teabag.」
+HB: Manami「Então, Kyou-chan deve usar um saquinho de chá.」
+ES: 「Entonces, Kyou-chan debería usar una bolsita＿de té.」
+PT: Então usa você, Kyou-chan, o saquinho de chá.
+ST: ok
+
+@138 fala id=15607 locutor=麻奈実 alinh=id
+JP: 遠慮しないでいいよ。わたしの事は気にしないでね
+EN: Manami「You don't have to hold back. Don't worry about me～」
+HB: Manami「Você não precisa se conter. Não se preocupe＿comigo～」
+ES: 「No tienes que contenerte. No te preocupes＿por mí～」
+PT: Não precisa fazer cerimônia. Não se preocupa comigo, tá?
+ST: ok
+
+@141 fala id=5834 locutor=京介 alinh=id
+JP: こんなもん俺が持ってても仕方ねーだろ
+EN: Kyousuke「There's no way I'm taking this thing.」
+HB: Kyousuke「De jeito nenhum eu vou levar esta coisa.」
+ES: 「No hay forma de que tome esto.」
+PT: Não adianta nada eu ficar com uma coisa dessas.
+ST: ok
+
+@147 fala id=15608 locutor=麻奈実 alinh=id
+JP: こんなもんって……わたしはきょうちゃんに、元気になって欲しいと思って……
+EN: Manami「"This thing"... I just want you to get better...」
+HB: Manami「"Essa coisa"... eu só quero que você melhore...」
+ES: 「«Esto»... Solo quiero que te mejores...」
+PT: Uma coisa dessas... eu só queria que você ficasse bem, Kyou-chan...
+ST: ok
+
+@148 narracao id=6654 alinh=id
+JP: う……俺のことを思ってくれてんのに、ひでえこと言っちまった……
+EN: Ugh... She was caring for me and I ended up saying＿something cruel...
+HB: Ugh... Ela estava cuidando de mim e eu acabei＿dizendo algo cruel...
+ES: Ugh... Ella se preocupaba por mí y terminé＿diciendo algo cruel...
+PT: Ugh... ela pensando em mim, e eu dizendo uma coisa cruel dessas...
+ST: ok
+
+@149 fala id=5835 locutor=京介 alinh=id
+JP: わ、わかった！　わかったから！
+EN: Kyousuke「U-Understood! I've got it!」
+HB: Kyousuke「Entendido! Eu vou levar!」
+ES: 「¡E-Entendido! ¡Ya tengo!」
+PT: T-tá bom! Tá bom, já entendi!
+ST: ok
+
+@150 fala id=5836 locutor=京介 alinh=id
+JP: 俺はもう大丈夫だ！
+EN: Kyousuke「I'm fine already!」
+HB: Kyousuke「Já estou bem!」
+ES: 「¡Ya estoy bien!」
+PT: Eu já tô bem!
+ST: ok
+
+@157 fala id=15609 locutor=麻奈実 alinh=id
+JP: ホントに？
+EN: Manami「Truly?」
+HB: Manami「Verdade?」
+ES: 「¿De verdad?」
+PT: Sério?
+ST: ok
+
+@158 fala id=5837 locutor=京介 alinh=id
+JP: うん。ホントに。だからせっかくの京都を楽しもうぜ
+EN: Kyousuke「Yeah, seriously. Let's enjoy Kyoto.」
+HB: Kyousuke「Sim, sério. Vamos aproveitar Kyoto.」
+ES: 「Sí, en serio. Disfrutemos Kioto.」
+PT: É. Sério. Então vamos aproveitar Kyoto, que a gente veio de tão longe.
+ST: ok
+
+@162 fala id=5838 locutor=京介 alinh=id
+JP: ……け、けど……
+EN: Kyousuke「H-However...」
+HB: Kyousuke「P-Porém...」
+ES: 「S-Sin embargo...」
+PT: ......M-mas...
+ST: ok
+
+@166 fala id=15610 locutor=麻奈実 alinh=id
+JP: 遠慮しないでいいよ～
+EN: Manami「You don't need to hold back～」
+HB: Manami「Você não precisa se segurar～」
+ES: 「No necesitas contenerte～」
+PT: Não precisa fazer cerimônia~
+ST: ok
+
+@167 narracao id=6655 alinh=id
+JP: つーか、こんなものより、麻奈実の笑顔の方がよっぽど元気が出てくるな……
+EN: Though, rather than that, Manami's smile greatly＿lifted my spirits.
+HB: Embora, ao invés disso, o sorriso de Manami＿tenha levantado muito meu ânimo.
+ES: Aunque, más que eso, la sonrisa de Manami＿levantó mucho mi ánimo.
+PT: Pô, mais do que isso, o sorriso da Manami é que me dá ânimo...
+ST: ok
+
+@171 fala id=15611 locutor=麻奈実 alinh=id
+JP: わたしはきょうちゃんに元気になって欲しいの
+EN: Manami「I want Kyou-chan to get better～」
+HB: Manami「Eu quero que Kyou-chan melhore～」
+ES: 「Quiero que Kyou-chan mejore～」
+PT: Eu quero que você fique bem, Kyou-chan.
+ST: ok
+
+@172 fala id=5839 locutor=京介 alinh=id
+JP: ……あんがとよ
+EN: Kyousuke「Thank you.」
+HB: Kyousuke「Obrigado.」
+ES: 「Gracias.」
+PT: ......Valeu.
+ST: ok
+
+@176 fala id=15612 locutor=麻奈実 alinh=id
+JP: ちょっとは元気になった？
+EN: Manami「Are you feeling better?」
+HB: Manami「Você está se sentindo melhor?」
+ES: 「¿Te sientes mejor?」
+PT: Ficou um pouquinho melhor?
+ST: ok
+
+@177 fala id=5840 locutor=京介 alinh=id
+JP: ま、まあな
+EN: Kyousuke「Guess so.」
+HB: Kyousuke「Acho que sim.」
+ES: 「Supongo que sí.」
+PT: B-bom, fiquei.
+ST: ok
+
+@178 fala id=5841 locutor=京介 alinh=id
+JP: もう大丈夫だ！
+EN: Kyousuke「I'm all right now!」
+HB: Kyousuke「Estou bem agora!」
+ES: 「¡Ya estoy bien!」
+PT: Já tô bem!
+ST: ok
+
+@181 fala id=15613 locutor=麻奈実 alinh=id
+JP: ホントに？
+EN: Manami「Really?」
+HB: Manami「Sério?」
+ES: 「¿De verdad?」
+PT: Sério?
+ST: ok
+
+@182 fala id=5842 locutor=京介 alinh=id
+JP: うん。ホントに。だからせっかくの京都を楽しもうぜ
+EN: Kyousuke「Yeah, really. Let's enjoy this Kyoto trip.」
+HB: Kyousuke「Sim, sério. Vamos aproveitar esta viagem a Kyoto.」
+ES: 「Sí, de verdad. Disfrutemos este viaje a Kioto.」
+PT: É. Sério. Então vamos aproveitar Kyoto, que a gente veio de tão longe.
+ST: ok
+
+@189 fala id=15614 locutor=麻奈実 alinh=id
+JP: ホント、嘘じゃないよね？
+EN: Manami「Really? You're not lying to me, right?」
+HB: Manami「Sério? Você não está mentindo para mim, certo?」
+ES: 「¿De verdad? No me estás mintiendo, ¿verdad?」
+PT: Sério mesmo, não é mentira?
+ST: ok
+
+@192 fala id=5843 locutor=京介 alinh=id
+JP: 嘘じゃねーって！
+EN: Kyousuke「I'm not lying!」
+HB: Kyousuke「Eu não estou mentindo!」
+ES: 「¡No estoy mintiendo!」
+PT: Não é mentira!
+ST: ok
+
+@196 fala id=15615 locutor=麻奈実 alinh=id
+JP: とにかくわたしはきょうちゃんが心配なんだよ～
+EN: Manami「Anyway, I'm very worried about Kyou-chan～」
+HB: Manami「Enfim, estou muito preocupada com Kyou-chan～」
+ES: 「De todos modos, estoy muy preocupada＿por Kyou-chan～」
+PT: Enfim, eu tô preocupada com você, Kyou-chan~
+ST: ok
+
+@197 fala id=5844 locutor=京介 alinh=id
+JP: わ、わかった！　わかったから！
+EN: Kyousuke「I-I get it! I get it!」
+HB: Kyousuke「E-Eu entendi! Já entendi!」
+ES: 「¡L-Lo entiendo! ¡Lo entiendo!」
+PT: T-tá bom! Tá bom, já entendi!
+ST: ok
+
+@198 fala id=5845 locutor=京介 alinh=id
+JP: 俺はもう大丈夫だ！
+EN: Kyousuke「I'm all right now!」
+HB: Kyousuke「Estou bem agora!」
+ES: 「¡Ya estoy bien!」
+PT: Eu já tô bem!
+ST: ok
+
+@202 fala id=15616 locutor=麻奈実 alinh=id
+JP: ホントに？
+EN: Manami「Really?」
+HB: Manami「Sério?」
+ES: 「¿De verdad?」
+PT: Sério?
+ST: ok
+
+@203 fala id=5846 locutor=京介 alinh=id
+JP: うん。ホントに。だから楽しもうぜ
+EN: Kyousuke「Yeah, really. So let's enjoy our trip.」
+HB: Kyousuke「Sim, sério. Então vamos aproveitar nossa viagem.」
+ES: 「Sí, de verdad. Así que disfrutemos nuestro viaje.」
+PT: É. Sério. Então vamos aproveitar.
+ST: ok
+
+@208 fala id=5847 locutor=京介 alinh=id
+JP: あ、ああ……
+EN: Kyousuke「Ye-Yes...」
+HB: Kyousuke「Sim...」
+ES: 「S-Sí...」
+PT: A-ah...
+ST: ok
+
+@213 fala id=15617 locutor=麻奈実 alinh=id
+JP: 全然大丈夫には見えないけど……
+EN: Manami「You don't look good at all though...」
+HB: Manami「Mas você não parece nada bem...」
+ES: 「Sin embargo, no te ves nada bien...」
+PT: Você não parece nada bem, mas...
+ST: ok
+
+@217 fala id=15618 locutor=麻奈実 alinh=id
+JP: 無理しなくていいからね？
+EN: Manami「You don't have to force yourself, you know?」
+HB: Manami「Você não precisa se forçar, sabe?」
+ES: 「No tienes que forzarte, ¿sabes?」
+PT: Não precisa forçar, tá?
+ST: ok
+
+@218 fala id=5848 locutor=京介 alinh=id
+JP: 全然……無理……して……ねーから
+EN: Kyousuke「I'm not... forcing... myself... at all.」
+HB: Kyousuke「Eu não estou... me forçando... de jeito nenhum.」
+ES: 「No estoy... forzándome... a mí mismo...＿en absoluto.」
+PT: Não... tô... forçando... nada.
+ST: ok
+
+@219 fala id=5849 locutor=京介 alinh=id
+JP: ……まあ、せいぜい楽しもうな
+EN: Kyousuke「...Well, Let's have some fun.」
+HB: Kyousuke「...Bem, vamos nos divertir.」
+ES: 「...Bueno, divirtámonos un poco.」
+PT: ......Bom, vamos nos divertir do jeito que der.
+ST: ok
+
+@223 fala id=15619 locutor=麻奈実 alinh=id
+JP: あ、うん……
+EN: Manami「Ah, yes...」
+HB: Manami「Ah, sim...」
+ES: 「Ah, sí...」
+PT: Ah, tá...
+ST: ok

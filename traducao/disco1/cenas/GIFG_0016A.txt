@@ -1,0 +1,770 @@
+# CENA GIFG_0016A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: ｉｆ・極悪桐乃編
+EN: if - The Abominable Kirino Chapter
+HB: if - Capítulo da Abominável Kirino
+ES: if - El Capítulo De La Abominable Kirino
+PT: if · A Kirino malvada
+NT: reaproveitado de GIFG_0000A@1
+ST: ok
+
+@15 fala id=3387 locutor=桐乃 alinh=id
+JP: とにかく！　今度はあっち見て来るから
+EN: Kirino「Anyways!  This time, you go over there and wait.」
+HB: Kirino「De qualquer forma! Desta vez,＿você vai até lá e espera.」
+ES: 「¡De todos modos! Esta vez, tú ve por allí y espera.」
+PT: Enfim! Agora vou dar uma olhada ali.
+NT: EN deste bloco errou ('you go over there'); JP igual a GIFG_0012A@15.
+ST: ok
+
+@16 fala id=14690 locutor=京介 alinh=id
+JP: お、おう……
+EN: Kyousuke「Y-Yeah...」
+HB: Kyousuke「S-Sim...」
+ES: 「S-Sí...」
+PT: T-tá...
+NT: reaproveitado de CKUR_0140A@103 (havia 3 versões)
+ST: ok
+
+@20 narracao id=9717 alinh=id
+JP: 結局、またしても桐乃の買い物を待つことに……
+EN: In the end, I'm waiting while Kirino shops again...
+HB: No final, estou esperando enquanto Kirino＿compra novamente...
+ES: Al final, estoy esperando mientras Kirino compra otra vez...
+PT: No fim, mais uma vez, fiquei esperando a Kirino terminar as compras...
+ST: ok
+
+@21 narracao id=9718 alinh=id
+JP: どうして、こうなるんだか……
+EN: How did it get like this...
+HB: Como é que fiquei assim...
+ES: ¿Cómo es que llegó a esto...
+PT: Por que sempre acaba assim...
+ST: ok
+
+@22 fala id=14691 locutor=京介 alinh=id
+JP: はあ
+EN: Kyousuke「*sigh*...」
+HB: Kyousuke「*suspiro*...」
+ES: 「*suspiro*...」
+PT: Haa.
+ST: ok
+
+@23 narracao id=9719 alinh=id
+JP: もうこれ以上、誰にも会わなきゃいいんだが
+EN: After this, it would be great if I didn't meet anyone＿else, but...
+HB: Depois disso, seria ótimo se eu não encontrasse＿mais ninguém, mas...
+ES: Después de esto, sería genial si no me encontrara con nadie＿más, pero...
+PT: Tomara que eu não encontre mais ninguém.
+ST: ok
+
+@24 fala id=18037 locutor=？？？ alinh=id
+JP: おお、これは奇遇でござるな
+EN: ???「Oh?  This is most unexpected!」
+HB: ???「Oh? Isso é muito inesperado!」
+ES: 「¿Oh? ¡Esto es lo más inesperado!」
+PT: Ooh, eis uma feliz coincidência!
+ST: ok
+
+@25 fala id=5016 locutor=？？？ alinh=id
+JP: あら……
+EN: ???「Ah...」
+HB: ???「Ah...」
+ES: 「Ah...」
+PT: Ora...
+ST: ok
+
+@26 fala id=14692 locutor=京介 alinh=id
+JP: ……えっ
+EN: Kyousuke「Eh?」
+HB: Kyousuke「Eh?」
+ES: 「¿Eh?」
+PT: ......Hã?
+NT: reaproveitado de FAYA_0031A@228
+ST: ok
+
+@37 narracao id=9720 alinh=id
+JP: 突然かけられた声に驚き、そちらに視線を向ける
+EN: I turned towards the sudden voices that surprised＿me.
+HB: Eu me virei para as vozes repentinas que＿me surpreenderam.
+ES: Me volví hacia las voces repentinas que me sorprendieron.
+PT: Surpreso com a voz que me chamou de repente, olhei pra lá.
+ST: ok
+
+@38 narracao id=9721 alinh=id
+JP: すると、黒猫と沙織が立っていた
+EN: As I did, I saw Kuroneko and Saori standing there.
+HB: Ao fazer isso, vi Kuroneko e Saori paradas ali.
+ES: Al hacerlo, vi a Kuroneko y Saori de pie allí.
+PT: E lá estavam a Kuroneko e a Saori.
+ST: ok
+
+@39 narracao id=9722 alinh=id
+JP: な、なんだってこいつ等が……！？
+EN: W-What are these guys doing...?!
+HB: O que essas garotas estão fazendo...?!
+ES: ¡¿Q-Qué están haciendo estos tipos...?!
+PT: P-por que justo essas duas...!?
+ST: ok
+
+@40 fala id=14693 locutor=京介 alinh=id
+JP: よ、よお。どうしたんだ？
+EN: Kyousuke「Y-Yo. How's it going?」
+HB: Kyousuke「O-Olá. Como vai?」
+ES: 「S-Saludos. ¿Cómo les va?」
+PT: E-e aí. O que houve?
+ST: ok
+
+@42 fala id=18038 locutor=沙織 alinh=id
+JP: ふっふっふ。今日は拙者、黒猫氏のお供でござるよ
+EN: Saori「Fufufu. I am accompanying Kuroneko-shi today.」
+HB: Saori「Fufufu. Estou acompanhando Kuroneko-shi hoje.」
+ES: 「Fufufu. Estoy acompañando a Kuroneko-shi hoy.」
+PT: Fufufu. Hoje, esta humilde pessoa acompanha Kuroneko-shi.
+ST: ok
+
+@43 fala id=14694 locutor=京介 alinh=id
+JP: そうなのか？　なんだ、何かあるのか
+EN: Kyousuke「Is that so?  Oh, was there something going on?」
+HB: Kyousuke「É mesmo? Ah, estava acontecendo alguma coisa?」
+ES: 「¿Es así? Oh, ¿pasaba algo?」
+PT: É? O que foi, tem alguma coisa?
+ST: ok
+
+@44 fala id=5017 locutor=黒猫 alinh=id
+JP: ……特に、何もないわ
+EN: Kuroneko「There isn't really anything.」
+HB: Kuroneko「Não realmente nada.」
+ES: 「No hay realmente nada.」
+PT: ......Nada de especial.
+ST: ok
+
+@50 fala id=18039 locutor=沙織 alinh=id
+JP: 黒猫氏？　いいのですか？
+EN: Saori「Kuroneko-shi? Is that okay?」
+HB: Saori「Kuroneko-shi? Tudo bem?」
+ES: 「¿Kuroneko-shi? ¿Está bien eso?」
+PT: Kuroneko-shi? Tem certeza?
+ST: ok
+
+@51 narracao id=9723 alinh=id
+JP: ああ、これは『聞いてくれ』ってことなんだろうな
+EN: Ahh, this is that "Hey Listen!" time, isn't it?
+HB: Ahh, esta é a hora do "Ei, escute!", não é?
+ES: Ahh, este es el momento de «¡Oye, escucha!», ¿no?
+PT: Ah, isso quer dizer "me pergunta", né.
+ST: ok
+
+@52 narracao id=9724 alinh=id
+JP: ここは素直に話を聞いてやるか
+EN: I should obediently listen to their story.
+HB: Eu deveria ouvir obedientemente a história delas.
+ES: Debería escuchar obedientemente su historia.
+PT: Vou fazer a vontade e ouvir a história.
+ST: ok
+
+@53 fala id=14695 locutor=京介 alinh=id
+JP: 知りたい、知りたい。なんだ？
+EN: Kyousuke「I wanna know, I wanna know. What is it?」
+HB: Kyousuke「Eu quero saber, eu quero saber. O que é?」
+ES: 「Quiero saber, quiero saber. ¿Qué es?」
+PT: Quero saber, quero saber. O que é?
+ST: ok
+
+@59 fala id=5018 locutor=黒猫 alinh=id
+JP: ……今日、ここのゲームコーナーにウナバラが出没するそうなのよ
+EN: Kuroneko「Today, Unabara was supposed to appear at the＿arcade.」
+HB: Kuroneko「Hoje, Unabara deveria aparecer no fliperama.」
+ES: 「Hoy, se suponía que Unabara aparecería en el arcade.」
+PT: ......Dizem que hoje Unabara vai aparecer no fliperama daqui.
+NT: O JP não indica o gênero de Unabara (EN usa 'his'); PT mantém neutro (@66, @77, @191).
+ST: ok
+
+@60 fala id=14696 locutor=京介 alinh=id
+JP: ウナバラ……？
+EN: Kyousuke「Unabara...?」
+HB: Kyousuke「Unabara...?」
+ES: 「¿Unabara...?」
+PT: Unabara...?
+ST: ok
+
+@66 fala id=18040 locutor=沙織 alinh=id
+JP: ウナバラ氏は、対戦格闘で超絶有名な凄腕ゲーマーですぞ！　その腕前は海外でのゲーム大会にも轟いている程なのです
+EN: Saori「Unabara-shi is a famous, highly skilled gamer in the＿world of fighting games! His skill is such that he is＿even well known in foreign tournaments.」
+HB: Saori「Unabara-shi é um jogador famoso e altamente＿qualificada no mundo dos jogos de luta! Ele é＿conhecida até mesmo em torneios estrangeiros.」
+ES: 「¡Unabara-shi es un gamer famoso y altamente habilidoso＿en el mundo de los juegos de pelea! Su habilidad es tal＿que es bien conocido incluso en torneos extranjeros.」
+PT: Unabara-shi é uma lenda superfamosa dos jogos de luta, de habilidade fenomenal! Sua fama ecoa até em torneios no exterior.
+ST: ok
+
+@67 fala id=14697 locutor=京介 alinh=id
+JP: へえ……
+EN: Kyousuke「Oh...?」
+HB: Kyousuke「Oh...?」
+ES: 「¿Oh...?」
+PT: Hmm...
+ST: ok
+
+@69 fala id=18041 locutor=沙織 alinh=id
+JP: 某プレイ動画の再生回数は３０万回を余裕で超えておりますゆえ
+EN: Saori「His personal let's play videos have been viewed＿more than 300,000 times.」
+HB: Saori「Seus vídeos pessoais foram vistos mais de＿300.000 vezes.」
+ES: 「Sus videos personales de let's play han sido vistos más＿de 300,000 veces.」
+PT: Um certo vídeo de gameplay passa folgado das 300 mil visualizações, deveras.
+ST: ok
+
+@70 fala id=14698 locutor=京介 alinh=id
+JP: そりゃすげーな
+EN: Kyousuke「That's incredible.」
+HB: Kyousuke「Isso é incrível.」
+ES: 「Eso es increíble.」
+PT: Isso é demais.
+ST: ok
+
+@76 fala id=5019 locutor=黒猫 alinh=id
+JP: 人間風情がどんな技を持っているか、実際にお手並み拝見ということよ
+EN: Kuroneko「I came to see what this lowly human who is said to＿have such skill is made of.」
+HB: Kuroneko「Vim para ver de que é feito este humano humilde＿que se diz ter tal habilidade.」
+ES: 「Vine a ver de qué está hecho este humano insignificante＿del que se dice que tiene tal habilidad.」
+PT: Quero ver com meus próprios olhos que técnicas um mero humano é capaz de ter.
+ST: ok
+
+@77 fala id=14699 locutor=京介 alinh=id
+JP: あー。チャンスがあったら対戦したいってことか
+EN: Kyousuke「Ahh, if you had the chance you were going to＿challenge him or something.」
+HB: Kyousuke「Ahh, se você tivesse a chance, você iria＿desafiá-lo ou algo assim.」
+ES: 「Ahh, si tuvieras la oportunidad, ibas a desafiarlo o algo.」
+PT: Ah. Quer dizer que, se tiver chance, quer desafiar pra uma partida.
+ST: ok
+
+@79 fala id=5020 locutor=黒猫 alinh=id
+JP: ……そんなことは言っていないでしょう？
+EN: Kuroneko「I didn't say that exactly.」
+HB: Kuroneko「Eu não disse isso exatamente.」
+ES: 「No dije exactamente eso.」
+PT: ......Eu não disse isso, disse?
+ST: ok
+
+@85 fala id=18042 locutor=沙織 alinh=id
+JP: さっきから落ち着かない様子だったではござらぬか
+EN: Saori「Haven't you been acting a bit restless since＿earlier?」
+HB: Saori「Você não tem agido um pouco inquieta desde cedo?」
+ES: 「¿No has estado actuando un poco inquieta desde antes?」
+PT: Mas não andava toda inquieta desde agora há pouco?
+ST: ok
+
+@91 fala id=5021 locutor=黒猫 alinh=id
+JP: 沙織までなにをいっているのまったく……
+EN: Kuroneko「Even you are joining in now?」
+HB: Kuroneko「Até você está participando agora?」
+ES: 「¿Hasta tú te estás uniendo ahora?」
+PT: Até você, Saori, dizendo essas coisas... francamente...
+ST: ok
+
+@92 narracao id=9725 alinh=id
+JP: わかりやすくそっぽを向いた黒猫を見つめ、思わず沙織と顔を見合わせて苦笑してしまった
+EN: As the easily predictable Kuroneko looked away,＿Saori and I unconsciously looked at each other and＿held back a chuckle.
+HB: Enquanto a facilmente previsível Kuroneko desviava＿o olhar, Saori e eu inconscientemente olhamos um＿para o outro e seguramos uma risada.
+ES: Mientras la fácilmente predecible Kuroneko desviaba＿la mirada, Saori y yo inconscientemente nos miramos＿y contuvimos una risita.
+PT: Olhando a Kuroneko virar a cara de um jeito tão óbvio, eu e a Saori nos entreolhamos e rimos sem graça.
+ST: ok
+
+@93 narracao id=9727 alinh=id
+JP: どうやら、よっぽど楽しみみたいだな
+EN: It seemed that she was really anticipating the＿challenge.
+HB: Parecia que ela estava realmente antecipando o＿desafio.
+ES: Parecía que realmente estaba esperando con ansias el desafío.
+PT: Pelo jeito, ela tá ansiosa mesmo.
+ST: ok
+
+@99 fala id=18043 locutor=沙織 alinh=id
+JP: それはそれとして……
+EN: Saori「Speaking of which...」
+HB: Saori「Falando nisso...」
+ES: 「Hablando de eso...」
+PT: Isso à parte...
+ST: ok
+
+@100 fala id=14700 locutor=京介 alinh=id
+JP: お？　なんだ
+EN: Kyousuke「Oh?  What is it?」
+HB: Kyousuke「Oh? O que foi?」
+ES: 「¿Oh? ¿Qué es?」
+PT: Hm? Que foi?
+ST: ok
+
+@102 fala id=18044 locutor=沙織 alinh=id
+JP: 京介氏は何をしているのです？
+EN: Saori「What are you doing, Kyousuke-shi?」
+HB: Saori「O que você está fazendo, Kyousuke-shi?」
+ES: 「¿Qué estás haciendo, Kyousuke-shi?」
+PT: E Kyousuke-shi, o que está fazendo aqui?
+ST: ok
+
+@103 narracao id=9728 alinh=id
+JP: むう……
+EN: Urgh...
+HB: Urgh...
+ES: Urgh...
+PT: Hmm...
+ST: ok
+
+@104 narracao id=9729 alinh=id
+JP: ここで正直に桐乃の付き添いで、と言ってしまうのはまずいはずだ
+EN: If I truthfully say that I'm attending to Kirino, it＿would be bad.
+HB: Se eu disser sinceramente que estou cuidando de＿Kirino, isso seria ruim.
+ES: Si digo sinceramente que estoy atendiendo a Kirino, sería malo.
+PT: Dizer com sinceridade que tô acompanhando a Kirino com certeza vai ser ruim.
+ST: ok
+
+@105 narracao id=9730 alinh=id
+JP: 桐乃は昨日、この二人の誘いを断って買い物に来てるんだし
+EN: Yesterday, Kirino even turned down those two's＿invitation to go shopping.
+HB: Ontem, Kirino até recusou o convite das duas＿para ir às compras.
+ES: Ayer, Kirino incluso rechazó la invitación de esos dos para ir＿de compras.
+PT: Afinal, ontem a Kirino recusou o convite dessas duas e veio fazer compras.
+ST: ok
+
+@106 fala id=14701 locutor=京介 alinh=id
+JP: い、いや、俺はなんていうか……買い物？
+EN: Kyousuke「A-Ah, yeah, I'm, how to put it... shopping?」
+HB: Kyousuke「A-Ah, sim, estou, como dizer... fazendo compras?」
+ES: 「A-Ah, sí, estoy, cómo decirlo... ¿de compras?」
+PT: N-não, eu, como posso dizer... vim fazer compras?
+ST: ok
+
+@113 fala id=5022 locutor=黒猫 alinh=id
+JP: その大量に置いてある荷物が目当ての品なのかしら
+EN: Kuroneko「Do those large bags there contain the goods you＿wanted?」
+HB: Kuroneko「Esses monte de sacolas aí contêm as mercadorias＿que você queria?」
+ES: 「¿Esas bolsas grandes de allí contienen los productos＿que querías?」
+PT: Esse monte de sacolas aí é o que você veio buscar?
+ST: ok
+
+@114 fala id=14702 locutor=京介 alinh=id
+JP: そ、そうなんだ！　あ、あはははは！
+EN: Kyousuke「T-That's right! A-- Aha ha ha ha.」
+HB: Kyousuke「I-Isso mesmo! A-- Aha ha ha ha.」
+ES: 「¡E-Eso es! A-- A ja ja ja ja.」
+PT: I-isso mesmo! A-ahahahaha!
+ST: ok
+
+@115 fala id=18045 locutor=沙織 alinh=id
+JP: はて……？　そちらは全て女性物のブランドでは？
+EN: Saori「Good gracious...!  They're all brands for women's＿goods.」
+HB: Saori「Nossa...! São todas marcas de artigos femininos.」
+ES: 「¡Vaya por Dios...! Son todas marcas de artículos＿para mujeres.」
+PT: Ué...? Não são todas de marcas femininas?
+ST: ok
+
+@116 fala id=14703 locutor=京介 alinh=id
+JP: え！　えええっとおお！！！
+EN: Kyousuke「Huh?! Thaaaat is....」
+HB: Kyousuke「Hã?! Aquilooo é....」
+ES: 「¡¿Huh?! ¡Esoo es....」
+PT: Hã! Éééé que!!!
+ST: ok
+
+@117 narracao id=9731 alinh=id
+JP: しまった！　桐乃の荷物がそのままだった！
+EN: Oh no!  Those are Kirino's bags!
+HB: Oh não! Essas são as sacolas da Kirino!
+ES: ¡Oh no! ¡Esas son las bolsas de Kirino!
+PT: Droga! As sacolas da Kirino tavam bem ali!
+ST: ok
+
+@118 narracao id=9732 alinh=id
+JP: こ、これはどう言い訳すれば──
+EN: W-What kind of excuse can I...
+HB: Q-Que tipo de desculpa eu posso...
+ES: ¿Q-Qué clase de excusa puedo...
+PT: C-como é que eu explico isso—
+ST: ok
+
+@119 fala id=14704 locutor=京介 alinh=id
+JP: これは……これは、そのう……！
+EN: Kyousuke「This is... this is... that's...」
+HB: Kyousuke「Isso... isso... isso é...」
+ES: 「Esto es... esto es... es que...」
+PT: Isto é... isto é, hã...!
+ST: ok
+
+@121 fala id=18046 locutor=沙織 alinh=id
+JP: ははーん！　京介氏、まさか……！
+EN: Saori「Aha～h!  Kyousuke-shi... don't tell me...」
+HB: Saori「Aha～h! Kyousuke-shi... não me diga...」
+ES: 「Aha～h! Kyousuke-shi... no me digas...」
+PT: Ahá! Kyousuke-shi, não me diga...!
+ST: ok
+
+@123 narracao id=9733 alinh=id
+JP: やばい、バレたか……！
+EN: This is bad.  Am I exposed...?
+HB: Isto é ruim. Serei exposto...?
+ES: Esto es malo. ¿Estoy expuesto...?
+PT: Ferrou, fui descoberto...!
+ST: ok
+
+@130 fala id=18047 locutor=沙織 alinh=id
+JP: 今流行りの、《男の娘：オトコノコ》でござるな？
+EN: Saori「Are you doing that recently popular thing... Playing＿a trap?」
+HB: Saori「Você está praticando essa coisa popular＿recentemente... Otokonoko?」
+ES: 「¿Estás haciendo eso de moda recientemente...? ¿Hacerte＿un trap?」
+PT: É o tal "otokonoko" (menino-menina), que está na moda, não é?
+NT: 《男の娘：オトコノコ》 = otokonoko (homem que se veste de garota); termo mantido.
+ST: ok
+
+@132 fala id=14705 locutor=京介 alinh=id
+JP: ……え
+EN: Kyousuke「...Huh?」
+HB: Kyousuke「...Hã?」
+ES: 「...¿Huh?」
+PT: ......Hã.
+ST: ok
+
+@133 fala id=18048 locutor=沙織 alinh=id
+JP: 男性にもかかわらず、心も外見も女性のように着飾り、写真を撮ったりイベントに参加する猛者たちのことを指すのですが……
+EN: Saori「Even boys have been caught up in feeling and＿dressing up like a girl, taking pictures or joining＿events to have masculine guys select them...」
+HB: Saori「Embora sejam homens, são homens ferozes que se＿vestem como mulheres em mente e aparência, tiram＿fotos e participam de eventos...」
+ES: 「Incluso los chicos se han visto envueltos en sentir y vestirse＿como una chica, tomarse fotos o unirse a eventos para＿que chicos masculinos los elijan...」
+PT: O termo se refere aos bravos que, apesar de homens, se arrumam como mulheres de corpo e alma, tiram fotos e participam de eventos...
+ST: ok
+
+@135 fala id=18049 locutor=沙織 alinh=id
+JP: 京介氏のアンテナは相変わらず高いですなあ！
+EN: Saori「Kyousuke-shi, you have your ear to the ground as＿always!」
+HB: Saori「Kyousuke-shi, você está de ouvidos atentos como＿sempre!」
+ES: 「¡Kyousuke-shi, siempre tienes tu oído en la tierra!」
+PT: As antenas de Kyousuke-shi continuam afiadas!
+ST: ok
+
+@141 fala locutor=黒猫 alinh=seq
+JP: …………
+EN: Kuroneko「...」
+HB: Kuroneko「...」
+ES: 「...」
+PT: ............
+NT: reaproveitado de AKYO_0048A@112
+ST: ok
+
+@142 narracao id=9734 alinh=id
+JP: く、黒猫さんドン引きだああ！！
+EN: K-Kuroneko looks appalled!
+HB: K-Kuroneko parece chocada!
+ES: ¡K-Kuroneko parece horrorizada!
+PT: A d-dona Kuroneko tá horrorizada!!
+NT: 黒猫さんドン引き: さん irônico → 'dona Kuroneko'.
+ST: ok
+
+@143 narracao id=9735 alinh=id
+JP: だ、だがここでウソですと言うのも……あああ！
+EN: B-But I can't just say this isn't true... Augh!
+HB: M-Mas não posso simplesmente dizer que isso não éo＿verdade... Augh!
+ES: ¡P-Pero no puedo simplemente decir que esto no es verdad...＿Augh!
+PT: M-mas dizer agora que é mentira também... aaah!
+ST: ok
+
+@144 fala id=14706 locutor=京介 alinh=id
+JP: そ、そう！　それでこんなに買っちゃってさあ！　は、はははははー
+EN: Kyousuke「T-That's right!  That's why I bought all of this!  HA...＿HAHAHAHA--」
+HB: Kyousuke「I-Isso mesmo! Por isso comprei tudo isso!＿HA... HAHAHAHA--」
+ES: 「¡E-Eso es! ¡Por eso compré todo esto! ¡JA... JAJAJAJAJA--」
+PT: I-isso! Por isso comprei tudo isso! Ha, hahahahaha—
+ST: ok
+
+@146 fala id=18050 locutor=沙織 alinh=id
+JP: そこいらのネット通販で買えば良かったのでは？
+EN: Saori「Wouldn't it have been better if you had mail ordered＿over the internet?」
+HB: Saori「Por que você não o comprou de um desses＿varejistas on-line?」
+ES: 「¿No habría sido mejor si lo hubieras pedido por internet?」
+PT: Não seria melhor comprar numa loja on-line qualquer?
+ST: ok
+
+@147 fala id=5023 locutor=黒猫 alinh=id
+JP: 実際に見て買うなんて……
+EN: Kuroneko「That you actually bought them in person...」
+HB: Kuroneko「Que você realmente as comprou pessoalmente...」
+ES: 「Que realmente lo compraras en persona...」
+PT: Comprar vendo pessoalmente...
+ST: ok
+
+@148 fala id=14707 locutor=京介 alinh=id
+JP: そ、そうだな。そうだったな！　ははははは！
+EN: Kyousuke「T-That's right!  That is right!  HA HA HA HA HA!」
+HB: Kyousuke「I-Isso mesmo! Isso está certo! HA HA HA HA HA!」
+ES: 「¡E-Eso es! ¡Eso es! ¡JA JA JA JA JA JA!」
+PT: É-é mesmo. Era mesmo! Hahahahaha!
+ST: ok
+
+@149 narracao id=9736 alinh=id
+JP: もうヤケクソだ！　どうにでもなれ！！
+EN: Nothing left to lose now!  Who cares what happens＿next!
+HB: Não há mais nada a perder agora! Quem se importa＿com o que acontece a seguir!
+ES: ¡Ya no hay nada que perder! ¡A quién le importa lo que pase＿después!
+PT: Agora é no desespero! Seja o que Deus quiser!!
+ST: ok
+
+@155 fala id=18051 locutor=沙織 alinh=id
+JP: しかし、京介氏が男の娘に興味があるとは……
+EN: Saori「But, that you would have an interest in playing a＿trap is...」
+HB: Saori「Mas, que você teria interesse em praticar＿Otokonoko é...」
+ES: 「Pero, que tendrías un interés en hacerte un trap es...」
+PT: Mas, quem diria que Kyousuke-shi se interessava por otokonoko...
+ST: ok
+
+@157 fala id=5024 locutor=黒猫 alinh=id
+JP: シスコンだけでなくそっちもとは……なんという業の深さなの
+EN: Kuroneko「Not only being a siscon but this... how low you have＿sunk...」
+HB: Kuroneko「Não só sendo um siscon, mas isso...＿o quão baixo você caiu...」
+ES: 「No solo ser un siscon sino esto... qué bajo has caído...」
+PT: Não só siscon, mas isso também... que carma mais profundo...
+ST: ok
+
+@158 fala id=18052 locutor=沙織 alinh=id
+JP: そういえば黒猫氏、京介氏は以前のコスプレもノリノリなようでしたから……
+EN: Saori「Speaking of which Kuroneko-shi, Kyousuke-shi was＿pretty excited about cosplaying before...」
+HB: Saori「Falando nisso, Kuroneko-shi, Kyousuke-shi estava＿muito empolgado em fazer cosplay antes...」
+ES: 「Hablando de eso Kuroneko-shi, Kyousuke-shi estaba＿bastante emocionado con el cosplay antes...」
+PT: Por falar nisso, Kuroneko-shi, Kyousuke-shi parecia bem empolgado no cosplay daquela vez...
+ST: ok
+
+@160 fala id=5025 locutor=黒猫 alinh=id
+JP: つまりはコスプレ好きということ？
+EN: Kuroneko「In other words, he loves cosplay?」
+HB: Kuroneko「Em outras palavras, ele adora cosplay?」
+ES: 「En otras palabras, ¿le encanta el cosplay?」
+PT: Ou seja, ele gosta de cosplay?
+ST: ok
+
+@161 fala id=18053 locutor=沙織 alinh=id
+JP: その可能性も
+EN: Saori「That's a possibility.」
+HB: Saori「Essa é uma possibilidade.」
+ES: 「Eso es una posibilidad.」
+PT: É uma possibilidade.
+ST: ok
+
+@162 narracao id=9738 alinh=id
+JP: なんだか、会話の流れが嫌な感じに……
+EN: Somehow, the conversation is headed in an＿undesirable...
+HB: De alguma forma, a conversa está indo＿para um rumo indesejável...
+ES: De alguna manera, la conversación se dirige en una dirección＿indeseable...
+PT: Sei lá, a conversa tá indo pra um lado ruim...
+ST: ok
+
+@163 narracao id=9739 alinh=id
+JP: ああもう！　今すぐにでもここから逃げ出したい！！
+EN: Ohhhh man!  I wanna run away as soon as I can!
+HB: Ohhhh cara! Quero fugir o mais rápido possível!
+ES: ¡Ohhhhh hombre! ¡Quiero huir lo antes posible!
+PT: Ai, ai! Quero fugir daqui agora mesmo!!
+ST: ok
+
+@165 fala id=18054 locutor=沙織 alinh=id
+JP: 時に京介氏……！
+EN: Saori「By the way, Kyousuke-shi...」
+HB: Saori「A propósito, Kyousuke-shi...」
+ES: 「Por cierto, Kyousuke-shi...」
+PT: A propósito, Kyousuke-shi...!
+ST: ok
+
+@166 fala id=14708 locutor=京介 alinh=id
+JP: は、はい！？
+EN: Kyousuke「Y-Yes?!」
+HB: Kyousuke「S-Sim?!」
+ES: 「¡¿S-Sí?!」
+PT: S-sim!?
+ST: ok
+
+@167 fala id=18055 locutor=沙織 alinh=id
+JP: 男の娘の格好をしたら、写真撮影は当然されるのでござる？
+EN: Saori「If you're dressing up as a trap, you'll definitely have＿a photo session, right?」
+HB: Saori「Se você está se vestindo assim, com certeza＿você terá uma sessão de fotos, certo?」
+ES: 「Si te estás vistiendo como un trap, definitivamente tendrás＿una sesión de fotos, ¿verdad?」
+PT: Vestido de otokonoko, naturalmente haverá sessão de fotos?
+ST: ok
+
+@168 fala id=14709 locutor=京介 alinh=id
+JP: え、えーーーっとおおお……
+EN: Kyousuke「Huh?  Ummmmm...」
+HB: Kyousuke「Hã? Ummmmm...」
+ES: 「¿Huh? Ummmmm...」
+PT: Hã, hmmmmmm...
+ST: ok
+
+@174 fala id=5026 locutor=黒猫 alinh=id
+JP: それはまあ撮るでしょうね？　男の娘なら
+EN: Kuroneko「Of course you'll be taking pictures, right? Since＿you're dressing up as a trap.」
+HB: Kuroneko「Claro que você vai tirar fotos, certo?＿Já que você vai ser vestir assim.」
+ES: 「Por supuesto que te tomarás fotos, ¿verdad? Ya que＿te estás vistiendo como un trap.」
+PT: Bom, com certeza vai tirar, não? Sendo otokonoko.
+ST: ok
+
+@175 fala id=14710 locutor=京介 alinh=id
+JP: あ、あー、あははー。上手く着こなせたらその時は撮るかもなー！
+EN: Kyousuke「Ah... Ahhh, ahaha... When I can dress up well, I may＿let you take it then!」
+HB: Kyousuke「Ah... Ahhh, ahaha... Quando eu puder me vestir bem,＿posso deixar você tirar!」
+ES: 「Ah... Ahhh, ahaha... ¡Cuando pueda vestirme bien, quizás les＿deje tomarlas entonces!」
+PT: A-ah, ahaha. Se eu conseguir vestir direitinho, aí pode ser que eu tire!
+ST: ok
+
+@177 fala id=18056 locutor=沙織 alinh=id
+JP: やはり！　では、その時は是非その写真を拙者にも！
+EN: Saori「As I thought!  Well then, when that time comes,＿please send us the pictures too!」
+HB: Saori「Como eu pensava! Bem, quando chegar a hora,＿por favor, envie-nos as fotos também!」
+ES: 「¡Como pensaba! Bueno entonces, cuando llegue ese＿momento, ¡por favor envíennos también las fotos!」
+PT: Eu sabia! Então, quando chegar a hora, mande sem falta essa foto a esta humilde pessoa também!
+ST: ok
+
+@178 fala id=14711 locutor=京介 alinh=id
+JP: は、はい！？？！？！
+EN: Kyousuke「W-What?!?!」
+HB: Kyousuke「O-O que?!?!」
+ES: 「¡¿Q-Qué?!?!」
+PT: Hã, quê!??!?!
+ST: ok
+
+@180 fala id=5027 locutor=黒猫 alinh=id
+JP: そうね。……あなたの滑稽な姿を見るのも悪くないわ
+EN: Kuroneko「Yes. It won't be disagreeable to see your ridiculous＿appearance.」
+HB: Kuroneko「Sim. Não será desagradável ver sua aparência＿ridícula.」
+ES: 「Sí. No será desagradable ver tu apariencia ridícula.」
+PT: É. ......Ver a sua figura ridícula não seria nada mau.
+ST: ok
+
+@182 fala id=18057 locutor=沙織 alinh=id
+JP: というわけでござる。拙者と黒猫氏へ写メをお忘れなきよう頼みますぞ
+EN: Saori「And so it goes, don't forget to send Kuroneko-shi＿and I the pictures.」
+HB: Saori「E por aí vai, não se esqueça de enviar a＿Kuroneko-shi e eu as fotos.」
+ES: 「Y así va, no olviden enviarles las fotos a Kuroneko-shi y＿a mí.」
+PT: Assim sendo. Não se esqueça de mandar foto de celular para mim e para Kuroneko-shi.
+ST: ok
+
+@183 fala id=14712 locutor=京介 alinh=id
+JP: は、はあ……
+EN: Kyousuke「Y-Yeah...」
+HB: Kyousuke「S-Sim...」
+ES: 「S-Sí...」
+PT: T-tá...
+ST: ok
+
+@184 narracao id=9740 alinh=id
+JP: 二人の表情が物凄く楽しそうだ
+EN: Those two look like they're really enjoying this.
+HB: Aquelas duas parecem estar realmente gostando disso.
+ES: Esos dos parecen estar disfrutando esto de verdad.
+PT: As duas parecem estar se divertindo horrores.
+ST: ok
+
+@185 narracao id=9741 alinh=id
+JP: これは……完璧に誤解されてるわ……！
+EN: This is... a complete misunderstanding!
+HB: Isso é... um completo mal-entendido!
+ES: Esto es... ¡un completo malentendido!
+PT: Isso... é um mal-entendido completo...!
+ST: ok
+
+@186 narracao id=9742 alinh=id
+JP: い、いかん、このままでいいワケがない
+EN: N-No! I can't let this excuse go on...
+HB: N-Não! Não posso deixar essa desculpa continuar...
+ES: ¡N-No! No puedo dejar que esta excusa continúe...
+PT: N-não, não posso deixar assim.
+ST: ok
+
+@187 fala id=14713 locutor=京介 alinh=id
+JP: あ、あのな、二人と──
+EN: Kyousuke「U-Um, you guys...」
+HB: Kyousuke「H-Hum, pessoal...」
+ES: 「U-Um, chicas...」
+PT: E-escutem, vocês duas—
+ST: ok
+
+@189 fala id=18058 locutor=沙織 alinh=id
+JP: おっと！　話している場合ではござらんな、ウナバラ氏が来ていては一大事でござる
+EN: Saori「Oops!  This isn't the time to be talking.  Unabara-shi＿coming here is the more important matter!」
+HB: Saori「Ops! Não é hora de ficar conversando. Unabara-shi＿vir aqui é o assunto mais importante!」
+ES: 「¡Ups! No es momento de estar hablando. ¡Que Unabara-shi＿venga aquí es el asunto más importante!」
+PT: Opa! Não é hora de conversa; se Unabara-shi já tiver chegado, será uma calamidade!
+ST: ok
+
+@191 fala id=5028 locutor=黒猫 alinh=id
+JP: そうね。ただの人間とは言えあれだけの使い手、私の気配を察知して逃げられては困るもの
+EN: Kuroneko「Indeed.  Though a mere human, letting one with＿that much skill escape from my senses would be＿most troubling.」
+HB: Kuroneko「De fato. Embora seja um mero humano, deixar alguém＿com tanta habilidade escapar dos meus sentidos seria＿muito problemático.」
+ES: 「Cierto. Aunque sea un mero humano, dejar que uno con esa＿habilidad escape de mis sentidos sería muy problemático.」
+PT: É. Embora seja um mero humano, alguém com tamanha habilidade... seria um problema se sentisse a minha presença e fugisse.
+ST: ok
+
+@193 fala id=18059 locutor=沙織 alinh=id
+JP: ではでは、京介氏。拙者たちは行きますので
+EN: Saori「Very well then, Kyousuke-shi.  We will be going.」
+HB: Saori「Muito bem, então, Kyousuke-shi. Estamos indo.」
+ES: 「Muy bien entonces, Kyousuke-shi. Nos iremos.」
+PT: Pois bem, Kyousuke-shi. Nós já vamos.
+ST: ok
+
+@195 fala id=5029 locutor=黒猫 alinh=id
+JP: ……写真、楽しみにしているから
+EN: Kuroneko「We'll be looking forward to the pictures.」
+HB: Kuroneko「Estaremos ansiosas pelas fotos.」
+ES: 「Esperaremos con ansias las fotos.」
+PT: ......Estou ansiosa pela foto.
+ST: ok
+
+@204 fala id=14714 locutor=京介 alinh=id
+JP: あ……
+EN: Kyousuke「Yeah...」
+HB: Kyousuke「Sim...」
+ES: 「Sí...」
+PT: Ah...
+ST: ok
+
+@205 narracao id=9743 alinh=id
+JP: 完璧に誤解したまま、二人は行ってしまった
+EN: The two of them left with a complete＿misunderstanding.
+HB: As duas saíram com um completo mal-entendido.
+ES: Los dos se fueron con un completo malentendido.
+PT: Com o mal-entendido completo, as duas foram embora.
+ST: ok
+
+@206 narracao id=9744 alinh=id
+JP: もうこの状況は修復不可能だ……
+EN: There's no way to fix this situation any more...
+HB: Não há mais como consertar essa situação...
+ES: Ya no hay manera de arreglar esta situación...
+PT: Esta situação não tem mais conserto...
+ST: ok
+
+@207 fala id=14715 locutor=京介 alinh=id
+JP: あああああ……
+EN: Kyousuke「Auugghhhh...」
+HB: Kyousuke「Auugghhhh...」
+ES: 「Auugghhhh...」
+PT: Aaaaaah...
+ST: ok
+
+@213 fala id=3388 locutor=桐乃 alinh=id
+JP: あんた、何汗だくになってんの？
+EN: Kirino「Why are you sweating so much?」
+HB: Kirino「Por que você está suando tanto?」
+ES: 「¿Por qué estás sudando tanto?」
+PT: Por que você tá todo suado?
+ST: ok
+
+@214 fala id=14716 locutor=京介 alinh=id
+JP: これには一言では語れぬ経緯がありまして……
+EN: Kyousuke「This is not a story that could be told with few＿words...」
+HB: Kyousuke「Esta não é uma história que poderia ser contada＿com poucas palavras...」
+ES: 「Esta no es una historia que pudiera contarse con pocas＿palabras...」
+PT: Há circunstâncias que não se resumem em poucas palavras...
+ST: ok
+
+@216 fala id=3389 locutor=桐乃 alinh=id
+JP: はあ？　青くなったり汗かいたり一人遊び激しすぎない？
+EN: Kirino「Huh? Turning blue and sweating so much... Weren't＿you just fooling around by yourself too much?」
+HB: Kirino「Hã? Ficando azul e suando tanto... Você não＿estava apenas brincando demais sozinho?」
+ES: 「¿Huh? ¿Poniéndote pálido y sudando tanto...? ¿No estabas＿simplemente holgazaneando solo demasiado?」
+PT: Hã? Ficando pálido, suando... não tá exagerando nessa brincadeira sozinho?
+ST: ok

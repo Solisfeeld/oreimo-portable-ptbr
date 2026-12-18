@@ -1,0 +1,2040 @@
+{
+ "iso": "/home/mike/Documentos/Oreimo/build/iso_teste/Oreimo_D2_f7_inspecao__GSEN_0009T.iso",
+ "cenas": {
+  "_AKYO_0000A": {
+   "esperadas": 54,
+   "caixas": [
+    {
+     "ordem": 0,
+     "bloco": 24,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 24,
+     "largura_max": 451,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ã",
+      "ê"
+     ],
+     "continuacao": false,
+     "texto": "Sena「Senpai, você pensou na divisão de tarefas antes?」",
+     "captura": "000__AKYO_0000A_b024.png",
+     "t": 86.8
+    },
+    {
+     "ordem": 1,
+     "bloco": 25,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 25,
+     "largura_max": 460,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "ã",
+      "ç",
+      "é"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「Bom...... quando começar a produção de verdade,＿não tem muita coisa em que eu possa ajudar, né?」",
+     "captura": "001__AKYO_0000A_b025.png",
+     "t": 97.9
+    },
+    {
+     "ordem": 2,
+     "bloco": 26,
+     "status": "PULADA"
+    },
+    {
+     "ordem": 3,
+     "bloco": 28,
+     "status": "ok_apos_pulo",
+     "estavel": true,
+     "oraculo": 28,
+     "largura_max": 274,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ã"
+     ],
+     "continuacao": false,
+     "texto": "Sena「Hum. Então, por exemplo......」",
+     "captura": "003__AKYO_0000A_b028.png",
+     "t": 101.4
+    },
+    {
+     "ordem": 4,
+     "bloco": 50,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 396,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ê"
+     ],
+     "continuacao": false,
+     "texto": "Sena「Que papel você acha bom pra Gokou-san?」",
+     "captura": "004__AKYO_0000A_b050.png",
+     "t": 105.3
+    },
+    {
+     "ordem": 5,
+     "bloco": 53,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 211,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [],
+     "continuacao": false,
+     "texto": "Kyousuke「O de apoio, digamos.」",
+     "captura": "005__AKYO_0000A_b053.png",
+     "t": 149.1
+    },
+    {
+     "ordem": 6,
+     "bloco": 54,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 475,
+     "largura_ok": true,
+     "linhas": 3,
+     "linhas_ok": true,
+     "acentos": [
+      "é",
+      "ê",
+      "ó"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「A Kuroneko escreve história, desenha e programa.＿Mas, desta vez, o trabalho principal você quer fazer＿sozinha, né?」",
+     "captura": "006__AKYO_0000A_b054.png",
+     "t": 193.0
+    },
+    {
+     "ordem": 7,
+     "bloco": 57,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 398,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "É",
+      "á"
+     ],
+     "continuacao": false,
+     "texto": "Sena「É...... quero. O máximo que der, eu mesma.」",
+     "captura": "007__AKYO_0000A_b057.png",
+     "t": 236.8
+    },
+    {
+     "ordem": 8,
+     "bloco": 58,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 463,
+     "largura_ok": true,
+     "linhas": 3,
+     "linhas_ok": true,
+     "acentos": [
+      "á",
+      "ã",
+      "é"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「Então, o que dá pra fazer sozinha fica com a Sena,＿e o papel da Kuroneko é ajudar do lado＿no que sobrar.」",
+     "captura": "008__AKYO_0000A_b058.png",
+     "t": 280.5
+    },
+    {
+     "ordem": 9,
+     "bloco": 60,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 479,
+     "largura_ok": true,
+     "linhas": 3,
+     "linhas_ok": true,
+     "acentos": [
+      "á",
+      "ç",
+      "õ"
+     ],
+     "continuacao": false,
+     "texto": "Sena「Pode ser boa ideia. Por exemplo, pedir＿as ilustrações dos mapas e dos cenários, ou as falas＿dos figurantes......」",
+     "captura": "009__AKYO_0000A_b060.png",
+     "t": 324.3
+    },
+    {
+     "ordem": 10,
+     "bloco": 62,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 436,
+     "largura_ok": true,
+     "linhas": 3,
+     "linhas_ok": true,
+     "acentos": [
+      "É",
+      "á",
+      "ã",
+      "ç",
+      "é"
+     ],
+     "continuacao": false,
+     "texto": "Kuroneko「É verdade. Se eu puder ficar com as partes＿que não envolvem o BL, para mim também fica＿mais fácil, e agradeço.」",
+     "captura": "010__AKYO_0000A_b062.png",
+     "t": 368.2
+    },
+    {
+     "ordem": 11,
+     "bloco": 66,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 189,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ã",
+      "é"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「Hã...... isso...... é......」",
+     "captura": "011__AKYO_0000A_b066.png",
+     "t": 412.0
+    },
+    {
+     "ordem": 12,
+     "bloco": 68,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 453,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ã",
+      "ç",
+      "ô"
+     ],
+     "continuacao": false,
+     "texto": "Sena「......Não tropeça logo de cara. Tô muito insegura.」",
+     "captura": "012__AKYO_0000A_b068.png",
+     "t": 455.8
+    },
+    {
+     "ordem": 13,
+     "bloco": 69,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 432,
+     "largura_ok": true,
+     "linhas": 3,
+     "linhas_ok": true,
+     "acentos": [
+      "ã",
+      "é",
+      "ê"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「M-mas não tem jeito, né? Eu não sabia＿se a principal ia ser você ou a Kuroneko, então＿essa parte eu não consegui decidir.」",
+     "captura": "013__AKYO_0000A_b069.png",
+     "t": 499.6
+    },
+    {
+     "ordem": 14,
+     "bloco": 71,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 198,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [],
+     "continuacao": false,
+     "texto": "Kuroneko「......Eu fico no apoio.」",
+     "captura": "014__AKYO_0000A_b071.png",
+     "t": 543.4
+    },
+    {
+     "ordem": 15,
+     "bloco": 72,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 51,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ã"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「Hã?」",
+     "captura": "015__AKYO_0000A_b072.png",
+     "t": 587.2
+    },
+    {
+     "ordem": 16,
+     "bloco": 74,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 433,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "ç",
+      "é",
+      "õ"
+     ],
+     "continuacao": false,
+     "texto": "Kuroneko「Os textos e as ilustrações principais, desta vez,＿o certo é deixar com a Akagi-san.」",
+     "captura": "016__AKYO_0000A_b074.png",
+     "t": 631.0
+    },
+    {
+     "ordem": 17,
+     "bloco": 76,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 473,
+     "largura_ok": true,
+     "linhas": 3,
+     "linhas_ok": true,
+     "acentos": [
+      "á",
+      "ã"
+     ],
+     "continuacao": false,
+     "texto": "Kuroneko「E eu ajudo no que ela não der conta.＿Falas de figurantes, cenários e mapas......＿mesmo de suporte, deve haver muito o que ajudar.」",
+     "captura": "017__AKYO_0000A_b076.png",
+     "t": 674.8
+    },
+    {
+     "ordem": 18,
+     "bloco": 77,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 202,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "É",
+      "é"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「É-é mesmo? Foi mal.」",
+     "captura": "018__AKYO_0000A_b077.png",
+     "t": 718.7
+    },
+    {
+     "ordem": 19,
+     "bloco": 81,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 452,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "ã",
+      "ê"
+     ],
+     "continuacao": false,
+     "texto": "Sena「Então a Gokou-san fica no apoio. E o presidente,＿fica com o quê?」",
+     "captura": "019__AKYO_0000A_b081.png",
+     "t": 762.5
+    },
+    {
+     "ordem": 20,
+     "bloco": 84,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 389,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [],
+     "continuacao": false,
+     "texto": "Kyousuke「Pro presidente, que tal ele ser o testador?」",
+     "captura": "020__AKYO_0000A_b084.png",
+     "t": 806.3
+    },
+    {
+     "ordem": 21,
+     "bloco": 88,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 227,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ã"
+     ],
+     "continuacao": false,
+     "texto": "Sena「｛125：Hã!? O presidente?｝」",
+     "captura": "021__AKYO_0000A_b088.png",
+     "t": 850.1
+    },
+    {
+     "ordem": 22,
+     "bloco": 90,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 202,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ã"
+     ],
+     "continuacao": false,
+     "texto": "Kuroneko「Que decisão ousada.」",
+     "captura": "022__AKYO_0000A_b090.png",
+     "t": 893.9
+    },
+    {
+     "ordem": 23,
+     "bloco": 91,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 417,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "é",
+      "ê",
+      "í"
+     ],
+     "continuacao": false,
+     "texto": "Presidente「Valorizando o meu senso de equilíbrio, hein?＿Você é bom nisso, Kousakaaa~?」",
+     "captura": "023__AKYO_0000A_b091.png",
+     "t": 937.7
+    },
+    {
+     "ordem": 24,
+     "bloco": 94,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 465,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "É",
+      "é",
+      "í"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「É que, né? Se fizer o jogo do gosto do presidente,＿qualquer jogo fica com o equilíbrio todo torto.」",
+     "captura": "024__AKYO_0000A_b094.png",
+     "t": 981.6
+    },
+    {
+     "ordem": 25,
+     "bloco": 95,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 474,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "á",
+      "ã"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「Então, se o presidente testar e a gente ajustar pro＿contrário do que ele disser, não sai uma coisa boa?」",
+     "captura": "025__AKYO_0000A_b095.png",
+     "t": 1025.4
+    },
+    {
+     "ordem": 26,
+     "bloco": 96,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 252,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "é"
+     ],
+     "continuacao": false,
+     "texto": "Presidente「...........................Essa é boa!」",
+     "captura": "026__AKYO_0000A_b096.png",
+     "t": 1069.2
+    },
+    {
+     "ordem": 27,
+     "bloco": 99,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 395,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ã",
+      "é"
+     ],
+     "continuacao": false,
+     "texto": "Sena「Não é pra ficar impressionado, presidente!」",
+     "captura": "027__AKYO_0000A_b099.png",
+     "t": 1113.0
+    },
+    {
+     "ordem": 28,
+     "bloco": 102,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 304,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [],
+     "continuacao": false,
+     "texto": "Kuroneko「Mas, de fato...... pode funcionar.」",
+     "captura": "028__AKYO_0000A_b102.png",
+     "t": 1156.8
+    },
+    {
+     "ordem": 29,
+     "bloco": 103,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 52,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "é"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「Né?」",
+     "captura": "029__AKYO_0000A_b103.png",
+     "t": 1200.6
+    },
+    {
+     "ordem": 30,
+     "bloco": 106,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 383,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "á",
+      "é"
+     ],
+     "continuacao": false,
+     "texto": "Sena「De certa forma, é a pessoa certa no lugar＿certo...... será?」",
+     "captura": "030__AKYO_0000A_b106.png",
+     "t": 1244.4
+    },
+    {
+     "ordem": 31,
+     "bloco": 111,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 437,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ã",
+      "ê"
+     ],
+     "continuacao": false,
+     "texto": "Sena「P-por que você não responde, Kousaka-senpai!」",
+     "captura": "031__AKYO_0000A_b111.png",
+     "t": 1288.2
+    },
+    {
+     "ordem": 32,
+     "bloco": 112,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 441,
+     "largura_ok": true,
+     "linhas": 3,
+     "linhas_ok": true,
+     "acentos": [
+      "É",
+      "ã",
+      "é"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「É que, né......? O presidente não tem nenhuma＿utilidade em especial, ou melhor...... quando ele＿se mete, o jogo nunca presta......」",
+     "captura": "032__AKYO_0000A_b112.png",
+     "t": 1332.0
+    },
+    {
+     "ordem": 33,
+     "bloco": 113,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 436,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ô"
+     ],
+     "continuacao": false,
+     "texto": "Presidente「Mesmo falando baixo, eu tô ouvindo, Kousaka.」",
+     "captura": "033__AKYO_0000A_b113.png",
+     "t": 1375.9
+    },
+    {
+     "ordem": 34,
+     "bloco": 116,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 422,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "É",
+      "ã"
+     ],
+     "continuacao": false,
+     "texto": "Kuroneko「É verdade. O presidente podia ser o testador,＿não acham?」",
+     "captura": "034__AKYO_0000A_b116.png",
+     "t": 1419.7
+    },
+    {
+     "ordem": 35,
+     "bloco": 119,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 239,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [],
+     "continuacao": false,
+     "texto": "Sena「Testador? O presidente!?」",
+     "captura": "035__AKYO_0000A_b119.png",
+     "t": 1463.5
+    },
+    {
+     "ordem": 36,
+     "bloco": 120,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 462,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "õ"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「Ei, ei, se a gente seguir as opiniões do presidente,＿o jogo vai ficando cada vez pior.」",
+     "captura": "036__AKYO_0000A_b120.png",
+     "t": 1507.3
+    },
+    {
+     "ordem": 37,
+     "bloco": 123,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 438,
+     "largura_ok": true,
+     "linhas": 3,
+     "linhas_ok": true,
+     "acentos": [
+      "É",
+      "á",
+      "ã",
+      "õ"
+     ],
+     "continuacao": false,
+     "texto": "Kuroneko「É isso. Seguindo as opiniões dele, vira um jogo＿ruim. Então, se fizermos justamente o contrário＿do que ele sugere......?」",
+     "captura": "037__AKYO_0000A_b123.png",
+     "t": 1551.2
+    },
+    {
+     "ordem": 38,
+     "bloco": 126,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 479,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ã",
+      "é"
+     ],
+     "continuacao": false,
+     "texto": "Sena「Entendi, ele vai ser o exemplo do que não fazer, né?」",
+     "captura": "038__AKYO_0000A_b126.png",
+     "t": 1595.0
+    },
+    {
+     "ordem": 39,
+     "bloco": 127,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 451,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "õ"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「Melhorar o jogo ignorando as opiniões ruins......＿quem diria que o presidente tinha essa utilidade!」",
+     "captura": "039__AKYO_0000A_b127.png",
+     "t": 1638.8
+    },
+    {
+     "ordem": 40,
+     "bloco": 129,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 252,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "Ó"
+     ],
+     "continuacao": false,
+     "texto": "Sena「Ótimo, vamos fazer assim!」",
+     "captura": "040__AKYO_0000A_b129.png",
+     "t": 1682.6
+    },
+    {
+     "ordem": 41,
+     "bloco": 130,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 309,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ã"
+     ],
+     "continuacao": false,
+     "texto": "Presidente「......Tão me tratando bem mal......」",
+     "captura": "041__AKYO_0000A_b130.png",
+     "t": 1726.5
+    },
+    {
+     "ordem": 42,
+     "bloco": 133,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 431,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "ã",
+      "ç",
+      "ê",
+      "õ"
+     ],
+     "continuacao": false,
+     "texto": "Kuroneko「No fim das contas, as funções de cada um vão＿se definindo. E você, o que vai fazer?」",
+     "captura": "042__AKYO_0000A_b133.png",
+     "t": 1770.3
+    },
+    {
+     "ordem": 43,
+     "bloco": 134,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 455,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "ã",
+      "ç"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「Eu fico com o cronograma. E ajudo na depuração＿e no resto do trabalho braçal.」",
+     "captura": "043__AKYO_0000A_b134.png",
+     "t": 1814.1
+    },
+    {
+     "ordem": 44,
+     "bloco": 136,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 359,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "á",
+      "ã"
+     ],
+     "continuacao": false,
+     "texto": "Sena「Então a divisão de tarefas tá decidida?」",
+     "captura": "044__AKYO_0000A_b136.png",
+     "t": 1857.9
+    },
+    {
+     "ordem": 45,
+     "bloco": 137,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 452,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ã",
+      "é"
+     ],
+     "continuacao": false,
+     "texto": "Makabe「Hã? Ainda não decidiram o que eu vou fazer, né?」",
+     "captura": "045__AKYO_0000A_b137.png",
+     "t": 1901.7
+    },
+    {
+     "ordem": 46,
+     "bloco": 139,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 391,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [],
+     "continuacao": false,
+     "texto": "Sena「O Makabe-senpai tem o papel importante＿de modelo, oras.」",
+     "captura": "046__AKYO_0000A_b139.png",
+     "t": 1945.5
+    },
+    {
+     "ordem": 47,
+     "bloco": 141,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 442,
+     "largura_ok": true,
+     "linhas": 3,
+     "linhas_ok": true,
+     "acentos": [
+      "á"
+     ],
+     "continuacao": false,
+     "texto": "Sena「Eu já disse antes, mas quero que o personagem＿principal deste jogo seja inspirado＿no Makabe-senpai.」",
+     "captura": "047__AKYO_0000A_b141.png",
+     "t": 1989.3
+    },
+    {
+     "ordem": 48,
+     "bloco": 144,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 431,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "á",
+      "é",
+      "ó"
+     ],
+     "continuacao": false,
+     "texto": "Sena「Ah, mas é só ficar trocando olhares ardentes＿com o presidente, como sempre; isso já basta.」",
+     "captura": "048__AKYO_0000A_b144.png",
+     "t": 2033.2
+    },
+    {
+     "ordem": 49,
+     "bloco": 146,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 138,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [],
+     "continuacao": false,
+     "texto": "Kyousuke「........................」",
+     "captura": "049__AKYO_0000A_b146.png",
+     "t": 2077.0
+    },
+    {
+     "ordem": 50,
+     "bloco": 147,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 138,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [],
+     "continuacao": false,
+     "texto": "Kuroneko「........................」",
+     "captura": "050__AKYO_0000A_b147.png",
+     "t": 2120.8
+    },
+    {
+     "ordem": 51,
+     "bloco": 160,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 1224,
+     "largura_ok": false,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "あ",
+      "い",
+      "く",
+      "こ",
+      "さ",
+      "し",
+      "す",
+      "せ",
+      "そ",
+      "た",
+      "だ",
+      "ち",
+      "て",
+      "で",
+      "な",
+      "に",
+      "の",
+      "は",
+      "ま",
+      "み",
+      "も",
+      "ゃ",
+      "り",
+      "る",
+      "れ",
+      "を",
+      "ん",
+      "イ",
+      "ス",
+      "ト",
+      "ド",
+      "フ",
+      "ラ",
+      "ワ",
+      "ー",
+      "内",
+      "再",
+      "妄",
+      "子",
+      "想",
+      "様",
+      "求",
+      "無",
+      "現",
+      "脳",
+      "茶",
+      "要",
+      "起",
+      "辺"
+     ],
+     "continuacao": false,
+     "texto": "瀬菜「ドワーフにもみくちゃにされている様子を再現してくださいだなんて無茶な要求はしませんし、その辺りはあたしの脳内妄想でイラスト起こしますし」",
+     "captura": "051__AKYO_0000A_b160.png",
+     "t": 2164.7
+    },
+    {
+     "ordem": 52,
+     "bloco": 163,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 466,
+     "largura_ok": true,
+     "linhas": 3,
+     "linhas_ok": true,
+     "acentos": [
+      "á",
+      "ã"
+     ],
+     "continuacao": false,
+     "texto": "Sena「Eu já tenho uns rascunhos prontos, quer ver?＿Comecei a desenhar e não consegui parar, quando＿percebi já estava tudo encharcado, kkk」",
+     "captura": "052__AKYO_0000A_b163.png",
+     "t": 2208.6
+    },
+    {
+     "ordem": 53,
+     "bloco": 166,
+     "status": "INCONCLUSIVO_oraculo",
+     "estavel": true,
+     "oraculo": 50,
+     "largura_max": 443,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "á"
+     ],
+     "continuacao": false,
+     "texto": "Kyousuke「Para com isso, a vida do Makabe-kun tá zerada.」",
+     "captura": "053__AKYO_0000A_b166.png",
+     "t": 2252.3
+    }
+   ],
+   "divergencias": [
+    {
+     "esperado": 26,
+     "motor": 28
+    }
+   ],
+   "sem_oraculo": 49,
+   "sincronizacao": {
+    "oraculo": 24,
+    "ordem_inicial": 0,
+    "s": 0.0
+   },
+   "avancos_extras": [
+    {
+     "bloco": 53,
+     "extras": 1
+    },
+    {
+     "bloco": 54,
+     "extras": 1
+    },
+    {
+     "bloco": 57,
+     "extras": 1
+    },
+    {
+     "bloco": 58,
+     "extras": 1
+    },
+    {
+     "bloco": 60,
+     "extras": 1
+    },
+    {
+     "bloco": 62,
+     "extras": 1
+    },
+    {
+     "bloco": 66,
+     "extras": 1
+    },
+    {
+     "bloco": 68,
+     "extras": 1
+    },
+    {
+     "bloco": 69,
+     "extras": 1
+    },
+    {
+     "bloco": 71,
+     "extras": 1
+    },
+    {
+     "bloco": 72,
+     "extras": 1
+    },
+    {
+     "bloco": 74,
+     "extras": 1
+    },
+    {
+     "bloco": 76,
+     "extras": 1
+    },
+    {
+     "bloco": 77,
+     "extras": 1
+    },
+    {
+     "bloco": 81,
+     "extras": 1
+    },
+    {
+     "bloco": 84,
+     "extras": 1
+    },
+    {
+     "bloco": 88,
+     "extras": 1
+    },
+    {
+     "bloco": 90,
+     "extras": 1
+    },
+    {
+     "bloco": 91,
+     "extras": 1
+    },
+    {
+     "bloco": 94,
+     "extras": 1
+    },
+    {
+     "bloco": 95,
+     "extras": 1
+    },
+    {
+     "bloco": 96,
+     "extras": 1
+    },
+    {
+     "bloco": 99,
+     "extras": 1
+    },
+    {
+     "bloco": 102,
+     "extras": 1
+    },
+    {
+     "bloco": 103,
+     "extras": 1
+    },
+    {
+     "bloco": 106,
+     "extras": 1
+    },
+    {
+     "bloco": 111,
+     "extras": 1
+    },
+    {
+     "bloco": 112,
+     "extras": 1
+    },
+    {
+     "bloco": 113,
+     "extras": 1
+    },
+    {
+     "bloco": 116,
+     "extras": 1
+    },
+    {
+     "bloco": 119,
+     "extras": 1
+    },
+    {
+     "bloco": 120,
+     "extras": 1
+    },
+    {
+     "bloco": 123,
+     "extras": 1
+    },
+    {
+     "bloco": 126,
+     "extras": 1
+    },
+    {
+     "bloco": 127,
+     "extras": 1
+    },
+    {
+     "bloco": 129,
+     "extras": 1
+    },
+    {
+     "bloco": 130,
+     "extras": 1
+    },
+    {
+     "bloco": 133,
+     "extras": 1
+    },
+    {
+     "bloco": 134,
+     "extras": 1
+    },
+    {
+     "bloco": 136,
+     "extras": 1
+    },
+    {
+     "bloco": 137,
+     "extras": 1
+    },
+    {
+     "bloco": 139,
+     "extras": 1
+    },
+    {
+     "bloco": 141,
+     "extras": 1
+    },
+    {
+     "bloco": 144,
+     "extras": 1
+    },
+    {
+     "bloco": 146,
+     "extras": 1
+    },
+    {
+     "bloco": 147,
+     "extras": 1
+    },
+    {
+     "bloco": 160,
+     "extras": 1
+    },
+    {
+     "bloco": 163,
+     "extras": 1
+    },
+    {
+     "bloco": 166,
+     "extras": 1
+    }
+   ],
+   "resumo": "4/54 confirmadas pelo oráculo, 49 inconclusivas, problemas: [26, 160]",
+   "resultado": "REPROVADO"
+  }
+ },
+ "inicializacao": "OK",
+ "eventos": [
+  [
+   60.6,
+   "START (pular vídeo/logos)"
+  ],
+  [
+   76.1,
+   "START (pular vídeo/logos)"
+  ],
+  [
+   76.9,
+   "titulo_reconhecido",
+   0.0128
+  ],
+  [
+   76.9,
+   "○ (Initial start)"
+  ],
+  [
+   81.9,
+   "1a_fala_carregada_na_RAM"
+  ],
+  [
+   84.1,
+   "partida_iniciada"
+  ],
+  [
+   84.1,
+   "inicializacao",
+   "OK"
+  ],
+  [
+   119.1,
+   "circle_extra",
+   "_AKYO_0000A",
+   53,
+   50
+  ],
+  [
+   162.9,
+   "circle_extra",
+   "_AKYO_0000A",
+   54,
+   50
+  ],
+  [
+   206.8,
+   "circle_extra",
+   "_AKYO_0000A",
+   57,
+   50
+  ],
+  [
+   250.5,
+   "circle_extra",
+   "_AKYO_0000A",
+   58,
+   50
+  ],
+  [
+   294.3,
+   "circle_extra",
+   "_AKYO_0000A",
+   60,
+   50
+  ],
+  [
+   338.1,
+   "circle_extra",
+   "_AKYO_0000A",
+   62,
+   50
+  ],
+  [
+   381.9,
+   "circle_extra",
+   "_AKYO_0000A",
+   66,
+   50
+  ],
+  [
+   425.8,
+   "circle_extra",
+   "_AKYO_0000A",
+   68,
+   50
+  ],
+  [
+   469.6,
+   "circle_extra",
+   "_AKYO_0000A",
+   69,
+   50
+  ],
+  [
+   513.4,
+   "circle_extra",
+   "_AKYO_0000A",
+   71,
+   50
+  ],
+  [
+   557.2,
+   "circle_extra",
+   "_AKYO_0000A",
+   72,
+   50
+  ],
+  [
+   601.0,
+   "circle_extra",
+   "_AKYO_0000A",
+   74,
+   50
+  ],
+  [
+   644.8,
+   "circle_extra",
+   "_AKYO_0000A",
+   76,
+   50
+  ],
+  [
+   688.6,
+   "circle_extra",
+   "_AKYO_0000A",
+   77,
+   50
+  ],
+  [
+   732.5,
+   "circle_extra",
+   "_AKYO_0000A",
+   81,
+   50
+  ],
+  [
+   776.3,
+   "circle_extra",
+   "_AKYO_0000A",
+   84,
+   50
+  ],
+  [
+   820.1,
+   "circle_extra",
+   "_AKYO_0000A",
+   88,
+   50
+  ],
+  [
+   863.9,
+   "circle_extra",
+   "_AKYO_0000A",
+   90,
+   50
+  ],
+  [
+   907.7,
+   "circle_extra",
+   "_AKYO_0000A",
+   91,
+   50
+  ],
+  [
+   951.5,
+   "circle_extra",
+   "_AKYO_0000A",
+   94,
+   50
+  ],
+  [
+   995.4,
+   "circle_extra",
+   "_AKYO_0000A",
+   95,
+   50
+  ],
+  [
+   1039.2,
+   "circle_extra",
+   "_AKYO_0000A",
+   96,
+   50
+  ],
+  [
+   1083.0,
+   "circle_extra",
+   "_AKYO_0000A",
+   99,
+   50
+  ],
+  [
+   1126.8,
+   "circle_extra",
+   "_AKYO_0000A",
+   102,
+   50
+  ],
+  [
+   1170.6,
+   "circle_extra",
+   "_AKYO_0000A",
+   103,
+   50
+  ],
+  [
+   1214.4,
+   "circle_extra",
+   "_AKYO_0000A",
+   106,
+   50
+  ],
+  [
+   1258.2,
+   "circle_extra",
+   "_AKYO_0000A",
+   111,
+   50
+  ],
+  [
+   1302.0,
+   "circle_extra",
+   "_AKYO_0000A",
+   112,
+   50
+  ],
+  [
+   1345.8,
+   "circle_extra",
+   "_AKYO_0000A",
+   113,
+   50
+  ],
+  [
+   1389.7,
+   "circle_extra",
+   "_AKYO_0000A",
+   116,
+   50
+  ],
+  [
+   1433.5,
+   "circle_extra",
+   "_AKYO_0000A",
+   119,
+   50
+  ],
+  [
+   1477.3,
+   "circle_extra",
+   "_AKYO_0000A",
+   120,
+   50
+  ],
+  [
+   1521.1,
+   "circle_extra",
+   "_AKYO_0000A",
+   123,
+   50
+  ],
+  [
+   1565.0,
+   "circle_extra",
+   "_AKYO_0000A",
+   126,
+   50
+  ],
+  [
+   1608.8,
+   "circle_extra",
+   "_AKYO_0000A",
+   127,
+   50
+  ],
+  [
+   1652.6,
+   "circle_extra",
+   "_AKYO_0000A",
+   129,
+   50
+  ],
+  [
+   1696.4,
+   "circle_extra",
+   "_AKYO_0000A",
+   130,
+   50
+  ],
+  [
+   1740.3,
+   "circle_extra",
+   "_AKYO_0000A",
+   133,
+   50
+  ],
+  [
+   1784.1,
+   "circle_extra",
+   "_AKYO_0000A",
+   134,
+   50
+  ],
+  [
+   1827.9,
+   "circle_extra",
+   "_AKYO_0000A",
+   136,
+   50
+  ],
+  [
+   1871.7,
+   "circle_extra",
+   "_AKYO_0000A",
+   137,
+   50
+  ],
+  [
+   1915.5,
+   "circle_extra",
+   "_AKYO_0000A",
+   139,
+   50
+  ],
+  [
+   1959.3,
+   "circle_extra",
+   "_AKYO_0000A",
+   141,
+   50
+  ],
+  [
+   2003.2,
+   "circle_extra",
+   "_AKYO_0000A",
+   144,
+   50
+  ],
+  [
+   2047.0,
+   "circle_extra",
+   "_AKYO_0000A",
+   146,
+   50
+  ],
+  [
+   2090.8,
+   "circle_extra",
+   "_AKYO_0000A",
+   147,
+   50
+  ],
+  [
+   2134.6,
+   "circle_extra",
+   "_AKYO_0000A",
+   160,
+   50
+  ],
+  [
+   2178.5,
+   "circle_extra",
+   "_AKYO_0000A",
+   163,
+   50
+  ],
+  [
+   2222.4,
+   "circle_extra",
+   "_AKYO_0000A",
+   166,
+   50
+  ]
+ ],
+ "diferencas_px_amostra": [
+  113,
+  106,
+  128,
+  45,
+  0,
+  195,
+  206,
+  206,
+  227,
+  256,
+  196,
+  250,
+  227,
+  202,
+  117,
+  0,
+  252,
+  252,
+  2019,
+  250,
+  233,
+  260,
+  283,
+  298,
+  274,
+  258,
+  101,
+  0,
+  78,
+  85,
+  13628,
+  142,
+  52,
+  35,
+  12247,
+  7324,
+  726,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "duracao_s": 2253.0
+}

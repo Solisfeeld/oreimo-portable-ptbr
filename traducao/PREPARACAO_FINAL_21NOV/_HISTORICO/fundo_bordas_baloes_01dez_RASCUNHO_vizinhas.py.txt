@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""Fio branco no degradê do miolo, FORA da área do lettering (01/12, pedido do Mike) — balões do D2.
+Causa: a mesma da faixa branca (quantização P8 antes do ajuste do degradê), em linhas do miolo longe do texto (ex.: CKUR_0020TB, linha 71,
+junto ao anel nas duas pontas: branco α f9 entre e1 e df; no JP e0). A correção da faixa (faixa_branca_baloes_01dez) age só na área do texto.
+Detecção: pixel branco (RGB ≥ 245, α ≥ 100) do miolo, fora da área do texto (tukkomi sem P8 ≠ balão limpo, dilatada 2 px), cujo α difere ≥ 8
+das DUAS linhas vizinhas no mesmo sentido (fio mais opaco ou mais transparente), onde o JP não tem esse desvio.
+Correção: α = α do JP naquele pixel (miolo branco no JP) ou, se o JP não for miolo branco ali, a média das linhas vizinhas; RGB = o atual.
+Repete até não sobrar fio. Lettering, anel, contorno branco do texto, sombra e arte intactos.
+Uso: build/venv/bin/python fundo_bordas_baloes_01dez.py --auditar          → IF/auditoria_fundo_bordas_01dez/ (só leitura)
+     build/venv/bin/python fundo_bordas_baloes_01dez.py NOME [...]          → candidatas/d2/fundo_bordas_01dez/ (0444; recusa sobrescrever)
+       aprovado: <NOME>_fundo_01dez.png (base = manifesto vigente); reservado: <NOME>_v3.png (base = candidata mais recente)."""
+import json, sys
+from pathlib import Path
+import numpy as np
+from PIL import Image
+from scipy import ndimage as ndi
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import faixa_branca_baloes_01dez as K  # noqa: E402
+IF = K.IF; R = K.R; OUT = IF / "candidatas/d2/fundo_bordas_01dez"; AUD = IF / "auditoria_fundo_bordas_01dez"
+MAN = IF / "MANIFESTO_IMAGENS_FINAIS_22NOV_af.tsv"
+
+
+def no_manifesto(nome):
+    for l in MAN.read_text(encoding="utf-8").splitlines()[1:]:
+        c = l.split("\t")
+        if c[0] == "2" and c[1] == f"{nome}.gim":
+            return Path(c[5])
+
+
+def base_de(nome):
+    m = no_manifesto(nome)
+    if m:
+        return m
+    for p in (IF / f"candidatas/d2/retoque_01dez/{nome}_v3.png", K.OUT / f"{nome}_v2.png", IF / f"candidatas/d2/anel_continuo_01dez/{nome}_v2.png",
+              IF / f"candidatas/contorno_baloes_30nov/d2/{nome}.png", K.RES / f"final/{nome}_v1.png"):
+        if p.exists():
+            return p
+
+
+def saida_de(nome):
+    return OUT / (f"{nome}_fundo_01dez.png" if no_manifesto(nome) else f"{nome}_v3.png")
+
+
+def area_texto(nome):
+    inter = np.array(Image.open(K.inter_de(nome)).convert("RGBA")).astype(int)
+    tk = K.BR.tukkomi; limpo = np.array(tk.limpar(tk.png_jp(nome))[0]).astype(int)
+    return ndi.binary_dilation((inter != limpo).any(-1), np.ones((3, 3), bool), iterations=2)
+
+
+def fios(a, j, texto):
+    al = a[..., 3]; ja = j[..., 3]; m = np.zeros(al.shape, bool); mj = np.zeros(al.shape, bool)
+    up, dn = al[:-2], al[2:]; c = al[1:-1]
+    m[1:-1] = ((c - np.maximum(up, dn)) >= 8) | ((np.minimum(up, dn) - c) >= 8)
+    jc, ju, jd = ja[1:-1], ja[:-2], ja[2:]
+    mj[1:-1] = ((jc - np.maximum(ju, jd)) >= 8) | ((np.minimum(ju, jd) - jc) >= 8)
+    branco = (a[..., :3].min(-1) >= 245) & (al >= 100)
+    return m & branco & ~texto & ~mj
+
+
+def aplicar(nome, a, j=None, texto=None):
+    j = j if j is not None else np.array(Image.open(R / f"build/imagens/disco2/jp/image_tukkomi__{nome}.gim.png").convert("RGBA")).astype(int)
+    texto = texto if texto is not None else area_texto(nome)
+    o = a.copy(); jbr = (j[..., :3].min(-1) >= 245) & (j[..., 3] >= 100); total = np.zeros(a.shape[:2], bool)
+    for _ in range(4):
+        f = fios(o, j, texto)
+        if not f.any():
+            break
+        total |= f
+        for y, x in zip(*np.where(f)):
+            o[y, x, 3] = j[y, x, 3] if jbr[y, x] else int(round((o[y - 1, x, 3] + o[y + 1, x, 3]) / 2))
+    return o, total
+
+
+def auditar():
+    AUD.mkdir(exist_ok=False); nomes = []
+    for l in MAN.read_text(encoding="utf-8").splitlines()[1:]:
+        c = l.split("\t")
+        if c[0] == "2" and "image_tukkomi/" in c[3]:
+            nomes.append((c[1][:-4], "aprovado (22NOV_af)"))
+    for p in sorted((K.RES / "final").glob("*_v1.png")):
+        n = p.name[:-7]
+        if not no_manifesto(n):
+            nomes.append((n, "reservado (candidata)"))
+    L = ["balão\tsituação\tbase\tfio_px\tlinhas\tdefeito\tobs"]; res = {}
+    for n, sit in nomes:
+        try:
+            pb = base_de(n); a = np.array(Image.open(pb).convert("RGBA")).astype(int)
+            j = np.array(Image.open(R / f"build/imagens/disco2/jp/image_tukkomi__{n}.gim.png").convert("RGBA")).astype(int)
+            f = fios(a, j, area_texto(n)); ys = sorted(set(np.where(f)[0].tolist())); obs = ""
+        except Exception as e:                                         # noqa: BLE001
+            pb, f, ys, obs = base_de(n), None, [], str(e)[:120]
+        k = int(f.sum()) if f is not None else ""; dfe = (k != "" and k >= 3)
+        res[f"{n}|{sit}"] = dict(fio_px=k, linhas=ys, defeito=dfe, obs=obs)
+        L.append("\t".join(map(str, [n, sit, pb, k, ys, "SIM" if dfe else ("?" if obs else "NÃO"), obs])))
+    (AUD / "d2.tsv").write_text("\n".join(L) + "\n", encoding="utf-8")
+    resumo = {s: dict(baloes=sum(1 for k in res if k.endswith(s)), defeito=sorted(k.split("|")[0] for k, v in res.items() if k.endswith(s) and v["defeito"]),
+                      erro=sorted(k.split("|")[0] for k, v in res.items() if k.endswith(s) and v["obs"])) for s in ("aprovado (22NOV_af)", "reservado (candidata)")}
+    (AUD / "resumo.json").write_text(json.dumps(resumo, ensure_ascii=False, indent=1), encoding="utf-8")
+    for s, v in resumo.items():
+        print(s, json.dumps(v, ensure_ascii=False))
+
+
+def main():
+    if sys.argv[1:] == ["--auditar"]:
+        return auditar()
+    OUT.mkdir(exist_ok=True)
+    for nome in sys.argv[1:]:
+        pb = base_de(nome); a = np.array(Image.open(pb).convert("RGBA")).astype(int)
+        o, total = aplicar(nome, a)
+        if len(np.unique(o.reshape(-1, 4), axis=0)) > 256:
+            pal = np.unique(a.reshape(-1, 4), axis=0); z = o[total]
+            o[total] = pal[(((z[:, None, :] - pal[None]) ** 2) * np.array([1, 1, 1, 2])).sum(-1).argmin(1)]
+        dst = saida_de(nome); assert not dst.exists(), dst
+        Image.fromarray(o.astype(np.uint8), "RGBA").save(dst); dst.chmod(0o444)
+        print(nome, dict(base=str(pb), alterados_px=int((o != a).any(-1).sum()), rgb_alterado=int((o[..., :3] != a[..., :3]).any(-1).sum()),
+                         cores=len(np.unique(o.reshape(-1, 4), axis=0))))
+
+
+if __name__ == "__main__":
+    main()

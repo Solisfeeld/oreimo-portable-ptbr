@@ -1,0 +1,209 @@
+# CENA BKIR_0000A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹が土産を貰わないわけがない
+EN: Kirino Route · There's No Way My Little Sister Wouldn't Accept A Souvenir
+HB: Rota Kirino - Não há como minha irmãzinha não aceitar uma lembrancinha
+ES: Ruta de Kirino · Es Imposible Que Mi Hermanita No Acepte＿Un Recuerdo
+PT: Rota Kirino · Não tem como minha irmã não aceitar a lembrancinha
+NT: Padrão dos títulos de rota: 〜編・俺の妹が〜わけがない → 'Rota X · Não tem como minha irmã…' (eco do título da série).
+ST: ok
+
+@26 fala id=5969 locutor=京介 alinh=id
+JP: ただいまー
+EN: Kyousuke「I'm home!」
+HB: Kyousuke「Estou em casa!」
+ES: 「¡Ya estoy en casa!」
+PT: Cheguei!
+ST: ok
+
+@27 fala id=5970 locutor=京介 alinh=id
+JP: って、出迎えなしかよ。冷たい家族だぜ
+EN: Kyousuke「Not even a welcome home, huh. What a＿cold-hearted family.」
+HB: Kyousuke「Nem mesmo uma recepção de boas-vindas.＿Que família insensível.」
+ES: 「Ni un bienvenido a casa, eh. Qué familia de corazón frío.」
+PT: Ué, ninguém vem me receber? Que família mais fria.
+ST: ok
+
+@28 narracao id=6781 alinh=id
+JP: 玄関に妹の靴があるので、桐乃は家にいるはずだ
+EN: Since my sister's shoes are at the door, Kirino＿should be home.
+HB: Como os sapatos da minha irmã estão na porta,＿Kirino deve estar em casa.
+ES: Ya que los zapatos de mi hermana están en la puerta, Kirino＿debería estar en casa.
+PT: Os sapatos da minha irmã estão na entrada, então a Kirino deve estar em casa.
+ST: ok
+
+@29 narracao id=6782 alinh=id
+JP: あいつと会うのも数日ぶりか……
+EN: I haven't seen her for a couple of days...
+HB: Faz alguns dias que não a vejo...
+ES: No la he visto por un par de días...
+PT: Faz alguns dias que não vejo ela...
+NT: あいつ = Kirino (referente na fala anterior).
+ST: ok
+
+@31 narracao id=6783 alinh=id
+JP: さて、まずは妹に土産でも渡してやろうかね
+EN: Well then, I should probably give her the souvenirs＿first.
+HB: Bem, eu provavelmente deveria dar a ela os＿souvenirs primeiro.
+ES: Bueno entonces, probablemente debería darle los recuerdos＿primero.
+PT: Bom, primeiro vou entregar as lembrancinhas da minha irmã.
+ST: ok
+
+@32 narracao id=6785 alinh=id
+JP: 別に、妹の喜ぶ顔が見たいってわけじゃないぞ
+EN: It's not like I really want to see my little sister's＿happy face or anything.
+HB: Não é que eu realmente queira ver o rosto feliz＿da minha irmãzinha ou qualquer coisa assim.
+ES: No es que realmente quiera ver la cara feliz de mi hermanita＿ni nada.
+PT: Não que eu queira ver a cara feliz dela nem nada.
+ST: ok
+
+@33 narracao id=6786 alinh=id
+JP: 妹からの頼まれごとをさっさと済ませて、楽になりたいだけだ
+EN: I only want to quickly finish the things my sister＿asked me to do, so that I can relax a little.
+HB: Eu só quero terminar rapidamente as coisas que minha＿irmã me pediu para fazer, para que eu possa relaxar＿um pouco.
+ES: Solo quiero terminar rápidamente las cosas que mi hermana＿me pidió hacer, para poder relajarme un poco.
+PT: Só quero resolver logo o que ela me pediu e ficar livre.
+ST: ok
+
+@34 fala id=5971 locutor=京介 alinh=id
+JP: 確か鞄のポケットに突っ込んどいたはずなんだけど……
+EN: Kyousuke「If I recall correctly, I stuffed it into this bag's＿pocket...」
+HB: Kyousuke「Se bem me lembro, enfiei-o no bolso desta mala.」
+ES: 「Si recuerdo correctamente, lo metí en el bolsillo de esta＿bolsa...」
+PT: Eu tinha quase certeza de que tinha enfiado no bolso da mochila...
+ST: ok
+
+@36 narracao id=6787 alinh=id
+JP: ……っとと。危ない危ない
+EN: ....Oh, woah. That was close.
+HB: ...Oh, uau. Essa foi por pouco.
+ES: ....Oh, whoa. Por poco.
+PT: ......Opa, opa. Essa foi por pouco.
+ST: ok
+
+@37 narracao id=6788 alinh=id
+JP: せっかくあいつに頼まれた『ご当地メルル』をキッチリ買ってきてやったってのに、間違った土産を渡して不機嫌になられたらつまらん
+EN: Even though I went through so much trouble just to＿buy the "Regional Edition Meruru" in Kyoto for her,＿it would be foolish of me to upset her by handing
+EN: her the wrong souvenir.
+HB: Mesmo que eu tenha tido tanto trabalho só para＿comprar a "Edição Regional Meruru" em Kyoto para＿ela, seria uma tolice da minha parte chateá-la
+HB: entregando a recordação errada.
+ES: Aunque pasé por tantas molestias solo para comprarle＿la «Meruru Edición Regional» en Kioto, sería una tontería de＿mi parte molestarla al entregarle
+ES: el recuerdo equivocado.
+PT: Comprei direitinho as "Meruru regional" que ela pediu; dar a lembrancinha errada e deixar ela de mau humor ia ser uma droga.
+ST: ok
+
+@38 narracao id=6789 alinh=id
+JP: 《久： ・ 》《し： ・ 》《ぶ：・》《り：・》に見る妹の顔が、怒り顔じゃあ、なんのために土産を買ってきたんだか……
+EN: To see the angry face of my little sister, whom I＿haven't seen in a while, would make buying the＿souvenirs pointless....
+HB: Ver a cara de raiva da minha irmãzinha, que não＿vejo há algum tempo, faria com que comprar as＿lembrancinhas fosse inútil...
+ES: Ver la cara enojada de mi hermanita, a quien no he visto＿en un tiempo, haría inútil la compra de los recuerdos....
+PT: Se a cara da minha irmã, depois de tanto tempo sem ver, for uma cara de brava, pra que é que eu comprei lembrancinha...
+NT: 《久しぶり》 com pontos de ênfase (・) no JP; sem equivalente tipográfico.
+ST: ok
+
+@39 narracao id=6790 alinh=id
+JP: ひょっとして俺、思ったより疲れてんのかな？
+EN: Could it be that I'm more tired than I thought?
+HB: Será que estou mais cansado do que pensava?
+ES: ¿Será que estoy más cansado de lo que pensaba?
+PT: Será que eu tô mais cansado do que pensava?
+ST: ok
+
+@40 fala id=5972 locutor=京介 alinh=id
+JP: こりゃ、とっとと桐乃に土産を渡して、寝た方がよさそうだ
+EN: Kyousuke「It's probably better for me to give Kirino her＿souvenirs and then go straight to bed.」
+HB: Kyousuke「Provavelmente é melhor para mim dar a Kirino seus＿souvenirs e depois ir direto para a cama.」
+ES: 「Probablemente sea mejor darle a Kirino sus recuerdos＿e irme directo a la cama.」
+PT: É, melhor entregar logo a lembrancinha da Kirino e ir dormir.
+ST: ok
+
+@50 fala id=5973 locutor=京介 alinh=id
+JP: おっ、桐乃。よう、帰ってきたぜ
+EN: Kyousuke「Oh, Kirino. Hey, I'm back.」
+HB: Kyousuke「Oh, Kirino. Ei, estou de volta.」
+ES: 「Oh, Kirino. Oye, ya volví.」
+PT: Opa, Kirino. E aí, voltei.
+ST: ok
+
+@56 fala id=1835 locutor=桐乃 alinh=id
+JP: ……チッ
+EN: Kirino「....Tch.」
+HB: Kirino「...Tch.」
+ES: 「....Tch.」
+PT: ......Tsc.
+ST: ok
+
+@57 narracao id=6791 alinh=id
+JP: この野郎いきなり舌打ちかよ。まったく、かわいくねえなあ
+EN: This girl, suddenly clicking her tongue like that.＿She's not cute at all.
+HB: Essa garota, de repente estalando a língua assim.＿Ela não é nada fofa.
+ES: Esta chica, de repente chasqueando la lengua así. No es nada＿linda.
+PT: Essa peste já chega estalando a língua. Francamente, não tem nada de fofa.
+NT: かわいくねえ: eco irônico do título (かわいい = fofa).
+ST: ok
+
+@58 fala id=5974 locutor=京介 alinh=id
+JP: あのな……それが、妹に土産を買ってきてやった兄貴にする態度か？
+EN: Kyousuke「Hey... Is that the right attitude to take towards your＿brother who bought you souvenirs?」
+HB: Kyousuke「Olá... Essa é a atitude certa a tomar em relação＿ao seu irmão que comprou seus souvenirs?」
+ES: 「Oye... ¿Es esa la actitud correcta hacia tu hermano que＿te compró recuerdos?」
+PT: Escuta aqui... Isso é jeito de tratar o irmão que te trouxe lembrancinha?
+ST: ok
+
+@64 fala id=1836 locutor=桐乃 alinh=id
+JP: え？
+EN: Kirino「Eh?」
+HB: Kirino「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@65 fala id=5975 locutor=京介 alinh=id
+JP: なに意外そうな声出してんだよ？　お前が頼んだんだろ？
+EN: Kyousuke「Why do you sound surprised? You asked me for it,＿didn't you?」
+HB: Kyousuke「Por que você parece surpresa? Você me pediu isso,＿não foi?」
+ES: 「¿Por qué suenas sorprendida? Me lo pediste, ¿no?」
+PT: Que voz de surpresa é essa? Foi você que pediu, não foi?
+ST: ok
+
+@71 fala locutor=桐乃 alinh=seq
+JP: ……………………
+EN: Kirino「..............」
+HB: Kirino「..............」
+ES: 「..............」
+PT: ........................
+ST: ok
+
+@72 fala id=5976 locutor=京介 alinh=id
+JP: え、俺なにか変なこと言ったか？
+EN: Kyousuke「Eh? Did I say something strange?」
+HB: Kyousuke「Eh? Eu disse algo estranho?」
+ES: 「¿Eh? ¿Dije algo extraño?」
+PT: Hã, eu falei alguma coisa estranha?
+ST: ok
+
+@78 fala id=1837 locutor=桐乃 alinh=id
+JP: ……ハァ
+EN: Kirino「......*sigh*」
+HB: Kirino「......*suspiro*」
+ES: 「......*suspiro*」
+PT: ......Haa.
+ST: ok
+
+@79 fala id=5977 locutor=京介 alinh=id
+JP: いやだから、おまえに頼まれてたご当地メルルを買って来たんだけどよ？
+EN: Kyousuke「No, like I said, I've bought the Regional Edition＿Meruru you asked me for?」
+HB: Kyousuke「Não, como eu disse, eu comprei a Edição Regional＿Meruru que você me pediu?」
+ES: 「No, como dije, compré la Meruru Edición Regional que＿me pediste?」
+PT: Não, tô dizendo que comprei as Meruru regional que você me pediu, ué.
+ST: ok
+
+@89 fala id=5978 locutor=京介 alinh=id
+JP: ご当地メルル。そうそう、これこれ。んじゃさっさと渡してやるか
+EN: Kyousuke「Regional Edition Meruru. Right, this thing. I'll give＿it to her right away.」
+HB: Kyousuke「Edição Regional Meruru. Certo, essa coisa.＿Vou dar a ela imediatamente.」
+ES: 「Meruru Edición Regional. Correcto, esta cosa. Se la daré＿de inmediato.」
+PT: Meruru regional. Isso, isso, essa aqui. Então vamos entregar logo.
+ST: ok

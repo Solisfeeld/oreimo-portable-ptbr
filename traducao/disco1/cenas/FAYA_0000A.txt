@@ -1,0 +1,651 @@
+# CENA FAYA_0000A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: あやせ編・あやせの人生相談１
+EN: Ayase Route ・ Ayase's Life Counseling 1
+HB: Rota Ayase ・ Aconselhamento de vida de Ayase 1
+ES: Ruta de Ayase · La Vida Counseling De Ayase 1
+PT: Rota Ayase · O conselho de vida da Ayase 1
+NT: 人生相談 = 'conselho de vida' (bordão).
+ST: ok
+
+@14 narracao id=9134 alinh=id
+JP: 修学旅行が平穏無事に終わったのはいいんだが……
+EN: It's great that the school trip went off without a＿hitch, but...
+HB: É ótimo que a viagem escolar tenha ocorrido＿sem problemas, mas...
+ES: Es genial que el viaje escolar haya salido sin contratiempos,＿pero...
+PT: Que bom que a viagem escolar terminou em paz, mas...
+ST: ok
+
+@15 narracao id=9135 alinh=id
+JP: 次の問題は、お土産をあやせにどう渡すか、だ
+EN: The next question is, just how am I going to give＿Ayase her souvenir?
+HB: A próxima pergunta é: como vou dar o souvenir a＿Ayase?
+ES: La siguiente pregunta es, ¿cómo demonios le voy a dar＿a Ayase su souvenir?
+PT: o próximo problema é como entregar a lembrancinha pra Ayase.
+ST: ok
+
+@16 narracao id=9136 alinh=id
+JP: 電話して呼び出せば手っ取り早いんだけど……
+EN: Just calling her out would be the easiest way...
+HB: Apenas chamá-la seria a maneira mais fácil...
+ES: Solo llamarla sería la forma más fácil...
+PT: Ligar e chamar ela seria o jeito mais rápido, mas...
+ST: ok
+
+@17 narracao id=9137 alinh=id
+JP: ……果たしてあやせは来てくれるだろうか
+EN: Would she really come if I did?
+HB: Ela realmente viria se eu chamasse?
+ES: ¿De verdad vendría si lo hiciera?
+PT: ......será que a Ayase viria?
+ST: ok
+
+@18 narracao id=9138 alinh=id
+JP: 実は俺、つい最近まであやせに着信拒否されてたんだよね
+EN: In fact, Ayase was blocking my phone number until＿just recently.
+HB: Na verdade, Ayase estava bloqueando meu número＿de telefone até recentemente.
+ES: De hecho, Ayase estaba bloqueando mi número de teléfono＿hasta hace poco.
+PT: Na verdade, até pouco tempo atrás, a Ayase tinha bloqueado as minhas ligações.
+ST: ok
+
+@19 narracao id=9139 alinh=id
+JP: でもって、色々あいつの相談にのってやって、ようやく着信拒否を解除してもらったばかりなのだ
+EN: She finally decided to unblock me after I listened to＿her troubles on various occasions.
+HB: Ela finalmente decidiu me desbloquear depois que＿ouvi seus problemas em várias ocasiões.
+ES: Finalmente decidió desbloquearme después de que escuché＿sus problemas en varias ocasiones.
+PT: E foi só depois de eu ajudar com vários problemas dela que ela finalmente desbloqueou.
+ST: ok
+
+@20 fala locutor=京介 alinh=seq
+JP: ………………
+EN: Kyousuke「......」
+HB: Kyousuke「......」
+ES: 「......」
+PT: ..................
+NT: reaproveitado de AKYO_0025A@130 (havia 2 versões)
+ST: ok
+
+@21 narracao id=9140 alinh=id
+JP: しかし、待て
+EN: But, wait...
+HB: Mas, espere...
+ES: Pero, espera...
+PT: Mas, espera.
+ST: ok
+
+@22 narracao id=9141 alinh=id
+JP: 着信拒否を解除してくれたってことは……
+EN: If she unblocked me...
+HB: Se ela me desbloqueasse...
+ES: Si me desbloqueó...
+PT: Se ela me desbloqueou, quer dizer...
+ST: ok
+
+@23 fala id=333 locutor=あやせ alinh=id
+JP: お兄さん、わたしに電話をしてくださいね
+EN: Ayase「Onii-san, please give me a call, okay?」
+HB: Ayase「Onii-san, por favor me ligue, ok?」
+ES: 「Onii-san, por favor, llámame, ¿de acuerdo?」
+PT: "Onii-san, me ligue, tá bom?"
+ST: ok
+
+@24 narracao id=9142 alinh=id
+JP: きっとそういうことに違いない
+EN: That has to be it!
+HB: Deve ser isso!
+ES: ¡Eso tiene que ser!
+PT: Só pode ser isso.
+ST: ok
+
+@25 fala id=13851 locutor=京介 alinh=id
+JP: よぉ──し、待ってろよあやせたん
+EN: Kyousuke「Alright, you just wait, Ayase-tan!」
+HB: Kyousuke「Muito bem, espere, Ayase-tan!」
+ES: 「¡Muy bien, solo espera, Ayase-tan!」
+PT: Beleeeza, me espera, Ayase-tan.
+ST: ok
+
+@35 fala id=334 locutor=あやせ alinh=id
+JP: ……はい。新垣です
+EN: Ayase「...Yes, Aragaki speaking.」
+HB: Ayase「...Sim, Aragaki falando.」
+ES: 「...Sí, habla Aragaki.」
+PT: ......Alô. Aqui é a Aragaki.
+ST: ok
+
+@36 fala id=13852 locutor=京介 alinh=id
+JP: あ、あやせ？　オレオレ！
+EN: Kyousuke「Ah, Ayase? It's me!」
+HB: Kyousuke「Ah, Ayase? Sou eu!」
+ES: 「Ah, ¿Ayase? ¡Soy yo!」
+PT: Ah, Ayase? Sou eu, sou eu!
+NT: オレオレ = 'sou eu, sou eu' (golpe telefônico); ela desliga.
+ST: ok
+
+@39 fala id=13853 locutor=京介 alinh=id
+JP: 切られた！？
+EN: Kyousuke「She hung up?!」
+HB: Kyousuke「Ela desligou?!」
+ES: 「¡¿Colgó?!」
+PT: Desligou!?
+ST: ok
+
+@46 fala id=335 locutor=あやせ alinh=id
+JP: ……はい
+EN: Ayase「...Yes?」
+HB: Ayase「...Sim?」
+ES: 「...¿Sí?」
+PT: ......Alô.
+ST: ok
+
+@47 fala id=13854 locutor=京介 alinh=id
+JP: 用件も聞かずに切るなよ！
+EN: Kyousuke「Don't just hang up on me like that!」
+HB: Kyousuke「Não desligue assim na minha cara!」
+ES: 「¡No me cuelgues así!」
+PT: Não desliga sem nem ouvir o que eu quero!
+ST: ok
+
+@48 fala id=336 locutor=あやせ alinh=id
+JP: 何かご用ですか？
+EN: Ayase「Did you need something?」
+HB: Ayase「Você precisa de algo?」
+ES: 「¿Necesitabas algo?」
+PT: Deseja alguma coisa?
+ST: ok
+
+@49 fala id=13855 locutor=京介 alinh=id
+JP: もちろんだ
+EN: Kyousuke「Of course!」
+HB: Kyousuke「Claro!」
+ES: 「¡Por supuesto!」
+PT: Claro.
+NT: reaproveitado de DSAO_0065A@98
+ST: ok
+
+@50 fala locutor=あやせ alinh=seq
+JP: ………………
+EN: Ayase「......」
+HB: Ayase「......」
+ES: 「......」
+PT: ..................
+ST: ok
+
+@51 fala id=337 locutor=あやせ alinh=id
+JP: ……そうですか。実は、わたしもお兄さんにお話があって……
+EN: Ayase「...I see. Actually, there's something I wanted to talk＿to you about, Onii-san.」
+HB: Ayase「...Entendo. Na verdade, há algo que eu queria＿falar com você, Onii-san.」
+ES: 「...Ya veo. En realidad, hay algo de lo que quería hablar＿contigo, Onii-san.」
+PT: ......Entendo. Na verdade, eu também tenho um assunto com o Onii-san...
+ST: ok
+
+@52 fala id=13856 locutor=京介 alinh=id
+JP: へえ、なら、ちょうどよかったな
+EN: Kyousuke「Oh? Great timing then.」
+HB: Kyousuke「Oh? Ótimo momento então.」
+ES: 「¿Oh? Buen timing entonces.」
+PT: Ah, é? Então caiu bem.
+ST: ok
+
+@53 fala id=338 locutor=あやせ alinh=id
+JP: ……そうですね
+EN: Ayase「...Yes.」
+HB: Ayase「...Sim.」
+ES: 「...Sí.」
+PT: ......É verdade.
+ST: ok
+
+@54 narracao id=9144 alinh=id
+JP: あやせの声は、少しだけ元気がなかった
+EN: Ayase didn't sound too enthusiastic.
+HB: Ayase não parecia muito entusiasmada.
+ES: Ayase no sonaba muy entusiasmada.
+PT: A voz da Ayase tava um pouco desanimada.
+ST: ok
+
+@55 narracao id=9145 alinh=id
+JP: また、何か悩み事を抱えているのだろうか
+EN: Could she be worrying about something again?
+HB: Ela poderia estar se preocupando com algo de novo?
+ES: ¿Podría estar preocupándose por algo otra vez?
+PT: Será que ela tá com algum problema de novo?
+ST: ok
+
+@56 narracao id=9146 alinh=id
+JP: それとも──
+EN: Or could it be...
+HB: Ou pode ser...
+ES: ¿O podría ser...
+PT: Ou será que—
+ST: ok
+
+@57 fala id=339 locutor=あやせ alinh=id
+JP: な、何か、変な想像をしていませんか？
+EN: Ayase「A-Are you having some kind of weird fantasies＿now?」
+HB: Ayase「V-Você está tendo algum tipo de fantasia estranha＿agora?」
+ES: 「¿E-Estás teniendo algún tipo de fantasía rara ahora?」
+PT: V-você não está imaginando alguma coisa estranha?
+ST: ok
+
+@58 fala id=340 locutor=あやせ alinh=id
+JP: 言っておきますけど……お兄さんに告白とか、そういうことじゃ、ありませんから
+EN: Ayase「Just for the record, it's not like I'm going to confess＿to you or anything, Onii-san.」
+HB: Ayase「Só para constar, não é como se eu fosse confessar＿a você ou algo assim, Onii-san.」
+ES: 「Solo para que conste, no es como si fuera a confesarme＿contigo ni nada, Onii-san.」
+PT: Já vou avisando... não é nenhuma declaração ao Onii-san nem nada do tipo.
+ST: ok
+
+@60 narracao id=9147 alinh=id
+JP: ……まだ何も言ってないのに釘を刺されたよ
+EN: ...She's telling me off before I've even opened my＿mouth.
+HB: ...Ela está me repreendendo antes mesmo de eu＿abrir a boca.
+ES: ...Me está regañando antes de que siquiera abra la boca.
+PT: ......Eu nem disse nada ainda, e ela já me cortou.
+ST: ok
+
+@61 narracao id=9148 alinh=id
+JP: 『今回は』、俺、普通にあやせのことを心配していただけなのに……
+EN: Well, this time I'm just naturally concerned about＿Ayase, but...
+HB: Bem, desta vez estou naturalmente preocupado com＿Ayase, mas...
+ES: Bueno, esta vez solo estoy naturalmente preocupado＿por Ayase, pero...
+PT: "Desta vez", eu só tava preocupado com a Ayase, normalmente...
+ST: ok
+
+@62 narracao id=9149 alinh=id
+JP: 色々イベントをこなしてきたはずなのに、いっこうに好感度の上がらないヒロインである
+EN: Regardless of how many events we've had, she's the＿kind of heroine whose affection level just won't rise.
+HB: Independentemente de quantos eventos tivemos, ela＿é o tipo de heroína cujo nível de afeto＿simplesmente não aumenta.
+ES: Independientemente de cuántos eventos hayamos tenido, es＿del tipo de heroína cuyo nivel de afecto simplemente＿no sube.
+PT: Uma heroína cujo nível de afeição não sobe de jeito nenhum, mesmo depois de tantos eventos.
+NT: Jargão de galge (好感度 = nível de afeição).
+ST: ok
+
+@63 fala id=341 locutor=あやせ alinh=id
+JP: ……ど、どうして黙っているんです？
+EN: Ayase「...W-Why aren't you saying anything?」
+HB: Ayase「...P-Por que você não está dizendo nada?」
+ES: 「...¿P-Por qué no dices nada?」
+PT: ......P-por que está calado?
+ST: ok
+
+@65 fala id=13857 locutor=京介 alinh=id
+JP: 悪い。えーと、何から話せばいいか迷うが……
+EN: Kyousuke「Sorry. Hmm, I'm not really sure where to begin...」
+HB: Kyousuke「Desculpe. Hmm, não sei bem por onde começar...」
+ES: 「Perdón. Hmm, no estoy muy seguro de por dónde＿empezar...」
+PT: Foi mal. Hã, tô em dúvida sobre por onde começar...
+ST: ok
+
+@66 fala id=342 locutor=あやせ alinh=id
+JP: ……どうせ大したことじゃないんでしょう？
+EN: Ayase「...Then it's probably nothing important, is it?」
+HB: Ayase「...Então provavelmente não é nada importante,＿não é?」
+ES: 「...Entonces probablemente no es importante, ¿verdad?」
+PT: ......Não deve ser nada importante mesmo, não é?
+ST: ok
+
+@67 fala id=13858 locutor=京介 alinh=id
+JP: あやせ、もしかして……俺のこと嫌いなの？
+EN: Kyousuke「Ayase, do you... hate me?」
+HB: Kyousuke「Ayase, você... me odeia?」
+ES: 「Ayase, ¿tú... me odias?」
+PT: Ayase, será que... você me odeia?
+ST: ok
+
+@68 fala id=343 locutor=あやせ alinh=id
+JP: えっ……？　あ、あったりまえですっ
+EN: Ayase「Eh...? O-Of course I do.」
+HB: Ayase「Eh...? C-Claro que eu odeio.」
+ES: 「¿Eh...? P-Por supuesto que sí.」
+PT: Hã...? É-é óbvio que sim.
+ST: ok
+
+@69 fala id=344 locutor=あやせ alinh=id
+JP: ……あなたがわたしに何をしたか……覚えていないんですかっ？
+EN: Ayase「...Don't you remember... what you've done to me?」
+HB: Ayase「...Você não se lembra... do que você fez comigo?」
+ES: 「...¿No recuerdas... lo que me hiciste?」
+PT: ......Não se lembra do que você fez comigo?
+ST: ok
+
+@70 fala id=13859 locutor=京介 alinh=id
+JP: ……そうだったな
+EN: Kyousuke「...That's right.」
+HB: Kyousuke「...Isso mesmo.」
+ES: 「...Así es.」
+PT: ......É verdade.
+ST: ok
+
+@71 narracao id=9150 alinh=id
+JP: ──俺はあやせに、とてもとても嫌われているのだった
+EN: Ayase definitely hated me.
+HB: Ayase definitivamente me odiava.
+ES: Ayase definitivamente me odiaba.
+PT: —A Ayase me odeia muito, muito mesmo.
+ST: ok
+
+@72 narracao id=9151 alinh=id
+JP: 最近よく話すもんだから、忘れてたぜ
+EN: However, we've been talking more recently, so I＿forgot about it.
+HB: No entanto, conversamos mais recentemente,＿então esqueci disso.
+ES: Sin embargo, hemos estado hablando más recientemente, así＿que lo olvidé.
+PT: Como a gente tem conversado bastante ultimamente, eu tinha esquecido.
+ST: ok
+
+@73 fala id=13860 locutor=京介 alinh=id
+JP: なら、おまえの話を聞こう
+EN: Kyousuke「Well, let me hear you out at least.」
+HB: Kyousuke「Bem, deixe-me ouvi-lo pelo menos.」
+ES: 「Bueno, al menos déjame escucharte.」
+PT: Então, vou ouvir o que você tem a dizer.
+ST: ok
+
+@75 fala id=13861 locutor=京介 alinh=id
+JP: メールで頼まれてたあぶらとり紙、買ってきたんだ
+EN: Kyousuke「I've bought you those oil absorbing sheets you＿asked for in your mail.」
+HB: Kyousuke「Comprei aquelas folhas absorventes de óleo＿que você pediu pelo seu e-mail.」
+ES: 「Te compré esas hojas absorbedoras de aceite que pediste＿en tu correo.」
+PT: Comprei o papel absorvente que você pediu na mensagem.
+NT: あぶらとり紙 = papel absorvente de oleosidade (lembrança de Kyoto, cf. AKYO_0137A).
+ST: ok
+
+@76 fala id=345 locutor=あやせ alinh=id
+JP: あ、ほんとですか。ありがとうございます！
+EN: Ayase「Ah, really? Thank you very much!」
+HB: Ayase「Ah, sério? Muito obrigada!」
+ES: 「Ah, ¿en serio? ¡Muchas gracias!」
+PT: Ah, é mesmo? Muito obrigada!
+ST: ok
+
+@77 fala id=13862 locutor=京介 alinh=id
+JP: いいってことよ
+EN: Kyousuke「Don't mention it.」
+HB: Kyousuke「Não mencione isso.」
+ES: 「No hay de qué.」
+PT: Que nada.
+ST: ok
+
+@78 narracao id=9152 alinh=id
+JP: よかった。あやせ、喜んでくれたみたいだな
+EN: Great. Seems like Ayase liked it.
+HB: Ótimo. Parece que Ayase gostou.
+ES: Genial. Parece que a Ayase le gustó.
+PT: Que bom. Parece que a Ayase gostou.
+ST: ok
+
+@79 narracao id=9153 alinh=id
+JP: 買ってきた甲斐があったってもんだ
+EN: I knew it'd be worth my while to get those.
+HB: Eu sabia que valeria a pena conseguir isso.
+ES: Sabía que valdría la pena conseguir esos.
+PT: Valeu a pena ter comprado.
+ST: ok
+
+@80 fala id=13863 locutor=京介 alinh=id
+JP: 俺の用はそれだけ。おまえの話ってのは？
+EN: Kyousuke「That's all I wanted to say. What did you want to talk＿about?」
+HB: Kyousuke「Isso é tudo que eu queria dizer.＿Sobre o que você quer falar?」
+ES: 「Eso era todo lo que quería decir. ¿De qué querías hablar?」
+PT: O meu assunto era só esse. E o seu?
+ST: ok
+
+@83 fala id=346 locutor=あやせ alinh=id
+JP: はい、あのですね……
+EN: Ayase「Yes, about that...」
+HB: Ayase「Sim, sobre isso...」
+ES: 「Sí, sobre eso...」
+PT: Sim, é que...
+ST: ok
+
+@84 fala id=347 locutor=あやせ alinh=id
+JP: その……お兄さんに……ご相談があるんです
+EN: Ayase「Um... I... have something that I need to discuss with＿you, Onii-san.」
+HB: Ayase「Um... eu... tenho algo que preciso＿discutir com você, Onii-san.」
+ES: 「Um... yo... tengo algo que necesito discutir contigo,＿Onii-san.」
+PT: é... eu tenho... um conselho a pedir ao Onii-san.
+ST: ok
+
+@85 fala id=13864 locutor=京介 alinh=id
+JP: そうか、俺に任せな。なんでも言ってくれ
+EN: Kyousuke「I see. Leave it to me! You can tell me anything.」
+HB: Kyousuke"Entendo. Deixe comigo! Você pode me dizer＿qualquer coisa."
+ES: 「Ya veo. ¡Déjamelo a mí! Puedes contarme cualquier cosa.」
+PT: Entendi, deixa comigo. Pode falar o que quiser.
+ST: ok
+
+@86 fala id=348 locutor=あやせ alinh=id
+JP: えっ……い、いいんですか？　そんなにあっさり……まだ話も聞いてないのに
+EN: Ayase「Eh? ...Are you sure? You've already agreed... before＿I even tell you what it is.」
+HB: Ayase「Eh? ...Tem certeza? Você já concordou...＿antes mesmo de eu te dizer o que é.」
+ES: 「¿Eh? ...¿Seguro? Ya aceptaste... antes de que siquiera＿te diga qué es.」
+PT: Hã... t-tudo bem? Assim, tão fácil... sem nem ouvir ainda?
+ST: ok
+
+@87 fala id=13865 locutor=京介 alinh=id
+JP: おまえは俺のことが嫌いなのかもしれないが、俺はおまえのことが大好きなんだ
+EN: Kyousuke「You might hate me, but I sure love you.」
+HB: Kyousuke「Você pode me odiar, mas eu com certeza te amo.」
+ES: 「Puede que me odies, pero seguro que yo te quiero.」
+PT: Você pode me odiar, mas eu adoro você.
+ST: ok
+
+@88 fala id=349 locutor=あやせ alinh=id
+JP: ふえっ？
+EN: Ayase「Eh?!」
+HB: Ayase"Eh?!"
+ES: 「¡¿Eh?!」
+PT: Hein!?
+ST: ok
+
+@89 fala id=13866 locutor=京介 alinh=id
+JP: 相談くらい、いくらでものるさ
+EN: Kyousuke「I'll listen to your troubles any time you want.」
+HB: Kyousuke「Eu vou ouvir seus problemas sempre que você＿quiser.」
+ES: 「Escucharé tus problemas cuando quieras.」
+PT: Conselho, eu dou quantos você quiser.
+ST: ok
+
+@90 fala id=350 locutor=あやせ alinh=id
+JP: ま、また調子のいいことを言って……
+EN: Ayase「N-Now you're just saying nice things again...」
+HB: Ayase「A-Agora você só está dizendo coisas legais de＿novo...」
+ES: 「¡N-Now te estás diciendo cosas bonitas otra vez...」
+PT: L-lá vem você de novo com essa conversa fiada...
+ST: ok
+
+@91 fala id=351 locutor=あやせ alinh=id
+JP: ど、どうせまた……何かよからぬことを企んでいるんでしょう？
+EN: Ayase「Y-You're planning something bad again, aren't you?」
+HB: Ayase「V-Você está planejando algo ruim de novo, não é?」
+ES: 「¿Y-Y estás planeando algo malo otra vez, no es así?」
+PT: C-com certeza... está tramando alguma coisa ruim de novo, não está?
+ST: ok
+
+@92 fala id=13867 locutor=京介 alinh=id
+JP: よからぬことかどうかはわからないけど、企んでるよ
+EN: Kyousuke「I don't know if it's bad or not, but I am planning＿something.」
+HB: Kyousuke「Não sei se é ruim ou não, mas estou planejando＿algo.」
+ES: 「No sé si es malo o no, pero sí estoy planeando algo.」
+PT: Se é ruim ou não, eu não sei, mas tô tramando, sim.
+ST: ok
+
+@93 fala id=352 locutor=あやせ alinh=id
+JP: や、やっぱり
+EN: Ayase「I-I knew it.」
+HB: Ayase「E-Eu sabia.」
+ES: 「Y-Ya lo sabía.」
+PT: E-eu sabia.
+ST: ok
+
+@94 fala id=13868 locutor=京介 alinh=id
+JP: おまえの相談にのってやって……それで、少しでも俺のことを見直してもらえたらいいよな、って、企んでる
+EN: Kyousuke「My plan is that by listening to your troubles, I hope＿I can raise your impression of me at least a little bit.」
+HB: Kyousuke「Meu plano é que, ao ouvir seus problemas, espero＿poder levantar um pouco sua impressão sobre mim.」
+ES: 「Mi plan es que, al escuchar tus problemas, espero poder＿subir tu impresión sobre mí al menos un poco.」
+PT: Tô tramando te ajudar e... com isso, quem sabe, você me ver com outros olhos, nem que seja um pouquinho.
+ST: ok
+
+@95 fala locutor=あやせ alinh=seq
+JP: ………………
+EN: Ayase「......」
+HB: Ayase「......」
+ES: 「......」
+PT: ..................
+ST: ok
+
+@96 narracao id=9155 alinh=id
+JP: ……フッ、決まった
+EN: ...Hm, that settles it.
+HB: ...Hm, isso resolve tudo.
+ES: ...Hm, eso lo resuelve.
+PT: ......Hmph, acertei em cheio.
+ST: ok
+
+@97 narracao id=9156 alinh=id
+JP: いまのでこの女、俺に惚れたろ
+EN: This girl should be completely smitten with me now.
+HB: Essa garota deveria estar completamente apaixonada＿por mim agora.
+ES: Esta chica debería estar completamente encaprichada＿conmigo ahora.
+PT: Aposto que, com essa, a garota caiu de amores por mim.
+NT: Revisão: 惚れたろ = suposição confiante ('aposto que').
+ST: ok
+
+@98 fala id=353 locutor=あやせ alinh=id
+JP: ……ふ、ふん、よくそんな恥ずかしい台詞を……
+EN: Ayase「...H-Hmph, you're saying such embarrassing things＿again...」
+HB: Ayase「...H-Hmph, você está dizendo coisas tão＿embaraçosas de novo...」
+ES: 「...H-Hmph, estás diciendo cosas＿tan vergonzosas otra vez...」
+PT: ......H-hmph, como consegue dizer uma coisa tão constrangedora...
+ST: ok
+
+@99 narracao id=9157 alinh=id
+JP: あれ、おかしいな
+EN: Huh? That's weird.
+HB: Isso é estranho.
+ES: ¿Huh? Eso es raro.
+PT: Ué, que estranho.
+ST: ok
+
+@100 narracao id=9158 alinh=id
+JP: ま、そんなに甘くはないか
+EN: Well, guess she isn't that naive.
+HB: Bem, acho que ela não é tão ingênua.
+ES: Bueno, supongo que no es tan ingenua.
+PT: Bom, não é tão fácil assim, né.
+ST: ok
+
+@101 narracao id=9159 alinh=id
+JP: こんな軽薄な言葉だけで、あやせが俺のことを見直してくれるなら、苦労はしない
+EN: I wouldn't be troubled over this if such superficial＿words would improve Ayase's view of me.
+HB: Eu não ficaria preocupado com isso se tais palavras＿superficiais melhorassem a visão que Ayase＿tem de mim.  
+ES: No estaría preocupado por esto si palabras tan superficiales＿mejoraran la opinión de Ayase sobre mí.
+PT: Se só com palavras levianas dessas a Ayase me visse com outros olhos, não seria tão difícil.
+ST: ok
+
+@102 narracao id=9160 alinh=id
+JP: ……いまの台詞、嘘じゃないんだけどな
+EN: ...It wasn't a lie though.
+HB: ...Mas não era mentira.
+ES: ...No era una mentira, aunque sea.
+PT: ......Se bem que o que eu disse não era mentira.
+ST: ok
+
+@103 fala id=13869 locutor=京介 alinh=id
+JP: とにかく──話してみな
+EN: Kyousuke「Anyway, I'll hear you out.」
+HB: Kyousuke「De qualquer forma, vou ouvir você.」
+ES: 「De todos modos, te escucharé.」
+PT: Enfim— pode falar.
+ST: ok
+
+@104 fala id=354 locutor=あやせ alinh=id
+JP: はい……
+EN: Ayase「Yes...」
+HB: Ayase「Sim...」
+ES: 「Sí...」
+PT: Sim...
+ST: ok
+
+@105 fala id=355 locutor=あやせ alinh=id
+JP: 実は最近、桐乃がわたしに冷たいような気がして……
+EN: Ayase「Actually, I feel like Kirino's been rather cold＿towards me lately...」
+HB: Ayase「Na verdade, sinto que Kirino tem sido bastante fria＿comigo ultimamente...」
+ES: 「En realidad, siento que Kirino ha estado bastante fría＿conmigo últimamente...」
+PT: Na verdade, ultimamente, sinto que a Kirino anda fria comigo...
+ST: ok
+
+@106 narracao id=9161 alinh=id
+JP: そんなこったろうと思った
+EN: That's what I thought.
+HB: Foi o que eu pensei.
+ES: Eso fue lo que pensé.
+PT: Eu já imaginava.
+ST: ok
+
+@107 narracao id=9162 alinh=id
+JP: あやせの悩みというのは、いつだって、桐乃のことなのだ
+EN: Ayase's concerns always revolve around Kirino.
+HB: As preocupações de Ayase sempre giram em torno de＿Kirino.
+ES: Las preocupaciones de Ayase siempre giran alrededor de Kirino.
+PT: O problema da Ayase é sempre a Kirino.
+ST: ok
+
+@108 fala id=13870 locutor=京介 alinh=id
+JP: わかった。とりあえず京都のお土産も渡したいし、どこかで会わないか？
+EN: Kyousuke「Alright. Anyway, I want to give you your souvenir＿from Kyoto, so want to meet up somewhere?」
+HB: Kyousuke「Muito bem. De qualquer forma, quero lhe dar sua＿lembrança de Kyoto, então quer se encontrar em＿algum lugar?」
+ES: 「Muy bien. De todos modos, quiero darte tu souvenir＿de Kioto, así que ¿quieres que nos veamos en algún lugar?」
+PT: Entendi. De qualquer forma, quero te entregar a lembrancinha de Kyoto; vamos nos encontrar em algum lugar?
+ST: ok
+
+@109 fala id=356 locutor=あやせ alinh=id
+JP: じゃ、じゃあ……『いつもの公園』で
+EN: Ayase「T-Then... at the usual park.」
+HB: Ayase「E-Então... no parque de sempre.」
+ES: 「E-Entonces... en el parque de siempre.」
+PT: E-então... no "parque de sempre".
+ST: ok
+
+@110 fala id=13871 locutor=京介 alinh=id
+JP: あそこか
+EN: Kyousuke「That place, huh...」
+HB: Kyousuke「Aquele lugar, hein...」
+ES: 「Ese lugar, huh...」
+PT: Lá, é?
+ST: ok
+
+@111 narracao id=9163 alinh=id
+JP: あやせは俺に話があるとき、いつも近所の公園に呼び出すのだ
+EN: Whenever Ayase has something to talk about, she＿calls me to the nearby park.
+HB: Sempre que Ayase tem algo para conversar,＿ela me chama para o parque próximo.
+ES: Siempre que Ayase tiene algo de qué hablar, me llama＿al parque cercano.
+PT: Quando a Ayase quer falar comigo, ela sempre me chama pro parque do bairro.
+ST: ok
+
+@112 fala id=357 locutor=あやせ alinh=id
+JP: ……あの公園、裏に交番があるんです。ですから、お兄さんが私に何かをしようとしても、無駄ですからね
+EN: Ayase「...There's a police box right on the other side of that＿park, so it's useless to try and do something to me＿there, Onii-san.」
+HB: Ayase「...Tem uma guarita policial do outro lado daquele＿parque, então é inútil tentar fazer alguma coisa＿comigo lá, Onii-san.」
+ES: 「...Hay una caseta de policía justo al otro lado de ese＿parque, así que es inútil que intentes hacerme algo ahí,＿Onii-san.」
+PT: ......Aquele parque tem um posto policial atrás. Então, se o Onii-san tentar fazer alguma coisa comigo, será inútil.
+NT: 交番 = posto policial de bairro.
+ST: ok
+
+@113 fala id=13872 locutor=京介 alinh=id
+JP: ハハハ、しないしない
+EN: Kyousuke「Hahaha, I wouldn't.」
+HB: Kyousuke「Hahaha, eu não faria.」
+ES: 「Jajaja, no lo haría.」
+PT: Hahaha, não vou fazer nada.
+ST: ok
+
+@114 narracao id=9164 alinh=id
+JP: ……本当、信用ねえんだなあ、俺
+EN: ...She sure doesn't trust me, huh.
+HB: ...Ela com certeza não confia em mim, hein.
+ES: ...Seguro que no confía en mí, huh.
+PT: ......Eu não tenho credibilidade nenhuma mesmo, hein.
+NT: Revisão: 信用ねえんだなあ、俺 — sujeito é o próprio Kyousuke ('não tenho credibilidade').
+ST: ok

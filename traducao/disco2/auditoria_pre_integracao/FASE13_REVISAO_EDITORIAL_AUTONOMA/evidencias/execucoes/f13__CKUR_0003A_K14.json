@@ -1,0 +1,220 @@
+{
+ "execucao": "f13__CKUR_0003A_K14",
+ "iso_sha256": "ff015434911726265d4314ec6b29a184d6d7b33171424715c0a1e811a6dc2b7d",
+ "fim": "ate",
+ "duracao_s": 163.2,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-10_09:37:01; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-10_09:41:10",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [],
+ "escolhas": [],
+ "replicas": [],
+ "trilha": {
+  "_CKUR_0003A": [
+   13,
+   14,
+   15,
+   16,
+   18,
+   19,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   84,
+   85,
+   86,
+   87,
+   98,
+   99,
+   101,
+   102,
+   108,
+   109,
+   115,
+   116,
+   118,
+   119,
+   125,
+   126,
+   127,
+   128,
+   129,
+   135,
+   136,
+   137,
+   138,
+   144,
+   145,
+   154,
+   155,
+   157,
+   158,
+   164,
+   190,
+   192,
+   193,
+   195,
+   197,
+   198,
+   204
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_CKUR_0003A",
+   "bloco": 190,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0003A",
+   "bloco": 192,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0003A",
+   "bloco": 193,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0003A",
+   "bloco": 195,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0003A",
+   "bloco": 197,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0003A",
+   "bloco": 198,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_CKUR_0003A",
+   "idx_jp": 197,
+   "tipo": "alterada_f13",
+   "blocos": [
+    197
+   ],
+   "caixas": [
+    {
+     "bloco": 197,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0004__CKUR_0003A_b0197.png",
+     "estavel": true,
+     "medida": {
+      "locutor": "Kuroneko",
+      "fala": true,
+      "linhas_previstas": 1,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 325,
+        "x_fim_previsto": 325.2,
+        "desvio_bruto_px": -0.2,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 0.2,
+        "espacos_previstos": 5,
+        "espacos_alinhados": 5,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 126
+     },
+     "placa": {
+      "locutor_obj": "Kuroneko",
+      "dif_outra_caixa_da_mesma_fala": null,
+      "pixels_nome": 126,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 192,
+      "dif_min_outro_locutor": 68,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0004__CKUR_0003A_b0197.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Kuroneko",
+      "fala": true,
+      "linhas_previstas": 1,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 325,
+        "x_fim_previsto": 325.2,
+        "desvio_bruto_px": -0.2,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 0.2,
+        "espacos_previstos": 5,
+        "espacos_alinhados": 5,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 126
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "fonte": "/home/mike/.config/libreoffice/4/user/backup/REVISAO_FINAL_1122.tsv.bak",
+ "fonte_sha256": "8a9484565f8e96aef63012babfca7966307de0bc43fe765236b91ab9fae8678d",
+ "fonte_mtime": "2026-11-07 15:40:54 (mesmo instante do salvamento que perdeu a coluna)",
+ "oficial": "traducao/disco2/auditoria_pre_integracao/REVISAO_FINAL_1122.tsv",
+ "oficial_sha256": "ef4eb2bdeec723b37ef370934cca53064cfe553a1d2956b85d97716ff225e5a2",
+ "linhas": 1122,
+ "chaves_e_ordem_iguais": true,
+ "seis_colunas_iguais_apos_decodificar_escape": true,
+ "celulas_que_so_diferem_por_escape_csv": 7,
+ "observacoes_nao_vazias": 1122,
+ "observacoes_por_resultado": {
+  "FIEL": 811,
+  "ERRO CORRIGIDO": 8,
+  "NÃO ANALISADA": 303
+ },
+ "externas232_comparacao_excel": {
+  "não comparada": 224,
+  "alternativa XL (comparada|idêntica)": 8
+ },
+ "situacao": "RECUPERADA (cópia íntegra) — NÃO reincorporada ao arquivo oficial; aguarda autorização do Mike (fonte fora do projeto, CLAUDE.md regra 2)",
+ "saida_sha256": "6cf0ca7119839374a744d77557247b8fb6744729d3a93d3a2f81f8a1322f894f"
+}

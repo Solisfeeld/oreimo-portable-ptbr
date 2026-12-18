@@ -1,0 +1,665 @@
+# CENA CKUR_0108T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・過労と寝不足と不安
+EN: Kuroneko Route · Overworking, Lack of Sleep and Anxiety
+HB: Rota Kuroneko · Excesso de trabalho, falta de sono e ansiedade
+ES: Ruta de Kuroneko · Exceso De Trabajo, Falta De Sueño＿Y Ansiedad
+PT: Rota Kuroneko · Excesso de trabalho, falta de sono e angústia
+ST: ok
+
+@32 fala id=4410 locutor=黒猫 alinh=id
+JP: ……質問が、あるの
+EN: Kuroneko「...I have a question for you.」
+HB: Kuroneko「...Eu tenho uma pergunta para você.」
+ES: 「...Tengo una pregunta para ti.」
+PT: ......Tenho uma pergunta.
+ST: ok
+
+@33 fala id=11425 locutor=京介 alinh=id
+JP: ……なんだよ？
+EN: Kyousuke「...What is it?」
+HB: Kyousuke「...O que é?」
+ES: 「...¿Qué es?」
+PT: ......Qual?
+ST: ok
+
+@36 fala id=4411 locutor=黒猫 alinh=id
+JP: …………どうして……どうして、ここまで私に構うの？
+EN: Kuroneko「...Why... Why are you so concerned about me?」
+HB: Kuroneko「...Por que... Por que você está tão preocupado＿comigo?」
+ES: 「...¿Por qué...? ¿Por qué te preocupas tanto por mí?」
+PT: ............Por quê... por que você se importa tanto comigo?
+ST: ok
+
+@37 fala id=11426 locutor=京介 alinh=id
+JP: どうしてって……
+EN: Kyousuke「Why do you ask?」
+HB: Kyousuke「Por que você pergunta?」
+ES: 「¿Por qué preguntas?」
+PT: Por quê...
+ST: ok
+
+@41 fala id=4412 locutor=黒猫 alinh=id
+JP: あなたにとっては……所詮、他人事でしょう？
+EN: Kuroneko「Isn't this just... someone else's problem to you after＿all?」
+HB: Kuroneko「Afinal, isso não é apenas... problema de outra＿pessoa para você?」
+ES: 「¿Acaso esto no es... un problema de otros para ti después＿de todo?」
+PT: Para você... no fim das contas, é problema dos outros, não é?
+ST: ok
+
+@44 fala id=11427 locutor=京介 alinh=id
+JP: そりゃ構うに決まってんだろ！
+EN: Kyousuke「Of course I would be concerned!」
+HB: Kyousuke「Claro que me preocuparia!」
+ES: 「¡Por supuesto que me preocupo!」
+PT: É claro que eu me importo!
+ST: ok
+
+@45 fala id=11428 locutor=京介 alinh=id
+JP: おまえのことが心配なんだって、何度言ったらわかってくれんだ？
+EN: Kyousuke「How many times have I said that I'm worried about＿you?」
+HB: Kyousuke「Quantas vezes eu já disse que estou preocupado＿com você?」
+ES: 「¿Cuántas veces te he dicho que estoy preocupado por ti?」
+PT: Quantas vezes eu tenho que dizer que tô preocupado com você pra você entender?
+ST: ok
+
+@49 fala id=4413 locutor=黒猫 alinh=id
+JP: ……そんなのは、余計なお世話よ
+EN: Kuroneko「...That's just you being nosy.」
+HB: Kuroneko「...Isso é só você sendo intrometido.」
+ES: 「...Eso es solo que eres un entrometido.」
+PT: ......Isso é intromissão desnecessária.
+ST: ok
+
+@50 fala id=11429 locutor=京介 alinh=id
+JP: おまえにとっちゃ余計でもな……こっちは心配で、それしか言えねぇんだよ……
+EN: Kyousuke「Even if it's being nosy to you, I'm really worried＿about you. So worried that I don't even know what＿to say...」
+HB: Kyousuke「Mesmo que seja intrometido com você, estou muito＿preocupado com você. Tão preocupado que nem sei＿o que dizer...」
+ES: 「Aunque sea entrometido para ti, estoy realmente＿preocupado por ti. Tan preocupado que ni siquiera sé qué＿decir...」
+PT: Pra você pode ser desnecessária... mas eu tô preocupado, e é só isso que eu sei dizer...
+ST: ok
+
+@52 fala id=4414 locutor=黒猫 alinh=id
+JP: まったく……答えになっていないわ
+EN: Kuroneko「My... this isn't really an answer.」
+HB: Kuroneko「Meu... isto não é realmente uma resposta.」
+ES: 「Dios mío... esto realmente no es una respuesta.」
+PT: Francamente... isso não é resposta.
+ST: ok
+
+@56 fala id=4415 locutor=黒猫 alinh=id
+JP: 答えになっていないけど……それでも、あなたらしいとも、言えるのかしらね
+EN: Kuroneko「Although it can't be counted as an answer... it can＿be said that it's very much your way of doing things.」
+HB: Kuroneko「Embora não possa ser contado como uma resposta...＿pode-se dizer que é muito a sua maneira de fazer as＿coisas.」
+ES: 「Aunque no puede contarse como una respuesta... se puede＿decir que es muy tu manera de hacer las cosas.」
+PT: Não é resposta... mas, mesmo assim, talvez se possa dizer que é bem a sua cara.
+ST: ok
+
+@62 fala id=11430 locutor=京介 alinh=id
+JP: ……他人事って……おまえなぁ……
+EN: Kyousuke「...To say "someone else's problem"... You're really...」
+HB: Kyousuke「...Para dizer "problema de outra pessoa"...＿Você é mesmo...」
+ES: 「...Decir «un problema de otros»... Eres realmente...」
+PT: ......Problema dos outros... você...
+ST: ok
+
+@65 fala id=4416 locutor=黒猫 alinh=id
+JP: なに……？
+EN: Kuroneko「What...?」
+HB: Kuroneko「O que...?」
+ES: 「¿Qué...?」
+PT: O quê...?
+ST: ok
+
+@66 fala id=11431 locutor=京介 alinh=id
+JP: 本気でそう思ってんなら、いくら俺でも幻滅すんぞ？
+EN: Kyousuke「If you really think of it that way, even I'll get＿disappointed.」
+HB: Kyousuke「Se você realmente pensa dessa maneira,＿até eu vou ficar desapontado.」
+ES: 「Si realmente piensas así, hasta yo me decepcionaré.」
+PT: Se você pensa isso de verdade, até eu vou me decepcionar.
+ST: ok
+
+@72 fala id=4417 locutor=黒猫 alinh=id
+JP: そう……
+EN: Kuroneko「Really...」
+HB: Kuroneko「Sério...」
+ES: 「¿En serio...」
+PT: Entendo...
+ST: ok
+
+@73 fala id=11432 locutor=京介 alinh=id
+JP: ま、おまえが本気で言ってんじゃないってのは、わかってんだけどな
+EN: Kyousuke「Well, you don't really mean what you're saying, I＿know that much.」
+HB: Kyousuke「Bem, você não está realmente falando sério,＿eu sei disso.」
+ES: 「Bueno, no quieres decir lo que dices en serio, eso lo sé.」
+PT: Bom, eu sei que você não tá falando sério.
+ST: ok
+
+@79 fala id=4418 locutor=黒猫 alinh=id
+JP: フッ……まったく、あなたに私のなにがわかるというのかしら？
+EN: Kuroneko「Heh... Good grief, what do you really know about＿me?」
+HB: Kuroneko「Heh... Meu Deus, o que você realmente sabe＿sobre mim?」
+ES: 「Jeh... Por Dios, ¿qué es lo que realmente sabes de mí?」
+PT: Hmph... francamente, o que é que você sabe de mim?
+ST: ok
+
+@80 fala id=11433 locutor=京介 alinh=id
+JP: 意地っ張りだけど、友達想い。よく知ってる。だから、おまえが本気で言ってんじゃねーってわかんだよ
+EN: Kyousuke「Even though you're very stubborn, you do care for＿your friends. I know this well. That's why I know you＿aren't being serious.」
+HB: Kyousuke「Mesmo sendo muito teimosa, você se preocupa com＿seus amigos. Eu sei disso muito bem. É por isso que＿sei que você não está falando sério.」
+ES: 「Aunque eres muy obstinada, sí te preocupas por tus＿amigos. Lo sé bien. Por eso sé que no estás hablando＿en serio.」
+PT: Teimosa, mas cuida dos amigos. Isso eu sei bem. Por isso sei que você não tá falando sério.
+ST: ok
+
+@84 fala id=4419 locutor=黒猫 alinh=id
+JP: 呆れたものね……それだけで、人がわかると言うなんて……
+EN: Kuroneko「I'm amazed... To say that you understand others＿with that alone...」
+HB: Kuroneko「Estou espantada... Dizer que você entende os＿outros só com isso...」
+ES: 「Me sorprendes... Decir que entiendes a los demás con solo＿eso...」
+PT: Que absurdo... dizer que entende uma pessoa só com isso...
+ST: ok
+
+@90 fala id=4420 locutor=黒猫 alinh=id
+JP: 少しだけ、正直に言えば……
+EN: Kuroneko「I'll just say something honest...」
+HB: Kuroneko「Vou apenas dizer algo honesto...」
+ES: 「Diré algo honesto...」
+PT: Para ser um pouco sincera...
+ST: ok
+
+@94 fala id=4421 locutor=黒猫 alinh=id
+JP: 心配してくれるのは、ありがたいと思ってはいるの……
+EN: Kuroneko「You have my heartfelt thanks for being worried＿about me...」
+HB: Kuroneko「Você tem meus sinceros agradecimentos por se＿preocupar comigo...」
+ES: 「Tienes mi más sincero agradecimiento por preocuparte＿por mí...」
+PT: eu acho bom que você se preocupe comigo...
+ST: ok
+
+@95 fala id=11434 locutor=京介 alinh=id
+JP: そうか……
+EN: Kyousuke「I see...」
+HB: Kyousuke「Entendo...」
+ES: 「Ya veo...」
+PT: Ah, é...
+ST: ok
+
+@99 fala id=4422 locutor=黒猫 alinh=id
+JP: だけど私には、先輩の気持ちがわからない
+EN: Kuroneko「But I don't understand your feelings.」
+HB: Kuroneko「Mas eu não entendo seus sentimentos.」
+ES: 「Pero no entiendo tus sentimientos.」
+PT: Mas eu não entendo os sentimentos do senpai.
+ST: ok
+
+@100 fala id=11435 locutor=京介 alinh=id
+JP: 俺の……気持ち？
+EN: Kyousuke「My... feelings?」
+HB: Kyousuke「Meus... sentimentos?」
+ES: 「¿Mis... sentimientos?」
+PT: Os meus... sentimentos?
+ST: ok
+
+@105 fala id=4423 locutor=黒猫 alinh=id
+JP: そうよ。あなたは、なにを思って私を止めようとするの？　その想いの源泉は、なに？　私を止めて、あなたはなにを得るというの？
+EN: Kuroneko「Yes. What were you really thinking when you're＿trying to stop me? And what's the origin of that＿thought? What do you gain from stopping me?」
+HB: Kuroneko「Sim. O que você realmente estava pensando quando＿estava tentando me impedir? E qual é a origem desse＿pensamento? O que você ganha me impedindo?」
+ES: 「Sí. ¿Qué estabas pensando realmente cuando intentabas＿detenerme? ¿Y cuál es el origen de ese pensamiento? ¿Qué＿ganas al detenerme?」
+PT: Sim. Pensando em quê você tenta me impedir? Qual é a fonte desse sentimento? O que você ganha me impedindo?
+ST: ok
+
+@108 fala id=11436 locutor=京介 alinh=id
+JP: わからないのか？
+EN: Kyousuke「You don't get it?」
+HB: Kyousuke「Você não entendeu?」
+ES: 「¿No lo entiendes?」
+PT: Não entende?
+ST: ok
+
+@112 fala id=4424 locutor=黒猫 alinh=id
+JP: ええ。あなたのしていること、そのすべてがわからないわ
+EN: Kuroneko「Yes. I don't understand whatever it is that you're＿doing.」
+HB: Kuroneko「Sim. Eu não entendo o que quer que você esteja＿fazendo.」
+ES: 「Sí. No entiendo lo que sea que estés haciendo.」
+PT: Não. Não entendo nada do que você faz.
+ST: ok
+
+@113 fala id=11437 locutor=京介 alinh=id
+JP: おまえってやつは……ほんっと、バカだよ
+EN: Kyousuke「You... You're really being a fool here.」
+HB: Kyousuke「Você... Você está realmente sendo um tolo aqui.」
+ES: 「Tú... Realmente estás siendo una tonta aquí.」
+PT: Você... é idiota mesmo.
+ST: ok
+
+@118 fala id=4425 locutor=黒猫 alinh=id
+JP: ……そうね。《莫：ば》《迦：か》なのかもしれないわね……あなたも、私も。きっと、どうしようもない愚か者なのだわ
+EN: Kuroneko「...That's true. Perhaps we're both fools, you and I.＿Too foolish to be saved.」
+HB: Kuroneko「...Isso é verdade. Talvez nós dois sejamos tolos,＿você e eu. Tolos demais para serem salvos.」
+ES: 「...Es verdad. Quizás ambos somos tontos, tú y yo.＿Demasiado tontos para ser salvados.」
+PT: ......É verdade. Talvez sejamos idiotas... você e eu. Com certeza, dois tolos sem remédio.
+NT: 《莫迦：ばか》: grafia arcaica de 'idiota' (estilo da Kuroneko).
+ST: ok
+
+@119 fala id=11438 locutor=京介 alinh=id
+JP: って、俺もかよ？
+EN: Kyousuke「Hey, even me?」
+HB: Kyousuke「Ei, até eu?」
+ES: 「Oye, ¿incluso yo?」
+PT: Ei, eu também?
+ST: ok
+
+@123 fala id=4426 locutor=黒猫 alinh=id
+JP: 当然でしょう？
+EN: Kuroneko「Isn't that a given?」
+HB: Kuroneko「Isso não é certo?」
+ES: 「¿No es algo dado?」
+PT: Naturalmente.
+ST: ok
+
+@124 fala id=11439 locutor=京介 alinh=id
+JP: で、おまえもバカだと
+EN: Kyousuke「So you admit you're a fool too.」
+HB: Kyousuke「Então você admite que é um tolo também.」
+ES: 「Entonces admites que tú también eres una tonta.」
+PT: E você também é idiota, é?
+ST: ok
+
+@129 fala id=4427 locutor=黒猫 alinh=id
+JP: 少なくとも、賢者を気取るつもりはないわ。なにせ……
+EN: Kuroneko「I don't intend to pretend I'm a wise person at the＿very least. At any rate...」
+HB: Kuroneko「Não pretendo fingir que sou uma pessoa sábia,＿no mínimo. Em todo caso...」
+ES: 「Al menos no tengo la intención de fingir ser una persona＿sabia. En cualquier caso...」
+PT: Pelo menos não pretendo bancar a sábia. Afinal...
+ST: ok
+
+@134 fala id=11440 locutor=京介 alinh=id
+JP: ……いいよ、わかんなくてもよ。おまえにわかってもらえるとも、思っちゃいねーしな
+EN: Kyousuke「...It's fine, even if you don't get it. I didn't think that＿you would understand it.」
+HB: Kyousuke「...Tudo bem, mesmo que você não entenda.＿Não pensei que você fosse entender.」
+ES: 「...Está bien, aunque no lo entiendas. No pensé que＿lo entenderías.」
+PT: ......Tudo bem, pode não entender. Também não esperava que você entendesse.
+ST: ok
+
+@140 fala id=4428 locutor=黒猫 alinh=id
+JP: ……そう。それは……うるさくなくて、いいことだわ
+EN: Kuroneko「...I see. Not... troubling people, that's a good thing.」
+HB: Kuroneko「...Entendo. Não... perturbar as pessoas,＿isso é uma coisa boa.」
+ES: 「...Ya veo. No... molestar a la gente, eso es algo bueno.」
+PT: ......Entendo. Assim... você não me enche, o que é bom.
+NT: EN errou; JP: うるさくなくて = assim você não me importuna.
+ST: ok
+
+@141 fala id=11441 locutor=京介 alinh=id
+JP: ただそのかわり、無理はすんなよ
+EN: Kyousuke「However, don't push yourself.」
+HB: Kyousuke「No entanto, não se esforce.」
+ES: 「Sin embargo, no te exijas de más.」
+PT: Só que, em troca, não se força além da conta.
+ST: ok
+
+@145 fala id=4429 locutor=黒猫 alinh=id
+JP: それは……お断りよ
+EN: Kuroneko「That...I refuse.」
+HB: Kuroneko「Isso... eu recuso.」
+ES: 「Eso...lo rechazo.」
+PT: Isso... eu recuso.
+ST: ok
+
+@146 fala id=11442 locutor=京介 alinh=id
+JP: どうして
+EN: Kyousuke「Why?」
+HB: Kyousuke「Por que?」
+ES: 「¿Por qué?」
+PT: Por quê?
+ST: ok
+
+@153 fala id=4430 locutor=黒猫 alinh=id
+JP: 私は、クリエイターなのだから
+EN: Kuroneko「It's because I'm a creator.」
+HB: Kuroneko「É porque eu sou uma criadora.」
+ES: 「Porque soy una creadora.」
+PT: Porque eu sou uma criadora.
+ST: ok
+
+@154 fala id=11443 locutor=京介 alinh=id
+JP: ……は？　なんだよ、それ……？
+EN: Kyousuke「...Huh? What does that mean...?」
+HB: Kyousuke「...Hã? O que isso significa...?」
+ES: 「...¿Eh? ¿Qué significa eso...?」
+PT: ......Hã? Que é isso...?
+ST: ok
+
+@157 fala id=4431 locutor=黒猫 alinh=id
+JP: 生みの苦しみを味わえなければ、いい物を創れない……天才でない、茨の道を行くしかない創造者なのだから
+EN: Kuroneko「You can't create an excellent product if you don't＿experience the hardships of a creator. I'm not a＿genius, so I'm destined to walk on this thorny path.」
+HB: Kuroneko「Você não pode criar um bom produto se não viver＿as dificuldades de um criador. Não sou um gênio, então＿estou destinada a caminhar por este caminho difícil.」
+ES: 「No puedes crear un producto excelente si no experimentas＿las penurias de un creador. No soy una genio, así que estoy＿destinada a caminar por este camino espinoso.」
+PT: Sem provar a dor de criar, não se faz algo bom... eu não sou um gênio, sou uma criadora que só pode trilhar o caminho de espinhos.
+NT: 生みの苦しみ = a dor de criar (lit. dor do parto).
+ST: ok
+
+@158 fala id=11444 locutor=京介 alinh=id
+JP: 意味わかんねーよ……なんで、そんな話になるんだよ？
+EN: Kyousuke「I don't know what you're talking about... How did we＿even get onto this topic?」
+HB: Kyousuke「Não sei do que você está falando...＿Como entramos nesse assunto?」
+ES: 「No sé de qué estás hablando... ¿Cómo llegamos a este＿tema?」
+PT: Não entendo... por que a conversa foi parar nisso?
+ST: ok
+
+@160 fala id=4432 locutor=黒猫 alinh=id
+JP: 物を創るというのは、膨大な苦しみを伴うのよ……
+EN: Kuroneko「Creations are often accompanied by huge＿hardships...」
+HB: Kuroneko「As criações são muitas vezes acompanhadas de＿enormes dificuldades...」
+ES: 「Las creaciones suelen ir acompañadas de enormes＿penurias...」
+PT: Criar algo vem acompanhado de um sofrimento enorme...
+ST: ok
+
+@162 fala id=4433 locutor=黒猫 alinh=id
+JP: 暗闇を歩くように、この世界には明確な答えなどありはしない。だけどたしかに、より良い道は存在するのよ。必ず、自分の歩く、すぐそばに
+EN: Kuroneko「It's just like walking in the dark, there is no such＿thing as a definite answer. Although some paths are＿indeed better than others, always close by us.」
+HB: Kuroneko「É como caminhar no escuro, não existe uma resposta＿definitiva. Embora alguns caminhos sejam de fato＿melhores do que outros, sempre fechados por nós.」
+ES: 「Es como caminar en la oscuridad, no existe tal cosa como＿una respuesta definitiva. Aunque algunos caminos son＿de hecho mejores que otros, siempre están cerca de nosotros.」
+PT: Como andar no escuro: neste mundo não existe resposta clara. Mas existe, sim, um caminho melhor. Sempre, bem ao lado de onde se anda.
+ST: ok
+
+@165 fala id=4434 locutor=黒猫 alinh=id
+JP: それを、いつまでも探し彷徨い続けるのよ、《物を創る者：わたしたち》は
+EN: Kuroneko「And to continuously look for those is our purpose,＿as creators.」
+HB: Kuroneko「E procurá-los continuamente é o nosso propósito,＿como criadores.」
+ES: 「Y buscarlos continuamente es nuestro propósito, como＿creadores.」
+PT: E nós, os que criam, vagamos para sempre à procura dele.
+NT: 《物を創る者：わたしたち》 = 'nós, os que criam'.
+ST: ok
+
+@168 fala id=11445 locutor=京介 alinh=id
+JP: だからって、そこまで自分を追い詰めなくてもいいだろ？
+EN: Kyousuke「Even so, surely you don't have to push yourself to＿that extent?」
+HB: Kyousuke「Mesmo assim, certamente você não precisa＿se esforçar tanto?」
+ES: 「Aun así, seguro que no tienes que exigirte hasta ese punto,＿¿verdad?」
+PT: Mesmo assim, não precisa se pressionar a esse ponto, né?
+NT: 27/10 auditoria (pedido do Mike): 自分を追い詰める aqui = cobrar-se demais na criação (contexto @162–165); "se encurralar" era decalque; balão TKC0108C ajustado junto (antes: "Mesmo assim, não precisa se encurralar a esse ponto, né?")
+ST: ok
+
+@171 fala id=4435 locutor=黒猫 alinh=id
+JP: いいえ。これは必要なことなのよ。創作者でないあなたには、わかりはしないわ
+EN: Kuroneko「No, that is necessary. You won't understand since＿you're not a creator.」
+HB: Kuroneko「Não, isso é necessário. Você não vai entender,＿já que não é um criador.」
+ES: 「No, eso es necesario. No lo entenderás ya que no eres＿un creador.」
+PT: Precisa. Isto é necessário. Você, que não é criador, não vai entender.
+ST: ok
+
+@172 fala id=11446 locutor=京介 alinh=id
+JP: くっ……そう言われちゃ、俺にはなにも言えねぇけどよ……
+EN: Kyousuke「Guh... I can't say anything if you put it that way...」
+HB: Kyousuke「Guh... eu não posso dizer nada se você colocar＿dessa forma...」
+ES: 「Guh... No puedo decir nada si lo pones así...」
+PT: Urgh... falando assim, eu não tenho o que dizer...
+ST: ok
+
+@173 fala id=11447 locutor=京介 alinh=id
+JP: 前にゲームを創ったとき、おまえはそんな、苦しそうじゃなかった……
+EN: Kyousuke「You weren't so exhausted when you were working＿on that game the previous time...」
+HB: Kyousuke「Você não estava tão exausta quando estava＿trabalhando naquele jogo da vez anterior...」
+ES: 「No estabas tan agotada cuando trabajabas en ese juego＿la vez pasada...」
+PT: Quando você fez o jogo antes, não parecia sofrer tanto...
+ST: ok
+
+@176 fala id=4436 locutor=黒猫 alinh=id
+JP: あのときとは違うのよ、なにもかもが
+EN: Kuroneko「The present and the past, they're completely＿different.」
+HB: Kuroneko「O presente e o passado são completamente＿diferentes.」
+ES: 「El presente y el pasado, son completamente diferentes.」
+PT: É diferente daquela vez. Em tudo.
+ST: ok
+
+@180 fala id=11448 locutor=京介 alinh=id
+JP: ……ストイックすぎんだろ……
+EN: Kyousuke「...This is being too hard on yourself...」
+HB: Kyousuke「...Isso é ser muito duro consigo mesmo...」
+ES: 「...Esto es ser demasiado duro contigo misma...」
+PT: ......Isso é estoico demais...
+ST: ok
+
+@182 fala id=4437 locutor=黒猫 alinh=id
+JP: それぐらいしなければならないのよ。そうして命を絶った者も、この道にはいくらでもいるわ
+EN: Kuroneko「It must be done for this level of work, there are＿many others who would give their lives for their＿works too.」
+HB: Kuroneko「Deve ser feito para este nível de trabalho,＿há muitos outros que dariam suas vidas também＿por suas obras.」
+ES: 「Debe hacerse para este nivel de trabajo, hay muchos otros＿que darían su vida por sus obras también.」
+PT: É preciso chegar a esse ponto. Neste caminho, há muitos que até tiraram a própria vida.
+NT: 命を絶った者 = quem tirou a própria vida (EN suavizou).
+ST: ok
+
+@185 fala id=4438 locutor=黒猫 alinh=id
+JP: この程度無理したところで、死にはしないでしょう？
+EN: Kuroneko「It won't kill me if I force myself to this degree,＿right?」
+HB: Kuroneko「Não vai me matar se eu me forçar a esse ponto,＿certo?」
+ES: 「No me matará si me fuerzo hasta este grado, ¿verdad?」
+PT: Forçando só até aqui, não vou morrer, não é?
+ST: ok
+
+@186 fala id=11449 locutor=京介 alinh=id
+JP: そりゃ、そうだけどよ……
+EN: Kyousuke「Even though that's the case...」
+HB: Kyousuke「Embora seja esse o caso...」
+ES: 「Aunque sea así...」
+PT: Isso é verdade, mas...
+ST: ok
+
+@189 fala id=4439 locutor=黒猫 alinh=id
+JP: これでいいの。私はそれを、望んでいるのだから
+EN: Kuroneko「It's fine like this. Because this is what I've wished＿for.」
+HB: Kuroneko「Está tudo bem assim. Porque isto é o que eu＿desejei.」
+ES: 「Está bien así. Porque esto es lo que he deseado.」
+PT: Assim está bom. Porque é isso que eu desejo.
+ST: ok
+
+@195 fala id=4440 locutor=黒猫 alinh=id
+JP: この苦しみを味わえば味わうほど、きっといい物ができるはず……
+EN: Kuroneko「I'll definitely create a good piece of work when I＿experience such hardships...」
+HB: Kuroneko「Definitivamente criarei um bom trabalho quando＿experimentar tais dificuldades...」
+ES: 「Definitivamente crearé una buena obra cuando experimente＿tales penurias...」
+PT: Quanto mais eu provar este sofrimento, melhor será a obra, com certeza...
+ST: ok
+
+@199 fala id=4441 locutor=黒猫 alinh=id
+JP: 私はそう、確信しているわ……
+EN: Kuroneko「That is what I firmly believe in...」
+HB: Kuroneko「É nisso que eu acredito firmemente...」
+ES: 「Eso es lo que creo firmemente...」
+PT: É disso que eu estou convicta...
+ST: ok
+
+@200 fala id=11450 locutor=京介 alinh=id
+JP: そんなの、思い込みじゃねーのかよ？　苦しいから、そう思って楽になりたいだけじゃねーのかよ？
+EN: Kyousuke「Isn't that a wrong assumption? Just because you're＿going through tough times, you're using that reason＿to comfort yourself?」
+HB: Kyousuke「Não é uma suposição errada? Só porque você está＿passando por momentos difíceis, você está usando＿esse motivo para se consolar?」
+ES: 「¿No es una suposición errónea? Solo porque estás pasando＿por tiempos difíciles, ¿estás usando esa razón＿para consolarte?」
+PT: Isso não é só impressão sua? Não é que, como tá sofrendo, você quer pensar assim pra se sentir melhor?
+ST: ok
+
+@204 fala id=4442 locutor=黒猫 alinh=id
+JP: さあ、どうかしらね？　でも、多くの創作家たちがこの道を歩いたのはたしかよ
+EN: Kuroneko「Who knows? However, it's true that many creators＿had walked on the same path.」
+HB: Kuroneko「Quem sabe? No entanto, é verdade que muitos＿criadores haviam trilhado o mesmo caminho.」
+ES: 「Quién sabe. Sin embargo, es verdad que muchos creadores＿han caminado por el mismo camino.」
+PT: Ora, quem sabe? Mas é fato que muitos criadores trilharam este caminho.
+ST: ok
+
+@209 fala id=4443 locutor=黒猫 alinh=id
+JP: そして私も、この道を歩くわ
+EN: Kuroneko「And so, I will walk upon this path too.」
+HB: Kuroneko「E assim, eu vou trilhar esse caminho também.」
+ES: 「Y así, yo también caminaré por este camino.」
+PT: E eu também vou trilhá-lo.
+ST: ok
+
+@212 fala id=11451 locutor=京介 alinh=id
+JP: なんだよそれは！　なにかを創るって、そんな苦しいだけのもんなのかよ！？
+EN: Kyousuke「What's with that?! Creation or whatever, is there＿only suffering in creating?!」
+HB: Kyousuke「O que é isso?! Criação ou o que quer que seja,＿existe apenas sofrimento na criação?!」
+ES: 「¡¿Qué es eso?! ¿¡Creación o lo que sea, hay solo sufrimiento＿en crear?!」
+PT: Que é isso! Criar alguma coisa é só sofrimento, por acaso!?
+ST: ok
+
+@216 fala id=4444 locutor=黒猫 alinh=id
+JP: いいえ、それだけではないわ。他に多くの喜びがあるからこそ、この苦しみに耐えられるのよ
+EN: Kuroneko「No, I don't just feel pain. There's the many types of＿joy I'm experiencing too, which is why I'm able to＿endure this suffering.」
+HB: Kuroneko「Não, eu não sinto apenas dor. Há muitos tipos de＿alegria que estou experimentando também, e é＿por isso que sou capaz de suportar esse sofrimento.」
+ES: 「No, no solo siento dolor. También hay muchos tipos＿de alegría que estoy experimentando, por eso soy capaz＿de soportar este sufrimiento.」
+PT: Não, não é só isso. É justamente por haver muitas outras alegrias que se suporta este sofrimento.
+ST: ok
+
+@217 fala id=11452 locutor=京介 alinh=id
+JP: 耐えるって……おまえ、修行僧にでもなったつもりなのか？
+EN: Kyousuke「Endure... Are you training to be a monk?」
+HB: Kyousuke「Resistir... Você está treinando para ser um monge?」
+ES: 「¿Soportar...? ¿Estás entrenando para ser monje?」
+PT: Suportar... você virou monge asceta, por acaso?
+ST: ok
+
+@222 fala id=4445 locutor=黒猫 alinh=id
+JP: そうね……近いものは、あるかもしれないわね
+EN: Kuroneko「I guess... This might even come close to it.」
+HB: Kuroneko「Eu acho que... Isto pode até chegar perto disso.」
+ES: 「Supongo... Esto podría incluso acercarse a eso.」
+PT: Pois é... talvez seja algo parecido.
+ST: ok
+
+@224 fala id=4446 locutor=黒猫 alinh=id
+JP: ただ、苦しみを積み上げた先が違うだけ。あの者たちはそれを神への捧げとし、私たちは名作への貢とする。それだけの違いよ
+EN: Kuroneko「It's just suffering for different objectives. They＿devote themselves to the Gods, and I devote myself＿to my masterpieces. That's the only difference.」
+HB: Kuroneko「É apenas o sofrimento por objetivos diferentes.＿Eles se dedicam aos Deuses, e eu me dedico às minhas＿obras-primas. Essa é a única diferença.」
+ES: 「Es solo sufrimiento por diferentes objetivos. Ellos＿se dedican a los Dioses, y yo me dedico a mis obras maestras.＿Esa es la única diferencia.」
+PT: Só muda o destino do sofrimento acumulado: eles o oferecem aos deuses; nós, como tributo a uma obra-prima. A diferença é só essa.
+NT: 貢 = tributo/oferenda.
+ST: ok
+
+@229 narracao id=7705 alinh=id
+JP: ダメなのか……やっぱ俺には、止められやしねぇのかよ……
+EN: This isn't working... I guess I really can't stop her...
+HB: Isso não está funcionando... Acho que realmente não＿posso impedi-la...
+ES: Esto no está funcionando... Supongo que realmente no puedo＿detenerla...
+PT: Não adianta... eu não consigo mesmo impedir ela...
+ST: ok
+
+@230 fala id=11453 locutor=京介 alinh=id
+JP: なぁ……少しでいい。少しでもいいから……俺に、手伝えることは、ないのか？
+EN: Kyousuke「Say... Just a little, any bit will do... is there anything I＿can help out with?」
+HB: Kyousuke「Diga... Só um pouquinho, qualquer coisa serve...＿há alguma coisa em que eu possa ajudar?」
+ES: 「Oye... Solo un poco, lo que sea... ¿hay algo en lo que pueda＿ayudar?」
+PT: Escuta... um pouquinho só. Por menor que seja... não tem nada em que eu possa ajudar?
+ST: ok
+
+@231 fala id=11454 locutor=京介 alinh=id
+JP: そんなこと言われちゃ、なおさら……ほっとけねえよ……
+EN: Kyousuke「If you put it that way... all the more reason I can't＿just leave you alone...」
+HB: Kyousuke「Se você colocar dessa forma... mais uma razão para＿eu não poder te deixar em paz...」
+ES: 「Si lo pones así... con más razón no puedo dejarte sola...」
+PT: Falando assim, aí é que eu não consigo... deixar pra lá...
+ST: ok
+
+@236 fala id=4447 locutor=黒猫 alinh=id
+JP: ……あるわけがないわ、そんなもの
+EN: Kuroneko「...I think there's nothing.」
+HB: Kuroneko「...Acho que não tem nada.」
+ES: 「...Creo que no hay nada.」
+PT: ......Claro que não há nada.
+ST: ok
+
+@239 fala id=4448 locutor=黒猫 alinh=id
+JP: だからこの苦しみを、私は独占したいのよ。これは、私の創作。だからこそ、この苦しみも、私だけの物……
+EN: Kuroneko「So this pain shall be mine and mine alone. This is＿my creation, so that's why, this pain is something＿that only belongs to me...」
+HB: Kuroneko「Portanto, esta dor será minha e somente minha.＿Esta é a minha criação, por isso, esta dor é＿algo que só pertence a mim...」
+ES: 「Así que este dolor será solo mío. Esta es mi creación,＿por eso, este dolor es algo que solo me pertenece a mí...」
+PT: É por isso que quero esse sofrimento só para mim. Esta é a minha criação. Justamente por isso, este sofrimento também é só meu...
+ST: ok
+
+@240 fala id=11455 locutor=京介 alinh=id
+JP: そんなもん、独占してどうすんだよ？
+EN: Kyousuke「Why are you keeping that all to yourself?」
+HB: Kyousuke「Por que você guarda isso tudo para si mesma?」
+ES: 「¿Por qué te guardas todo eso para ti?」
+PT: E pra que guardar isso só pra você?
+ST: ok
+
+@242 fala id=4449 locutor=黒猫 alinh=id
+JP: それがあるからこそ、胸を張れるのよ。この私が創ったのだとね
+EN: Kuroneko「I can have the sense of pride precisely because＿there's that sense of hardship. Because that's what＿I produced.」
+HB: Kuroneko「Posso ter a sensação de orgulho precisamente porque＿há essa sensação de dificuldade. Porque foi＿isso que eu produzi.」
+ES: 「Puedo tener el sentido de orgullo precisamente porque hay＿ese sentido de penuria. Porque eso es lo que produje.」
+PT: É por ele existir que posso estufar o peito. E dizer: fui eu que criei isto.
+ST: ok
+
+@243 fala id=11456 locutor=京介 alinh=id
+JP: そんなもんがなきゃ、胸も張れねーのかよ！？
+EN: Kyousuke「Can't you do something else for that sense of＿pride!?」
+HB: Kyousuke「Você não pode fazer outra coisa por esse＿sentimento de orgulho!?」
+ES: 「¿¡No puedes hacer otra cosa＿para ese sentido de orgullo!?」
+PT: Sem isso você não consegue estufar o peito!?
+ST: ok
+
+@247 fala id=4450 locutor=黒猫 alinh=id
+JP: 証が欲しいのよ。私は乗り越えたのだという、その証が
+EN: Kuroneko「I want proof. An absolute proof for my transcending＿work.」
+HB: Kuroneko「Eu quero provas. Uma prova absoluta para o meu＿trabalho transcendente.」
+ES: 「Quiero una prueba. Una prueba absoluta para mi obra＿trascendental.」
+PT: Eu quero uma prova. A prova de que eu superei.
+ST: ok
+
+@250 fala id=11457 locutor=京介 alinh=id
+JP: ……おまえ、本気でそう思ってんのかよ？
+EN: Kyousuke「...Do you seriously think about it that way?」
+HB: Kyousuke「...Você pensa seriamente sobre isso dessa maneira?」
+ES: 「...¿Realmente piensas así?」
+PT: ......Você pensa isso de verdade?
+ST: ok
+
+@253 fala id=4451 locutor=黒猫 alinh=id
+JP: またそんな顔をして……本気よ
+EN: Kuroneko「You're putting that face on again... I'm serious.」
+HB: Kuroneko「Você está fazendo essa cara de novo...＿Estou falando sério.」
+ES: 「Estás poniendo esa cara de nuevo... Hablo en serio.」
+PT: De novo essa cara... de verdade.
+ST: ok
+
+@254 fala id=11458 locutor=京介 alinh=id
+JP: ……正気、かよ？
+EN: Kyousuke「....You're serious?」
+HB: Kyousuke「....Você está falando sério?」
+ES: 「....¿Hablas en serio?」
+PT: ......Você tá bem da cabeça?
+ST: ok
+
+@258 fala id=4452 locutor=黒猫 alinh=id
+JP: ふっ……もちろん。だから、いくら私を心配しても、無駄ということが、やっとわかったかしら？
+EN: Kuroneko「Heh... Obviously. No matter how much you worry＿about me, it's pointless. Did you finally get it?」
+HB: Kuroneko「Heh... Obviamente. Não importa o quanto você se＿preocupe comigo, é inútil. Você finalmente＿entendeu?」
+ES: 「Jeh... Obviamente. No importa cuánto te preocupes por mí,＿es inútil. ¿Finalmente lo entendiste?」
+PT: Hmph... claro. Então, finalmente entendeu que, por mais que se preocupe comigo, é inútil?
+ST: ok
+
+@262 fala id=4453 locutor=黒猫 alinh=id
+JP: 私たちのような人種はね、強欲なのよ。常人にはそれが、狂気と映ってしまうくらいにね
+EN: Kuroneko「Our kind is greedy. To the point that ordinary＿people think of it as madness.」
+HB: Kuroneko「Nossa espécie é gananciosa. Ao ponto de as pessoas＿comuns pensarem nisso como uma loucura.」
+ES: 「Nuestra clase es codiciosa. Hasta el punto que la gente＿común lo considera locura.」
+PT: Gente como nós é gananciosa. A ponto de, aos olhos das pessoas comuns, parecer loucura.
+ST: ok
+
+@263 fala id=11459 locutor=京介 alinh=id
+JP: だから、止められない、ってか？
+EN: Kyousuke「That's why you won't stop?」
+HB: Kyousuke「É por isso que você não vai parar?」
+ES: 「¿Por eso no te detendrás?」
+PT: Então não dá pra parar, é isso?
+ST: ok
+
+@266 fala id=4454 locutor=黒猫 alinh=id
+JP: ええ、そういうこと
+EN: Kuroneko「Yes, exactly.」
+HB: Kuroneko「Sim, exatamente.」
+ES: 「Sí, exactamente.」
+PT: Sim, é isso.
+ST: ok

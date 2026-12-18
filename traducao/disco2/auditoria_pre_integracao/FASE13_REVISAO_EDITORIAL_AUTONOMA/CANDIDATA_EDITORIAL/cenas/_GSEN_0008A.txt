@@ -1,0 +1,422 @@
+# CENA _GSEN_0008A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 鬼畜真壁×ダメダメ部長
+EN: Brute Makabe x Worthless President
+ES: Makabe Bruto x Presidente Sin Valor
+PT: Makabe sádico × presidente inútil
+NT: 鬼畜 = 'sádico' (no sentido cômico: cruel nas palavras). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@13 narracao alinh=seq
+JP: やがて夏休みも終わるころ、ゲー研は二回目の会議をすることになった。
+EN: As the end of our summer holidays approached,＿the Game Research Club gathered for a second＿meeting.
+PT: Quando as férias de verão estavam terminando, o clube de games fez a segunda reunião.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@14 narracao alinh=seq
+JP: 前回のグダグダを反省して、俺は俺なりに準備をしてきた。＿おそらく瀬菜もそうだったろう。
+EN: After reflecting on what happened last time, I＿made my preparations. Sena probably has too.
+PT: Arrependido da enrolação da outra vez, eu me preparei do meu jeito. A Sena, provavelmente, também.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@15 narracao alinh=seq
+JP: だが、それは俺たちだけではなかったらしく──。
+EN: But, it seems we're not the only ones.
+ES: Pero, parece que no somos los únicos.
+PT: Mas, pelo visto, não éramos só nós—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@23 fala id=13873 locutor=黒猫 alinh=id
+JP: 今回制作のゲーム案として、私は赤城さんの案を推すわ
+EN: Kuroneko「I recommend creating Akagi-san's game this time.」
+ES: 「Recomiendo crear el juego de Akagi-san esta vez.」
+PT: Como proposta para o jogo desta vez, eu apoio a ideia da Akagi-san.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=14091 locutor=京介 alinh=id
+JP: ……え？
+EN: Kyousuke「...Eh?」
+ES: 「...Eh?」
+PT: ......Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 fala id=14737 locutor=瀬菜 alinh=id
+JP: い、いいんですか、五更さん？
+EN: Sena「Y-You're fine with it, Gokou-san?」
+ES: 「Y-Estás bien con eso, Gokou-san?」
+PT: T-tem certeza, Gokou-san?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@26 fala id=13874 locutor=黒猫 alinh=id
+JP: ええ。以前ゲームコンテストでは私の作品を作ったわけだし、夏コミ向けに用意した作品もその焼き直しだったでしょう
+EN: Kuroneko「Yes. My game was made for the game contest last＿time, and another one of mine was prepared for＿Summer Comiket.」
+PT: Tenho. No concurso de jogos fizemos a minha obra, e a que preparamos para o Comiket de verão também foi uma reciclagem dela.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=13875 locutor=黒猫 alinh=id
+JP: 新規のプロジェクトを立ち上げるのであれば、今度は私ではなく、あなたが中心となった作品を作るべきよ
+EN: Kuroneko「If we're starting off with a new project, we should＿be using one of yours instead of mine.」
+PT: Se vamos começar um projeto novo, desta vez devemos fazer uma obra com você no centro, não eu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 fala id=13876 locutor=黒猫 alinh=id
+JP: あなただって、いつまでも他人の作品のサポートを続けているのは不本意でしょう？
+EN: Kuroneko「I mean, surely you aren't satisfied constantly＿supporting other people's projects?」
+PT: Você também não deve gostar de ficar sempre só dando suporte à obra dos outros, não é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@29 fala id=14738 locutor=瀬菜 alinh=id
+JP: ……五更さん……
+EN: Sena「...Gokou-san...」
+ES: 「...Gokou-san...」
+PT: ......Gokou-san......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@30 fala id=13877 locutor=黒猫 alinh=id
+JP: ……なにかしら
+EN: Kuroneko「...What's the matter?」
+ES: 「...Qué ocurre?」
+PT: ......O que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 fala id=14739 locutor=瀬菜 alinh=id
+JP: いえ……なんでもありません。でも、ありがとうございます
+EN: Sena「Ah... it's nothing. But, thank you.」
+ES: 「Ah... no es nada. Pero, gracias.」
+PT: Não...... nada. Mas obrigada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 fala id=13878 locutor=黒猫 alinh=id
+JP: 礼を言われる筋合いはないわ。私は当然のことを言っているだけだもの
+EN: Kuroneko「There's no reason to thank me. I'm just saying＿what's right.」
+PT: Não há por que agradecer. Só estou dizendo o óbvio.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 fala id=13879 locutor=黒猫 alinh=id
+JP: それに──お互いがただ主張を繰り返しているだけでは、いつまでたっても話が前に進まないでしょう
+EN: Kuroneko「Moreover, if we both keep being stubborn about＿our demands, nothing will get done.」
+PT: Além disso — se cada uma só repetir a própria opinião, a conversa nunca vai sair do lugar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 narracao alinh=seq
+JP: そうか、こいつはこいつで気にしてたんだな。＿前回の会議のことを。
+EN: I see, she's also done some thinking of her own＿since last time.
+PT: Entendi, ela, do jeito dela, também tinha ficado preocupada. Com a reunião da outra vez.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 fala id=14740 locutor=瀬菜 alinh=id
+JP: では、五更さんの許可も出たことですし、あたしは思うぞんっぶんにガチホモゲーを作ればいいわけですね？　マッチョでいこうかなあ、ショタがいいかなあ
+EN: Sena「Then, since I have Gokou-san's approval, that means＿I can make a tasteful homo-game to my heart's＿content, right? Should I go macho or shota?」
+PT: Então, já que a Gokou-san deu a permissão, isso significa que eu posso fazer um jogo homo do jeitinho que eu quiser, né? Será que vou de machos ou de shotas?
+NT: ensaio técnico Fase 11: importação simulada; aprovação humana NÃO registrada; procedência: externa232
+ST: rev1
+
+@36 fala id=13880 locutor=黒猫 alinh=id
+JP: ま、待って頂戴。あなたの案を推すとは言ったけれど、その部分だけは好き勝手にやられては困るわ
+EN: Kuroneko「P-Please wait. I said I supported you but, I can't＿just let you do as you please.」
+PT: E-espere. Eu disse que apoio a sua ideia, mas nessa parte você não pode fazer o que quiser.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 fala id=13881 locutor=黒猫 alinh=id
+JP: 勿論、同人ゲームである以上は作り手の自己満足は主張するべきだけれど……
+EN: Kuroneko「Of course, as a doujin game, we should base it on＿what we like but...」
+PT: É claro que, num jogo independente, o gosto pessoal de quem cria deve aparecer, mas......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 fala id=13882 locutor=黒猫 alinh=id
+JP: あなたの場合全力でそれをやると、我々を混沌の渦に叩きこむ結果になるじゃない
+EN: Kuroneko「If you go all-out, it will only create chaos for us.」
+ES: 「Si vas al extremo, solo creará caos para nosotros.」
+PT: no seu caso, se você fizer isso com tudo, o resultado vai nos lançar num redemoinho de caos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@39 fala id=14550 locutor=真壁 alinh=id
+JP: そうですね……。赤城さんの妄想をそのまま形にすると、最悪、文化祭開催と同時にゲー研が廃部にされかねないですね
+EN: Makabe「I agree. If you make your uncensored delusions a＿reality, in the worst-case, our club will get＿suspended on the first day of the cultural festival.」
+PT: É verdade...... Se a imaginação da Akagi-san virar jogo do jeito que está, no pior caso o clube de games pode ser fechado no mesmo dia do festival cultural.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 fala id=14551 locutor=真壁 alinh=id
+JP: 僕の心も折れそうですし……
+EN: Makabe「My heart will be broken as well...」
+ES: 「Mi corazón también quedará roto...」
+PT: E o meu coração também está quase quebrando......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@41 fala id=14741 locutor=瀬菜 alinh=id
+JP: わ、わかりました。その点はあたしも譲歩します。ＢＬ要素は添え物程度にして、ＲＰＧ部分を突き詰めて行きましょう
+EN: Sena「I-I understand. I'll compromise at that point. I'll＿lighten up on the BL elements and focus more on＿RPG gameplay.」
+PT: E-entendi. Nessa parte eu também cedo. O BL fica só como tempero, e a gente caprica na parte de RPG.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@42 fala id=13883 locutor=黒猫 alinh=id
+JP: そうして頂戴
+EN: Kuroneko「Please do.」
+ES: 「Por favor hazlo.」
+PT: Faça isso, por favor.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 narracao alinh=seq
+JP: お互いに譲歩って形か……。＿丸く収まって何よりって感じだな。
+EN: Mutual compromise, huh...? It's great that we could＿solve this peacefully.
+PT: Cada uma cedendo um pouco, é...... que bom que se acertaram.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@44 fala id=14092 locutor=京介 alinh=id
+JP: でもよ、水を差すようで悪いんだけど、文化祭の出し物にＲＰＧみたいな時間のかかるゲームって、あんまり向いてないんじゃないか？
+EN: Kyousuke「I'm not trying to put you down, but making a＿time-consuming RPG game isn't exactly fitting for＿the cultural festival, right?」
+PT: Mas, desculpa estragar a festa, um jogo demorado como RPG não combina muito com o festival cultural, não?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 fala id=13271 locutor=部長 alinh=id
+JP: い～とこに目をつけたな、高坂。そうなんだよ、短い時間でゲームの良さをアピールしたい時ってのは、ＲＰＧやノベルゲーは相性が悪い
+EN: President「Good point, Kousaka. You're right, when you want＿to show the appeal of a game in a short period of＿time, RPGs and novel games aren't suitable.」
+PT: Boa observação, Kousaka. É isso: quando a gente quer mostrar o que o jogo tem de bom em pouco tempo, RPG e visual novel não combinam.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 fala id=13272 locutor=部長 alinh=id
+JP: だから新入部員募集の時も、オレがシューティングゲームを作ったってわけだ
+EN: President「That's why I made a shooting game back when we＿were recruiting new members.」
+PT: Por isso, na época de recrutar novos membros, eu fiz um jogo de tiro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 fala id=14093 locutor=京介 alinh=id
+JP: ああ、あのクソゲーっすね
+EN: Kyousuke「Ah, that shitty game.」
+ES: 「Ah, ese juego de mierda.」
+PT: Ah, aquele jogo ruim.
+NT: クソゲー = 'jogo ruim' (gíria: jogo péssimo). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@51 fala id=13273 locutor=部長 alinh=id
+JP: ぐおぉぉおお！　ば……ばっさり切るなあ、おまえも！
+EN: President「Guohhhhh! Y-You really don't pull your punches!」
+ES: 「Guohhhhh! Y-Realmente no te guardas nada!」
+PT: Guoooh! V-você também corta sem dó!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@52 fala id=13884 locutor=黒猫 alinh=id
+JP: ｛125：でもクソゲーだったわ｝
+EN: Kuroneko「｛125：But it's truly a shitty game.｝」
+ES: 「｛125：Pero realmente es un juego de mierda.｝」
+PT: ｛125：Mas era um jogo ruim｝
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@53 fala id=14742 locutor=瀬菜 alinh=id
+JP: ｛150：はい、クソゲーでした｝
+EN: Sena「｛150：Yep, a shitty game.｝」
+ES: 「｛150：Sí, un juego de mierda.｝」
+PT: ｛150：Sim, era um jogo ruim｝
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@54 fala id=13274 locutor=部長 alinh=id
+JP: ……おまえら……ちょっとは年上の先輩を労われよ……！
+EN: President「...You guys... have more sympathy for your senior...!」
+ES: 「...Ustedes... tengan más consideración con su senpai...!」
+PT: ......Vocês...... respeitem um pouco o veterano mais velho......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@55 fala id=14552 locutor=真壁 alinh=id
+JP: みんなひどいです、部長の言ってることはもっともなんですから、その点はちゃんと聞いてくださいね？
+EN: Makabe「Everyone's so cruel. There's some merit on what＿he's saying, so let's just take that point into＿consideration, okay?」
+PT: Vocês estão sendo cruéis, o que o presidente diz faz todo o sentido, então escutem direito, tá?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@56 fala id=13275 locutor=部長 alinh=id
+JP: おお、真壁！　おまえだけが俺の味方だ！
+EN: President「Ohh, Makabe! You're my only ally!」
+ES: 「Ohh, Makabe! Eres mi único aliado!」
+PT: Oh, Makabe! Você é o único do meu lado!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@57 fala id=14553 locutor=真壁 alinh=id
+JP: 部長の作るゲームが全てクソゲーなのは僕も認めますけど
+EN: Makabe「I must admit all your games are shitty though.」
+ES: 「Debo admitir que todos tus juegos son de mierda.」
+PT: Que todos os jogos que o presidente faz são ruins, eu também admito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@58 fala id=13276 locutor=部長 alinh=id
+JP: ……………………
+EN: President「...」
+ES: 「...」
+PT: ........................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@59 narracao alinh=seq
+JP: 返す刀でとどめを刺された部長。さすがに声も出ねえようだ。一度持ち上げてから落とす真壁くんのその手口……恐ろしい……。
+EN: That was the finishing blow. He's completely＿speechless. Lifting him up to fall... that trick is scary...
+PT: Com o golpe de volta, o presidente levou o tiro de misericórdia. Nem voz ele tem. Esse jeito do Makabe-kun, de levantar pra derrubar depois...... que medo......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@60 narracao alinh=seq
+JP: そんな二人のトゲのあるやり取りを見て、恍惚としてる女も約一名いるが。
+EN: Watching the two of them go at each other, a＿certain girl was completely entranced.
+PT: E, olhando essa troca espinhosa dos dois, tem uma pessoa extasiada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=14743 locutor=瀬菜 alinh=id
+JP: あらあらまあまあ。うふふ……
+EN: Sena「My oh my. Fufufu...」
+ES: 「Vaya vaya. Fufufu...」
+PT: Ora, ora, ora. Ufufu......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 narracao alinh=seq
+JP: あいつの脳内では、いまあの二人のことがどういうふうに見えてるんだかな……。
+EN: Just what is she imagining them doing in her brain...?
+ES: Qué se estará imaginando que ellos hacen en su cerebro...?
+PT: Como será que esses dois estão aparecendo agora na cabeça dela......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@63 fala id=14554 locutor=真壁 alinh=id
+JP: とにかく、とっつきの悪さは、いろいろなアイディアで穴埋めしていきましょう。ムービーを用意するとか、＿アクション要素を取り入れるとか
+EN: Makabe「At any rate, we'll just come up with a bunch of＿ideas to make up for it. Like preparing a trailer or＿introducing action mechanics.」
+PT: Enfim, a dificuldade de entrar no jogo a gente compensa com várias ideias. Preparar vídeos, ou colocar elementos de ação.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@64 fala id=14555 locutor=真壁 alinh=id
+JP: そういうところも赤城さんが考えますか？　それとも五更さんの方が向いてるのかな
+EN: Makabe「Can you consider adding that in, Akagi-san? Or＿would it be better for Gokou-san to work on it?」
+PT: Essa parte também é a Akagi-san que pensa? Ou a Gokou-san é mais indicada?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@65 fala id=14744 locutor=瀬菜 alinh=id
+JP: あたしは……ゲーム性を高める部分に関しては、考えたり調整したりするのは比較的得意だと思いますけど
+EN: Sena「I... feel that I'm better suited to handle the tweaking＿of mechanics to enhance the game.」
+PT: Eu...... acho que sou relativamente boa em pensar e ajustar a parte de jogabilidade, mas
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@66 fala id=13885 locutor=黒猫 alinh=id
+JP: でもあなた、今回はプロジェクトを引っ張る役割でしょう？
+EN: Kuroneko「But you're leading the project this time, right?」
+ES: 「Pero tú lideras el proyecto esta vez, verdad?」
+PT: mas, desta vez, você não é quem vai liderar o projeto?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@67 fala id=13886 locutor=黒猫 alinh=id
+JP: シナリオを書いてコンテを切ってゲームバランスを取って……デバッグもあなたがやるのだろうし、体が追いつかないわ
+EN: Kuroneko「You're gonna write the scenario, cut the content,＿balance the game... You have to debug the game as＿well, you can't keep up with all of that.」
+PT: Escrever o roteiro, fazer o storyboard, balancear o jogo...... a depuração também deve ser você; o corpo não aguenta.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@68 fala id=14745 locutor=瀬菜 alinh=id
+JP: それは確かに……。でも、五更さんもあまり得意分野ではないですよね
+EN: Sena「That's true... But, that's not really your field of＿expertise either.」
+PT: É verdade...... Mas também não é a especialidade da Gokou-san, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 fala id=13887 locutor=黒猫 alinh=id
+JP: それはそうなのだけれど……
+EN: Kuroneko「That's true, but...」
+ES: 「Es cierto, pero...」
+PT: Isso é verdade, mas......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 fala id=13277 locutor=部長 alinh=id
+JP: ゲーム性どうこうなら、俺が担当してもいいけど？
+EN: President「How about letting me handle the design?」
+ES: 「Qué tal si me dejan encargarme del diseño?」
+PT: Se for jogabilidade, eu posso cuidar disso, que tal?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@71 fala id=13321 locutor=ふたり alinh=id
+JP: ｛150：お断りするわ｝
+EN: Both「｛150：No thank you.｝」
+ES: 「｛150：No gracias.｝」
+PT: ｛150：Dispensamos｝
+NT: ふたり = a Kuroneko e a Sena juntas. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@72 fala id=13278 locutor=部長 alinh=id
+JP: ……オレ、後輩にちっとも信頼されてねえなあ……
+EN: President「...My... My juniors don't have any faith in me...」
+ES: 「...Mis... Mis juniors no tienen ninguna fe en mí...」
+PT: ......Os meus kouhais não confiam nada em mim......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=14556 locutor=真壁 alinh=id
+JP: そう落ち込まないでくださいよ部長。ある意味ものすごく信頼されてるってことですよ？　部長のゲームセンスはあてにならないって
+EN: Makabe「Cheer up, please. In a way, we do have faith in you...＿that you have no sense of game design.」
+PT: Não fica assim, presidente. De certa forma, confiam muito, sim: confiam que o seu senso pra jogos não é confiável.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@74 fala id=13279 locutor=部長 alinh=id
+JP: おまえ励ましたいのか息の根を止めたいのかどっちなんだよぉ！？
+EN: President「Are you trying to cheer me up or choke the life＿out of me?!」
+PT: Você quer me animar ou me matar de vez, hein!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 fala id=14094 locutor=京介 alinh=id
+JP: あのー……いいかな
+EN: Kyousuke「Hey... Can I say something?」
+ES: 「Oye... Puedo decir algo?」
+PT: Hã...... posso falar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 fala id=14747 locutor=瀬菜 alinh=id
+JP: なんですか？　高坂先輩
+EN: Sena「What is it? Kousaka-senpai.」
+ES: 「Qué es? Kousaka-senpai.」
+PT: O que foi, Kousaka-senpai?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=14095 locutor=京介 alinh=id
+JP: 実は俺……各自がどんな作業につけばいいか、家で考えてきたんだ
+EN: Kyousuke「Actually... I've thought about it at home, who should＿be working on what, I mean.」
+PT: Na verdade...... eu pensei em casa em que tarefa cada um devia ficar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

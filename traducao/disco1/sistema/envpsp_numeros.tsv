@@ -1,0 +1,5 @@
+token	original	novo	nota
+4010	68	60	Histórico: x inicial do texto 68 → 60 (23/10). Com a escala original 0,8, as linhas de 480 u terminariam em x≈450, sobre a linha da barra de rolagem (x=447); começando em 60 terminam em x≈440 (medido no PPSSPP, variante G).
+4017	470	520	Histórico: largura de quebra (seg1+0x17B90). 470 cortava palavras ("numa escol|a"): o motor re-quebra ao abrir e mede os glifos até ~4% mais largos que a nossa tabela; com 520 nenhuma linha PT (≤480 u) é re-quebrada (FORMATOS §6c).
+2989	150	140	Fluxograma: x do título da cena no cabeçalho 150 → 140 (23/10)
+2993	0.70	0.55	Fluxograma: escala do título no cabeçalho 0,7 → 0,55 — linha única (não aceita quebra); com 0,7 cabiam 473 u e 29 títulos PT eram cortados na borda da tela (o EN também cortava); com 0,55 cabem 621 u

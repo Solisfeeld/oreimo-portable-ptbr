@@ -1,0 +1,32 @@
+[módulo oreimo_script: oficial — /home/mike/Documentos/Oreimo/ferramentas/oreimo_script.py]
+OK    validar: 3 aprovadas sem erro
+OK    importar --simular não grava
+OK    importar com erros não grava nada
+OK    erro detectado: JP diferente
+OK    erro detectado: 「」
+OK    erro detectado: pt vazio
+OK    erro detectado: unidade inexistente
+OK    erro detectado: códigos do JP
+OK    AGUARDANDO REVISÃO não é importada
+OK    importar grava as 3 aprovadas
+OK    reimportar é idempotente
+OK    não sobrescreve PT existente sem --sobrescrever
+OK    reservadas.tsv tem as 9 colunas CAMPOS_RES (sem `motivo`, retirada pelo Mike em 06/11)
+OK    toda reservada tem JP, EN, ES, FALANTE, OUVINTE e CONTEXTO preenchidos
+OK    _reservadas(): 2610 chaves (cena, idx) = as do arquivo, na mesma ordem, sem exigir `motivo`
+OK    sem a coluna, o motivo vem só do registro histórico de pendentes.tsv (2610 com motivo; nada inventado)
+OK    FALANTE com gênero (ou NÃO DETERMINADO/NÃO SE APLICA)
+OK    lê o formato de 10 colunas (com motivo)
+OK    lê o formato atual salvo por planilha (aspas de CSV decodificadas, chave preservada)
+OK    lê o formato antigo de reservadas.tsv
+FALHA exportar (cópia isolada): mesmas chaves/ordem/estado/PT/JP/códigos; motivo histórico de cada reserva preservado
+FALHA revisao --todas (cópia isolada): mesmas planilhas, chaves, estado, PT, JP e códigos; motivo = histórico
+OK    validar todas (cópia isolada): sem erro
+OK    reservadas (cópia isolada): mesmas chaves e linhas, 9 colunas, `motivo` não recriada
+OK    integrar --simular (cópia isolada): não grava
+OK    integrar (cópia isolada): recusa PT em unidade reservada e não grava nada
+OK    integrar (cópia isolada): grava PT, ST rev1 e a marca do Claude
+OK    integrar com RESERVADAS (cópia isolada): reserva nova por (cena, idx), 9 colunas, sem recriar `motivo`
+OK    750 arquivos oficiais do Disco 2 (cenas e TSV) intactos
+27/29 verificações OK
+rc=1

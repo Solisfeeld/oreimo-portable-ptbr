@@ -1,0 +1,9 @@
+Reprodução da ISO de entrega do Disco 1 a partir das fontes oficiais (10/11/2026)
+Raiz isolada: build/d1final/raiz_oficial = cópia de ferramentas/ (oficial, sem alteração), traducao/disco1, traducao/nomes.tsv,
+build/{extraido/disco1_jp,disco1_en,imagens,eboot,fonte,venv,video,video_aprovado}; ISOs JP/EN por link (só leitura).
+Comando: python3 ferramentas/construir.py --base-jp --saida build/iso_teste/D1_reproducao_oficial.iso
+1ª tentativa sem build/video_aprovado: vídeos recodificados (OIP_GEB01/02.pmf diferentes; resto idêntico) — descartada.
+Resultado: 1.494.616.064 bytes; md5 53eab2987b900657fc51d702f92518aa; sha256 7cfecbde7222111d3941952b8f04116589e80741788184733507f563348e4d89
+Entrega:   1.494.616.064 bytes; md5 53eab2987b900657fc51d702f92518aa; sha256 7cfecbde7222111d3941952b8f04116589e80741788184733507f563348e4d89
+CONCLUSÃO: as fontes oficiais (cenas, envpsp, álbum, imagens, vídeos aprovados, construtor oficial) reproduzem a ISO entregue BYTE A BYTE.
+ISO de reprodução apagada depois da conferência (reproduzível).

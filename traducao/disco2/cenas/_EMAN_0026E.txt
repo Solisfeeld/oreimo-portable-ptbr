@@ -1,0 +1,378 @@
+# CENA _EMAN_0026E
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: タイムオーバー
+EN: Time Over
+ES: Se Acabó El Tiempo
+PT: Time over
+NT: タイムオーバー = 'time over' (final ruim: o cartão venceu). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@17 fala id=7986 locutor=京介 alinh=id
+JP: んん……ん？　あれ？　朝……か？
+EN: Kyousuke「Mmm... Nngg... Huh? Morning already...?」
+ES: 「Mmm... Nngg... Eh? Ya es de mañana...?」
+PT: Hmm...... hm? Ué? Já é...... de manhã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 fala id=8718 locutor=麻奈実 alinh=id
+JP: きょうちゃん、良かった！　目を覚ましたんだね
+EN: Manami「Kyou-chan? Oh, thank goodness, you're finally＿awake.」
+PT: Kyou-chan, que bom! Você acordou!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=7987 locutor=京介 alinh=id
+JP: なぁ、麻奈実。俺、夕べ……何かしたか？
+EN: Kyousuke「Hey, Manami. Last night... did I do something?」
+ES: 「Oye, Manami. Anoche... hice algo?」
+PT: Escuta, Manami. Eu, ontem à noite...... fiz alguma coisa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 fala id=8719 locutor=麻奈実 alinh=id
+JP: なにも覚えてないの？
+EN: Manami「You don't remember?」
+ES: 「No te acuerdas?」
+PT: Você não lembra de nada?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 fala id=7988 locutor=京介 alinh=id
+JP: 覚えてないって、どういうことだ？
+EN: Kyousuke「What do you mean, "You don't remember"?」
+ES: 「Cómo que "no te acuerdas"?」
+PT: Não lembro? Como assim?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 fala id=8720 locutor=麻奈実 alinh=id
+JP: 夕べきょうちゃん、お風呂に入ったきり出てこなくて、湯あたりして寝込んでたんだよ？
+EN: Manami「Last night, you stayed in the bath so long that you＿passed out from the heat.」
+PT: Ontem à noite o Kyou-chan entrou no banho e não saiu mais; passou mal com o calor e ficou de cama, sabia?
+NT: 湯あたり = passar mal com o calor do banho. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 fala id=7989 locutor=京介 alinh=id
+JP: え？　湯あたり？　寝込んでた？
+EN: Kyousuke「Eh? In the bath? Passed out?」
+ES: 「Eh? En el baño? Me desmayé?」
+PT: Hã? Passei mal com o calor? Fiquei de cama?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=8721 locutor=麻奈実 alinh=id
+JP: そうだよ。すごく心配したんだからね
+EN: Manami「Yeah. I was so worried.」
+ES: 「Sí. Estaba tan preocupada.」
+PT: Isso mesmo. Eu fiquei muito preocupada, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@44 fala id=7990 locutor=京介 alinh=id
+JP: ということは……
+EN: Kyousuke「So you mean...」
+ES: 「Entonces quieres decir...」
+PT: Quer dizer que......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 narracao alinh=seq
+JP: 麻奈実がお風呂で俺の背中を流してくれたのも、＿高校の時の制服を着てくれたのも、＿全部夢、幻だったと？
+EN: Manami coming in and washing my back, putting on＿her old high school uniform... it was all just a＿dream?
+PT: A Manami esfregando as minhas costas no banho, vestindo o uniforme do ensino médio, tudo foi sonho, ilusão?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 narracao alinh=seq
+JP: なんてこった……段取りを立てるどころかそのまま朝になってるなんて！
+EN: What the heck... I was preparing my game plan, and＿now it's morning already?
+PT: Que desgraça...... em vez de planejar alguma coisa, já amanheceu!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@52 fala id=8722 locutor=麻奈実 alinh=id
+JP: きょうちゃん、大丈夫？
+EN: Manami「Kyou-chan, are you feeling okay?」
+ES: 「Kyou-chan, te sientes bien?」
+PT: Kyou-chan, você tá bem?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@53 fala id=7991 locutor=京介 alinh=id
+JP: あ……あぁ、大丈夫だ
+EN: Kyousuke「Y-Yeah, I'm fine.」
+ES: 「S-Sí, estoy bien.」
+PT: A...... ah, tô bem.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@56 narracao alinh=seq
+JP: そうだ、まだ終わっちゃいないんだよ。
+EN: That's right, it's still not over yet.
+ES: Cierto, esto todavía no ha terminado.
+PT: Isso, ainda não acabou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@57 narracao alinh=seq
+JP: ポイントは残り一マス。まだまだチャンスはあるはずだ！＿俺は机の上に乗っていたポイントカードを手に取った。
+EN: I still have one spot left on my point card. I still＿have a chance. I pick up my point card from the＿desk.
+PT: Falta só uma casa de pontos. Ainda deve ter chance! Peguei o cartão de pontos que estava na mesa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@58 fala id=7992 locutor=京介 alinh=id
+JP: あれ？　何か書いてある
+EN: Kyousuke「Huh? There's something written on it.」
+ES: 「Eh? Hay algo escrito en esto.」
+PT: Ué? Tem alguma coisa escrita.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@59 narracao alinh=seq
+JP: ポイントカードの表に注意書きを見つけた。
+EN: I see a warning written on the front of my point＿card.
+PT: Encontrei um aviso na frente do cartão de pontos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@60 narracao alinh=seq
+JP: 『旅行日より二日間有効』
+EN: "Valid only for the first two days of vacation"
+ES: "Válida solo para los primeros dos días de vacaciones"
+PT: "Válido por dois dias a partir da data da viagem"
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=7993 locutor=京介 alinh=id
+JP: ………………
+EN: Kyousuke「...」
+ES: 「...」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 fala id=7994 locutor=京介 alinh=id
+JP: ｛150：有効期限切れてるじゃねーか！！｝
+EN: Kyousuke「｛150：It's expired?!｝」
+ES: 「｛150：Está vencida?!｝」
+PT: Já passou da validade!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@63 narracao alinh=seq
+JP: っていうか、有効期限ってなんだよ！　おかしいだろ、どう考えても……！？
+EN: Wait a sec, why the hell is there even an expiration＿date? This doesn't make any sense!
+PT: Aliás, que história é essa de validade! Isso não faz sentido, de jeito nenhum......!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@68 fala id=8723 locutor=麻奈実 alinh=id
+JP: きょうちゃん、そろそろちぇっくあうとの時間だよ？
+EN: Manami「Kyou-chan, it's almost time for check out.」
+ES: 「Kyou-chan, ya casi es hora de dejar el cuarto.」
+PT: Kyou-chan, já tá na hora do check-out, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 fala id=7995 locutor=京介 alinh=id
+JP: あぁ、分かってる……分かってるよ……くぅっ！！
+EN: Kyousuke「Yeah, I know... I know... Nngg!」
+ES: 「Sí, ya sé... ya sé... Nngg!」
+PT: É, eu sei...... eu sei...... ngh!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@79 narracao alinh=seq
+JP: こうして俺と麻奈実の二泊三日の京都旅行の幕は下りたのだった……。
+EN: And so, the curtain closed on our 3-day-2-night＿vacation at Kyoto...
+PT: E assim baixaram as cortinas da nossa viagem de três dias e duas noites a Kyoto......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 fala id=7986 locutor=京介 alinh=seq
+JP: んん……ん？　あれ？　朝……か？
+EN: Kyousuke「Mmm... Nngg... Huh? Morning already...?」
+ES: 「Mmm... Nngg... Eh? Ya es de mañana...?」
+PT: Hmm...... hm? Ué? Já é...... de manhã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@108 fala id=8718 locutor=麻奈実 alinh=seq
+JP: きょうちゃん、良かった！　目を覚ましたんだね
+EN: Manami「Kyou-chan? Oh, thank goodness, you're finally＿awake.」
+PT: Kyou-chan, que bom! Você acordou!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@110 fala id=7987 locutor=京介 alinh=seq
+JP: なぁ、麻奈実。俺、夕べ……何かしたか？
+EN: Kyousuke「Hey, Manami. Last night... did I do something?」
+ES: 「Oye, Manami. Anoche... hice algo?」
+PT: Escuta, Manami. Eu, ontem à noite...... fiz alguma coisa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@116 fala id=8719 locutor=麻奈実 alinh=seq
+JP: なにも覚えてないの？
+EN: Manami「You don't remember?」
+ES: 「No te acuerdas?」
+PT: Você não lembra de nada?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@117 fala id=7988 locutor=京介 alinh=seq
+JP: 覚えてないって、どういうことだ？
+EN: Kyousuke「What do you mean "You don't remember"?」
+ES: 「Cómo que "no te acuerdas"?」
+PT: Não lembro? Como assim?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@119 fala id=8720 locutor=麻奈実 alinh=seq
+JP: 夕べきょうちゃん、お風呂に入ったきり出てこなくて、湯あたりして寝込んでたんだよ？
+EN: Manami「Last night, you stayed in the bath so long that you＿passed out from the heat.」
+PT: Ontem à noite o Kyou-chan entrou no banho e não saiu mais; passou mal com o calor e ficou de cama, sabia?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@120 fala id=7989 locutor=京介 alinh=seq
+JP: え？　湯あたり？　寝込んでた？
+EN: Kyousuke「Eh? In the bath? Passed out?」
+ES: 「Eh? En el baño? Me desmayé?」
+PT: Hã? Passei mal com o calor? Fiquei de cama?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@126 fala id=8721 locutor=麻奈実 alinh=seq
+JP: そうだよ。すごく心配したんだからね
+EN: Manami「Yeah. I was so worried.」
+ES: 「Sí. Estaba tan preocupada.」
+PT: Isso mesmo. Eu fiquei muito preocupada, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@127 fala id=7990 locutor=京介 alinh=seq
+JP: ということは……
+EN: Kyousuke「So you mean...」
+ES: 「Entonces quieres decir...」
+PT: Quer dizer que......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@128 narracao alinh=seq
+JP: 麻奈実がお風呂で俺の背中を流してくれたのも、＿高校の時の制服を着てくれたのも、＿全部夢、幻だったと？
+EN: Manami coming in and washing my back, putting on＿her old high school uniform... it was all just a＿dream?
+PT: A Manami esfregando as minhas costas no banho, vestindo o uniforme do ensino médio, tudo foi sonho, ilusão?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@129 narracao alinh=seq
+JP: なんてこった……段取りを立てるどころかそのまま朝になってるなんて！
+EN: What the heck... I was preparing my game plan, and＿now it's morning already?
+PT: Que desgraça...... em vez de planejar alguma coisa, já amanheceu!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@135 fala id=8722 locutor=麻奈実 alinh=seq
+JP: きょうちゃん、大丈夫？
+EN: Manami「Kyou-chan, are you feeling okay?」
+ES: 「Kyou-chan, te sientes bien?」
+PT: Kyou-chan, você tá bem?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@136 fala id=7991 locutor=京介 alinh=seq
+JP: あ……あぁ、大丈夫だ
+EN: Kyousuke「Y-Yeah, I'm fine.」
+ES: 「S-Sí, estoy bien.」
+PT: A...... ah, tô bem.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@139 narracao alinh=seq
+JP: そうだ、まだ終わっちゃいないんだよ。
+EN: That's right, it's still not over yet.
+ES: Cierto, esto todavía no ha terminado.
+PT: Isso, ainda não acabou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@140 narracao alinh=seq
+JP: ポイントは残り一マス。まだまだチャンスはあるはずだ！＿俺は机の上に乗っていたポイントカードを手に取った。
+EN: I still have one spot left on my point card. I still＿have a chance. I pick up my point card from the＿desk.
+PT: Falta só uma casa de pontos. Ainda deve ter chance! Peguei o cartão de pontos que estava na mesa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@141 fala id=7992 locutor=京介 alinh=seq
+JP: あれ？　何か書いてある
+EN: Kyousuke「Huh? There's something written on it.」
+ES: 「Eh? Hay algo escrito en esto.」
+PT: Ué? Tem alguma coisa escrita.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@142 narracao alinh=seq
+JP: ポイントカードの表に注意書きを見つけた。
+EN: I see a warning written on the front of my point＿card.
+PT: Encontrei um aviso na frente do cartão de pontos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@143 narracao alinh=seq
+JP: 『旅行日より二日間有効』
+EN: "Valid only for the first two days of vacation"
+ES: "Válida solo para los primeros dos días de vacaciones"
+PT: "Válido por dois dias a partir da data da viagem"
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@144 fala id=7993 locutor=京介 alinh=seq
+JP: ………………
+EN: Kyousuke「...」
+ES: 「...」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@145 fala id=7994 locutor=京介 alinh=seq
+JP: ｛150：有効期限切れてるじゃねーか！！｝
+EN: Kyousuke「｛150：It's expired?!｝」
+ES: 「｛150：Está vencida?!｝」
+PT: Já passou da validade!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@146 narracao alinh=seq
+JP: っていうか、有効期限ってなんだよ！　おかしいだろ、どう考えても……！？
+EN: Wait a sec, why the hell is there even an expiration＿date? This doesn't make any sense!
+PT: Aliás, que história é essa de validade! Isso não faz sentido, de jeito nenhum......!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@151 fala id=8723 locutor=麻奈実 alinh=seq
+JP: きょうちゃん、そろそろちぇっくあうとの時間だよ？
+EN: Manami「Kyou-chan, it's almost time for check out.」
+ES: 「Kyou-chan, ya casi es hora de dejar el cuarto.」
+PT: Kyou-chan, já tá na hora do check-out, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@152 fala id=7995 locutor=京介 alinh=seq
+JP: あぁ、分かってる……分かってるよ……くぅっ！！
+EN: Kyousuke「Yeah, I know... I know... Nngg!」
+ES: 「Sí, ya sé... ya sé... Nngg!」
+PT: É, eu sei...... eu sei...... ngh!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@162 narracao alinh=seq
+JP: こうして俺と麻奈実の二泊三日の京都旅行の幕は下りたのだった……。
+EN: And so, the curtain closed on our 3-day-2-night＿vacation at Kyoto...
+PT: E assim baixaram as cortinas da nossa viagem de três dias e duas noites a Kyoto......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

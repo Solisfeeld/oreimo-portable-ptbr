@@ -1,0 +1,1633 @@
+{
+ "iso": "/home/mike/Documentos/Oreimo/build/iso_teste/Oreimo_D2_f12_insp_f11__GSEN_0011A.iso",
+ "cadeia": [
+  "_GSEN_0011A",
+  "_GSEN_0012A",
+  "_GSEN_0013T"
+ ],
+ "escolher": [
+  "_GSEN_0011A:172:left"
+ ],
+ "replicas": [
+  "_GSEN_0013T:115"
+ ],
+ "foco": [
+  "_GSEN_0011A:170-195",
+  "_GSEN_0011A:275-286",
+  "_GSEN_0011A:305-310",
+  "_GSEN_0012A:90-98",
+  "_GSEN_0013T:112-147"
+ ],
+ "ate": [
+  "_GSEN_0013T:143"
+ ],
+ "inicializacao": "OK",
+ "trocas_de_cena": [
+  {
+   "t": 282.3,
+   "de": "_GSEN_0011A",
+   "ultimo_bloco": 438,
+   "para": "_GSEN_0012A",
+   "primeiro_bloco": 1
+  },
+  {
+   "t": 444.1,
+   "de": "_GSEN_0012A",
+   "ultimo_bloco": 152,
+   "para": "_GSEN_0013T",
+   "primeiro_bloco": 1
+  }
+ ],
+ "escolhas": [
+  {
+   "t": 86.3,
+   "cena": "_GSEN_0011A",
+   "bloco_1301": 172,
+   "opcoes_na_tela": 1,
+   "lado": "left",
+   "bloco_da_escolha": 173,
+   "bloco_depois": 173
+  }
+ ],
+ "replicas_feitas": [
+  {
+   "t": 529.1,
+   "cena": "_GSEN_0013T",
+   "bloco_1400": 115,
+   "antes": 117,
+   "depois": 117
+  }
+ ],
+ "caixas": [
+  {
+   "ordem": 0,
+   "cena": "_GSEN_0011A",
+   "bloco": 173,
+   "t": 82.2,
+   "estavel": true,
+   "captura": "0000__GSEN_0011A_b0173.png",
+   "icone_esq": 312,
+   "icone_dir": 0,
+   "janela_1301": 172
+  },
+  {
+   "ordem": 1,
+   "cena": "_GSEN_0011A",
+   "bloco": 174,
+   "t": 92.9,
+   "estavel": true,
+   "captura": "0001__GSEN_0011A_b0174.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": 172
+  },
+  {
+   "ordem": 2,
+   "cena": "_GSEN_0011A",
+   "bloco": 175,
+   "t": 97.7,
+   "estavel": true,
+   "captura": "0002__GSEN_0011A_b0175.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": 172
+  },
+  {
+   "ordem": 3,
+   "cena": "_GSEN_0011A",
+   "bloco": 180,
+   "t": 107.5,
+   "estavel": true,
+   "captura": "0003__GSEN_0011A_b0180.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 4,
+   "cena": "_GSEN_0011A",
+   "bloco": 181,
+   "t": 112.3,
+   "estavel": true,
+   "captura": "0004__GSEN_0011A_b0181.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 5,
+   "cena": "_GSEN_0011A",
+   "bloco": 190,
+   "t": 119.8,
+   "estavel": true,
+   "captura": "0005__GSEN_0011A_b0190.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 6,
+   "cena": "_GSEN_0011A",
+   "bloco": 191,
+   "t": 126.0,
+   "estavel": true,
+   "captura": "0006__GSEN_0011A_b0191.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 7,
+   "cena": "_GSEN_0011A",
+   "bloco": 279,
+   "t": 182.1,
+   "estavel": true,
+   "captura": "0007__GSEN_0011A_b0279.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 8,
+   "cena": "_GSEN_0011A",
+   "bloco": 280,
+   "t": 189.2,
+   "estavel": true,
+   "captura": "0008__GSEN_0011A_b0280.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 9,
+   "cena": "_GSEN_0011A",
+   "bloco": 281,
+   "t": 194.1,
+   "estavel": true,
+   "captura": "0009__GSEN_0011A_b0281.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 10,
+   "cena": "_GSEN_0011A",
+   "bloco": 282,
+   "t": 200.7,
+   "estavel": true,
+   "captura": "0010__GSEN_0011A_b0282.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 11,
+   "cena": "_GSEN_0012A",
+   "bloco": 90,
+   "t": 356.7,
+   "estavel": true,
+   "captura": "0011__GSEN_0012A_b0090.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 12,
+   "cena": "_GSEN_0012A",
+   "bloco": 93,
+   "t": 367.0,
+   "estavel": true,
+   "captura": "0012__GSEN_0012A_b0093.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 13,
+   "cena": "_GSEN_0012A",
+   "bloco": 94,
+   "t": 375.0,
+   "estavel": true,
+   "captura": "0013__GSEN_0012A_b0094.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 14,
+   "cena": "_GSEN_0012A",
+   "bloco": 95,
+   "t": 379.9,
+   "estavel": true,
+   "captura": "0014__GSEN_0012A_b0095.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 15,
+   "cena": "_GSEN_0012A",
+   "bloco": 96,
+   "t": 387.0,
+   "estavel": true,
+   "captura": "0015__GSEN_0012A_b0096.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 16,
+   "cena": "_GSEN_0012A",
+   "bloco": 97,
+   "t": 394.6,
+   "estavel": true,
+   "captura": "0016__GSEN_0012A_b0097.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  },
+  {
+   "ordem": 17,
+   "cena": "_GSEN_0012A",
+   "bloco": 98,
+   "t": 401.7,
+   "estavel": true,
+   "captura": "0017__GSEN_0012A_b0098.png",
+   "icone_esq": 0,
+   "icone_dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "trilha": [
+  {
+   "t": 0.0,
+   "cena": "_GSEN_0011A",
+   "bloco": 13
+  },
+  {
+   "t": 1.6,
+   "cena": "_GSEN_0011A",
+   "bloco": 19
+  },
+  {
+   "t": 2.7,
+   "cena": "_GSEN_0011A",
+   "bloco": 20
+  },
+  {
+   "t": 4.3,
+   "cena": "_GSEN_0011A",
+   "bloco": 22
+  },
+  {
+   "t": 5.8,
+   "cena": "_GSEN_0011A",
+   "bloco": 23
+  },
+  {
+   "t": 7.9,
+   "cena": "_GSEN_0011A",
+   "bloco": 29
+  },
+  {
+   "t": 8.9,
+   "cena": "_GSEN_0011A",
+   "bloco": 33
+  },
+  {
+   "t": 10.5,
+   "cena": "_GSEN_0011A",
+   "bloco": 34
+  },
+  {
+   "t": 12.6,
+   "cena": "_GSEN_0011A",
+   "bloco": 40
+  },
+  {
+   "t": 14.1,
+   "cena": "_GSEN_0011A",
+   "bloco": 43
+  },
+  {
+   "t": 15.2,
+   "cena": "_GSEN_0011A",
+   "bloco": 46
+  },
+  {
+   "t": 18.6,
+   "cena": "_GSEN_0011A",
+   "bloco": 51
+  },
+  {
+   "t": 20.4,
+   "cena": "_GSEN_0011A",
+   "bloco": 55
+  },
+  {
+   "t": 22.0,
+   "cena": "_GSEN_0011A",
+   "bloco": 60
+  },
+  {
+   "t": 23.1,
+   "cena": "_GSEN_0011A",
+   "bloco": 61
+  },
+  {
+   "t": 25.1,
+   "cena": "_GSEN_0011A",
+   "bloco": 67
+  },
+  {
+   "t": 26.4,
+   "cena": "_GSEN_0011A",
+   "bloco": 68
+  },
+  {
+   "t": 27.9,
+   "cena": "_GSEN_0011A",
+   "bloco": 70
+  },
+  {
+   "t": 29.5,
+   "cena": "_GSEN_0011A",
+   "bloco": 71
+  },
+  {
+   "t": 31.6,
+   "cena": "_GSEN_0011A",
+   "bloco": 77
+  },
+  {
+   "t": 32.9,
+   "cena": "_GSEN_0011A",
+   "bloco": 79
+  },
+  {
+   "t": 34.7,
+   "cena": "_GSEN_0011A",
+   "bloco": 85
+  },
+  {
+   "t": 36.0,
+   "cena": "_GSEN_0011A",
+   "bloco": 86
+  },
+  {
+   "t": 37.5,
+   "cena": "_GSEN_0011A",
+   "bloco": 88
+  },
+  {
+   "t": 39.1,
+   "cena": "_GSEN_0011A",
+   "bloco": 89
+  },
+  {
+   "t": 40.7,
+   "cena": "_GSEN_0011A",
+   "bloco": 90
+  },
+  {
+   "t": 42.2,
+   "cena": "_GSEN_0011A",
+   "bloco": 92
+  },
+  {
+   "t": 43.8,
+   "cena": "_GSEN_0011A",
+   "bloco": 93
+  },
+  {
+   "t": 45.9,
+   "cena": "_GSEN_0011A",
+   "bloco": 99
+  },
+  {
+   "t": 47.4,
+   "cena": "_GSEN_0011A",
+   "bloco": 104
+  },
+  {
+   "t": 48.5,
+   "cena": "_GSEN_0011A",
+   "bloco": 105
+  },
+  {
+   "t": 50.5,
+   "cena": "_GSEN_0011A",
+   "bloco": 114
+  },
+  {
+   "t": 51.6,
+   "cena": "_GSEN_0011A",
+   "bloco": 115
+  },
+  {
+   "t": 53.2,
+   "cena": "_GSEN_0011A",
+   "bloco": 116
+  },
+  {
+   "t": 55.2,
+   "cena": "_GSEN_0011A",
+   "bloco": 122
+  },
+  {
+   "t": 56.3,
+   "cena": "_GSEN_0011A",
+   "bloco": 123
+  },
+  {
+   "t": 57.9,
+   "cena": "_GSEN_0011A",
+   "bloco": 124
+  },
+  {
+   "t": 59.4,
+   "cena": "_GSEN_0011A",
+   "bloco": 126
+  },
+  {
+   "t": 61.0,
+   "cena": "_GSEN_0011A",
+   "bloco": 127
+  },
+  {
+   "t": 62.5,
+   "cena": "_GSEN_0011A",
+   "bloco": 129
+  },
+  {
+   "t": 64.1,
+   "cena": "_GSEN_0011A",
+   "bloco": 130
+  },
+  {
+   "t": 66.7,
+   "cena": "_GSEN_0011A",
+   "bloco": 139
+  },
+  {
+   "t": 68.0,
+   "cena": "_GSEN_0011A",
+   "bloco": 140
+  },
+  {
+   "t": 72.0,
+   "cena": "_GSEN_0011A",
+   "bloco": 161
+  },
+  {
+   "t": 73.5,
+   "cena": "_GSEN_0011A",
+   "bloco": 163
+  },
+  {
+   "t": 76.1,
+   "cena": "_GSEN_0011A",
+   "bloco": 173
+  },
+  {
+   "t": 86.8,
+   "cena": "_GSEN_0011A",
+   "bloco": 174
+  },
+  {
+   "t": 93.4,
+   "cena": "_GSEN_0011A",
+   "bloco": 175
+  },
+  {
+   "t": 100.0,
+   "cena": "_GSEN_0011A",
+   "bloco": 180
+  },
+  {
+   "t": 108.0,
+   "cena": "_GSEN_0011A",
+   "bloco": 181
+  },
+  {
+   "t": 114.1,
+   "cena": "_GSEN_0011A",
+   "bloco": 190
+  },
+  {
+   "t": 120.3,
+   "cena": "_GSEN_0011A",
+   "bloco": 191
+  },
+  {
+   "t": 127.0,
+   "cena": "_GSEN_0011A",
+   "bloco": 198
+  },
+  {
+   "t": 128.1,
+   "cena": "_GSEN_0011A",
+   "bloco": 199
+  },
+  {
+   "t": 130.2,
+   "cena": "_GSEN_0011A",
+   "bloco": 205
+  },
+  {
+   "t": 131.2,
+   "cena": "_GSEN_0011A",
+   "bloco": 206
+  },
+  {
+   "t": 133.3,
+   "cena": "_GSEN_0011A",
+   "bloco": 212
+  },
+  {
+   "t": 134.4,
+   "cena": "_GSEN_0011A",
+   "bloco": 213
+  },
+  {
+   "t": 136.4,
+   "cena": "_GSEN_0011A",
+   "bloco": 219
+  },
+  {
+   "t": 137.5,
+   "cena": "_GSEN_0011A",
+   "bloco": 220
+  },
+  {
+   "t": 139.6,
+   "cena": "_GSEN_0011A",
+   "bloco": 226
+  },
+  {
+   "t": 141.1,
+   "cena": "_GSEN_0011A",
+   "bloco": 230
+  },
+  {
+   "t": 142.2,
+   "cena": "_GSEN_0011A",
+   "bloco": 231
+  },
+  {
+   "t": 143.8,
+   "cena": "_GSEN_0011A",
+   "bloco": 232
+  },
+  {
+   "t": 145.3,
+   "cena": "_GSEN_0011A",
+   "bloco": 233
+  },
+  {
+   "t": 147.9,
+   "cena": "_GSEN_0011A",
+   "bloco": 241
+  },
+  {
+   "t": 149.2,
+   "cena": "_GSEN_0011A",
+   "bloco": 243
+  },
+  {
+   "t": 151.3,
+   "cena": "_GSEN_0011A",
+   "bloco": 246
+  },
+  {
+   "t": 152.4,
+   "cena": "_GSEN_0011A",
+   "bloco": 248
+  },
+  {
+   "t": 153.9,
+   "cena": "_GSEN_0011A",
+   "bloco": 249
+  },
+  {
+   "t": 155.7,
+   "cena": "_GSEN_0011A",
+   "bloco": 252
+  },
+  {
+   "t": 157.5,
+   "cena": "_GSEN_0011A",
+   "bloco": 258
+  },
+  {
+   "t": 158.6,
+   "cena": "_GSEN_0011A",
+   "bloco": 259
+  },
+  {
+   "t": 160.2,
+   "cena": "_GSEN_0011A",
+   "bloco": 261
+  },
+  {
+   "t": 162.2,
+   "cena": "_GSEN_0011A",
+   "bloco": 264
+  },
+  {
+   "t": 163.3,
+   "cena": "_GSEN_0011A",
+   "bloco": 265
+  },
+  {
+   "t": 164.9,
+   "cena": "_GSEN_0011A",
+   "bloco": 266
+  },
+  {
+   "t": 166.7,
+   "cena": "_GSEN_0011A",
+   "bloco": 268
+  },
+  {
+   "t": 168.5,
+   "cena": "_GSEN_0011A",
+   "bloco": 273
+  },
+  {
+   "t": 170.1,
+   "cena": "_GSEN_0011A",
+   "bloco": 279
+  },
+  {
+   "t": 182.7,
+   "cena": "_GSEN_0011A",
+   "bloco": 280
+  },
+  {
+   "t": 189.8,
+   "cena": "_GSEN_0011A",
+   "bloco": 281
+  },
+  {
+   "t": 194.6,
+   "cena": "_GSEN_0011A",
+   "bloco": 282
+  },
+  {
+   "t": 202.1,
+   "cena": "_GSEN_0011A",
+   "bloco": 318
+  },
+  {
+   "t": 206.9,
+   "cena": "_GSEN_0011A",
+   "bloco": 332
+  },
+  {
+   "t": 208.0,
+   "cena": "_GSEN_0011A",
+   "bloco": 333
+  },
+  {
+   "t": 209.5,
+   "cena": "_GSEN_0011A",
+   "bloco": 334
+  },
+  {
+   "t": 211.6,
+   "cena": "_GSEN_0011A",
+   "bloco": 340
+  },
+  {
+   "t": 212.6,
+   "cena": "_GSEN_0011A",
+   "bloco": 341
+  },
+  {
+   "t": 214.2,
+   "cena": "_GSEN_0011A",
+   "bloco": 343
+  },
+  {
+   "t": 215.8,
+   "cena": "_GSEN_0011A",
+   "bloco": 345
+  },
+  {
+   "t": 217.4,
+   "cena": "_GSEN_0011A",
+   "bloco": 347
+  },
+  {
+   "t": 219.7,
+   "cena": "_GSEN_0011A",
+   "bloco": 353
+  },
+  {
+   "t": 221.3,
+   "cena": "_GSEN_0011A",
+   "bloco": 355
+  },
+  {
+   "t": 222.8,
+   "cena": "_GSEN_0011A",
+   "bloco": 357
+  },
+  {
+   "t": 224.4,
+   "cena": "_GSEN_0011A",
+   "bloco": 358
+  },
+  {
+   "t": 226.0,
+   "cena": "_GSEN_0011A",
+   "bloco": 360
+  },
+  {
+   "t": 227.5,
+   "cena": "_GSEN_0011A",
+   "bloco": 362
+  },
+  {
+   "t": 229.1,
+   "cena": "_GSEN_0011A",
+   "bloco": 363
+  },
+  {
+   "t": 230.7,
+   "cena": "_GSEN_0011A",
+   "bloco": 364
+  },
+  {
+   "t": 232.2,
+   "cena": "_GSEN_0011A",
+   "bloco": 366
+  },
+  {
+   "t": 233.8,
+   "cena": "_GSEN_0011A",
+   "bloco": 367
+  },
+  {
+   "t": 235.4,
+   "cena": "_GSEN_0011A",
+   "bloco": 369
+  },
+  {
+   "t": 236.9,
+   "cena": "_GSEN_0011A",
+   "bloco": 370
+  },
+  {
+   "t": 238.5,
+   "cena": "_GSEN_0011A",
+   "bloco": 371
+  },
+  {
+   "t": 240.5,
+   "cena": "_GSEN_0011A",
+   "bloco": 377
+  },
+  {
+   "t": 241.6,
+   "cena": "_GSEN_0011A",
+   "bloco": 379
+  },
+  {
+   "t": 243.2,
+   "cena": "_GSEN_0011A",
+   "bloco": 380
+  },
+  {
+   "t": 244.7,
+   "cena": "_GSEN_0011A",
+   "bloco": 381
+  },
+  {
+   "t": 246.3,
+   "cena": "_GSEN_0011A",
+   "bloco": 382
+  },
+  {
+   "t": 248.7,
+   "cena": "_GSEN_0011A",
+   "bloco": 388
+  },
+  {
+   "t": 250.2,
+   "cena": "_GSEN_0011A",
+   "bloco": 389
+  },
+  {
+   "t": 251.8,
+   "cena": "_GSEN_0011A",
+   "bloco": 390
+  },
+  {
+   "t": 253.4,
+   "cena": "_GSEN_0011A",
+   "bloco": 391
+  },
+  {
+   "t": 257.8,
+   "cena": "_GSEN_0011A",
+   "bloco": 402
+  },
+  {
+   "t": 259.6,
+   "cena": "_GSEN_0011A",
+   "bloco": 403
+  },
+  {
+   "t": 262.0,
+   "cena": "_GSEN_0011A",
+   "bloco": 408
+  },
+  {
+   "t": 263.6,
+   "cena": "_GSEN_0011A",
+   "bloco": 410
+  },
+  {
+   "t": 265.2,
+   "cena": "_GSEN_0011A",
+   "bloco": 411
+  },
+  {
+   "t": 266.7,
+   "cena": "_GSEN_0011A",
+   "bloco": 412
+  },
+  {
+   "t": 268.8,
+   "cena": "_GSEN_0011A",
+   "bloco": 418
+  },
+  {
+   "t": 269.9,
+   "cena": "_GSEN_0011A",
+   "bloco": 419
+  },
+  {
+   "t": 272.4,
+   "cena": "_GSEN_0011A",
+   "bloco": 425
+  },
+  {
+   "t": 274.0,
+   "cena": "_GSEN_0011A",
+   "bloco": 426
+  },
+  {
+   "t": 275.5,
+   "cena": "_GSEN_0011A",
+   "bloco": 428
+  },
+  {
+   "t": 279.2,
+   "cena": "_GSEN_0011A",
+   "bloco": 438
+  },
+  {
+   "t": 282.3,
+   "cena": "_GSEN_0012A",
+   "bloco": 1
+  },
+  {
+   "t": 283.9,
+   "cena": "_GSEN_0012A",
+   "bloco": 13
+  },
+  {
+   "t": 285.0,
+   "cena": "_GSEN_0012A",
+   "bloco": 14
+  },
+  {
+   "t": 286.6,
+   "cena": "_GSEN_0012A",
+   "bloco": 15
+  },
+  {
+   "t": 288.6,
+   "cena": "_GSEN_0012A",
+   "bloco": 21
+  },
+  {
+   "t": 289.7,
+   "cena": "_GSEN_0012A",
+   "bloco": 22
+  },
+  {
+   "t": 291.3,
+   "cena": "_GSEN_0012A",
+   "bloco": 24
+  },
+  {
+   "t": 292.8,
+   "cena": "_GSEN_0012A",
+   "bloco": 25
+  },
+  {
+   "t": 294.9,
+   "cena": "_GSEN_0012A",
+   "bloco": 31
+  },
+  {
+   "t": 296.0,
+   "cena": "_GSEN_0012A",
+   "bloco": 33
+  },
+  {
+   "t": 297.5,
+   "cena": "_GSEN_0012A",
+   "bloco": 34
+  },
+  {
+   "t": 299.1,
+   "cena": "_GSEN_0012A",
+   "bloco": 35
+  },
+  {
+   "t": 301.1,
+   "cena": "_GSEN_0012A",
+   "bloco": 41
+  },
+  {
+   "t": 302.2,
+   "cena": "_GSEN_0012A",
+   "bloco": 42
+  },
+  {
+   "t": 303.8,
+   "cena": "_GSEN_0012A",
+   "bloco": 43
+  },
+  {
+   "t": 305.3,
+   "cena": "_GSEN_0012A",
+   "bloco": 45
+  },
+  {
+   "t": 306.9,
+   "cena": "_GSEN_0012A",
+   "bloco": 46
+  },
+  {
+   "t": 308.5,
+   "cena": "_GSEN_0012A",
+   "bloco": 48
+  },
+  {
+   "t": 310.0,
+   "cena": "_GSEN_0012A",
+   "bloco": 49
+  },
+  {
+   "t": 312.1,
+   "cena": "_GSEN_0012A",
+   "bloco": 55
+  },
+  {
+   "t": 315.2,
+   "cena": "_GSEN_0012A",
+   "bloco": 67
+  },
+  {
+   "t": 316.3,
+   "cena": "_GSEN_0012A",
+   "bloco": 68
+  },
+  {
+   "t": 318.1,
+   "cena": "_GSEN_0012A",
+   "bloco": 70
+  },
+  {
+   "t": 319.4,
+   "cena": "_GSEN_0012A",
+   "bloco": 71
+  },
+  {
+   "t": 321.0,
+   "cena": "_GSEN_0012A",
+   "bloco": 72
+  },
+  {
+   "t": 322.6,
+   "cena": "_GSEN_0012A",
+   "bloco": 73
+  },
+  {
+   "t": 324.1,
+   "cena": "_GSEN_0012A",
+   "bloco": 74
+  },
+  {
+   "t": 325.7,
+   "cena": "_GSEN_0012A",
+   "bloco": 75
+  },
+  {
+   "t": 327.3,
+   "cena": "_GSEN_0012A",
+   "bloco": 76
+  },
+  {
+   "t": 328.8,
+   "cena": "_GSEN_0012A",
+   "bloco": 77
+  },
+  {
+   "t": 330.4,
+   "cena": "_GSEN_0012A",
+   "bloco": 78
+  },
+  {
+   "t": 332.0,
+   "cena": "_GSEN_0012A",
+   "bloco": 79
+  },
+  {
+   "t": 333.5,
+   "cena": "_GSEN_0012A",
+   "bloco": 80
+  },
+  {
+   "t": 335.1,
+   "cena": "_GSEN_0012A",
+   "bloco": 81
+  },
+  {
+   "t": 336.7,
+   "cena": "_GSEN_0012A",
+   "bloco": 82
+  },
+  {
+   "t": 338.2,
+   "cena": "_GSEN_0012A",
+   "bloco": 83
+  },
+  {
+   "t": 339.8,
+   "cena": "_GSEN_0012A",
+   "bloco": 84
+  },
+  {
+   "t": 341.4,
+   "cena": "_GSEN_0012A",
+   "bloco": 85
+  },
+  {
+   "t": 342.9,
+   "cena": "_GSEN_0012A",
+   "bloco": 86
+  },
+  {
+   "t": 344.5,
+   "cena": "_GSEN_0012A",
+   "bloco": 87
+  },
+  {
+   "t": 346.1,
+   "cena": "_GSEN_0012A",
+   "bloco": 88
+  },
+  {
+   "t": 347.6,
+   "cena": "_GSEN_0012A",
+   "bloco": 89
+  },
+  {
+   "t": 349.2,
+   "cena": "_GSEN_0012A",
+   "bloco": 90
+  },
+  {
+   "t": 357.2,
+   "cena": "_GSEN_0012A",
+   "bloco": 93
+  },
+  {
+   "t": 367.5,
+   "cena": "_GSEN_0012A",
+   "bloco": 94
+  },
+  {
+   "t": 375.6,
+   "cena": "_GSEN_0012A",
+   "bloco": 95
+  },
+  {
+   "t": 380.4,
+   "cena": "_GSEN_0012A",
+   "bloco": 96
+  },
+  {
+   "t": 387.5,
+   "cena": "_GSEN_0012A",
+   "bloco": 97
+  },
+  {
+   "t": 395.1,
+   "cena": "_GSEN_0012A",
+   "bloco": 98
+  },
+  {
+   "t": 402.3,
+   "cena": "_GSEN_0012A",
+   "bloco": 99
+  },
+  {
+   "t": 403.6,
+   "cena": "_GSEN_0012A",
+   "bloco": 100
+  },
+  {
+   "t": 405.1,
+   "cena": "_GSEN_0012A",
+   "bloco": 101
+  },
+  {
+   "t": 406.7,
+   "cena": "_GSEN_0012A",
+   "bloco": 105
+  },
+  {
+   "t": 408.3,
+   "cena": "_GSEN_0012A",
+   "bloco": 106
+  },
+  {
+   "t": 409.8,
+   "cena": "_GSEN_0012A",
+   "bloco": 110
+  },
+  {
+   "t": 411.4,
+   "cena": "_GSEN_0012A",
+   "bloco": 111
+  },
+  {
+   "t": 413.0,
+   "cena": "_GSEN_0012A",
+   "bloco": 112
+  },
+  {
+   "t": 415.6,
+   "cena": "_GSEN_0012A",
+   "bloco": 116
+  },
+  {
+   "t": 416.9,
+   "cena": "_GSEN_0012A",
+   "bloco": 117
+  },
+  {
+   "t": 418.5,
+   "cena": "_GSEN_0012A",
+   "bloco": 118
+  },
+  {
+   "t": 420.0,
+   "cena": "_GSEN_0012A",
+   "bloco": 119
+  },
+  {
+   "t": 421.6,
+   "cena": "_GSEN_0012A",
+   "bloco": 122
+  },
+  {
+   "t": 423.2,
+   "cena": "_GSEN_0012A",
+   "bloco": 123
+  },
+  {
+   "t": 424.8,
+   "cena": "_GSEN_0012A",
+   "bloco": 124
+  },
+  {
+   "t": 426.3,
+   "cena": "_GSEN_0012A",
+   "bloco": 125
+  },
+  {
+   "t": 431.0,
+   "cena": "_GSEN_0012A",
+   "bloco": 138
+  },
+  {
+   "t": 433.6,
+   "cena": "_GSEN_0012A",
+   "bloco": 140
+  },
+  {
+   "t": 435.6,
+   "cena": "_GSEN_0012A",
+   "bloco": 148
+  },
+  {
+   "t": 436.7,
+   "cena": "_GSEN_0012A",
+   "bloco": 149
+  },
+  {
+   "t": 439.1,
+   "cena": "_GSEN_0012A",
+   "bloco": 151
+  },
+  {
+   "t": 440.6,
+   "cena": "_GSEN_0012A",
+   "bloco": 152
+  },
+  {
+   "t": 444.1,
+   "cena": "_GSEN_0013T",
+   "bloco": 1
+  },
+  {
+   "t": 446.2,
+   "cena": "_GSEN_0013T",
+   "bloco": 24
+  },
+  {
+   "t": 447.7,
+   "cena": "_GSEN_0013T",
+   "bloco": 25
+  },
+  {
+   "t": 449.3,
+   "cena": "_GSEN_0013T",
+   "bloco": 28
+  },
+  {
+   "t": 450.9,
+   "cena": "_GSEN_0013T",
+   "bloco": 30
+  },
+  {
+   "t": 452.4,
+   "cena": "_GSEN_0013T",
+   "bloco": 31
+  },
+  {
+   "t": 454.0,
+   "cena": "_GSEN_0013T",
+   "bloco": 34
+  },
+  {
+   "t": 460.5,
+   "cena": "_GSEN_0013T",
+   "bloco": 51
+  },
+  {
+   "t": 461.7,
+   "cena": "_GSEN_0013T",
+   "bloco": 54
+  },
+  {
+   "t": 463.6,
+   "cena": "_GSEN_0013T",
+   "bloco": 55
+  },
+  {
+   "t": 465.2,
+   "cena": "_GSEN_0013T",
+   "bloco": 58
+  },
+  {
+   "t": 466.7,
+   "cena": "_GSEN_0013T",
+   "bloco": 59
+  },
+  {
+   "t": 468.3,
+   "cena": "_GSEN_0013T",
+   "bloco": 62
+  },
+  {
+   "t": 469.9,
+   "cena": "_GSEN_0013T",
+   "bloco": 63
+  },
+  {
+   "t": 471.4,
+   "cena": "_GSEN_0013T",
+   "bloco": 65
+  },
+  {
+   "t": 473.0,
+   "cena": "_GSEN_0013T",
+   "bloco": 66
+  },
+  {
+   "t": 474.6,
+   "cena": "_GSEN_0013T",
+   "bloco": 69
+  },
+  {
+   "t": 476.1,
+   "cena": "_GSEN_0013T",
+   "bloco": 70
+  },
+  {
+   "t": 477.7,
+   "cena": "_GSEN_0013T",
+   "bloco": 72
+  },
+  {
+   "t": 478.5,
+   "cena": "_GSEN_0013T",
+   "bloco": 73
+  },
+  {
+   "t": 480.1,
+   "cena": "_GSEN_0013T",
+   "bloco": 76
+  },
+  {
+   "t": 481.6,
+   "cena": "_GSEN_0013T",
+   "bloco": 78
+  },
+  {
+   "t": 483.2,
+   "cena": "_GSEN_0013T",
+   "bloco": 80
+  },
+  {
+   "t": 484.8,
+   "cena": "_GSEN_0013T",
+   "bloco": 81
+  },
+  {
+   "t": 486.5,
+   "cena": "_GSEN_0013T",
+   "bloco": 82
+  },
+  {
+   "t": 488.1,
+   "cena": "_GSEN_0013T",
+   "bloco": 84
+  },
+  {
+   "t": 489.7,
+   "cena": "_GSEN_0013T",
+   "bloco": 85
+  },
+  {
+   "t": 491.4,
+   "cena": "_GSEN_0013T",
+   "bloco": 86
+  },
+  {
+   "t": 493.0,
+   "cena": "_GSEN_0013T",
+   "bloco": 88
+  },
+  {
+   "t": 500.1,
+   "cena": "_GSEN_0013T",
+   "bloco": 99
+  },
+  {
+   "t": 501.6,
+   "cena": "_GSEN_0013T",
+   "bloco": 100
+  },
+  {
+   "t": 503.2,
+   "cena": "_GSEN_0013T",
+   "bloco": 101
+  },
+  {
+   "t": 504.8,
+   "cena": "_GSEN_0013T",
+   "bloco": 102
+  },
+  {
+   "t": 506.3,
+   "cena": "_GSEN_0013T",
+   "bloco": 103
+  },
+  {
+   "t": 507.9,
+   "cena": "_GSEN_0013T",
+   "bloco": 105
+  },
+  {
+   "t": 509.5,
+   "cena": "_GSEN_0013T",
+   "bloco": 106
+  },
+  {
+   "t": 511.0,
+   "cena": "_GSEN_0013T",
+   "bloco": 107
+  },
+  {
+   "t": 512.6,
+   "cena": "_GSEN_0013T",
+   "bloco": 110
+  },
+  {
+   "t": 514.2,
+   "cena": "_GSEN_0013T",
+   "bloco": 111
+  },
+  {
+   "t": 515.7,
+   "cena": "_GSEN_0013T",
+   "bloco": 113
+  },
+  {
+   "t": 523.7,
+   "cena": "_GSEN_0013T",
+   "bloco": 114
+  },
+  {
+   "t": 526.0,
+   "cena": "_GSEN_0013T",
+   "bloco": 117
+  },
+  {
+   "t": 533.8,
+   "cena": "_GSEN_0013T",
+   "bloco": 120
+  },
+  {
+   "t": 536.6,
+   "cena": "_GSEN_0013T",
+   "bloco": 123
+  },
+  {
+   "t": 540.7,
+   "cena": "_GSEN_0013T",
+   "bloco": 124
+  },
+  {
+   "t": 550.4,
+   "cena": "_GSEN_0013T",
+   "bloco": 125
+  },
+  {
+   "t": 555.5,
+   "cena": "_GSEN_0013T",
+   "bloco": 127
+  },
+  {
+   "t": 567.0,
+   "cena": "_GSEN_0013T",
+   "bloco": 128
+  },
+  {
+   "t": 571.6,
+   "cena": "_GSEN_0013T",
+   "bloco": 129
+  },
+  {
+   "t": 577.6,
+   "cena": "_GSEN_0013T",
+   "bloco": 131
+  },
+  {
+   "t": 582.7,
+   "cena": "_GSEN_0013T",
+   "bloco": 143
+  }
+ ],
+ "icones": [
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 173,
+   "esq": 312,
+   "dir": 0,
+   "janela_1301": 172
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 174,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": 172
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 175,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": 172
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 180,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 181,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 190,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 191,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 279,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 280,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 281,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0011A",
+   "bloco": 282,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0012A",
+   "bloco": 90,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0012A",
+   "bloco": 93,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0012A",
+   "bloco": 94,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0012A",
+   "bloco": 95,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0012A",
+   "bloco": 96,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0012A",
+   "bloco": 97,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0012A",
+   "bloco": 98,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "fim": "ate",
+ "duracao_s": 582.7
+}

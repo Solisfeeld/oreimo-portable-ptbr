@@ -1,0 +1,28 @@
+[ERR] G1 mesma árvore de arquivos internos da ISO base — 5222 arquivos internos
+[OK ] G2 todo GIM abre e decodifica — 13803 texturas; {5: 13801, 3: 2}
+[ERR] G3 mesmas dimensões e formato do JP — 1193 comparadas; 12610 sem par no JP; ['/image_block/game_sharing/bd_mclear.gim: JP (256, 88, 5) × PT (256, 104, 5)', '/image_block/game_sharing/bd_mcomp.gim: JP (256, 88, 5) × PT (256, 104, 5)', '/image_block/game_sharing/bd_mlost.gim: JP (256, 88, 5) × PT (256, 104, 5)']
+     diferentes do EN por tipo: {'gz': 269, 'hca': 414, '(sem extensão)': 1030, 'gim': 2293, 'mtn': 381, 'obj.gz': 269, 'gim.gz': 54, 'moc': 20, 'txt': 22, 'dat': 1}
+[ERR] G4 só imagens, scripts e tabelas mudaram — 4753 arquivos internos; ['/script/_FAYA_0022A/004script_se/SE071.hca', '/script/_CKUR_0019A/004script_se', '/script/_EMAN_0024A/000/003image_tukkomi']
+[ERR] A1 bgm.awb idêntico ao JP e ao EN — 91,392,162 bytes
+[ERR] A1 comment.awb idêntico ao JP e ao EN — 47,261,436 bytes
+[ERR] A1 music.awb idêntico ao JP e ao EN — 86,557,736 bytes
+[ERR] A1 se.awb idêntico ao JP e ao EN — 20,077,386 bytes
+[ERR] A1 voice.awb idêntico ao JP e ao EN — 794,486,866 bytes
+[ERR] A2 HCA internos idênticos ao JP e ao EN — 475 arquivos
+[ERR] A3 OIP_OP.pmf idêntico ao JP 
+Traceback (most recent call last):
+  File "/home/mike/Documentos/Oreimo/testes/verificar_recursos_finais.py", line 266, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/mike/Documentos/Oreimo/testes/verificar_recursos_finais.py", line 217, in main
+    a, j = (isofs.read_file(str(i), f"{USR}{nome}.pmf") for i in (iso, JP))
+    ^^^^
+  File "/home/mike/Documentos/Oreimo/testes/verificar_recursos_finais.py", line 217, in <genexpr>
+    a, j = (isofs.read_file(str(i), f"{USR}{nome}.pmf") for i in (iso, JP))
+            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mike/Documentos/Oreimo/ferramentas/isofs.py", line 37, in read_file
+    e = find(iso_path, inner)
+  File "/home/mike/Documentos/Oreimo/ferramentas/isofs.py", line 33, in find
+    raise FileNotFoundError(f"{inner} não está em {iso_path}")
+FileNotFoundError: /PSP_GAME/USRDIR/OIP_ED.pmf não está em build/iso_teste/Oreimo_D2_teste_ORN149_22NOV_ap.iso
+saida 1

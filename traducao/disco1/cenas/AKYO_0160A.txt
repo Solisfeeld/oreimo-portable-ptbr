@@ -1,0 +1,204 @@
+# CENA AKYO_0160A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 逗留所にて
+EN: At the inn
+HB: Na pousada
+ES: En la posada
+PT: Na hospedaria
+ST: ok
+
+@17 fala id=5930 locutor=京介 alinh=id
+JP: やっと着いたな。ここが俺たちが泊まる旅館か？
+EN: Kyousuke「We're finally here. So this is the inn we're lodging＿at?」
+HB: Kyousuke「Finalmente chegamos. Então esta é a pousada em＿que estamos hospedados?」
+ES: 「Finalmente llegamos. ¿Así que esta es la posada＿donde nos alojamos?」
+PT: Finalmente chegamos. É nesta hospedaria que a gente vai ficar?
+ST: ok
+
+@18 narracao id=6735 alinh=id
+JP: そんなこんなで修学旅行一日目は終了
+EN: With that, the first day of the school trip comes to＿an end.
+HB: Com isso, o primeiro dia da viagem escolar chega＿ao fim.
+ES: Con eso, el primer día del viaje escolar llega a＿su fin.
+PT: E assim terminou o primeiro dia da viagem escolar.
+ST: ok
+
+@19 narracao id=6736 alinh=id
+JP: 俺たちは三条通りにある旅館へとようやく到着した
+EN: We finally reached the hotel on 3rd Street.
+HB: Finalmente chegamos ao hotel na 3ª Rua.
+ES: Finalmente llegamos al hotel en la calle 3.
+PT: Finalmente chegamos à hospedaria na rua Sanjo.
+ST: ok
+
+@20 fala id=5931 locutor=京介 alinh=id
+JP: あー疲れた、歩きすぎて腰が痛てえ
+EN: Kyousuke「Ah... I'm exhausted. My waist hurts after walking so＿much.」
+HB: Kyousuke「Ah... estou exausto. Minha cintura dói de tanto＿andar.」
+ES: 「Ah... Estoy agotado. Me duele la cintura＿después de caminar tanto.」
+PT: Ah, que cansaço, andei tanto que tô com dor nas costas.
+ST: ok
+
+@22 fala id=15705 locutor=麻奈実 alinh=id
+JP: お爺さん大丈夫？　まだまだ一日目だよ？
+EN: Manami「Are you all right, Grandpa? This is just the first＿day～」
+HB: Manami「Você está bem, vovô? Este é apenas o primeiro dia～」
+ES: 「¿Estás bien, Abuelito? Esto es solo el primer＿día～」
+PT: Tá tudo bem, vovô? Ainda é só o primeiro dia, viu?
+ST: ok
+
+@23 fala id=5932 locutor=京介 alinh=id
+JP: やかましい
+EN: Kyousuke「You're noisy.」
+HB: Kyousuke「Você é barulhenta.」
+ES: 「Eres ruidosa.」
+PT: Cala a boca.
+ST: ok
+
+@35 fala id=0 locutor=？？？ alinh=id
+JP: おっ、お二人さん。やっと帰ってきたな
+EN: ???「Ah, both of you are finally back.」
+HB: ???「Ah, vocês dois estão finalmente de volta.」
+ES: 「Ah, ambos finalmente regresaron.」
+PT: Opa, o casalzinho. Finalmente voltaram, hein.
+NT: お二人さん: tom de provocação ('o casal').
+ST: ok
+
+@36 fala id=5933 locutor=京介 alinh=id
+JP: 赤城、おまえな
+EN: Kyousuke「Akagi, you...」
+HB: Kyousuke「Akagi, você...」
+ES: 「Akagi, tú...」
+PT: Akagi, seu...
+ST: ok
+
+@38 fala id=1 locutor=赤城 alinh=id
+JP: おっと、感謝はいらないぜ？
+EN: Akagi「Oh, you don't have to thank me.」
+HB: Akagi「Ah, não precisa me agradecer.」
+ES: 「Oh, no tienes que agradecerme.」
+PT: Opa, não precisa agradecer, viu?
+ST: ok
+
+@39 narracao id=6737 alinh=id
+JP: こいつは赤城浩平。俺のクラスメイトで、同じ学校の一年に妹がいる
+EN: This guy is Akagi Kouhei. He is my classmate and he＿has a younger sister in the first year in our school.
+HB: Esse cara é Akagi Kouhei. Ele é meu colega de＿classe e tem uma irmã mais nova no primeiro ano＿em nossa escola.
+ES: Este tipo es Akagi Kouhei. Es mi compañero＿de clase y tiene una hermana menor en primer año＿de nuestra escuela.
+PT: Este é Akagi Kouhei. Meu colega de classe, que tem uma irmã mais nova no primeiro ano do nosso colégio.
+ST: ok
+
+@40 narracao id=6738 alinh=id
+JP: 俺と同じ妹を持つ『兄貴』ってわけだ
+EN: So he's also an "elder brother".
+HB: Então ele também é um "irmão mais velho".
+ES: Así que también es un «hermano mayor».
+PT: Ou seja, um "irmão mais velho" que, como eu, tem uma irmã.
+ST: ok
+
+@46 fala id=2 locutor=赤城 alinh=id
+JP: それじゃうちらの班、全員揃ったから旅館入ろうぜ
+EN: Akagi「Our members have all gathered now, so let's enter＿the inn.」
+HB: Akagi「Nossos membros estão todos reunidos agora, então＿vamos entrar na pousada.」
+ES: 「Todos nuestros miembros se han reunido ahora,＿así que entremos a la posada.」
+PT: Bom, o nosso grupo tá completo, então vamos entrar na hospedaria.
+ST: ok
+
+@64 narracao id=6739 alinh=id
+JP: 俺達は、荷物を部屋に置き、旅館のロビーでしばらくくつろいだ
+EN: I brought the luggage into the room and went to the＿lobby to take a break.
+HB: Trouxe a bagagem para o quarto e fui para o saguão＿fazer uma pausa.
+ES: Llevé el equipaje a la habitación y fui al lobby＿a tomar un descanso.
+PT: Deixamos a bagagem no quarto e ficamos um tempo relaxando no saguão da hospedaria.
+ST: ok
+
+@65 fala id=5934 locutor=京介 alinh=id
+JP: ふぅ……妹がいないとせいせいする……ぜ……
+EN: Kyousuke「Phew... I'm much more relaxed without my sister...」
+HB: Kyousuke「Ufa... estou bem mais tranquilo sem minha irmã...」
+ES: 「Phew... Estoy mucho más relajado sin＿mi hermana...」
+PT: Ufa... Sem a minha irmã é um alívio... viu...
+NT: Hesitação final mantida (ele não está tão aliviado assim).
+ST: ok
+
+@72 fala id=3 locutor=赤城 alinh=id
+JP: なあ高坂。夕飯まで時間あるみたいだから、旅館の中を探検しないか？
+EN: Akagi「Hey, Kousaka. There's still some time before dinner＿is ready, want to take a look around the inn?」
+HB: Akagi「Ei, Kousaka. Ainda há algum tempo antes do jantar＿estar pronto, quer dar uma olhada em volta da＿pousada?」
+ES: 「Oye, Kousaka. Todavía hay tiempo antes de＿que la cena esté lista, ¿quieres echar un vistazo a＿la posada?」
+PT: Ei, Kousaka. Parece que ainda falta um tempo pro jantar, que tal explorar a hospedaria?
+ST: ok
+
+@73 fala id=5935 locutor=京介 alinh=id
+JP: 少しはゆっくりさせてくれよ
+EN: Kyousuke「Let me take a break first!」
+HB: Kyousuke「Deixe-me fazer uma pausa primeiro!」
+ES: 「¡Déjame tomar un descanso primero!」
+PT: Me deixa descansar um pouco, vai.
+ST: ok
+
+@79 fala id=4 locutor=赤城 alinh=id
+JP: おいおい、青春はあっと言う間に過ぎるんだぜ？
+EN: Akagi「Hey hey, youth is gone before you can say it!」
+HB: Akagi「Ei, ei, a juventude se vai antes que você possa＿dizer isso!」
+ES: 「Hey hey, ¡la juventud se va antes de que puedas＿decirlo!」
+PT: Ei, ei, a juventude passa num piscar de olhos, sabia?
+ST: ok
+
+@95 fala id=5 locutor=赤城 alinh=id
+JP: それに俺、妹にお土産頼まれてんだわ
+EN: Akagi「Furthermore, there are souvenirs my sister asked＿me to get.」
+HB: Akagi「Além disso, há souvenires que minha irmã me pediu＿para comprar.」
+ES: 「Además, hay recuerdos que mi hermana＿me pidió conseguir.」
+PT: Além disso, minha irmã me pediu lembrancinhas.
+ST: ok
+
+@96 fala id=5936 locutor=京介 alinh=id
+JP: ああ、そういや俺も
+EN: Kyousuke「Ah, me too!」
+HB: Kyousuke「Ah, eu também!」
+ES: 「¡Ah, yo también!」
+PT: Ah, é mesmo, eu também.
+ST: ok
+
+@98 fala id=6 locutor=赤城 alinh=id
+JP: おまえもか
+EN: Akagi「You too, huh.」
+HB: Akagi「Você também, hein.」
+ES: 「Tú también, eh.」
+PT: Você também, é?
+ST: ok
+
+@104 fala id=7 locutor=赤城 alinh=id
+JP: せっかくだから、いまから一緒に売店行かね？
+EN: Akagi「It's rare that we come here, so let's go to the shops＿together?」
+HB: Akagi「É raro a gente vir aqui, então vamos juntos às＿lojas?」
+ES: 「Es raro que vengamos aquí, ¿así que vamos＿a las tiendas juntos?」
+PT: Já que é assim, vamos juntos na lojinha agora?
+ST: ok
+
+@105 fala id=5937 locutor=京介 alinh=id
+JP: 構わんぞ
+EN: Kyousuke「No problem.」
+HB: Kyousuke「Sem problemas.」
+ES: 「No hay problema.」
+PT: Por mim, tudo bem.
+ST: ok
+
+@106 fala id=5938 locutor=京介 alinh=id
+JP: ──確か、桐乃は生八つ橋とか言ってたよな……。それと……
+EN: Kyousuke「...I recall Kirino wanted some raw yatsuhashi... and...」
+HB: Kyousuke「...Lembro que Kirino queria um pouco de＿yatsuhashi cru... e...」
+ES: 「...Recuerdo que Kirino quería un poco＿de yatsuhashi crudo... y...」
+PT: —Se não me engano, a Kirino falou de yatsuhashi cru... E também...
+ST: ok
+
+@107 fala id=5939 locutor=京介 alinh=id
+JP: よし、行くか
+EN: Kyousuke「All right, let's go.」
+HB: Kyousuke「Tudo bem vamos lá.」
+ES: 「Está bien, vamos.」
+PT: Beleza, vamos.
+ST: ok

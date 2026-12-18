@@ -1,0 +1,181 @@
+# CENA BKIR_0023A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹がオタク趣味を否定するわけがない
+EN: Kirino Route · There's No Way My Little Sister Denies Her Otaku Hobby
+HB: Rota Kirino · De jeito nenhum minha irmã mais nova nega seu passatempo Otaku
+ES: Ruta de Kirino · Es Imposible Que Mi Hermanita Niega＿Su Afición Otaku
+PT: Rota Kirino · Não tem como minha irmã renegar o hobby otaku
+ST: ok
+
+@15 fala id=6564 locutor=京介 alinh=id
+JP: なぁ、俺が修学旅行に行ってる間に何があったんだよ？
+EN: Kyousuke「Hey, did something happen to you while I was on my＿school trip?」
+HB: Kyousuke「Ei, aconteceu alguma coisa com você enquanto eu＿estava na minha viagem escolar?」
+ES: 「Oye, ¿te pasó algo mientras estaba en mi viaje escolar?」
+PT: Escuta, o que aconteceu enquanto eu tava na viagem escolar?
+ST: ok
+
+@16 fala id=1946 locutor=桐乃 alinh=id
+JP: は？　なんであんたにそんなこと言わなきゃなんないの
+EN: Kirino「Huh? Why must I tell you about such a thing?」
+HB: Kirino「Hã? Por que devo te falar sobre isso?」
+ES: 「¿Huh? ¿Por qué debo contarte sobre algo así?」
+PT: Hã? Por que eu teria que te contar isso?
+ST: ok
+
+@17 fala id=6575 locutor=京介 alinh=id
+JP: これでもおまえのことを心配してるんだよ
+EN: Kyousuke「Even so, I'm still worried about you.」
+HB: Kyousuke「Mesmo assim, ainda estou preocupado com você.」
+ES: 「Aun así, todavía estoy preocupado por ti.」
+PT: Mesmo assim, eu tô preocupado com você.
+ST: ok
+
+@23 fala id=1947 locutor=桐乃 alinh=id
+JP: 今までほったらかしにしてたくせに、今さら兄貴ヅラ……？
+EN: Kirino「You've been neglecting me all this while and yet＿you're trying to act as an elder brother now?」
+HB: Kirino「Você tem me negligenciado todo esse tempo e ainda＿assim está tentando agir como um irmão mais velho＿agora?」
+ES: 「¿Me has estado descuidando todo este tiempo y ahora＿intentas actuar como hermano mayor?」
+PT: Você me deixou de lado esse tempo todo e agora vem dar uma de irmão mais velho...?
+NT: Eco da fala de Kirino no começo da série.
+ST: ok
+
+@24 narracao id=6868 alinh=id
+JP: ……この台詞、前に聞いたことあんな
+EN: ...These words, it feels as if I've heard them before.
+HB: ...Estas palavras, é como se eu já as tivesse ouvido＿antes.
+ES: ...Estas palabras, siento como si las hubiera escuchado antes.
+PT: ......Essa fala, eu já ouvi antes.
+ST: ok
+
+@25 narracao id=6869 alinh=id
+JP: でも最近の俺は、ほったらかしどころかひたすらに妹に干渉しまくってんぞ
+EN: However, I haven't been neglecting my little sister＿lately. Rather, it's more like I've been annoying her＿non-stop.
+HB: Entretanto, não tenho negligenciado minha irmãzinha＿ultimamente. Ao contrário, é mais como se eu a＿estivesse irritando sem parar.
+ES: Sin embargo, no he estado descuidando a mi hermanita＿últimamente. Más bien, es como si la estuviera molestando＿sin parar.
+PT: Mas, ultimamente, longe de deixar de lado, eu vivo me metendo na vida da minha irmã.
+ST: ok
+
+@26 narracao id=6870 alinh=id
+JP: ……なんだろう、この妙な感じ。俺の記憶と今の桐乃、大事な何かが噛み合っていない気がする
+EN: ...What's with this strange feeling? I feel as if there's＿something important out of place between the＿Kirino I remember and her current self.
+HB: ...O que há com esse sentimento estranho? Sinto como＿se houvesse algo importante fora de lugar entre a＿Kirino que me lembro e seu eu atual.
+ES: ...¿Qué es esta sensación extraña? Siento como si hubiera＿algo importante fuera de lugar entre la Kirino que recuerdo＿y su yo actual.
+PT: ......Que sensação estranha é essa? Parece que alguma coisa importante não bate entre a minha memória e a Kirino de agora.
+ST: ok
+
+@27 fala id=6586 locutor=京介 alinh=id
+JP: なぁ、もしおまえが俺の質問に答えられたら、俺はこのまま警察署に出頭してやったっていい
+EN: Kyousuke「Hey, if you answer my question, you can report me＿to the police if you want.」
+HB: Kyousuke「Ei, se você responder à minha pergunta, pode me＿denunciar à polícia, se quiser.」
+ES: 「Oye, si respondes mi pregunta, puedes denunciarme a＿la policía si quieres.」
+PT: Escuta, se você conseguir responder à minha pergunta, eu até me entrego na delegacia.
+NT: EN errou ('you can report me'); JP: eu me apresento à polícia (resposta à ameaça de polícia em BKIR_0020T).
+ST: ok
+
+@28 fala id=6597 locutor=京介 alinh=id
+JP: だから話してみろ。俺が修学旅行に行ってる間のことを、よ
+EN: Kyousuke「So let's talk. About what happened while I was on＿my school trip.」
+HB: Kyousuke「Então vamos conversar. Sobre o que aconteceu＿enquanto eu estava em minha viagem escolar.」
+ES: 「Así que hablemos. Sobre lo que pasó mientras estaba en＿mi viaje escolar.」
+PT: Então conta. O que aconteceu enquanto eu tava na viagem escolar.
+ST: ok
+
+@34 fala id=1948 locutor=桐乃 alinh=id
+JP: ──わかった。そこまで言うなら教えてあげる
+EN: Kirino「...I get it. I'll tell you since you've put it that way.」
+HB: Kirino「...Entendi. Eu vou te dizer, já que você colocou＿as coisas dessa maneira.」
+ES: 「...Entiendo. Te lo contaré ya que lo pusiste de esa manera.」
+PT: —Tá bom. Já que insiste tanto, eu conto.
+ST: ok
+
+@37 narracao id=6871 alinh=id
+JP: ……なんで、こいつ手帳なんて取り出してんだ？
+EN: ...Why did she take out her notebook?
+HB: ...Por que ela pegou seu caderno?
+ES: ...¿Por qué sacó su cuaderno?
+PT: ......Por que ela tá pegando uma agenda?
+ST: ok
+
+@38 fala id=1949 locutor=桐乃 alinh=id
+JP: えっと……７月１１日……は……学校の後、部活が終わって……モデル事務所で打ち合わせして……
+EN: Kirino「Let's see...July 11th...Yes... After school, when my＿club activities ended...I went to the modeling＿agency...」
+HB: Kirino「Vejamos... 11 de julho... Sim... Depois das aulas,＿quando as atividades do meu clube terminaram...＿Fui à agência de modelos...」
+ES: 「Déjame ver...11 de julio...Sí... Después de clases, cuando＿terminaron mis actividades del club...fui a la agencia＿de modelaje...」
+PT: Hum... dia 11 de julho... depois da aula, terminou o clube... reunião na agência de modelos...
+ST: ok
+
+@39 narracao id=6873 alinh=id
+JP: １２日、１３日もほとんど同じ内容だった……
+EN: She gave basically the same details for the 12th＿and 13th...
+HB: Ela deu basicamente os mesmos detalhes para os＿dias 12 e 13...
+ES: Dio básicamente los mismos detalles para el 12 y el 13...
+PT: Os dias 12 e 13 foram quase iguais...
+ST: ok
+
+@40 narracao id=6874 alinh=id
+JP: 学校の友達と遊んで、部活をして、仕事に行って……ひたすら、その繰り返し
+EN: Hanging out with friends from school, club＿activities, going to work... It's all just a repetition of＿these.
+HB: Sair com os amigos da escola, atividades do clube,＿ir para o trabalho... É tudo apenas uma repetição＿disso.
+ES: Saliendo con amigos de la escuela, actividades del club, ir＿al trabajo... Todo es solo una repetición de esto.
+PT: Sair com o pessoal da escola, clube, trabalho... sempre a mesma coisa, de novo e de novo.
+NT: 学校の友達: gênero não marcado → 'o pessoal da escola'.
+ST: ok
+
+@41 narracao id=6875 alinh=id
+JP: そりゃそうだ。だってあの手帳はモデル・高坂桐乃の手帳であって……
+EN: That's only natural. After all, that was the notebook＿of the model Kousaka Kirino...
+HB: Isso é natural. Afinal, esse é o caderno da modelo＿Kousaka Kirino.
+ES: Eso es solo natural. Después de todo, ese era el cuaderno＿de la modelo Kousaka Kirino...
+PT: Claro. Afinal, aquela é a agenda da modelo Kousaka Kirino...
+ST: ok
+
+@42 narracao id=6876 alinh=id
+JP: オタクとしての予定なんかは一切書かれていないんだから
+EN: Therefore, there wouldn't be anything about her＿otaku hobbies written inside it.
+HB: Portanto, não haveria nada sobre seus hobbies otaku＿escritos nele.
+ES: Por lo tanto, no habría nada sobre sus aficiones otaku escrito＿dentro.
+PT: e nada da programação otaku dela vai estar escrito ali.
+ST: ok
+
+@43 fala id=6608 locutor=京介 alinh=id
+JP: おい、ちょっとその手帳貸せ
+EN: Kyousuke「Hey, let me take a look at that notebook.」
+HB: Kyousuke「Ei, deixe-me dar uma olhada naquele caderno.」
+ES: 「Oye, déjame echar un vistazo a ese cuaderno.」
+PT: Ei, me empresta essa agenda.
+ST: ok
+
+@48 fala id=1950 locutor=桐乃 alinh=id
+JP: な、なにすんの。返して
+EN: Kirino「W-What are you doing? Give it back.」
+HB: Kirino「O-O que você está fazendo? Devolva.」
+ES: 「¿Q-Qué estás haciendo? Devuélvelo.」
+PT: O-o que você tá fazendo? Devolve.
+ST: ok
+
+@49 fala id=6619 locutor=京介 alinh=id
+JP: 手帳の中身を朗読しろなんて言ってねーよ。俺はおまえが覚えてることを聞いてんだ
+EN: Kyousuke「I never said I wanted you to read out your daily＿schedule. I only asked if you remember what you did＿recently.」
+HB: Kyousuke「Eu nunca disse que queria que você lesse sua＿programação diária. Eu só perguntei se você se＿lembra do que fez recentemente.」
+ES: 「Nunca dije que quisiera que leyeras tu agenda diaria. Solo＿pregunté si recuerdas lo que hiciste recientemente.」
+PT: Eu não pedi pra você ler a agenda em voz alta. Eu tô perguntando do que você se lembra.
+ST: ok
+
+@55 fala id=1951 locutor=桐乃 alinh=id
+JP: それ……は……
+EN: Kirino「That is...」
+HB: Kirino「Isso é...」
+ES: 「Eso es...」
+PT: Isso... é que...
+ST: ok
+
+@56 fala id=6630 locutor=京介 alinh=id
+JP: なぁ、黒猫や沙織とは会ってなかったのか？
+EN: Kyousuke「Hey, didn't you meet up with Kuroneko and Saori at＿all?」
+HB: Kyousuke「Ei, você não se encontrou com Kuroneko e Saori?」
+ES: 「Oye, ¿no te reuniste con Kuroneko y Saori en absoluto?」
+PT: Escuta, você não se encontrou com a Kuroneko e a Saori?
+ST: ok

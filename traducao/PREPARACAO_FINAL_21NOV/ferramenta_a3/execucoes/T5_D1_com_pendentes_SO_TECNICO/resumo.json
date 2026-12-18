@@ -1,0 +1,27 @@
+{
+ "modo": "simulacao",
+ "disco": "1",
+ "iso_base": "entrega/Oreimo_Disco1_PTBR.iso",
+ "manifesto": "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/MANIFESTO_IMAGENS_FINAIS_21NOV.tsv",
+ "filtro": null,
+ "linhas_do_disco": 333,
+ "entram": 333,
+ "fora_por_estado": 0,
+ "chaves_prontas": 335,
+ "entradas_resdat": 682,
+ "entradas_first": 1,
+ "entradas_ja_iguais": 2,
+ "arquivos_iso_alterados": [
+  "/PSP_GAME/ICON0.PNG",
+  "/PSP_GAME/INSDIR/FONTE.PGF",
+  "/PSP_GAME/INSDIR/RES.DAT",
+  "/PSP_GAME/PIC1.PNG",
+  "/PSP_GAME/USRDIR/envpsp.dat",
+  "/PSP_GAME/USRDIR/first.dat"
+ ],
+ "divergencias": [
+  "linha 525 ISO:PSP_GAME/PIC1.PNG: o mesmo arquivo da base também está em ['/PSP_GAME/INSDIR/PIC1.PNG']; o manifesto só cobre /PSP_GAME/PIC1.PNG — decidir se troca os dois",
+  "linha 527 ISO:PSP_GAME/ICON0.PNG: DESTINO DIVERGENTE: o candidato parte do JP /PSP_GAME/INSDIR/ICON0.PNG (1266 px diferentes), não do /PSP_GAME/ICON0.PNG do manifesto (6331 px)"
+ ],
+ "resultado": "ABORTARIA"
+}

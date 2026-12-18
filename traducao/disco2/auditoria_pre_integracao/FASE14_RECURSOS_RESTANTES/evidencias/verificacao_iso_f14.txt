@@ -1,0 +1,16 @@
+ISO candidata F14: /home/mike/Documentos/Oreimo/build/fase14/raiz/build/iso_teste/F14_candidata_recursos.iso — 1,499,793,408 bytes — SHA-256 d731d2ebc596a42094e9e91ebbb49bb0c12e918332fc5a54ccd25378d8c11f26
+arquivos internos diferentes da F13: ['/PSP_GAME/INSDIR/RES.DAT', '/PSP_GAME/USRDIR/envpsp.dat', '/PSP_GAME/USRDIR/first.dat']; mesmos nomes: True
+cenas com OBJ diferente da F13: 0 []
+previstas que já eram PT na F13 (mesma imagem): ['fl_info.gim.gz']
+entradas do RES.DAT (fora dos OBJ) diferentes da F13: 177; inesperadas: []; previstas sem troca: []
+GIM trocados: 176; formato igual ao JP em todos: True; dimensões iguais ao PNG: sim; erro médio de quantização (pixels visíveis) máx.: 1.37; p99 máx.: 12; erro máx. por canal: 30; alfa máx.: 30
+   maior erro: image_tukkomi/GSEN_0005TC.gim 1.37 p99 11 máx 29 alfa 30
+   maior erro: script/_GSEN_0005T/000/003image_tukkomi/GSEN_0005TC.gim 1.37 p99 11 máx 29 alfa 30
+   maior erro: image_tukkomi/GSEN_0001TB.gim 1.362 p99 11 máx 30 alfa 30
+   maior erro: script/_GSEN_0001T/000/003image_tukkomi/GSEN_0001TB.gim 1.362 p99 11 máx 30 alfa 30
+   maior erro: image_tukkomi/GSEN_0013TC.gim 1.361 p99 11 máx 30 alfa 30
+   maior erro: script/_GSEN_0013T/000/003image_tukkomi/GSEN_0013TC.gim 1.361 p99 11 máx 30 alfa 30
+imagens com texto no JP (alteradas pelo patch EN), na candidata: 212 PT, 57 JP
+AlbumList.txt: 71 títulos; 58 PT; divergentes do album.tsv: []; mesmo nº de linhas: True
+envpsp.dat: tokens diferentes da F13: 231; = os 231 sincronizados: True; texto = TSV: True; mesmo nº de tokens: True
+RESULTADO: OK

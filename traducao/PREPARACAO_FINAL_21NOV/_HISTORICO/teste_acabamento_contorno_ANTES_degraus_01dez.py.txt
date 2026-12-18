@@ -1,0 +1,53 @@
+#!/usr/bin/env python3
+"""Regressão (01/12): acabamento do contorno dos balões do D2 (etapa 8 da cadeia final).
+ A. cadeia corrigida: nas 9 saídas, contorno original intacto = RGBA do JP, nenhuma ilha, nenhum furo, nenhum fio de 1 px, ≤ 256 cores;
+ B. sensibilidade: na cadeia legada o contorno intacto difere do JP (requantização P8);
+ C. (informativo) candidatas de acabamento dos 90 balões (acabamento_01dez/contorno_jp_01dez): contorno ≠ JP, ilhas, furos, fios.
+Uso: build/venv/bin/python testes/teste_acabamento_contorno.py"""
+import os, subprocess, sys, tempfile
+from pathlib import Path
+import numpy as np
+from PIL import Image
+R = Path(__file__).resolve().parents[1]; IFS = R / "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/scripts"; sys.path.insert(0, str(IFS))
+import acabamento_contorno_01dez as AC  # noqa: E402
+import acabamento_ilhas_frestas_01dez as AI  # noqa: E402
+import auditar_acabamento_01dez as AA  # noqa: E402
+import faixa_branca_baloes_01dez as K  # noqa: E402
+FINAL = IFS / "baloes_reservados_d2_final_29nov.py"
+
+
+def rodar(saida, legada):
+    env = dict(os.environ, OREIMO_SAIDA_FINAL=str(saida)); env.pop("OREIMO_FAIXA_LEGADA", None)
+    if legada:
+        env["OREIMO_FAIXA_LEGADA"] = "1"
+    r = subprocess.run([sys.executable, str(FINAL)], capture_output=True, text=True, env=env); assert r.returncode == 0, r.stderr[-1500:]
+
+
+def medir(n, p):
+    o = np.array(Image.open(p).convert("RGBA")).astype(int); jp = np.array(Image.open(R / f"build/imagens/disco2/jp/image_tukkomi__{n}.gim.png").convert("RGBA"))
+    inter = np.array(Image.open(K.inter_de(n)).convert("RGBA")).astype(int); b = AC.banda(n, jp.astype(int), inter)
+    return dict(contorno=int((b & (o != jp).any(-1)).sum()), ilhas=len(AA.ilhas(o, jp)), furos=int(AI.furos(o, jp).sum()), fios=len(AI.fios_abertos(n, o)),
+                cores=len(np.unique(o.reshape(-1, 4), axis=0)))
+
+
+def main():
+    falhas = 0; nomes = sorted(p.name[:-7] for p in (K.RES / "final").glob("*_v1.png"))
+    with tempfile.TemporaryDirectory() as td:
+        leg, novo = Path(td) / "leg", Path(td) / "novo"; leg.mkdir(); novo.mkdir(); rodar(leg, True); rodar(novo, False)
+        ms = {n: medir(n, novo / f"{n}.png") for n in nomes}
+        ok = all(m["contorno"] == m["ilhas"] == m["furos"] == m["fios"] == 0 and m["cores"] <= 256 for m in ms.values()); falhas += not ok
+        print("OK   " if ok else "FALHA", "A_cadeia_corrigida —", {k: v for k, v in ms.items() if v["contorno"] or v["ilhas"] or v["furos"] or v["fios"] or v["cores"] > 256} or "contorno = JP, 0 ilhas/furos/fios")
+        dl = sum(medir(n, leg / f"{n}_v1.png")["contorno"] for n in nomes); ok = dl > 0; falhas += not ok
+        print("OK   " if ok else "FALHA", f"B_legado_contorno_difere_do_JP — {dl} px")
+    import ultimas_d2_01dez as U
+    ruins = []
+    for n in sorted(U.ultimas()):
+        p = AI.OUT / f"{n}_acab_01dez.png"; p = p if p.exists() else AC.OUT / f"{n}_contorno_01dez.png"; m = medir(n, p)
+        if m["contorno"] or m["ilhas"] or m["furos"] or m["fios"] or m["cores"] > 256:
+            ruins.append(f"{n}:{m}")
+    print("INFO ", f"C_candidatas_90: {len(ruins)} com defeito", " ".join(ruins))
+    print("resultado:", "OK" if not falhas else f"{falhas} FALHA(S)"); sys.exit(1 if falhas else 0)
+
+
+if __name__ == "__main__":
+    main()

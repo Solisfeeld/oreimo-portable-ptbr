@@ -1,0 +1,207 @@
+"""Piloto de rotas (08/12/2026): percorre o jogo em execução NORMAL seguindo um roteiro de decisões.
+
+Usado pelo servidor_comandos.py (comando `piloto PLANO.json`). Só usa entrada de botões e leitura de RAM (nada é escrito na RAM).
+
+O roteiro (JSON) diz:
+  oraculo      endereço do u32 com o índice do bloco em execução (D2: 0x08B0B1E8, FORMATOS §10)
+  cena_addr    endereço do u32 com o índice da cena em execução (posição no scriptname.txt); opcional
+  nomes        lista de nomes de cena na ordem do scriptname.txt (para o log)
+  blocos       {cena: número de blocos} (para saber quando a cena acaba)
+  acoes        lista de {"cena", "bloco", "tipo": "record"|"replica", "lado": "left"|"right" (padrão left), "destino": índice}
+               "record": a janela 1301 do bloco abre nas falas seguintes; o piloto chega à 1ª fala, aperta ← (abre), espera, ←
+               (USAR?) e □ (USOU!!); depois confere se o oráculo passou pelo destino.
+               "replica": o balão da réplica (1400) abre na fala seguinte ("janela_ate" = índice dessa fala); o piloto avança
+               com ○ até ela e aperta □ (correção de 08/12: antes o piloto aceitava só até bloco+1 e perdia o balão quando
+               entre o 1400 e a fala havia outro bloco, ex. _IYAM_0003T 1400@28, 1500@29, fala@30).
+  parar        {"cena": nome, "bloco": n} (para ao chegar), {"cena_saida": nome} (para ao sair dessa cena) e/ou
+               {"queda_apos": n} (para quando o oráculo, depois de passar de n, cair abaixo de 100 = troca de cena)
+  cada ação vale enquanto o oráculo estiver até "janela_ate" (última fala em que a janela aceita o Record; padrão bloco+1)
+  pular        true = segura R (modo pular do jogo) longe das ações; false = só ○
+  margem       nº de blocos antes de uma ação em que o modo pular é solto (padrão 12)
+  max_seg      prazo
+  parado_seg   segundos sem o oráculo mudar, em modo pular, até o piloto apertar ○ (padrão 6; o modo pular do jogo para em
+               cada fala com janela de Record aberta, ex. as 7 janelas da escolha do dia do D2)
+  parar_titulo true (padrão) = para ao entrar no título (_AASTARTPOINT) depois de outra cena: depois de um fim de jogo o
+               modo pular/○ iniciaria um Novo jogo. Também para se existir o arquivo PARAR_PILOTO na pasta de saída.
+  shot_cena    true = captura no início de cada cena
+Grava log (piloto_log.tsv) e capturas na pasta de saída do servidor.
+"""
+import json
+import struct
+import time
+from pathlib import Path
+
+
+def u32(p, addr):
+    return struct.unpack("<I", p.read(addr, 4))[0]
+
+
+class Piloto:
+    def __init__(self, srv, plano):
+        self.srv, self.p = srv, srv.p
+        self.pl = plano
+        self.or_ = int(plano["oraculo"], 0)
+        self.ca = int(plano["cena_addr"], 0) if plano.get("cena_addr") else None
+        self.nomes = plano.get("nomes", [])
+        self.acoes = sorted(plano.get("acoes", []), key=lambda a: (a["cena"], a["bloco"]))
+        self.feitas = set()
+        self.log_f = open(srv.out / "piloto_log.tsv", "a", encoding="utf-8")
+        self.pulando = False
+        self.t0 = time.time()
+
+    def log(self, *x):
+        self.log_f.write(f"{time.time() - self.t0:8.1f}\t" + "\t".join(map(str, x)) + "\n")
+        self.log_f.flush()
+
+    def estado(self):
+        b = u32(self.p, self.or_)
+        c = u32(self.p, self.ca) if self.ca else None
+        nome = self.nomes[c] if (c is not None and 0 <= c < len(self.nomes)) else str(c)
+        return nome, b
+
+    def pular(self, sim):
+        if not self.pl.get("pular"):
+            return
+        if sim != self.pulando:
+            self.p.hold({"rtrigger": bool(sim)})
+            self.pulando = sim
+
+    def proxima(self, cena, b):
+        for a in self.acoes:
+            k = (a["cena"], a["bloco"])
+            if k in self.feitas:
+                continue
+            if a["cena"] == cena and b <= a.get("janela_ate", a["bloco"] + 1):
+                return a
+        return None
+
+    def shot(self, nome):
+        try:
+            self.srv.shot(nome)
+        except Exception as e:  # noqa: BLE001
+            self.log("erro_shot", nome, repr(e))
+
+    def executar(self, a):
+        k = (a["cena"], a["bloco"])
+        self.feitas.add(k)
+        self.pular(False)
+        tag = f"{a['cena']}_{a['bloco']}_{a['tipo']}"
+        if a["tipo"] == "record":
+            # chega à 1ª fala depois do 1301 (a janela abre com ela)
+            t = time.time()
+            while time.time() - t < 30:
+                c, b = self.estado()
+                if b > a["bloco"]:
+                    break
+                self.p.press("circle", 3)
+                time.sleep(0.8)
+            time.sleep(1.2)
+            self.log("janela", tag, "oraculo", self.estado()[1])
+            self.shot(tag + "_1antes")
+            lado = a.get("lado", "left")          # janela com 2 Records: ← = o da esquerda, → = o da direita
+            self.p.press(lado, 4)
+            time.sleep(1.5)
+            self.p.press(lado, 4)
+            time.sleep(1.2)
+            self.shot(tag + "_2usar")
+            self.p.press("square", 4)
+            time.sleep(1.5)
+            self.shot(tag + "_3usou")
+            self.log("acao", tag, "feita")
+            self.esperado = (a["cena"], a.get("destino"))
+        elif a["tipo"] == "replica":
+            alvo = a.get("janela_ate", a["bloco"] + 1)   # a fala em que o balão abre
+            t = time.time()
+            while time.time() - t < 30:
+                c, b = self.estado()
+                if b >= alvo:
+                    break
+                self.p.press("circle", 3)
+                time.sleep(0.5)
+            time.sleep(0.6)
+            self.log("balao", tag, "oraculo", self.estado()[1])
+            self.shot(tag + "_1balao")
+            self.p.press("square", 4)
+            time.sleep(1.0)
+            self.shot(tag + "_2depois")
+            self.log("acao", tag, "feita")
+            self.esperado = (a["cena"], a.get("destino"))
+
+    def rodar(self):
+        pl = self.pl
+        prazo = float(pl.get("max_seg", 3600))
+        margem = int(pl.get("margem", 12))
+        parar = pl.get("parar", {})
+        ultima_cena, ultimo_b, parado_desde = None, None, time.time()
+        self.esperado = None
+        self.passou = False
+        visitados = []
+        n = 0
+        while time.time() - self.t0 < prazo:
+            cena, b = self.estado()
+            if (self.srv.out / "PARAR_PILOTO").exists():
+                self.pular(False)
+                self.log("parou", "arquivo PARAR_PILOTO", cena, b)
+                return {"parou": "arquivo", "cena": cena, "bloco": b, "cenas": visitados}
+            if cena != ultima_cena:
+                self.log("cena", cena, b)
+                if pl.get("parar_titulo", True) and ultima_cena is not None and cena == "_AASTARTPOINT":
+                    self.pular(False)
+                    self.log("parou", "titulo depois de", ultima_cena)
+                    self.shot(f"titulo_depois_{ultima_cena}")
+                    return {"parou": "titulo", "cenas": visitados, "seg": round(time.time() - self.t0)}
+                visitados.append(cena)
+                if pl.get("shot_cena", True):
+                    self.shot(f"c{len(visitados):03d}_{cena}")
+                if parar.get("cena_saida") and ultima_cena == parar.get("cena_saida"):
+                    self.pular(False)
+                    self.log("parou", "saiu de", ultima_cena)
+                    return {"parou": "cena_saida", "cenas": visitados, "seg": round(time.time() - self.t0)}
+                ultima_cena = cena
+            if self.esperado and self.esperado[0] == cena and self.esperado[1] is not None and b >= self.esperado[1]:
+                self.log("destino", cena, b, "esperado", self.esperado[1], "OK" if b == self.esperado[1] or b - self.esperado[1] < 3 else "?")
+                self.esperado = None
+            if parar.get("cena") == cena and b >= int(parar.get("bloco", 0)):
+                self.pular(False)
+                self.log("parou", cena, b)
+                self.shot(f"fim_{cena}_{b}")
+                return {"parou": "alvo", "cena": cena, "bloco": b, "cenas": visitados, "seg": round(time.time() - self.t0)}
+            if parar.get("queda_apos") is not None:      # troca de cena sem variável de cena: o oráculo cai depois de passar do bloco
+                if b >= int(parar["queda_apos"]):
+                    self.passou = True
+                elif getattr(self, "passou", False) and b < 100:
+                    self.pular(False)
+                    self.log("parou", "queda do oraculo", b)
+                    self.shot(f"queda_{b}")
+                    return {"parou": "queda", "bloco": b, "seg": round(time.time() - self.t0)}
+            if b != ultimo_b:
+                ultimo_b, parado_desde = b, time.time()
+            a = self.proxima(cena, b)
+            if a and a["bloco"] - b <= margem:
+                self.pular(False)
+                if a["bloco"] - b <= 1:
+                    self.executar(a)
+                    continue
+                self.p.press("circle", 3)
+                time.sleep(0.6)
+                continue
+            if pl.get("pular"):
+                self.pular(True)
+                time.sleep(0.25)
+                n += 1
+                if time.time() - parado_desde > float(pl.get("parado_seg", 6)):   # modo pular parado (vídeo, tela de sistema, janela): ○
+                    self.shot(f"parado_{cena}_{b}_{int(time.time() - self.t0)}")
+                    self.p.press("circle", 3)
+                    parado_desde = time.time()
+                    self.log("ciclo_parado", cena, b)
+                continue
+            self.p.press("circle", 3)
+            time.sleep(float(pl.get("intervalo", 0.7)))
+        self.pular(False)
+        self.log("prazo_esgotado", ultima_cena, ultimo_b)
+        return {"parou": "prazo", "cena": ultima_cena, "bloco": ultimo_b, "cenas": visitados}
+
+
+def rodar(srv, caminho):
+    plano = json.loads(Path(caminho).read_text(encoding="utf-8"))
+    return Piloto(srv, plano).rodar()

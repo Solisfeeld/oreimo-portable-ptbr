@@ -1,0 +1,85 @@
+# AG19 — falas com palavra alongada que ultrapassam a caixa (07/12/2026)
+
+Pedido do Mike (07/12, item 5). **Nenhum arquivo oficial alterado**: a candidata foi testada numa raiz temporária
+(`build/ag19_raiz_07dez/`, cópia só das 3 cenas) e em ISOs de inspeção.
+
+## 1. Unidade de medida
+A largura do construtor (`construir.width`) é dada em **unidades da tabela da fonte** (`fontmap.py`), já multiplicadas pela escala
+｛N：｝. Calibração em FORMATOS.md §6:
+- 1 u ≈ 0,75 px de tela (480×272);
+- o texto começa em x≈64; área segura até 484 u (x≈427); estrelas da caixa em x≈448 (≈512 u); borda da tela em 480 px (≈555 u).
+
+O "linha mais larga=627px" do log do construtor está, na verdade, em **unidades**: 627 u ≈ x 534 px.
+
+## 2. Por que acontece
+- **No original JP**, o motor quebra a linha **por caractere** a 470 u. As falas alongadas do JP também passam da largura e o
+  jogo as continua na linha seguinte: "ちっくしょ～×16っ！！" em escala 130 ≈ 561 u; "ラブリーマイエンジェルあやせたんキター！！" em 140 ≈ 504 u.
+- **No PT (D1 e D2)**, essa quebra automática do EBOOT está desligada, como no EN (`ferramentas/eboot_pt.py`: 6× 470 → 1280). Quem
+  quebra é o construtor (`quebra.Layout`), por palavra. **Uma palavra maior que a linha não é partida**: a função antiga
+  `wrap_words`, que partia por caractere, não é mais usada.
+
+## 3. Ocorrências nos dois discos (`LINHAS_ACIMA_480.tsv`, script `AG/scripts/ag19_linhas_largas_07dez.py`)
+Há 229 linhas acima de 480 u. 226 ficam em 481–484 u, a tolerância de projeto (até x≈427, antes das estrelas). **Só 3 passam da área
+segura, todas no D2; o D1 não tem nenhuma:**
+
+| unidade | JP | PT vigente | largura | na tela | no jogo |
+|---|---|---|---|---|---|
+| `_KIFK_0015A`@108 (Kanako) | ｛130：だ――――っ！＿ちっくしょ～～…っ！！｝ | ｛130：Aaaaaah——!＿Drooooooooooooooga～×14!｝ | 627 u | x≈534 | **CORTADA** (s36): os ～ cobrem as estrelas e somem na borda da tela; "!」" não aparece. No Histórico ela aparece inteira |
+| `_BKIR_0018A`@111 (Ayase) | しねしね…ェ――！！！！ | Morramorra…morraaa——!!!! | 519 u | x≈453 | não visto; passa sobre as estrelas (x≈448) |
+| `_FAYA_0006G`@73 (Kyousuke) | ｛140：ラブリーマイエンジェルあやせたんキター！！｝ | ｛140：Chegou a Lovely My Angel Ayase-tan!!｝ | 496 u | x≈436 | não visto; passa da área segura, antes das estrelas |
+
+## 4. Candidata (preserva texto, entonação, códigos e escala; só acrescenta ＿, como a quebra por caractere do JP)
+| unidade | candidata | linhas resultantes |
+|---|---|---|
+| `_KIFK_0015A`@108 | ｛130：Aaaaaah——!＿Drooooooooooooooga～～～～～～～**＿**～～～～～～～!｝ | 168 / 457 / 189 u (3 linhas, 1 caixa) |
+| `_BKIR_0018A`@111 | Morramorramorramorra**＿**morramorramorramorraaa——!!!! | 231 / 306 u |
+| `_FAYA_0006G`@73 | ｛140：Chegou a Lovely My Angel**＿**Ayase-tan!!｝ | 350 / 156 u |
+
+- O alongamento (14 ～, 8× "morra") é a entonação do original (16 ～, 8× しね). Ele fica **integral**: nenhum caractere removido.
+- **Teste no jogo da candidata do @108** (s37, ISO de inspeção, software 1×): 3 linhas dentro da caixa, antes das estrelas, com
+  "～～～～～～～!」" completo. Histórico também completo. Folha: `FOLHA_AG19_KIFK0015A_108_jogo_sw1x_x2.png`.
+- **Alternativa de ferramenta** (não preparada): fazer o `quebra.Layout` partir por caractere as palavras maiores que a linha, como
+  o JP. Só afetaria essas 3 unidades, mas o ponto de corte ficaria automático (por exemplo, no meio de "Drooo…ga"). A candidata
+  manual escolhe o corte dentro do alongamento.
+
+## 5. Decisão do Mike
+Aplicar as 3 quebras nos arquivos de cena oficiais do D2, com backup e ST mantido (rev1). O defeito do @108 está comprovado no jogo;
+o do @111 e o do @73 só por medida. ISOs de inspeção (só teste, reprodutíveis):
+- `build/iso_teste/Oreimo_D2_INSPECAO_KIFK0015A_AG19_07dez.iso`;
+- `build/iso_teste/Oreimo_D2_INSPECAO_KIFK0015A_AG19_CANDIDATA_07dez.iso`.
+
+## 6. APLICAÇÃO OFICIAL (07/12, noite — autorização do Mike, item 1)
+- **Aplicadas nas cenas oficiais do D2** as 3 quebras da §4, exatamente como na candidata: só a linha `PT:` de cada unidade mudou.
+  Palavras, caracteres, alongamento, escalas ｛N：｝, pontuação, NT e ST (rev1) preservados. Script
+  `AG/scripts/ag19_aplicar_quebras_07dez.py`: confere que o PT novo sem o ＿ inserido é o antigo (no @73, o ＿ ocupa o espaço entre
+  "Angel" e "Ayase-tan") e que JP/EN/ES/HB/NT/ST e todas as demais unidades ficaram idênticos. Backup das 3 cenas:
+  `PF/_HISTORICO/AG19_QUEBRAS_OFICIAL_07DEZ/`; relatório `aplicacao_oficial/APLICACAO_AG19.tsv` (sha256 antes/depois) e
+  `aplicacao_oficial/DIFF_ANTES_DEPOIS.txt` (3 linhas).
+- Larguras: @108 627 → 168/457/189 u; @111 519 → 231/306 u; @73 496 → 350/156 u. Todas na mesma caixa.
+- **Validadas no jogo as 3** (ISOs de inspeção montadas das cenas OFICIAIS, software 1×; mecanismo de inspeção = a cena no lugar do
+  prólogo, não é execução normal): s39 (`_KIFK_0015A`@108), s40 (`_BKIR_0018A`@111), s41/s41b (`_FAYA_0006G`@73). Caixa e
+  Histórico completos, texto antes das estrelas. Folha: `aplicacao_oficial/FOLHA_AG19_3_UNIDADES_OFICIAIS_jogo_sw1x.png`.
+  (A 1ª captura da s41 pegou a caixa ainda sem texto; a s41b repetiu com capturas em série.)
+- A ISO de inspeção do @108 montada das cenas oficiais tem **o mesmo md5 da candidata testada na s37** (60c50f52…): a aplicação
+  reproduz exatamente o que foi testado. As 2 ISOs de inspeção antigas foram removidas depois de reproduzidas byte a byte
+  (`aplicacao_oficial/REMOCAO_ISOS_INSPECAO_AG19_07DEZ.md`). As 3 ISOs de inspeção oficiais, criadas nesta etapa, também foram
+  apagadas depois dos testes (reprodutíveis pelo mesmo comando; md5 em `MD5_ISOS_INSPECAO_OFICIAIS.txt`).
+- O mecanismo de quebra (`quebra.Layout`) e o EBOOT **não** foram alterados: as 3 correções localizadas resolvem os 3 casos.
+
+## 7. Regressão permanente: `testes/teste_area_segura_caixas.py`
+- Por que as 3 passaram despercebidas: o `teste_quebra.py` só audita o **Disco 1** e o **tipo 100**. O teste novo cobre D1 + D2,
+  tipos 100 e 104, montando cada fala com o mesmo layout do construtor; com `--iso X.iso` lê as falas **dentro do RES.DAT** de uma ISO
+  construída (verificação de futuras construções).
+- Testes negativos embutidos: as 3 versões anteriores (do backup) TÊM de ser acusadas, uma palavra sintética de 66 caracteres e um
+  bloco OBJ sintético também; as 3 corrigidas e uma fala comum não podem ser acusadas.
+- **Correção do meu relatório anterior:** eu tinha escrito que "só 3 passam da área segura". Na verdade, 7 linhas passam de 484 u:
+  as 3 do AG19 (496–627) e **4 marginais de 485–489 u**, todas no D2 e com escala ｛N：｝ (o `quebra.Layout` estima a escala palavra a
+  palavra; a linha remontada sai 1–5 u mais larga). Elas ficam em x≈428–431, dentro da caixa. Atenção: o FORMATOS.md §6 põe as
+  estrelas em x≈448, mas o comentário do `construir.py` (31/10) põe a 1ª estrelinha em x≈426. Por isso as 4 precisam de conferência
+  no jogo (ocorrência **AG19b**). Por ora ficam registradas como **exceções** em `testes/area_segura_excecoes.tsv` (texto exato, motivo,
+  ocorrência). O teste as mostra como AVISO, e qualquer outra linha larga reprova. Exceção que deixar de ocorrer é listada para ser retirada.
+  - `_GSEN_0003A`@52 (485 u) ｛125：Mas eu tenho certeza de que tem público!｝
+  - `_GSEN_0003A`@72 (487 u) Ei, já chega, Sena. ｛150：Se não calar a boca, eu｝
+  - `_GSEN_0024A`@329 (489 u) ｛130：Aaaaaaaaaah!!!!! Um dia a Kirino também｝
+  - `_KIFK_0032A`@183 (486 u) ｛150：P-pera! O-o que você disse agora!?｝
+  Também registradas: 2 linhas JP da cena de depuração `AASTARTPOINT` do D1 (nunca exibidas no jogo).

@@ -1,0 +1,398 @@
+# CENA DSAO_0063T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・再びアキバに行ったのでござる
+EN: Saori Route ・ Venturing Into Akiba Once Again
+HB: Rota Saori ・ Aventurando-se em Akiba mais uma vez
+ES: Ruta de Saori · Aventurándome En Akiba Una Vez Más
+PT: Rota Saori · Da nova ida a Akiba
+ST: ok
+
+@31 fala id=17654 locutor=沙織 alinh=id
+JP: あ、あ、あ……
+EN: Saori「Ah, ah, ah...」
+HB: Saori「Ah, ah, ah...」
+ES: 「Ah, ah, ah...」
+PT: A, a, a...
+ST: ok
+
+@32 fala id=13366 locutor=京介 alinh=id
+JP: どうした？　例の作戦はどうだったんだ？
+EN: Kyousuke「What's wrong? How did the plan go?」
+HB: Kyousuke「O que foi? Como foi o plano?」
+ES: 「¿Qué pasa? ¿Cómo fue el plan?」
+PT: Que foi? Como foi aquele plano?
+ST: ok
+
+@36 fala id=17655 locutor=沙織 alinh=id
+JP: あうあうあうあうあう……！
+EN: Saori「aouaouaouaou!」
+HB: Saori「aouaouaouaou!」
+ES: 「aouaouaouaou!」
+PT: Auu, auu, auu, auu, auu...!
+NT: あうあう = gemido de aflição ('auu').
+ST: ok
+
+@37 fala id=13367 locutor=京介 alinh=id
+JP: あうあう言ってても、なんだかわかんねえって！
+EN: Kyousuke「I don't understand what you're saying!」
+HB: Kyousuke「Eu não entendo o que você está dizendo!」
+ES: 「¡No entiendo lo que dices!」
+PT: Não adianta ficar "auu, auu", assim eu não entendo nada!
+ST: ok
+
+@38 narracao id=8319 alinh=id
+JP: とりあえず、沙織をこのままにしておくのはマズイ
+EN: Right now, I can't leave Saori like this.
+HB: Agora, não posso deixar Saori assim.
+ES: En este momento, no puedo dejar a Saori así.
+PT: Por ora, não dá pra deixar a Saori desse jeito.
+ST: ok
+
+@39 narracao id=8320 alinh=id
+JP: 何がなんでも落ち着かせて、話を聞いてみねーと……
+EN: I have to get her to calm down and listen to me.
+HB: Tenho que fazer com que ela se acalme e me ouça.
+ES: Tengo que hacer que se calme y me escuche.
+PT: Custe o que custar, tenho que acalmá-la e ouvir o que aconteceu...
+ST: ok
+
+@40 fala id=13368 locutor=京介 alinh=id
+JP: いいか？　今のおまえに必要なのは、冷静になることだ
+EN: Kyousuke「Listen, okay? Right now, you need to cool off.」
+HB: Kyousuke「Ouça, ok? Agora, você precisa se refrescar.」
+ES: 「Escucha, ¿está bien? En este momento, necesitas enfriarte.」
+PT: Escuta. O que você precisa agora é se acalmar.
+ST: ok
+
+@41 fala id=13369 locutor=京介 alinh=id
+JP: こういうときは息を吸って──
+EN: Kyousuke「At times like these, you breathe in-」
+HB: Kyousuke「Em momentos como estes, você respira-」
+ES: 「En momentos así, respiras-」
+PT: Numa hora dessas, inspira—
+ST: ok
+
+@46 fala id=17656 locutor=沙織 alinh=id
+JP: すぅー
+EN: Saori「*breathes in*」
+HB: Saori「*respira*」
+ES: 「*inhala*」
+PT: *inspira*
+ST: ok
+
+@48 fala id=13370 locutor=京介 alinh=id
+JP: 吸って
+EN: Kyousuke「Breathe in.」
+HB: Kyousuke「Respire.」
+ES: 「Inhala.」
+PT: Inspira.
+ST: ok
+
+@51 fala id=17657 locutor=沙織 alinh=id
+JP: すぅー！
+EN: Saori「*breathes in*」
+HB: Saori「*respira*」
+ES: 「*inhala*」
+PT: *inspira*!
+ST: ok
+
+@53 fala id=13371 locutor=京介 alinh=id
+JP: 吸って吸って吸って
+EN: Kyousuke「Breathe in, breathe in, breathe in!」
+HB: Kyousuke「Respire, respire, respire!」
+ES: 「¡Inhala, inhala, inhala!」
+PT: Inspira, inspira, inspira.
+ST: ok
+
+@56 fala id=17658 locutor=沙織 alinh=id
+JP: すぅー！！
+EN: Saori「*breathes in*」
+HB: Saori「*respira*」
+ES: 「*inhala*」
+PT: *inspiiiira*!!
+ST: ok
+
+@58 fala id=13372 locutor=京介 alinh=id
+JP: 吸え！！！！
+EN: Kyousuke「Breathe in!!!!」
+HB: Kyousuke「Respire!!!!」
+ES: 「¡¡¡Inhala!!!」
+PT: Inspira!!!!
+ST: ok
+
+@64 fala id=17659 locutor=沙織 alinh=id
+JP: すっ……！！　げほっげほっげほっ！
+EN: Saori「*breathes in*, *cough* *cough* *cough*」
+HB: Saori「*respira*, *tosse* *tosse* *tosse*」
+ES: 「*inhala*, *tose* *tose* *tose*」
+PT: *insp*...!! Cof, cof, cof!
+ST: ok
+
+@68 fala id=17660 locutor=沙織 alinh=id
+JP: こ、殺す気でござるか！？
+EN: Saori「A-Are you trying to kill me!?」
+HB: Saori「V-Você está tentando me matar!?」
+ES: 「¿A-Estás tratando de matarme!?」
+PT: Q-quer me matar!?
+ST: ok
+
+@69 fala id=13373 locutor=京介 alinh=id
+JP: でも、少しは落ち着いただろ？
+EN: Kyousuke「But hey, it calmed you down, right?」
+HB: Kyousuke「Mas ei, isso te acalmou, certo?」
+ES: 「Pero oye, te calmó, ¿verdad?」
+PT: Mas se acalmou um pouco, né?
+ST: ok
+
+@74 fala id=17661 locutor=沙織 alinh=id
+JP: あ……？
+EN: Saori「Ah...?」
+HB: Saori「Ah...?」
+ES: 「¿Ah...?」
+PT: Ah...?
+ST: ok
+
+@75 fala locutor=沙織 alinh=seq
+JP: ………………
+EN: Saori「......」
+HB: Saori「......」
+ES: 「......」
+PT: ..................
+ST: ok
+
+@80 fala id=17662 locutor=沙織 alinh=id
+JP: あうあうあうあうあうあうあう！
+EN: Saori「aouaouaouaouaou!」
+HB: Saori「aouaouaouaouaou!」
+ES: 「aouaouaouaouaou!」
+PT: Auu, auu, auu, auu, auu, auu, auu!
+ST: ok
+
+@83 fala id=13374 locutor=京介 alinh=id
+JP: 思い出したように戻ってんじゃねえ！
+EN: Kyousuke「Don't go back to that!」
+HB: Kyousuke「Não volte atrás!」
+ES: 「¡No vuelvas a eso!」
+PT: Não volta pra isso como se tivesse lembrado!
+ST: ok
+
+@86 fala id=17663 locutor=沙織 alinh=id
+JP: あうあうあうあうあう……！
+EN: Saori「aouaouaouaou...!」
+HB: Saori「aouaouaouaou...!」
+ES: 「aouaouaouaou...!」
+PT: Auu, auu, auu, auu, auu...!
+ST: ok
+
+@87 fala id=13375 locutor=京介 alinh=id
+JP: いい加減にしろ！　このまま秋葉原に打ち捨てんぞ！？
+EN: Kyousuke「Cut it out! If you keep this up, I'll just leave you here＿in Akihabara!」
+HB: Kyousuke「Pare com isso! Se você continuar assim,＿vou deixá-lo aqui em Akihabara!」
+ES: 「¡Ya basta! ¡Si sigues así, te dejaré aquí en Akihabara!」
+PT: Chega! Vou te largar aqui em Akihabara, hein!?
+ST: ok
+
+@92 fala id=13376 locutor=京介 alinh=id
+JP: ……もうその手には引っ掛からんぞ
+EN: Kyousuke「...You don't need to be caught up in this.」
+HB: Kyousuke「...Você não precisa se envolver nisso.」
+ES: 「...No necesitas estar involucrado en esto.」
+PT: ......Não caio mais nesse truque.
+NT: EN errou; JP もうその手には引っ掛からん = não caio mais nesse truque.
+ST: ok
+
+@96 fala id=17664 locutor=沙織 alinh=id
+JP: 京介氏……
+EN: Saori「Kyousuke-shi...」
+HB: Saori「Kyousuke-shi...」
+ES: 「Kyousuke-shi...」
+PT: Kyousuke-shi...
+NT: reaproveitado de DSAO_0010A@54
+ST: ok
+
+@97 fala id=13377 locutor=京介 alinh=id
+JP: 頼む。俺はおまえが心配なんだ
+EN: Kyousuke「Please. I'm worried about you.」
+HB: Kyousuke「Por favor. Estou preocupado com você.」
+ES: 「Por favor. Estoy preocupado por ti.」
+PT: Por favor. Eu tô preocupado com você.
+ST: ok
+
+@98 fala id=13378 locutor=京介 alinh=id
+JP: なにがあったか、話してくれるだろ？
+EN: Kyousuke「Could you tell me what happened?」
+HB: Kyousuke「Você poderia me dizer o que aconteceu?」
+ES: 「¿Podrías contarme qué pasó?」
+PT: Você me conta o que aconteceu, né?
+ST: ok
+
+@103 fala id=17665 locutor=沙織 alinh=id
+JP: うううう……
+EN: Saori「Uuhg...」
+HB: Saori「Uuhg...」
+ES: 「Uuhg...」
+PT: Uuuuu...
+ST: ok
+
+@110 fala id=17666 locutor=沙織 alinh=id
+JP: きょ、京介氏……拙者、拙者……
+EN: Saori「Ky-Kyousuke-shi...I-I...」
+HB: Saori「Ky-Kyousuke-shi...E-Eu...」
+ES: 「Ky-Kyousuke-shi...Y-Yo...」
+PT: Kyo-Kyousuke-shi... esta humilde pessoa... esta humilde pessoa...
+ST: ok
+
+@111 fala id=13379 locutor=京介 alinh=id
+JP: おう。なんだよ？
+EN: Kyousuke「Yes. What is it?」
+HB: Kyousuke「Sim. O que é?」
+ES: 「Sí. ¿Qué es?」
+PT: Tá. O que foi?
+ST: ok
+
+@115 fala id=17667 locutor=沙織 alinh=id
+JP: 拙者、年貢の納め時でござる……！
+EN: Saori「I-It's time to pay the piper!」
+HB: Saori「É hora de pagar o flautista!」
+ES: 「¡E-Es hora de pagar las consecuencias!」
+PT: esta humilde pessoa chegou à hora de pagar o tributo...!
+NT: 年貢の納め時 = 'hora de pagar o tributo' (feudal); expressão usada também para 'finalmente ter de se casar'. Mantida literal (registro samurai) por causa do jogo em @119/@156.
+ST: ok
+
+@118 fala id=13380 locutor=京介 alinh=id
+JP: なにがあったんだ！？　言え！　力になる！
+EN: Kyousuke「What happened!? Say it! I can help you!」
+HB: Kyousuke「O que aconteceu!? Diga! Posso te ajudar!」
+ES: 「¿¡Qué pasó!? ¡Dilo! ¡Puedo ayudarte!」
+PT: O que aconteceu!? Fala! Eu te ajudo!
+ST: ok
+
+@119 fala id=13381 locutor=京介 alinh=id
+JP: その年貢の納め時って言葉……武士言葉の延長で使ってるわけじゃねえだろ？
+EN: Kyousuke「Pay the piper? You're still talking funny?」
+HB: Kyousuke「Pagar o flautista? Você ainda está falando＿engraçado?」
+ES: 「¿Pagar las consecuencias? ¿Todavía hablas raro?」
+PT: Esse "hora de pagar o tributo"... não é só extensão do seu jeito samurai de falar, né?
+ST: ok
+
+@124 fala id=17668 locutor=沙織 alinh=id
+JP: う、うぅ……京介氏……
+EN: Saori「U-uhg...Kyousuke-shi...」
+HB: Saori「U-uhg...Kyousuke-shi...」
+ES: 「U-uhg...Kyousuke-shi...」
+PT: U, uuu... Kyousuke-shi...
+ST: ok
+
+@127 fala id=17669 locutor=沙織 alinh=id
+JP: 京介氏だけです。拙者をそこまで気遣ってくださるのは……
+EN: Saori「Kyousuke-shi, you're the only one who has worried＿this much over me...」
+HB: Saori「Kyousuke-shi, você é o único que se preocupou＿tanto comigo...」
+ES: 「Kyousuke-shi, eres el único que se ha preocupado tanto＿por mí...」
+PT: Só Kyousuke-shi se preocupa tanto assim com esta humilde pessoa...
+ST: ok
+
+@131 fala id=17670 locutor=沙織 alinh=id
+JP: うぅ、うぅぅぅ……
+EN: Saori「U-Uhg...」
+HB: Saori「U-Uhg...」
+ES: 「U-Uhg...」
+PT: Uuu, uuuuu...
+ST: ok
+
+@136 fala id=13382 locutor=京介 alinh=id
+JP: なんだって……？
+EN: Kyousuke「What did you say...?」
+HB: Kyousuke「O que você disse...?」
+ES: 「¿Qué dijiste...?」
+PT: Como é...?
+ST: ok
+
+@139 fala id=17671 locutor=沙織 alinh=id
+JP: 拙者は……拙者は……！
+EN: Saori「I-I...!」
+HB: Saori「E-Eu...!」
+ES: 「Y-Yo...!」
+PT: Esta humilde pessoa... esta humilde pessoa...!
+ST: ok
+
+@140 fala id=13383 locutor=京介 alinh=id
+JP: 沙織！？　頼むから落ち着いてくれ
+EN: Kyousuke「Saori!? I beg you, calm down!」
+HB: Kyousuke「Saori!? Eu te imploro, acalme-se!」
+ES: 「¿¡Saori!? ¡Te lo ruego, cálmate!」
+PT: Saori!? Por favor, se acalma.
+ST: ok
+
+@144 fala id=17672 locutor=沙織 alinh=id
+JP: う、うぐぅ……
+EN: Saori「U-Ugh...」
+HB: Saori「U-Ugh...」
+ES: 「U-Ugh...」
+PT: U, ugh...
+ST: ok
+
+@149 fala id=17673 locutor=沙織 alinh=id
+JP: 京介氏、拙者は……拙者は……
+EN: Saori「Kyousuke-shi, I-I...」
+HB: Saori「Kyousuke-shi, E-Eu...」
+ES: 「Kyousuke-shi, y-yo...」
+PT: Kyousuke-shi, esta humilde pessoa... esta humilde pessoa...
+ST: ok
+
+@153 fala id=17674 locutor=沙織 alinh=id
+JP: ついに年貢を納めなければ、ならなくなったようでござる……
+EN: Saori「I finally have to pay the piper.」
+HB: Saori「Eu finalmente tenho que pagar o flautista.」
+ES: 「Finalmente tengo que pagar las consecuencias.」
+PT: parece que finalmente vai ter de pagar o tributo...
+ST: ok
+
+@156 fala id=13384 locutor=京介 alinh=id
+JP: そりゃ、年貢は納めた方がいいだろ
+EN: Kyousuke「Well, you should pay the piper.」
+HB: Kyousuke「Bem, você deve pagar o flautista.」
+ES: 「Bueno, deberías pagar las consecuencias.」
+PT: Bom, tributo é melhor pagar mesmo.
+ST: ok
+
+@160 fala id=17675 locutor=沙織 alinh=id
+JP: 京介氏……今はつっこむべきタイミングですぞ……
+EN: Saori「Kyousuke-shi... Now is a good time to intervene...」
+HB: Saori「Kyousuke-shi... Agora é um bom momento para＿intervir...」
+ES: 「Kyousuke-shi... Ahora es un buen momento＿para intervenir...」
+PT: Kyousuke-shi... agora era a hora de retrucar...
+ST: ok
+
+@165 fala id=17676 locutor=沙織 alinh=id
+JP: フフ……京介氏と一緒にレッドカーペットを踏む夢、ここで《潰：つい》えそうですなぁ
+EN: Saori「Hehe... Looks like the dream of us going down the＿red carpet isn't going to happen, after all...」
+HB: Saori「Hehe... Parece que o sonho de descermos no tapete＿vermelho não vai acontecer, afinal...」
+ES: 「Jeje... Parece que el sueño de que bajemos juntos por＿la alfombra roja no va a suceder, después de todo...」
+PT: Fufu... o sonho de pisar no tapete vermelho com Kyousuke-shi parece que vai ruir aqui...
+ST: ok
+
+@166 fala id=13385 locutor=京介 alinh=id
+JP: 現実を見ろ、沙織。俺はそんな夢見たことねえ
+EN: Kyousuke「Saori, look at reality. I never had that dream.」
+HB: Kyousuke「Saori, olhe para a realidade. Eu nunca tive esse＿sonho.」
+ES: 「Saori, mira la realidad. Nunca tuve ese sueño.」
+PT: Encara a realidade, Saori. Eu nunca tive esse sonho.
+ST: ok
+
+@171 fala id=17677 locutor=沙織 alinh=id
+JP: 現実……
+EN: Saori「Reality...」
+HB: Saori「Realidade...」
+ES: 「La realidad...」
+PT: Realidade...
+ST: ok
+
+@175 fala id=17678 locutor=沙織 alinh=id
+JP: 見るべき現実は、あまりにも厳しく、あまりにも冷酷でござった……
+EN: Saori「The reality I am supposed to see... The cruel, severe＿reality...」
+HB: Saori「A realidade que eu deveria ver... A cruel e severa＿realidade...」
+ES: 「La realidad que se supone que debería ver... La cruel, severa＿realidad...」
+PT: A realidade que devo encarar foi dura demais, cruel demais...
+ST: ok

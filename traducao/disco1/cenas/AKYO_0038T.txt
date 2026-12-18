@@ -1,0 +1,461 @@
+# CENA AKYO_0038T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 反駁と説得
+EN: To Refute And Persuade
+HB: Refutar e persuadir
+ES: Para Refutar Y Persuadir
+PT: Refutar e persuadir
+ST: ok
+
+@33 fala id=5285 locutor=京介 alinh=id
+JP: なぁ、機嫌直してくれって
+EN: Kyousuke「Hey, make up with each other.」
+HB: Kyousuke「Ei, façam as pazes uma com a outra.」
+ES: 「Oye, hagan las paces.」
+PT: Vamos, não fica brava.
+ST: ok
+
+@36 fala id=3807 locutor=黒猫 alinh=id
+JP: 厭よ
+EN: Kuroneko「I refuse.」
+HB: Kuroneko「Eu recuso.」
+ES: 「Me niego.」
+PT: Não quero.
+ST: ok
+
+@37 narracao id=6180 alinh=id
+JP: すっかりスネてしまっている
+EN: She's completely sulking.
+HB: Ela está completamente emburrada.
+ES: Está completamente malhumorada.
+PT: Ela ficou completamente amuada.
+ST: ok
+
+@38 narracao id=6182 alinh=id
+JP: 『ツーショット会話』で、黒猫をなだめてみよう
+EN: I'll try using "Two-Shot Conversation" to soothe her.
+HB: Vou tentar usar o "Diálogo Two-Shot" para＿acalmá-la.
+ES: Intentaré usar la «Conversación de Dos»＿para calmarla.
+PT: Vou tentar acalmar Kuroneko com a "Conversa a Dois".
+ST: ok
+
+@40 fala id=3808 locutor=黒猫 alinh=id
+JP: ……先輩のことは、私の同族だと思っていたのに……
+EN: Kuroneko「...Even though I was thinking that Senpai was on my＿side.」
+HB: Kuroneko「...Mesmo pensando que o Senpai estava do＿meu lado.」
+ES: 「...Aunque pensaba que Senpai estaba de mi lado.」
+PT: ......E eu que pensava que você era da minha espécie, senpai...
+ST: ok
+
+@43 fala id=3809 locutor=黒猫 alinh=id
+JP: ……まさか、“《熾天使：ウリエル》”の手先だったなんて……なんてこと
+EN: Kuroneko「...To think that he became Uriel's subordinate...＿Unbelievable.」
+HB: Kuroneko「...E pensar que ele se tornou subordinado＿de Uriel... Inacreditável.」
+ES: 「...Pensar que se convirtió en el subordinado＿de Uriel... Increíble.」
+PT: ......Quem diria que era um lacaio da "Serafim Uriel"... que coisa.
+NT: 《熾天使：ウリエル》 (escrito 'serafim', lido 'Uriel') -> "Serafim Uriel".
+ST: ok
+
+@46 fala id=5286 locutor=京介 alinh=id
+JP: “《熾天使：ウリエル》”ってのは……もしかして桐乃のことか？
+EN: Kyousuke「"Uriel"... Are you referring to Kirino?」
+HB: Kyousuke「"Uriel"... Você está se referindo a Kirino?」
+ES: 「«Uriel»... ¿Te refieres a Kirino?」
+PT: "Serafim Uriel"... será que é a Kirino?
+ST: ok
+
+@48 fala id=3810 locutor=黒猫 alinh=id
+JP: ……ええ、そうよ
+EN: Kuroneko「Yes, indeed.」
+HB: Kuroneko「Sim, de fato.」
+ES: 「Sí, en efecto.」
+PT: ......Sim, é ela.
+ST: ok
+
+@52 fala id=3811 locutor=黒猫 alinh=id
+JP: “堕天聖”である我が宿敵……それが“《熾天使：ウリエル》”
+EN: Kuroneko「As the "Fallen Angel", this is my arch-enemy: Uriel.」
+HB: Kuroneko「Como o "Anjo Caído", este é meu arqui-inimigo:＿Uriel.」
+ES: 「Como el «Ángel Caído», este es＿mi archienemigo: Uriel.」
+PT: A arqui-inimiga da "Santa Caída", que sou eu... essa é a "Serafim Uriel".
+NT: 堕天聖 (não 堕天使) -> "Santa Caída" (GLOSSARIO).
+ST: ok
+
+@55 fala id=11156 locutor=京介 alinh=id
+JP: まじか……ごくり
+EN: Kyousuke「Really? *gulp*」
+HB: Kyousuke「Sério? *gulp*」
+ES: 「¿De verdad? *tragar*」
+PT: Sério...? Glup.
+ST: ok
+
+@59 narracao id=6183 alinh=id
+JP: ……なんのこっちゃ
+EN: What was that...
+HB: O que é que foi isso...
+ES: ¿Qué fue eso...
+PT: ......Do que ela tá falando?
+ST: ok
+
+@64 fala id=5287 locutor=京介 alinh=id
+JP: ウリ……なんだって？
+EN: Kyousuke「Uri... What's that?」
+HB: Kyousuke「Uri... O que?」
+ES: 「Uri... ¿Qué es eso?」
+PT: Uri... o quê?
+ST: ok
+
+@65 fala id=5288 locutor=京介 alinh=id
+JP: よく聞こえなかった。ちょっと解説してくれないか？
+EN: Kyousuke「I haven't heard much about it; would you mind＿explaining it?」
+HB: Kyousuke「Eu não ouvi muito sobre isso; você se importaria＿de explicar?」
+ES: 「No he oído mucho al respecto; ¿te importaría＿explicármelo?」
+PT: Não ouvi direito. Pode me explicar melhor?
+ST: ok
+
+@69 fala id=3812 locutor=黒猫 alinh=id
+JP: ……え？
+EN: Kuroneko「...Eh?」
+HB: Kuroneko「...Eh?」
+ES: 「...¿Eh?」
+PT: ......Hã?
+ST: ok
+
+@72 fala id=3813 locutor=黒猫 alinh=id
+JP: あ、あの、“《熾天使：ウリエル》”というのはね……“堕天聖”である私の宿敵で
+EN: Kuroneko「U-Um, Uriel is, the fallen angel's, that is, "my"＿arch-enemy.」
+HB: Kuroneko「H-Hum, Uriel é, o anjo caído, ou seja, "meu"＿arqui-inimigo.」
+ES: 「E-Emm, Uriel es, el archienemigo del ángel＿caído, es decir, «mi» archienemigo.」
+PT: B-bem, a "Serafim Uriel" é... a arqui-inimiga da "Santa Caída", que sou eu, e...
+ST: ok
+
+@74 fala id=3814 locutor=黒猫 alinh=id
+JP: あ、あなたの妹を依り代として、現世に降臨……して……
+EN: Kuroneko「Y-Your sister is the host of the spirit that...＿descended...」
+HB: Kuroneko「S-Sua irmã é a hospedeira do espírito que...＿descendeu...」
+ES: 「T-Tu hermana es la anfitriona del espíritu que...＿descendió...」
+PT: e-ela desceu a este mundo... usando a sua irmã como receptáculo... e...
+ST: ok
+
+@79 fala id=3815 locutor=黒猫 alinh=id
+JP: ……もういいわ
+EN: Kuroneko「...Forget it.」
+HB: Kuroneko「...Esqueça.」
+ES: 「...Olvídalo.」
+PT: ......Esquece.
+ST: ok
+
+@80 fala id=5289 locutor=京介 alinh=id
+JP: ご、ごめんな
+EN: Kyousuke「I-I'm sorry.」
+HB: Kyousuke「Desculpa.」
+ES: 「L-Lo siento.」
+PT: D-desculpa.
+ST: ok
+
+@81 narracao id=6184 alinh=id
+JP: げっ……俺の反応が悪かったせいで、黒猫が落ち込んでしまった
+EN: Ugh, Kuroneko clammed up because of my lousy＿reaction.
+HB: Ugh, Kuroneko se calou por causa da minha＿péssima reação.
+ES: Ugh, Kuroneko se cerró por mi pésima reacción.
+PT: Droga... Por causa da minha reação ruim, Kuroneko ficou abatida.
+ST: ok
+
+@82 narracao id=6185 alinh=id
+JP: どうやら“《熾天使：ウリエル》”ってのは、桐乃のことらしいな？
+EN: Apparently, this Uriel would be related to Kirino.
+HB: Aparentemente, este Uriel estaria relacionado a＿Kirino.
+ES: Al parecer, este Uriel tendría relación con Kirino.
+PT: Pelo jeito, essa "Serafim Uriel" é a Kirino, é?
+ST: ok
+
+@89 fala id=3816 locutor=黒猫 alinh=id
+JP: ふ、ふん
+EN: Kuroneko「Hm-Hmph.」
+HB: Kuroneko「Hm-Hmph.」
+ES: 「Hm-Hmph.」
+PT: Hm-hmpf.
+ST: ok
+
+@93 fala id=3817 locutor=黒猫 alinh=id
+JP: “《熾天使：ウリエル》”の手先などと、話すことなんてないわ
+EN: Kuroneko「I have nothing to say to a subordinate of Uriel.」
+HB: Kuroneko「Não tenho nada a dizer a um subordinado de Uriel.」
+ES: 「No tengo nada que decirle a un subordinado＿de Uriel.」
+PT: Não tenho nada para falar com um lacaio da "Serafim Uriel".
+ST: ok
+
+@96 fala id=5290 locutor=京介 alinh=id
+JP: 黒猫、俺は“《熾天使：ウリエル》”の手先なんかじゃないぜ
+EN: Kyousuke「Kuroneko, I am not Uriel's subordinate.」
+HB: Kyousuke「Kuroneko, não sou subordinado de Uriel.」
+ES: 「Kuroneko, no soy el subordinado de Uriel.」
+PT: Kuroneko, eu não sou nenhum lacaio da "Serafim Uriel".
+ST: ok
+
+@99 fala id=3818 locutor=黒猫 alinh=id
+JP: ……なら、なんなの？
+EN: Kuroneko「Then, what are you?」
+HB: Kuroneko「Então, o que você é?」
+ES: 「Entonces, ¿qué eres?」
+PT: ......Então, o que você é?
+ST: ok
+
+@100 fala id=5291 locutor=京介 alinh=id
+JP: “堕天聖”である、おまえの手先だよ
+EN: Kyousuke「I am the fallen angel's, that is, your subordinate.」
+HB: Kyousuke「Eu sou do anjo caído, ou seja, seu＿subordinado.」
+ES: 「Soy el subordinado del ángel caído, es decir,＿tuyo.」
+PT: Sou um lacaio seu, a "Santa Caída".
+ST: ok
+
+@104 fala id=3819 locutor=黒猫 alinh=id
+JP: ……えっ
+EN: Kuroneko「...Eh?」
+HB: Kuroneko「...Eh?」
+ES: 「...¿Eh?」
+PT: ......Hã?
+ST: ok
+
+@109 fala id=3820 locutor=黒猫 alinh=id
+JP: ば……《莫：ば》《迦：か》じゃないの？
+EN: Kuroneko「A-Are you stupid?」
+HB: Kuroneko「Você é imbecil?」
+ES: 「¿E-Estás estúpido?」
+PT: V... você é idiota?
+NT: 《莫：ば》《迦：か》 = 'baka' em kanji (estilo de Kuroneko).
+ST: ok
+
+@115 fala id=5292 locutor=京介 alinh=id
+JP: そんなこと言わないでさ
+EN: Kyousuke「Don't say that.」
+HB: Kyousuke「Não diga isso.」
+ES: 「No digas eso.」
+PT: Não fala assim, vai.
+ST: ok
+
+@119 fala id=3821 locutor=黒猫 alinh=id
+JP: くどいわ
+EN: Kuroneko「You're too long-winded.」
+HB: Kuroneko「Você é muito prolixo.」
+ES: 「Eres demasiado enredoso.」
+PT: Que insistência.
+ST: ok
+
+@123 fala id=3822 locutor=黒猫 alinh=id
+JP: ……人間風情の下賎な言葉では、私の心に響きはしない
+EN: Kuroneko「The lowly words of a mere human cannot move my＿heart.」
+HB: Kuroneko「As palavras humildes de um mero humano não＿podem mover meu coração.」
+ES: 「Las viles palabras de un mero humano＿no pueden conmover mi corazón.」
+PT: ......As palavras vulgares de um mero humano não tocam o meu coração.
+ST: ok
+
+@128 fala id=3823 locutor=黒猫 alinh=id
+JP: そうしてる間にも、私の魔力は徐々に解放されつつあるわ
+EN: Kuroneko「All the while, my magical powers are slowly being＿released.」
+HB: Kuroneko「Enquanto isso, meus poderes mágicos estão sendo＿liberados lentamente.」
+ES: 「Mientras tanto, mis poderes mágicos se liberan＿lentamente.」
+PT: Enquanto isso, o meu poder mágico está sendo liberado pouco a pouco.
+ST: ok
+
+@132 fala id=3824 locutor=黒猫 alinh=id
+JP: 約束された終焉の時は近い。やがて全ては無に還る
+EN: Kuroneko「The promised end draws near. Soon, everything will＿be returned to nothingness.」
+HB: Kuroneko「O fim prometido se aproxima. Em breve, tudo＿retornará ao nada.」
+ES: 「El fin prometido se acerca. Pronto, todo volverá＿a la nada.」
+PT: A hora prometida do fim se aproxima. Logo, tudo retornará ao nada.
+ST: ok
+
+@135 fala id=5293 locutor=京介 alinh=id
+JP: ……なんだって……？
+EN: Kyousuke「What are you saying...?」
+HB: Kyousuke「O que você está dizendo...?」
+ES: 「¿Qué estás diciendo...?」
+PT: ......O que você disse...?
+ST: ok
+
+@136 fala id=5294 locutor=京介 alinh=id
+JP: ……防ぐことは、できないのか？
+EN: Kyousuke「...Can it be prevented?!」
+HB: Kyousuke「...Pode ser evitado?!」
+ES: 「...¡¿Se puede evitar?!」
+PT: ......Não tem como impedir?
+ST: ok
+
+@140 fala id=3825 locutor=黒猫 alinh=id
+JP: ……ええ。でも、あなたが望むなら……“闇の力”の暴走を、抑えることができるかもしれない
+EN: Kuroneko「...Yes. If you wish for it... I may be able to suppress＿the wild power of darkness.」
+HB: Kuroneko「...Sim. Se você desejar... Posso ser capaz de＿suprimir o poder selvagem das trevas.」
+ES: 「...Sí. Si lo deseas... quizá pueda suprimir＿el salvaje poder de la oscuridad.」
+PT: ......Tem. Mas, se você desejar... talvez eu consiga conter a fúria do "poder das trevas".
+ST: ok
+
+@141 narracao id=6186 alinh=id
+JP: くっ、めちゃくちゃ恥ずかしいぞ
+EN: Urgh, this is so embarrassing!
+HB: Urgh, isso é tão embaraçoso!
+ES: Urgh, ¡esto es tan vergonzoso!
+PT: Ugh, isso é vergonhoso demais.
+ST: ok
+
+@142 fala id=5295 locutor=京介 alinh=id
+JP: 望むとも！　俺にできることなら何でもしよう！
+EN: Kyousuke「I wish for it! I'll do everything in my power!」
+HB: Kyousuke「Eu desejo isso! Farei tudo que estiver ao meu＿alcance!」
+ES: 「¡Lo deseo! ¡Haré todo lo que esté en mi poder!」
+PT: Eu desejo, sim! Faço tudo o que estiver ao meu alcance!
+ST: ok
+
+@147 fala id=3826 locutor=黒猫 alinh=id
+JP: ククク……そう、何でもするのね
+EN: Kuroneko「Kukuku... Really, you'll do everything.」
+HB: Kuroneko「Kukuku... Sério, você vai fazer de tudo.」
+ES: 「Kukuku... De verdad, harás todo.」
+PT: Kukuku... Então você faria qualquer coisa.
+ST: ok
+
+@148 narracao id=6187 alinh=id
+JP: でも黒猫のヤツ……嬉しそうだな
+EN: Kuroneko... She looks delighted...
+HB: Kuroneko... Ela parece encantada...
+ES: Kuroneko... Se ve complacida...
+PT: Mas Kuroneko... parece feliz.
+ST: ok
+
+@152 fala id=3827 locutor=黒猫 alinh=id
+JP: …………なら、あなたの魂は永遠に私のものよ
+EN: Kuroneko「...Then, your soul shall be mine for all eternity.」
+HB: Kuroneko「...Então, sua alma será minha por toda a＿eternidade.」
+ES: 「...Entonces, tu alma será mía por toda＿la eternidad.」
+PT: ............Então, a sua alma será minha por toda a eternidade.
+ST: ok
+
+@158 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「.........」
+HB: Kyousuke「.........」
+ES: 「.........」
+PT: ............
+ST: ok
+
+@159 narracao id=6188 alinh=id
+JP: どう反応していいかわからん
+EN: I'm not sure how to react...
+HB: Não sei como reagir...
+ES: No estoy seguro de cómo reaccionar...
+PT: Não sei como reagir.
+ST: ok
+
+@165 fala id=3828 locutor=黒猫 alinh=id
+JP: …………あなたには失望したわ
+EN: Kuroneko「...You disappoint me.」
+HB: Kuroneko「...Você me desapontou.」
+ES: 「...Me decepcionas.」
+PT: ............Você me decepcionou.
+ST: ok
+
+@166 narracao id=6189 alinh=id
+JP: 黒猫をがっかりさせてしまった
+EN: I disappointed Kuroneko...
+HB: Eu decepcionei Kuroneko...
+ES: Decepcioné a Kuroneko...
+PT: Decepcionei Kuroneko.
+ST: ok
+
+@177 fala id=1555 locutor=桐乃 alinh=id
+JP: うざっ！
+EN: Kirino「Annoying!」
+HB: Kirino「Chato!」
+ES: 「¡Molesto!」
+PT: Que irritante!
+ST: ok
+
+@178 fala id=5296 locutor=京介 alinh=id
+JP: うおっ
+EN: Kyousuke「Uwah!」
+HB: Kyousuke「Uwah!」
+ES: 「¡Uwah!」
+PT: Uoh!
+ST: ok
+
+@179 narracao id=6190 alinh=id
+JP: いきなり桐乃が乱入してきた！
+EN: Kirino suddenly appeared!
+HB: Kirino apareceu de repente!
+ES: ¡Kirino apareció de repente!
+PT: Kirino se meteu de repente!
+ST: ok
+
+@180 fala id=1556 locutor=桐乃 alinh=id
+JP: さっきから聞いてたら何？　二人して邪気眼トークしちゃってさあ！
+EN: Kirino「What are you two going on about?! Caught up in＿your unhealthy chat are you!」
+HB: Kirino「Sobre o que vocês dois estão falando?! Presos＿em sua conversa insalubre não é!」
+ES: 「¡¿De qué están hablando ustedes dos?! ¡Están＿enfrascados en su plática insana!」
+PT: Que é isso que eu tô ouvindo faz tempo? Vocês dois nesse papo de olho maligno!
+ST: ok
+
+@181 fala id=1557 locutor=桐乃 alinh=id
+JP: 聞いててマジ苛つくんだケド！　いい加減にしてくんない！？
+EN: Kirino「It's annoying just listening to it! Can't you get it over＿and done with?!」
+HB: Kirino「É irritante só de ouvir! Você não pode acabar＿com isso?!」
+ES: 「¡Es molesto solo escucharlo! ¡¿No pueden＿terminarlo de una vez?!」
+PT: Dá uma raiva só de ouvir! Dá pra parar de uma vez?!
+ST: ok
+
+@185 fala id=3829 locutor=黒猫 alinh=id
+JP: ……あら、何を怒っているの？
+EN: Kuroneko「...Oh my, what are you angry about?」
+HB: Kuroneko「...Nossa, por que você está com raiva?」
+ES: 「...Oh, vaya, ¿de qué te enojas?」
+PT: ......Ora, por que está brava?
+ST: ok
+
+@188 fala id=3830 locutor=黒猫 alinh=id
+JP: もしかして、あなたのお兄さんの魂が奪われるのが、気に入らない？
+EN: Kuroneko「Could it be that you are displeased about your＿brother's soul being taken away from you?」
+HB: Kuroneko「Será que você está descontente com a alma de seu＿irmão sendo tirada de você?」
+ES: 「¿Será que te disgusta que te quiten el alma＿de tu hermano?」
+PT: Será que não gosta de ver a alma do seu irmão sendo tomada?
+ST: ok
+
+@189 fala id=1558 locutor=桐乃 alinh=id
+JP: はあ？　電波すぎて意味わかんない！
+EN: Kirino「Hah? That's so nonsensical, I don't get it!」
+HB: Kirino「Hah? Isso é tão absurdo, que não entendo!」
+ES: 「¿Hah? Eso es tan absurdo que no lo entiendo.」
+PT: Hã? Isso é tão pirado que nem dá pra entender!
+ST: ok
+
+@193 fala id=3831 locutor=黒猫 alinh=id
+JP: ──残念。時間切れよ
+EN: Kuroneko「Unfortunate. It is time.」
+HB: Kuroneko「Infeliz. Está na hora.」
+ES: 「Desafortunado. Es momento.」
+PT: —Que pena. Acabou o tempo.
+ST: ok
+
+@197 fala id=3832 locutor=黒猫 alinh=id
+JP: もう……何もかもおしまいね。みんな消えていなくなるわ
+EN: Kuroneko「Everything has already ended. Everyone will＿vanish...」
+HB: Kuroneko「Tudo já acabou. Todos vão sumir...」
+ES: 「Todo ya terminó. Todos se desvanecerán...」
+PT: Agora... está tudo acabado. Todos vão desaparecer.
+ST: ok
+
+@198 fala id=5297 locutor=京介 alinh=id
+JP: ふてくされるなよ。悪かったって
+EN: Kyousuke「Please don't sulk, I'm sorry, okay?」
+HB: Kyousuke「Por favor, não fique de mau humor, me＿desculpe, ok?」
+ES: 「Por favor, no te pongas de mal humor,＿lo siento, ¿ok?」
+PT: Não fica emburrada. Já pedi desculpa.
+ST: ok
+
+@202 fala id=3833 locutor=黒猫 alinh=id
+JP: ふてくされてなんかないわ
+EN: Kuroneko「I am not sulking.」
+HB: Kuroneko「Eu não estou de mau humor.」
+ES: 「No estoy de mal humor.」
+PT: Não estou emburrada.
+ST: ok

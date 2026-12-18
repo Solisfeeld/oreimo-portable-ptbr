@@ -1,0 +1,160 @@
+# REPASSE — Oreimo PT-BR (PSP, 2 discos) — estado em 01/12/2026, encerramento da sessão
+
+> **Atualização 01/12 (manifesto 22NOV_ac, VIGENTE; sha256 dcd1618a5f7e25036dfca8435beca82851686fe857ba4df5333df7738d648ad9):** CKUR_0016TA V2 APROVADO (anel amarelo contínuo); correção do anel
+> escurecido aplicada nos 9 balões D2 aprovados afetados (BKIR_0020TB, BKIR_0030TA, CKUR_0001TC, DSAO_0003TB, EMAN_0008TC, EMAN_0015TC, FAYA_0013TA,
+> FAYA_0013TB, GSEN_0001TA; FAYA_0009TA era falso positivo). Acentos da FONTE.PGF aprovados (Á 2 px; nenhum outro glifo alterado).
+> CKUR_0016TC e GSEN_0005TA corrigidos = candidatas (`IF/candidatas/d2/anel_continuo_01dez/*_v2.png`). Origem: gerador D2 passa a usar
+> `ferramentas/tukkomi.py` (anel sobre a sombra); teste `testes/teste_anel_continuo.py`. D1: 54 aprovados + 34 das 119 candidatas com núcleo
+> escurecido (critério refinado) — só registro, sem autorização. A3 `PADRAO = "22NOV_ac"`; testes 32/32. Progresso: D1 99,7 % / 99,7 %; D2 92,0 % /
+> 98,4 %; total 96,5 % / 99,2 %. **Próximo: CKUR_0016TB** (`IF/folhas/CKUR_0016TB_JP_EN_PT_01dez.png`), aguarda avaliação.
+
+
+> **Atualização 01/12 (manifesto 22NOV_ab, VIGENTE):** glifo Á APROVADO DEFINITIVO (Mike): agudo deslocado 2 px (`FONTE_A_agudo_v1_desl2.pgf`, md5 fabd7365…),
+> D1 e D2; grave, circunflexo e til intactos; a variante de 3 px fica só como histórico (0444, sem teste). `IF/MANIFESTO_IMAGENS_FINAIS_22NOV_ab.tsv`
+> (sha256 9a2f4e4444bd38816a8bb9063c28617c0423dadb26b2c17ea98f18f2b48b8091); A3 `PADRAO = "22NOV_ab"`, Á fora da `PENDENTES_LISTA`; testes 32/32; simulações D1 (ENT) e D2 (F14) OK (só FONTE.PGF, 67 bytes).
+> Progresso: D1 99,7 % / 99,7 %; D2 91,6 % / 98,4 %; total 96,3 % / 99,2 %. **Próximo: CKUR_0016TA** (1º dos 9 balões reservados D2; folha
+> `IF/folhas/CKUR_0016TA_JP_EN_PT_01dez.png`), aguarda avaliação. O resto deste documento descreve o estado anterior (22NOV_aa).
+
+
+Este documento é para outra IA ou outra conta continuar **sem o histórico do chat**. Substitui o `REPASSE_IA_22NOV.md`, que fica como
+histórico.
+
+Responda ao Mike em **português do Brasil**, com relatórios curtos e objetivos.
+
+Ordem de leitura:
+1. `CLAUDE.md` (regras permanentes);
+2. este arquivo;
+3. `PF/INDICE_PENDENCIAS_01DEZ.md` (o que falta);
+4. `PF/HANDOFF_COMPLETO_22NOV.md`, só a seção do topo; o resto é histórico, do mais novo para o mais antigo;
+5. `PF/DECISOES_MIKE_22NOV.tsv` (log cronológico de decisões);
+6. `STATUS.md` (topo).
+
+Abreviações:
+- **IF** = `traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/`
+- **PF** = `traducao/PREPARACAO_FINAL_21NOV/`
+- **EG** = `traducao/ETAPA_GRAFICA_CONJUNTA_13NOV/`
+- **A3** = `PF/ferramenta_a3/`
+- **ENT** = `entrega/Oreimo_Disco1_PTBR.iso` (D1 entregue, md5 53eab298…, INTOCÁVEL)
+- **F14** = `build/fase14/raiz/build/iso_teste/F14_candidata_recursos.iso` (ISO de teste do D2)
+
+---
+
+## 1. Estado
+
+- **Manifesto vigente:** `IF/MANIFESTO_IMAGENS_FINAIS_22NOV_aa.tsv`, sha256 2ae654e2ad35d5c825106b71cfe4bfc57f62e67d72ec70aabe9140d5437e8a1b,
+  0444, 12 colunas TSV. Cada revisão é um arquivo novo e as antigas não são apagadas.
+- **A3:** `PADRAO = "22NOV_aa"`. Testes 32/32 (`A3/execucoes/testes_a3_22NOV_aa.log`).
+- **Progresso gráfico:**
+
+| | Feito | Pronto |
+|---|---|---|
+| D1 | 99,4 % | 99,7 % |
+| D2 | 91,2 % | 98,4 % |
+| Total | 96,0 % | 99,2 % |
+
+- Nenhuma ISO foi alterada e nenhum build foi executado nesta sessão. Nada foi publicado.
+- **Ponto de retomada: avaliar o glifo Á da FONTE.PGF** (D1 e D2). Variantes, hashes e folhas estão no `INDICE_PENDENCIAS_01DEZ.md` §2.1.A.
+  **Nada aprovado. Não escolher pelo Mike. Não gerar candidata nova antes da avaliação.**
+
+## 2. Fluxo de aprovação (como o Mike trabalha)
+
+1. Apresentar a comparação EXISTENTE do item (JP × EN × PT, com zoom e medidas). Avaliar item por item, nunca em bloco.
+2. Gerar candidata nova só quando o Mike pedir.
+   - Sempre a partir dos originais, por script reproduzível.
+   - Arquivo novo em 0444; nunca sobrescrever.
+   - Preservar as versões e os rascunhos (renomear com `_RASCUNHO_<motivo>`, nunca apagar).
+3. Na aprovação:
+   - novo manifesto (letra seguinte: depois de `aa` vem `ab`);
+   - texto "APROVADO DEFINITIVO (Mike, dd/mm): …", sem as palavras que a A3 lê como pendência: CANDIDATA, aguarda, conferir, pendente,
+     derivado;
+   - `A3/sincronizar_manifesto.py ANT SHA_ANT NOVA SHA_NOVA "comentário" D:recurso…`;
+   - testes: `build/venv/bin/python PF/ferramenta_a3/testes_a3.py <tmp>`, em segundo plano, esperando 32/32;
+   - simulação: `build/venv/bin/python PF/ferramenta_a3/sobrepor_manifesto.py --disco N --iso-base <ENT ou F14> --recursos '<regex>' --relatorio A3/execucoes/<nome>`,
+     sem gravar ISO;
+   - registros: `OREIMO_DATA=dd/mm python3 PF/scripts_pacote/registros_aprovacao_recursos_30nov.py …`, que recalcula o progresso.
+4. Depois, apresentar a comparação existente do próximo item e parar.
+
+**Fórmula do progresso:**
+- feito = (resolvidos + mantidos) / escopo, com 5 mantidos no D1 e 13 no D2; escopo 347 no D1 e 251 no D2;
+- pronto = feito + aguardam (+ 8 formalizações no D2);
+- valores atuais: D1 340 resolvidos e 1 aguardando; D2 216 resolvidos e 10 aguardando.
+
+## 3. O que foi feito na sessão de 30/11 a 01/12 (tudo aprovado pelo Mike; não reabrir)
+
+### 22NOV_v (30/11) — KIFK_0028TD e contorno dos balões do D2
+- **Defeito:** o anel colorido da borda era interrompido onde o texto PT sai do balão. O compositor mantinha a sombra dos espinhos por
+  cima do anel.
+- **O que foi feito:** auditoria de 333 balões, candidatas corrigidas e reauditoria com 0 falhas.
+- **Formalizado:** o KIFK e as correções dos 41 balões do D2 já aprovados, com o estado de aprovação preservado.
+- **Ficou de fora:** os 9 reservados e as 119 correções do D1, guardadas como candidatas e sem autorização.
+- **Cadeia:** `ferramentas/tukkomi.py` foi corrigido (anel sobre a sombra). `OREIMO_ANEL_LEGADO=1` restaura o antigo. Ver o risco no
+  §5.
+
+### Demais manifestos
+
+| Manifesto | Data | Recurso | O que mudou |
+|---|---|---|---|
+| 22NOV_w | 30/11 | tt_cesa D1 e D2 | versão de 20/11, "realizada pela equipe Solisfeeld." |
+| 22NOV_x | 01/12 | fl_info2 D2 | sem halo: letras compostas sobre o fundo semitransparente, como no JP/EN |
+| 22NOV_y | 01/12 | fl_info D2 | mesmo tratamento, tipografia atual preservada; linha nova 522 |
+| 22NOV_z | 01/12 | bd_tbg D2 | subtítulo V3 (detalhe abaixo); linha nova 352 |
+| 22NOV_aa | 01/12 | 8 letreiros de missão | D1 V3b e D2 V2 (detalhe abaixo) |
+
+### bd_tbg D2 (22NOV_z)
+- Composição: "■quebra-blocos troca-roupa" em Jost (OFL), corpo 10,75 px, peso 525, calibrado no romaji JP; ■ do JP; limpeza de 94 px de
+  restos e 13 pixels soltos.
+- Tom: 75 % V1 + 25 % V2.
+- **Inconsistência registrada:** o D1 entregue tem o subtítulo antigo. Ver §5.
+
+### Letreiros de missão (22NOV_aa)
+- **"Missão":**
+  - D2 em Bowlby One, a da v5;
+  - D1 em Archivo (OFL), peso 900, largura 105, +0,35 px de contorno, com as mesmas medidas do D2: 213×42 px, traço cerca de 9,1 px.
+- **Palavras de baixo:** saem das letras da PRÓPRIA linha inglesa de cada disco. "n" é o "u" girado, "d" é o "p" girado e "I" é o "l".
+  - D2: escala 0,915.
+  - D1: tamanho original.
+- **"!":** o do inglês de cada letreiro.
+- **Brilho:** as funções originais de cada disco, com o deslocamento calibrado ao JP.
+- **D1 V3b:** o alfa do brilho nas 8 linhas de cada borda é limitado ao envelope do JP, porque o corte era excesso da PT.
+- **Referências do Mike** (amostras do Figma), em `IF/referencias_mike/`:
+  - D2: amostra A, a mais próxima do inglês;
+  - D1: amostra E.
+
+Scripts novos e modificados: `IF/scripts/LEIA-ME_SCRIPTS_30NOV_01DEZ.md`.
+
+## 4. Pendências
+
+A lista completa e classificada está no `PF/INDICE_PENDENCIAS_01DEZ.md`. O ZIP é `PF/OREIMO_PENDENCIAS_GRAFICAS_01DEZ.zip`.
+
+- **Aprovação visual:** glifo Á (D1 e D2) e 9 balões reservados do D2. Para 5 deles há versão com o contorno corrigido.
+- **Formalização:** 8 derivados dos Records ORN102/103/120/149.
+- **Decisões:** ORN126 (recuo; 3 arquivos) e bd_thelp01 (D1 e D2).
+- **Sem autorização:** 119 correções de contorno do D1; a inconsistência do bd_tbg entre D1 e D2 (só registro).
+- **Fora da etapa gráfica:**
+  - tradução: 2.567 unidades do D2 sem PT, importação não autorizada;
+  - revisão editorial do D2: 0 `ok`;
+  - integração das ISOs: não autorizada;
+  - teste real da A3: não autorizado;
+  - QA no PPSSPP (Mike);
+  - publicação: não autorizada.
+
+## 5. Riscos e inconsistências conhecidos
+
+1. **tukkomi.py:** um build futuro do D1 sem `OREIMO_ANEL_LEGADO=1` aplica automaticamente as 119 correções de contorno do D1, que não
+   foram autorizadas.
+2. **Glifo Á:** a variante de 3 px não tem folha nem captura. As capturas `acentos_album` e `v83_acentos` (23/10) mostram só o original.
+3. **D1 entregue (ENT):**
+   - tem o subtítulo antigo do bd_tbg, o Á original e os letreiros e balões antigos;
+   - qualquer mudança exige ISO nova e autorização, sem tocar no ENT.
+4. **Números de linha do manifesto** andaram no 22NOV_y (+1 a partir da 522) e no 22NOV_z (+1 a partir da 352).
+5. **Teste N9 da A3:** usa o ORN126 como exemplo pendente. Quando o ORN126 for aprovado, o N9 precisa de outro exemplo pendente, e o
+   backup tem de ser feito antes.
+6. **Validação no PPSSPP:** os recursos desta sessão só foram conferidos na textura (tabela no índice, §2.6).
+
+## 6. Restrições permanentes (resumo; valem as do CLAUDE.md)
+
+- Não alterar ISOs nem gravar em `entrega/`. Não executar builds nem gravar ISO sem autorização.
+- Não apagar arquivos, versões ou rascunhos. Fazer backup antes de editar registros.
+- Não reabrir recursos encerrados. Não aprovar nada por conta própria. Não importar traduções textuais sem autorização.
+- Um teste do PPSSPP por vez, nunca com a configuração pessoal. Nada público.
+- Python só com a biblioteca padrão (+ Pillow, numpy, OpenCV e scipy em `build/venv`).

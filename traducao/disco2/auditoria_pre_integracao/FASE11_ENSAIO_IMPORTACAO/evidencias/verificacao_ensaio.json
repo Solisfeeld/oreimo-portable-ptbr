@@ -1,0 +1,92 @@
+{
+ "resultado": true,
+ "verificacoes": {
+  "arquivos: mesmas 269 cenas, cabeçalhos e lista de unidades iguais": {
+   "ok": true,
+   "detalhe": "cabeçalhos diferentes []; []"
+  },
+  "1. exatamente 2.567 unidades receberam PT, e são as chaves da fonte": {
+   "ok": true,
+   "detalhe": "2567"
+  },
+  "9a. nas cenas, só mudaram pt/st/nt das 2.567 (nenhuma outra unidade ou campo)": {
+   "ok": true,
+   "detalhe": "campos alterados {('nt', 'pt', 'st'): 2565, ('nt', 'pt'): 2}; fora da fonte []"
+  },
+  "8a. PT gravado = fonte = cópia restaurada (SHA-256 por chave)": {
+   "ok": true,
+   "detalhe": "2567"
+  },
+  "2. as 43 integradas: unidade idêntica (todos os campos) à base da Fase 10": {
+   "ok": true,
+   "detalhe": "43"
+  },
+  "3. as 7 restauradas: unidade, texto e caixas (incluindo as de continuação) idênticos à Fase 10": {
+   "ok": true,
+   "detalhe": "[('_GSEN_0003A', 69, 2), ('_GSEN_0013T', 124, 2), ('_GSEN_0022A', 28, 2), ('_GSEN_0023A', 77, 1), ('_GSEN_0025A', 156, 1), ('_GSEN_0027E', 13, 1), ('_GSEN_0027E', 15, 1)]"
+  },
+  "2b. as 43: caixas emitidas idênticas às da Fase 10 e PT = cópia restaurada": {
+   "ok": true,
+   "detalhe": "43/43"
+  },
+  "4. nenhum texto virou resumo com reticências (regra anti-truncamento)": {
+   "ok": true,
+   "detalhe": ""
+  },
+  "5. códigos ｛N：｝, ①, ♪ e 【】 corretos em relação ao JP": {
+   "ok": true,
+   "detalhe": ""
+  },
+  "6. nenhuma unidade perdeu começo ou fim (palavras emitidas = palavras da fonte)": {
+   "ok": true,
+   "detalhe": ""
+  },
+  "8b. emitido = layout da fonte em todas as 2.567": {
+   "ok": true,
+   "detalhe": "2567/2567"
+  },
+  "8c. sem fallback para japonês no ensaio (todas as unidades de texto com PT)": {
+   "ok": true,
+   "detalhe": "base F10 2567, ensaio 0"
+  },
+  "7a. oráculo: todos os 702, 1400 e opções dos 1301 coerentes (destino e contagem)": {
+   "ok": true,
+   "detalhe": "[]"
+  },
+  "7b. estrutura: sequência JP, tipos e blocos especiais preservados; inseridos só continuações": {
+   "ok": true,
+   "detalhe": "[]"
+  },
+  "7c. condicionais: nenhuma caixa nova entre a condicional e o bloco que ela controla": {
+   "ok": true,
+   "detalhe": "novos []; já existentes na base []"
+  },
+  "9b. nenhuma alteração fora dos textos da fonte e dos campos de índice": {
+   "ok": true,
+   "detalhe": "[]"
+  },
+  "largura: nenhuma linha sem escala acima de 484 u (limites do construtor: 480; área segura 484)": {
+   "ok": true,
+   "detalhe": "{'título/aviso (sem caixa de fala)': 32, '≤ 480': 2512, '481–484 (área segura do construtor)': 20, 'ESCALA ｛N：｝ > 484: conferir na tela': 3}; com escala acima de 484 (conferir na tela): [('_FAYA_0006G', 73, 496), ('_GSEN_0003A', 52, 485), ('_GSEN_0003A', 72, 487)]"
+  }
+ },
+ "estatistica": {
+  "blocos JP": 55247,
+  "caixas de continuação (base)": 27,
+  "caixas de continuação (ensaio)": 47,
+  "blocos não-texto conferidos": 36261,
+  "unidades emitidas da fonte": 2567
+ },
+ "estrutural": {
+  "caixa de continuação nova | fala importada maior que uma caixa": 20,
+  "campo de índice | remapeamento: caixas novas antes do destino": 20,
+  "campo de índice | contagem recontada: caixa nova dentro da janela": 1
+ },
+ "cenas_com_record_ou_replica_remapeado": [
+  "_CKUR_0018B",
+  "_GSEN_0003A",
+  "_GSEN_0009T",
+  "_GSEN_0013T"
+ ],
+ "condicionais_ja_na_base": []
+}

@@ -1,0 +1,18 @@
+disco	categoria	item	quantidade	estado	onde	proximo_passo
+1	1 diálogos sem tradução	unidades de cena com JP e sem PT	0	TRADUÇÃO CONCLUÍDA (18.522/18.522, ST ok)	traducao/disco1/cenas	—
+1	2 menus/mensagens em JP	strings do envpsp com JP e sem PT	0	TRADUÇÃO CONCLUÍDA	traducao/disco1/sistema/envpsp.tsv	—
+1	3 instruções/tutoriais	ajuda do minijogo (bd_thelp01), mensagens O.R.E.	0	PT na entrega	entrega + candidatas da etapa gráfica	—
+1	4 gráficos com JP não tratado	—	0	todos com PT ou preservados por decisão	ETAPA_GRAFICA_CONJUNTA_13NOV/INVENTARIO_FINAL.tsv	—
+1	5 traduções com erro registrado	7 CONFIRMADAS + 1 SUSPEITA da auditoria; 1 correção nova (AKYO_0145A @750); 4 campos de Record	11 textos + 4 Records	CORRIGIDO SÓ NA CANDIDATA (D1_candidata_retomada.iso, md5 9158d9c2…); entrega intocada	traducao/RETOMADA_13NOV/CORRECOES_DISCO1.tsv	integração: decisão do Mike
+1	6 preservado intencionalmente	kaomoji/reticências no envpsp; ícones ORN01–ORN64; logotipo do minijogo	23 strings + 64 ícones + 1 logo	PRESERVADO (decisões de 25/10 e do Disco 1)	envpsp.tsv; RECURSOS_AINDA_EM_JAPONES.tsv	—
+1	revisão	leitura semântica JP×PT registrada	17.923 de 18.852	TRADUZIDA E REVISADA (Claude); 929 sugestivas com menor só com verificação objetiva	traducao/RETOMADA_13NOV/RELATORIO_FINAL_RETOMADA.md §3	conferência humana das 929
+2	1 diálogos sem tradução	unidades de cena com JP e sem PT na candidata F14	0	TRADUZIDA NA CANDIDATA (18.496/18.496); no projeto oficial ainda faltam 2.560 (estão nas candidatas F13/F14, não integradas)	build/fase14/raiz/traducao/disco2/cenas	integração F13/F14: decisão do Mike
+2	2 menus/mensagens em JP	strings do envpsp com JP e sem PT na F14	0	TRADUZIDA NA CANDIDATA (no oficial faltam 232 títulos de cena, sincronizados na F14)	build/fase14/raiz/traducao/disco2/sistema/envpsp.tsv	integração
+2	2 menus/mensagens em JP	nó do Fluxograma 「彼方のマンション。」	1	CORRIGIDA NESTA RETOMADA (lote 01) → "O apartamento da Kanata." — candidata isolada	RETOMADA_TRADUCAO_17NOV/lote01_fluxograma_d2	integração: fluxograma.tabela() precisa ler fluxograma_extra.tsv (autorização)
+2	3 instruções/tutoriais	ajuda do minijogo (bd_thelp01), O.R.E., Conexão de dados	0	PT na candidata/F14	INVENTARIO_FINAL.tsv	—
+2	4 gráficos com JP não tratado	—	0	todos com candidata PT ou preservados por decisão	INVENTARIO_FINAL.tsv	avaliação geral/integração
+2	6 preservado intencionalmente	kaomoji no envpsp; metadados (584); ícones de Record ORN102–155 (12); CG301A/CG306A (não usados); os08–14 ('???'); marca-d'água os_bg; logotipo do minijogo	—	PRESERVADO (decisões anteriores)	RECURSOS_AINDA_EM_JAPONES.tsv; FASE14/PERMANECE_EM_JAPONES.tsv	—
+2	reservado (critério de conteúdo)	títulos do Álbum ligados a CGs de maiô/beijo/sedução com personagens menores	13	PENDENTE DE REVISÃO HUMANA ESPECIALIZADA (não traduzido pelo Claude por critério de conteúdo)	FASE14/ALBUM_71.tsv; PERMANECE_EM_JAPONES.tsv	tradução externa
+2	reservado (critério de conteúdo)	balões de réplica que citam falas reservadas	9	PENDENTE DE REVISÃO HUMANA ESPECIALIZADA	FASE14/PERMANECE_EM_JAPONES.tsv	tradução externa
+2	5 traduções com erro/decisão registrados	_FAYA_0014A @32 (erro real); _DSAO_0003T @100 (proposta com o balão DSAO_0003TB); 18 decisões de 07/11; padronizações adiadas (reticências, travessões, "hihi"→"Fufu" 13, "pro maninho")	—	AGUARDANDO DECISÃO DO MIKE (não reabertas)	humana/CORRECOES_TRABALHO_07NOV.tsv; DECISOES_PENDENTES_07NOV.tsv; ETAPA_GRAFICA/PENDENCIAS.tsv	decisão do Mike
+2	revisão	unidades sem revisão semântica (conteúdo sugestivo com menor)	982	TRADUZIDA, REVISÃO SEMÂNTICA PENDENTE (externa)	RETOMADA_13NOV/CONTEXTO_RECUPERADO_DISCO2.md §7	conferência humana

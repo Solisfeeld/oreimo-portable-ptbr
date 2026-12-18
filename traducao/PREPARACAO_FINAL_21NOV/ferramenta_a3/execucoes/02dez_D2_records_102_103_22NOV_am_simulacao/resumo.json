@@ -1,0 +1,20 @@
+{
+ "modo": "simulacao",
+ "disco": "2",
+ "iso_base": "/home/mike/Documentos/Oreimo/build/fase14/raiz/build/iso_teste/F14_candidata_recursos.iso",
+ "manifesto": "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/MANIFESTO_IMAGENS_FINAIS_22NOV_am.tsv",
+ "filtro": "^(image_ornament/ORN10[23]\\.gim|image_main/ORN10[23]\\.gim|CUT_ORN10[23]\\.gim)$",
+ "linhas_do_disco": 6,
+ "entram": 2,
+ "fora_por_estado": 4,
+ "chaves_prontas": 2,
+ "entradas_resdat": 2,
+ "entradas_first": 0,
+ "entradas_ja_iguais": 0,
+ "arquivos_iso_alterados": [
+  "/PSP_GAME/INSDIR/RES.DAT",
+  "/PSP_GAME/USRDIR/first.dat"
+ ],
+ "divergencias": [],
+ "resultado": "OK"
+}

@@ -1,0 +1,854 @@
+{
+ "execucao": "f11__GSEN_0024A_cadeia_R54_R55_0025A",
+ "iso_sha256": "47c60a6b2475c04787dd39276585d54e0a3cbf220ad42a85da213f1ac8454b24",
+ "fim": "ate",
+ "duracao_s": 655.5,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-09_22:23:11; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-09_22:35:30",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [
+  {
+   "t": 179.4,
+   "de": "_GSEN_0024A",
+   "ultimo_bloco": 367,
+   "para": "_GSEN_0025A",
+   "primeiro_bloco": 1
+  }
+ ],
+ "escolhas": [
+  {
+   "t": 131.7,
+   "cena": "_GSEN_0024A",
+   "bloco_1301": 301,
+   "opcoes_na_tela": 1,
+   "lado": "left",
+   "bloco_da_escolha": 302,
+   "bloco_depois": 302
+  },
+  {
+   "t": 250.2,
+   "cena": "_GSEN_0025A",
+   "bloco_1301": 57,
+   "opcoes_na_tela": 2,
+   "lado": "right",
+   "bloco_da_escolha": 58,
+   "bloco_depois": 58
+  },
+  {
+   "t": 319.2,
+   "cena": "_GSEN_0025A",
+   "bloco_1301": 188,
+   "opcoes_na_tela": 1,
+   "lado": "left",
+   "bloco_da_escolha": 189,
+   "bloco_depois": 189
+  }
+ ],
+ "replicas": [],
+ "trilha": {
+  "_GSEN_0024A": [
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   69,
+   70,
+   71,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   158,
+   159,
+   160,
+   161,
+   162,
+   163,
+   164,
+   165,
+   166,
+   167,
+   175,
+   176,
+   177,
+   178,
+   179,
+   180,
+   181,
+   182,
+   183,
+   184,
+   186,
+   187,
+   188,
+   270,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276,
+   277,
+   285,
+   286,
+   287,
+   288,
+   289,
+   290,
+   300,
+   302,
+   303,
+   304,
+   306,
+   307,
+   308,
+   309,
+   310,
+   311,
+   312,
+   313,
+   314,
+   315,
+   316,
+   322,
+   323,
+   324,
+   325,
+   326,
+   330,
+   331,
+   332,
+   333,
+   334,
+   367
+  ],
+  "_GSEN_0025A": [
+   1,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   19,
+   20,
+   31,
+   32,
+   33,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   58,
+   59,
+   60,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   109,
+   110,
+   111,
+   124,
+   142,
+   155,
+   156,
+   157,
+   158,
+   159,
+   186,
+   187,
+   189,
+   190,
+   191,
+   192,
+   194,
+   195,
+   197,
+   198,
+   199,
+   200,
+   201,
+   202,
+   203,
+   204,
+   205,
+   206,
+   207,
+   208,
+   210,
+   211,
+   212,
+   213,
+   215,
+   216,
+   217,
+   218,
+   219,
+   220,
+   221,
+   222,
+   223,
+   224,
+   225,
+   226,
+   227,
+   228,
+   229,
+   230,
+   231,
+   232,
+   233,
+   234,
+   235,
+   236,
+   237,
+   238,
+   239,
+   256
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 55,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 56,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 58,
+   "esq": 318,
+   "dir": 325,
+   "janela_1301": 57
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 59,
+   "esq": 318,
+   "dir": 0,
+   "janela_1301": 57
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 60,
+   "esq": 318,
+   "dir": 0,
+   "janela_1301": 57
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 186,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 187,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 189,
+   "esq": 318,
+   "dir": 0,
+   "janela_1301": 188
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 190,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": 188
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 191,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": 188
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 192,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": 188
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 194,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 195,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 197,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 198,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 199,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 200,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 201,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 202,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 203,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 204,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 205,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 206,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 207,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 208,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 210,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 211,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 212,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 213,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 215,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 216,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 217,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 218,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 219,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 220,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 221,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 222,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 223,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 224,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 225,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 226,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 227,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 228,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 229,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 230,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 231,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 232,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 233,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 234,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 235,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 236,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 237,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 238,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco": 239,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_GSEN_0025A",
+   "idx_jp": 200,
+   "tipo": "caixa_continuacao",
+   "blocos": [
+    200,
+    201
+   ],
+   "caixas": [
+    {
+     "bloco": 200,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0016__GSEN_0025A_b0200.png",
+     "estavel": true,
+     "medida": {
+      "locutor": "Kyousuke",
+      "fala": true,
+      "linhas_previstas": 3,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 382,
+        "x_fim_previsto": 381.8,
+        "desvio_bruto_px": 0.2,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": 0.0,
+        "espacos_previstos": 9,
+        "espacos_alinhados": 9,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 287,
+        "x_fim_previsto": 286.4,
+        "desvio_bruto_px": 0.6,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": 0.2,
+        "espacos_previstos": 6,
+        "espacos_alinhados": 6,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 3,
+        "x_ini": 70,
+        "x_fim": 200,
+        "x_fim_previsto": 200.8,
+        "desvio_bruto_px": -0.8,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -0.4,
+        "espacos_previstos": 2,
+        "espacos_alinhados": 2,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 95
+     },
+     "placa": {
+      "locutor_obj": "Kyousuke",
+      "dif_outra_caixa_da_mesma_fala": 0,
+      "pixels_nome": 95,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 55,
+      "dif_min_outro_locutor": 63,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0016__GSEN_0025A_b0200.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Kyousuke",
+      "fala": true,
+      "linhas_previstas": 3,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 382,
+        "x_fim_previsto": 381.8,
+        "desvio_bruto_px": 0.2,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": 0.0,
+        "espacos_previstos": 9,
+        "espacos_alinhados": 9,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 287,
+        "x_fim_previsto": 286.4,
+        "desvio_bruto_px": 0.6,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": 0.2,
+        "espacos_previstos": 6,
+        "espacos_alinhados": 6,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 3,
+        "x_ini": 70,
+        "x_fim": 200,
+        "x_fim_previsto": 200.8,
+        "desvio_bruto_px": -0.8,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -0.4,
+        "espacos_previstos": 2,
+        "espacos_alinhados": 2,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 95
+     }
+    },
+    {
+     "bloco": 201,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0017__GSEN_0025A_b0201.png",
+     "estavel": true,
+     "medida": {
+      "locutor": "Kyousuke",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 295,
+        "x_fim_previsto": 294.6,
+        "desvio_bruto_px": 0.4,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": 0.0,
+        "espacos_previstos": 4,
+        "espacos_alinhados": 4,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 209,
+        "x_fim_previsto": 209.8,
+        "desvio_bruto_px": -0.8,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -0.4,
+        "espacos_previstos": 2,
+        "espacos_alinhados": 2,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 95
+     },
+     "placa": {
+      "locutor_obj": "Kyousuke",
+      "dif_outra_caixa_da_mesma_fala": 0,
+      "pixels_nome": 95,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 55,
+      "dif_min_outro_locutor": 63,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0017__GSEN_0025A_b0201.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Kyousuke",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 295,
+        "x_fim_previsto": 294.6,
+        "desvio_bruto_px": 0.4,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": 0.0,
+        "espacos_previstos": 4,
+        "espacos_alinhados": 4,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 209,
+        "x_fim_previsto": 209.8,
+        "desvio_bruto_px": -0.8,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -0.4,
+        "espacos_previstos": 2,
+        "espacos_alinhados": 2,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 95
+     }
+    }
+   ]
+  }
+ ]
+}

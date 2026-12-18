@@ -1,0 +1,432 @@
+# CENA CKUR_0210E
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・義妹との契り
+EN: Kuroneko Route · Sister-in-law and the Pledge
+HB: Rota Kuroneko · Cunhada e o Juramento
+ES: Ruta de Kuroneko · Cuñada Y El Juramento
+PT: Rota Kuroneko · O pacto com a cunhadinha
+NT: 義妹（いもうと） = 'cunhadinha' (escrito 'cunhada', lido 'irmãzinha'); fecho em @126 parodia o título da série.
+ST: ok
+
+@11 narracao id=7908 alinh=id
+JP: どうにか全部、無事に終わったな
+EN: Finally. It all ended peacefully.
+HB: Finalmente. Tudo terminou pacificamente.
+ES: Finalmente. Todo terminó pacíficamente.
+PT: No fim, deu tudo certo, de algum jeito.
+ST: ok
+
+@12 narracao id=7909 alinh=id
+JP: これにて一件落着、ミッションコンプリート、か？
+EN: With this case closed, mission complete, right?
+HB: Com este caso encerrado, missão completa, certo?
+ES: Con este caso cerrado, misión completa, ¿verdad?
+PT: Caso encerrado, missão cumprida, né?
+ST: ok
+
+@19 fala id=4836 locutor=黒猫 alinh=id
+JP: 疲れたわね……そこの《義妹：いもうと》。この荷物持って
+EN: Kuroneko「How tiring... That little sister over there, hold onto＿this baggage.」
+HB: Kuroneko「Como é cansativo... Ei irmãzinha ai,＿segure essa bagagem.」
+ES: 「Qué cansado... Esa hermanita＿de allá, agarra este equipaje.」
+PT: Que cansaço... você aí, cunhadinha. Carregue esta bagagem.
+ST: ok
+
+@20 narracao id=7910 alinh=id
+JP: って思ってたんだけどな～……なんで黒猫さん、そこで爆弾落とすの？
+EN: That's what I thought but... Why does Kuroneko＿want to step on a landmine right now?
+HB: Isso é o que eu pensei, mas... Por que Kuroneko＿quer pisar em uma mina terrestre agora?
+ES: Eso fue lo que pensé pero... ¿Por qué Kuroneko quiere pisar＿una mina terrestre ahora mismo?
+PT: É o que eu achava, mas～... por que a Kuroneko-san tinha que soltar uma bomba logo agora?
+ST: ok
+
+@33 fala id=2709 locutor=桐乃 alinh=id
+JP: 妹ってなんのこと？
+EN: Kirino「What's this about a little sister?」
+HB: Kirino「O que é isso de uma irmãzinha?」
+ES: 「¿Qué es eso de una hermanita?」
+PT: Cunhadinha? Que história é essa?
+NT: No JP, Kirino ouve só 'imouto' (irmã). Em PT, ela estranha 'cunhadinha' e, no @46, entende como algum tipo de irmã; @52 corrige ('cunhada') = 『義理』を付けなさい.
+ST: ok
+
+@39 fala id=4837 locutor=黒猫 alinh=id
+JP: あなたよ、あなた。あなた以外の誰が、私の《義妹：いもうと》になるというの？
+EN: Kuroneko「Of course, I'm referring to you. Who else could＿become my little sister besides you?」
+HB: Kuroneko「Claro, estou me referindo a você. Quem mais＿poderia se tornar minha irmãzinha além de você?」
+ES: 「Por supuesto, me refiero a ti. ¿Quién más podría convertirse＿en mi hermanita además de ti?」
+PT: Você, você. Quem mais além de você se tornaria minha cunhadinha?
+ST: ok
+
+@46 fala id=2710 locutor=桐乃 alinh=id
+JP: なに、ついに電波で頭、沸いちゃった？　あたしがあんたの妹とか、いったいなにを受信したわけ？
+EN: Kirino「What, have you finally gone mad? Me, your little＿sister?  Where'd you get that from?」
+HB: Kirino「O que, você finalmente enlouqueceu? Eu, sua＿irmãzinha? De onde você tirou isso?」
+ES: 「Qué, ¿finalmente has enloquecido? ¿Yo, tu hermanita? ¿De＿dónde sacaste eso?」
+PT: Que foi, as ondas de rádio finalmente fritaram a sua cabeça? Eu, irmã sua ou coisa do tipo? Que sinal você captou?
+ST: ok
+
+@52 fala id=4838 locutor=黒猫 alinh=id
+JP: 『義理』を付けなさい、『義理』を。私だって、あなたの姉になんてなりたくないわ
+EN: Kuroneko「Do show some respect. It's not like I want to＿become your elder sister you know.」
+HB: Kuroneko「Mostre algum respeito. Não é como se eu quisesse＿me tornar sua irmã mais velha, sabe.」
+ES: 「Muestra algo de respeto. No es como si quisiera＿convertirme en tu hermana mayor, ¿sabes?」
+PT: Cunhada, eu disse, cunhada. Nem eu quero ser sua irmã mais velha.
+ST: ok
+
+@58 fala id=4839 locutor=黒猫 alinh=id
+JP: ……『《義：あ》《姉：ね》』になら、もうなっているのだけれどね
+EN: Kuroneko「...Though I already am.」
+HB: Kuroneko「...Embora eu já seja.」
+ES: 「...Aunque ya lo soy.」
+PT: ......Se bem que cunhada, isso eu já sou.
+NT: 『義姉』 = cunhada (mais velha).
+ST: ok
+
+@65 fala id=2711 locutor=桐乃 alinh=id
+JP: ……意味わかんないんだけど
+EN: Kirino「I don't get it.」
+HB: Kirino「Eu não entendo.」
+ES: 「No lo entiendo.」
+PT: ......Não tô entendendo nada.
+ST: ok
+
+@73 fala id=2712 locutor=桐乃 alinh=id
+JP: ね、ねえ……あんた、まさか……
+EN: Kirino「H-Hey... could it be, you...」
+HB: Kirino「E-Ei... poderia ser, você...」
+ES: 「O-Oye... ¿podría ser, que tú...」
+PT: E-ei... você, por acaso...
+ST: ok
+
+@85 fala id=11841 locutor=京介 alinh=id
+JP: あははははは……すまん桐乃。言ってなかったんだが俺、黒猫と付き合ってるんだわ
+EN: Kyousuke「Ahahahahaha... Sorry Kirino. I forgot to tell you, I'm＿currently dating Kuroneko.」
+HB: Kyousuke「Ahahahahaha... Desculpa Kirino. Esqueci de te＿contar, atualmente estou namorando Kuroneko.」
+ES: 「Ajajajajaja... Perdón Kirino. Olvidé decirte, actualmente＿estoy saliendo con Kuroneko.」
+PT: Ahahahahaha... foi mal, Kirino. Eu não tinha contado, mas eu tô namorando a Kuroneko.
+ST: ok
+
+@86 fala id=2713 locutor=桐乃 alinh=id
+JP: はぁ！？
+EN: Kirino「Hah!?」
+HB: Kirino「Hah!?」
+ES: 「¡¿Hah!?」
+PT: Hã!?
+ST: ok
+
+@87 fala id=4840 locutor=黒猫 alinh=id
+JP: そういうわけで、これからは私のことは『お《義：ね》《姉：え》さま』と呼びなさい。わかったわね、『《義妹：いもうと》』
+EN: Kuroneko「In that case, you are to refer to me as "onee-sama"＿from now on, get it? Little sister.」
+HB: Kuroneko「Nesse caso, você deve se referir a mim como＿"onee-sama" de agora em diante, entendeu?＿Irmãzinha.」
+ES: 「En ese caso, de ahora en adelante te referirás a mí como＿'onee-sama', ¿entendido? Hermanita.」
+PT: Portanto, de agora em diante, me chame de "cunhada querida". Entendeu, "cunhadinha"?
+NT: お義姉さま = 'cunhada querida'; @123 お義姉ちゃん = 'mana cunhada' (mais íntimo).
+ST: ok
+
+@88 fala id=2714 locutor=桐乃 alinh=id
+JP: え、うそ……うそでしょ？　これ、なにかの冗談だよね？
+EN: Kirino「Ah, you're lying... this is all a lie, right? T-This is＿some kind of joke, isn't it?」
+HB: Kirino「Ah, você está mentindo... isso é tudo mentira,＿certo? I-Isso é algum tipo de piada, não é?」
+ES: 「Ah, estás mintiendo... todo esto es una mentira, ¿verdad?＿E-Esto es algún tipo de broma, ¿no?」
+PT: Hã, mentira... é mentira, né? Isso é alguma piada, né?
+ST: ok
+
+@89 fala id=11842 locutor=京介 alinh=id
+JP: 桐乃？　大丈夫か？
+EN: Kyousuke「Kirino? Are you all right?」
+HB: Kyousuke「Kirino? Você está bem?」
+ES: 「¿Kirino? ¿Estás bien?」
+PT: Kirino? Tá tudo bem?
+ST: ok
+
+@90 fala id=2715 locutor=桐乃 alinh=id
+JP: そんな、そんなことあるわけ……
+EN: Kirino「T-That's impossi...」
+HB: Kirino「I-Isso é impossí...」
+ES: 「E-Eso es imposi...」
+PT: Não, não tem como uma coisa dessas...
+ST: ok
+
+@91 fala id=4841 locutor=黒猫 alinh=id
+JP: まさに茫然自失、そのものね
+EN: Kuroneko「She's really dumbfounded.」
+HB: Kuroneko「Ela está realmente estupefata.」
+ES: 「Está realmente atónita.」
+PT: É o próprio retrato da estupefação.
+ST: ok
+
+@92 fala id=11843 locutor=京介 alinh=id
+JP: ……なあ、黒猫。やっぱもうちょっと、言うタイミング選んだほうがよかったんじゃないか？
+EN: Kyousuke「...Hey, Kuroneko, don't you think it would've been＿better to explain this another time?」
+HB: Kyousuke「...Ei, Kuroneko, você não acha que seria melhor＿explicar isso outra hora?」
+ES: 「...Oye, Kuroneko, ¿no crees que hubiera sido mejor explicar＿esto en otro momento?」
+PT: ......Ei, Kuroneko. Não era melhor ter escolhido um pouco melhor a hora de contar?
+ST: ok
+
+@93 fala id=4842 locutor=黒猫 alinh=id
+JP: この《義妹：いもうと》を相手に、そんなもの選んでもムダというものよ。それに──
+EN: Kuroneko「If we're talking about this little sister, what other＿better timing is there to choose? Furthermore---」
+HB: Kuroneko「Se estamos falando dessa irmãzinha, que outro＿momento melhor para escolher? Além disso---」
+ES: 「Si hablamos de esta hermanita, ¿qué mejor momento hay＿para elegir? Además---」
+PT: Com esta cunhadinha, escolher a hora é inútil. Além disso—
+ST: ok
+
+@94 fala id=17030 locutor=沙織 alinh=id
+JP: お～、やはりお付き合いを始めておられましたか！　これはおめでとうございますでござる！　黒猫氏、京介氏！！
+EN: Saori「Oh! So you two are indeed dating! Congratulations＿you two! Kuroneko-shi, Kyousuke-shi!」
+HB: Saori「Oh! Então vocês dois estão realmente namorando!＿Parabéns a vocês dois! Kuroneko-shi, Kyousuke-shi!」
+ES: 「¡Oh! ¡Entonces ustedes dos están saliendo de verdad!＿¡Felicidades a los dos! ¡Kuroneko-shi, Kyousuke-shi!」
+PT: Ooh, então começaram mesmo a namorar! Meus parabéns, Kuroneko-shi, Kyousuke-shi!!
+ST: ok
+
+@95 fala id=4843 locutor=黒猫 alinh=id
+JP: 普通は気付くものよ。こうしてね。まあ、ありがとうとでも言っておこうかしらね
+EN: Kuroneko「I'm just being open about it. That's all to it. Well,＿thanks anyway.」
+HB: Kuroneko「Estou apenas sendo aberto sobre isso. Isso é tudo.＿Bem, obrigado de qualquer maneira.」
+ES: 「Solo estoy siendo abierta al respecto. Eso es todo. Bueno,＿gracias de todos modos.」
+PT: Normalmente, as pessoas percebem. Assim, ó. Bem, vou ao menos agradecer.
+NT: EN errou; JP: 普通は気付くものよ。こうしてね = normalmente se percebe, como ela (Saori) percebeu.
+ST: ok
+
+@96 fala id=11844 locutor=京介 alinh=id
+JP: はは……まあ、サンキューな、沙織
+EN: Kyousuke「Haha... well, thanks, Saori.」
+HB: Kyousuke「Haha... bem, obrigado, Saori.」
+ES: 「Jeje... bueno, gracias, Saori.」
+PT: Haha... bom, valeu, Saori.
+ST: ok
+
+@97 fala id=17031 locutor=沙織 alinh=id
+JP: いえいえ。そう言って頂けると、こちらとしても応援したかいがあるというものでござるよ
+EN: Saori「No, not at all. You're too polite. I wish to cheer you＿two on～」
+HB: Saori「Não, de jeito nenhum. Você é muito educado.＿Eu gostaria de animar vocês dois～」
+ES: 「No, de nada. Eres demasiado cortés. Deseo animarlos a＿los dos～」
+PT: Não há de quê. Ouvir isso faz valer a pena ter torcido por vocês.
+ST: ok
+
+@98 fala id=11845 locutor=京介 alinh=id
+JP: ああ。こうしてまとまったのも、みんなのおかげだぜ
+EN: Kyousuke「Yeah. It's all thanks to everyone that we're here＿today.」
+HB: Kyousuke「Sim. É tudo graças a todos que estamos aqui＿hoje.」
+ES: 「Sí. Es todo gracias a todos que estamos aquí hoy.」
+PT: É. Se deu tudo certo assim, foi graças a todo mundo.
+ST: ok
+
+@99 fala id=4844 locutor=黒猫 alinh=id
+JP: もういいでしょう？　早く帰りましょうよ。今日は、また家に寄ってくれるのでしょう？
+EN: Kuroneko「That's all for today, right? Let's go home early. Are＿you staying over at my house today again?」
+HB: Kuroneko「Isso é tudo por hoje, certo? Vamos para casa mais＿cedo. Você vai ficar na minha casa hoje de novo?」
+ES: 「Eso es todo por hoy, ¿verdad? Vámonos a casa temprano.＿¿Te quedas en mi casa hoy otra vez?」
+PT: Já chega, não? Vamos logo para casa. Hoje você vai passar lá em casa de novo, não vai?
+ST: ok
+
+@100 fala id=11846 locutor=京介 alinh=id
+JP: おう。受験勉強のほうも順調に進んでるしな。今日は一日、おまえに付き合うぜ
+EN: Kyousuke「Yeah. My studies for the exams are proceeding＿smoothly. I can accompany you for the entire day＿today.」
+HB: Kyousuke「Sim. Meus estudos para os exames estão indo bem.＿Posso acompanhá-la o dia inteiro hoje.」
+ES: 「Sí. Mis estudios para los exámenes están avanzando bien.＿Puedo acompañarte todo el día hoy.」
+PT: Vou. Os estudos pro vestibular estão indo bem. Hoje, fico com você o dia inteiro.
+ST: ok
+
+@101 fala id=4845 locutor=黒猫 alinh=id
+JP: ふふ……妹たちがあなたに会いたがってるんだけど、会ってもらえるかしら？
+EN: Kuroneko「Hehe... My little sisters wish to meet you, so go see＿them later for a while, all right?」
+HB: Kuroneko「Hehe... Minhas irmãzinhas querem te encontrar,＿então vá vê-las mais tarde por um tempo, certo?」
+ES: 「Jeje... Mis hermanitas desean conocerte, así que ve a verlas＿un rato después, ¿de acuerdo?」
+PT: Fufu... as minhas irmãs querem ver você. Poderia encontrá-las?
+ST: ok
+
+@102 fala id=11847 locutor=京介 alinh=id
+JP: もちろん
+EN: Kyousuke「Sure.」
+HB: Kyousuke「Claro.」
+ES: 「Seguro.」
+PT: Claro.
+ST: ok
+
+@103 fala id=17032 locutor=沙織 alinh=id
+JP: おうおう、お熱いでございますなぁ……
+EN: Saori「Ooo, it's getting pretty hot in here...」
+HB: Saori「Está ficando muito quente aqui...」
+ES: 「Ooo, se está poniendo bastante caliente aquí...」
+PT: Ora, ora, que calorzinho, hein...
+ST: ok
+
+@104 fala id=2716 locutor=桐乃 alinh=id
+JP: そ……そ、そ……
+EN: Kirino「T-T-T...」
+HB: Kirino「I-I-I...」
+ES: 「T-T-T...」
+PT: I... i, i...
+NT: そ……そ、そ…… prenuncia そんなの (@108); PT 'I… i, i…' → 'Isso…'.
+ST: ok
+
+@108 fala id=2717 locutor=桐乃 alinh=id
+JP: そんなの絶対にダメ──────！！！！
+EN: Kirino「That's absolutely forbidden-------!!!!」
+HB: Kirino「Isso é absolutamente proibido-------!!!!」
+ES: 「¡¡Eso está absolutamente prohibido-------!!!!」
+PT: Isso não pode de jeito nenhum─────!!!!
+ST: ok
+
+@109 fala id=11848 locutor=京介 alinh=id
+JP: お、復活したのか
+EN: Kyousuke「Oh, has she risen from the dead?」
+HB: Kyousuke「Oh, ela ressuscitou dos mortos?」
+ES: 「Oh, ¿ha resucitado de entre los muertos?」
+PT: Ah, ressuscitou.
+ST: ok
+
+@110 fala id=4846 locutor=黒猫 alinh=id
+JP: あら、どうしたのかしら、《義妹：いもうと》？
+EN: Kuroneko「Oh my, what's the matter, little sister?」
+HB: Kuroneko「Oh meu, qual é o problema, irmãzinha?」
+ES: 「Vaya, ¿qué pasa, hermanita?」
+PT: Ora, o que foi, cunhadinha?
+ST: ok
+
+@111 fala id=2718 locutor=桐乃 alinh=id
+JP: どうしたのじゃないっ！　さっきから黙って聞いてりゃ、アンタたち……！
+EN: Kirino「Don't "what's the matter" me! I've been silently＿listening to you two talk just now, you two...!」
+HB: Kirino「Não "me importo" com isso! Eu estive＿silenciosamente ouvindo vocês dois conversando＿agora, vocês dois...!」
+ES: 「¡No me digas 'qué pasa'! He estado escuchando en silencio＿lo que ustedes dos hablaban hace un momento, ustedes＿dos...!」
+PT: Que "o que foi" o quê! Eu aqui ouvindo calada, e vocês...!
+ST: ok
+
+@112 fala id=4847 locutor=黒猫 alinh=id
+JP: 仲間外れが寂しかったのかしら？　どうしようもない《義妹：いもうと》ね
+EN: Kuroneko「So you're feeling lonely after being left out? What a＿troubling little sister.」
+HB: Kuroneko「Então você está se sentinda sozinha depois de ser＿deixada de fora? Que irmãzinha problemática.」
+ES: 「¿Así que te sientes sola por haber sido dejada de lado? Qué＿hermanita tan problemática.」
+PT: Ficou triste por ser deixada de fora? Que cunhadinha mais sem jeito.
+ST: ok
+
+@113 fala id=2719 locutor=桐乃 alinh=id
+JP: だからそれがウザいっつってんの！　あんたに《義妹：いもうと》呼ばわりされる筋合いは……
+EN: Kirino「That's why I said that you're annoying! It's not worth＿being called 'little sister' by you...」
+HB: Kirino「É por isso que eu disse que você é irritante!＿Não vale a pena ser chamada de 'irmãzinha'＿por você...」
+ES: 「¡Por eso dije que eres molesta! No vale la pena que＿me llames 'hermanita'...」
+PT: É exatamente isso que é irritante! Você não tem direito nenhum de me chamar de cunhadinha...
+ST: ok
+
+@114 fala id=4848 locutor=黒猫 alinh=id
+JP: よかったらあなたも家に来る？
+EN: Kuroneko「How about coming over to my house if you'd like?」
+HB: Kuroneko「Que tal vir até minha casa, se quiser?」
+ES: 「¿Qué tal si vienes a mi casa si te gustaría?」
+PT: Se quiser, quer vir lá em casa também?
+ST: ok
+
+@115 fala id=2720 locutor=桐乃 alinh=id
+JP: へっ？　え、あ……だ、誰があんたの家なんかっ！
+EN: Kirino「Eh? A-Ah... w-who would want to go to your house?!」
+HB: Kirino「Eh? A-Ah... quem iria querer ir na sua casa?!」
+ES: 「¿Eh? ¿A-Ah...? q-quién querría ir a tu casa?!」
+PT: Hã? Ah, é... q-quem é que ia pra sua casa!
+ST: ok
+
+@116 fala id=4849 locutor=黒猫 alinh=id
+JP: 妹がいるから、丁度いいわ。同じ『いもうと』同士、仲良くなさい？
+EN: Kuroneko「I have little sisters too, it's perfect. You're all 'little＿sisters', so I'm sure you'll all get along?」
+HB: Kuroneko「Eu também tenho irmãzinhas, é perfeito. Vocês são＿todas 'irmãzinhas', então tenho certeza que＿vocês vão se dar bem?」
+ES: 「También tengo hermanitas, es perfecto. Todas son＿'hermanitas', así que estoy segura de que se llevarán bien?」
+PT: Tenho irmãs, então vem bem a calhar. Sejam amigas, como "irmãzinhas" que são, sim?
+NT: Aqui 『いもうと』 em kana = irmãzinhas (Kirino e as irmãs da Kuroneko).
+ST: ok
+
+@117 fala id=2721 locutor=桐乃 alinh=id
+JP: ～～～～～～～～～～～～～～！！！！！！！！
+EN: Kirino「～～～～～～～～～～～～～!!!!!!!!」
+HB: Kirino「～～～～～～～～～～～～～!!!!!!!!」
+ES: 「～～～～～～～～～～～～～!!!!!!!!」
+PT: ～～～～～～～～～～～～～～!!!!!!!!
+ST: ok
+
+@118 narracao id=15481 alinh=id
+JP: まったく。この二人は、これからもずっとこんな感じなのかね？
+EN: Good grief. Will the two of them be stay like this in＿the future?
+HB: Minha nossa. Será que as duas ficarão assim no＿futuro?
+ES: Por Dios. ¿Las dos se quedarán así en el futuro?
+PT: Francamente. Será que essas duas vão continuar assim pra sempre?
+ST: ok
+
+@119 narracao id=15482 alinh=id
+JP: でも元が親友の二人だしな……それに、ちょこっと別の関係が加わっても、きっと変わらずにやっていくんだろう
+EN: Still, the both of them are already good friends...＿furthermore, it's just another way of bonding＿between them, I'm sure nothing will change.
+HB: Ainda assim, as duas já são boas amigas... ademais,＿é apenas mais uma forma de vínculo entre elas,＿tenho certeza de que nada vai mudar.
+ES: Aún así, ambas ya son buenas amigas... además, es solo otra＿manera de vincularse entre ellas, estoy seguro de que nada＿cambiará.
+PT: Mas, afinal, as duas eram melhores amigas... e, mesmo com uma relação diferente a mais, com certeza vão continuar do mesmo jeito.
+ST: ok
+
+@120 narracao id=15483 alinh=id
+JP: なんたって俺は、本気で──黒猫が桐乃を《義妹：いもうと》と呼ぶ関係になるのを、望んでるんだからな
+EN: And, I really wish that ---- Kuroneko and I will be in a＿relationship that allows her to address Kirino as a＿little sister.
+HB: E eu realmente desejo que ---- Kuroneko e eu＿tenhamos um relacionamento que permita que ela se＿dirija a Kirino como uma irmãzinha.
+ES: Y, realmente deseo que ---- Kuroneko y yo estemos en＿una relación que le permita llamarle a Kirino hermana pequeña.
+PT: Afinal, eu desejo de verdade — que se chegue ao ponto de a Kuroneko chamar a Kirino de cunhadinha.
+NT: Sujeito de 関係になる omitido; PT impessoal ('que se chegue'). EN 'Kuroneko and I'.
+ST: ok
+
+@121 fala id=4850 locutor=黒猫 alinh=id
+JP: あら、私もそうなることを望んでいるわよ？
+EN: Kuroneko「Oh my, that's what I have in mind too.」
+HB: Kuroneko「Oh meu, isso é o que eu tenho em mente também.」
+ES: 「Vaya, eso es lo que yo también tengo en mente.」
+PT: Ora, eu também desejo que isso aconteça, sabia?
+ST: ok
+
+@122 fala id=2722 locutor=桐乃 alinh=id
+JP: あたしはぜぇ～ったい、認めないからっ！！
+EN: Kirino「I will absolute～ly not acknowledge this!」
+HB: Kirino「Eu absolutamente não reconhecerei isso!」
+ES: 「¡Yo absoluta～mente no reconoceré esto!」
+PT: Eu nunca, jama～is, vou aceitar isso!!
+ST: ok
+
+@123 fala id=4851 locutor=黒猫 alinh=id
+JP: そこでしおらしく、『お《義：ね》《姉：え》ちゃん』と呼んでくれれば、私がこの台詞を言うことができたのに……残念だわ
+EN: Kuroneko「If only you were to call me "onee-sama" obediently, I＿would be able to say that phrase... what a pity.」
+HB: Kuroneko「Se você me chamasse de "onee-sama" obedientemente,＿eu seria capaz de dizer essa frase... que pena.」
+ES: 「Si solo me llamaras 'onee-sama' obedientemente, sería＿capaz de decir esa frase... qué lástima.」
+PT: Se, nessa hora, você me chamasse de "mana cunhada", toda dócil, eu poderia dizer esta fala... que pena.
+ST: ok
+
+@124 fala id=2723 locutor=桐乃 alinh=id
+JP: は？　いったいなに言うつもりだったっつーの？
+EN: Kirino「Huh? What are you planning to say?」
+HB: Kirino「Hã? O que você está planejando dizer?」
+ES: 「¿Huh? ¿Qué planeas decir?」
+PT: Hã? E o que é que você ia dizer, afinal?
+ST: ok
+
+@125 fala id=4852 locutor=黒猫 alinh=id
+JP: ふ……決まってるじゃない
+EN: Kuroneko「Heh... isn't it obvious?」
+HB: Kuroneko「Heh... não é óbvio?」
+ES: 「Jeh... ¿no es obvio?」
+PT: Hm... não é óbvio?
+ST: ok
+
+@126 fala id=4853 locutor=黒猫 alinh=id
+JP: 『私の《義妹：いもうと》がこんなに可愛いわけがない』って
+EN: Kuroneko「It's 'My Little Sister Can't Be This Cute'.」
+HB: Kuroneko「É 'Minha irmãzinha não pode ser tão fofa'.」
+ES: 「Es 'Mi Hermana Pequeña No Puede Ser Tan Linda'.」
+PT: "Não tem como minha cunhadinha ser tão fofa assim".
+ST: ok
+
+@152 aviso alinh=seq
+JP: オプションに『ツーショット弾幕』が追加されました
+EN: "TwoShot Barrage" is now available in options
+HB: "TwoShot Barrage" is now available in options
+PT: "Comentários na Conversa a Dois" foi adicionado às Opções.
+ST: ok
+
+@154 aviso alinh=seq
+JP: オプションに『ツーショットヒント』が追加されました
+EN: "TwoShot Hint" is now available in options
+HB: "TwoShot Hint" is now available in options
+PT: "Dicas da Conversa a Dois" foi adicionado às Opções.
+ST: ok

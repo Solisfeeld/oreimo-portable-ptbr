@@ -1,0 +1,8 @@
+# Errata de `AUDITORIA_LINGUISTICA_09NOV` (preservada sem alteração)
+
+| # | onde | o que estava escrito | o correto | prova |
+|---|---|---|---|---|
+| 1 | `5_RELATORIO.md` §2 | "Em 8 linhas, a coluna `pt_v4` da proposta guarda só um resumo (#25, 29, 31–35)" | São **7 chaves**, as mesmas listadas. Na proposta, as três colunas (`pt_anterior`, `pt_v4` e `pt_final_proposto`) estão resumidas nessas 7. O "8" foi erro de contagem; não existe oitava chave | `TRUNCAMENTOS_CONFIRMADOS.tsv`; varredura de todos os TSVs das 43 (§2 do `RELATORIO_INTEGRIDADE.md`) |
+| 2 | `5_RELATORIO.md` §1 e §5; `4_DECISOES_HUMANAS.tsv` D10 | "das 438 … só as 6 foram conferidas. As outras 432 nunca foram" | **Errado.** As 432 têm veredito de comparação JP×PT por IA registrado na `REVISAO_SEMANTICA.tsv` (427 "OK" e 5 "OK-NOTA"); as 6 eram FORA-ESCOPO até o Claude 4.6. O que vale: só 5 das 432 têm justificativa individual, as 427 "OK" não têm, e nenhuma das 438 tem aprovação humana | `COBERTURA_438_RECONCILIACAO.tsv`; `CONFERENCIA_438.tsv`; `RELATORIO_PENDENCIAS_07NOV.md` l.48 |
+| 3 | `3_PROPOSTAS_POR_CENA.tsv`, linha de `_GSEN_0027E` @15 (#35) | restauração para o texto **anterior** ("…nem mais um número.") | Isso aplicava a decisão MANTER_ANTERIOR da proposta, ainda pendente. Para recuperar a integridade sem decidir nada, restaura-se o texto **integrado** completo (V4: "…não consegui avançar a contagem."). A escolha anterior × V4 segue em aberto (D02) | `DIVERGENCIAS_43.tsv` #35 |
+| 4 | `5_RELATORIO.md` §2 | "18 cena = reavaliação, ≠ proposta" | Correto, mas incompleto: o #35 também diverge, além de truncado. Por categoria: 18 iguais, 18 divergentes, 6 truncadas (proposta = reavaliação) e 1 truncada e divergente | `DIVERGENCIAS_43.tsv` coluna `categoria` |

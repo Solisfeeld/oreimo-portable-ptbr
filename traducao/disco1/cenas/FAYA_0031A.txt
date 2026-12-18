@@ -1,0 +1,635 @@
+# CENA FAYA_0031A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: あやせ編・あやせの人生相談２　夏コミ編
+EN: Ayase Route ・ Ayase's Life Counseling 2 - Summer Comiket Arc
+HB: Rota Ayase ・ Aconselhamento de vida de Ayase 2 - Arco Comiket de verão
+ES: Ruta de Ayase · La Vida Counseling De Ayase 2 - El Arco＿Del Comiket De Verano
+PT: Rota Ayase · O conselho de vida da Ayase 2: Comiket de verão
+ST: ok
+
+@22 fala id=655 locutor=あやせ alinh=id
+JP: や、やっと入れましたね
+EN: Ayase「W-We finally got in.」
+HB: Ayase「F-Finalmente entramos.」
+ES: 「F-Finalmente entramos.」
+PT: F-finalmente entramos.
+ST: ok
+
+@23 fala id=14238 locutor=京介 alinh=id
+JP: おう
+EN: Kyousuke「Yeah.」
+HB: Kyousuke「Sim.」
+ES: 「Sí.」
+PT: É.
+ST: ok
+
+@29 fala id=656 locutor=あやせ alinh=id
+JP: うわっ……中もすごい熱気
+EN: Ayase「Woah... It's hot in here as well.」
+HB: Ayase「Woah... Está quente aqui também.」
+ES: 「Woah... También hace calor aquí dentro.」
+PT: Nossa... aqui dentro também está um calor.
+ST: ok
+
+@30 fala id=14239 locutor=京介 alinh=id
+JP: さっそくだけど、少し休憩にするか？　暑いところで並んでて、疲れたろ？
+EN: Kyousuke「Should we take a little break? I know we just got in,＿but I'm sure you're tired from queuing in the heat.」
+HB: Kyousuke「Devemos fazer uma pequena pausa? Sei que acabamos＿de entrar, mas tenho certeza que você está cansada＿de ficar na fila no calor.」
+ES: 「¿Deberíamos tomar un pequeño descanso? Sé que＿acabamos de entrar, pero estoy seguro de que estás cansada＿de hacer fila bajo el calor.」
+PT: Logo de cara, mas, quer descansar um pouco? Deve estar cansada de ficar na fila no calor.
+ST: ok
+
+@32 fala id=657 locutor=あやせ alinh=id
+JP: い、いえ……まだまだ大丈夫です
+EN: Ayase「N-No... I'm fine.」
+HB: Ayase「N-Não, eu estou bem.」
+ES: 「N-No... Estoy bien.」
+PT: N-não... ainda estou bem.
+ST: ok
+
+@33 fala id=14240 locutor=京介 alinh=id
+JP: そんなに気張らなくても。俺たちには買いたいものなんてないし、目当てのイベントもない
+EN: Kyousuke「There's no need to rush. It's not like we're here for＿the events and merchandise anyway...」
+HB: Kyousuke「Não precisa se apressar. Não é como se estivéssemos＿aqui para os eventos e mercadorias de qualquer＿maneira...」
+ES: 「No hay necesidad de apresurarse. No es como＿si estuviéramos aquí por los eventos y la mercancía de todos＿modos...」
+PT: Não precisa forçar tanto. A gente não tem nada pra comprar, nem evento que queira ver.
+ST: ok
+
+@34 fala id=14241 locutor=京介 alinh=id
+JP: ゆっくり見物しようぜ
+EN: Kyousuke「Let's just walk around at our own pace.」
+HB: Kyousuke「Vamos andar no nosso próprio ritmo.」
+ES: 「Caminemos a nuestro propio ritmo.」
+PT: Vamos olhar com calma.
+ST: ok
+
+@40 fala id=658 locutor=あやせ alinh=id
+JP: でも……桐乃だったら、いきなり休憩したりはしませんよね？
+EN: Ayase「But... If Kirino was here, she wouldn't stop to rest,＿would she?」
+HB: Ayase「Mas... Se Kirino estivesse aqui, ela não pararia＿para descansar, não é?」
+ES: 「Pero... Si Kirino estuviera aquí, no se detendría a descansar,＿¿verdad?」
+PT: Mas... a Kirino não ia descansar logo de cara, ia?
+ST: ok
+
+@41 fala id=14242 locutor=京介 alinh=id
+JP: まあな
+EN: Kyousuke「You got that right.」
+HB: Kyousuke「Você tem razão.」
+ES: 「Tienes razón.」
+PT: Bom, não.
+ST: ok
+
+@42 narracao id=9448 alinh=id
+JP: あいつだったら、目当ての本を買うために東館に直行コースだろうよ。もしくは西館企業ブースか？
+EN: If it's her, she'd probably head straight for the east＿hall to get the books she's after. Or she might head＿to the west hall where the commercial booths are.
+HB: Se for ela, provavelmente iria para o corredor leste＿para pegar os livros que procura. Ou ela pode ir para＿o corredor oeste, onde estão os estandes comerciais.
+ES: Si es ella, probablemente iría directo al salón este＿para conseguir los libros que busca. O podría ir al salón oeste＿donde están los puestos comerciales.
+PT: Ela ia direto pro pavilhão leste comprar os livros que queria. Ou pros estandes de empresas no pavilhão oeste?
+NT: 東館/西館 = pavilhões leste/oeste do Tokyo Big Sight.
+ST: ok
+
+@48 fala id=659 locutor=あやせ alinh=id
+JP: なら、わたしも……同じようにしたいです
+EN: Ayase「In that case... We should do the same.」
+HB: Ayase「Nesse caso... Devemos fazer o mesmo.」
+ES: 「En ese caso... Deberíamos hacer lo mismo.」
+PT: Então eu também... quero fazer igual.
+ST: ok
+
+@49 narracao id=9449 alinh=id
+JP: 桐乃の気持ちをわかるために、か
+EN: All this in an attempt to understand Kirino better...
+HB: Tudo isso na tentativa de entender melhor Kirino...
+ES: Todo esto en un intento de entender mejor a Kirino...
+PT: Pra entender o que a Kirino sente, é?
+ST: ok
+
+@50 fala id=14243 locutor=京介 alinh=id
+JP: わかったよ。行こう
+EN: Kyousuke「Alright. Let's go.」
+HB: Kyousuke「Tudo bem. Vamos.」
+ES: 「Muy bien. Vamos.」
+PT: Tá bom. Vamos.
+ST: ok
+
+@67 fala id=660 locutor=あやせ alinh=id
+JP: ふわ
+EN: Ayase「Ah!」
+HB: Ayase「Ah!」
+ES: 「¡Ah!」
+PT: Fuwa.
+ST: ok
+
+@68 fala id=14244 locutor=京介 alinh=id
+JP: おっと、転ぶなよ？
+EN: Kyousuke「Woah! Watch your step!」
+HB: Kyousuke「Woah! Cuidado onde pisa!」
+ES: 「¡Woah! ¡Cuidado donde pisas!」
+PT: Opa, não vai cair.
+ST: ok
+
+@70 fala id=661 locutor=あやせ alinh=id
+JP: は、はい……
+EN: Ayase「Y-Yes...」
+HB: Ayase「S-Sim...」
+ES: 「S-Sí...」
+PT: S-sim...
+NT: reaproveitado de FAYA_0004A@47
+ST: ok
+
+@77 fala id=662 locutor=あやせ alinh=id
+JP: きゃ
+EN: Ayase「Ah!」
+HB: Ayase「Ah!」
+ES: 「¡Ah!」
+PT: Kyah.
+ST: ok
+
+@78 fala id=14245 locutor=京介 alinh=id
+JP: 大丈夫か？
+EN: Kyousuke「Are you okay?」
+HB: Kyousuke「Você está bem?」
+ES: 「¿Estás bien?」
+PT: Tá tudo bem?
+ST: ok
+
+@80 fala id=663 locutor=あやせ alinh=id
+JP: は、はい
+EN: Ayase「Y-Yes...」
+HB: Ayase「S-Sim...」
+ES: 「S-Sí...」
+PT: S-sim.
+NT: reaproveitado de FAYA_0011T@94
+ST: ok
+
+@81 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「...」
+HB: Kyousuke「...」
+ES: 「...」
+PT: ............
+NT: reaproveitado de FAYA_0003A@131
+ST: ok
+
+@82 narracao id=9450 alinh=id
+JP: あやせのやつ……周りがオタクだらけで萎縮してるのか、初めて来た場所に緊張しているのか、注意力が散漫になっているな
+EN: Oh, Ayase. Whether it's because we're surrounded＿by otaku or because she's nervous being here for＿the first time, she's unusually absent-minded.
+HB: Ah, Ayase. Seja porque estamos cercados por otaku＿ou porque ela está nervosa por estar aqui pela＿primeira vez, ela é extraordinariamente distraída.
+ES: Oh, Ayase. Ya sea porque estamos rodeados de otakus＿o porque está nerviosa por estar aquí por primera vez, está＿inusualmente distraída.
+PT: A Ayase... seja porque se sente intimidada no meio de tanto otaku, seja porque tá nervosa num lugar novo, tá bem desatenta.
+ST: ok
+
+@83 fala id=14246 locutor=京介 alinh=id
+JP: ほら
+EN: Kyousuke「Here.」
+HB: Kyousuke「Aqui.」
+ES: 「Aquí.」
+PT: Toma.
+ST: ok
+
+@85 fala id=664 locutor=あやせ alinh=id
+JP: えっ？
+EN: Ayase「Eh?」
+HB: Ayase「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@86 fala id=14247 locutor=京介 alinh=id
+JP: 手、繋ぐか？　はぐれないようにさ
+EN: Kyousuke「Let's hold hands so we don't get separated.」
+HB: Kyousuke「Vamos dar as mãos para não nos separarmos.」
+ES: 「Tomémonos de las manos para que no nos separen.」
+PT: Vamos dar as mãos? Pra não se perder.
+ST: ok
+
+@92 fala id=665 locutor=あやせ alinh=id
+JP: い、イヤです！
+EN: Ayase「N-No way!」
+HB: Ayase「S-Sem chance!」
+ES: 「¡N-Ni hablar!」
+PT: N-não quero!
+ST: ok
+
+@95 fala id=14248 locutor=京介 alinh=id
+JP: そんな強烈にイヤがることないだろ！？
+EN: Kyousuke「It's not that big a deal, is it?!」
+HB: Kyousuke「Não é grande coisa, é?!」
+ES: 「¡No es para tanto, ¿no?!」
+PT: Não precisa recusar com tanta força!?
+ST: ok
+
+@101 fala id=666 locutor=あやせ alinh=id
+JP: ……だめに決まってるじゃないですか。……手、汗かいちゃってるし
+EN: Ayase「That definitely won't do... Besides, my hands are all＿sweaty.」
+HB: Ayase「Isso definitivamente não vai funcionar...＿Além disso, minhas mãos estão suadas.」
+ES: 「Eso definitivamente no puede ser... Además, tengo＿las manos sudadas.」
+PT: ......É claro que não pode. ......A minha mão está suada.
+ST: ok
+
+@102 fala id=14249 locutor=京介 alinh=id
+JP: じゃあ、せめて服のすそとかでいいから掴んでろよ。去年桐乃もそうしてたし
+EN: Kyousuke「Hold on to my sleeve at least. Kirino did that last＿year.」
+HB: Kyousuke「Segure-se pelo menos na minha manga. Kirino＿fez isso no ano passado.」
+ES: 「Al menos agárrate de mi manga. Kirino hizo eso el año＿pasado.」
+PT: Então, pelo menos, segura na barra da minha roupa. A Kirino fez isso no ano passado.
+ST: ok
+
+@103 fala id=667 locutor=あやせ alinh=id
+JP: ……こうですか？
+EN: Ayase「...Like this?」
+HB: Ayase「...Assim?」
+ES: 「...¿Así?」
+PT: ......Assim?
+ST: ok
+
+@104 fala id=14250 locutor=京介 alinh=id
+JP: おう
+EN: Kyousuke「Yeah.」
+HB: Kyousuke「Sim.」
+ES: 「Sí.」
+PT: Isso.
+ST: ok
+
+@118 narracao id=9452 alinh=id
+JP: 俺たちが最初に向かったのは、東館４ホール
+EN: First we headed to the fourth hall in the western＿section.
+HB: Primeiro fomos para o quarto salão na seção oeste.
+ES: Primero nos dirigimos al cuarto salón de la sección oeste.
+PT: O primeiro lugar aonde fomos foi o salão 4 do pavilhão leste.
+ST: ok
+
+@119 narracao id=9453 alinh=id
+JP: 広大な空間に、サークルブースがズラリと並んでいる
+EN: Various circles had lined up their stalls in the vast＿area.
+HB: Vários círculos alinharam suas barracas na＿vasta área.
+ES: Varios círculos habían alineado sus puestos en la vasta área.
+PT: Num espaço enorme, estandes de círculos enfileirados a perder de vista.
+ST: ok
+
+@120 fala id=14251 locutor=京介 alinh=id
+JP: ここが同人誌即売会の会場だ。【夏コミ】のメインといってもいい
+EN: Kyousuke「This is where they sell doujinshi. You could say it's＿the main part of 【Summer Comiket】.」
+HB: Kyousuke「É aqui que eles vendem doujinshi. Você poderia＿dizer que é a parte principal do 【Comiket de verão】.」
+ES: 「Aquí es donde venden doujinshi. Podrías decir que es＿la parte principal del 【Comiket de Verano】.」
+PT: Aqui é a feira de doujinshi. Dá pra dizer que é o principal da 【Comiket de verão】.
+ST: ok
+
+@125 fala id=668 locutor=あやせ alinh=id
+JP: わたし、同人誌即売会というものが……いまいちわかっていなかったんですが……
+EN: Ayase「I don't really understand this doujinshi market thing＿you mentioned...」
+HB: Ayase「Eu realmente não entendo essa coisa de mercado＿doujinshi que você mencionou...」
+ES: 「No entiendo muy bien este mercado de doujinshi＿que mencionaste...」
+PT: Eu não entendia direito o que era essa tal feira de doujinshi...
+ST: ok
+
+@126 fala id=669 locutor=あやせ alinh=id
+JP: もしかして、あの机のひとつひとつで……
+EN: Ayase「All these tables, do you mean...」
+HB: Ayase「Todas essas mesas, você quer dizer...」
+ES: 「Todas estas mesas, ¿quieres decir...」
+PT: será que em cada uma daquelas mesas...
+ST: ok
+
+@127 fala id=14252 locutor=京介 alinh=id
+JP: ああ、同人誌を頒布してる
+EN: Kyousuke「Yeah, they're selling doujinshi.」
+HB: Kyousuke「Sim, eles estão vendendo doujinshi.」
+ES: 「Sí, están vendiendo doujinshi.」
+PT: É, distribuem doujinshi.
+ST: ok
+
+@133 fala id=670 locutor=あやせ alinh=id
+JP: ……すごい
+EN: Ayase「...Amazing.」
+HB: Ayase「...Incrível.」
+ES: 「...Increíble.」
+PT: ......Incrível.
+ST: ok
+
+@134 fala id=14253 locutor=京介 alinh=id
+JP: だろ？
+EN: Kyousuke「I know, right?」
+HB: Kyousuke「Eu sei, não é mesmo?」
+ES: 「Lo sé, ¿verdad?」
+PT: Né?
+ST: ok
+
+@135 fala id=14254 locutor=京介 alinh=id
+JP: 沙織にいわせると、『みんなで創るお祭り』──なんだとさ
+EN: Kyousuke「Saori would call this a "festival created by＿everyone".」
+HB: Kyousuke「Saori chamaria isso de "festival＿criado por todos".」
+ES: 「Saori llamaría a esto un «festival creado por todos».」
+PT: Segundo a Saori, é "um festival que todo mundo cria junto".
+ST: ok
+
+@136 narracao id=9454 alinh=id
+JP: 俺とあやせは、特に同人誌を買うわけでもなく、ぶらぶらと『島中』を見物していった
+EN: Ayase and I aren't here to buy anything in＿particular, so we're just strolling around.
+HB: Ayase e eu não estamos aqui para comprar nada em＿particular, então estamos apenas passeando.
+ES: Ayase y yo no estamos aquí para comprar nada en particular,＿así que solo estamos paseando.
+PT: Eu e a Ayase, sem comprar doujinshi nenhum, fomos passeando e olhando as "ilhas".
+NT: 島中 = 'ilhas' (fileiras centrais de mesas da Comiket).
+ST: ok
+
+@138 fala id=671 locutor=あやせ alinh=id
+JP: あ……あれって、桐乃が好きな『メルル』の本ですか？
+EN: Ayase「Ah... Isn't that a Meruru book which Kirino likes so＿much?」
+HB: Ayase「Ah... Não é um livro de Meruru que Kirino tanto＿gosta?」
+ES: 「Ah... ¿No es ese un libro de Meruru que le gusta tanto＿a Kirino?」
+PT: Ah... aquele não é um livro da "Meruru", de que a Kirino gosta?
+ST: ok
+
+@139 fala id=14255 locutor=京介 alinh=id
+JP: そうみたいだな。見に行ってみるか？
+EN: Kyousuke「Seems like it. Shall we go take a look?」
+HB: Kyousuke「Parece que sim. Vamos dar uma olhada?」
+ES: 「Parece que sí. ¿Vamos a echar un vistazo?」
+PT: Parece. Quer ir dar uma olhada?
+ST: ok
+
+@141 fala id=672 locutor=あやせ alinh=id
+JP: あの……ふと気が付いたんですけど、もしかして……桐乃もいまここに来てるんじゃ
+EN: Ayase「Um... I just realized this, but... what if Kirino is here＿as well?」
+HB: Ayase「Hum... Acabei de perceber isso, mas... e se＿Kirino estiver aqui também?」
+ES: 「Um... Me acabo de dar cuenta de esto, pero... ¿y si Kirino＿también está aquí?」
+PT: É... me ocorreu agora, mas... será que a Kirino também não está aqui?
+ST: ok
+
+@142 fala id=14256 locutor=京介 alinh=id
+JP: そういや、あいつの予定を確認してなかったな。もしかしたらいるかもしれん
+EN: Kyousuke「Now that you mention it, I never asked what she's＿doing today. It's possible.」
+HB: Kyousuke「Agora que você mencionou isso, eu não perguntei＿o que ela estaria fazendo hoje. É possível.」
+ES: 「Ahora que lo mencionas, nunca le pregunté qué está＿haciendo hoy. Es posible.」
+PT: Falando nisso, não perguntei os planos dela. Pode ser que esteja.
+ST: ok
+
+@148 fala id=673 locutor=あやせ alinh=id
+JP: た、たいへん！？
+EN: Ayase「W-Wouldn't that be bad?!」
+HB: Ayase「I-Isso não seria ruim?!」
+ES: 「¡¿N-No sería eso malo?!」
+PT: Q-que perigo!?
+ST: ok
+
+@149 fala id=14257 locutor=京介 alinh=id
+JP: いやあ……大丈夫だろ。こんなたくさん人がいるのに、出くわさねえって
+EN: Kyousuke「Nah, it's fine. With this many people around, we＿won't run into her.」
+HB: Kyousuke「Não, tudo bem. Com tantas pessoas por perto,＿não vamos encontrá-la.」
+ES: 「No, está bien. Con tanta gente alrededor, no nos＿cruzaremos con ella.」
+PT: Não... deve estar tudo bem. Com tanta gente, a gente não vai topar com ela.
+ST: ok
+
+@154 fala id=3127 locutor=？？？ alinh=id
+JP: よっし、これで壁サークル巡りは終了っと。え～っとお次は～
+EN: ???「Alright, finished surveying the stalls along the＿edges. Up next is...」
+HB: ???「Tudo bem, terminei de inspecionar as barracas＿ao longo das extremidades. A seguir é...」
+ES: 「Muy bien, terminé de inspeccionar los puestos de＿los bordes. Lo siguiente es...」
+PT: Pronto, terminei a volta pelos círculos de parede. Hã, e o próximo～
+NT: 壁サークル = círculos de parede (os mais populares).
+ST: ok
+
+@158 fala locutor=京介 alinh=seq
+JP: ………………
+EN: Kyousuke「......」
+HB: Kyousuke「......」
+ES: 「......」
+PT: ..................
+NT: reaproveitado de FAYA_0000A@20
+ST: ok
+
+@160 fala id=674 locutor=あやせ alinh=id
+JP: どうかしました？
+EN: Ayase「What's wrong?」
+HB: Ayase「O que foi?」
+ES: 「¿Qué pasa?」
+PT: Aconteceu algo?
+ST: ok
+
+@161 fala id=14258 locutor=京介 alinh=id
+JP: ──なんでもない。出くわさないとは思うけど、一応念のために、メルルのサークルには近づかないようにしようぜ
+EN: Kyousuke「...Nothing. Although it's unlikely, let's play it safe＿and avoid the Meruru stalls.」
+HB: Kyousuke「...Nada. Embora seja improvável, vamos nos＿precaver e evitar as barracas de Meruru.」
+ES: 「...Nada. Aunque es poco probable, seamos precavidos＿y evitemos los puestos de Meruru.」
+PT: —Nada. Acho que não vamos topar, mas, por via das dúvidas, vamos evitar os círculos da Meruru.
+ST: ok
+
+@163 fala id=675 locutor=あやせ alinh=id
+JP: そ、そうですね
+EN: Ayase「Y-You're right.」
+HB: Ayase「V-Você tem razão.」
+ES: 「T-Tienes razón.」
+PT: É-é verdade.
+ST: ok
+
+@179 fala id=14259 locutor=京介 alinh=id
+JP: お、マスケラの本じゃねえか
+EN: Kyousuke「Oh, that looks like a Maschera stall!」
+HB: Kyousuke「Oh, isso parece uma tenda de Maschera!」
+ES: 「Oh, ¡ese parece un puesto de Maschera!」
+PT: Opa, livro de Maschera.
+ST: ok
+
+@180 fala id=676 locutor=あやせ alinh=id
+JP: マスケラ？
+EN: Ayase「Maschera?」
+HB: Ayase「Maschera?」
+ES: 「¿Maschera?」
+PT: Maschera?
+ST: ok
+
+@181 fala id=14260 locutor=京介 alinh=id
+JP: アニメだよ。結構好きなんだ、俺。ちょっと見て行こうぜ？
+EN: Kyousuke「It's an anime. I kinda like it. Mind taking a look?」
+HB: Kyousuke「É um anime. Até que eu gosto. Importa-se de＿dar uma olhada?」
+ES: 「Es un anime. Me gusta bastante. ¿Te importa que echemos＿un vistazo?」
+PT: Um anime. Eu gosto bastante. Vamos dar uma olhada?
+ST: ok
+
+@187 fala id=677 locutor=あやせ alinh=id
+JP: はあ
+EN: Ayase「Okay.」
+HB: Ayase「Ok.」
+ES: 「De acuerdo.」
+PT: Sim.
+ST: ok
+
+@188 narracao id=9455 alinh=id
+JP: 俺たちが向かったのは、マスケラの二次創作サークル＿《『孤高の闇猫』：ロンリーキャット》
+EN: We turned and walked towards a stand belonging to＿a Maschera doujin circle called Lonely Cat.
+HB: Nós nos viramos e caminhamos em direção a um＿estande pertencente a um círculo de doujin Maschera＿chamado Gato Solitário.
+ES: Giramos y caminamos hacia un puesto perteneciente a＿un círculo doujin de Maschera llamado Lonely Cat.
+PT: Fomos até um círculo de doujinshi de Maschera, o "Lonely Cat".
+NT: Revisão: 二次創作 = obra derivada (doujinshi), não 'fanfic' (texto).
+ST: ok
+
+@189 fala id=14261 locutor=京介 alinh=id
+JP: この主人公、俺に似てね？
+EN: Kyousuke「Doesn't this main character kind of look like me?」
+HB: Kyousuke「Esse personagem principal não se parece comigo?」
+ES: 「¿No parece este protagonista un poco a mí?」
+PT: Esse protagonista não parece comigo?
+ST: ok
+
+@195 fala id=678 locutor=あやせ alinh=id
+JP: どれです？
+EN: Ayase「Which one?」
+HB: Ayase「Qual deles?」
+ES: 「¿Cuál?」
+PT: Qual?
+ST: ok
+
+@196 fala id=14262 locutor=京介 alinh=id
+JP: これこれ
+EN: Kyousuke「This one.」
+HB: Kyousuke「Este.」
+ES: 「Este.」
+PT: Este, este.
+ST: ok
+
+@202 fala id=679 locutor=あやせ alinh=id
+JP: お兄さんは、こんなに美形じゃないですよ？
+EN: Ayase「You're not quite that handsome, Onii-san.」
+HB: Ayase「Você não é tão bonito assim, Onii-san.」
+ES: 「No eres tan guapo, Onii-san.」
+PT: O Onii-san não é tão bonito assim, não é?
+ST: ok
+
+@203 fala id=14263 locutor=京介 alinh=id
+JP: ちょ、言葉を選ぼうよ。さすがに傷つくわ
+EN: Kyousuke「Hey, try to play along! You're hurting me.」
+HB: Kyousuke「Ei, tente jogar junto! Você está me machucando.」
+ES: 「Oye, ¡sigue la corriente! Me estás hiriendo.」
+PT: Ei, escolhe as palavras. Assim até eu me magoo.
+ST: ok
+
+@205 fala id=680 locutor=あやせ alinh=id
+JP: ごめんなさい。でも──ふふっ
+EN: Ayase「I'm sorry. But... Haha.」
+HB: Ayase「Desculpe. Mas... Haha.」
+ES: 「Lo siento. Pero... Jaja.」
+PT: Desculpe. Mas— fufu.
+ST: ok
+
+@206 fala id=14264 locutor=京介 alinh=id
+JP: なに？
+EN: Kyousuke「What?」
+HB: Kyousuke「O que?」
+ES: 「¿Qué?」
+PT: Que foi?
+ST: ok
+
+@212 fala id=681 locutor=あやせ alinh=id
+JP: 『俺はそれほどオタクじゃない』なんて言ってたくせに
+EN: Ayase「You even said you're not that much of an otaku.」
+HB: Ayase「Você até disse que não é tão otaku assim.」
+ES: 「Incluso dijiste que no eres tan otaku.」
+PT: Você dizia que "não era tão otaku assim",
+ST: ok
+
+@213 fala id=682 locutor=あやせ alinh=id
+JP: いまのお兄さん、凄くオタクっぽかったですよ？
+EN: Ayase「Onii-san, what you just said sounded very much like＿an otaku.」
+HB: Ayase「Onii-san, o que você acabou de dizer soou muito＿como um otaku.」
+ES: 「Onii-san, lo que acabas de decir sonó mucho a un otaku.」
+PT: mas, agora, o Onii-san parecia muito otaku.
+ST: ok
+
+@214 fala id=14265 locutor=京介 alinh=id
+JP: ……そ、そうかな？
+EN: Kyousuke「R-Really?」
+HB: Kyousuke「S-Sério?」
+ES: 「¿E-En serio?」
+PT: ......S-será?
+ST: ok
+
+@220 fala id=683 locutor=あやせ alinh=id
+JP: はい
+EN: Ayase「Yes.」
+HB: Ayase「Sim.」
+ES: 「Sí.」
+PT: Sim.
+ST: ok
+
+@221 fala id=14266 locutor=京介 alinh=id
+JP: …………き、きもかった？
+EN: Kyousuke「...A-Am I disgusting?」
+HB: Kyousuke「...Sou repugnante?」
+ES: 「...¿S-Soy asqueroso?」
+PT: ............F-foi nojento?
+ST: ok
+
+@222 fala id=684 locutor=あやせ alinh=id
+JP: はい。凄く
+EN: Ayase「Yes. Very much so.」
+HB: Ayase「Sim. Muito mesmo.」
+ES: 「Sí. Muchísimo.」
+PT: Sim. Muito.
+ST: ok
+
+@223 fala id=14267 locutor=京介 alinh=id
+JP: おまえはハッキリものを言い過ぎだからな
+EN: Kyousuke「You don't have to be so frank.」
+HB: Kyousuke「Você não precisa ser tão franca.」
+ES: 「No tienes que ser tan directa.」
+PT: Você é sincera demais, sabia?
+ST: ok
+
+@224 fala id=14268 locutor=京介 alinh=id
+JP: はぁ……そっか
+EN: Kyousuke「*sigh* So that's how it is.」
+HB: Kyousuke「*suspiro* Então é assim.」
+ES: 「*suspiro* Así que así son las cosas.」
+PT: Haa... entendi.
+ST: ok
+
+@225 narracao id=9456 alinh=id
+JP: ……いつの間にか俺って、キモオタになっていたのか
+EN: When did I turn into such a disgusting otaku?
+HB: Quando eu me transformei em um otaku tão nojento?
+ES: ¿Cuándo me convertí en un otaku tan asqueroso?
+PT: ......Quando foi que eu virei um otaku nojento?
+ST: ok
+
+@227 fala id=685 locutor=あやせ alinh=id
+JP: でも、イヤじゃないです
+EN: Ayase「I don't hate it though.」
+HB: Ayase「Mas eu não odeio isso.」
+ES: 「Pero no lo odio.」
+PT: Mas não é que eu não goste.
+ST: ok
+
+@228 fala id=14269 locutor=京介 alinh=id
+JP: ……えっ
+EN: Kyousuke「Eh?」
+HB: Kyousuke「Eh?」
+ES: 「¿Eh?」
+PT: ......Hã?
+ST: ok
+
+@230 fala id=686 locutor=あやせ alinh=id
+JP: わたしは……
+EN: Ayase「I...」
+HB: Ayase「Eu...」
+ES: 「Yo...」
+PT: Eu...
+ST: ok
+
+@237 fala id=4964 locutor=黒猫 alinh=id
+JP: …………私のサークルの正面で、いちゃいちゃしないでくれるかしら
+EN: Kuroneko「...Would you two stop flirting in front of my stand?」
+HB: Kuroneko「...Vocês dois podem parar de flertar na frente＿do meu estande?」
+ES: 「...¿Querrían dejar de coquetear frente a mi puesto?」
+PT: ............Poderiam não ficar de namorico na frente do meu círculo?
+ST: ok
+
+@245 fala id=14270 locutor=京介 alinh=id
+JP: ……え？
+EN: Kyousuke「...Eh?」
+HB: Kyousuke「...Eh?」
+ES: 「...¿Eh?」
+PT: ......Hã?
+NT: reaproveitado de AKYO_0056T@154
+ST: ok

@@ -1,0 +1,338 @@
+# CENA _DSAO_0022A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: いつもとは違う朝
+EN: A Morning Unlike Any Other
+ES: Una Mañana Distinta A Cualquier Otra
+PT: Uma manhã diferente
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@13 narracao alinh=seq
+JP: 翌朝――
+EN: The next morning,
+ES: A la mañana siguiente,
+PT: Na manhã seguinte—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@14 narracao alinh=seq
+JP: 俺が階段を下りていくと、玄関のところで桐乃と出くわした。
+EN: I went down the stairs and came across Kirino at＿the foyer.
+PT: quando desci a escada, dei de cara com a Kirino na entrada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@15 fala id=6114 locutor=京介 alinh=id
+JP: ふぁぁ……おはよ
+EN: Kyousuke「*yawn*... Mornin'.」
+ES: 「*bostezo*... Buenos días.」
+PT: Uaaah...... bom dia.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@21 fala id=4854 locutor=桐乃 alinh=id
+JP: チッ……あんた夏休みだからって、いつまで寝てるわけ？
+EN: Kirino「Tch... Do you plan on sleeping forever just because＿it's summer break?」
+PT: Tsc...... só porque são férias, vai dormir até que horas?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=4855 locutor=桐乃 alinh=id
+JP: 今日、みんな来るっつったっしょ？
+EN: Kirino「You do know that everyone's coming by today?」
+ES: 「Sabes que todos vienen hoy?」
+PT: Eu não falei que todo mundo vinha hoje?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 fala id=6115 locutor=京介 alinh=id
+JP: いまから支度すりゃ、あいつら来るまでには間に合うだろ
+EN: Kyousuke「I'll get ready now, I'll make it before they get here.」
+ES: 「Me prepararé ahora, estaré listo antes de que lleguen.」
+PT: Se eu me arrumar agora, dá tempo antes de elas chegarem.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 fala id=4856 locutor=桐乃 alinh=id
+JP: ……
+EN: Kirino「...」
+ES: 「...」
+PT: ......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 narracao alinh=seq
+JP: こっち来てみ、と、指で招く桐乃。
+EN: Kirino gestured her index finger, as if saying "over＿here".
+PT: A Kirino me chama com o dedo: vem cá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@39 fala id=6116 locutor=京介 alinh=id
+JP: なんだよ
+EN: Kyousuke「What?」
+ES: 「Qué?」
+PT: Que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 narracao alinh=seq
+JP: 桐乃に従いリビングの中を覗き見ると――
+EN: Following her directions, I look in the living room＿and...
+PT: Seguindo a Kirino, espiei a sala e—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@52 fala id=5660 locutor=黒猫 alinh=id
+JP: あら、おはよう……先輩。ずいぶん遅いお目覚めね
+EN: Kuroneko「Oh my, good morning... Senpai. You sure woke up＿late.」
+PT: Ora, bom dia...... senpai. Acordou bem tarde, hein.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@53 fala id=6117 locutor=京介 alinh=id
+JP: 黒猫？　早いな、もう来てたのかよ
+EN: Kyousuke「Kuroneko? You're here really early.」
+ES: 「Kuroneko? Estás aquí realmente temprano.」
+PT: Kuroneko? Que cedo, já tava aqui?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@59 fala id=5661 locutor=黒猫 alinh=id
+JP: ええ――この女だけに準備を任せておくわけにはいかないから
+EN: Kuroneko「Yes, I can't just leave that woman alone to handle＿all the preparations.」
+PT: Sim—não dá pra deixar a preparação só nas mãos desta mulher.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=5662 locutor=黒猫 alinh=id
+JP: また石炭クッキーを食べたくはないでしょう？
+EN: Kuroneko「You don't want to eat charcoal cookies again, do＿you?」
+PT: Você não quer comer biscoito de carvão de novo, quer?
+NT: 石炭クッキー → 'biscoito de carvão' (alusão a biscoitos queimados da Kirino). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 fala id=6118 locutor=京介 alinh=id
+JP: ？
+EN: Kyousuke「?」
+ES: 「?」
+PT: ?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@63 narracao alinh=seq
+JP: なんのこっちゃ。
+EN: What is she talking about?
+ES: De qué está hablando?
+PT: Do que ela tá falando?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 fala id=5663 locutor=黒猫 alinh=id
+JP: まあいいわ。まずは、その格好をどうにかして来たらどう？
+EN: Kuroneko「Never mind. First of all, can you do something＿about your appearance?」
+PT: Bom, tanto faz. Primeiro, que tal dar um jeito nessa aparência?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 fala id=6119 locutor=京介 alinh=id
+JP: おっとすまん
+EN: Kyousuke「Oh yeah, sorry.」
+ES: 「Oh sí, perdón.」
+PT: Opa, foi mal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@71 narracao alinh=seq
+JP: 俺は寝癖のついた髪をくしゃりとかきまわして、洗面台へと急ぎ向かった。
+EN: I rustled the messy bed hair from my sleep and＿rushed towards the washroom.
+PT: Baguncei o cabelo amassado de travesseiro e fui correndo pra pia.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 fala id=6120 locutor=京介 alinh=id
+JP: 着替えてきたぜー
+EN: Kyousuke「I'm done changing.」
+ES: 「Ya terminé de cambiarme.」
+PT: Troquei de roupa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 fala id=4857 locutor=桐乃 alinh=id
+JP: よし、じゃー出てけ
+EN: Kirino「Okay, now get out of here.」
+ES: 「Okay, ahora lárgate de aquí.」
+PT: Certo, então cai fora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@94 fala id=6121 locutor=京介 alinh=id
+JP: ええ！？
+EN: Kyousuke「Huh!?」
+ES: 「Huh!?」
+PT: Hã!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 narracao alinh=seq
+JP: こいつ毎回、俺を驚かせる台詞をいきなり放つよな。
+EN: Every time this girl says something, it surprises me.
+ES: Cada vez que esta chica dice algo, me sorprende.
+PT: Essa aí sempre solta do nada uma fala que me pega de surpresa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 fala id=6122 locutor=京介 alinh=id
+JP: ……ど、どういうことだ？　俺をのけ者にして、おまえらだけで遊ぶつもりか？
+EN: Kyousuke「...W-What do you mean? Are you planning on leaving＿me out and having fun without me?」
+PT: ......C-como assim? Vocês vão se divertir sozinhas e me deixar de fora?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@102 fala id=4858 locutor=桐乃 alinh=id
+JP: ……捨て犬みたいな目で見んなっ
+EN: Kirino「...Don't look at me like a stray dog.」
+ES: 「...No me mires como a un perro callejero.」
+PT: ......Não me olha com essa cara de cachorro abandonado!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@108 fala id=4859 locutor=桐乃 alinh=id
+JP: そーじゃなくて、あんたと沙織はちょっと外で時間潰してきてっつってんの
+EN: Kirino「That's not what I mean, I'm telling you to kill some＿time with Saori outside.」
+PT: Não é isso. Tô dizendo pra você e a Saori irem passar um tempo lá fora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@109 fala id=6123 locutor=京介 alinh=id
+JP: だからなんでよ
+EN: Kyousuke「But why?」
+ES: 「Pero por qué?」
+PT: Por quê, ué?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@123 fala id=5664 locutor=黒猫 alinh=id
+JP: ……やれやれ、本当にこの女は説明が下手ね
+EN: Kuroneko「...Good grief, this woman is terrible at explaining＿things to others.」
+PT: ......Francamente, esta mulher não sabe mesmo explicar as coisas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@129 fala id=5665 locutor=黒猫 alinh=id
+JP: 先輩、聞いて頂戴
+EN: Kuroneko「Senpai, please listen.」
+ES: 「Senpai, por favor escuche.」
+PT: Senpai, escute.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@130 fala id=6124 locutor=京介 alinh=id
+JP: お、おう
+EN: Kyousuke「O-Okay.」
+ES: 「V-Okay.」
+PT: C-certo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@132 fala id=5666 locutor=黒猫 alinh=id
+JP: 私たちは、この日のためにちょっとした余興の準備をしていたの
+EN: Kuroneko「We have prepared a sideshow, just for today.」
+ES: 「Hemos preparado un espectáculo＿secundario, solo por hoy.」
+PT: Nós preparamos uma pequena atração para hoje.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@133 fala id=6125 locutor=京介 alinh=id
+JP: 余興？
+EN: Kyousuke「Sideshow?」
+ES: 「Espectáculo secundario?」
+PT: Atração?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@135 fala id=5667 locutor=黒猫 alinh=id
+JP: ええ……そうよ。楽しい楽しい秘密の余興
+EN: Kuroneko「Yes... that's right. An enjoyable and fun yet secretive＿sideshow.」
+PT: Sim...... isso mesmo. Uma atração secreta muito, muito divertida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@141 fala id=5668 locutor=黒猫 alinh=id
+JP: だから、用意ができるまで、お外で待っていてくれるかしら？
+EN: Kuroneko「That being the case, could you please wait outside＿until we're finished preparing?」
+PT: Por isso, pode esperar lá fora até ficar pronto?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@142 fala id=6126 locutor=京介 alinh=id
+JP: ……おまえは俺の姉ちゃんか
+EN: Kyousuke「...What are you, my older sister?」
+ES: Kyousuke「...Qué eres, mi hermana mayor?」»
+PT: ......Você é a minha irmã mais velha, por acaso?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@148 fala id=5669 locutor=黒猫 alinh=id
+JP: ……ふ……あなたがあまりにも情けない姿をさらすから、妹を相手にするときのように言ってあげたのよ
+EN: Kuroneko「Heh... You were just so pitiful-looking, so I talked like＿how I would to my little sisters.」
+PT: ......Heh...... como você mostrou uma cara tão patética, falei como falo com as minhas irmãs.
+NT: 妹 (as irmãs mais novas da Kuroneko) → 'as minhas irmãs'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@149 fala id=6127 locutor=京介 alinh=id
+JP: あっそ、おまえの弟になりたくなったよ
+EN: Kyousuke「That so? I want to be your little brother now.」
+ES: 「Es así? Ahora quiero ser tu hermanito menor.」
+PT: Ah, é? Deu vontade de ser seu irmão mais novo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@151 fala id=5670 locutor=黒猫 alinh=id
+JP: ……こんなに大きな弟はいらないわ
+EN: Kuroneko「...I don't need such a big little brother.」
+ES: 「...No necesito un hermanito menor tan grande.」
+PT: ......Não quero um irmão mais novo tão grandão.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@153 fala id=4860 locutor=桐乃 alinh=id
+JP: ほらほら、そろそろ沙織も来ちゃうし
+EN: Kirino「Come on now, Saori will arrive anytime now.」
+ES: 「Vamos ya, Saori llegará en cualquier momento.」
+PT: Vai, vai, a Saori já vai chegar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@159 fala id=4861 locutor=桐乃 alinh=id
+JP: さっさと出てく
+EN: Kirino「Hurry up and get out.」
+ES: 「Apúrate y lárgate.」
+PT: Cai fora logo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@160 fala id=6128 locutor=京介 alinh=id
+JP: へいへい、わかったよ
+EN: Kyousuke「Yeah yeah, I got it.」
+ES: 「Sí sí, lo entendí.」
+PT: Tá, tá, entendi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@166 fala id=5671 locutor=黒猫 alinh=id
+JP: 用意ができたら電話で呼ぶから、沙織がきたら一緒にどこかで時間を潰してきて頂戴
+EN: Kuroneko「I'll call you when we're ready, so please kill some＿time somewhere with Saori when she gets here.」
+PT: Quando estiver pronto, eu ligo; quando a Saori chegar, vão passar o tempo em algum lugar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@167 fala id=6129 locutor=京介 alinh=id
+JP: ――了解
+EN: Kyousuke「Got it.」
+ES: 「Entendido.」
+PT: —Entendido.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

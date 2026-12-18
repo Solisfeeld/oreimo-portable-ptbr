@@ -1,0 +1,21 @@
+=== oficial teste_roundtrip_disco1 14:02:04
+    rc=0 | RESUMO: 35/35 verificações OK
+=== oficial teste_quebra 14:02:15
+    rc=0 | RESUMO: 73916/73916 verificações OK
+=== oficial teste_humana_disco2 14:02:24
+    rc=1 | 27/29 verificações OK
+=== oficial teste_auditoria_d2 14:02:33
+    rc=1 | 3 falha(s)
+=== oficial verificar_recursos_finais_entrega_d1 14:03:00
+    rc=1 | RESUMO: 15/17 verificações OK — FALHAS: ['G1 mesma árvore de arquivos internos da ISO base', 'M1 recursos aprovados idênticos ao manifesto']
+=== experimental teste_roundtrip_disco1 14:09:49
+    rc=0 | RESUMO: 35/35 verificações OK
+=== experimental teste_quebra 14:09:58
+    rc=0 | RESUMO: 73916/73916 verificações OK
+=== experimental teste_humana_disco2 14:10:07
+    rc=1 | 27/29 verificações OK
+=== experimental teste_auditoria_d2 14:10:17
+    rc=1 | 3 falha(s)
+=== experimental verificar_recursos_finais_entrega_d1 14:10:42
+    rc=1 | RESUMO: 15/17 verificações OK — FALHAS: ['G1 mesma árvore de arquivos internos da ISO base', 'M1 recursos aprovados idênticos ao manifesto']
+0

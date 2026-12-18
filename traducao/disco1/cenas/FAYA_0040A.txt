@@ -1,0 +1,584 @@
+# CENA FAYA_0040A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: あやせ編・修羅場編
+EN: Ayase Route ・ Carnage Arc
+HB: Rota Ayase ・ Arco da Carnificina
+ES: Ruta de Ayase · El Arco De La Masacre
+PT: Rota Ayase · O barraco
+NT: 修羅場 (aqui, confronto amoroso) = 'barraco'.
+ST: ok
+
+@13 fala id=10885 locutor=京介 alinh=id
+JP: ……そうだな。んじゃ、また明日
+EN: Kyousuke「...Yeah. I'll see you tomorrow then.」
+HB: Kyousuke「...Sim. Vejo você amanhã então.」
+ES: 「...Sí. Nos vemos mañana entonces.」
+PT: ......É. Então, até amanhã.
+NT: reaproveitado de CKUR_0000A@117
+ST: ok
+
+@14 fala id=812 locutor=あやせ alinh=id
+JP: はい。映画、楽しみにしています
+EN: Ayase「Okay. I'm looking forward to the movie.」
+HB: Ayase「Ok. Estou ansiosa pelo filme.」
+ES: 「De acuerdo. Estoy deseando que llegue la película.」
+PT: Sim. Estou ansiosa pelo filme.
+ST: ok
+
+@15 fala id=14402 locutor=京介 alinh=id
+JP: 俺もだ
+EN: Kyousuke「Me too.」
+HB: Kyousuke「Eu também.」
+ES: 「Yo también.」
+PT: Eu também.
+ST: ok
+
+@16 fala id=813 locutor=あやせ alinh=id
+JP: ふふ……お休みなさい、お兄さん
+EN: Ayase「Hehe... Good night, Onii-san.」
+HB: Ayase「Hehe... Boa noite, Onii-san.」
+ES: 「Jeje... Buenas noches, Onii-san.」
+PT: Fufu... boa noite, Onii-san.
+ST: ok
+
+@32 fala id=14403 locutor=京介 alinh=id
+JP: よう、待ったか
+EN: Kyousuke「Yo, did I make you wait?」
+HB: Kyousuke「Ei, eu fiz você esperar?」
+ES: 「Oye, ¿te hice esperar?」
+PT: E aí, esperou muito?
+ST: ok
+
+@38 fala id=814 locutor=あやせ alinh=id
+JP: いえ、いま来たところですから
+EN: Ayase「No, I just got here.」
+HB: Ayase「Não, acabei de chegar.」
+ES: 「No, acabo de llegar.」
+PT: Não, acabei de chegar.
+ST: ok
+
+@50 fala id=815 locutor=あやせ alinh=id
+JP: 面白かったですね、映画
+EN: Ayase「That movie was really interesting.」
+HB: Ayase「Esse filme foi realmente interessante.」
+ES: 「Esa película fue realmente interesante.」
+PT: Foi divertido o filme, não foi?
+ST: ok
+
+@51 fala id=14404 locutor=京介 alinh=id
+JP: 恋愛映画はよくわからん
+EN: Kyousuke「I don't really get those romance movies.」
+HB: Kyousuke「Eu realmente não entendo esses filmes de romance.」
+ES: 「Realmente no entiendo esas películas románticas.」
+PT: Filme romântico eu não entendo muito.
+ST: ok
+
+@57 fala id=816 locutor=あやせ alinh=id
+JP: もぉ～
+EN: Ayase「Geez...」
+HB: Ayase「Nossa...」
+ES: 「Dios...」
+PT: Poxa～
+ST: ok
+
+@58 fala id=14405 locutor=京介 alinh=id
+JP: 次はアクション映画観に行こうぜ？
+EN: Kyousuke「How about an action movie next time?」
+HB: Kyousuke「Que tal um filme de ação da próxima vez?」
+ES: 「¿Qué tal una película de acción la próxima vez?」
+PT: Da próxima, vamos ver um de ação?
+ST: ok
+
+@60 fala id=817 locutor=あやせ alinh=id
+JP: はいはい、いいですよ
+EN: Ayase「Okay, I'm fine with that.」
+HB: Ayase「Ok, eu estou bem com isso.」
+ES: 「De acuerdo, me parece bien.」
+PT: Tá, tá, pode ser.
+ST: ok
+
+@61 fala id=14406 locutor=京介 alinh=id
+JP: いつがいい？　モデルの仕事があるんだろうし、合わせるよ
+EN: Kyousuke「When does it work for you? You've got your＿modeling job, so I'll fit around your schedule.」
+HB: Kyousuke「Quando funciona para você? Você tem seu trabalho de＿modelo, então eu vou me encaixar em seu horário.」
+ES: 「¿Cuándo te viene bien? Tienes tu trabajo de modelo, así＿que me adaptaré a tu horario.」
+PT: Quando fica bom pra você? Você tem os trabalhos de modelo; eu me ajusto.
+ST: ok
+
+@67 fala id=818 locutor=あやせ alinh=id
+JP: じゃあ……明日で？
+EN: Ayase「Then how about tomorrow?」
+HB: Ayase「Então que tal amanhã?」
+ES: 「Entonces, ¿qué tal mañana?」
+PT: Então... amanhã?
+ST: ok
+
+@68 fala id=14407 locutor=京介 alinh=id
+JP: オッケー
+EN: Kyousuke「Okay.」
+HB: Kyousuke「Ok.」
+ES: 「De acuerdo.」
+PT: Fechado.
+ST: ok
+
+@69 fala id=14408 locutor=京介 alinh=id
+JP: 付き合い始めたのが夏休みでよかったな
+EN: Kyousuke「It's a good thing we started dating during summer＿break.」
+HB: Kyousuke「Ainda bem que começamos a namorar durante as＿férias de verão.」
+ES: 「Es una buena cosa que empezáramos a salir durante＿las vacaciones de verano.」
+PT: Que bom que a gente começou a namorar nas férias de verão, né.
+ST: ok
+
+@70 narracao id=9518 alinh=id
+JP: 毎日会える
+EN: We can meet everyday.
+HB: Podemos nos encontrar todos os dias.
+ES: Podemos reunirnos todos los días.
+PT: Dá pra se ver todo dia.
+ST: ok
+
+@76 fala id=819 locutor=あやせ alinh=id
+JP: ……はい。そうですね
+EN: Ayase「Yes. That's true.」
+HB: Ayase「Sim. Isso é verdade.」
+ES: 「Sí. Es cierto.」
+PT: ......Sim. É verdade.
+ST: ok
+
+@92 fala id=14409 locutor=京介 alinh=id
+JP: そういや、桐乃とのアキバデートは、どうだったんだ？
+EN: Kyousuke「Oh yeah, how was your date with Kirino in Akiba?」
+HB: Kyousuke「Ah sim, como foi seu encontro com Kirino em Akiba?」
+ES: 「Oh, sí, ¿cómo estuvo tu cita con Kirino en Akiba?」
+PT: Falando nisso, como foi o encontro em Akiba com a Kirino?
+ST: ok
+
+@98 fala id=820 locutor=あやせ alinh=id
+JP: ……あんまり上手くはいきませんでした。というか、ちょっと喧嘩しちゃいました
+EN: Ayase「It didn't go so well. Actually, we had a little fight.」
+HB: Ayase「Não foi tão bem. Na verdade, tivemos uma＿pequena briga.」
+ES: 「No salió tan bien. En realidad,＿tuvimos una pequeña pelea.」
+PT: ......Não foi muito bem. Aliás, a gente brigou um pouco.
+ST: ok
+
+@99 fala id=14410 locutor=京介 alinh=id
+JP: なんで？
+EN: Kyousuke「What happened?」
+HB: Kyousuke「O que aconteceu?」
+ES: 「¿Qué pasó?」
+PT: Por quê?
+NT: reaproveitado de AKYO_0145A@131
+ST: ok
+
+@105 fala id=821 locutor=あやせ alinh=id
+JP: お兄さんにオススメしてもらった漫画の話をしたり……メイド喫茶でお喋りしたり……そこまではよかったんですけど
+EN: Ayase「Well, we were discussing that manga you＿recommended and we chatted at a maid cafe... So＿far, so good.」
+HB: Ayase「Bem, nós estávamos discutindo sobre aquele mangá＿que você recomendou e conversamos em um Café de＿empregadas... Até aí, tudo bem.」
+ES: 「Bueno, estábamos discutiendo ese manga que＿recomendaste y charlamos en un maid café... Hasta ahí, todo＿bien.」
+PT: Falamos dos mangás que o Onii-san me recomendou... conversamos no maid café... até aí, tudo bem, mas...
+ST: ok
+
+@106 fala id=14411 locutor=京介 alinh=id
+JP: うんうん
+EN: Kyousuke「Uh-huh.」
+HB: Kyousuke「Uh-huh.」
+ES: 「Uh-huh.」
+PT: Sei, sei.
+ST: ok
+
+@107 narracao id=9519 alinh=id
+JP: 一応、勉強した成果は出てたのか
+EN: Seems like there's some progress at least.
+HB: Parece que há algum progresso, pelo menos.
+ES: Parece que hay al menos algo de progreso.
+PT: Pelo menos o resultado dos estudos apareceu, é.
+ST: ok
+
+@113 fala id=822 locutor=あやせ alinh=id
+JP: 桐乃、なんだかわたしがオタクになったと勘違いしちゃったみたいで……
+EN: Ayase「It seems like Kirino thought I'd completely turned＿into an otaku.」
+HB: Ayase「Parece que Kirino pensou que eu havia me＿transformado completamente em uma otaku.」
+ES: 「Parece que Kirino pensó que me había convertido＿completamente en una otaku.」
+PT: parece que a Kirino achou que eu tinha virado otaku...
+ST: ok
+
+@114 fala id=14412 locutor=京介 alinh=id
+JP: 調子こいてオタクパワーを全開にしたんだな
+EN: Kyousuke「She went completely overboard releasing her otaku＿power?」
+HB: Kyousuke「Ela exagerou completamente na liberação de＿seu poder otaku?」
+ES: 「¿Se pasó de largo liberando＿por completo su poder otaku?」
+PT: Ela se empolgou e ligou o poder otaku no máximo, né.
+ST: ok
+
+@120 fala id=823 locutor=あやせ alinh=id
+JP: はい、【エッチなゲーム】の話を二時間くらいずーっとされました
+EN: Ayase「Yes. We ended up talking about 【H-games】 for two＿hours straight.」
+HB: Ayase「Sim. Acabamos conversando sobre 【H-games】＿por duas horas seguidas.」
+ES: 「Sí. Terminamos hablando de 【H-games】 durante dos＿horas seguidas.」
+PT: Sim; ela falou de 【Jogos eróticos】 umas duas horas sem parar.
+ST: ok
+
+@121 fala id=14413 locutor=京介 alinh=id
+JP: 我が妹ながら、恐ろしいやつだな
+EN: Kyousuke「My sister is one scary person.」
+HB: Kyousuke「Minha irmã é uma pessoa assustadora.」
+ES: 「Mi hermana es una persona aterradora.」
+PT: Por mais que seja minha irmã, que figura assustadora.
+ST: ok
+
+@122 narracao id=9520 alinh=id
+JP: あやせに【エッチなゲーム】の話を二時間？　死ぬ気か？
+EN: Talking about 【H-games】 for two hours with Ayase?＿Does she have a death wish?
+HB: Falando sobre 【H-games】 por duas horas com Ayase?＿Ela tem um desejo de morrer?
+ES: ¿Hablar de 【H-games】 durante dos horas con Ayase?＿¿Acaso tiene un deseo de muerte?
+PT: Duas horas falando de 【Jogos eróticos】 pra Ayase? Quer morrer?
+ST: ok
+
+@123 fala id=14414 locutor=京介 alinh=id
+JP: で、喧嘩になったと
+EN: Kyousuke「And so you ended up fighting.」
+HB: Kyousuke「E assim você acabou brigando.」
+ES: 「Y así es como terminaron peleando.」
+PT: E aí brigaram.
+ST: ok
+
+@129 fala id=824 locutor=あやせ alinh=id
+JP: 喧嘩というほどではないんですが……まだ少し気まずい感じです
+EN: Ayase「It's not really that bad, but... It's still a bit awkward.」
+HB: Ayase「Não é tão ruim assim, mas...＿Ainda é um pouco estranho..」
+ES: 「No es realmente tan malo, pero... Aún es un poco＿incómodo.」
+PT: Não chegou a ser briga... mas ainda está meio constrangedor.
+ST: ok
+
+@130 fala id=14415 locutor=京介 alinh=id
+JP: ……やれやれ、先は長いな
+EN: Kyousuke「Good grief, we've still got a long way to go, huh.」
+HB: Kyousuke「Puxa vida, ainda temos um longo caminho＿a percorrer, hein.」
+ES: 「Por Dios, todavía nos queda un largo camino, huh.」
+PT: ......Francamente, o caminho ainda é longo.
+ST: ok
+
+@146 fala id=825 locutor=あやせ alinh=id
+JP: ごめんなさい、買い物に付き合わせてしまって
+EN: Ayase「I'm sorry for making you come shopping with me.」
+HB: Ayase「Me desculpe por fazer você vir＿fazer compras comigo.」
+ES: 「Perdón por hacerte venir de compras conmigo.」
+PT: Desculpe por fazê-lo me acompanhar nas compras.
+ST: ok
+
+@147 fala id=14416 locutor=京介 alinh=id
+JP: いいよ。ほら、荷物貸しな
+EN: Kyousuke「It's okay. Here, let me carry that.」
+HB: Kyousuke「Tudo bem. Aqui, deixe-me carregar isso.」
+ES: 「Está bien. Aquí, déjame cargar eso.」
+PT: Tudo bem. Vai, me dá as sacolas.
+ST: ok
+
+@148 fala id=14417 locutor=京介 alinh=id
+JP: 次、どこ行く？
+EN: Kyousuke「Alright, where are we going next?」
+HB: Kyousuke「Certo, para onde vamos a seguir?」
+ES: 「Muy bien, ¿a dónde vamos después?」
+PT: Próximo, aonde?
+ST: ok
+
+@154 fala id=826 locutor=あやせ alinh=id
+JP: えっと、もうちょっとこの階、見て回ってもいいですか？
+EN: Ayase「Can we look around this floor for a little bit longer?」
+HB: Ayase「Podemos dar uma olhada neste andar um pouco mais?」
+ES: 「¿Podemos mirar alrededor de este piso un poco más?」
+PT: Hã, posso olhar mais um pouco este andar?
+ST: ok
+
+@155 narracao id=9521 alinh=id
+JP: ……買い物が長いのって、家の妹だけじゃなかったのか……
+EN: Seems like it's not just my sister who goes＿shopping for ages.
+HB: Não é apenas minha irmãzinha que passa muito＿tempo fazendo compras...
+ES: Parece que no es solo mi hermana la que se pasa horas＿comprando.
+PT: ......Então não é só a minha irmã que demora nas compras...
+ST: ok
+
+@156 narracao id=9522 alinh=id
+JP: ……まあ、モデルなんだし。洋服好きに決まってるわな
+EN: Then again, she's a model. She should be quite＿interested in clothes.
+HB: Por outro lado, ela é uma modelo. Ela deve＿estar bastante interessada em roupas.
+ES: Después de todo, ella es modelo. Debería estar bastante＿interesada en la ropa.
+PT: ......Bom, ela é modelo. Claro que gosta de roupa.
+ST: ok
+
+@157 fala id=14418 locutor=京介 alinh=id
+JP: へいへい、お付き合いしますよ
+EN: Kyousuke「Alright, I'll follow your lead.」
+HB: Kyousuke「Tudo bem, vou seguir sua liderança.」
+ES: 「Muy bien, te seguiré el paso.」
+PT: Tá, tá, eu acompanho.
+ST: ok
+
+@163 fala id=827 locutor=あやせ alinh=id
+JP: やった
+EN: Ayase「Yay～」
+HB: Ayase「Eba～」
+ES: 「¡Yay～」
+PT: Oba.
+ST: ok
+
+@164 fala id=14419 locutor=京介 alinh=id
+JP: お、水着売場あるじゃん。そういやいまって夏休みなんだよな
+EN: Kyousuke「Oh, they're selling swimwear. And we happen to be＿on summer break.」
+HB: Kyousuke「Ah, eles estão vendendo trajes de banho.＿E por acaso estamos nas férias de verão.」
+ES: 「Oh, están vendiendo trajes de baño. Y casualmente estamos＿en vacaciones de verano.」
+PT: Opa, tem seção de maiô. Falando nisso, é férias de verão, né.
+ST: ok
+
+@165 fala id=14420 locutor=京介 alinh=id
+JP: なぁなぁ。近いうち、プール行かね？
+EN: Kyousuke「Hey, why don't we go to the pool?」
+HB: Kyousuke「Ei, por que não vamos para a piscina?」
+ES: 「Oye, ¿por qué no vamos a la piscina?」
+PT: Ei, ei. Vamos à piscina qualquer dia desses?
+ST: ok
+
+@167 fala id=828 locutor=あやせ alinh=id
+JP: もぉ……エッチなんですから
+EN: Ayase「Geez... You pervert.」
+HB: Ayase「Nossa... Seu pervertido.」
+ES: 「Dios... Pervertido.」
+PT: Poxa... que safado.
+ST: ok
+
+@185 fala id=829 locutor=あやせ alinh=id
+JP: ──ということが、ありまして
+EN: Ayase「...And that's what happened.」
+HB: Ayase「...E foi o que aconteceu.」
+ES: 「...Y eso es lo que pasó.」
+PT: —E foi isso que aconteceu.
+NT: Conversa ao telefone (a Ayase conta o dia ao Kyousuke).
+ST: ok
+
+@186 fala id=14421 locutor=京介 alinh=id
+JP: へえ～
+EN: Kyousuke「Oh, yeah?」
+HB: Kyousuke「Oh, sim?」
+ES: 「Oh, ¿sí?」
+PT: É mesmo～
+ST: ok
+
+@192 fala id=3130 locutor=桐乃 alinh=id
+JP: ……ねぇ
+EN: Kirino「Hey...」
+HB: Kirino「Ei...」
+ES: 「Oye...」
+PT: ......Ei.
+ST: ok
+
+@193 fala id=14422 locutor=京介 alinh=id
+JP: えーと、そうだな、もう夏休みも終わりだし──っと、ちょっと待ってくれ
+EN: Kyousuke「Oh, right, summer break's over... Hold on a moment.」
+HB: Kyousuke「Ah, certo, as férias de verão acabaram...＿Espere um momento.」
+ES: 「Oh, cierto, las vacaciones de verano terminaron... Espera＿un momento.」
+PT: Hã, é, as férias de verão já tão acabando— opa, espera um pouco.
+ST: ok
+
+@195 fala id=3131 locutor=桐乃 alinh=id
+JP: ねぇってば！
+EN: Kirino「Hey, listen!」
+HB: Kirino「Ei, escute!」
+ES: 「¡Oye, escúchame!」
+PT: Ei, tô falando!
+ST: ok
+
+@196 fala id=14423 locutor=京介 alinh=id
+JP: ──なんだよ、うるせえな
+EN: Kyousuke「What? Pipe down.」
+HB: Kyousuke「O quê? Bico calado.」
+ES: 「¿Qué? Baja la voz.」
+PT: —Que foi? Que barulho.
+ST: ok
+
+@198 fala id=3132 locutor=桐乃 alinh=id
+JP: さっきから、誰と長電話してんの？
+EN: Kirino「You've been on the phone for ages; who are you＿talking to?」
+HB: Kirino「Você está no telefone há séculos,＿com quem você está falando?」
+ES: 「Has estado al teléfono por años; ¿con quién estás＿hablando?」
+PT: Faz um tempão que você tá no telefone; com quem?
+ST: ok
+
+@199 fala id=14424 locutor=京介 alinh=id
+JP: だ、誰だっていいだろ
+EN: Kyousuke「D-Does it matter?」
+HB: Kyousuke「I-Isso importa?」
+ES: 「¿D-¿Importa?」
+PT: N-não importa com quem.
+ST: ok
+
+@200 fala id=3133 locutor=桐乃 alinh=id
+JP: よくない
+EN: Kirino「It does matter.」
+HB: Kirino「Isto é importante.」
+ES: 「Sí importa.」
+PT: Importa.
+ST: ok
+
+@201 fala id=14425 locutor=京介 alinh=id
+JP: なんで？
+EN: Kyousuke「Why?」
+HB: Kyousuke「Por que?」
+ES: 「¿Por qué?」
+PT: Por quê?
+NT: reaproveitado de AKYO_0145A@131
+ST: ok
+
+@207 fala id=3134 locutor=桐乃 alinh=id
+JP: ……あの……あんたさ
+EN: Kirino「Look, you...」
+HB: Kirino「Olha, você...」
+ES: 「Mira, tú...」
+PT: ......É que... você...
+ST: ok
+
+@209 fala id=3135 locutor=桐乃 alinh=id
+JP: ……ちっ、なんでもない
+EN: Kirino「Whatever. It's nothing.」
+HB: Kirino「Tanto faz. Não é nada.」
+ES: 「Lo que sea. No es nada.」
+PT: ......Tsc, nada.
+ST: ok
+
+@210 fala id=14426 locutor=京介 alinh=id
+JP: はあ？
+EN: Kyousuke「Huh?」
+HB: Kyousuke「Hã?」
+ES: 「¿Huh?」
+PT: Hã?
+ST: ok
+
+@216 fala id=3136 locutor=桐乃 alinh=id
+JP: なんでもないつってんでしょ！
+EN: Kirino「I said it's nothing!」
+HB: Kirino「Eu disse que não é nada!」
+ES: 「¡Dije que no es nada!」
+PT: Já disse que não é nada!
+ST: ok
+
+@217 narracao id=9523 alinh=id
+JP: ……な、なんだこいつ？　いきなりキレやがって
+EN: W-What's up with her? Don't just leave me hanging＿like that.
+HB: O-O que há com ela? Não me deixe esperando assim.
+ES: ¿Q-¿Qué le pasa? No me dejes colgado así.
+PT: ......Q-que é isso? Perdeu a paciência do nada.
+ST: ok
+
+@223 fala id=3137 locutor=桐乃 alinh=id
+JP: ……あとで話あるから、あたしの部屋に来て
+EN: Kirino「I still have to talk to you, so swing by my room later.」
+HB: Kirino「Ainda tenho que falar com você, então passe no＿meu quarto mais tarde.」
+ES: 「Todavía tengo que hablar contigo, así que pasa por＿mi habitación más tarde.」
+PT: ......Depois tenho um assunto; vem no meu quarto.
+ST: ok
+
+@230 fala id=830 locutor=あやせ alinh=id
+JP: どうしたんです？
+EN: Ayase「What happened?」
+HB: Ayase「O que aconteceu?」
+ES: 「¿Qué pasó?」
+PT: O que houve?
+ST: ok
+
+@231 fala id=14427 locutor=京介 alinh=id
+JP: なんでもないよ。ちょっと桐乃がさ
+EN: Kyousuke「Nothing, it's just Kirino.」
+HB: Kyousuke「Nada, é apenas Kirino.」
+ES: 「Nada, es solo Kirino.」
+PT: Nada. É a Kirino, sabe.
+ST: ok
+
+@232 fala id=831 locutor=あやせ alinh=id
+JP: 桐乃がどうかしたんですか！？
+EN: Ayase「What about Kirino?」
+HB: Ayase「E a Kirino?」
+ES: 「¿Qué pasa con Kirino?」
+PT: Aconteceu alguma coisa com a Kirino!?
+ST: ok
+
+@233 fala id=14428 locutor=京介 alinh=id
+JP: いやいや、たいした話じゃないんだが……桐乃のやつ、自分から話しかけてきたくせに、いきなり何でもないってキレやがったんだよ
+EN: Kyousuke「Nah, it's nothing important. She just barged in, said＿she had something to talk to me about, but then＿just said it's nothing and left.」
+HB: Kyousuke「Não, não é nada de importante. Ela simplesmente＿entrou, disse que tinha algo para falar comigo,＿mas depois disse que não era nada e saiu.」
+ES: 「No, no es nada importante. Solo irrumpió, dijo que tenía＿algo de qué hablar conmigo, pero luego solo dijo que no era＿nada y se fue.」
+PT: Não, não, nada de mais... a Kirino veio falar comigo e, do nada, perdeu a paciência dizendo que não era nada.
+ST: ok
+
+@234 fala id=14429 locutor=京介 alinh=id
+JP: なあ、どういうことだと思う？
+EN: Kyousuke「Say, what do you think it's all about?」
+HB: Kyousuke「Diga, do que você acha que se trata?」
+ES: 「Dime, ¿qué crees que es todo esto?」
+PT: Escuta, o que você acha que é?
+ST: ok
+
+@235 fala id=832 locutor=あやせ alinh=id
+JP: 『お兄ちゃん、いますぐ相談したいことがあるの』という意味でしょう
+EN: Ayase「She probably means "I need to talk to you right now,＿Onii-chan".」
+HB: Ayase「Ela provavelmente quis dizer "Preciso falar com＿você agora, Onii-chan".」
+ES: 「Probablemente quiere decir «Necesito hablar contigo ahora＿mismo, Onii-chan».」
+PT: Deve querer dizer: "Onii-chan, preciso de um conselho agora mesmo".
+ST: ok
+
+@236 fala id=14430 locutor=京介 alinh=id
+JP: ええ？
+EN: Kyousuke「Eh...」
+HB: Kyousuke「Eh...」
+ES: 「Eh...」
+PT: Hã?
+ST: ok
+
+@237 fala id=833 locutor=あやせ alinh=id
+JP: 早く行ってあげてください。わたしと電話なんかしてる場合じゃありません
+EN: Ayase「You should go now. You don't have time to be＿talking to me.」
+HB: Ayase「Você deveria ir agora. Você não tem tempo para＿falar comigo.」
+ES: 「Deberías ir ahora. No tienes tiempo para estar hablando＿conmigo.」
+PT: Vá logo até ela. Não é hora de ficar no telefone comigo.
+ST: ok
+
+@238 fala id=14431 locutor=京介 alinh=id
+JP: そんな大げさな……
+EN: Kyousuke「You're exaggerating...」
+HB: Kyousuke「Você está exagerando...」
+ES: 「Estás exagerando...」
+PT: Que exagero...
+ST: ok
+
+@239 fala id=834 locutor=あやせ alinh=id
+JP: いいから
+EN: Ayase「Just do it.」
+HB: Ayase「Apenas faça isso.」
+ES: 「Solo hazlo.」
+PT: Vá logo.
+ST: ok
+
+@240 fala id=14432 locutor=京介 alinh=id
+JP: ……わかったよ
+EN: Kyousuke「...Alright.」
+HB: Kyousuke「...Tudo bem.」
+ES: 「...Muy bien.」
+PT: ......Tá bom.
+NT: reaproveitado de AKYO_0138T@142
+ST: ok
+
+@241 narracao id=9524 alinh=id
+JP: やれやれ……桐乃のこととなると、心配性になりやがる
+EN: *sigh* She's always so quick to worry when it comes＿to Kirino.
+HB: *suspiro* Ela é sempre tão rápida em se preocupar＿quando se trata de Kirino.
+ES: *suspiro* Siempre se apresura a preocuparse cuando se trata＿de Kirino.
+PT: Francamente... quando o assunto é a Kirino, ela fica toda preocupada.
+ST: ok
+
+@242 narracao id=9525 alinh=id
+JP: ちぇっ。こいつ絶対、俺より桐乃の方が好きだろ
+EN: Hmph. She totally likes Kirino more than me.
+HB: Hmph. Ela realmente gosta mais de Kirino＿do que de mim.
+ES: Hmph. Definitivamente le gusta más Kirino que yo.
+PT: Tsc. Ela com certeza gosta mais da Kirino do que de mim.
+ST: ok

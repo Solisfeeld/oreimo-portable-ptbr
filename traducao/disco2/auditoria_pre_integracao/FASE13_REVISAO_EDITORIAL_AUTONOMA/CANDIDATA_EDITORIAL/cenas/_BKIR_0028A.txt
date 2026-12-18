@@ -1,0 +1,291 @@
+# CENA _BKIR_0028A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: いつもより強いあたしで
+EN: Me Stronger Than Ever
+ES: Yo Más Fuerte Que Nunca
+PT: Eu, mais forte do que nunca
+NT: いつもより強いあたしで: 'eu, mais forte que de costume' (o propósito da Kirino antes de falar com a Manami). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 fala id=1070 locutor=桐乃 alinh=id
+JP: ただいまー
+EN: Kirino「I'm home.」
+ES: 「Ya llegué.」
+PT: Cheguei~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@26 fala id=2596 locutor=京介 alinh=id
+JP: おう。どこ行ってたんだ？
+EN: Kyousuke「Hey. Where did you go?」
+ES: 「Oye. A dónde fuiste?」
+PT: E aí. Onde você foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 fala id=1071 locutor=桐乃 alinh=id
+JP: 黒猫んトコ
+EN: Kirino「I met up with Kuroneko.」
+ES: 「Me encontré con Kuroneko.」
+PT: Na casa da Kuroneko.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 fala id=2597 locutor=京介 alinh=id
+JP: ふーん
+EN: Kyousuke「Hmm.」
+ES: 「Hmm.」
+PT: Hum.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 fala id=2598 locutor=京介 alinh=id
+JP: あ、もしかして
+EN: Kyousuke「Ah, could it be?」
+ES: 「Ah, podría ser?」
+PT: Ah, será que...
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 fala id=2599 locutor=京介 alinh=id
+JP: 俺たちが付き合ってることを報告しに行ったのか？
+EN: Kyousuke「You went to tell her about how we're a couple?」
+ES: 「Fuiste a contarle que somos una pareja?」
+PT: Você foi contar pra ela que a gente tá namorando?
+NT: ensaio técnico Fase 11: importação simulada; aprovação humana NÃO registrada; procedência: Claude2
+ST: rev1
+
+@37 fala id=1072 locutor=桐乃 alinh=id
+JP: そうそう
+EN: Kirino「That's right.」
+ES: 「Así es.」
+PT: Isso, isso.
+NT: ensaio técnico Fase 11: importação simulada; aprovação humana NÃO registrada; procedência: Claude2
+ST: rev1
+
+@38 fala id=2600 locutor=京介 alinh=id
+JP: んだよ、それなら俺も連れてけって
+EN: Kyousuke「What? You should have brought me along then.」
+ES: 「Qué? Debiste haberme llevado entonces.」
+PT: Pô, então devia ter me levado junto.
+NT: ensaio técnico Fase 11: importação simulada; aprovação humana NÃO registrada; procedência: Claude2
+ST: rev1
+
+@40 fala id=1073 locutor=桐乃 alinh=id
+JP: いやー、ちょっとねー。二人で話したかったし
+EN: Kirino「No, well... I wanted to talk with her, just the two of＿us.」
+PT: Ah, é que... eu queria conversar só nós duas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@41 fala id=2601 locutor=京介 alinh=id
+JP: …………
+EN: Kyousuke「......」
+ES: 「......」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 fala id=1074 locutor=桐乃 alinh=id
+JP: それに――あいつから、力を分けてもらいたかったんだ
+EN: Kirino「Besides... I wanted to borrow some strength from＿her.」
+PT: E também — eu queria que ela me passasse um pouco de força.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@48 fala id=2602 locutor=京介 alinh=id
+JP: なんだそりゃ
+EN: Kyousuke「What do you mean?」
+ES: 「A qué te refieres?」
+PT: Que história é essa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@54 fala id=1075 locutor=桐乃 alinh=id
+JP: 願掛けみたいなもんかな
+EN: Kirino「It's something like a prayer.」
+ES: 「Es algo como una plegaria.」
+PT: É tipo uma promessa pra dar sorte, sei lá.
+NT: 願掛け = promessa/pedido de sorte. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@56 fala id=1076 locutor=桐乃 alinh=id
+JP: 絶対負けられない勝負が、迫ってるから
+EN: Kirino「Since a battle that I absolutely can't lose is＿approaching.」
+PT: É que tá chegando uma disputa que eu não posso perder de jeito nenhum.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@57 fala id=2603 locutor=京介 alinh=id
+JP: はは。なにおまえ、これからラスボスとでも闘いに行くわけ？
+EN: Kyousuke「Haha. What, are you going off to fight some Last＿Boss next?」
+PT: Haha. Que foi, vai lutar contra o chefão final agora?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@58 narracao alinh=seq
+JP: 黒猫から変な影響受けてるんじゃねーの。
+EN: Did she receive some strange influence from＿Kuroneko?
+PT: Será que não pegou alguma mania esquisita da Kuroneko?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@60 fala id=1077 locutor=桐乃 alinh=id
+JP: んー、ある意味そーカモ
+EN: Kirino「Hmm, that might be one way to put it.」
+ES: 「Hmm, esa podría ser una forma de decirlo.」
+PT: Hmm, de certa forma, pode ser.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=2604 locutor=京介 alinh=id
+JP: はあ？
+EN: Kyousuke「Huh?」
+ES: 「Eh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@67 fala id=1078 locutor=桐乃 alinh=id
+JP: あたしたちさ。付き合ってから――色んな人に報告してきたじゃん
+EN: Kirino「After we started going out... We told many people＿about it, right?」
+PT: Sabe, desde que a gente começou a namorar—a gente já contou pra muita gente, né.
+NT: ensaio técnico Fase 11: importação simulada; aprovação humana NÃO registrada; procedência: Claude2
+ST: rev1
+
+@68 fala id=2605 locutor=京介 alinh=id
+JP: ……そうだな
+EN: Kyousuke「...That's right.」
+ES: 「...Así es.」
+PT: ......É mesmo.
+NT: ensaio técnico Fase 11: importação simulada; aprovação humana NÃO registrada; procedência: Claude2
+ST: rev1
+
+@69 narracao alinh=seq
+JP: 沙織、あやせ、瀬菜……
+EN: Saori, Ayase, Sena...
+ES: Saori, Ayase, Sena...
+PT: Saori, Ayase, Sena......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 narracao alinh=seq
+JP: そして、両親に、黒猫。
+EN: And our parents, even Kuroneko.
+ES: Y nuestros padres, incluso Kuroneko.
+PT: E também nossos pais, e a Kuroneko.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 fala id=1079 locutor=桐乃 alinh=id
+JP: みんな、あたしたちのこと――応援してくれたよね
+EN: Kirino「Everyone... supported our relationship.」
+ES: 「Todos... apoyaron nuestra relación.」
+PT: Todo mundo—apoiou a gente, né?
+NT: ensaio técnico Fase 11: importação simulada; aprovação humana NÃO registrada; procedência: Claude2
+ST: rev1
+
+@77 fala id=2606 locutor=京介 alinh=id
+JP: おう
+EN: Kyousuke「Yeah.」
+ES: 「Sí.」
+PT: É.
+NT: ensaio técnico Fase 11: importação simulada; aprovação humana NÃO registrada; procedência: Claude2
+ST: rev1
+
+@79 fala id=1080 locutor=桐乃 alinh=id
+JP: でも
+EN: Kirino「But.」
+ES: 「Pero.」
+PT: Mas...
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 fala id=1081 locutor=桐乃 alinh=id
+JP: あと一人――大事な人が残ってる
+EN: Kirino「There's one more... one important person left.」
+ES: 「Queda uno más... una persona importante.」
+PT: ainda falta uma pessoa — uma pessoa importante.
+NT: @79–@81: uma frase dividida em duas caixas no JP. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@82 fala id=2607 locutor=京介 alinh=id
+JP: それは……
+EN: Kyousuke「That's...」
+ES: 「Ese es...」
+PT: Essa pessoa é......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@83 narracao alinh=seq
+JP: ある一人の人物が、俺の脳裏に浮かび上がる。
+EN: The image of a certain person rose up in my mind.
+ES: La imagen de cierta persona surgió en mi mente.
+PT: Uma certa pessoa surge na minha mente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 narracao alinh=seq
+JP: 俺にとって、とても大切な人だ。
+EN: A very important person to me.
+ES: Una persona muy importante para mí.
+PT: Uma pessoa muito importante pra mim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 narracao alinh=seq
+JP: だけど――
+EN: But...
+ES: Pero...
+PT: Mas—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=2608 locutor=京介 alinh=id
+JP: 桐乃、おまえ……
+EN: Kyousuke「Kirino, you...」
+ES: 「Kirino, tú...」
+PT: Kirino, você......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 fala id=1082 locutor=桐乃 alinh=id
+JP: じゃ、行こっか
+EN: Kirino「Alright, let's go...」
+ES: 「Muy bien, vámonos...」
+PT: Então, vamos?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@94 fala id=1083 locutor=桐乃 alinh=id
+JP: 実は、もう、呼び出してあるんだ
+EN: Kirino「Actually, I'll already called her out to meet with us.」
+ES: 「De hecho, ya la cité para que se encuentre con nosotros.」
+PT: Na verdade, eu já chamei ela.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 fala id=2609 locutor=京介 alinh=id
+JP: どこに
+EN: Kyousuke「Where?」
+ES: 「Dónde?」
+PT: Pra onde?
+NT: どこに (= onde a chamou): 'pra onde?' no sentido de 'chamou pra onde?'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@101 fala id=1084 locutor=桐乃 alinh=id
+JP: ふふん
+EN: Kirino「Heheh.」
+ES: 「Jeje.」
+PT: Hmhm.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@103 fala id=1085 locutor=桐乃 alinh=id
+JP: 子どもの頃、三人でよく遊んだ公園
+EN: Kirino「The park where the three of us used to play＿together as kids.」
+PT: Pro parque onde a gente brincava muito, nós três, quando era criança.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

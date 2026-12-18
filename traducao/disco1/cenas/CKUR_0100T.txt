@@ -1,0 +1,700 @@
+# CENA CKUR_0100T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・放課後の遭遇
+EN: Kuroneko Route · After School Encounter
+HB: Rota Kuroneko · Encontro Depois da Escola
+ES: Ruta de Kuroneko · Encuentro Después De La Escuela
+PT: Rota Kuroneko · Encontro depois da aula
+ST: ok
+
+@31 fala id=4260 locutor=黒猫 alinh=id
+JP: いったい、なにを聞きたいと言うのかしら？
+EN: Kuroneko「What on earth did you want to ask me?」
+HB: Kuroneko「O que diabos você queria me perguntar?」
+ES: 「¿Qué demonios querías preguntarme?」
+PT: O que é, afinal, que você quer saber?
+ST: ok
+
+@32 fala id=11246 locutor=京介 alinh=id
+JP: おまえだって、わかってんだろーが。わざと聞いてんだろ？
+EN: Kyousuke「I'm sure you would know, since you took the time to＿listen to me after all.」
+HB: Kyousuke「Tenho certeza que você saberia, já que você tirou＿um tempo para me ouvir, afinal.」
+ES: 「Estoy seguro de que lo sabes, ya que te tomaste el tiempo＿de escucharme después de todo.」
+PT: Você sabe muito bem. Tá perguntando de propósito, né?
+ST: ok
+
+@35 fala id=4261 locutor=黒猫 alinh=id
+JP: 当然でしょう？
+EN: Kuroneko「Isn't that a given?」
+HB: Kuroneko「Isso não é certo?」
+ES: 「¿No es eso de por sí dado?」
+PT: Naturalmente.
+ST: ok
+
+@36 fala id=11247 locutor=京介 alinh=id
+JP: はっきり言うなぁ、おまえ
+EN: Kyousuke「You sure are direct, aren't you.」
+HB: Kyousuke「Você com certeza é direta, não é?」
+ES: 「Seguro que eres directa, ¿no?」
+PT: Você é bem direta, hein.
+ST: ok
+
+@39 fala id=4262 locutor=黒猫 alinh=id
+JP: こんなくだらないことに付き合わされているのだから。少しぐらいは、嫌みを言わせなさい
+EN: Kuroneko「Since I am accompanying you on such a senseless＿errand, just spare me the sarcasm.」
+HB: Kuroneko「Já que estou acompanhando você em uma missão sem＿sentido, me poupe de sarcasmo.」
+ES: 「Ya que te estoy acompañando en un recado tan insensato,＿solo ahorrame el sarcasmo.」
+PT: Estou sendo arrastada para uma bobagem dessas. Deixe-me pelo menos alfinetar um pouco.
+NT: EN inverteu; JP: 嫌みを言わせなさい = deixe-me alfinetar.
+ST: ok
+
+@40 fala id=11248 locutor=京介 alinh=id
+JP: ったく……いや、いい。さっさと本題に入んぞ
+EN: Kyousuke「Geez... whatever, I'll get straight to the point.」
+HB: Kyousuke「Caramba... tanto faz, vou direto ao ponto.」
+ES: 「Dios... como sea, iré directo al grano.」
+PT: Francamente... não, deixa. Vamos direto ao assunto.
+ST: ok
+
+@41 fala id=11249 locutor=京介 alinh=id
+JP: もう一度聞く。　おまえがいま抱いている悩みを、俺に聞かせてくれ
+EN: Kyousuke「I'll ask you once more. Tell me the problems you're＿having.」
+HB: Kyousuke「Vou te perguntar mais uma vez. Diga-me os＿problemas que você está tendo.」
+ES: 「Te preguntaré una vez más. Dime los problemas que estás＿teniendo.」
+PT: Vou perguntar de novo. Me conta o problema que você tá carregando agora.
+ST: ok
+
+@46 fala id=4263 locutor=黒猫 alinh=id
+JP: 別に私は、先輩に話すようなことはないのだけれど？
+EN: Kuroneko「It's not like I need to tell you anything.」
+HB: Kuroneko「Não é como se eu precisasse te dizer alguma coisa.」
+ES: 「No es como si necesitara decirte nada.」
+PT: Eu não tenho nada para contar a você, senpai.
+ST: ok
+
+@49 fala id=11250 locutor=京介 alinh=id
+JP: まだそんなこと言うのかよ。俺は心配なんだよ
+EN: Kyousuke「Why are you still saying that? I'm worried about＿you!」
+HB: Kyousuke「Por que você ainda está dizendo isso?＿Estou preocupado com você!」
+ES: 「¿Por qué sigues diciendo eso? ¡Estoy preocupado por ti!」
+PT: Ainda vai falar isso? Eu tô preocupado.
+ST: ok
+
+@55 fala id=4264 locutor=黒猫 alinh=id
+JP: 面倒くさい人ね……言ってしまったら、後悔するのよ
+EN: Kuroneko「What a troublesome person... It'll certainly be＿regrettable if I were to tell you.」
+HB: Kuroneko「Que pessoa problemática... Certamente seria＿lamentável se eu lhe contasse.」
+ES: 「Qué persona tan problemática... Ciertamente sería＿lamentable si te lo dijera.」
+PT: Que pessoa trabalhosa... se eu contar, vou me arrepender.
+ST: ok
+
+@56 fala id=11251 locutor=京介 alinh=id
+JP: 後悔って、なんで？　誰が？
+EN: Kyousuke「Why is it regrettable? Who will regret it?」
+HB: Kyousuke「Por que é lamentável? Quem vai se arrepender?」
+ES: 「¿Por qué es lamentable? ¿Quién lo lamentará?」
+PT: Arrepender por quê? Quem?
+ST: ok
+
+@61 fala id=4265 locutor=黒猫 alinh=id
+JP: 私よ、この私。なぜ、あなたなんかに言ってしまったのかとね
+EN: Kuroneko「It'll be me. I'm regretting that I mentioned this in the＿first place.」
+HB: Kuroneko「Serei eu. Lamento ter mencionado isto em primeiro＿lugar.」
+ES: 「Seré yo. Lamento haber mencionado esto en primer lugar.」
+PT: Eu, eu mesma. De ter contado logo a você.
+ST: ok
+
+@66 fala id=11252 locutor=京介 alinh=id
+JP: ……はぁ。まるで、禅問答だな……
+EN: Kyousuke「...Hmm, it seems like you're being philosophical＿here...」
+HB: Kyousuke「...Hmm, parece que você está sendo filosófica＿aqui...」
+ES: 「...Hmm, parece que estás siendo filosófica aquí...」
+PT: ......Haa. Parece até um koan zen...
+NT: 禅問答 = koan zen (diálogo enigmático).
+ST: ok
+
+@70 fala id=4266 locutor=黒猫 alinh=id
+JP: そうかしら？　私の言動は、わかりやすいはずよ？
+EN: Kuroneko「Really? My speech and conduct are supposed to be＿easily understood, are they not?」
+HB: Kuroneko「Sério? Meu discurso e minha conduta devem ser de＿fácil compreensão, não é mesmo?」
+ES: 「¿En serio? Se supone que mi habla y conducta son fáciles＿de entender, ¿no es así?」
+PT: Será? As minhas palavras e atos deveriam ser fáceis de entender.
+ST: ok
+
+@71 fala id=11253 locutor=京介 alinh=id
+JP: んなわけあるか
+EN: Kyousuke「What are you saying?」
+HB: Kyousuke「O que você está dizendo?」
+ES: 「¿Qué estás diciendo?」
+PT: Até parece.
+ST: ok
+
+@74 fala id=4267 locutor=黒猫 alinh=id
+JP: ……あなたの理屈に応えるため、最適な言葉を選んでいるけど？
+EN: Kuroneko「...I have chosen the most suitable answer to make＿you satisfied.」
+HB: Kuroneko「...Eu escolhi a resposta mais adequada para＿deixá-lo satisfeito.」
+ES: 「...He elegido la respuesta más adecuada para hacerte sentir＿satisfecho.」
+PT: ......Estou escolhendo as palavras mais adequadas para responder à sua lógica.
+ST: ok
+
+@75 fala id=11254 locutor=京介 alinh=id
+JP: おまえの言ってることのが、よっぽど屁理屈じゃねーかよ……
+EN: Kyousuke「Aren't you trying really hard to sound＿sophisticated?」
+HB: Kyousuke「Você não está se esforçando muito para parecer＿sofisticada?」
+ES: 「¿No estás tratando muy duro de sonar sofisticada?」
+PT: O que você diz é que é argumento torto...
+ST: ok
+
+@80 fala id=4268 locutor=黒猫 alinh=id
+JP: ふっ……そうかもしれないわね。別にそれでもいいわ。先輩に理解できるとは、思っていないから
+EN: Kuroneko「Hmm... that might be the case. But it doesn't really＿matter anyway, since you wouldn't understand.」
+HB: Kuroneko「Hum... pode ser o caso. Mas isso realmente não＿importa de qualquer maneira, já que você não＿entenderia.」
+ES: 「Hmm... podría ser el caso. Pero no importa de todos＿modos, ya que no lo entenderías.」
+PT: Hmph... talvez seja. Tanto faz. Não espero que você entenda, senpai.
+ST: ok
+
+@83 fala id=4269 locutor=黒猫 alinh=id
+JP: だからもう、諦めてくれるかしら？
+EN: Kuroneko「So, won't you give up already?」
+HB: Kuroneko「Então, você já não vai desistir?」
+ES: 「Entonces, ¿no te rendirás ya?」
+PT: Então, poderia desistir?
+ST: ok
+
+@84 fala id=11255 locutor=京介 alinh=id
+JP: いいや。まだまだだ
+EN: Kyousuke「No. I'm just getting started.」
+HB: Kyousuke「Não. Estou apenas começando.」
+ES: 「No. Solo estoy empezando.」
+PT: Não. Ainda nem comecei.
+ST: ok
+
+@91 fala id=4270 locutor=黒猫 alinh=id
+JP: ……はぁ。先輩の熱意は、わかったわ
+EN: Kuroneko「...*sigh*, I get your enthusiasm already.」
+HB: Kuroneko「...*suspiro*, já percebi seu entusiasmo.」
+ES: 「...*suspiro*, ya entiendo tu entusiasmo.」
+PT: ......Haa. Entendi o seu entusiasmo, senpai.
+ST: ok
+
+@92 fala id=11256 locutor=京介 alinh=id
+JP: わかってくれたのか
+EN: Kyousuke「So you finally understand.」
+HB: Kyousuke「Então você finalmente entende.」
+ES: 「Entonces por fin entiendes.」
+PT: Entendeu?
+ST: ok
+
+@96 fala id=4271 locutor=黒猫 alinh=id
+JP: ええ、その熱が暴走しているということがね
+EN: Kuroneko「Yes, it is simply reckless passion.」
+HB: Kuroneko「Sim, é simplesmente uma paixão imprudente.」
+ES: 「Sí, es simplemente pasión imprudente.」
+PT: Sim. Entendi que esse ardor está descontrolado.
+ST: ok
+
+@97 fala id=11257 locutor=京介 alinh=id
+JP: 俺は、本気で言ってんだよ、暴走なんてしてねぇ
+EN: Kyousuke「I'm totally being serious! I'm not being reckless!」
+HB: Kyousuke「Estou falando sério! Não estou sendo imprudente!」
+ES: 「¡Estoy totalmente en serio! ¡No estoy siendo imprudente!」
+PT: Eu tô falando sério, não tô descontrolado.
+ST: ok
+
+@102 fala id=4272 locutor=黒猫 alinh=id
+JP: 冷静に対象を捉えていなければ、同じことよ。熱意は理解したと言ったでしょう？
+EN: Kuroneko「If you don't retain your composure, it is the same. I＿said that I understood your enthusiasm, did I not?」
+HB: Kuroneko「Se você não mantém sua compostura, é a mesma coisa.＿Eu disse que entendi seu entusiasmo, não foi?」
+ES: 「Si no conservas tu compostura, es lo mismo. Dije＿que entendí tu entusiasmo, ¿no es así?」
+PT: Se não enxerga a situação com calma, dá no mesmo. Eu disse que entendi o entusiasmo, não disse?
+ST: ok
+
+@106 fala id=4273 locutor=黒猫 alinh=id
+JP: でも、これは先輩とは、まったく関係のないことよ
+EN: Kuroneko「However, this has nothing to do with you.」
+HB: Kuroneko「No entanto, isso não tem nada a ver com você.」
+ES: 「Sin embargo, esto no tiene nada que ver contigo.」
+PT: Mas isto não tem nada a ver com você, senpai.
+ST: ok
+
+@109 fala id=11258 locutor=京介 alinh=id
+JP: 俺の周りで起きてて俺に関係ねぇことなんてねえんだよ
+EN: Kyousuke「How does this have nothing to do with me if it's＿happening around me?」
+HB: Kyousuke「Como isso não tem nada a ver comigo se está＿acontecendo ao meu redor?」
+ES: 「¿Cómo puede no tener nada que ver conmigo si está＿pasando a mi alrededor?」
+PT: Se acontece perto de mim, não existe isso de não ter nada a ver comigo.
+ST: ok
+
+@112 fala id=4274 locutor=黒猫 alinh=id
+JP: ご立派な主張ね
+EN: Kuroneko「A fine argument.」
+HB: Kuroneko「Um belo argumento.」
+ES: 「Un buen argumento.」
+PT: Que argumento admirável.
+ST: ok
+
+@116 fala id=4275 locutor=黒猫 alinh=id
+JP: でもそんなことを言ってすべてのことに手を出していたら、首が回らないのではなくて？
+EN: Kuroneko「But if you end up getting involved in everything,＿won't you be up to your neck in work?」
+HB: Kuroneko「Mas se você acabar se envolvendo em tudo, você não＿estará até o pescoço no trabalho?」
+ES: 「Pero si terminas involucrándote en todo, ¿no estarías hasta＿el cuello de trabajo?」
+PT: Mas, dizendo isso e se metendo em tudo, não vai ficar atolado até o pescoço?
+ST: ok
+
+@117 fala id=11259 locutor=京介 alinh=id
+JP: ああ。これでもな、優先順位ってもんがあるんだよ。だからおまえのことに首を突っ込んでんだ
+EN: Kyousuke「Of course, there are priorities I need to handle,＿which is why I'm dealing with you first.」
+HB: Kyousuke「Claro, há prioridades com as quais preciso lidar,＿e é por isso que estou lidando com você primeiro.」
+ES: 「Por supuesto, hay prioridades que necesito manejar,＿por eso estoy tratando contigo primero.」
+PT: É. Mas eu tenho as minhas prioridades. Por isso tô me metendo na sua vida.
+ST: ok
+
+@118 fala id=11260 locutor=京介 alinh=id
+JP: おまえのことなら、なおさら関係ねーなんてことはねーからな
+EN: Kyousuke「It can't have nothing to do with me if it concerns＿you.」
+HB: Kyousuke「Não pode ter nada a ver comigo se diz respeito a＿você.」
+ES: 「No puede no tener nada que ver conmigo si te concierne＿a ti.」
+PT: Se é sobre você, aí é que tem a ver comigo.
+ST: ok
+
+@124 fala id=4276 locutor=黒猫 alinh=id
+JP: ……それは優しさなのかしらね？
+EN: Kuroneko「...Is it because of your kindness?」
+HB: Kuroneko「...É por causa de sua gentileza?」
+ES: 「...¿Es por tu amabilidad?」
+PT: ......Será isso gentileza?
+ST: ok
+
+@125 fala id=11261 locutor=京介 alinh=id
+JP: ん？　なんだ？　聞こえなかったんだが……
+EN: Kyousuke「Eh? What did you just say? I couldn't quite hear it...」
+HB: Kyousuke「Eh? O que você acabou de dizer? não consegui ouvir＿direito...」
+ES: 「¿Eh? ¿Qué dijiste? No pude escucharlo bien...」
+PT: Hm? Que foi? Não ouvi...
+ST: ok
+
+@129 fala id=4277 locutor=黒猫 alinh=id
+JP: ……まぁいいわ。とりあえず、私のことだから、と言ったことには感謝しておくわ
+EN: Kuroneko「...It matters not. Anyways, I ought to thank you since＿you're doing this for my sake.」
+HB: Kuroneko「...Não importa. De qualquer forma, devo lhe＿agradecer já que você está fazendo isso por minha＿causa.」
+ES: 「...No importa. De todos modos, debería agradecerte ya＿que estás haciendo esto por mi bien.」
+PT: ......Tanto faz. Por ora, agradeço por ter dito que é por ser comigo.
+NT: EN distorceu; JP: agradece por ele ter dito 'por ser sobre você'.
+ST: ok
+
+@130 fala id=11262 locutor=京介 alinh=id
+JP: そうか……なら、教えて……
+EN: Kyousuke「I see... then, tell me...」
+HB: Kyousuke「Entendo... então me diga...」
+ES: 「Ya veo... entonces, dime...」
+PT: Ah, é... então me conta...
+ST: ok
+
+@136 fala id=4278 locutor=黒猫 alinh=id
+JP: でも、嫌よ
+EN: Kuroneko「But, I don't want to.」
+HB: Kuroneko「Mas, eu não quero.」
+ES: 「Pero, no quiero.」
+PT: Mas não quero.
+ST: ok
+
+@137 fala id=11263 locutor=京介 alinh=id
+JP: なんでだよ？
+EN: Kyousuke「Why is that?」
+HB: Kyousuke「Por que?」
+ES: 「¿Por qué es eso?」
+PT: Por quê?
+ST: ok
+
+@142 fala id=11264 locutor=京介 alinh=id
+JP: ……そんな冷たいこと、言うなよ
+EN: Kyousuke「...Don't say it so coldly.」
+HB: Kyousuke「...Não diga isso tão friamente.」
+ES: 「...No lo digas tan fríamente.」
+PT: ......Não fala uma coisa tão fria.
+ST: ok
+
+@145 fala id=4279 locutor=黒猫 alinh=id
+JP: 関係ないものは、関係ないわ。冷たいと感じるのは、傲慢なだけではなくて？
+EN: Kuroneko「I mean it when I say that it has nothing to do with＿you. Isn't it because of your arrogance that you're＿feeling the coldness of my words?」
+HB: Kuroneko「Falo sério quando digo que isso não tem nada a ver＿com você. Não é por causa de sua arrogância que você＿está sentindo a frieza de minhas palavras?」
+ES: 「Lo digo en serio cuando digo que no tiene nada que ver＿contigo. ¿No es por tu arrogancia que estás sintiendo＿la frialdad de mis palabras?」
+PT: O que não tem a ver, não tem a ver. Achar isso frio não é só arrogância?
+ST: ok
+
+@146 fala id=11265 locutor=京介 alinh=id
+JP: なんで、そう思うんだ？
+EN: Kyousuke「Why do you think that?」
+HB: Kyousuke「Por que você acha isso?」
+ES: 「¿Por qué piensas eso?」
+PT: Por que você acha isso?
+ST: ok
+
+@149 fala id=4280 locutor=黒猫 alinh=id
+JP: 自分の感情を、他人に押し付けているだけでしょう？
+EN: Kuroneko「Because you're just forcing your own feelings upon＿others?」
+HB: Kuroneko「Porque você está apenas forçando seus próprios＿sentimentos sobre os outros?」
+ES: 「¿Porque solo estás forzando tus propios sentimientos＿sobre los demás?」
+PT: Você só está impondo os seus sentimentos aos outros, não?
+ST: ok
+
+@150 fala id=11266 locutor=京介 alinh=id
+JP: そんなこと言い始めたら、心配なんてできない
+EN: Kyousuke「How can I not worry if you start talking about＿something like that?」
+HB: Kyousuke「Como posso não me preocupar se você começar a＿falar sobre algo assim?」
+ES: 「¿Cómo no voy a preocuparme si empiezas a hablar de algo＿así?」
+PT: Se for pensar assim, ninguém pode se preocupar com ninguém.
+ST: ok
+
+@155 fala id=4281 locutor=黒猫 alinh=id
+JP: そうね、このまま哲学めいた話を続けるのも、時間の無駄だわ
+EN: Kuroneko「Also, it's only a waste of time if we were to continue＿on this philosophical topic.」
+HB: Kuroneko「Além disso, seria apenas uma perda de tempo se＿continuássemos neste tópico filosófico.」
+ES: 「Además, es solo una pérdida de tiempo si continuáramos＿con este tema filosófico.」
+PT: É verdade. Continuar com essa conversa filosófica é perda de tempo.
+ST: ok
+
+@159 fala id=4282 locutor=黒猫 alinh=id
+JP: 言い方を変えましょう
+EN: Kuroneko「Let's change the topic.」
+HB: Kuroneko「Vamos mudar de assunto.」
+ES: 「Cambiemos de tema.」
+PT: Vou dizer de outro jeito.
+ST: ok
+
+@164 fala id=4283 locutor=黒猫 alinh=id
+JP: 話すと……きっと『あなたに』迷惑がかかるのよ
+EN: Kuroneko「It'll certainly cause trouble for you if I were to tell＿you.」
+HB: Kuroneko「Certamente causaria problemas para você se eu lhe＿contasse.」
+ES: 「Ciertamente te causará problemas si te lo dijera.」
+PT: Se eu contar... com certeza vou causar problemas "a você".
+ST: ok
+
+@165 fala id=11267 locutor=京介 alinh=id
+JP: ……俺に迷惑って、なんだよ？
+EN: Kyousuke「...Why would it cause trouble for me?」
+HB: Kyousuke「...Por que isso causaria problemas para mim?」
+ES: 「...¿Por qué me causaría problemas?」
+PT: ......Problema pra mim? Como assim?
+ST: ok
+
+@168 fala id=4284 locutor=黒猫 alinh=id
+JP: あなたに実害が及ぶ、ということよ
+EN: Kuroneko「Because it'll hurt you too.」
+HB: Kuroneko「Porque vai te machucar também.」
+ES: 「Porque te lastimaría a ti también.」
+PT: Quer dizer que você vai sofrer prejuízo de verdade.
+ST: ok
+
+@169 fala id=11268 locutor=京介 alinh=id
+JP: んなこと言ったら、おまえがこうして、悩みを話してくれねーってのも害になるだろ？
+EN: Kyousuke「If that's the case, wouldn't not telling me anything＿cause me pain as well?」
+HB: Kyousuke「Se for esse o caso, não me dizer nada me causaria＿dor também?」
+ES: 「Si ese es el caso, ¿no me causaría dolor también el＿no decirme nada?」
+PT: Se é assim, você não me contar o problema também me faz mal, não faz?
+ST: ok
+
+@173 fala id=4285 locutor=黒猫 alinh=id
+JP: それはただ、あなたが無駄に首を突っ込んで、自分で悩んでいるだけでしょう？
+EN: Kuroneko「Aren't you just mindlessly getting yourself into＿trouble?」
+HB: Kuroneko「Você não está apenas se metendo em problemas sem＿pensar?」
+ES: 「¿No estás solo metiéndote en problemas sin pensar?」
+PT: Isso é só você se metendo à toa e se preocupando sozinho, não?
+ST: ok
+
+@177 fala id=4286 locutor=黒猫 alinh=id
+JP: そうではない、本当の迷惑よ
+EN: Kuroneko「It's not like that, but it's really troubling.」
+HB: Kuroneko「Não é bem assim, mas é realmente preocupante.」
+ES: 「No es así, pero es realmente problemático.」
+PT: O que eu digo não é isso: é um problema real.
+ST: ok
+
+@180 fala id=11269 locutor=京介 alinh=id
+JP: それが迷惑かどうかなんてのは、俺が決めることだ。おまえが決めるこっちゃねえ
+EN: Kyousuke「Whether it's troubling or not isn't up to you to＿decide, it's for me to decide.」
+HB: Kyousuke「Se é preocupante ou não, não cabe a você decidir,＿cabe a mim decidir.」
+ES: 「Si es problemático o no no depende de ti decidirlo,＿me toca a mí decidirlo.」
+PT: Se é problema ou não, quem decide sou eu. Não é você.
+ST: ok
+
+@183 fala id=4287 locutor=黒猫 alinh=id
+JP: ……そうね、あなたの言ったことは、正しいわ
+EN: Kuroneko「...True, what you have said is correct.」
+HB: Kuroneko「...Verdade, o que você disse está correto.」
+ES: 「...Cierto, lo que has dicho es correcto.」
+PT: ......É verdade, o que você disse está certo.
+ST: ok
+
+@186 fala id=4288 locutor=黒猫 alinh=id
+JP: でもそれを理解しているのなら、なぜ私があなたに害を及ぼしていないと理解できないのかしら？
+EN: Kuroneko「But since you already know about it, then why can't＿you understand that I don't wish to cause harm to＿you as well?」
+HB: Kuroneko「Mas já que você já sabe sobre isso, então por que＿você não consegue entender que eu não desejo causar＿dano a você também?」
+ES: 「Pero ya que lo sabes, ¿por qué no puedes entender＿que tampoco deseo causarte daño?」
+PT: Mas, se entende isso, por que não consegue entender que, assim, eu estou evitando lhe causar mal?
+NT: EN distorceu; JP: por que não entende que eu não estou (= evito estar) lhe causando mal.
+ST: ok
+
+@187 fala id=11270 locutor=京介 alinh=id
+JP: そ、それは……
+EN: Kyousuke「T-That's...」
+HB: Kyousuke「I-Isso é...」
+ES: 「E-Eso es...」
+PT: I-isso é...
+ST: ok
+
+@189 fala id=4289 locutor=黒猫 alinh=id
+JP: 一方的に自分のためだけに理屈を振りかざすのなら、それは理屈とは言えないわね。暴論よ
+EN: Kuroneko「You've raised a bunch of one-sided theories, but＿those are more like irrational thoughts than＿theories.」
+HB: Kuroneko「Você levantou um monte de teorias unilaterais,＿mas essas são mais pensamentos irracionais do que＿teorias.」
+ES: 「Has planteado un montón de teorías unilaterales, pero esas＿son más como pensamientos irracionales que teorías.」
+PT: Brandir uma lógica só em proveito próprio não é lógica. É um argumento absurdo.
+ST: ok
+
+@190 fala id=11271 locutor=京介 alinh=id
+JP: だ、だけど……大事なのは言葉じゃねーだろ？　ホントに大事なのは、どんな想いが込められてるかだろ？
+EN: Kyousuke「B-But... isn't what's really important how one thinks,＿and not how one expresses himself?」
+HB: Kyousuke「M-Mas... o importante não é como a pessoa pensa,＿e não como a pessoa se expressa?」
+ES: 「P-Pero... ¿no es lo que realmente importa cómo uno piensa,＿y no cómo uno se expresa?」
+PT: M-mas... o importante não são as palavras, né? O importante de verdade é o sentimento que elas carregam, né?
+ST: ok
+
+@195 fala id=4290 locutor=黒猫 alinh=id
+JP: 屁理屈……と言うには、中々に真意を突いた言葉ね
+EN: Kuroneko「Needless protesting... that's what best describes＿you.」
+HB: Kuroneko「Desnecessário... é o que melhor descreve você.」
+ES: 「Protesta innecesaria... eso es lo que mejor te describe.」
+PT: Para um argumento torto... são palavras que acertam bem no ponto.
+NT: EN errou; JP: para um sofisma, acerta bem o verdadeiro sentido.
+ST: ok
+
+@200 fala id=4291 locutor=黒猫 alinh=id
+JP: まったく……諦めないわね、あなたは。でも、だからこそ話さないのよ
+EN: Kuroneko「Good grief... you just don't give up, do you. However,＿that's exactly the reason why I'm not telling you.」
+HB: Kuroneko「Minha nossa... você simplesmente não desiste,＿No entanto, é exatamente por isso que não estou＿lhe contando.」
+ES: 「Por Dios... no te rindes, ¿verdad? Sin embargo, esa es＿exactamente la razón por la que no te lo digo.」
+PT: Francamente... você não desiste, hein. Mas é justamente por isso que eu não conto.
+ST: ok
+
+@206 fala id=11272 locutor=京介 alinh=id
+JP: ……迷惑だなんて……そんなこと、俺は思わねえぞ？
+EN: Kyousuke「...Getting in the way... I didn't think of it like that way.」
+HB: Kyousuke「...Atrapalhar... Não pensei nisso dessa forma.」
+ES: 「...Estorbando... no lo pensé de esa manera.」
+PT: ......Problema... eu não penso assim, sabia?
+ST: ok
+
+@210 fala id=4292 locutor=黒猫 alinh=id
+JP: ふっ。あなたなら、そう言うと思っていたわ
+EN: Kuroneko「Hmph, I knew you would say that.」
+HB: Kuroneko「Hmph, eu sabia que você diria isso.」
+ES: 「Hmph, sabía que dirías eso.」
+PT: Hmph. Eu sabia que você diria isso.
+ST: ok
+
+@214 fala id=4293 locutor=黒猫 alinh=id
+JP: それだからあなたは、失う物にも気付かずに、いろんなことに巻き込まれてきたのでしょうね
+EN: Kuroneko「That's why you're being involved in various＿situations without realizing you're losing something.」
+HB: Kuroneko「Por isso você está se envolvendo em diversas＿situações sem perceber que está perdendo algo.」
+ES: 「Por eso te estás involucrando en varias situaciones sin darte＿cuenta de que estás perdiendo algo.」
+PT: É por isso que você vive se metendo em todo tipo de coisa, sem perceber o que perde.
+ST: ok
+
+@215 fala id=11273 locutor=京介 alinh=id
+JP: 失う物って、なんだよ？
+EN: Kyousuke「Losing something, and what's that?」
+HB: Kyousuke「Perder algo, e o que é isso?」
+ES: 「¿Perdiendo algo, y qué es eso?」
+PT: O que eu perco?
+ST: ok
+
+@218 fala id=4294 locutor=黒猫 alinh=id
+JP: それに気付けないから、あなたはお人よしなのよ
+EN: Kuroneko「You're indeed a good person for not realizing it.」
+HB: Kuroneko「Você é realmente uma boa pessoa por não perceber.」
+ES: 「De hecho eres una buena persona por no darte cuenta.」
+PT: É por não perceber isso que você é bonzinho demais.
+NT: お人よし = bonzinho demais (ingênuo de tão bom).
+ST: ok
+
+@225 fala id=4295 locutor=黒猫 alinh=id
+JP: そう。先輩は、お人よし。だから話せばきっと……
+EN: Kuroneko「That's right, senpai is a good person, so if I speak＿up you'll surely...」
+HB: Kuroneko「Isso mesmo, o senpai é uma boa pessoa, então se eu＿falar, você com certeza...」
+ES: 「Así es, senpai es una buena persona, así que si hablo,＿seguramente...」
+PT: Isso. O senpai é bonzinho demais. Por isso, se eu contar, com certeza...
+ST: ok
+
+@230 fala id=4296 locutor=黒猫 alinh=id
+JP: いえ。もう、絶対と言ってもいいでしょうね。あなたがより深く首を突っ込むのは
+EN: Kuroneko「No, I can even say definitely. You'll definitely get＿involved.」
+HB: Kuroneko「Não, posso até dizer com certeza. Com certeza você＿vai se envolver.」
+ES: 「No, incluso puedo decir que definitivamente.＿Definitivamente te involucrarás.」
+PT: Não. Já dá até para dizer "com toda certeza": você vai se meter ainda mais fundo.
+ST: ok
+
+@231 fala id=11274 locutor=京介 alinh=id
+JP: 突っ込んじゃいけないってのか？
+EN: Kyousuke「Are you saying I shouldn't?」
+HB: Kyousuke「Você está dizendo que eu não deveria?」
+ES: 「¿Estás diciendo que no debería?」
+PT: E não posso me meter?
+ST: ok
+
+@237 fala id=4297 locutor=黒猫 alinh=id
+JP: ええ。それを遠慮願っているとわからないなら、あなたはよっぽど自分勝手な男ね？
+EN: Kuroneko「Yes, if you don't understand the need to be＿reserved, then you truly are a selfish man.」
+HB: Kuroneko「Sim, se você não entende a necessidade de ser＿reservado, então você é realmente um homem egoísta.」
+ES: 「Sí, si no entiendes la necesidad de ser reservado, entonces＿eres verdaderamente un hombre egoísta.」
+PT: Sim. Se não entende que estou pedindo que se abstenha, você é um homem muito egoísta, não?
+ST: ok
+
+@240 fala id=11275 locutor=京介 alinh=id
+JP: ああ。俺は話を聞かないお人よしだからな
+EN: Kyousuke「Yeah, that's because I'm stubbornly nice.」
+HB: Kyousuke「Sim, é porque eu sou teimosamente legal.」
+ES: 「Sí, eso es porque soy obstinadamente amable.」
+PT: É. Porque eu sou um bonzinho demais que não ouve ninguém.
+ST: ok
+
+@241 fala id=11276 locutor=京介 alinh=id
+JP: 自分がしたいようにしてたらお人よしとか言われてんだよ。だからおまえの都合とか関係ねえ
+EN: Kyousuke「I'm called nice because I persevere in my actions.＿That's why your convenience is irrelevant!」
+HB: Kyousuke「Sou chamado de legal porque persevero em minhas＿ações. É por isso que sua conveniência é＿irrelevante!」
+ES: 「Me llaman amable porque persevero en mis acciones. ¡Por＿eso tu conveniencia es irrelevante!」
+PT: Eu faço o que eu quero, e aí me chamam de bonzinho demais. Então as suas conveniências não importam.
+ST: ok
+
+@246 fala id=4298 locutor=黒猫 alinh=id
+JP: なっ…………
+EN: Kuroneko「Wha...」
+HB: Kuroneko「O que...」
+ES: 「¿Qué-」
+PT: Q............
+ST: ok
+
+@251 fala id=11277 locutor=京介 alinh=id
+JP: ……ああ、そうだよ。だから今回も、首を突っ込ませてくれよ
+EN: Kyousuke「....Yes, that's right, that's why I'm asking you to let＿me involve myself this time, too.」
+HB: Kyousuke「...Sim, isso mesmo, é por isso que estou pedindo a＿você que me deixe envolver também desta vez.」
+ES: 「....Sí, así es, por eso te estoy pidiendo que me dejes＿involucrarme esta vez también.」
+PT: ......É, isso mesmo. Então desta vez também me deixa me meter.
+ST: ok
+
+@256 fala id=4299 locutor=黒猫 alinh=id
+JP: ……ふぅ。私は、あとどれだけため息をつけばいいのかしらね？　あなたという人は……
+EN: Kuroneko「...Hmph. How many sighs do I have to make?＿Honestly, you're so...」
+HB: Kuroneko「...Hmph. Quantos suspiros eu tenho que fazer?＿Sinceramente, você é tão...」
+ES: 「...Hmph. ¿Cuántos suspiros tengo que dar? Honestamente,＿eres tan...」
+PT: ......Haa. Quantos suspiros mais será que vou ter que dar? Você é mesmo...
+ST: ok
+
+@258 fala id=11278 locutor=京介 alinh=id
+JP: お人よしじゃ、悪いのかよ
+EN: Kyousuke「Can't I be a good person?」
+HB: Kyousuke「Não posso ser uma boa pessoa?」
+ES: 「¿No puedo ser una buena persona?」
+PT: Ser bonzinho demais é ruim, por acaso?
+ST: ok
+
+@263 fala id=4300 locutor=黒猫 alinh=id
+JP: 普通なら、悪いことではないでしょうね。けど
+EN: Kuroneko「There are times where a good person would be a＿bad one, however...」
+HB: Kuroneko「Há momentos em que uma boa pessoa seria uma má＿pessoa, no entanto...」
+ES: 「Hay momentos en los que una buena persona sería＿una mala, sin embargo...」
+PT: Normalmente, não seria algo ruim. Mas...
+NT: EN errou; JP: normalmente não seria ruim, mas...
+ST: ok
+
+@265 fala id=11279 locutor=京介 alinh=id
+JP: けど？　おまえには違うってのか
+EN: Kyousuke「However? Aren't you the same?」
+HB: Kyousuke「No entanto? Você não é o mesmo?」
+ES: 「¿Sin embargo? ¿No eres igual?」
+PT: Mas? Pra você é diferente?
+ST: ok
+
+@272 fala id=4301 locutor=黒猫 alinh=id
+JP: その通りよ。その人の良さが私には目ざわりなのだと、いい加減に気付いて欲しいものね？
+EN: Kuroneko「Exactly, I wish this person could quickly realize that＿his good intentions are only a hindrance.」
+HB: Kuroneko「Exatamente, eu gostaria que essa pessoa percebesse＿rapidamente que suas boas intenções são apenas um＿obstáculo.」
+ES: 「Exactamente, desearía que esta persona pudiera darse＿cuenta rápidamente de que sus buenas intenciones son solo＿un obstáculo.」
+PT: Exatamente. Gostaria que você percebesse de uma vez que essa sua bondade me incomoda.
+NT: EN distorceu; JP: essa bondade me incomoda.
+ST: ok
+
+@275 fala id=11280 locutor=京介 alinh=id
+JP: ……わけわかんねーよ
+EN: Kyousuke「I don't get it...」
+HB: Kyousuke「Eu não entendo...」
+ES: 「No lo entiendo...」
+PT: ......Não entendo nada.
+ST: ok
+
+@279 fala id=4302 locutor=黒猫 alinh=id
+JP: 鈍感ね……いいえ、だからこそ、お人よしでいられるのでしょうね
+EN: Kuroneko「How thickheaded... No, that's why I don't need this＿good person.」
+HB: Kuroneko「Que cabeça dura... Não, por isso não preciso dessa＿boa pessoa.」
+ES: 「Qué cabeza dura... No, por eso no necesito a esta buena＿persona.」
+PT: Que tapado... não, é justamente por isso que você consegue continuar bonzinho demais.
+NT: EN errou; JP: é por isso que você consegue ser bonzinho demais.
+ST: ok
+
+@283 fala id=4303 locutor=黒猫 alinh=id
+JP: まったく、そんな人間に振り回されるのも、いい加減に止めたいのだけれど？
+EN: Kuroneko「My, how I wish I could quickly end this torment with＿such a person.」
+HB: Kuroneko「Nossa, como eu gostaria de poder acabar logo com＿este tormento.」
+ES: 「Vaya, cómo desearía poder terminar rápidamente este＿tormento con una persona así.」
+PT: Francamente, eu gostaria de parar de ser arrastada por uma pessoa assim.
+ST: ok
+
+@285 fala id=11281 locutor=京介 alinh=id
+JP: おまえがなにを悩んでいるのかは知らねえし、俺には話したくないんだろうってのは、わかってる。なんとなくだけどな
+EN: Kyousuke「I don't know what trouble you have exactly, but I＿can roughly feel how much you don't want to tell me＿about it.」
+HB: Kyousuke「Não sei exatamente que problema você tem, mas posso＿sentir aproximadamente o quanto você não quer me＿contar sobre isso.」
+ES: 「No sé exactamente qué problema tienes, pero puedo sentir＿más o menos cuánto no quieres contármelo.」
+PT: Eu não sei qual é o seu problema, e sei que você não quer me contar. Mais ou menos, pelo menos.
+ST: ok
+
+@286 fala id=11282 locutor=京介 alinh=id
+JP: でも、それで納得してやるわけにゃいかねーんだよ。いくら、カンケーねえって突っぱねられてもな
+EN: Kyousuke「But I'm not easily convinced. It's the same no matter＿how you hold me down.」
+HB: Kyousuke「Mas eu não me convenço facilmente. Não importa＿como você me pressione.cê me contenha.」
+ES: 「Pero no me convenzo fácilmente. Es lo mismo sin importar＿cómo me sujetes.」
+PT: Mas eu não posso me conformar com isso. Por mais que você me dispense dizendo que não tem nada a ver.
+ST: ok
+
+@287 fala id=11283 locutor=京介 alinh=id
+JP: 他ならぬおまえのことだってのに、カンケーないやつのことだなんて、見てみぬフリなんてできっかよ
+EN: Kyousuke「This is not about others, but you! How could I treat＿it like it's some stranger?!」
+HB: Kyousuke「Não se trata dos outros, mas de você! Como eu＿poderia tratá-lo como se fosse um estranho?!」
+ES: 「¡Esto no es sobre otros, sino sobre ti! ¡¿Cómo podría＿tratarlo como si fuera un extraño?!」
+PT: Sendo sobre você, como é que eu ia fingir que não vi, como se fosse coisa de alguém que não tem nada a ver comigo?
+ST: ok
+
+@289 fala id=11284 locutor=京介 alinh=id
+JP: だからそれがイヤだったら、頼むから話を聞かせてくれ
+EN: Kyousuke「I wish you could tell me even if you were to feel＿irritated.」
+HB: Kyousuke「Eu gostaria que você pudesse me dizer,＿mesmo que você se sinta irritada.」
+ES: 「Desearía que pudieras decírmelo incluso si te sintieras＿irritada.」
+PT: Então, se você não gosta disso, por favor, me conta.
+NT: EN distorceu; JP: se não gosta (de mim me metendo), então me conte.
+ST: ok
+
+@290 fala id=11285 locutor=京介 alinh=id
+JP: もう理屈だとかなんだとか振り回すの、止めにしようぜ？
+EN: Kyousuke「Could you please stop finding excuses to refuse＿me?」
+HB: Kyousuke「Você poderia, por favor, parar de encontrar＿desculpas para me recusar?」
+ES: 「¿Podrías por favor dejar de buscar excusas＿para rechazarme?」
+PT: Vamos parar de ficar brandindo lógica pra lá e pra cá?
+ST: ok
+
+@291 fala id=11286 locutor=京介 alinh=id
+JP: 俺にはもうなんて言葉で頼んでいいんだかわかんねーんだけど、それでも頼むよ、黒猫……な？
+EN: Kyousuke「Although I don't know what else to say to request＿from you, but please, Kuroneko... Alright?」
+HB: Kyousuke「Embora eu não saiba mais o que dizer para pedir a＿você, mas por favor, Kuroneko... Tudo bem?」
+ES: 「Aunque no sé qué más decir para pedírtelo, pero por favor,＿Kuroneko... ¿De acuerdo?」
+PT: Eu já não sei com que palavras pedir, mas, mesmo assim, eu te peço, Kuroneko... tá?
+ST: ok

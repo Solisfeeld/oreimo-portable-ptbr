@@ -1,0 +1,196 @@
+# CENA FAYA_0100E
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: あやせ編・ＮＯＲＭＡＬＥＮＤ
+EN: Ayase Route ・ Normal End
+HB: Rota Ayase ・ Fim normal
+ES: Ruta de Ayase · Final Normal
+PT: Rota Ayase · NORMAL END
+ST: ok
+
+@12 fala id=14522 locutor=京介 alinh=id
+JP: ただいま
+EN: Kyousuke「I'm home!」
+HB: Kyousuke「Estou em casa!」
+ES: 「¡Estoy en casa!」
+PT: Cheguei.
+NT: reaproveitado de BKIR_0031A@13
+ST: ok
+
+@13 fala id=3241 locutor=桐乃 alinh=id
+JP: あ、うん
+EN: Kirino「Ah, yeah.」
+HB: Kirino「Ah, sim.」
+ES: 「Ah, sí.」
+PT: Ah, tá.
+ST: ok
+
+@14 narracao id=9586 alinh=id
+JP: 家に帰ると、桐乃がリビングで薄い本を眺めていた
+EN: As I got home, Kirino was reading a thin book in the＿living room.
+HB: Quando cheguei em casa, Kirino estava lendo um＿livro fino na sala.
+ES: Al llegar a casa, Kirino estaba leyendo un libro delgado en＿la sala de estar.
+PT: Quando cheguei em casa, a Kirino tava na sala, folheando um livro fininho.
+NT: 薄い本 = 'livro fininho' (gíria para doujinshi).
+ST: ok
+
+@15 fala id=14523 locutor=京介 alinh=id
+JP: おまえそれ……
+EN: Kyousuke「Hey, that's...」
+HB: Kyousuke「Ei, isso...」
+ES: 「Oye, eso es...」
+PT: Você, isso aí...
+ST: ok
+
+@20 fala id=3242 locutor=桐乃 alinh=id
+JP: 【夏コミ】で、今日買ってきた本
+EN: Kirino「A book I bought at 【Summer Comiket】 earlier today.」
+HB: Kirino「Um livro que comprei no 【Comiket de Verão】＿hoje cedo.」
+ES: 「Un libro que compré en el 【Comiket de Verano】 hoy más＿temprano.」
+PT: Um livro que eu comprei hoje na 【Comiket de verão】.
+ST: ok
+
+@21 fala id=14524 locutor=京介 alinh=id
+JP: やっぱりか。お袋たちがいないからって、迂闊だぞ
+EN: Kyousuke「I knew it. Just because our parents aren't home,＿you don't have to be so reckless.」
+HB: Kyousuke「Eu sabia. Só porque nossos pais não estão em casa,＿você não precisa ser tão imprudente.」
+ES: 「Lo sabía. Solo porque nuestros padres no están en casa,＿no tienes que ser tan imprudente.」
+PT: Eu sabia. Só porque a mãe e o pai não tão, você baixa a guarda.
+ST: ok
+
+@27 fala id=3243 locutor=桐乃 alinh=id
+JP: はいはい
+EN: Kirino「Yeah yeah.」
+HB: Kirino「Sim, sim.」
+ES: 「Sí sí.」
+PT: Tá, tá.
+ST: ok
+
+@33 fala id=3244 locutor=桐乃 alinh=id
+JP: ……そういうあんたは、どこ行ってきたわけ？
+EN: Kirino「Anyway, where were you today?」
+HB: Kirino「Enfim, onde você estava hoje?」
+ES: 「De todos modos, ¿a dónde fuiste hoy?」
+PT: ......E você, foi aonde?
+ST: ok
+
+@34 fala id=14525 locutor=京介 alinh=id
+JP: ちょっとな
+EN: Kyousuke「Had some stuff to do.」
+HB: Kyousuke「Tinha algumas coisas para fazer.」
+ES: 「Tenía algunas cosas que hacer.」
+PT: Por aí.
+ST: ok
+
+@36 fala id=3245 locutor=桐乃 alinh=id
+JP: ふーん。ま、いいや
+EN: Kirino「Hmm... Well, whatever.」
+HB: Kirino「Hmm... Bem, tanto faz.」
+ES: 「Hmm... Bueno, lo que sea.」
+PT: Hmm. Bom, tanto faz.
+ST: ok
+
+@42 fala id=3246 locutor=桐乃 alinh=id
+JP: ──あんた、ちょっといまからあたしの部屋来て
+EN: Kirino「Anyway, come to my room for a moment.」
+HB: Kirino「De qualquer forma, venha ao meu quarto por um＿momento.」
+ES: 「De todos modos, ven a mi habitación por un momento.」
+PT: —Vem no meu quarto agora.
+ST: ok
+
+@43 fala id=14526 locutor=京介 alinh=id
+JP: なんで
+EN: Kyousuke「Why?」
+HB: Kyousuke「Por que?」
+ES: 「¿Por qué?」
+PT: Por quê?
+ST: ok
+
+@49 fala id=3247 locutor=桐乃 alinh=id
+JP: ──いいから。色々見せたいものとか……あるし
+EN: Kirino「Just come. There's many things I need to... show＿you.」
+HB: Kirino「Apenas venha. Há muitas coisas que preciso...＿mostrar a você.」
+ES: 「Solo ven. Hay muchas cosas que necesito... mostrarte.」
+PT: —Vem logo. Tem umas coisas que eu quero te mostrar... e tal.
+ST: ok
+
+@50 narracao id=9587 alinh=id
+JP: ──嫌な予感しかしねえ
+EN: I have a bad feeling about this.
+HB: Eu tenho um mau pressentimento sobre isso.
+ES: Tengo un mal presentimiento con esto.
+PT: —Só consigo ter mau pressentimento.
+ST: ok
+
+@51 narracao id=9588 alinh=id
+JP: どうせ、今日の『戦利品』を、俺に見せびらかすつもりなんだろうな
+EN: Well, she's probably just going to show me today's＿spoils anyway.
+HB: Bem, ela provavelmente só vai me mostrar os＿despojos de hoje de qualquer maneira.
+ES: Bueno, probablemente solo me mostrará el botín de hoy＿de todos modos.
+PT: Com certeza ela quer me exibir os "espólios" de hoje.
+ST: ok
+
+@52 fala id=14527 locutor=京介 alinh=id
+JP: へいへい、しょうがねえな
+EN: Kyousuke「Fine, can't be helped then.」
+HB: Kyousuke「Tudo bem, não há nada que possa ser feito então.」
+ES: 「Está bien, no hay remedio entonces.」
+PT: Tá, tá, fazer o quê.
+ST: ok
+
+@59 fala id=3248 locutor=桐乃 alinh=id
+JP: ひひ、マジすっごいから、期待してていいよ
+EN: Kirino「Hehe, it's really awesome, so you'd better look＿forward to it!」
+HB: Kirino「Hehe, é realmente fantástico, então é melhor＿você ficar ansioso!」
+ES: 「Jeje, es realmente impresionante, ¡así que será mejor que＿lo esperes con ansias!」
+PT: Hihi, é muito demais; pode ficar ansioso.
+ST: ok
+
+@61 narracao id=9589 alinh=id
+JP: こうして今日も、もはや日常と化した、かつての非日常が続いていく
+EN: As such, our daily lives, which had been so strange＿not too long ago, continued like always.
+HB: Como tal, nossa vida diária, que havia sido tão＿estranha não faz muito tempo, continuou como sempre.
+ES: Y como tal, nuestras vidas diarias, que habían sido tan＿extrañas no hace mucho, continuaron como siempre.
+PT: E assim, hoje também segue o extraordinário de antes, que já virou rotina.
+ST: ok
+
+@62 narracao id=9590 alinh=id
+JP: それも悪くはないと思う
+EN: It's not that bad.
+HB: Não é tão ruim.
+ES: No está tan mal.
+PT: Também não acho isso ruim.
+ST: ok
+
+@63 narracao id=9591 alinh=id
+JP: どこかで違う選択を選んでいたなら、俺の日々は変わっていたのだろうか
+EN: Maybe this would have changed if I had made a＿different choice at some point.
+HB: Talvez isso tivesse mudado se eu tivesse feito＿uma escolha diferente em algum momento.
+ES: Quizás esto habría cambiado si hubiera tomado una decisión＿diferente en algún momento.
+PT: Se eu tivesse feito outra escolha em algum momento, será que os meus dias seriam diferentes?
+ST: ok
+
+@64 narracao id=9592 alinh=id
+JP: 過去に戻ることのできない俺には──知るよしもないことだった
+EN: But that is something that I, who can't travel back＿in time, will never know.
+HB: Mas isso é algo que eu, que não posso viajar no＿tempo, jamais saberei.
+ES: Pero eso es algo que yo, que no puedo viajar en el tiempo,＿nunca sabré.
+PT: Pra mim, que não posso voltar ao passado— não tem como saber.
+ST: ok
+
+@91 aviso alinh=seq
+JP: オプションに『ツーショット弾幕』が追加されました
+EN: "TwoShot Barrage" is now available in options
+HB: "TwoShot Barrage" is now available in options
+PT: "Comentários na Conversa a Dois" foi adicionado às Opções.
+NT: reaproveitado de FAYA_0044A@377
+ST: ok
+
+@93 aviso alinh=seq
+JP: オプションに『ツーショットヒント』が追加されました
+EN: "TwoShot Hint" is now available in options
+HB: "TwoShot Hint" is now available in options
+PT: "Dicas da Conversa a Dois" foi adicionado às Opções.
+NT: reaproveitado de FAYA_0044A@379
+ST: ok

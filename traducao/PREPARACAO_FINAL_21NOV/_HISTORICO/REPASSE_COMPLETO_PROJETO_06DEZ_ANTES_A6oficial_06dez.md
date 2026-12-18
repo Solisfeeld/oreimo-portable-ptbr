@@ -1,0 +1,85 @@
+# REPASSE COMPLETO — atualização de 06/12/2026 (etapa D)
+
+Complementa o `REPASSE_COMPLETO_PROJETO_04DEZ.md`, que **continua válido** para estrutura, ferramentas, comandos, fluxos, regras e
+histórico até 04/12. Este arquivo registra só o que mudou em 06/12. Nada desta etapa foi formalizado.
+
+## 1. Pedidos do Mike nesta etapa
+- **Prompt V4 de 04/12** (`traducao/AUDITORIA_GLOBAL_06DEZ/PROMPT_MIKE_04DEZ_V4_COMPLETO.txt`):
+  - investigar P01–P11;
+  - fazer a auditoria global D1/D2 e a matriz de cobertura;
+  - testar o ORN149 no PPSSPP;
+  - criar saves e checkpoints próprios;
+  - preparar propostas para ORN120/ORN126/bd_thelp01 e os 14 degraus;
+  - documentar continuamente;
+  - entregar o relatório A–M.
+  - As restrições do §10 seguem em vigor: sem manifesto, A3, ISO, executável ou scripts de cena; D1 vigente intocado; sem formalizar;
+    sem registrar aprovação.
+- **1º complemento (06/12):**
+  - acabamento antigo do D1;
+  - tratamento interno das letras (SELECT/ESCOLHER/SET?/USAR?, contraformas, borda de 1 px, antisserrilhado), sem forçar vazados onde a
+    anatomia não comporta;
+  - indicadores de modo com a base alinhada ao ■ como no EN, inclusive no D1;
+  - auditoria geral.
+- **2º complemento (06/12):**
+  - **ESCOLHER + USAR?** (preferência terminológica);
+  - letras mais leves e naturais sem perder a altura;
+  - reproduzir o "embaçado" do original por construção, nunca por desfoque gaussiano;
+  - vazados e borda de 1 px também no USAR?;
+  - família única;
+  - liberdade para sair da geometria binária do v6, mantendo o v6 e as anteriores como controle;
+  - escolha visual, não só por métricas;
+  - alinhamento dos indicadores pela base do ■ ("é precisamente o que eu queria");
+  - não considerar correto só por existir no JP;
+  - atualizar CLAUDE.md, STATUS, HANDOFF, CHECKPOINT, PROMPT_RETOMADA, REPASSE, INDICE e OCORRENCIAS;
+  - cuidar do espaço em disco.
+
+## 2. Resultados (detalhe em `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_GLOBAL_D1_D2_06DEZ.md`)
+- **Lettering os_icon:**
+  - **Modelo do original medido:** tinta antisserrilhada de ≈1 px; a placa é uma dilatação em tons de cinza da tinta, com a curva de
+    cada disco; os vazados surgem onde não há tinta a ≤1 px; sombra (+1,+1). O "embaçado" está na textura; o PPSSPP 2× só acrescenta a
+    filtragem bilinear.
+  - **Motor:** `AG/scripts/lettering_os_icon_v2.py`, com glifos vetoriais, calibrado no SELECT/SET? (massa 64,5 × 62,9).
+  - **Rodadas:** CAND2 (glifos 2.0, controle; tinha o S com cara de "$" e o C com gancho) e **CAND3** (glifos 2.1) N1 calibrada, N2
+    leve e N4 aberta (U/A/R de 5 px, com vazados naturais).
+  - D2 com os círculos do JP (corrige o □ rosado).
+  - Documentação: `AG/P03_P02_lettering_os_icon/candidatas_v21_06dez/LEIA-ME.md`.
+- **P11:** AA e integração com as faixas conferidos; `sg_systex` medido (sem defeito).
+- **P09:** pulsação de 250 ms (código), geometria igual à do JP: sem defeito técnico.
+- **P10:** **confirmado no D2** em OpenGL 2× sobre a parede clara (s16): linha escura à direita do USOU!! pequeno, por causa dos
+  transparentes pretos; a candidata de paleta corrige na simulação.
+- **P07:** **confirmado no jogo** (s18, ramo B, nomes e falas em JP na cena e no Histórico); checkpoint slot05.
+- **AG06:** o JP mantém as linhas 1–4 curtas ao lado do ícone (s19, ISO JP; 0 páginas acima do limite nos 2 discos); o PT invade em
+  todas. Auditoria e proposta em `AG/AG06_dicas_sobre_icone/`.
+- **AG11:** 2.567 unidades vazias nos arquivos de cena do D2, mas em PT na ISO de teste (herdadas da base F14). Um build novo só a
+  partir das cenas provavelmente usaria a reserva EN (não testado).
+- **Matriz de cobertura:** `AG/COBERTURA_JOGO_D1_D2.tsv` (script `AG/scripts/matriz_cobertura.py`).
+
+## 3. Scripts novos (todos em `traducao/AUDITORIA_GLOBAL_06DEZ/scripts/`)
+- `lettering_os_icon_v2.py`: opções `--glifos 2.1`, `--aberta`, `--circulo-jp`. Sem opções, reproduz a CAND2 bit a bit.
+- `folha_lettering_v2.py`: folhas comparativas com 4 fundos, alfa, tinta, diferença, 1:1 e simulação 2×, mais métricas.
+- `auditar_dicas_icone.py`: AG06.
+- `matriz_cobertura.py`: matriz D1/D2.
+- Anteriores da etapa: `candidata_sg_auto_skip_base.py`, `candidata_sg_auto_skip_d1.py`, `folha_sg_auto_skip.py`,
+  `candidata_lettering_os_icon.py`, `simular_filtragem.py`, `candidata_paleta_transparente.py`, `auditar_bordas_*.py`.
+
+## 4. PPSSPP (ambiente isolado)
+- Sessões s12–s19 (`testes/visuais/etapaD_06dez/`); tabela em AUDITORIA §3.
+- Checkpoints `build/checkpoints/D2_22NOV_ap_slot01…05_*`; o cartão atual tem os slots 01–05.
+- Config: software 1× (backups `build/ppsspp/ppsspp_ini_sw1x_antes_sessao_s1{3,5}_*.ini`).
+- Vídeos em `build/ppsspp/config/ppsspp/PSP/VIDEO/` (s13 PT, s14 JP, s16 P10).
+- Lições de navegação: PROMPT_RETOMADA_06DEZ §5.
+
+## 5. Pendências e decisões
+Lote de decisões D-L1…D-D1 em AUDITORIA §6. Continuam pendentes de antes:
+- ORN120 (pequeno + cut-in), ORN126, bd_thelp01 e as 14 candidatas de degraus: sem avanço nesta etapa;
+- teste do ORN149 pelo Mike no PPSSPP;
+- importação A6;
+- revisão editorial do D2 (0 `ok`).
+
+## 6. Erros e correções desta etapa (registro)
+- 1ª candidata P11 do D2 movia o ■: descartada.
+- DIAGNOSTICO_P02_P03 dizia que as células 0/1 eram iguais: corrigido.
+- CAND2: S com cara de "$", C com gancho, perna do R e haste do "?" fora da grade; corrigidos na CAND3. Duas versões intermediárias
+  do "?" liam como "7" e foram refeitas antes de qualquer registro.
+- s15: "Novo jogo" por engano. s17: janela 215 passada sem Record. Nas duas, nada foi salvo.
+- Matriz de cobertura: a 1ª versão confundia nomes de cena do D1 e do D2; corrigida (prefixo "_" e pasta da sessão).

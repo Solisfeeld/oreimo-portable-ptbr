@@ -1,0 +1,220 @@
+conjunto	cena	idx	origem	conteudo	categoria	gravidade	descricao	evidencia	correcao_sugerida	confianca	estado_revisao
+2610	_BKIR_0026A	137	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_BKIR_0029A	289	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_BKIR_0029A	326	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_BKIR_0029A	328	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	2 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_BKIR_0029A	328	Claude2	revisável	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 15 / caracteres JP 18 = 0.83	conferir contra o JP	baixa	REGISTRADO
+2610	_BKIR_0030T	105	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_BKIR_0031A	91	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_BKIR_0031A	91	Claude2	revisável	quebra/＿	INFO	＿ em fronteira de frase/pausa (mesmo uso das integradas que mantêm ＿)	JP 1 × PT 1		media	REGISTRADO
+2610	_BKIR_0031A	97	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_CKUR_0000A	187	Claude2	restrito	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 7 / caracteres JP 9 = 0.78	conferir contra o JP	baixa	REGISTRADO
+2610	_CKUR_0000A	195	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_CKUR_0000A	208	Claude2	restrito	consistencia	BAIXA	a mesma fala JP tem PT diferente em outra unidade das 2.610	2 versões	uniformizar se o contexto for o mesmo	media	REGISTRADO
+2610	_CKUR_0015A	53	externa232	restrito	escala	INFO	efeito por caractere/sílaba (≥3 blocos encostados no JP): conferir animação	JP 3 blocos × PT 3	teste visual no PPSSPP	media	REGISTRADO
+2610	_CKUR_0015A	53	externa232	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	3 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_CKUR_0017A	59	Codex	restrito	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 6 / caracteres JP 8 = 0.75	conferir contra o JP	baixa	REGISTRADO
+2610	_CKUR_0017B	24	Claude2	restrito	nomes	BAIXA	nome 'Kyousuke' no PT sem forma correspondente no JP (sujeito explicitado?)		conferir: a regra é não acrescentar informação	baixa	REGISTRADO
+2610	_CKUR_0017B	74	Codex	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_CKUR_0017B	84	externa232	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_CKUR_0018A	1	Codex	restrito	titulo	INFO	título longo: o construtor quebra automaticamente em 2 linhas (Histórico)	467 > 460		alta	REGISTRADO
+2610	_CKUR_0018A	28	externa232	restrito	consistencia	BAIXA	a mesma fala JP tem PT diferente em outra unidade das 2.610	2 versões	uniformizar se o contexto for o mesmo	media	REGISTRADO
+2610	_CKUR_0018A	40	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_CKUR_0018A	40	externa232	restrito	consistencia	BAIXA	a mesma fala JP tem PT diferente em outra unidade das 2.610	2 versões	uniformizar se o contexto for o mesmo	media	REGISTRADO
+2610	_CKUR_0018A	55	Codex	restrito	consistencia	BAIXA	a mesma fala JP tem PT diferente em outra unidade das 2.610	2 versões	uniformizar se o contexto for o mesmo	media	REGISTRADO
+2610	_CKUR_0018A	69	Codex	restrito	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 7 / caracteres JP 8 = 0.88	conferir contra o JP	baixa	REGISTRADO
+2610	_CKUR_0018A	71	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_CKUR_0018A	71	externa232	restrito	consistencia	BAIXA	a mesma fala JP tem PT diferente em outra unidade das 2.610	2 versões	uniformizar se o contexto for o mesmo	media	REGISTRADO
+2610	_CKUR_0018A	77	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_CKUR_0018A	89	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_CKUR_0018B	28	externa232	restrito	consistencia	BAIXA	a mesma fala JP tem PT diferente em outra unidade das 2.610	2 versões	uniformizar se o contexto for o mesmo	media	REGISTRADO
+2610	_CKUR_0018B	29	Codex	restrito	escala	INFO	efeito por caractere/sílaba (≥3 blocos encostados no JP): conferir animação	JP 9 blocos × PT 9	teste visual no PPSSPP	media	REGISTRADO
+2610	_CKUR_0018B	29	Codex	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	9 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_CKUR_0018B	40	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_CKUR_0018B	40	externa232	restrito	consistencia	BAIXA	a mesma fala JP tem PT diferente em outra unidade das 2.610	2 versões	uniformizar se o contexto for o mesmo	media	REGISTRADO
+2610	_CKUR_0018B	55	Codex	restrito	consistencia	BAIXA	a mesma fala JP tem PT diferente em outra unidade das 2.610	2 versões	uniformizar se o contexto for o mesmo	media	REGISTRADO
+2610	_CKUR_0018B	78	Codex	restrito	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 7 / caracteres JP 8 = 0.88	conferir contra o JP	baixa	REGISTRADO
+2610	_CKUR_0018B	79	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_CKUR_0018B	79	externa232	restrito	consistencia	BAIXA	a mesma fala JP tem PT diferente em outra unidade das 2.610	2 versões	uniformizar se o contexto for o mesmo	media	REGISTRADO
+2610	_CKUR_0018B	85	externa232	restrito	quebra/＿	INFO	＿ em fronteira de frase/pausa (mesmo uso das integradas que mantêm ＿)	JP 1 × PT 1		media	REGISTRADO
+2610	_EMAN_0027A	74	externa232	restrito	consistencia	BAIXA	a mesma fala JP tem PT diferente em outra unidade das 2.610	2 versões	uniformizar se o contexto for o mesmo	media	REGISTRADO
+2610	_EMAN_0027A	215	externa232	restrito	consistencia	BAIXA	a mesma fala JP tem PT diferente em outra unidade das 2.610	2 versões	uniformizar se o contexto for o mesmo	media	REGISTRADO
+2610	_GSEN_0003A	19	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_GSEN_0003A	52	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0003A	52	Claude2	restrito	largura	MEDIA	linha passa da área segura (484) — pode encostar na 1ª estrelinha (x≈426)	485 unidades na linha final; 474 na medida usada pelo layout (diferença: espaços dentro de ｛N：｝ reagrupados por _juntar_escala)	teste visual no PPSSPP; se encostar, corrigir a medida no construir.py (ferramenta compartilhada: pedir autorização)	alta	PENDENTE (revisão humana)
+2610	_GSEN_0003A	53	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_GSEN_0003A	56	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0003A	60	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_GSEN_0003A	61	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0003A	67	externa232	restrito	nomes	BAIXA	nome do JP (高坂 → Kousaka) não aparece no PT (pode ser pronome/vocativo omitido)		conferir contra o JP	baixa	REGISTRADO
+2610	_GSEN_0003A	72	externa232	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0003A	72	externa232	restrito	largura	MEDIA	linha passa da área segura (484) — pode encostar na 1ª estrelinha (x≈426)	487 unidades na linha final; 472 na medida usada pelo layout (diferença: espaços dentro de ｛N：｝ reagrupados por _juntar_escala)	teste visual no PPSSPP; se encostar, corrigir a medida no construir.py (ferramenta compartilhada: pedir autorização)	alta	PENDENTE (revisão humana)
+2610	_GSEN_0003A	73	externa232	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0003A	81	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0003A	89	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0005T	49	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0007A	183	externa232	restrito	quebra/＿	MEDIA	＿ no meio da frase (posição herdada do JP; quebra automática não usada)	caixas com ＿ 1 × automática 1; sinais 0 × 0	remover este ＿ e deixar a quebra automática	media	PENDENTE (revisão humana)
+2610	_GSEN_0008A	35	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_GSEN_0009T	160	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_GSEN_0009T	183	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_GSEN_0009T	184	Claude2	restrito	caracteres	BLOQUEANTE	glifos fora da fonte do jogo	U+003D		alta	PENDENTE (revisão humana)
+2610	_GSEN_0011A	104	externa232	restrito	quebra/＿	INFO	＿ em fronteira de frase/pausa (mesmo uso das integradas que mantêm ＿)	JP 1 × PT 1		media	REGISTRADO
+2610	_GSEN_0011A	252	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0011A	268	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0011A	273	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0011A	279	externa232	restrito	escala	INFO	efeito por caractere/sílaba (≥3 blocos encostados no JP): conferir animação	JP 16 blocos × PT 16	teste visual no PPSSPP	media	REGISTRADO
+2610	_GSEN_0011A	279	externa232	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	16 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0011A	279	externa232	restrito	caixa	MEDIA	divisão de caixa: MEIO	MEIO(caixa 1 termina em '…')	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_GSEN_0011A	279	externa232	restrito	quebra/＿	INFO	＿ em fronteira de frase/pausa (mesmo uso das integradas que mantêm ＿)	JP 1 × PT 1		media	REGISTRADO
+2610	_GSEN_0011A	279	externa232	restrito	quebra/＿	MEDIA	com ＿, a divisão em caixas é mecânica (a cada 3 linhas), sem a escolha por fim de frase	5 linhas, 2 caixas	conferir onde a caixa corta	alta	PENDENTE (revisão humana)
+2610	_GSEN_0012A	92	externa232	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0012A	92	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_GSEN_0013T	126	Claude2	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_GSEN_0013T	129	Claude2	restrito	numeros	BAIXA	números em algarismos diferem JP × PT (pode estar por extenso)	JP ['…'] × PT []		baixa	REGISTRADO
+2610	_GSEN_0015A	11	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_GSEN_0016A	112	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0016A	115	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0016A	123	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0018A	16	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0018A	18	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0019A	110	Claude2	restrito	caixa/¶	BAIXA	¶ no PT força caixa nova (não existe no JP; as integradas não usam) — tecnicamente justificado	com ¶: 2 caixa(s); sem ¶: 2 caixa(s), sinais: REFORMULAR?	manter e conferir no PPSSPP	media	REGISTRADO
+2610	_GSEN_0019A	110	Claude2	restrito	nomes	BAIXA	nome 'Akagi' no PT sem forma correspondente no JP (sujeito explicitado?)		conferir: a regra é não acrescentar informação	baixa	REGISTRADO
+2610	_GSEN_0019A	110	Claude2	restrito	nomes	BAIXA	nome 'Kyousuke' no PT sem forma correspondente no JP (sujeito explicitado?)		conferir: a regra é não acrescentar informação	baixa	REGISTRADO
+2610	_GSEN_0021G	40	externa232	restrito	caixa	MEDIA	divisão de caixa: MEIO	MEIO(caixa 1 termina em '…')	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_GSEN_0021G	40	externa232	restrito	caixa	ALTA	divisão de caixa: CURTA (bloqueia no integrar)	CURTA(caixa 2: '…')	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_GSEN_0021G	40	externa232	restrito	quebra/＿	MEDIA	os ＿ (em fronteira de frase) aumentam o nº de caixas	com ＿ 2 × automática 1	avaliar remover	media	PENDENTE (revisão humana)
+2610	_GSEN_0021G	40	externa232	restrito	quebra/＿	MEDIA	com ＿, a divisão em caixas é mecânica (a cada 3 linhas), sem a escolha por fim de frase	4 linhas, 2 caixas	conferir onde a caixa corta	alta	PENDENTE (revisão humana)
+2610	_GSEN_0022A	28	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_GSEN_0023A	120	externa232	restrito	quebra/＿	INFO	＿ em fronteira de frase/pausa (mesmo uso das integradas que mantêm ＿)	JP 1 × PT 1		media	REGISTRADO
+2610	_GSEN_0025A	84	externa232	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0025A	195	externa232	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_GSEN_0025A	200	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_GSEN_0027E	13	externa232	restrito	numeros	BAIXA	números em algarismos diferem JP × PT (pode estar por extenso)	JP ['…'] × PT []		baixa	REGISTRADO
+2610	_JDAI_0000A	168	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_DSAO_0008A	171	Codex	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_DSAO_0012A	160	Codex	restrito	formato_tsv	BLOQUEANTE	pt-br gravado com escape CSV ("…""…"); lido por split de tab entraria com aspas extras. O texto verdadeiro (devolução) está correto		na importação, usar o texto da devolução / decodificar este campo	alta	PENDENTE (revisão humana)
+2610	_DSAO_0031A	70	externa232	restrito	numeros	BAIXA	números em algarismos diferem JP × PT (pode estar por extenso)	JP ['…'] × PT []		baixa	REGISTRADO
+2610	_DSAO_0031A	82	externa232	restrito	numeros	BAIXA	números em algarismos diferem JP × PT (pode estar por extenso)	JP ['…'] × PT []		baixa	REGISTRADO
+2610	_DSAO_0031A	223	Codex	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0001A	111	Claude2	revisável	escala	INFO	efeito por caractere/sílaba (≥3 blocos encostados no JP): conferir animação	JP 25 blocos × PT 25	teste visual no PPSSPP	media	REGISTRADO
+2610	_FAYA_0001A	111	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	25 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0002A	64	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0002A	124	Codex	revisável	formato_tsv	BLOQUEANTE	pt-br gravado com escape CSV ("…""…"); lido por split de tab entraria com aspas extras. O texto verdadeiro (devolução) está correto		na importação, usar o texto da devolução / decodificar este campo	alta	PENDENTE (revisão humana)
+2610	_FAYA_0006G	73	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0006G	73	Claude2	restrito	largura	MEDIA	linha passa da área segura (484) — pode encostar na 1ª estrelinha (x≈426)	496 unidades na linha final; 484 na medida usada pelo layout (diferença: espaços dentro de ｛N：｝ reagrupados por _juntar_escala)	teste visual no PPSSPP; se encostar, corrigir a medida no construir.py (ferramenta compartilhada: pedir autorização)	alta	PENDENTE (revisão humana)
+2610	_FAYA_0009T	84	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0009T	95	Claude2	revisável	nomes	BAIXA	nome do JP (あやせ → Ayase) não aparece no PT (pode ser pronome/vocativo omitido)		conferir contra o JP	baixa	REGISTRADO
+2610	_FAYA_0009T	103	Claude2	revisável	quebra/＿	INFO	＿ em fronteira de frase/pausa (mesmo uso das integradas que mantêm ＿)	JP 1 × PT 1		media	REGISTRADO
+2610	_FAYA_0009T	125	Claude2	revisável	nomes	BAIXA	nome do JP (あやせ → Ayase) não aparece no PT (pode ser pronome/vocativo omitido)		conferir contra o JP	baixa	REGISTRADO
+2610	_FAYA_0010A	65	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0011A	85	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0011A	204	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0013T	80	Claude2	revisável	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 7 / caracteres JP 8 = 0.88	conferir contra o JP	baixa	REGISTRADO
+2610	_FAYA_0013T	131	Claude2	revisável	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 12 / caracteres JP 15 = 0.80	conferir contra o JP	baixa	REGISTRADO
+2610	_FAYA_0014A	32	Codex	revisável	origem	ALTA	pt-br do consolidado difere da devolução de origem		decidir qual versão vale	alta	PENDENTE (revisão humana)
+2610	_FAYA_0014A	32	Codex	revisável	semantica	ALTA	わたしは、真面目なんですから = 'sou uma garota séria/direita' (não faz isso por safadeza). O PT do consolidado ('Eu estou levando isto a sério') muda o sentido e difere da devolução Codex final, que diz 'Eu sou uma garota séria......' (versão registrada em CORRECOES_ETAPA2/LINGUISTICAS)	revisão JP × PT (REVISAO_SEMANTICA.tsv)	Hum, só estou fazendo isso a contragosto porque você pediu, Onii-san, viu? Eu sou uma garota séria......	alta	PENDENTE (revisão humana)
+2610	_FAYA_0014A	67	Codex	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	2 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0017T	114	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0017T	118	Claude2	revisável	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 8 / caracteres JP 13 = 0.62	conferir contra o JP	baixa	REGISTRADO
+2610	_FAYA_0021A	93	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0021B	54	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0021B	55	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0021B	70	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0021B	117	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	2 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0022A	61	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0022A	62	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0022A	69	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0022A	107	Codex	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0022A	137	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0025T	86	Claude2	revisável	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 5 / caracteres JP 10 = 0.50	conferir contra o JP	baixa	REGISTRADO
+2610	_FAYA_0025T	93	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0027A	37	Claude2	restrito	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 16 / caracteres JP 18 = 0.89	conferir contra o JP	baixa	REGISTRADO
+2610	_FAYA_0027A	52	externa232	restrito	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+2610	_FAYA_0027A	53	Claude2	restrito	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 13 / caracteres JP 16 = 0.81	conferir contra o JP	baixa	REGISTRADO
+2610	_FAYA_0027A	55	Codex	restrito	formato_tsv	BLOQUEANTE	pt-br gravado com escape CSV ("…""…"); lido por split de tab entraria com aspas extras. O texto verdadeiro (devolução) está correto		na importação, usar o texto da devolução / decodificar este campo	alta	PENDENTE (revisão humana)
+2610	_FAYA_0027A	73	externa232	restrito	pontuacao	BAIXA	'…' (U+2026) no PT; as 16.376 integradas usam sempre '...'	4 ocorrência(s)	trocar … por ... (sem mudar o número de pausas)	alta	REGISTRADO
+2610	_FAYA_0027A	100	Claude2	restrito	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 9 / caracteres JP 11 = 0.82	conferir contra o JP	baixa	REGISTRADO
+2610	_FAYA_0026E	23	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0028A	69	Claude2	revisável	semantica	MEDIA	gênero do 店員 sem base no JP: PT 'o vendedor'; o EN diz 'she' (@74 'as she retreated'); a unidade integrada @55 (fora das 2.610) já usa 'o vendedor'. Decidir pelo áudio JP e uniformizar @55/@69/@74	revisão JP × PT (REVISAO_SEMANTICA.tsv)	conferir voz no áudio JP; se feminina: 'a vendedora' em @55/@69/@74	media	PENDENTE (revisão humana)
+2610	_FAYA_0028A	74	Claude2	revisável	semantica	MEDIA	mesmo caso de @69: 'a expressão do vendedor... e ele se recolheu' — EN 'she'; JP sem gênero	revisão JP × PT (REVISAO_SEMANTICA.tsv)	conferir voz no áudio JP; se feminina: '...a expressão da vendedora... e ela se recolheu...'	media	PENDENTE (revisão humana)
+2610	_FAYA_0030A	116	Codex	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0030A	130	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0031E	86	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_FAYA_0032A	57	Codex	restrito	fora_do_escopo	MEDIA	conteúdo restrito identificado na leitura: sem revisão semântica		revisor humano de japonês		PENDENTE (revisão humana)
+2610	_FAYA_0032A	64	Codex	restrito	fora_do_escopo	MEDIA	conteúdo restrito identificado na leitura: sem revisão semântica		revisor humano de japonês		PENDENTE (revisão humana)
+2610	_FAYA_0032A	74	Codex	restrito	fora_do_escopo	MEDIA	conteúdo restrito identificado na leitura: sem revisão semântica		revisor humano de japonês		PENDENTE (revisão humana)
+2610	_IYAM_0003T	76	Claude2	revisável	numeros	BAIXA	números em algarismos diferem JP × PT (pode estar por extenso)	JP [] × PT ['2']		baixa	REGISTRADO
+2610	_IYAM_0004A	23	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_IYAM_0005A	172	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_IYAM_0005A	199	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_IYAM_0005A	219	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_IYAM_0007E	41	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_IYAM_0008E	104	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_IYAM_0008E	70	Claude2	revisável	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 16 / caracteres JP 20 = 0.80	conferir contra o JP	baixa	REGISTRADO
+2610	_LTAM_0000A	164	externa232	restrito	nomes	BAIXA	nome 'Kirino' no PT sem forma correspondente no JP (sujeito explicitado?)		conferir: a regra é não acrescentar informação	baixa	REGISTRADO
+2610	_LTAM_0001A	106	externa232	restrito	pontuacao	BAIXA	'…' (U+2026) no PT; as 16.376 integradas usam sempre '...'	6 ocorrência(s)	trocar … por ... (sem mudar o número de pausas)	alta	REGISTRADO
+2610	_LTAM_0002A	387	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_LTAM_0002A	439	Codex	restrito	formato_tsv	BLOQUEANTE	pt-br gravado com escape CSV ("…""…"); lido por split de tab entraria com aspas extras. O texto verdadeiro (devolução) está correto		na importação, usar o texto da devolução / decodificar este campo	alta	PENDENTE (revisão humana)
+2610	_LTAM_0003A	33	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0001T	128	Claude2	revisável	nomes	BAIXA	nome do JP (あやせ → Ayase) não aparece no PT (pode ser pronome/vocativo omitido)		conferir contra o JP	baixa	REGISTRADO
+2610	_KIFK_0001T	156	Claude2	revisável	nomes	BAIXA	nome do JP (あやせ → Ayase) não aparece no PT (pode ser pronome/vocativo omitido)		conferir contra o JP	baixa	REGISTRADO
+2610	_KIFK_0004A	54	Claude2	restrito	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 11 / caracteres JP 13 = 0.85	conferir contra o JP	baixa	REGISTRADO
+2610	_KIFK_0007A	120	externa232	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0007A	121	Codex	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0007A	177	Claude2	revisável	nomes	BAIXA	nome 'Kyousuke' no PT sem forma correspondente no JP (sujeito explicitado?)		conferir: a regra é não acrescentar informação	baixa	REGISTRADO
+2610	_IYAM_0002A	93	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0008A	120	Claude2	revisável	nomes	BAIXA	nome 'Kyousuke' no PT sem forma correspondente no JP (sujeito explicitado?)		conferir: a regra é não acrescentar informação	baixa	REGISTRADO
+2610	_KIFK_0008A	143	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0009A	37	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0012A	410	Claude2	revisável	nomes	BAIXA	nome do JP (京介 → Kyousuke) não aparece no PT (pode ser pronome/vocativo omitido)		conferir contra o JP	baixa	REGISTRADO
+2610	_KIFK_0013A	37	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0015A	50	Claude2	revisável	nomes	BAIXA	nome do JP (京介 → Kyousuke) não aparece no PT (pode ser pronome/vocativo omitido)		conferir contra o JP	baixa	REGISTRADO
+2610	_KIFK_0017A	154	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0017A	154	Claude2	revisável	nomes	BAIXA	nome 'Kyousuke' no PT sem forma correspondente no JP (sujeito explicitado?)		conferir: a regra é não acrescentar informação	baixa	REGISTRADO
+2610	_KIFK_0017A	169	Claude2	revisável	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 11 / caracteres JP 13 = 0.85	conferir contra o JP	baixa	REGISTRADO
+2610	_KIFK_0017A	282	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0022A	42	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0022A	55	Codex	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0023A	27	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0023A	55	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0023A	59	Claude2	revisável	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 0 / caracteres JP 15 = 0.00	conferir contra o JP	baixa	REGISTRADO
+2610	_KIFK_0023A	60	Codex	restrito	fora_do_escopo	MEDIA	conteúdo restrito identificado na leitura: sem revisão semântica		revisor humano de japonês		PENDENTE (revisão humana)
+2610	_KIFK_0023A	61	Codex	restrito	fora_do_escopo	MEDIA	conteúdo restrito identificado na leitura: sem revisão semântica		revisor humano de japonês		PENDENTE (revisão humana)
+2610	_KIFK_0023A	70	Codex	restrito	fora_do_escopo	MEDIA	conteúdo restrito identificado na leitura: sem revisão semântica		revisor humano de japonês		PENDENTE (revisão humana)
+2610	_KIFK_0023A	71	Codex	restrito	fora_do_escopo	MEDIA	conteúdo restrito identificado na leitura: sem revisão semântica		revisor humano de japonês		PENDENTE (revisão humana)
+2610	_KIFK_0023A	72	Codex	restrito	fora_do_escopo	MEDIA	conteúdo restrito identificado na leitura: sem revisão semântica		revisor humano de japonês		PENDENTE (revisão humana)
+2610	_KIFK_0023A	83	Codex	restrito	fora_do_escopo	MEDIA	conteúdo restrito identificado na leitura: sem revisão semântica		revisor humano de japonês		PENDENTE (revisão humana)
+2610	_KIFK_0026A	135	Claude2	revisável	caracteres	INFO	emoticon copiado do JP (caracteres japoneses/de meia largura fora do remapeamento)	2 caractere(s)		alta	REGISTRADO
+2610	_KIFK_0026A	146	Claude2	revisável	caracteres	INFO	U+3000 dentro de emoticon idêntico ao do JP (token curto; não afeta a quebra)			alta	REGISTRADO
+2610	_KIFK_0027A	64	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0030T	105	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0031A	65	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0031A	86	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0031A	87	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0031A	117	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0031A	130	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0031A	132	Claude2	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+2610	_KIFK_0035A	60	Claude2	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+438	_CKUR_0000A	330	integrada (1ª IA)	restrito	quebra/＿	INFO	＿ em fronteira de frase/pausa (mesmo uso das integradas que mantêm ＿)	JP 1 × PT 1		media	REGISTRADO
+438	_CKUR_0003A	65	integrada (1ª IA)	revisável	quebra/＿	INFO	＿ em fronteira de frase/pausa (mesmo uso das integradas que mantêm ＿)	JP 1 × PT 1		media	REGISTRADO
+438	_CKUR_0008A	47	integrada (1ª IA)	revisável	quebra/＿	INFO	＿ em fronteira de frase/pausa (mesmo uso das integradas que mantêm ＿)	JP 1 × PT 1		media	REGISTRADO
+438	_CKUR_0009T	109	integrada (1ª IA)	revisável	quebra/＿	INFO	＿ em fronteira de frase/pausa (mesmo uso das integradas que mantêm ＿)	JP 1 × PT 1		media	REGISTRADO
+438	_CKUR_0010A	107	integrada (1ª IA)	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+438	_CKUR_0011A	33	integrada (1ª IA)	revisável	quebra/＿	MEDIA	＿ no meio da frase (posição herdada do JP; quebra automática não usada)	caixas com ＿ 1 × automática 1; sinais 0 × 0	remover este ＿ e deixar a quebra automática	media	PENDENTE (revisão humana)
+438	_CKUR_0011A	43	integrada (1ª IA)	revisável	quebra/＿	MEDIA	＿ no meio da frase (posição herdada do JP; quebra automática não usada)	caixas com ＿ 1 × automática 1; sinais 0 × 0	remover este ＿ e deixar a quebra automática	media	PENDENTE (revisão humana)
+438	_CKUR_0011A	79	integrada (1ª IA)	revisável	quebra/＿	INFO	＿ em fronteira de frase/pausa (mesmo uso das integradas que mantêm ＿)	JP 1 × PT 1		media	REGISTRADO
+438	_DSAO_0012A	271	integrada (1ª IA)	revisável	nomes	BAIXA	nome do JP (京介 → Kyousuke) não aparece no PT (pode ser pronome/vocativo omitido)		conferir contra o JP	baixa	REGISTRADO
+438	_DSAO_0016A	110	integrada (1ª IA)	revisável	nomes	BAIXA	nome 'Kyousuke' no PT sem forma correspondente no JP (sujeito explicitado?)		conferir: a regra é não acrescentar informação	baixa	REGISTRADO
+438	_DSAO_0017A	175	integrada (1ª IA)	revisável	nomes	BAIXA	nome do JP (京介 → Kyousuke) não aparece no PT (pode ser pronome/vocativo omitido)		conferir contra o JP	baixa	REGISTRADO
+438	_GSEN_0004A	49	integrada (1ª IA)	revisável	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+438	_GSEN_0007A	118	integrada (1ª IA)	revisável	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+438	_GSEN_0013T	91	integrada (1ª IA)	revisável	proporcao	BAIXA	proporção PT/JP atípica (sinal de possível omissão ou acréscimo)	letras PT 8 / caracteres JP 10 = 0.80	conferir contra o JP	baixa	REGISTRADO
+438	_GSEN_0019A	99	integrada (1ª IA)	revisável	numeros	BAIXA	números em algarismos diferem JP × PT (pode estar por extenso)	JP ['6'] × PT []		baixa	REGISTRADO
+438	_GSEN_0020T	84	integrada (1ª IA)	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+438	_GSEN_0022A	52	integrada (1ª IA)	revisável	caixa	MEDIA	divisão de caixa: REFORMULAR?	REFORMULAR?(excede por 1 linha)	reformular fielmente ou reposicionar a quebra; não cortar conteúdo	alta	PENDENTE (revisão humana)
+438	_GSEN_0024A	25	integrada (1ª IA)	restrito	escala	INFO	efeito por caractere/sílaba (≥3 blocos encostados no JP): conferir animação	JP 4 blocos × PT 4	teste visual no PPSSPP	media	REGISTRADO
+438	_GSEN_0024A	25	integrada (1ª IA)	restrito	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	4 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+438	_GSEN_0024A	216	integrada (1ª IA)	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+438	_GSEN_0024A	314	integrada (1ª IA)	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+438	_GSEN_0024A	329	integrada (1ª IA)	revisável	teste_visual	INFO	unidade com escala ｛N：｝: conferir no PPSSPP (tamanho, quebra e efeito)	1 bloco(s) no PT	teste visual	alta	TESTE VISUAL
+438	_GSEN_0024A	329	integrada (1ª IA)	revisável	largura	MEDIA	linha passa da área segura (484) — pode encostar na 1ª estrelinha (x≈426)	489 unidades na linha final; 480 na medida usada pelo layout (diferença: espaços dentro de ｛N：｝ reagrupados por _juntar_escala)	teste visual no PPSSPP; se encostar, corrigir a medida no construir.py (ferramenta compartilhada: pedir autorização)	alta	PENDENTE (revisão humana)

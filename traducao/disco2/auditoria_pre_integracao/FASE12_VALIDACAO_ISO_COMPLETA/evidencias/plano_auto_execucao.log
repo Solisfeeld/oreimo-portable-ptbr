@@ -1,0 +1,29 @@
+##### auto_0009T 22:10:57
+OBJ de _GSEN_0009T na ISO de base (build/fase11/raiz/build/iso_teste/F11_ensaio_importacao.iso) x _AKYO_0000A na ISO de inspeção: 16816 x 16816 bytes
+CONFERENCIA: IDENTICO_A_BASE
+=== auto_sem_replica 22:11:03
+início 2026-11-09_22:11:06; SAVEDATA descartável restaurado ao inicial
+rc=0 fim 2026-11-09_22:17:26
+SAVEDATA do projeto (build/ppsspp): INALTERADO
+SAVEDATA descartável: igual ao inicial
+fim: ate | trocas: [{'t': 294.0, 'de': '_GSEN_0009T', 'ultimo_bloco': 214, 'para': '_GSEN_0010A', 'primeiro_bloco': 1}] | escolhas: [] | réplicas: [] | caixas: 0
+=== auto_replica_162 22:17:26
+início 2026-11-09_22:17:29; SAVEDATA descartável restaurado ao inicial
+rc=0 fim 2026-11-09_22:23:01
+SAVEDATA do projeto (build/ppsspp): INALTERADO
+SAVEDATA descartável: igual ao inicial
+fim: ate | trocas: [{'t': 246.4, 'de': '_GSEN_0009T', 'ultimo_bloco': 174, 'para': '_GSEN_0010A', 'primeiro_bloco': 1}] | escolhas: [] | réplicas: [{'t': 210.3, 'cena': '_GSEN_0009T', 'bloco_1400': 162, 'antes': 164, 'depois': 164}] | caixas: 0
+ISO apagada: SIM
+/dev/nvme0n1p3  139G   85G   54G  62% /home
+##### cadeia_0025A_R54_R55 22:23:02
+OBJ de _GSEN_0024A na ISO de base (build/fase11/raiz/build/iso_teste/F11_ensaio_importacao.iso) x _AKYO_0000A na ISO de inspeção: 36368 x 36368 bytes
+CONFERENCIA: IDENTICO_A_BASE
+=== cadeia_R54_R55_0025A 22:23:07
+início 2026-11-09_22:23:11; SAVEDATA descartável restaurado ao inicial
+rc=0 fim 2026-11-09_22:35:30
+SAVEDATA do projeto (build/ppsspp): INALTERADO
+SAVEDATA descartável: igual ao inicial
+fim: ate | trocas: [{'t': 179.4, 'de': '_GSEN_0024A', 'ultimo_bloco': 367, 'para': '_GSEN_0025A', 'primeiro_bloco': 1}] | escolhas: [{'t': 131.7, 'cena': '_GSEN_0024A', 'bloco_1301': 301, 'opcoes_na_tela': 1, 'lado': 'left', 'bloco_da_escolha': 302, 'bloco_depois': 302}, {'t': 250.2, 'cena': '_GSEN_0025A', 'bloco_1301': 57, 'opcoes_na_tela': 2, 'lado': 'right', 'bloco_da_escolha': 58, 'bloco_depois': 58}, {'t': 319.2, 'cena': '_GSEN_0025A', 'bloco_1301': 188, 'opcoes_na_tela': 1, 'lado': 'left', 'bloco_da_escolha': 189, 'bloco_depois': 189}] | réplicas: [] | caixas: 54
+ISO apagada: SIM
+/dev/nvme0n1p3  139G   85G   54G  62% /home
+##### fim 22:35:30

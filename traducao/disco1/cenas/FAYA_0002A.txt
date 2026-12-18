@@ -1,0 +1,770 @@
+# CENA FAYA_0002A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: あやせ編・あやせの人生相談１
+EN: Ayase Route ・ Ayase's Life Counseling 1
+HB: Rota Ayase ・ Aconselhamento de vida de Ayase 1
+ES: Ruta de Ayase · La Vida Counseling De Ayase 1
+PT: Rota Ayase · O conselho de vida da Ayase 1
+ST: ok
+
+@15 fala id=13885 locutor=京介 alinh=id
+JP: おまえが俺の部屋に来るのも、これで二度目だな
+EN: Kyousuke「This is the second time you're in my room, huh.」
+HB: Kyousuke「Esta é a segunda vez que você está no meu quarto,＿hein.」
+ES: 「Esta es la segunda vez que estás en mi habitación, huh.」
+PT: É a segunda vez que você vem no meu quarto, né.
+ST: ok
+
+@16 fala id=373 locutor=あやせ alinh=id
+JP: ……そうですね。もう二度と来ることはないと思っていました
+EN: Ayase「...Yes. I didn't think I would ever set foot here again.」
+HB: Ayase...Sim. Achei que nunca mais colocaria os pés aqui.」
+ES: 「...Sí. No pensé que volvería a pisar este lugar.」
+PT: ......É verdade. Achei que nunca mais viria.
+ST: ok
+
+@17 narracao id=9174 alinh=id
+JP: 前回、『ラブタッチ事件』のときも
+EN: The previous time was during the 'LoveTouch＿Incident'.
+HB: A vez anterior foi durante o 'Incidente LoveTouch'.
+ES: La vez anterior fue durante el «Incidente LoveTouch».
+PT: Da outra vez, no "incidente do Love Touch",
+ST: ok
+
+@18 narracao id=9175 alinh=id
+JP: あやせは『桐乃が、携帯ゲームのヒロイン＿“あやかちゃん”とばかり話していて、最近構ってくれないんです』という相談で、俺の部屋にやってきた
+EN: Ayase had visited my room to complain that "Kirino＿is constantly talking to the heroine in that handheld＿game, Ayaka-chan, while completely ignoring me."
+HB: Ayase foi ao meu quarto para reclamar que "Kirino＿está sempre falando com a heroína daquele jogo＿portátil, Ayaka-chan, enquanto me ignora totalmente."
+ES: Ayase había visitado mi habitación para quejarse de que＿«Kirino habla constantemente con la heroína de ese juego＿portátil, Ayaka-chan, mientras me ignora por completo.»
+PT: a Ayase veio ao meu quarto pedir conselho: "A Kirino só fala com a heroína do game portátil, a 'Ayaka-chan', e ultimamente não me dá atenção".
+NT: あやかちゃん = Ayaka-chan, heroína do Love Touch.
+ST: ok
+
+@19 narracao id=9177 alinh=id
+JP: ちなみに前回の『人生相談』は失敗に終わった
+EN: By the way, the previous life counseling session＿ended in complete failure.
+HB: A propósito, a sessão anterior de aconselhamento＿de vida terminou em completo fracasso.
+ES: Por cierto, la sesión anterior de vida counseling terminó en＿un fracaso total.
+PT: Aliás, aquele "conselho de vida" terminou em fracasso.
+ST: ok
+
+@20 narracao id=9178 alinh=id
+JP: なのに繰り返し俺に相談してくるわけだから、こいつも懲りないやつである
+EN: But here she is again asking for my advice; she＿hasn't learned a thing.
+HB: Mas aqui está ela novamente pedindo meu conselho;＿ela não aprendeu nada.
+ES: Pero aquí está otra vez pidiendo mi consejo; no ha aprendido＿nada.
+PT: E, mesmo assim, ela volta a me pedir conselho; não aprende mesmo.
+ST: ok
+
+@21 fala id=13886 locutor=京介 alinh=id
+JP: なあ、あやせ。前回俺たちが失敗したのはさ、ごちゃごちゃ余計なことをしちゃったから、だと思うんだ
+EN: Kyousuke「Hey, Ayase. The reason we failed last time, I think＿it's mainly because we were too focused on the＿unnecessary details.」
+HB: Kyousuke「Ei, Ayase. A razão pela qual falhamos da última＿vez, acho que foi porque estávamos muito focados＿nos detalhes desnecessários.」
+ES: 「Oye, Ayase. La razón por la que fallamos la última vez, creo＿que es principalmente porque estábamos demasiado＿enfocados en los detalles innecesarios.」
+PT: Escuta, Ayase. Acho que da outra vez a gente fracassou porque fez um monte de coisa desnecessária.
+ST: ok
+
+@23 fala id=374 locutor=あやせ alinh=id
+JP: どういうことです？
+EN: Ayase「What do you mean?」
+HB: Ayase「O que você quer dizer?」
+ES: 「¿Qué quieres decir?」
+PT: Como assim?
+ST: ok
+
+@24 fala id=13887 locutor=京介 alinh=id
+JP: 前回だって結局、桐乃とおまえが腹を割って話して、それで仲直りできただろ？
+EN: Kyousuke「Last time, you and Kirino finally made up after you＿both opened up to each other, right?」
+HB: Kyousuke「Da última vez, você e Kirino finalmente se＿reconciliaram depois que ambas se abriram, certo?」
+ES: 「La última vez, tú y Kirino finalmente se reconciliaron＿después de que ambas se abrieron, ¿verdad?」
+PT: Da outra vez, no fim, você e a Kirino conversaram de coração aberto e fizeram as pazes, né?
+ST: ok
+
+@30 fala id=375 locutor=あやせ alinh=id
+JP: はあ
+EN: Ayase「Yes.」
+HB: Ayase「Sim.」
+ES: 「Sí.」
+PT: Sim.
+ST: ok
+
+@31 fala id=13888 locutor=京介 alinh=id
+JP: だから今回は、最初からそれでいこう。俺が桐乃を呼んできてやるから、ちゃんと話し合って、仲直りしろよ
+EN: Kyousuke「So this time, let's start with that. I'll call for Kirino＿and you two can talk it over.」
+HB: Kyousuke「Então, desta vez, vamos começar com isso. Vou＿chamar Kirino e vocês duas podem conversar sobre＿isso.」
+ES: 「Entonces esta vez, empecemos con eso. Llamaré a Kirino＿y ustedes dos pueden hablar.」
+PT: Então, desta vez, vamos direto a isso. Eu chamo a Kirino, vocês conversam direitinho e fazem as pazes.
+ST: ok
+
+@33 fala id=376 locutor=あやせ alinh=id
+JP: で、でも……
+EN: Ayase「B-But...」
+HB: Ayase「M-Mas...」
+ES: 「P-Pero...」
+PT: M-mas...
+ST: ok
+
+@34 fala id=13889 locutor=京介 alinh=id
+JP: それがベストだと思うぜ。……おまえたちは親友なんだろ？
+EN: Kyousuke「This is for the best, I think... I mean, you're best＿friends, right?」
+HB: Kyousuke「Isso é o melhor, eu acho... Quer dizer,＿vocês são melhores amigas, certo?」
+ES: 「Esto es lo mejor, creo... Quiero decir, son mejores amigas,＿¿verdad?」
+PT: Acho que é o melhor. ......Vocês são melhores amigas, né?
+ST: ok
+
+@40 fala id=377 locutor=あやせ alinh=id
+JP: は、はい！　もちろん
+EN: Ayase「Y-Yes! Of course!」
+HB: Ayase「S-Sim! Claro!」
+ES: 「¡S-Sí! ¡Por supuesto!」
+PT: S-sim! Claro.
+ST: ok
+
+@41 fala id=13890 locutor=京介 alinh=id
+JP: なら、話し合ってわかり合えないわけがない。違うか？
+EN: Kyousuke「Then there's nothing you can't solve by talking it＿through. Am I wrong?」
+HB: Kyousuke「Então não há nada que você não possa resolver＿falando sobre isso. Estou errado?」
+ES: 「Entonces no hay nada que no puedan resolver hablando.＿¿Me equivoco?」
+PT: Então não tem como não se entenderem conversando. Não é?
+ST: ok
+
+@43 fala id=378 locutor=あやせ alinh=id
+JP: 違いません。……そうですね。それなら────
+EN: Ayase「You're not wrong... Well, in that case...」
+HB: Ayase「Você não está errado... Bem, nesse caso...」
+ES: 「No te equivocas... Bueno, en ese caso...」
+PT: É. ......Tem razão. Então—
+ST: ok
+
+@45 narracao id=9179 alinh=id
+JP: と、あやせが納得しかけたそのとき
+EN: Just as Ayase was about to accept my suggestion...
+HB: Assim como Ayase estava prestes a aceitar minha＿sugestão...
+ES: Justo cuando Ayase estaba a punto de aceptar mi sugerencia...
+PT: E foi bem quando a Ayase ia concordando.
+ST: ok
+
+@47 fala id=3030 locutor=？？？ alinh=id
+JP: うっひょ──ッい！
+EN: ???「Uhyo～～」
+HB: ???「Uhyo～～」
+ES: 「Uhyo～～」
+PT: Uhuuuuul!
+ST: ok
+
+@53 fala id=13891 locutor=京介 alinh=id
+JP: げっ
+EN: Kyousuke「Geh!」
+HB: Kyousuke「Geh!」
+ES: 「¡Geh!」
+PT: Ih.
+ST: ok
+
+@59 fala id=379 locutor=あやせ alinh=id
+JP: っ！？　こ、この声は！
+EN: Ayase「T-That voice...?!」
+HB: Ayase「E-Essa voz...?!」
+ES: 「¿E-Esa voz...?!」
+PT: !? E-essa voz!
+ST: ok
+
+@60 fala id=3031 locutor=？？？ alinh=id
+JP: ふひひ！　ひょほほ！　ちょうヤバ……まじヤバイって！　エロいよぉ～～っ！
+EN: ???「Guhehe! Hyohoho! This is bad... seriously bad! This＿is too erotic!」
+HB: ???「Guhehe! Hyohoho! Isso é ruim... muito ruim!＿Isso é muito erótico!」
+ES: 「¡Guhehe! ¡Hyohoho! Esto es malo... realmente malo! ¡Esto es＿demasiado erótico!」
+PT: Fuhihi! Hohoho! Que demais... demais mesmo! Que safadeza～～!
+ST: ok
+
+@61 fala id=13892 locutor=京介 alinh=id
+JP: 桐乃の奴……！　親がいねえからって、またしてもヘッドホンをつけて、ゲームを……
+EN: Kyousuke「Kirino... Now that our parents aren't at home, she's＿playing games with her headphones on...」
+HB: Kyousuke「Kirino... Agora que nossos pais não estão em＿casa, ela está jogando com seus fones de ouvido...」
+ES: 「Kirino... Ahora que nuestros padres no están en casa, está＿jugando con sus audífonos puestos...」
+PT: Aquela Kirino...! Só porque os pais não tão em casa, tá de fone de novo, jogando...
+ST: ok
+
+@65 fala id=380 locutor=あやせ alinh=id
+JP: ………………き、桐乃？
+EN: Ayase「...K-Kirino?」
+HB: Ayase「...K-Kirino?」
+ES: 「...¿K-Kirino?」
+PT: ..................K-Kirino?
+ST: ok
+
+@66 narracao id=9180 alinh=id
+JP: ……桐乃のやろう
+EN: ...Damn it, Kirino.
+HB: ...Droga, Kirino.
+ES: ...Maldita sea, Kirino.
+PT: ......Aquela Kirino.
+ST: ok
+
+@67 narracao id=9181 alinh=id
+JP: い、いや……これは俺の失策だ
+EN: N-No... this was a miss on my part.
+HB: N-Não... isso foi um erro da minha parte.
+ES: N-No... esto fue un fallo de mi parte.
+PT: N-não... isso foi falha minha.
+ST: ok
+
+@68 narracao id=9182 alinh=id
+JP: 俺は、桐乃が今日『何をやっているのか』予想していたはずなのに……！
+EN: Yeah, I can totally see what's keeping her busy.
+HB: Sim, eu posso ver totalmente o que a está＿mantendo ocupada.
+ES: Sí, puedo ver perfectamente lo que la mantiene ocupada.
+PT: Eu devia ter previsto "o que" a Kirino ia fazer hoje...!
+ST: ok
+
+@69 fala id=381 locutor=あやせ alinh=id
+JP: ……あの……お兄さん？
+EN: Ayase「...Um... Onii-san?」
+HB: Ayase「...Um... Onii-san?」
+ES: 「...Um... ¿Onii-san?」
+PT: ......É... Onii-san?
+ST: ok
+
+@70 fala id=13893 locutor=京介 alinh=id
+JP: ん？　なに？
+EN: Kyousuke「Hm? What?」
+HB: Kyousuke「Hm? O que?」
+ES: 「¿Hm? ¿Qué?」
+PT: Hm? Que foi?
+ST: ok
+
+@71 fala id=382 locutor=あやせ alinh=id
+JP: ……いま、桐乃は何を？
+EN: Ayase「...Just... what is Kirino doing?」
+HB: Ayase「...Apenas... o que Kirino está fazendo?」
+ES: 「...Solo... ¿qué está haciendo Kirino?」
+PT: ......O que a Kirino está fazendo agora?
+ST: ok
+
+@72 fala id=13894 locutor=京介 alinh=id
+JP: フッ、何って……さっきも言っただろ？　『新作ゲーム』に熱中してるんだよ
+EN: Kyousuke「Hm, what she's doing... I told you before, didn't I?＿She's enjoying her new game.」
+HB: Kyousuke「Hm, o que ela está fazendo... Eu te disse antes,＿não disse? Ela está aproveitando seu novo jogo.」
+ES: 「Hm, ¿qué está haciendo...? Te lo dije antes, ¿no? Está＿disfrutando su juego nuevo.」
+PT: Hmph, o quê... eu não disse agora há pouco? Tá vidrada no "game novo".
+ST: ok
+
+@73 fala id=383 locutor=あやせ alinh=id
+JP: ……『新作ゲーム』、ですか
+EN: Ayase「...Her new game, was it...」
+HB: Ayase「...Seu novo jogo, era...」
+ES: 「...Su juego nuevo, era...」
+PT: ......"Game novo", é?
+ST: ok
+
+@74 fala id=3032 locutor=桐乃 alinh=id
+JP: でゅふふ！　やっばい！　……ふひっ……ふひひっ！　萌えすぎて変な笑いが出てきた……！
+EN: Kirino「Fufufu! Oh, crap! ...Fuhi... Hihihi...! It's so moe I'm＿starting to laugh all strangely.」
+HB: Kirino「Fufufu! Bolas! ...Fuhi... Hihihi...! É tão moe que＿estou começando a rir estranhamente.」
+ES: 「Fufufu! ¡Oh, demonios! ...Fuhi... Hihihi...! Es tan moe que＿me estoy empezando a reír de forma extraña.」
+PT: Dufufu! Que demais! ......Fuhi... fuhihi! É tão moe que tô até rindo esquisito...!
+ST: ok
+
+@75 fala id=384 locutor=あやせ alinh=id
+JP: ……ぁぁ
+EN: Ayase「...Ah.」
+HB: Ayase「...Ah.」
+ES: 「...Ah.」
+PT: ......Ah...
+ST: ok
+
+@86 narracao id=9183 alinh=id
+JP: い、いかん、二人の距離が余計に離れていく……！
+EN: N-Not good. They're drifting apart...!
+HB: Nada bom. Elas estão se afastando...!
+ES: N-No es bueno. ¡Se están distanciando...!
+PT: D-droga, a distância entre as duas tá aumentando ainda mais...!
+ST: ok
+
+@87 narracao id=9184 alinh=id
+JP: ……我が妹ながら、恥ずかしくなるほどのキモオタっぷり
+EN: ...My little sister, shamelessly flaunting her creepy＿otaku side.
+HB: ...Minha irmãzinha, exibindo descaradamente＿seu lado otaku assustador.
+ES: ...Mi hermanita, exhibiendo descaradamente su espeluznante＿lado otaku.
+PT: ......Por mais que seja minha irmã, é uma otaku nojenta de dar vergonha.
+ST: ok
+
+@88 narracao id=9185 alinh=id
+JP: まさかとなりの部屋にあやせがいるなんて、思いもしてねーんだろうな
+EN: She'd never think Ayase would be in the room next＿to hers, huh.
+HB: Ela nunca pensaria que Ayase estaria no quarto＿ao lado do dela, huh.
+ES: Nunca pensaría que Ayase estaría en la habitación al lado＿de la suya, huh.
+PT: Ela nem imagina que a Ayase tá no quarto do lado.
+ST: ok
+
+@90 fala locutor=京介 alinh=seq
+JP: ………………
+EN: Kyousuke「......」
+HB: Kyousuke「......」
+ES: 「......」
+PT: ..................
+NT: reaproveitado de AKYO_0025A@130 (havia 2 versões)
+ST: ok
+
+@92 fala locutor=あやせ alinh=seq
+JP: ………………
+EN: Ayase「......」
+HB: Ayase「......」
+ES: 「......」
+PT: ..................
+ST: ok
+
+@93 narracao id=9186 alinh=id
+JP: …………気まずい
+EN: ...This is awkward.
+HB: ...Isto é estranho.
+ES: ...Esto es incómodo.
+PT: ............Que constrangimento.
+ST: ok
+
+@100 fala id=385 locutor=あやせ alinh=id
+JP: あ、あのっ
+EN: Ayase「U-Um...」
+HB: Ayase「U-Um...」
+ES: 「U-Um...」
+PT: É, é que...
+ST: ok
+
+@101 fala id=13895 locutor=京介 alinh=id
+JP: ん？　な、なんだ？
+EN: Kyousuke「Hm? W-What?」
+HB: Kyousuke「Hm? O-O quê?」
+ES: 「¿Hm? ¿Q-Qué?」
+PT: Hm? O-o que foi?
+ST: ok
+
+@103 fala id=386 locutor=あやせ alinh=id
+JP: 桐乃って……どうして、ああいう【エッチなゲーム】が……好きなんですか？
+EN: Ayase「Why is Kirino so interested in... those 【H-Games】?」
+HB: Ayase「Por que Kirino está tão interessado naqueles＿【H-Games】?」
+ES: 「¿Por qué está Kirino tan interesada＿en... esos 【H-Games】?」
+PT: Por que a Kirino gosta... desses 【Jogos eróticos】?
+NT: Termo O.R.E. エッチなゲーム = 'Jogos eróticos'.
+ST: ok
+
+@112 fala id=13896 locutor=京介 alinh=id
+JP: それは……その
+EN: Kyousuke「That's... Well...」
+HB: Kyousuke「Isso é... Bem...」
+ES: 「Eso es... Bueno...」
+PT: Isso... é que...
+ST: ok
+
+@113 fala id=13897 locutor=京介 alinh=id
+JP: 前にも言ったろ？　『俺と桐乃の愛の絆』だからだ
+EN: Kyousuke「I told you before, right? It's the bond of love＿between Kirino and me.」
+HB: Kyousuke「Eu te disse antes, certo? É o laço de amor entre＿Kirino e eu.」
+ES: 「Te lo dije antes, ¿verdad? Es el vínculo de amor entre Kirino＿y yo.」
+PT: Eu não disse antes? É por causa do "laço de amor entre mim e a Kirino".
+ST: ok
+
+@114 narracao id=9188 alinh=id
+JP: たまに忘れてしまいそうになるが。この『建前』を忘れるわけにはいかない
+EN: I sometimes forget about it, but I actually have to＿keep this farce going.
+HB: Às vezes esqueço disso, mas na verdade tenho que＿manter essa farsa.
+ES: A veces lo olvido, pero en realidad tengo que mantener esta＿farsa.
+PT: Às vezes quase esqueço, mas não posso esquecer essa "fachada".
+ST: ok
+
+@115 narracao id=9189 alinh=id
+JP: 俺はあやせに『妹を愛している変態兄貴』だと思われている
+EN: In Ayase's mind, I'm just a 'perverted big brother＿who loves his little sister'.
+HB: Na mente de Ayase, sou apenas um 'irmão mais velho＿pervertido que ama sua irmã mais nova'.
+ES: En la mente de Ayase, solo soy un «hermano mayor＿pervertido que ama a su hermanita».
+PT: A Ayase acha que eu sou o "irmão pervertido que ama a irmã".
+ST: ok
+
+@116 narracao id=9190 alinh=id
+JP: しかし、だからこそあやせは──オタク趣味に対するすべてのしがらみを俺に押しつけることができているのだ
+EN: However, that in turn leads to Ayase blaming＿Kirino's otaku hobby on me.
+HB: No entanto, isso, por sua vez, leva Ayase a＿culpar-me pelo hobby otaku de Kirino.
+ES: Sin embargo, eso a su vez lleva a que Ayase culpe a la afición＿otaku de Kirino de mí.
+PT: Mas é justamente por isso que a Ayase consegue jogar em cima de mim todo o peso que sente em relação ao hobby otaku.
+ST: ok
+
+@117 narracao id=9191 alinh=id
+JP: 『本当は、桐乃のオタク趣味を許容できない』
+EN: "I really can't tolerate Kirino's otaku hobby."
+HB: "Eu realmente não posso tolerar o hobby otaku＿de Kirino."
+ES: «Realmente no puedo tolerar la afición otaku de Kirino.»
+PT: "Na verdade, não consigo aceitar o hobby otaku da Kirino."
+ST: ok
+
+@118 narracao id=9192 alinh=id
+JP: 『いまも穢らわしいと思っている』
+EN: "I still think it's disgusting."
+HB: "Eu ainda acho que é nojento."
+ES: «Sigo pensando que es asqueroso.»
+PT: "Até hoje acho imundo."
+ST: ok
+
+@119 narracao id=9193 alinh=id
+JP: 『だけど、変態兄貴のせいでそれどころじゃない』
+EN: "Still, I have no choice but to accept it since it's all＿her perverted brother's fault."
+HB: "Ainda assim, não tenho escolha a não ser aceitar,＿já que é tudo culpa do irmão pervertido dela."
+ES: «Aun así, no tengo más remedio que aceptarlo ya que es toda＿culpa de su pervertido hermano.»
+PT: "Mas, por causa do irmão pervertido, não dá pra pensar nisso."
+ST: ok
+
+@120 narracao id=9194 alinh=id
+JP: 『わたしが桐乃を護らないと──』
+EN: "I have to protect Kirino..."
+HB: "Eu tenho que proteger Kirino..."
+ES: «Tengo que proteger a Kirino...»
+PT: "Eu tenho que proteger a Kirino—"
+ST: ok
+
+@121 narracao id=9195 alinh=id
+JP: ……ってな
+EN: ...That's what she'd said.
+HB: ...Isso é o que ela disse.
+ES: ...Eso fue lo que dijo.
+PT: ......é isso.
+ST: ok
+
+@122 narracao id=9196 alinh=id
+JP: あれから色々な出来事があって、いまではあやせも、桐乃のオタク趣味を、少しは許せるようになってきているらしい
+EN: A lot has happened since then and it seems like＿Ayase is starting to accept Kirino's otaku hobby,＿little by little.
+HB: Muita coisa aconteceu desde então e parece que Ayase＿está começando a aceitar o hobby otaku de Kirino,＿aos poucos.
+ES: Han pasado muchas cosas desde entonces y parece＿que Ayase está empezando a aceptar la afición otaku de Kirino,＿poco a poco.
+PT: Desde então, aconteceu muita coisa, e parece que agora a Ayase já consegue tolerar um pouco o hobby otaku da Kirino.
+ST: ok
+
+@123 narracao id=9197 alinh=id
+JP: だけど、本当のことを打ち明けるのは、まだ早いだろう
+EN: But it's still too soon to come clean with everything.
+HB: Mas ainda é muito cedo para esclarecer tudo.
+ES: Pero todavía es demasiado pronto para confesar todo.
+PT: Mas ainda é cedo pra contar a verdade.
+ST: ok
+
+@124 narracao id=9199 alinh=id
+JP: もっと長い時間が経って、あやせが桐乃の趣味を受け容れてくれるまで──俺は、あやせに誤解されたままでいよう
+EN: It's still a long way before Ayase can completely＿accept Kirino's hobby, and until then I will just have＿to deal with Ayase misunderstanding me.
+HB: Ainda falta muito para que Ayase possa aceitar＿completamente o hobby de Kirino, e até lá terei que＿lidar com o mal-entendido de Ayase.
+ES: Todavía falta mucho para que Ayase pueda aceptar＿completamente la afición de Kirino, y hasta entonces solo＿tendré que lidiar con que Ayase me malinterprete.
+PT: Até passar mais tempo e a Ayase aceitar o hobby da Kirino— vou continuar sendo mal interpretado por ela.
+ST: ok
+
+@125 narracao id=9200 alinh=id
+JP: そう、決めたのだ
+EN: Yeah, that's what I've decided.
+HB: Sim, isso é o que eu decidi.
+ES: Sí, eso es lo que decidí.
+PT: Foi o que decidi.
+ST: ok
+
+@132 fala id=387 locutor=あやせ alinh=id
+JP: ……それ、嘘ですよね
+EN: Ayase「...That's a lie, isn't it?」
+HB: Ayase「...Isso é mentira, não é?」
+ES: 「...Eso es una mentira, ¿no es así?」
+PT: ......Isso é mentira, não é?
+ST: ok
+
+@133 fala id=13898 locutor=京介 alinh=id
+JP: えっ？
+EN: Kyousuke「Eh?」
+HB: Kyousuke「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@134 narracao id=9201 alinh=id
+JP: ……いま、なんてった？　こいつ
+EN: ...What did she just say?
+HB: ...O que foi que ela disse?
+ES: ...¿Qué acaba de decir?
+PT: ......O que foi que ela disse agora?
+ST: ok
+
+@137 fala id=388 locutor=あやせ alinh=id
+JP: どこまでが嘘なのかはわかりませんけど──
+EN: Ayase「I don't know how much of it was lies, but...」
+HB: Ayase「Não sei o quanto disso era mentira, mas...」
+ES: 「No sé cuánto de eso fueron mentiras, pero...」
+PT: Não sei até onde é mentira, mas—
+ST: ok
+
+@143 fala id=389 locutor=あやせ alinh=id
+JP: お兄さんが、わたしと桐乃のために、泥をかぶってくれたことは……もう、わかってるんです
+EN: Ayase「I already knew that you had to become the＿scapegoat, Onii-san... for Kirino and my sake.」
+HB: Ayase「Eu já sabia que você tinha que se tornar o bode＿expiatório, Onii-san... por Kirino e por mim.」
+ES: 「Ya sabía que tenías que convertirte en el chivo expiatorio,＿Onii-san... por el bien de Kirino y el mío.」
+PT: que o Onii-san levou a culpa pela Kirino e por mim... isso eu já sei.
+ST: ok
+
+@149 fala id=390 locutor=あやせ alinh=id
+JP: なのにわたしは……お兄さんの好意に甘えて……お兄さんを悪者にして……自分の心を騙してました
+EN: Ayase「Still, I... took advantage of your good intentions...＿and treated you like the villain, Onii-san... All the＿while deceiving myself.」
+HB: Ayase「Ainda assim, eu... tirei vantagem de suas boas＿intenções... e tratei você como o vilão, Onii-san...＿O tempo todo me enganando.」
+ES: 「Aun así, yo... me aproveché de tus buenas intenciones... y＿te traté como el villano, Onii-san... Todo mientras me engañaba＿a mí misma.」
+PT: E, mesmo assim, eu... me aproveitei da gentileza do Onii-san... fiz do Onii-san o vilão... e enganei o meu próprio coração.
+ST: ok
+
+@150 fala id=391 locutor=あやせ alinh=id
+JP: ……ずっと、謝ろうと思っていたんです。でも、なかなか言い出せなくて……
+EN: Ayase「...I've always wanted to apologize. The words just＿won't come out...」
+HB: Ayase「...Eu sempre quis me desculpar. As palavras＿simplesmente não saem...」
+ES: 「...Siempre he querido disculparme. Las palabras＿simplemente no salen...」
+PT: ......Sempre quis pedir desculpas. Mas não conseguia tocar no assunto...
+ST: ok
+
+@151 fala id=13899 locutor=京介 alinh=id
+JP: ……あやせ
+EN: Kyousuke「...Ayase.」
+HB: Kyousuke「...Ayase.」
+ES: 「...Ayase.」
+PT: ......Ayase.
+ST: ok
+
+@157 fala id=392 locutor=あやせ alinh=id
+JP: 本当にごめんなさい！
+EN: Ayase「I'm so sorry!」
+HB: Ayase「Eu sinto muito!」
+ES: 「¡Lo siento mucho!」
+PT: Me desculpe, de verdade!
+ST: ok
+
+@158 fala id=13900 locutor=京介 alinh=id
+JP: あ、い、いや……
+EN: Kyousuke「Ah, i-it's okay...」
+HB: Kyousuke「Ah, e-está tudo bem...」
+ES: 「Ah, e-está bien...」
+PT: Ah, n-não...
+ST: ok
+
+@159 narracao id=9202 alinh=id
+JP: 『なんのことだ？』と、とぼけようとも思ったが……
+EN: I wanted to feign ignorance and just ask 'What are＿you talking about?'...
+HB: Eu queria fingir ignorância e apenas perguntar＿'Do que você está falando?'...
+ES: Quería fingir ignorancia y solo preguntar «¿De qué estás＿hablando?»...
+PT: Pensei em me fazer de desentendido, "do que você tá falando?"...
+ST: ok
+
+@160 narracao id=9203 alinh=id
+JP: ……そんなことをしたら、余計に辛い思いをさせることになる
+EN: ...but if I did that, I'm sure it would make Ayase feel＿worse.
+HB: ...mas se eu fizesse isso, tenho certeza que faria＿Ayase se sentir pior.
+ES: ...pero si lo hiciera, estoy seguro de que haría sentir peor＿a Ayase.
+PT: ......mas, se eu fizesse isso, ia fazer ela se sentir pior ainda.
+ST: ok
+
+@161 narracao id=9204 alinh=id
+JP: 深々と頭を下げるあやせの姿を見て、俺はそう思った
+EN: That's what I thought as I saw Ayase bowing her＿head deeply.
+HB: Isso é o que eu pensei quando vi Ayase inclinando a＿cabeça profundamente.
+ES: Eso fue lo que pensé mientras veía a Ayase inclinar＿profundamente la cabeza.
+PT: Foi o que pensei, vendo a Ayase curvada numa reverência profunda.
+ST: ok
+
+@162 fala id=13901 locutor=京介 alinh=id
+JP: いつから、気付いてたんだ？
+EN: Kyousuke「When did you figure it out?」
+HB: Kyousuke「Quando você descobriu isso?」
+ES: 「¿Cuándo te diste cuenta?」
+PT: Desde quando você sabia?
+ST: ok
+
+@168 fala id=393 locutor=あやせ alinh=id
+JP: 桐乃と仲直りした日──家に帰って……すぐです
+EN: Ayase「The day I made up with Kirino... right after I got＿home.」
+HB: Ayase「O dia em que fiz as pazes com Kirino...＿logo depois que cheguei em casa.」
+ES: 「El día que hice las paces con Kirino... justo después＿de llegar a casa.」
+PT: Desde o dia em que fiz as pazes com a Kirino— logo que voltei pra casa.
+ST: ok
+
+@170 fala id=394 locutor=あやせ alinh=id
+JP: お兄さんに『あのメール』を出したときには、＿もう、『きっとそうなんだろうな』って＿……気付いてました
+EN: Ayase「The moment I sent you that mail, Onii-san, I just＿knew it has to be like that...」
+HB: Ayase「No momento em que te enviei aquele e-mail,＿Onii-san, eu sabia que tinha que ser assim...」
+ES: 「En el momento en que te envié ese correo, Onii-san,＿simplemente supe que tenía que ser así...」
+PT: Quando mandei "aquela mensagem" ao Onii-san, eu já... tinha percebido que "devia ser isso".
+NT: O JP tem ＿ (quebras manuais); dispensáveis.
+ST: ok
+
+@175 fala id=395 locutor=あやせ alinh=id
+JP: ──大ウソ吐きのお兄さんへ
+EN: Ayase「To the great liar, Onii-san.」
+HB: Ayase「Para o grande mentiroso, Onii-san.」
+ES: 「Para el gran mentiroso, Onii-san.」
+PT: —Ao grande mentiroso do Onii-san,
+ST: ok
+
+@176 fala id=396 locutor=あやせ alinh=id
+JP: おかげさまで、桐乃と仲直りすることができました。例の趣味を認めたわけではありませんが──
+EN: Ayase「Thanks to you, I managed to make up with Kirino.＿However, I can't accept her hobby.」
+HB: Ayase「Graças a você, consegui fazer as pazes com Kirino.＿No entanto, não posso aceitar o hobby dela.」
+ES: 「Gracias a ti, logré hacer las paces con Kirino. Sin embargo,＿no puedo aceptar su afición.」
+PT: Graças a você, consegui fazer as pazes com a Kirino. Não é que eu tenha aceitado aquele hobby, mas—
+ST: ok
+
+@177 fala id=397 locutor=あやせ alinh=id
+JP: しばらくは折り合いを付けないまま、納得しないままで、やっていくことにしました。仕方がありません
+EN: Ayase「It's not something I can take in right away, mainly＿because I don't understand it, but I will let it go for＿now. It can't be helped.」
+HB: Ayase「Não é algo que eu possa aceitar de imediato,＿principalmente porque não entendo, mas vou deixar＿passar por agora. É algo inevitável.」
+ES: 「No es algo que pueda asimilar de inmediato,＿principalmente porque no lo entiendo, pero lo dejaré pasar＿por ahora. No se puede evitar.」
+PT: decidi seguir em frente assim por um tempo, sem chegar a um acordo, sem aceitar. Fazer o quê.
+ST: ok
+
+@178 fala id=398 locutor=あやせ alinh=id
+JP: でも、諦めませんからね、わたし！　あなたの魔の手から、いつか必ず桐乃を救い出してみせます！　あなたなんかには絶対負けません！
+EN: Ayase「However, I will not give up! One day, I will save＿Kirino from your evil clutches! I definitely won't lose＿to someone like you!」
+HB: Ayase「No entanto, não vou desistir! Um dia, salvarei＿Kirino de suas garras malignas! Eu definitivamente＿não vou perder para alguém como você!」
+ES: 「Sin embargo, ¡no me rendiré! ¡Algún día, salvaré a Kirino＿de tus malvadas garras! ¡Definitivamente no le perderé a alguien＿como tú!」
+PT: Mas não vou desistir! Um dia, com certeza, vou salvar a Kirino das suas garras malignas! Para alguém como você, eu nunca vou perder!
+ST: ok
+
+@179 fala id=399 locutor=あやせ alinh=id
+JP: Ｐ.Ｓ．もしも桐乃にいかがわしいことをしたら、ブチ殺します
+EN: Ayase「P.S. If you do anything indecent to Kirino, I'll kill you.」
+HB: Ayase「P.S. Se você fizer algo indecente com Kirino,＿eu te mato.」
+ES: 「P.D. Si le haces algo indecente a Kirino, te mataré.」
+PT: P.S. Se fizer alguma indecência com a Kirino, eu te mato.
+ST: ok
+
+@184 fala id=13902 locutor=京介 alinh=id
+JP: …………そうだったのか
+EN: Kyousuke「...So that's what it was.」
+HB: Kyousuke「...Então foi isso.」
+ES: 「...Así que eso era.」
+PT: ............Então era isso.
+ST: ok
+
+@185 narracao id=9205 alinh=id
+JP: あやせの真意を知った上で、『あのメール』を思い返してみると……彼女の複雑な心境が、文面からにじみ出ていた
+EN: Having learned of Ayase's real intentions, if I think＿back to the contents of that mail... her complex＿feelings at the time could be seen in the contents
+EN: of the mail.
+HB: Tendo tomado conhecimento das reais intenções de＿Ayase, se eu pensar no conteúdo daquele e-mail...＿seus complexos sentimentos
+HB: na época podem ser vistos no conteúdo do e-mail
+ES: ...Así que eso era.
+ES: Habiendo aprendido las verdaderas intenciones de Ayase,＿si pienso en el contenido de ese correo... sus complejos＿sentimientos de ese momento podían verse en el contenido
+PT: Sabendo da real intenção da Ayase e relembrando "aquela mensagem"... os sentimentos complicados dela transpareciam no texto.
+ST: ok
+
+@190 fala id=13903 locutor=京介 alinh=id
+JP: ──いいのか？
+EN: Kyousuke「Are you fine with that?」
+HB: Kyousuke「Você está bem com isso?」
+ES: 「del correo.」
+PT: —Tudo bem?
+ST: ok
+
+@191 narracao id=9206 alinh=id
+JP: あえて、主語を不明瞭なままに言った
+EN: I dared to ask a rather vague question.
+HB: Eu ousei fazer uma pergunta um tanto vaga.
+ES: Me atreví a hacer una pregunta bastante vaga.
+PT: De propósito, falei sem deixar claro o sujeito.
+NT: Ele pergunta 'tudo bem (desistir da fachada)?' sem sujeito; PT mantém vago.
+ST: ok
+
+@193 fala id=400 locutor=あやせ alinh=id
+JP: はい。もう、気付いてしまったから……同じことです。これ以上、自分自身に嘘を吐くことはできません
+EN: Ayase「Yes. Since I've already realized it... it's the same. I＿can't lie to myself anymore.」
+HB: Ayase「Sim. Desde que eu percebi... é a mesma coisa.＿Eu não posso mais mentir para mim mesmo.」
+ES: 「Sí. Ya que me he dado cuenta... es lo mismo. Ya no puedo＿mentirme a mí misma.」
+PT: Sim. Já percebi... então dá no mesmo. Não consigo mais mentir para mim mesma.
+ST: ok
+
+@194 fala id=13904 locutor=京介 alinh=id
+JP: ……そっか
+EN: Kyousuke「...I see.」
+HB: Kyousuke「...Entendo.」
+ES: 「...Ya veo.」
+PT: ......Entendi.
+ST: ok
+
+@200 fala id=401 locutor=あやせ alinh=id
+JP: 本当にごめんなさい。わたし、お兄さんにずっとひどいことを──
+EN: Ayase「I'm so very sorry! I have been so mean to you,＿Onii-san...」
+HB: Ayase「Sinto muito! Eu tenho sido tão má com você,＿Onii-san...」
+ES: 「¡Lo siento muchísimo! He sido＿tan mala contigo, Onii-san...」
+PT: Me desculpe, de verdade. Eu sempre fui tão cruel com o Onii-san—
+ST: ok
+
+@201 fala id=13905 locutor=京介 alinh=id
+JP: いいさ。俺が好きでやったことだ。気にしないでくれ
+EN: Kyousuke「It's okay. I did it because I wanted to. Don't let it＿bother you.」
+HB: Kyousuke「Tudo bem. Fiz porque quis. Não deixe que＿isso te incomode.」
+ES: 「Está bien. Lo hice porque quería.＿No dejes que te preocupe.」
+PT: Tudo bem. Eu fiz porque quis. Não se preocupa.
+ST: ok
+
+@202 fala id=13906 locutor=京介 alinh=id
+JP: ずっと嘘をついてて、すまなかった
+EN: Kyousuke「I'm sorry for lying to you.」
+HB: Kyousuke「Me desculpe por mentir para você.」
+ES: 「Perdón por mentirte.」
+PT: Desculpa ter mentido esse tempo todo.
+ST: ok
+
+@203 fala locutor=あやせ alinh=seq
+JP: ────
+EN: Ayase「...」
+HB: Ayase「...」
+ES: 「...」
+PT: ————
+ST: ok
+
+@205 fala id=402 locutor=あやせ alinh=id
+JP: …………わたし、嘘は大嫌いですけど
+EN: Ayase「...I still hate lies though.」
+HB: Ayase「...Mas eu ainda odeio mentiras.」
+ES: 「...Aun así, sigo odiando las mentiras.」
+PT: ............Eu detesto mentiras, mas
+ST: ok
+
+@211 fala id=403 locutor=あやせ alinh=id
+JP: …………こんな嘘も……あるんですね
+EN: Ayase「I guess... there are lies like this, too.」
+HB: Ayase「Eu acho... que existem mentiras como essa também.」
+ES: 「Supongo... que hay mentiras como esta, también.」
+PT: ............existem mentiras assim também... não é?
+ST: ok
+
+@213 narracao id=9207 alinh=id
+JP: こうして、俺とあやせの間にあった誤解はとけた
+EN: And with that, the misunderstanding between＿Ayase and I was solved.
+HB: E com isso, o mal-entendido entre Ayase e＿eu foi resolvido.
+ES: Y con eso, el malentendido entre Ayase y yo se resolvió.
+PT: E assim, o mal-entendido entre mim e a Ayase se desfez.
+ST: ok
+
+@214 narracao id=9208 alinh=id
+JP: ──意外なほど、あっさりと
+EN: ...That was easier than I would've expected.
+HB: ...Isso foi mais fácil do que eu esperava.
+ES: ...Eso fue más fácil de lo que habría esperado.
+PT: —Com uma facilidade surpreendente.
+ST: ok
+
+@215 narracao id=9210 alinh=id
+JP: 人と人との関係は、ちょっとしたきっかけで、大きく変わってしまう
+EN: Given the right opportunity, the relationship＿between people can change greatly.
+HB: Dada a oportunidade certa, o relacionamento＿entre as pessoas pode mudar muito.
+ES: Dada la oportunidad adecuada, la relación entre las personas＿puede cambiar mucho.
+PT: A relação entre as pessoas muda muito por causa de um detalhe.
+ST: ok
+
+@216 narracao id=9211 alinh=id
+JP: かつて──俺と妹の関係も、そうだった
+EN: That's how my relationship to my little sister used＿to be.
+HB: Era assim que costumava ser meu relacionamento＿com minha irmãzinha.
+ES: Así era mi relación con mi hermanita.
+PT: Antigamente— a minha relação com a minha irmã também foi assim.
+ST: ok
+
+@217 narracao id=9212 alinh=id
+JP: 俺とあやせの関係もまた、このときを境に、動き始めたのかもしれない
+EN: Because of this, my relationship with Ayase might＿have started to move forward.
+HB: Por causa disso, meu relacionamento com Ayase＿pode ter começado a avançar.
+ES: Debido a esto, mi relación con Ayase podría haber empezado＿a avanzar.
+PT: Talvez a minha relação com a Ayase também tenha começado a se mover a partir daquele momento.
+ST: ok

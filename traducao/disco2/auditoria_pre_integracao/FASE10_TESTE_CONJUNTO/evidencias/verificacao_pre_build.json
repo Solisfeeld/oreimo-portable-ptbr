@@ -1,0 +1,429 @@
+{
+ "arquivos": {
+  "diferentes": [
+   "_GSEN_0003A.txt",
+   "_GSEN_0013T.txt",
+   "_GSEN_0022A.txt",
+   "_GSEN_0023A.txt",
+   "_GSEN_0025A.txt",
+   "_GSEN_0027E.txt"
+  ],
+  "unidades": 18986,
+  "alteradas": [
+   [
+    "_GSEN_0003A",
+    "69",
+    "['pt']"
+   ],
+   [
+    "_GSEN_0013T",
+    "124",
+    "['pt']"
+   ],
+   [
+    "_GSEN_0022A",
+    "28",
+    "['pt']"
+   ],
+   [
+    "_GSEN_0023A",
+    "77",
+    "['pt']"
+   ],
+   [
+    "_GSEN_0025A",
+    "156",
+    "['pt']"
+   ],
+   [
+    "_GSEN_0027E",
+    "13",
+    "['pt']"
+   ],
+   [
+    "_GSEN_0027E",
+    "15",
+    "['pt']"
+   ]
+  ],
+  "so_pt": true,
+  "iguais_patch": true,
+  "hashes_patch": true
+ },
+ "consolidado": {
+  "chaves": 2610,
+  "alteradas": [
+   [
+    "_GSEN_0003A",
+    69
+   ],
+   [
+    "_GSEN_0013T",
+    124
+   ],
+   [
+    "_GSEN_0022A",
+    28
+   ],
+   [
+    "_GSEN_0023A",
+    77
+   ],
+   [
+    "_GSEN_0025A",
+    156
+   ],
+   [
+    "_GSEN_0027E",
+    13
+   ],
+   [
+    "_GSEN_0027E",
+    15
+   ]
+  ],
+  "identicas": 2603
+ },
+ "estatistica": {
+  "V4 em memória = ISO V4": 269,
+  "blocos especiais conferidos": 36241,
+  "cenas que mudam (V4 → RT)": 7
+ },
+ "oraculo": {
+  "V4": [
+   [
+    "_GSEN_0024A",
+    184,
+    "1301 op2 destino",
+    250,
+    251
+   ]
+  ],
+  "R": [],
+  "T": [
+   [
+    "_GSEN_0024A",
+    184,
+    "1301 op2 destino",
+    250,
+    251
+   ]
+  ],
+  "RT": []
+ },
+ "estrutura": [],
+ "diferencas": [
+  {
+   "cena": "_GSEN_0003A",
+   "bloco_jp": 65,
+   "bloco_v4": 65,
+   "bloco_rt": 65,
+   "tipo": 702,
+   "campo": "destino +6",
+   "v4": 92,
+   "rt": 93,
+   "causa": "remapeamento por caixa de continuação recriada (JP 92)"
+  },
+  {
+   "cena": "_GSEN_0003A",
+   "bloco_jp": 69,
+   "bloco_v4": 69,
+   "bloco_rt": 69,
+   "tipo": 100,
+   "campo": "texto",
+   "v4": "Sena「...Como um senpai especialista em ser o passivo!!」",
+   "rt": "Sena「Ah, para com isso! Às vezes eu encosto o ouvido＿na parede para ouvir, mas você consegue abafar＿o som perfeitamente, né?!」",
+   "causa": "texto restaurado (#25)"
+  },
+  {
+   "cena": "_GSEN_0003A",
+   "bloco_jp": 91,
+   "bloco_v4": 91,
+   "bloco_rt": 92,
+   "tipo": 702,
+   "campo": "destino +6",
+   "v4": 108,
+   "rt": 109,
+   "causa": "remapeamento por caixa de continuação recriada (JP 108)"
+  },
+  {
+   "cena": "_GSEN_0003A",
+   "bloco_jp": "(continuação de 69)",
+   "bloco_v4": "—",
+   "bloco_rt": 70,
+   "tipo": 100,
+   "campo": "caixa de continuação",
+   "v4": "",
+   "rt": "Sena「Por que não ensina seus truques＿para o Makabe-senpai? Como um senpai＿especialista em ser o passivo!!」",
+   "causa": "caixa recriada (#25)"
+  },
+  {
+   "cena": "_GSEN_0013T",
+   "bloco_jp": 115,
+   "bloco_v4": 115,
+   "bloco_rt": 115,
+   "tipo": 1400,
+   "campo": "+18",
+   "v4": 131,
+   "rt": 132,
+   "causa": "remapeamento por caixa de continuação recriada (JP 131)"
+  },
+  {
+   "cena": "_GSEN_0013T",
+   "bloco_jp": 124,
+   "bloco_v4": 124,
+   "bloco_rt": 124,
+   "tipo": 100,
+   "campo": "texto",
+   "v4": "Sena「...acaba tendo o corpo todo tocado pelos amigos＿ou sendo forçado a se vestir de mulher...」",
+   "rt": "Sena「Tipo, um cara hétero que acaba cedendo＿depois de ser cortejado por um menino lindo＿demais, ou um menino que,」",
+   "causa": "texto restaurado (#29)"
+  },
+  {
+   "cena": "_GSEN_0013T",
+   "bloco_jp": 130,
+   "bloco_v4": 130,
+   "bloco_rt": 131,
+   "tipo": 702,
+   "campo": "destino +6",
+   "v4": 141,
+   "rt": 142,
+   "causa": "remapeamento por caixa de continuação recriada (JP 141)"
+  },
+  {
+   "cena": "_GSEN_0013T",
+   "bloco_jp": 143,
+   "bloco_v4": 143,
+   "bloco_rt": 144,
+   "tipo": 702,
+   "campo": "destino +6",
+   "v4": 154,
+   "rt": 155,
+   "causa": "remapeamento por caixa de continuação recriada (JP 154)"
+  },
+  {
+   "cena": "_GSEN_0013T",
+   "bloco_jp": 144,
+   "bloco_v4": 144,
+   "bloco_rt": 145,
+   "tipo": 702,
+   "campo": "destino +6",
+   "v4": 145,
+   "rt": 146,
+   "causa": "remapeamento por caixa de continuação recriada (JP 145)"
+  },
+  {
+   "cena": "_GSEN_0013T",
+   "bloco_jp": "(continuação de 124)",
+   "bloco_v4": "—",
+   "bloco_rt": 125,
+   "tipo": 100,
+   "campo": "caixa de continuação",
+   "v4": "",
+   "rt": "Sena「por ser bonito, acaba tendo o corpo todo tocado＿pelos amigos ou sendo forçado a se vestir＿de mulher...」",
+   "causa": "caixa recriada (#29)"
+  },
+  {
+   "cena": "_GSEN_0022A",
+   "bloco_jp": 28,
+   "bloco_v4": 28,
+   "bloco_rt": 28,
+   "tipo": 100,
+   "campo": "texto",
+   "v4": "...Mas aí eu contaria pro maninho e pediria pra ele＿tirar toda a roupa dele ali mesmo!...",
+   "rt": "Não, espera, se ele recusasse eu ia acabar chorando!",
+   "causa": "texto restaurado (#31)"
+  },
+  {
+   "cena": "_GSEN_0022A",
+   "bloco_jp": "(continuação de 28)",
+   "bloco_v4": "—",
+   "bloco_rt": 29,
+   "tipo": 100,
+   "campo": "caixa de continuação",
+   "v4": "",
+   "rt": "Mas aí eu contaria pro maninho e pediria pra ele tirar＿toda a roupa dele ali mesmo! Kyaaa, essa opção＿também é tentadora!",
+   "causa": "caixa recriada (#31)"
+  },
+  {
+   "cena": "_GSEN_0023A",
+   "bloco_jp": 77,
+   "bloco_v4": 77,
+   "bloco_rt": 77,
+   "tipo": 100,
+   "campo": "texto",
+   "v4": "Sena「...as fujoshis ao redor vão acabar ficando＿alvoroçadas, sabia...?」",
+   "rt": "Sena「Nossa... se você ficar com essa coisa branca aí,＿as fujoshis ao redor vão acabar ficando＿alvoroçadas, sabia...?」",
+   "causa": "texto restaurado (#32)"
+  },
+  {
+   "cena": "_GSEN_0024A",
+   "bloco_jp": 184,
+   "bloco_v4": 185,
+   "bloco_rt": 185,
+   "tipo": 1301,
+   "campo": "opção 2 destino +26",
+   "v4": 250,
+   "rt": 251,
+   "causa": "correção do Record (construtor experimental) (JP 250)"
+  },
+  {
+   "cena": "_GSEN_0025A",
+   "bloco_jp": 156,
+   "bloco_v4": 156,
+   "bloco_rt": 156,
+   "tipo": 100,
+   "campo": "texto",
+   "v4": "Akagi「...apareceu um monte de fotos suas olhando＿para os peitos da Sena-chan!」",
+   "rt": "Akagi「Essa é a minha fala! Quando eu estava organizando＿as fotos, apareceu um monte de fotos suas olhando＿para os peitos da Sena-chan!」",
+   "causa": "texto restaurado (#33)"
+  },
+  {
+   "cena": "_GSEN_0027E",
+   "bloco_jp": 13,
+   "bloco_v4": 13,
+   "bloco_rt": 13,
+   "tipo": 100,
+   "campo": "texto",
+   "v4": "...não consegui avançar esse último ponto＿da contagem.",
+   "rt": "No fim das contas, a contagem regressiva dos peitos＿continuou parada. Desde então, não consegui avançar＿esse último ponto da contagem.",
+   "causa": "texto restaurado (#34)"
+  },
+  {
+   "cena": "_GSEN_0027E",
+   "bloco_jp": 15,
+   "bloco_v4": 15,
+   "bloco_rt": 15,
+   "tipo": 100,
+   "campo": "texto",
+   "v4": "...não consegui avançar a contagem.",
+   "rt": "No fim das contas, a contagem regressiva dos peitos＿continuou parada. Desde então, não consegui avançar＿a contagem.",
+   "causa": "texto restaurado (#35)"
+  }
+ ],
+ "continuidade": [
+  {
+   "n": "25",
+   "cena": "_GSEN_0003A",
+   "idx": 69,
+   "bloco_rt": 69,
+   "caixas": 2,
+   "caixas_previstas": "1 → 2 caixa(s) (volta a caixa de continuação)",
+   "igual_ao_layout": true,
+   "linhas_por_caixa": [
+    3,
+    3
+   ],
+   "maior_linha": 453,
+   "texto_v4": "...Como um senpai especialista em ser o passivo!!",
+   "texto_rt": "Sena「Ah, para com isso! Às vezes eu encosto o ouvido＿na parede para ouvir, mas você consegue abafar＿o som perfeitamente, né?!」 | Sena「Por que não ensina seus truques＿para o Makabe-senpai? Como um senpai＿especialista em ser o passivo!!」",
+   "pt": "Ah, para com isso! Às vezes eu encosto o ouvido na parede para ouvir, mas você consegue abafar o som perfeitamente, né?! Por que não ensina seus truques para o Makabe-senpai? Como um senpai especialista em ser o passivo!!",
+   "v4_e_trecho": null
+  },
+  {
+   "n": "29",
+   "cena": "_GSEN_0013T",
+   "idx": 124,
+   "bloco_rt": 124,
+   "caixas": 2,
+   "caixas_previstas": "1 → 2 caixa(s) (volta a caixa de continuação)",
+   "igual_ao_layout": true,
+   "linhas_por_caixa": [
+    3,
+    3
+   ],
+   "maior_linha": 459,
+   "texto_v4": "...acaba tendo o corpo todo tocado pelos amigos＿ou sendo forçado a se vestir de mulher...",
+   "texto_rt": "Sena「Tipo, um cara hétero que acaba cedendo＿depois de ser cortejado por um menino lindo＿demais, ou um menino que,」 | Sena「por ser bonito, acaba tendo o corpo todo tocado＿pelos amigos ou sendo forçado a se vestir＿de mulher...」",
+   "pt": "Tipo, um cara hétero que acaba cedendo depois de ser cortejado por um menino lindo demais, ou um menino que, por ser bonito, acaba tendo o corpo todo tocado pelos amigos ou sendo forçado a se vestir de mulher...",
+   "v4_e_trecho": null
+  },
+  {
+   "n": "31",
+   "cena": "_GSEN_0022A",
+   "idx": 28,
+   "bloco_rt": 28,
+   "caixas": 2,
+   "caixas_previstas": "1 → 2 caixa(s) (volta a caixa de continuação)",
+   "igual_ao_layout": true,
+   "linhas_por_caixa": [
+    1,
+    3
+   ],
+   "maior_linha": 473,
+   "texto_v4": "...Mas aí eu contaria pro maninho e pediria pra ele＿tirar toda a roupa dele ali mesmo!...",
+   "texto_rt": "Não, espera, se ele recusasse eu ia acabar chorando! | Mas aí eu contaria pro maninho e pediria pra ele tirar＿toda a roupa dele ali mesmo! Kyaaa, essa opção＿também é tentadora!",
+   "pt": "Não, espera, se ele recusasse eu ia acabar chorando! Mas aí eu contaria pro maninho e pediria pra ele tirar toda a roupa dele ali mesmo! Kyaaa, essa opção também é tentadora!",
+   "v4_e_trecho": null
+  },
+  {
+   "n": "32",
+   "cena": "_GSEN_0023A",
+   "idx": 77,
+   "bloco_rt": 77,
+   "caixas": 1,
+   "caixas_previstas": "1 → 1 caixa(s)",
+   "igual_ao_layout": true,
+   "linhas_por_caixa": [
+    3
+   ],
+   "maior_linha": 433,
+   "texto_v4": "...as fujoshis ao redor vão acabar ficando＿alvoroçadas, sabia...?",
+   "texto_rt": "Sena「Nossa... se você ficar com essa coisa branca aí,＿as fujoshis ao redor vão acabar ficando＿alvoroçadas, sabia...?」",
+   "pt": "Nossa... se você ficar com essa coisa branca aí, as fujoshis ao redor vão acabar ficando alvoroçadas, sabia...?",
+   "v4_e_trecho": null
+  },
+  {
+   "n": "33",
+   "cena": "_GSEN_0025A",
+   "idx": 156,
+   "bloco_rt": 156,
+   "caixas": 1,
+   "caixas_previstas": "1 → 1 caixa(s)",
+   "igual_ao_layout": true,
+   "linhas_por_caixa": [
+    3
+   ],
+   "maior_linha": 480,
+   "texto_v4": "...apareceu um monte de fotos suas olhando＿para os peitos da Sena-chan!",
+   "texto_rt": "Akagi「Essa é a minha fala! Quando eu estava organizando＿as fotos, apareceu um monte de fotos suas olhando＿para os peitos da Sena-chan!」",
+   "pt": "Essa é a minha fala! Quando eu estava organizando as fotos, apareceu um monte de fotos suas olhando para os peitos da Sena-chan!",
+   "v4_e_trecho": null
+  },
+  {
+   "n": "34",
+   "cena": "_GSEN_0027E",
+   "idx": 13,
+   "bloco_rt": 13,
+   "caixas": 1,
+   "caixas_previstas": "1 → 1 caixa(s)",
+   "igual_ao_layout": true,
+   "linhas_por_caixa": [
+    3
+   ],
+   "maior_linha": 480,
+   "texto_v4": "...não consegui avançar esse último ponto＿da contagem.",
+   "texto_rt": "No fim das contas, a contagem regressiva dos peitos＿continuou parada. Desde então, não consegui avançar＿esse último ponto da contagem.",
+   "pt": "No fim das contas, a contagem regressiva dos peitos continuou parada. Desde então, não consegui avançar esse último ponto da contagem.",
+   "v4_e_trecho": null
+  },
+  {
+   "n": "35",
+   "cena": "_GSEN_0027E",
+   "idx": 15,
+   "bloco_rt": 15,
+   "caixas": 1,
+   "caixas_previstas": "1 → 1 caixa(s)",
+   "igual_ao_layout": true,
+   "linhas_por_caixa": [
+    3
+   ],
+   "maior_linha": 480,
+   "texto_v4": "...não consegui avançar a contagem.",
+   "texto_rt": "No fim das contas, a contagem regressiva dos peitos＿continuou parada. Desde então, não consegui avançar＿a contagem.",
+   "pt": "No fim das contas, a contagem regressiva dos peitos continuou parada. Desde então, não consegui avançar a contagem.",
+   "v4_e_trecho": null
+  }
+ ],
+ "nao_previstas": []
+}

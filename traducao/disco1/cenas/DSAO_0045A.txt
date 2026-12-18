@@ -1,0 +1,908 @@
+# CENA DSAO_0045A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・作戦実行の成否報告でござる
+EN: Saori Route ・ Plan Execution Report
+HB: Rota Saori ・ Relatório de Execução do Plano
+ES: Ruta de Saori · Informe De Ejecución Del Plan
+PT: Rota Saori · Do relatório sobre o resultado da operação
+ST: ok
+
+@13 narracao id=8234 alinh=id
+JP: この日、俺は自分の部屋から出ることもなく、参考書を開いたり閉じたりして、暇を食い潰していた
+EN: I stayed at home today, letting time pass while＿flipping my reference books open and closed.
+HB: Fiquei em casa hoje, deixando o tempo passar＿enquanto abria e fechava meus livros de referência.
+ES: Me quedé en casa hoy, dejando pasar el tiempo mientras＿abría y cerraba mis libros de referencia.
+PT: Nesse dia, sem nem sair do quarto, eu matava o tempo abrindo e fechando os livros de estudo.
+ST: ok
+
+@14 narracao id=8235 alinh=id
+JP: ──そんな時、沙織から呼び出しの電話が掛かった
+EN: ...At that point, Saori called me and asked me out.
+HB: ...Nesse momento, Saori me ligou e me convidou＿para sair.
+ES: ...En ese punto, Saori me llamó y me pidió salir.
+PT: —Foi aí que a Saori me ligou, me chamando pra sair.
+ST: ok
+
+@23 fala id=13206 locutor=京介 alinh=id
+JP: 悪いな、待たせちまったか？
+EN: Kyousuke「Sorry, did I make you wait?」
+HB: Kyousuke「Desculpe, fiz você esperar?」
+ES: 「Lo siento, ¿te hice esperar?」
+PT: Foi mal, te fiz esperar?
+ST: ok
+
+@28 fala id=17472 locutor=沙織 alinh=id
+JP: いえ、拙者も今来たところでござるよ
+EN: Saori「No, I just arrived too.」
+HB: Saori「Não, acabei de chegar também.」
+ES: 「No, yo también acabo de llegar.」
+PT: Não, esta humilde pessoa também acabou de chegar.
+ST: ok
+
+@29 narracao id=8236 alinh=id
+JP: 数日ぶりに会ったけど……
+EN: It's been a while since I last met her...
+HB: Já faz um tempo desde a última vez que a＿encontrei...
+ES: Ha pasado un tiempo desde la última vez que la vi...
+PT: Faz uns dias que eu não a via, mas...
+ST: ok
+
+@30 narracao id=8237 alinh=id
+JP: 随分、やつれたなこいつ……
+EN: But she looks extremely worn out...
+HB: Mas ela parece extremamente desgastada...
+ES: Pero se ve extremadamente agotada...
+PT: ela tá com uma cara bem abatida...
+ST: ok
+
+@31 fala id=13207 locutor=京介 alinh=id
+JP: そうか。ならいいんだけど──
+EN: Kyousuke「I see. Then it's alright.」
+HB: Kyousuke「Entendo. Então está tudo bem.」
+ES: 「Ya veo. Entonces está bien.」
+PT: Entendi. Então tá bom—
+ST: ok
+
+@32 narracao id=8238 alinh=id
+JP: そのとき、ちょうど俺たちの横を通った通行人が──
+EN: At this point, some people walked past us and said...
+HB: Nesse momento, algumas pessoas passaram por nós＿e disseram...
+ES: En ese momento, algunas personas pasaron a nuestro lado＿y dijeron...
+PT: Nessa hora, uns pedestres que passavam do nosso lado—
+ST: ok
+
+@33 fala id=18140 locutor=通行人Ａ alinh=id
+JP: どんなに条件が良くたって、付き合い続けるのは【相性が悪ければ無理】だ
+EN: Passerby A「No matter how good the terms are, 【if the＿compatibility is bad, it's impossible】 for a＿relationship to continue.」
+HB: Passerby A「Por melhores que sejam as condições, se a＿【compatibilidade for ruim, é impossível】 que＿um relacionamento continue.」
+ES: 「No importa cuán buenos sean los términos, 【si＿la compatibilidad es mala, es imposible】 para una relación＿continuar.」
+PT: Por melhores que sejam as condições, pra continuar namorando, 【Sem afinidade, não dá】.
+NT: Termo O.R.E. 相性が悪ければ無理 = 'Sem afinidade, não dá'.
+ST: ok
+
+@34 fala id=18141 locutor=通行人Ｂ alinh=id
+JP: リア充乙。どうせ俺には付き合う相手もいねーしｗ
+EN: Passerby B「Them normalfags. Anyway, there's no one I can go＿out with lol.」
+HB: Passerby B「Eu nem tenho um parceiro para sair de qualquer＿maneira lol.」
+ES: 「Ellos normiefags. De todos modos, no hay nadie con quien＿pueda salir lol.」
+PT: Parabéns aí, ô de vida resolvida. Eu nem tenho com quem namorar mesmo kkk
+NT: JP リア充乙…ｗ: ｗ do original -> 'kkk'.
+ST: ok
+
+@36 narracao id=8239 alinh=id
+JP: ──などと、話しているのが聞こえてしまった
+EN: ...We could hear such stuff being said.
+HB: ...Podíamos ouvir essas coisas sendo ditas.
+ES: ...Podíamos escuchar ese tipo de cosas diciéndose.
+PT: —e a gente acabou ouvindo essa conversa.
+ST: ok
+
+@37 narracao id=8240 alinh=id
+JP: 理不尽なお見合い話の末、婚約までさせられた沙織の前では、聞きたくなかった話だ
+EN: To Saori who went for an unreasonable marriage＿interview, and pushed to an engagement, this was＿the last thing she wanted to hear.
+HB: Para Saori, que foi para uma entrevista de casamento＿irracional, e empurrada para um noivado, esta era a＿última coisa que ela queria ouvir.
+ES: Para Saori, que fue a una entrevista de matrimonio＿irrazonable, y empujada a un compromiso, esto era lo último＿que quería escuchar.
+PT: Não era o tipo de conversa que eu queria ouvir na frente da Saori, que, depois de um encontro arranjado absurdo, acabou até noiva.
+ST: ok
+
+@38 narracao id=8242 alinh=id
+JP: 沙織にも今の会話が聞こえたのか、《沈鬱：ちんうつ》な顔をしている
+EN: Saori seemed to have heard the conversation＿earlier, and had a depressed look on her face.
+HB: Saori parecia ter ouvido a conversa antes e tinha＿uma expressão deprimida no rosto.
+ES: Saori parecía haber escuchado la conversación anterior,＿y tenía una mirada deprimida en su rostro.
+PT: Parece que a Saori também ouviu, porque está com uma cara abatida.
+ST: ok
+
+@44 fala id=17473 locutor=沙織 alinh=id
+JP: きょ、京介氏！
+EN: Saori「Kyo-Kyousuke-shi!」
+HB: Saori「Kyo-Kyousuke-shi!」
+ES: 「¡Kyo-Kyousuke-shi!」
+PT: Kyo-Kyousuke-shi!
+ST: ok
+
+@46 fala id=17474 locutor=沙織 alinh=id
+JP: こんな所でいつまでも待機していたら、ティッシュ配りのメイドさんの邪魔になってしまいますぞ
+EN: Saori「If we keep waiting here, we'll be bothering the＿maids who are distributing tissues.」
+HB: Saori「Se continuarmos esperando aqui, estaremos＿incomodando as empregadas que estão distribuindo＿lenços.」
+ES: 「Si seguimos esperando aquí, estaremos molestando a＿las maid que están distribuyendo pañuelos.」
+PT: Se ficarmos aqui parados, vamos atrapalhar as maids que distribuem lenços de papel.
+ST: ok
+
+@47 fala id=17475 locutor=沙織 alinh=id
+JP: ですからいつものように、メイド喫茶で憩いの時間を過ごしませぬか？
+EN: Saori「Therefore, how about spending the rest of our time＿at the usual maid cafe?」
+HB: Saori「Portanto, que tal passar o resto de nosso tempo no＿habitual café de empregada?」
+ES: 「Por lo tanto, ¿qué tal pasar el resto de nuestro tiempo en＿el maid café de siempre?」
+PT: Então, que tal, como sempre, passarmos um momento de descanso no maid café?
+ST: ok
+
+@74 fala id=13208 locutor=京介 alinh=id
+JP: それで……どうだった？
+EN: Kyousuke「So... how was it?」
+HB: Kyousuke「Então, como foi?」
+ES: 「Entonces... ¿cómo estuvo?」
+PT: E aí... como foi?
+ST: ok
+
+@75 fala id=17476 locutor=沙織 alinh=id
+JP: ……駄目でござった
+EN: Saori「...No good.」
+HB: Saori「...Nada bom.」
+ES: 「...No funcionó.」
+PT: ......Não deu certo.
+ST: ok
+
+@76 fala id=13209 locutor=京介 alinh=id
+JP: はあぁぁぁぁぁ……
+EN: Kyousuke「Argh...」
+HB: Kyousuke「Argh...」
+ES: 「Argh...」
+PT: Haaaaaaa...
+ST: ok
+
+@77 fala id=17477 locutor=沙織 alinh=id
+JP: あの方からのお言葉をそのまま反復すると──
+EN: Saori「I'll repeat his words as he said them...」
+HB: Saori「Vou repetir suas palavras como ele as disse...」
+ES: 「Repetiré sus palabras tal como las dijo...」
+PT: Repetindo as palavras dele tal como foram ditas—
+ST: ok
+
+@83 fala id=17478 locutor=沙織 alinh=id
+JP: 『君の言うことはわかった。オタクは悪ではない』
+EN: Saori「"I understand what you're saying. Being otaku is not＿evil."」
+HB: Saori「"Eu entendo o que você está dizendo.＿Ser otaku não é mau".」
+ES: 「«Entiendo lo que dices. Ser otaku no es malo.»」
+PT: "Entendi o que você disse. Ser otaku não é algo mau."
+ST: ok
+
+@84 fala id=17479 locutor=沙織 alinh=id
+JP: 『だが、だからと言って善でもない』
+EN: Saori「"However, it's not a virtue either."」
+HB: Saori「"No entanto, também não é uma virtude."」
+ES: 「«Sin embargo, tampoco es una virtud.»」
+PT: "Mas isso também não quer dizer que seja algo bom."
+ST: ok
+
+@85 fala id=17480 locutor=沙織 alinh=id
+JP: 『私はオタクが嫌いなわけじゃない。アニメやゲームにだっていいところがあるとわかっている』
+EN: Saori「"I don't hate otakus. I understand that there are＿some good points about anime and games."」
+HB: Saori「"Eu não odeio otakus. Entendo que existem alguns＿pontos positivos sobre animes e jogos."」
+ES: 「«No odio a los otakus. Entiendo que hay algunos puntos＿buenos sobre el anime y los juegos.»」
+PT: "Eu não odeio otakus. Sei que anime e games também têm suas qualidades."
+ST: ok
+
+@86 fala id=17481 locutor=沙織 alinh=id
+JP: 『けれど、アニメやゲームに夢中になって、自分を見失う人間が多いのも事実だ』
+EN: Saori「"However, it's a fact that a lot of people have＿become too deeply immersed and lost themselves＿in anime and games."」
+HB: Saori「"No entanto, é um fato que muitas pessoas ficaram＿profundamente imersas e se perderam em animes e＿jogos."」
+ES: 「«Sin embargo, es un hecho que mucha gente se ha＿sumergido demasiado profundo y se ha perdido a sí misma＿en el anime y los juegos.»」
+PT: "Mas também é fato que muita gente fica obcecada por anime e games e perde a si mesma."
+ST: ok
+
+@87 fala id=17482 locutor=沙織 alinh=id
+JP: 『私は君に、君らしさを失って欲しくないんだ』
+EN: Saori「"I don't want you to lose your original self."」
+HB: Saori「"Eu não quero que você perca seu eu original."」
+ES: 「«No quiero que pierdas tu yo original.»」
+PT: "Não quero que você perca aquilo que você é."
+ST: ok
+
+@93 fala id=17483 locutor=沙織 alinh=id
+JP: ──ということでござる
+EN: Saori「...this is what he said.」
+HB: Saori「...Isto é o que ele disse.」
+ES: 「...esto es lo que dijo.」
+PT: —foi o que ele disse.
+ST: ok
+
+@94 fala id=13210 locutor=京介 alinh=id
+JP: ううむ、至極まともな意見だ
+EN: Kyousuke「Hmm, it's a very proper opinion.」
+HB: Kyousuke「Hmm, é uma opinião muito apropriada.」
+ES: 「Hmm, es una opinión muy apropiada.」
+PT: Hmm, é uma opinião sensatíssima.
+ST: ok
+
+@100 fala id=17484 locutor=沙織 alinh=id
+JP: ええ。まともでござる
+EN: Saori「Yes. Very proper.」
+HB: Saori「Sim. Muito apropriada.」
+ES: 「Sí. Muy apropiada.」
+PT: Sim. Sensata.
+ST: ok
+
+@106 fala id=17485 locutor=沙織 alinh=id
+JP: しかし、拙者の自分らしさはやはりオタク趣味──
+EN: Saori「However, my original self does comes from otaku＿hobbies.」
+HB: Saori「No entanto, meu eu original vem de hobbies otaku.」
+ES: 「Sin embargo, mi yo original＿proviene de los hobbies otaku.」
+PT: Porém, aquilo que esta humilde pessoa é, afinal, é o hobby otaku—
+ST: ok
+
+@108 fala id=17486 locutor=沙織 alinh=id
+JP: ですから、オタク趣味を否定されると拙者も否定されているような気がして……
+EN: Saori「That's why, having otaku hobbies rejected feels like＿having myself rejected too...」
+HB: Saori「É por isso que ter os hobbies otaku rejeitados＿é como ter me rejeitado também...」
+ES: 「Por eso, que rechacen mis hobbies otaku se siente como＿que me rechacen a mí misma...」
+PT: por isso, quando negam o hobby otaku, sinto como se negassem a mim também...
+ST: ok
+
+@109 fala id=13211 locutor=京介 alinh=id
+JP: 婚約者にどう対応していいかわからなくなった、と？
+EN: Kyousuke「So you don't know how to deal with your fiance?」
+HB: Kyousuke「Então você não sabe como lidar com seu noivo?」
+ES: 「¿Entonces no sabes cómo lidiar con tu prometido?」
+PT: E aí você não sabe mais como lidar com o noivo, é isso?
+ST: ok
+
+@110 fala id=17487 locutor=沙織 alinh=id
+JP: 恥ずかしながら、お察しの通り
+EN: Saori「It's embarrassing, but it is as you said.」
+HB: Saori「É embaraçoso, mas é como você disse.」
+ES: 「Es vergonzoso, pero es tal como dijiste.」
+PT: Por mais vergonhoso que seja, é como imagina.
+ST: ok
+
+@112 narracao id=8243 alinh=id
+JP: と、そういや黒猫から預かり物があるんだっけ
+EN: Oh right, there's something from Kuroneko.
+HB: Oh certo, há algo de Kuroneko.
+ES: Oh cierto, hay algo de Kuroneko.
+PT: Ah, falando nisso, a Kuroneko me pediu pra entregar uma coisa.
+ST: ok
+
+@113 narracao id=8244 alinh=id
+JP: 長い話になりそうだし、先に渡しておくか？
+EN: This looks like it's going to take some time, so＿maybe I should hand this over first?
+HB: Parece que vai levar algum tempo, então talvez eu＿deva entregar isso primeiro?
+ES: Parece que esto va a tomar algo de tiempo, ¿quizás debería＿entregar esto primero?
+PT: Parece que a conversa vai ser longa; será que entrego logo?
+ST: ok
+
+@114 narracao id=8245 alinh=id
+JP: だけど、今渡すと話の腰を折っちまいそうだし……
+EN: But, if I hand it over now, it would break the flow of＿conversation...
+HB: Mas, se eu entregar agora, isso interromperia o＿fluxo da conversa...
+ES: Pero, si lo entrego ahora, rompería el flujo de la conversación...
+PT: Mas, se eu entregar agora, vou cortar a conversa no meio...
+ST: ok
+
+@115 narracao id=8246 alinh=id
+JP: それにやたらと《禍々：まがまが》しいんだよなぁ、アレ
+EN: And this thing, it's excessively ominous.
+HB: E essa coisa, é excessivamente sinistra.
+ES: Y esta cosa, es excesivamente ominosa.
+PT: E aquilo é sinistro demais, viu.
+ST: ok
+
+@116 narracao id=8247 alinh=id
+JP: 黒猫の言葉を聞く限り、あまりイイ印象ないしさ
+EN: And from what Kuroneko said, it doesn't give that＿good of an impression.
+HB: E pelo que Kuroneko disse, não dá uma boa impressão.
+ES: Y por lo que dijo Kuroneko, no da una buena impresión.
+PT: Pelo que a Kuroneko disse, não passa uma impressão muito boa.
+ST: ok
+
+@118 narracao id=8248 alinh=id
+JP: ……なんか呪われそうなデザインだし、渡さなくてもいっか
+EN: The design feels kind of cursed; guess it can wait.
+HB: O design parece meio amaldiçoado, acho que pode＿esperar.
+ES: El diseño se siente un poco maldito; supongo que puede＿esperar.
+PT: ......Tem um design meio amaldiçoado; acho que nem preciso entregar.
+ST: ok
+
+@124 fala id=17488 locutor=沙織 alinh=id
+JP: いかがしましたか、京介氏？
+EN: Saori「Is something the matter, Kyousuke-shi?」
+HB: Saori「Há algum problema, Kyousuke-shi?」
+ES: 「¿Pasa algo, Kyousuke-shi?」
+PT: O que houve, Kyousuke-shi?
+ST: ok
+
+@125 fala id=15473 locutor=京介 alinh=id
+JP: ……いや、なんでもねえ
+EN: Kyousuke「...Nah, it's nothing.」
+HB: Kyousuke「...Nah, não é nada.」
+ES: 「...Nah, no es nada.」
+PT: ......Não, nada.
+ST: ok
+
+@126 narracao id=8249 alinh=id
+JP: とりあえず、黒猫には適当言って返しておこう。うん、それがいいや
+EN: Anyway, I'll return it to Kuroneko. Yeah, that's fine.
+HB: De qualquer forma, vou devolvê-lo a Kuroneko.＿Sim, tudo bem.
+ES: De todos modos, se la devolveré a Kuroneko. Sí, eso está bien.
+PT: Por ora, invento alguma coisa pra Kuroneko e devolvo. É, é isso aí.
+ST: ok
+
+@127 narracao id=8250 alinh=id
+JP: 俺は出しかけたブレスレットを尻ポケットの奥へ再び捻じ込み、話を続けることにした
+EN: I stuffed the bracelet I pulled out in the back of my＿back pocket, and resumed the conversation.
+HB: Enfiei o bracelete que tirei no bolso traseiro＿e retomei a conversa.
+ES: Metí la pulsera que saqué en la parte trasera de mi bolsillo＿trasero, y reanudé la conversación.
+PT: Enfiei de volta, bem no fundo do bolso de trás, a pulseira que eu tinha começado a tirar, e segui com a conversa.
+ST: ok
+
+@135 fala id=13212 locutor=京介 alinh=id
+JP: 実は、黒猫から沙織に渡してくれって言われたものがあるんだけど……
+EN: Kyousuke「Actually, there's something that Kuroneko asked＿me to pass to you, but...」
+HB: Kyousuke「Na verdade, há algo que Kuroneko me pediu para＿passar para você, mas...」
+ES: 「En realidad, hay algo que Kuroneko me pidió que te pasara,＿pero...」
+PT: Na verdade, tem uma coisa que a Kuroneko pediu pra eu te entregar...
+ST: ok
+
+@136 fala id=13213 locutor=京介 alinh=id
+JP: 受け取ってもらえるか？
+EN: Kyousuke「Could you accept it?」
+HB: Kyousuke「Você poderia aceitar?
+ES: 「¿Podrías aceptarlo?」
+PT: Você aceita?
+ST: ok
+
+@137 narracao id=8251 alinh=id
+JP: めちゃくちゃ趣味悪いブレスレットだけど……
+EN: Although it's a bracelet of really bad taste...
+HB: Embora seja um bracelete de muito mau gosto.
+ES: Aunque es una pulsera de muy mal gusto...
+PT: É uma pulseira de um mau gosto tremendo, mas...
+ST: ok
+
+@143 fala id=17489 locutor=沙織 alinh=id
+JP: これをどうして黒猫氏が？
+EN: Saori「Why does Kuroneko-shi want to give this to me?」
+HB: Saori「Por que Kuroneko-shi quer me dar isso?」
+ES: 「¿Por qué Kuroneko-shi quiere darme esto?」
+PT: Por que Kuroneko-shi quer me dar isto?
+ST: ok
+
+@144 fala id=13214 locutor=京介 alinh=id
+JP: わり……おまえが入院したこと、黒猫に言っちまった
+EN: Kyousuke「Sorry... I told Kuroneko about your hospitalization.」
+HB: Kyousuke「Desculpe... Eu contei a Kuroneko sobre sua＿hospitalização.」
+ES: 「Lo siento... Le conté a Kuroneko sobre tu hospitalización.」
+PT: Foi mal... eu contei pra Kuroneko que você foi internada.
+ST: ok
+
+@150 fala id=17490 locutor=沙織 alinh=id
+JP: ……然様でござるか
+EN: Saori「...Is that so.」
+HB: Saori「...É mesmo」
+ES: 「...Ya veo.」
+PT: ......É mesmo?
+ST: ok
+
+@151 narracao id=8253 alinh=id
+JP: うう、沙織の恨みがましい視線がグサグサと心を刺してくるぜ……
+EN: Uhh, Saori's resentful gaze pierced my heart...
+HB: Uhh, o olhar ressentido de Saori perfurou meu＿coração...
+ES: Uhh, la mirada resentida de Saori perforó mi corazón...
+PT: Ugh, o olhar ressentido da Saori me espeta o coração...
+ST: ok
+
+@154 fala id=17491 locutor=沙織 alinh=id
+JP: でも……
+EN: Saori「But...」
+HB: Saori「Mas...」
+ES: 「Pero...」
+PT: Mas...
+NT: reaproveitado de DSAO_0026T@420
+ST: ok
+
+@155 fala id=13215 locutor=京介 alinh=id
+JP: ……？
+EN: Kyousuke「......?」
+HB: Kyousuke「......?」
+ES: 「......?」
+PT: ......?
+ST: ok
+
+@157 fala id=17492 locutor=沙織 alinh=id
+JP: 黒猫氏のお心遣いはありがたいでござる
+EN: Saori「I'm thankful for Kuroneko-shi's concern.」
+HB: Saori「Estou grata pela preocupação de Kuroneko-shi.」
+ES: 「Estoy agradecida por la preocupación de Kuroneko-shi.」
+PT: sou grata pela consideração de Kuroneko-shi.
+ST: ok
+
+@158 narracao id=8254 alinh=id
+JP: 沙織は仕方ないとでも言いたげに肩を竦め、俺の手から髑髏水晶のブレスレットを受け取った
+EN: Saori couldn't help but shrug her shoulders, and＿took the crystal skull bracelet from me.
+HB: Saori não pôde deixar de encolher os ombros e＿pegou o bracelete de caveira de cristal de mim.
+ES: Saori no pudo evitar encogerse de hombros, y tomó＿la pulsera de cráneo de cristal de mí.
+PT: Encolhendo os ombros, como quem diz "fazer o quê", a Saori pegou da minha mão a pulseira de caveira de cristal.
+ST: ok
+
+@165 fala id=17493 locutor=沙織 alinh=id
+JP: ふっふっ……これはこれは……
+EN: Saori「Fu fu... this is...」
+HB: Saori「Fu fu... isso é...」
+ES: 「Fu fu... esto es...」
+PT: Fufu... ora, ora...
+ST: ok
+
+@171 fala id=17494 locutor=沙織 alinh=id
+JP: 黒猫氏の趣味を具現化したようなデザインでござるな
+EN: Saori「This design is like the incarnation of Kuroneko's＿hobby.」
+HB: Saori「Este design é como a encarnação do hobby de＿Kuroneko.」
+ES: 「Este diseño es como la encarnación＿del hobby de Kuroneko.」
+PT: É um design que parece a materialização do gosto de Kuroneko-shi.
+ST: ok
+
+@172 fala id=13216 locutor=京介 alinh=id
+JP: 俺もそう思う
+EN: Kyousuke「Same thoughts here.」
+HB: Kyousuke「Mesmos pensamentos aqui.」
+ES: 「Pienso lo mismo.」
+PT: Também acho.
+ST: ok
+
+@174 fala id=17495 locutor=沙織 alinh=id
+JP: しかし、お守りはわざと《禍々：まがまが》しいものを象ることで厄除けにすることはあるみたいですぞ
+EN: Saori「However, I've heard that amulets which are＿purposely modeled to be ominous can still ward off＿evil.」
+HB: Saori「No entanto, ouvi dizer que amuletos que são＿modelados propositalmente para serem sinistros＿ainda podem afastar o mal.」
+ES: 「Sin embargo, he escuchado que los amuletos que están＿deliberadamente modelados para ser ominosos aún pueden＿ahuyentar el mal.」
+PT: Porém, parece que há amuletos que tomam formas sinistras de propósito, para afastar o azar.
+ST: ok
+
+@175 fala id=13217 locutor=京介 alinh=id
+JP: そうなのか？
+EN: Kyousuke「Is that so?」
+HB: Kyousuke「É mesmo?」
+ES: 「¿Es así?」
+PT: É mesmo?
+NT: reaproveitado de DSAO_0015A@221
+ST: ok
+
+@176 fala id=17496 locutor=沙織 alinh=id
+JP: はたしてコレがその類のものなのかは、拙者には判断つきませぬが──
+EN: Saori「But whether it applies to this thing, I'm not able to＿tell.」
+HB: Saori「Mas se isso se aplica a esta coisa, não sei dizer.」
+ES: 「Pero si esto aplica a esta cosa, no puedo decirlo.」
+PT: Se isto é desse tipo, esta humilde pessoa não sabe dizer, mas—
+ST: ok
+
+@177 narracao id=8255 alinh=id
+JP: 快活に笑って、沙織がブレスレットを腕につける
+EN: Laughing cheerfully, Saori put the bracelet on her＿arm.
+HB: Rindo alegremente, Saori colocou o bracelete em seu＿braço.
+ES: Riendo alegremente, Saori se puso la pulsera en el brazo.
+PT: Rindo, animada, a Saori coloca a pulseira no braço.
+ST: ok
+
+@180 fala id=17497 locutor=沙織 alinh=id
+JP: 京介氏も、わざわざありがとうございました
+EN: Saori「You have my thanks as well.」
+HB: Saori「Você também tem meus agradecimentos.」
+ES: 「También te doy las gracias.」
+PT: Kyousuke-shi também, muito obrigada pelo trabalho.
+ST: ok
+
+@181 fala id=13218 locutor=京介 alinh=id
+JP: おう、気にすんな
+EN: Kyousuke「Yeah, no biggie.」
+HB: Kyousuke「Sim, nada de especial.」
+ES: 「Sí, no es nada.」
+PT: Que nada, não esquenta.
+ST: ok
+
+@182 fala id=13219 locutor=京介 alinh=id
+JP: それより、早く本題に入ろうぜ
+EN: Kyousuke「Besides that, let's get on the main point.」
+HB: Kyousuke「Além disso, vamos ao ponto principal.」
+ES: 「Aparte de eso, vayamos al punto principal.」
+PT: Mais importante, vamos logo ao que interessa.
+ST: ok
+
+@184 fala id=17498 locutor=沙織 alinh=id
+JP: はい！　でござる！
+EN: Saori「Sir yes sir!」
+HB: Saori「Senhor sim senhor!」
+ES: 「¡Sí señor, señor!」
+PT: Sim, senhor! Deveras!
+NT: はい！でござる！
+ST: ok
+
+@202 fala id=17499 locutor=沙織 alinh=id
+JP: それでは、京介氏──
+EN: Saori「Well then, Kyousuke-shi.」
+HB: Saori「Bem, então, Kyousuke-shi.」
+ES: 「Bueno entonces, Kyousuke-shi.」
+PT: Então, Kyousuke-shi—
+ST: ok
+
+@208 fala id=17500 locutor=沙織 alinh=id
+JP: また、近いうちにお会いしましょうぞ
+EN: Saori「Let us meet again!」
+HB: Saori「Vamos nos encontrar novamente!」
+ES: 「¡Hasta la próxima!」
+PT: vamos nos encontrar de novo em breve.
+ST: ok
+
+@209 fala id=13220 locutor=京介 alinh=id
+JP: お、おう
+EN: Kyousuke「Y-Yeah.」
+HB: Kyousuke「S-Sim.」
+ES: 「S-Sí.」
+PT: C-certo.
+NT: reaproveitado de AKYO_0183A@115
+ST: ok
+
+@213 narracao id=8256 alinh=id
+JP: 去って行く沙織の背を見つめながら、俺は何とも言えない不安を感じていた……
+EN: Looking at Saori's back as she left, I had an＿unexplainable feeling of unease...
+HB: Olhando para as costas de Saori quando ela saiu,＿tive uma sensação inexplicável de mal-estar...
+ES: Mirando la espalda de Saori mientras se iba, tuve＿un inexplicable sentimiento de inquietud...
+PT: Olhando as costas da Saori indo embora, eu sentia uma inquietação indescritível...
+ST: ok
+
+@222 narracao id=8257 alinh=id
+JP: その瞬間、何故か沙織の願いが未来永劫叶わなくなってしまう気がした
+EN: At this instant, somehow I got a feeling that Saori's＿wish would never come true.
+HB: Nesse instante, de alguma forma, tive a sensação de＿que o desejo de Saori nunca se tornaria realidade.
+ES: En este instante, de algún modo tuve el presentimiento＿de que el deseo de Saori nunca se haría realidad.
+PT: Naquele instante, por algum motivo, senti que o desejo da Saori ia se tornar impossível por toda a eternidade.
+ST: ok
+
+@223 narracao id=8258 alinh=id
+JP: 虫のしらせ、っつーやつか？
+EN: Could this be a mysterious premonition?
+HB: Isso poderia ser uma premonição misteriosa?
+ES: ¿Podría ser esta una premonición misteriosa?
+PT: Será isso que chamam de pressentimento?
+ST: ok
+
+@224 narracao id=8259 alinh=id
+JP: いや、俺には霊感とかねーけどさ……
+EN: I don't have a sixth sense though...
+HB: Mas eu não tenho um sexto sentido...
+ES: Aunque no tengo sexto sentido...
+PT: Não que eu tenha sexto sentido, mas...
+ST: ok
+
+@225 narracao id=8260 alinh=id
+JP: とにかく、沙織にブレスレットを渡すのはやめとこう
+EN: Anyway, I shouldn't give Saori that bracelet.
+HB: De qualquer forma, eu não deveria dar esse bracelete＿à Saori.
+ES: De todos modos, no debería haberle dado esa pulsera a Saori.
+PT: Seja como for, é melhor não entregar a pulseira pra Saori.
+ST: ok
+
+@226 fala id=13221 locutor=京介 alinh=id
+JP: わ、悪い沙織！　そのブレスレット、やっぱ返してくんね？
+EN: Kyousuke「S-sorry, Saori! Could you return that bracelet to me,＿after all?」
+HB: Kyousuke「D-desculpe, Saori! Afinal, você poderia devolver＿aquele bracelete para mim?」
+ES: 「L-Lo siento, ¡Saori! ¿Podrías devolverme esa pulsera,＿después de todo?」
+PT: F-foi mal, Saori! Pode me devolver essa pulseira, afinal?
+ST: ok
+
+@232 fala id=17501 locutor=沙織 alinh=id
+JP: へ？　なぜ？
+EN: Saori「Eh? Why?」
+HB: Saori「Eh? Por que?」
+ES: 「¿Eh? ¿Por qué?」
+PT: Hã? Por quê?
+ST: ok
+
+@233 fala id=13222 locutor=京介 alinh=id
+JP: 実はそのブレスレット、もともと俺に渡そうと思ってたものらしいんだわ
+EN: Kyousuke「Actually, it seems that this bracelet was supposed＿to be for me.」
+HB: Kyousuke「Na verdade, parece que este bracelete era para＿mim.」
+ES: 「En realidad, parece que esta pulsera estaba destinada＿para mí.」
+PT: Na verdade, parece que essa pulseira era, originalmente, pra ser dada pra mim.
+ST: ok
+
+@235 fala id=17502 locutor=沙織 alinh=id
+JP: 京介氏に？
+EN: Saori「For you?」
+HB: Saori「Para você?」
+ES: 「¿Para ti?」
+PT: Para Kyousuke-shi?
+ST: ok
+
+@236 fala id=13223 locutor=京介 alinh=id
+JP: そ。これを身に付けてると、色々厄介が起こるって言ってさ
+EN: Kyousuke「Yup. If you put this on, a lot of bad things will occur.」
+HB: Kyousuke「Sim. Se você colocar isso, muitas coisas ruins＿acontecerão.」
+ES: 「Sip. Si te la pones, ocurrirán muchas cosas malas.」
+PT: É. Ela disse que, usando isso, acontece tudo quanto é encrenca.
+ST: ok
+
+@237 fala id=13224 locutor=京介 alinh=id
+JP: 黒猫いわく、自分とは波長が合わないけど、効果があることは間違いないし──
+EN: Kyousuke「According to Kuroneko, although this bracelet＿didn't fit her wavelength, it does have an effect.」
+HB: Kyousuke「De acordo com Kuroneko, embora esta pulseira não＿se encaixe em seu comprimento de onda, ela tem um＿efeito.」
+ES: 「Según Kuroneko, aunque esta pulsera no encajaba con＿su longitud de onda, sí tiene un efecto.」
+PT: Segundo a Kuroneko, a frequência não combina com a dela, mas que funciona, funciona—
+ST: ok
+
+@238 fala id=13225 locutor=京介 alinh=id
+JP: 沙織なら何とかなるんじゃないかって、渡してくれたんだ
+EN: Kyousuke「She said that Saori might be able to do something＿with it, so she passed it to you.」
+HB: Kyousuke「Ela disse que Saori poderia fazer algo com ele,＿então ela passou para você.」
+ES: 「Dijo que Saori podría ser capaz de hacer algo con ella, así＿que te la pasó.」
+PT: e ela me deu achando que, com você, talvez desse certo.
+ST: ok
+
+@244 fala id=17503 locutor=沙織 alinh=id
+JP: ふーむ……
+EN: Saori「Hmm...」
+HB: Saori「Hmm...」
+ES: 「Hmm...」
+PT: Hmmm...
+ST: ok
+
+@245 fala id=17504 locutor=沙織 alinh=id
+JP: つまりこのブレスレットは、いわく付きのアイテムということですな？
+EN: Saori「Basically this bracelet has a troublesome history?」
+HB: Saori「Basicamente este bracelete tem uma história＿problemática?」
+ES: 「¿Básicamente esta pulsera tiene＿una historia problemática?」
+PT: Ou seja, esta pulseira é um item de procedência duvidosa, não é?
+NT: いわく付き = com histórico/procedência duvidosa.
+ST: ok
+
+@246 fala id=13226 locutor=京介 alinh=id
+JP: そういうことだ
+EN: Kyousuke「That's right.」
+HB: Kyousuke「Isso mesmo.」
+ES: 「Así es.」
+PT: Isso mesmo.
+NT: reaproveitado de DSAO_0024A@161
+ST: ok
+
+@247 fala id=13227 locutor=京介 alinh=id
+JP: 黒猫の言う通り、効果はあるかもしんねーけど……
+EN: Kyousuke「It might or might not have an effect just like what＿Kuroneko says...」
+HB: Kyousuke「Pode ou não ter um efeito como o que Kuroneko＿diz...」
+ES: 「Podría o no tener un efecto tal como dice Kuroneko...」
+PT: Como a Kuroneko diz, pode até funcionar, mas...
+ST: ok
+
+@248 fala id=13228 locutor=京介 alinh=id
+JP: もし悪い方向に効果が働いちまったら、たまったもんじゃねーからな
+EN: Kyousuke「But if it had a negative effect, I would feel bad.」
+HB: Kyousuke「Mas se tivesse um efeito negativo, eu me sentiria＿mal.」
+ES: 「Pero si tuviera un efecto negativo, me sentiría mal.」
+PT: se funcionar pro lado ruim, aí não vai prestar.
+ST: ok
+
+@254 fala id=17505 locutor=沙織 alinh=id
+JP: なるほど。京介氏のおっしゃることも、一理あるでござる
+EN: Saori「I see. As you said, it makes sense.」
+HB: Saori「Entendo. Como você disse, faz sentido.」
+ES: 「Ya veo. Como dijiste, tiene sentido.」
+PT: Entendo. O que Kyousuke-shi diz faz sentido.
+ST: ok
+
+@260 fala id=17506 locutor=沙織 alinh=id
+JP: しかし、黒猫氏の好意を無にするのはしのびない……
+EN: Saori「However, I can't bring myself to put Kuroneko-shi's＿good intentions to waste...」
+HB: Saori「No entanto, não posso colocar as boas intenções de＿Kuroneko-shi em risco...」
+ES: 「Sin embargo, no puedo dejar que las buenas intenciones＿de Kuroneko-shi se desperdicien...」
+PT: Porém, desprezar a gentileza de Kuroneko-shi me parte o coração...
+ST: ok
+
+@261 fala id=13229 locutor=京介 alinh=id
+JP: なら、これもおまえのグッズと一緒に預かっといてやる
+EN: Kyousuke「Then, I'll keep it along with your otaku goods.」
+HB: Kyousuke「Então, vou guardá-lo junto com seus produtos＿otaku.」
+ES: 「Entonces, la guardaré junto con tus artículos otaku.」
+PT: Então eu guardo isso junto com os seus produtos.
+ST: ok
+
+@262 fala id=13230 locutor=京介 alinh=id
+JP: 全部の問題が片付いたら、取りにくりゃいいさ
+EN: Kyousuke「After you've solved your problem, you can take it＿back.」
+HB: Kyousuke「Depois de ter resolvido seu problema, você pode＿retirá-lo.」
+ES: 「Después de que resuelvas＿tu problema, puedes recuperarla.」
+PT: Quando todos os problemas se resolverem, você vem buscar.
+ST: ok
+
+@263 fala id=13231 locutor=京介 alinh=id
+JP: この厄介を跳ねのけられる運の持ち主なら、呪いのブレスレットも手出しできないだろうしな
+EN: Kyousuke「If the owner can banish bad luck, then this cursed＿bracelet won't be able to exert its effect.」
+HB: Kyousuke「Se o dono puder banir a má sorte, então este＿bracelete amaldiçoado não poderá exercer seu＿efeito.」
+ES: 「Si la dueña puede desterrar la mala suerte, entonces esta＿pulsera maldita no podrá ejercer su efecto.」
+PT: Quem tiver sorte pra se livrar dessa encrenca, nem pulseira amaldiçoada vai conseguir atingir.
+ST: ok
+
+@269 fala id=17507 locutor=沙織 alinh=id
+JP: 確かに、その通りでござるな
+EN: Saori「Well, that's true.」
+HB: Saori「Bem, isso é verdade.」
+ES: 「Bueno, eso es verdad.」
+PT: De fato, é verdade.
+ST: ok
+
+@270 fala id=17508 locutor=沙織 alinh=id
+JP: それではお言葉に甘えて、ブレスレットはお預けさせてもらうでござる
+EN: Saori「So let's do as you say, you can keep the bracelet for＿me.」
+HB: Saori「Então vamos fazer o que você diz, você pode ficar＿com o bracelete para mim.」
+ES: 「Entonces hagamos como dices, puedes guardar la pulsera＿por mí.」
+PT: Então, aceitando a sua oferta, deixo a pulseira aos seus cuidados.
+ST: ok
+
+@271 fala id=13232 locutor=京介 alinh=id
+JP: おう！
+EN: Kyousuke「Okay!」
+HB: Kyousuke「Ok!」
+ES: 「¡Está bien!」
+PT: Combinado!
+ST: ok
+
+@272 narracao id=8261 alinh=id
+JP: 沙織からブレスレットを受け取り、尻ポケットに捻じ込む
+EN: I took the bracelet from Saori, and put it into my＿back pocket.
+HB: Peguei o bracelete de Saori e coloquei no bolso de＿trás.
+ES: Tomé la pulsera de Saori, y la puse en mi bolsillo trasero.
+PT: Pego a pulseira da Saori e enfio no bolso de trás.
+ST: ok
+
+@273 narracao id=8262 alinh=id
+JP: すると沙織は胸の前で手を組み、小さ《く頭を：　こうべ　》垂れた
+EN: After that, Saori clasped her hands together, and＿slightly lowered her head.
+HB: Depois disso, Saori juntou as mãos e abaixou＿ligeiramente a cabeça.
+ES: Después de eso, Saori juntó sus manos, y bajó ligeramente＿la cabeza.
+PT: Então a Saori junta as mãos diante do peito e baixa levemente a cabeça.
+ST: ok
+
+@279 fala id=17509 locutor=沙織 alinh=id
+JP: 京介氏に神の《御：ご》《加：か》《護：ご》がありますように……
+EN: Saori「May Kyousuke-shi be protected by God...」
+HB: Saori「Que Kyousuke-shi seja protegido por Deus...」
+ES: 「Que Kyousuke-shi sea protegido por Dios...」
+PT: Que Deus proteja Kyousuke-shi...
+ST: ok
+
+@280 fala id=13233 locutor=京介 alinh=id
+JP: ……それはシャレにならんからやめてくれ
+EN: Kyousuke「...Please don't joke about it.」
+HB: Kyousuke「...Por favor, não brinque com isso.」
+ES: 「...Por favor, no bromees con eso.」
+PT: ......Isso não tem graça; para, por favor.
+ST: ok
+
+@287 fala id=17510 locutor=沙織 alinh=id
+JP: しかし、拙者は今回のことで学びましたぞ
+EN: Saori「However, I learned something from this.」
+HB: Saori「No entanto, aprendi algo com isso.」
+ES: 「Sin embargo, aprendí algo de esto.」
+PT: Porém, esta humilde pessoa aprendeu algo com tudo isso:
+ST: ok
+
+@293 fala id=17511 locutor=沙織 alinh=id
+JP: 拙者とあの方の間には、決して埋められない溝がある＿と──
+EN: Saori「There's an unfillable gap between him and I.」
+HB: Saori「Há uma lacuna impossível de preencher entre＿ele e eu.」
+ES: 「Hay una brecha insalvable entre él y yo.」
+PT: entre mim e ele há um abismo que jamais poderá ser preenchido—
+ST: ok
+
+@294 fala id=13234 locutor=京介 alinh=id
+JP: 沙織……
+EN: Kyousuke「Saori...」
+HB: Kyousuke「Saori...」
+ES: 「Saori...」
+PT: Saori...
+NT: reaproveitado de BKIR_0107A@102
+ST: ok
+
+@300 fala id=17512 locutor=沙織 alinh=id
+JP: あの方はとてもいい人です。しかし……
+EN: Saori「He's a good person. But...」
+HB: Saori「Ele é uma boa pessoa. Mas...」
+ES: 「Él es una buena persona. Pero...」
+PT: Ele é uma pessoa muito boa. Porém...
+ST: ok
+
+@306 fala id=17513 locutor=沙織 alinh=id
+JP: オタク趣味は拙者の……。自分自身のアイデンティティでもあります
+EN: Saori「Otaku hobbies are my... self-identity.」
+HB: Saori「Hobbies Otaku são minha... identidade própria.」
+ES: 「Los hobbies otaku son mi... identidad propia.」
+PT: o hobby otaku é a minha... a minha própria identidade.
+ST: ok
+
+@308 fala id=17514 locutor=沙織 alinh=id
+JP: ですから、それを肯定してもらえないのなら──
+EN: Saori「That's why, to not accept that...」
+HB: Saori「Por isso, por não aceitar isso...」
+ES: 「Por eso, no aceptar eso...」
+PT: Por isso, se ele não puder aceitá-lo—
+ST: ok
+
+@309 fala id=17515 locutor=沙織 alinh=id
+JP: 拙者は、あの方との結婚など考えられないでござる
+EN: Saori「I can't consider the marriage with him.」
+HB: Saori「Não posso considerar o casamento com ele.」
+ES: 「No puedo considerar el matrimonio con él.」
+PT: esta humilde pessoa não consegue sequer pensar em casar com ele.
+ST: ok
+
+@315 narracao id=8264 alinh=id
+JP: 切々と語る沙織の表情は、見ていられないほど疲れ切っていた
+EN: As Saori continued talking, she looked so worn out＿that it hurt my heart.
+HB: Enquanto Saori continuava falando, ela parecia tão＿cansada que doeu meu coração.
+ES: Mientras Saori seguía hablando, se veía tan agotada＿que dolía mi corazón.
+PT: A expressão da Saori, falando com tanta dor, estava tão esgotada que dava pena de ver.
+ST: ok
+
+@316 narracao id=8265 alinh=id
+JP: デカ女でオタクファッションでぐるぐる眼鏡の沙織
+EN: The big, tall, otaku-fashioned, swirly glasses Saori.
+HB: A Saori, grande, alta, estilo otaku e de óculos＿redemoinhos.
+ES: La grande, alta, con estilo otaku, lentes giratorios Saori.
+PT: A Saori grandalhona, de moda otaku e óculos espiral.
+ST: ok
+
+@317 narracao id=8266 alinh=id
+JP: けれど、中身は至って普通の女子高生なのだ。ただの、か弱い女の子なんだ
+EN: However, she's a normal high-school girl on the＿inside. Just a fragile girl.
+HB: No entanto, ela é uma garota normal do ensino médio＿por dentro. Apenas uma garota frágil.
+ES: Sin embargo, es una chica normal de preparatoria por dentro.＿Solo una chica frágil.
+PT: Mas, por dentro, é uma colegial perfeitamente comum. Só uma garota frágil.
+ST: ok
+
+@318 narracao id=8267 alinh=id
+JP: 本当ならば結婚の話だって、昔ならともかく、今の日本じゃ少し早い
+EN: About the marriage, leaving the past aside, it's＿considered too early for Japan in the current times.
+HB: Sobre o casamento, deixando o passado de lado,＿é considerado muito cedo para o Japão nos＿tempos atuais.
+ES: Sobre el matrimonio, dejando el pasado de lado, se considera＿demasiado temprano para Japón en los tiempos actuales.
+PT: Na verdade, casamento, antigamente ainda vá lá, mas no Japão de hoje é um pouco cedo.
+ST: ok
+
+@319 narracao id=8268 alinh=id
+JP: それでも、沙織が生きる『お嬢様の世界』なら、そういうこともあるかもしんねえって目を瞑ってきた
+EN: It might still be true for the "refined world" that＿Saori lives in, but I've been ignoring that.
+HB: Ainda pode ser verdade para o "mundo refinado"＿em que Saori vive, mas tenho ignorado isso.
+ES: Podría seguir siendo cierto para el «mundo refinado» en＿el que vive Saori, pero he estado ignorando eso.
+PT: Mesmo assim, eu vinha fechando os olhos, achando que, no "mundo das damas" em que a Saori vive, isso talvez acontecesse.
+ST: ok
+
+@320 narracao id=8269 alinh=id
+JP: ──でも、それは間違いだった。沙織は迷ってた。悩んでいたんだ
+EN: ...But that's wrong. Saori's lost over it. She's＿troubled about it.
+HB: ...Mas isso está errado. Saori está perdida sobre＿isso. Ela está preocupada com isso.
+ES: ...Pero eso está mal. Saori está perdida por eso. Está＿preocupada por eso.
+PT: —Mas eu tava errado. A Saori tava em dúvida. Tava sofrendo.
+ST: ok
+
+@321 narracao id=8270 alinh=id
+JP: 結婚だぞ？　彼氏彼女の関係飛び越えて、一生を共にする相手だぞ？
+EN: It's a marriage, isn't it? Jumping past the＿boyfriend-girlfriend relationship, into lifelong＿partners?
+HB: É um casamento, não é? Saltar da relação de namorado＿e namorada, para parceiros para toda a vida?
+ES: Es un matrimonio, ¿no? ¿Saltando por encima de la relación＿de novios, hacia compañeros de vida?
+PT: É casamento, sabia? Pular a fase de namoro e ficar com alguém pela vida toda!
+ST: ok
+
+@322 narracao id=8271 alinh=id
+JP: たかが１６～７の女の子が、自分でどうにかできる問題じゃねーだろ！
+EN: It's not a problem a 16-17 year old girl can solve＿on her own!
+HB: Não é um problema que uma garota de 16-17 anos possa＿resolver por conta própria!
+ES: ¡No es un problema que una chica de 16-17 años pueda＿resolver por sí sola!
+PT: Não é um problema que uma garota de 16, 17 anos consiga resolver sozinha!
+NT: 27/10 auditoria (pedido do Mike): sem o artigo, "Não é problema que…" podia ser lido como "não tem problema ela resolver" (sentido oposto ao JP 〜問題じゃねーだろ) (antes: "Não é problema que uma garota de 16, 17 anos consiga resolver sozinha!")
+ST: ok

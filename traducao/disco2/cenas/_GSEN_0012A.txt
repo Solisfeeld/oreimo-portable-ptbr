@@ -1,0 +1,498 @@
+# CENA _GSEN_0012A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 乙女ロード×俺の初体験
+EN: Maiden Road x My First Time
+ES: Camino de la Doncella x Mi Primera Vez
+PT: A Otome Road × a minha primeira experiência
+NT: 乙女ロード = 'Otome Road' (rua de Ikebukuro voltada ao público feminino otaku). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@13 narracao alinh=seq
+JP: アキバを離れてたどりついた先で、赤城からのメールをまたも受信した。
+EN: After struggling to leave Akiba, I received another＿text from Akagi.
+PT: Ao chegar ao destino, longe de Akiba, recebi de novo um e-mail do Akagi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@14 fala id=13095 locutor=赤城 alinh=id
+JP: なあ高坂、あれから瀬菜ちゃんはどうしてる？　俺が気にしてた男の件はどうだ？
+EN: Akagi「Hey Kousaka, how has Sena been since? Anything＿about the guy I mentioned?」
+PT: Escuta, Kousaka, e a Sena-chan, como está? E o caso do cara que me preocupava?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@15 narracao alinh=seq
+JP: 安心してくれ、赤城。＿おまえの妹は、さっきから男の話ばかりしているけど、男の影なんかみじんも感じないぞ。
+EN: Rest easy, Akagi. Your sister's been talking nonstop＿about men earlier, but I didn't even catch a＿glimpse of the guy you're looking for.
+PT: Fique tranquilo, Akagi. A sua irmã só fala de homem faz um tempão, mas não tem sombra de homem nenhum.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@21 fala id=14839 locutor=瀬菜 alinh=id
+JP: はぁい、先輩。ここが俗にいう、乙女ロードです！
+EN: Sena「Okay, Senpai. This is commonly referred to as the＿Maiden Road!」
+PT: Pronto, senpai. Esta é a famosa Otome Road!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@22 narracao alinh=seq
+JP: そうなんです、俺たちはいま池袋にいるんです。
+EN: Yup, we're in Ikebukuro.
+ES: Sí, estamos en Ikebukuro.
+PT: Isso mesmo, a gente está em Ikebukuro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=14840 locutor=瀬菜 alinh=id
+JP: ほらほら、見てください！　アキバに比べれば少ないですけど、ここにも同人ショップがいくつもあるんですよ？
+EN: Sena「Hey, check it out! There isn't a lot compared to＿Akiba, but there are many doujin shops here.」
+PT: Olha, olha! Comparado com Akiba é menos, mas aqui também tem várias lojas de doujin!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 fala id=14173 locutor=京介 alinh=id
+JP: おまえのテンションは、アキバより増してるけどな……
+EN: Kyousuke「You seem way more excited than you were in＿Akiba, though...」
+PT: A sua animação tá ainda maior que em Akiba......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 fala id=14841 locutor=瀬菜 alinh=id
+JP: ふふふ……この辺りのお店の販売ラインナップは、乙女の心をわしづかみにする逸品ばかり……！
+EN: Sena「Fufufu... The stores around here are packed full of＿treasures that grab the hearts of maidens...!」
+PT: Fufufu...... os produtos das lojas daqui são todos preciosidades que arrebatam o coração das donzelas......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 fala id=14842 locutor=瀬菜 alinh=id
+JP: ＲＰＧでたとえるなら、魔法使いの集まる街に世界中の魔法アイテムが集められているとか、そういう感じです！＿ゴールド貯めて買い集めないとウヒョーゥ
+EN: Sena「If this were an RPG, this would be the city where＿all the magicians gather to buy magical items!＿Gotta save up your gold and buy in bulk, uhyuu!」
+PT: Comparando com um RPG, é tipo uma cidade de magos onde juntaram itens mágicos do mundo inteiro! Tenho que juntar ouro e comprar tudo, uhuuu!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 fala id=14174 locutor=京介 alinh=id
+JP: これが魔法だとしたら、俺には全部、黒魔法にしか見えないぜ……
+EN: Kyousuke「If this is all magic, I only see black magic here...」
+ES: 「Si esto es todo magia, solo veo magia negra aquí...」
+PT: Se isso é magia, pra mim tudo parece magia negra......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 fala id=14843 locutor=瀬菜 alinh=id
+JP: ここにもし五更さんがいたら、『腐臭が酷いわ……これは《死人遣い：ネクロマンシー》の《饗宴：きょうえん》と言った方が正しいわね……』とか言いますよきっと！
+EN: Sena「If Gokou-san was here she'd definitely say＿something like, "What an atrocious rotten smell... this＿must be the symposium of necromancy...!"」
+PT: Se a Gokou-san estivesse aqui, ia dizer com certeza: "Que fedor de podridão...... seria mais correto chamar isto de banquete de necromancia......"!
+NT: 《死人遣い：ネクロマンシー》《饗宴：きょうえん》 → 'banquete de necromancia'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@41 narracao alinh=seq
+JP: ダメだこいつ、テンション上がりすぎて皮肉すら通用しねえ。
+EN: This girl's out of control, she's getting so worked up＿that she's being sarcastic.
+PT: Não tem jeito, ela tá tão empolgada que nem ironia funciona.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@42 fala id=14175 locutor=京介 alinh=id
+JP: あ……あのさ。俺、そろそろ疲れちゃったんだけど、＿おまえはどうだ？　アキバからずっと歩きっぱなしだし、休みたいだろ？
+EN: Kyousuke「H... Hey, I'm getting tired, how about you? We've＿been walking the entire time since Akiba. Wanna＿take a break?」
+PT: É...... escuta. Eu já tô ficando cansado, e você? A gente tá andando desde Akiba, você deve querer descansar, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@44 fala id=14844 locutor=瀬菜 alinh=id
+JP: あたしはそれほど疲れてはいないですけど……。お昼もまだですし、なにか食べます？
+EN: Sena「I'm still good to go, but... we haven't had lunch yet,＿wanna get something to eat?」
+PT: Eu nem tô tão cansada...... Mas ainda não almoçamos, quer comer alguma coisa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 fala id=14176 locutor=京介 alinh=id
+JP: そうそう！　飯でも食って休憩入れようぜ？
+EN: Kyousuke「Yeah, sure! Let's take a break and eat.」
+ES: 「Sí, claro! Tomemos un descanso y comamos.」
+PT: Isso, isso! Vamos comer e descansar um pouco?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 fala id=14845 locutor=瀬菜 alinh=id
+JP: では、そうしましょう！
+EN: Sena「Then, let's do that!」
+ES: 「Entonces, hagámoslo!」
+PT: Então, vamos!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@48 narracao alinh=seq
+JP: ふう、これでインターバル挟んで、瀬菜のテンションを落ち着かせられれば、いくらか楽になるだろう……と、思っていた。
+EN: Phew, I managed to buy some time for her to＿calm down and make my life easier in the process.＿Or so I thought.
+PT: Ufa, se der uma pausa e a Sena se acalmar um pouco, vai ficar mais fácil...... era o que eu pensava.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@54 fala id=14846 locutor=瀬菜 alinh=id
+JP: おすすめのお店があるんです、ここです♪
+EN: Sena「I recommend this place♪」
+ES: 「Recomiendo este lugar♪」
+PT: Tem um lugar que eu recomendo, é aqui♪
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@66 fala id=15196 locutor=執事 alinh=id
+JP: お帰りなさいませ、お嬢様、ご主人様
+EN: Butler「Welcome back, M'lady, M'lord.」
+ES: 「Bienvenidos de vuelta, Milady, Milord.」
+PT: Bem-vindos de volta, senhorita, senhor.
+NT: 執事喫茶 = café de mordomos (versão feminina do maid café). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@67 narracao alinh=seq
+JP: ──執事喫茶かああっ！！
+EN: -It's a butler café!!
+ES: -Es una cafetería de mayordomos!!
+PT: — Um café de mordomos!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 narracao alinh=seq
+JP: そうだ、気づいてしかるべきだった。＿アキバで桐乃たちと当たり前にメイド喫茶に入るように、池袋にはこういう場所があったんだった……！
+EN: Yeah, should've noticed. There's that maid café in＿Akiba that Kirino and her group patronized, of＿course such a place would exist in Ikebukuro too...!
+PT: Isso, eu devia ter percebido. Assim como em Akiba a gente entra num maid café com a Kirino e o pessoal, em Ikebukuro existe esse tipo de lugar......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 narracao alinh=seq
+JP: 席についた俺が肩を落としていると、瀬菜が神妙な表情で話しかけてくる。
+EN: Dropping my shoulders while taking my seat, Sena＿made a meek expression and spoke.
+PT: Quando sentei, desanimado, a Sena falou comigo com uma expressão séria.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@71 fala id=14847 locutor=瀬菜 alinh=id
+JP: 先輩、気をつけてくださいね
+EN: Sena「Senpai, please be careful.」
+ES: 「Senpai, por favor ten cuidado.」
+PT: Senpai, toma cuidado, tá?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@72 fala id=14177 locutor=京介 alinh=id
+JP: ……気をつける……？
+EN: Kyousuke「Be careful of...?」
+ES: 「Cuidado de...?」
+PT: ......Cuidado......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=14178 locutor=京介 alinh=id
+JP: ああ、そうか。執事喫茶の常識みてーなもんがあるのか。やっちゃマズイようなこととか、何かあるのか？
+EN: Kyousuke「Ah, right. There has to be some etiquette for a＿butler café. Stuff that I shouldn't do, anything like＿that?」
+PT: Ah, é. Deve ter umas regras de etiqueta de café de mordomos. Tem coisa que não pode fazer?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@74 fala id=14848 locutor=瀬菜 alinh=id
+JP: 違いますよ、そういうことじゃないです
+EN: Sena「No, nothing like that.」
+ES: 「No, nada de eso.」
+PT: Não é isso, não é nada disso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 fala id=14849 locutor=瀬菜 alinh=id
+JP: ここには素敵な執事さんがいっぱいいるので、恋に落ちないように気をつけてくださいってことですよ
+EN: Sena「There are many fantastic butlers here, so be＿careful not to fall in love with one.」
+PT: Aqui tem um monte de mordomos lindos; é pra tomar cuidado pra não se apaixonar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 fala id=14179 locutor=京介 alinh=id
+JP: ｛150：落ちるかあ！！｝
+EN: Kyousuke「｛150：Like heck I will!!｝」
+ES: 「｛150：Como si lo haría!!｝」
+PT: Não vou me apaixonar!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@77 fala id=14850 locutor=瀬菜 alinh=id
+JP: そうですかあ？　だって入店するなり、先輩ったら執事さんたちのことチラチラ見てばかりだから……
+EN: Sena「Oh really? When we entered, you kept stealing＿glances at them...」
+PT: Será? É que, mal entrou, o senpai ficou só olhando de rabo de olho pros mordomos......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@78 fala id=14180 locutor=京介 alinh=id
+JP: こういうところ来たことねーから、物珍しくて眺めてたんだよ！
+EN: Kyousuke「I've never been to a place like this, I stared out of＿curiosity!」
+PT: Eu nunca vim num lugar desses, tava olhando por curiosidade!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@79 narracao alinh=seq
+JP: 内装が凝ってるなーとか、普通の感想すら俺は持つことが許されないのか？
+EN: It's natural to be distracted by the sights of such＿an elaborate design. I can't even have that?
+PT: Nem um comentário normal, tipo "que decoração caprichada", eu posso ter?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@80 fala id=14181 locutor=京介 alinh=id
+JP: おまえは、男が二人以上いたらその二人をくっつけないと気がすまねーのか……？
+EN: Kyousuke「Do you always have this irresistible urge of pairing＿people up whenever you see two or more guys＿together...?」
+PT: Você não sossega enquanto não juntar dois homens quando tem mais de um por perto......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 fala id=14851 locutor=瀬菜 alinh=id
+JP: そんなことありません、あたしは対象が無機物だろうが記号だろうが概念だろうが、等しくカップリングして萌えられます！
+EN: Sena「Not at all, it doesn't matter if the target is inorganic,＿represented by symbols, or even a general concept,＿I get off by equally pairing them up!」
+PT: Não é verdade; eu consigo shippar e me empolgar do mesmo jeito com objetos, símbolos ou conceitos!
+NT: カップリング → 'shippar' (juntar personagens como casal). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@82 fala id=14182 locutor=京介 alinh=id
+JP: 胸を張って言うことじゃねえぞ？
+EN: Kyousuke「That isn't something to say while puffing your chest＿out with pride.」
+PT: Isso não é coisa de se dizer de peito estufado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@83 narracao alinh=seq
+JP: でけえ胸を自信満々にぶるんぶるん震わせやがって。＿ドヤ顔でなに言ってんだ！
+EN: Puffing out that massive chest while acting so＿smug. What are you saying with that triumphant＿look?!
+PT: Fica aí balançando esses peitões com toda a confiança do mundo. O que ela pensa que está dizendo com essa cara de superioridade?!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@84 fala id=14852 locutor=瀬菜 alinh=id
+JP: それに、先輩を誰かとカップリングせざるを得ないのは、あたしのせいじゃなくて、先輩のせいなんですよ？
+EN: Sena「Besides, the fact that I have to pair you with＿someone is your fault, not mine.」
+PT: E, se eu não tenho como não shippar o senpai com alguém, a culpa não é minha, é sua, sabia?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 fala id=14183 locutor=京介 alinh=id
+JP: は？
+EN: Kyousuke「Huh?」
+ES: 「Eh?」
+PT: Hein?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=14853 locutor=瀬菜 alinh=id
+JP: あんまりにも先輩が受け受けしいオーラを放っているものだから……。目を離せないんですよ……っ
+EN: Sena「You release an aura that's begging to be＿dominated so... I just can't take my eyes off you...」
+PT: O senpai solta uma aura de uke tão forte...... que não dá pra tirar os olhos......
+NT: 受け (uke) = o papel 'passivo' no BL; 受け受けしい = 'com aura de uke'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@87 narracao alinh=seq
+JP: 『受け受けしい』とか、なんだか良くわかんねー単語が出てきたぞ。＿真壁くんみたいになるのが怖いから聞かないけど。
+EN: I don't understand the "begging to be dominated"＿part. But since it's scary to think that I might end＿up like Makabe-kun, I won't ask.
+PT: Apareceu uma palavra que eu não entendo, "aura de uke". Mas tenho medo de ficar como o Makabe-kun, então não pergunto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@88 fala id=14854 locutor=瀬菜 alinh=id
+JP: 周りのお客さんだって、ホラ。もう既に先輩と執事さんで脳《内ＳＳを：ショートストーリー》何本か作り始めてらっしゃる様子のお姉さま方がいっぱい……
+EN: Sena「Just look at the customers around you, see?＿Everyone's already writing short stories in their＿head about you and a butler...」
+PT: As clientes em volta, olha. Tem um monte de moças que parecem já estar criando umas historinhas na cabeça com o senpai e os mordomos......
+NT: 《内ＳＳを：ショートストーリー》 → 'historinhas'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 fala id=15198 locutor=女性Ａ alinh=id
+JP: ちょっと、あの男の子の｛125：受け｝オーラ、すごくない？　なんていうか、逸材……
+EN: Woman A「Hey, isn't he giving a great ｛125：bottom｝ aura?＿It's almost like a talent...」
+PT: Ei, a aura de uke daquele garoto não é demais? Como posso dizer, um talento......
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@92 fala id=15201 locutor=女性Ｂ alinh=id
+JP: 初めての執事喫茶に来たものの、裏のマナーを教え込まれて｛125：調教｝されるっていう設定とかイケそう……！
+EN: Woman B「A story about him coming here for the＿first time and a butler giving him a＿private ｛125：training｝ might work...!」
+PT: Uma história onde ele vem a um café de mordomos pela primeira vez, mas acaba sendo treinado nos bastidores para aprender as etiquetas... acho que isso funcionaria...!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@93 fala id=15204 locutor=女性Ｃ alinh=id
+JP: いいかもッ！！　受けの容姿は平凡ってところが、逆に萌える……ッ
+EN: Woman C「Sounds great!! His appearance is pretty normal for＿a bottom but, that makes it better...」
+PT: Pode ser! O uke ter aparência comum é justamente o que dá mais encanto......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@94 fala id=14184 locutor=京介 alinh=id
+JP: ｛125：こ、この場所怖い！｝　俺が入ってきてはいけない空間だった気がする！
+EN: Kyousuke「｛125：Th-This place is scary!｝ I feel like I should＿have never entered here!」
+PT: E-este lugar dá medo! Sinto que eu não devia ter entrado neste espaço!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@95 fala id=14185 locutor=京介 alinh=id
+JP: お、おいアンタ。適当に飯食って出て行くから、なんか出してくれ！
+EN: Kyousuke「H-Hey, you. Bring me something to eat so I can＿leave!」
+PT: E-ei, você. Vou comer qualquer coisa e ir embora, me traz alguma coisa!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 fala id=14855 locutor=瀬菜 alinh=id
+JP: アンタじゃダメですよ先輩！　ここは『おい君』、とか言ってくれないと
+EN: Sena「You can't say "you!" you have to say "Hey, boy." or＿something like that.」
+PT: "Você" não pode, senpai! Aqui tem que dizer "ó, meu caro" ou algo assim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 fala id=14186 locutor=京介 alinh=id
+JP: ええっ！？　……お、『おい君』……えーと、おまかせで頼む
+EN: Kyousuke「Huh!? ...H-Hey, boy... Um, I leave it to you.」
+ES: 「Eh!? ...O-Oye, muchacho... Um, te lo dejo a ti.」
+PT: Hã!? ......Ó, "ó, meu caro"...... hã, o que você recomendar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@98 fala id=15197 locutor=執事 alinh=id
+JP: かしこまりました。それではメニューをお下げしま……
+EN: Butler「Certainly. Here is our menu...」
+ES: 「Ciertamente. Aquí está nuestro menú...」
+PT: Pois não. Então vou recolher o cardápio......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@102 fala id=14187 locutor=京介 alinh=id
+JP: あ……
+EN: Kyousuke「Ah...」
+ES: 「Ah...」
+PT: Ah......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@103 narracao alinh=seq
+JP: 落としたメニューを拾おうと屈んだところで、執事のおにいさんと手がぶつかって──
+EN: When I leaned over to get the menu dropped by＿the butler, our hands touched-
+PT: Quando me abaixei pra pegar o cardápio que caiu, a minha mão bateu na do mordomo—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@107 fala id=15199 locutor=女性Ａ alinh=id
+JP: ｛125：フラグキタコレ！　はじめてのふれあいキターーーーーー！！｝
+EN: Woman A「｛125：The flag has arrived! Their first contact＿with each other-----!!｝」
+PT: Chegou a flag! O primeiro toque chegooou!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@108 fala id=15202 locutor=女性Ｂ alinh=id
+JP: 間違いないわね。あれは誘い受の常套手段……
+EN: Woman B「No doubt about it. That's the bottom's usual mating＿call...」
+PT: Sem dúvida. Aquele é o truque clássico do uke que provoca......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@109 fala id=15205 locutor=女性Ｃ alinh=id
+JP: この短い間に口実を作るなんて……恐ろしい子……
+EN: Woman C「Making an excuse this quickly... what a fearsome kid...」
+ES: 「Haciendo una excusa así de rápido... qué niño temible...」
+PT: Criar um pretexto em tão pouco tempo...... que menino assustador......
+NT: 恐ろしい子 = paródia de 'Garasu no Kamen' → 'que menino assustador'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@113 fala id=14856 locutor=瀬菜 alinh=id
+JP: ｛120：ちょちょちょ、落ちたメニュー拾おうとして、ててて＿手が触れ合ってるじゃないですカァー！！？｝
+EN: Sena「｛120：W-W-Wait, trying to pick up a dropped＿menu, th-th-th-then their hands touched!!?｝」
+PT: Ei-ei-ei, foi pegar o cardápio e as m-m-mãos se tocaram, não foi!!?
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@114 fala id=14857 locutor=瀬菜 alinh=id
+JP: ｛120：ちょおっとお兄ちゃん、こんなとこで先輩が浮気してるゥー！！｝
+EN: Sena「｛120：H-Hey, if you're doing this, then aren't you＿cheating on Onii-chan!?!｝」
+PT: Mano, o senpai tá te traindo aqui!!
+NT: Fala da Sena para o irmão ausente ('o senpai está te traindo'). | Claude: revisada e integrada 2026-11-04 | A6 06/12 (importação oficial): alteração editorial F13 M2 (troca condicionada) | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@115 fala id=14188 locutor=京介 alinh=id
+JP: 指が触れたぐらいで大騒ぎすんな！
+EN: Kyousuke「You're making too much out of just fingers＿touching!」
+PT: Não faz escândalo por causa de um encostar de dedo!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@116 narracao alinh=seq
+JP: な、なんなのこれ、瀬菜はともかくなんで回りの人たちまでヒソヒソしてんの！？
+EN: W-What's with this, putting Sena aside, why is＿everyone around us whispering!?
+PT: O-o que é isso? A Sena, tudo bem, mas por que até as pessoas em volta tão cochichando!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@119 fala id=15200 locutor=女性Ａ alinh=id
+JP: すごいわ……彼氏がいるのにあの手管なのね……
+EN: Woman A「Wow... He has a boyfriend, yet he's using such＿devious tactics...」
+PT: Incrível...... mesmo tendo namorado, que lábia......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@120 fala id=15203 locutor=女性Ｂ alinh=id
+JP: ふれあいがやがてお知り合いに、そして身体の繋がりにっ……！！
+EN: Woman B「Touching each other, then connecting with their＿bodies...!!」
+PT: Um toque que vira amizade, e depois... uma conexão entre os corpos...!!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@121 fala id=15206 locutor=女性Ｃ alinh=id
+JP: やっぱり私達の目に狂いはなかったわ！
+EN: Woman C「I knew our eyes didn't deceive us!」
+ES: 「Sabía que nuestros ojos no nos engañaron!」
+PT: No fim, a gente não estava errada!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@122 fala id=14189 locutor=京介 alinh=id
+JP: お、俺は……どうしたらいいんだ……っ！
+EN: Kyousuke「W-What... should I do...!」
+ES: 「Q-Qué... debería hacer...!」
+PT: O-o que...... eu faço......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@135 narracao alinh=seq
+JP: ──それから先のことは、あまり良く覚えていない。
+EN: -After that, I don't remember much about what＿happened.
+PT: — Do que veio depois, não lembro muito bem.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@137 narracao alinh=seq
+JP: たぶん俺は、抵抗するのもツッコミを入れるのもあきらめて、おとなしく執事喫茶で飯を食っていたような気がする。
+EN: I probably gave up resisting and just quietly ate a＿meal there.
+PT: Acho que desisti de resistir e de retrucar, e comi quietinho no café de mordomos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@145 narracao alinh=seq
+JP: 俺と執事を並べてキャーキャー言うお姉さんたちに囲まれていたような、そんな気もする。
+EN: There's also the feeling of being surrounded by a＿bunch of elder sisters going nuts over me and the＿butler.
+PT: Também tenho a impressão de estar cercado de moças gritando ao me ver ao lado do mordomo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@146 narracao alinh=seq
+JP: 二人で並んで写真を、とか言われたような気もするが、もうすでに俺の意識は遠いものになっていた……。
+EN: I vaguely remember people asking for a photo of＿me with the butler, but my consciousness was＿already far gone at that point...
+PT: Acho que até pediram pra tirarmos foto juntos, mas a minha consciência já estava longe......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@148 narracao alinh=seq
+JP: とにかく取材もとい俺のＢＬ勉強会は、これにて終了となったのだった。
+EN: Anyway, the data collection, or rather the BL＿research session, was over.
+PT: Enfim, a pesquisa de campo, ou melhor, a minha aula de BL terminou assim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@149 narracao alinh=seq
+JP: ……………………ものすっごく、疲れた。
+EN: ......Man, I'm exhausted.
+ES: ......Hombre, estoy agotado.
+PT: ............................Cansei demais.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

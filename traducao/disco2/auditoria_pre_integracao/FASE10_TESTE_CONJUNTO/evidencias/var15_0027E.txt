@@ -1,0 +1,22 @@
+Fala #35 (_GSEN_0027E@15): por que não foi alcançada no jogo (somente leitura da ISO conjunta)
+
+  @10 tipo 100  Pensando agora, talvez aquele tenha sido o auge＿da minha relação com a Sena.
+  @11 tipo 1 (condicional: variável 15, valor 4)  20000000010001000000000000000f0000000400000002000000020000000000
+  @12 tipo 702 → salta para 15  10000000be020f000000000000000000
+  @13 tipo 100  No fim das contas, a contagem regressiva dos peitos＿continuou parada. Desde então, não con
+  @14 tipo 702 → salta para 16  10000000be0210000000000000000000
+  @15 tipo 100  No fim das contas, a contagem regressiva dos peitos＿continuou parada. Desde então, não con
+  @16 tipo 100  E o meu presente é......
+
+Condicionais sobre a variável 15 em todo o Disco 2:
+  _GSEN_0018A@310: 20000000010001000000000000000f0000000000000002000000020000000000
+  _GSEN_0025A@325: 20000000010001000000000000000f0000000200000002000000010000000000
+  _GSEN_0027E@11: 20000000010001000000000000000f0000000400000002000000020000000000
+
+Gravador da variável 15: nenhum bloco de script identificado (busca por campo +14 = 15 em blocos que não são
+condicionais só encontrou efeitos 400/1500, que não são variáveis). A contagem é provavelmente atualizada por eventos
+anteriores da rota (contagem regressiva dos peitos) ou pelo próprio motor.
+
+Rota real _GSEN_0024A_C1_cadeia_0024A_0025A_0027E: trilha em _GSEN_0027E = [1, 10, 13, 16, 19] → ramo @13 (#34); @15 (#35) não percorrido
+
+Rota real _GSEN_0024A_C2_cadeia_RT_0024A_0025A_0027E: trilha em _GSEN_0027E = [1, 10, 13, 16, 19] → ramo @13 (#34); @15 (#35) não percorrido

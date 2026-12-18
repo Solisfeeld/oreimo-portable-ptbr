@@ -1,0 +1,762 @@
+# CENA DSAO_0053T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・作戦実行の成否報告でござる
+EN: Saori Route ・ Plan Execution Report
+HB: Rota Saori ・ Relatório de Execução do Plano
+ES: Ruta de Saori · Informe De Ejecución Del Plan
+PT: Rota Saori · Do relatório sobre o resultado da operação
+ST: ok
+
+@31 fala id=13235 locutor=京介 alinh=id
+JP: ……沙織。おまえの気持ちはよくわかった
+EN: Kyousuke「Saori. I understand how you feel.」
+HB: Kyousuke「Saori. Eu entendo como você se sente.」
+ES: 「Saori. Entiendo cómo te sientes.」
+PT: ......Saori. Entendi bem o que você sente.
+ST: ok
+
+@35 fala id=17516 locutor=沙織 alinh=id
+JP: 京介氏？
+EN: Saori「Kyousuke-shi?」
+HB: Saori「Kyousuke-shi?」
+ES: 「¿Kyousuke-shi?」
+PT: Kyousuke-shi?
+ST: ok
+
+@36 fala id=13236 locutor=京介 alinh=id
+JP: こうなったら、もうなりふり構ってられん。婚約を解消してもらえ
+EN: Kyousuke「Now that it's come to this, I no longer care about＿appearances. I'll have you cancel this engagement.」
+HB: Kyousuke「Agora que chegamos a isso, não me importo mais com＿as aparências. Farei com que cancele este noivado.
+ES: 「Ya que hemos llegado a esto, ya no me importan＿las apariencias. Haré que canceles este compromiso.」
+PT: Chegando a esse ponto, não dá mais pra se preocupar com as aparências. Pede pra desfazer o noivado.
+ST: ok
+
+@42 fala id=17517 locutor=沙織 alinh=id
+JP: こ、こ、こ──婚約解消！？
+EN: Saori「C-C-Cancel the engagement?」
+HB: Saori「C-C-Cancelar o noivado?」
+ES: 「¿C-C-Cancelar el compromiso?」
+PT: D-d-d— desfazer o noivado!?
+ST: ok
+
+@44 fala id=13237 locutor=京介 alinh=id
+JP: そうだ。簡単なことだろ？
+EN: Kyousuke「Exactly. That's an easy thing to do!」
+HB: Kyousuke「Exatamente. Isso é uma coisa fácil de fazer!」
+ES: 「Exactamente. ¡Eso es algo fácil de hacer!」
+PT: Isso. É simples, não é?
+ST: ok
+
+@45 fala id=13238 locutor=京介 alinh=id
+JP: おまえがオタクを辞めることは無くなるし、結婚もしなくてよくなる──
+EN: Kyousuke「You won't give up on being an otaku, and you won't＿have to marry.」
+HB: Kyousuke「Você não vai desistir de ser uma otaku e não vai＿precisar se casar.」
+ES: 「No renunciarás a ser otaku, y no tendrás que casarte.」
+PT: Você não vai precisar deixar de ser otaku, nem vai precisar casar—
+ST: ok
+
+@46 fala id=13239 locutor=京介 alinh=id
+JP: まさに一石二鳥だ
+EN: Kyousuke「You'll be killing two birds with one stone.」
+HB: Kyousuke「Você estará matando dois coelhos com uma＿cajadada só.」
+ES: 「Matarás dos pájaros de un tiro.」
+PT: é matar dois coelhos com uma cajadada só.
+ST: ok
+
+@50 fala id=17518 locutor=沙織 alinh=id
+JP: しかしそんなこと、そんなこと拙者にできるはずがないでござる！
+EN: Saori「However it's not, it's not something that I can do!」
+HB: Saori「No entanto, não é, não é algo que eu possa fazer!」
+ES: 「Sin embargo, no es, ¡no es algo que yo pueda hacer!」
+PT: Mas uma coisa dessas... uma coisa dessas esta humilde pessoa não teria como fazer!
+ST: ok
+
+@53 fala id=13240 locutor=京介 alinh=id
+JP: なんでそうやって及び腰なんだよ？
+EN: Kyousuke「Why are you wavering about that?!」
+HB: Kyousuke「Por que você está hesitando sobre isso?!」
+ES: 「¡¿Por qué estás dudando sobre eso?!」
+PT: Por que você tá sempre recuando desse jeito?
+ST: ok
+
+@54 fala id=13241 locutor=京介 alinh=id
+JP: できるとかできないとか、勝手に決めつけんなよ
+EN: Kyousuke「Don't just decide by yourself whether you can do it＿or not!」
+HB: Kyousuke「Não decida sozinho se você pode fazer isso ou não!」
+ES: 「¡No decidas tú mismo si puedes hacerlo o no!」
+PT: Não decide sozinha se consegue ou não.
+ST: ok
+
+@59 fala id=17519 locutor=沙織 alinh=id
+JP: ……京介氏に言われると、できるような気がしてくるから不思議でござるな
+EN: Saori「It's strange, when you're the one saying it, it feels＿like I can do it...」
+HB: Saori「É estranho, quando é você quem diz, parece que eu＿consigo...」
+ES: 「Es extraño, cuando eres tú quien lo dice, siento que puedo＿hacerlo...」
+PT: ......É curioso: quando Kyousuke-shi diz, parece que consigo.
+ST: ok
+
+@64 fala id=17520 locutor=沙織 alinh=id
+JP: ですが……ですが！
+EN: Saori「But... But!」
+HB: Saori「Mas, mas!」
+ES: 「Pero... ¡Pero!」
+PT: Porém... porém!
+ST: ok
+
+@69 fala id=13242 locutor=京介 alinh=id
+JP: そうは言うけど、沙織さ──
+EN: Kyousuke「You say so, but Saori-」
+HB: Kyousuke「Você diz isso, mas Saori-」
+ES: 「Tú lo dices, pero Saori-」
+PT: Você diz isso, mas, Saori—
+ST: ok
+
+@74 fala id=17521 locutor=沙織 alinh=id
+JP: 無理無理無理無理！　ゼッタイ無理でござる！
+EN: Saori「NOWAYNOWAYNOWAYNOWAY! It's totally＿impossible!」
+HB: Saori「SEMCHANCESEMCHANCESEMCHANCESEMCHANCE! É totalmente＿impossível!」
+ES: 「¡NOESNOESNOESNOES! ¡Es totalmente imposible!」
+PT: Impossível, impossível, impossível, impossível! Totalmente impossível!
+ST: ok
+
+@77 fala id=17522 locutor=沙織 alinh=id
+JP: 京介氏は、事の重大さに気付いておられないのです！
+EN: Saori「Kyousuke-shi doesn't realize the gravity of the＿situation!」
+HB: Saori「Kyousuke-shi não percebe a gravidade da situação!」
+ES: 「¡Kyousuke-shi no se da cuenta de la gravedad de＿la situación!」
+PT: Kyousuke-shi não percebe a gravidade da situação!
+ST: ok
+
+@80 fala id=13243 locutor=京介 alinh=id
+JP: そんなムキになって否定しなくてもいいだろ？
+EN: Kyousuke「You don't have to refute that so frantically!」
+HB: Kyousuke「Você não precisa refutar isso tão freneticamente!」
+ES: 「¡No tienes que refutar eso tan frenéticamente!」
+PT: Não precisa negar toda exaltada assim, né?
+ST: ok
+
+@85 fala id=17523 locutor=沙織 alinh=id
+JP: 京介氏はわかってないのでござる
+EN: Saori「Kyousuke-shi does not understand!」
+HB: Saori「Kyousuke-shi não entende!」
+ES: 「¡Kyousuke-shi no entiende!」
+PT: Kyousuke-shi não entende.
+ST: ok
+
+@90 fala id=17524 locutor=沙織 alinh=id
+JP: 婚約解消という事態の重み……。それがなにを意味しているか、ちっともわかっていらっしゃらぬ！
+EN: Saori「The weight behind an engagement's cancellation...＿Thou hath no idea whatsoever of the implications!」
+HB: Saori「O peso por trás do cancelamento de um noivado...＿Você não tem idéia das implicações!」
+ES: 「El peso detrás de la cancelación de un compromiso... ¡No＿tienes ni la más remota idea de las implicaciones!」
+PT: O peso de desfazer um noivado... Não faz a menor ideia do que isso significa!
+ST: ok
+
+@93 fala id=13244 locutor=京介 alinh=id
+JP: 婚約の解消だろ？　結婚するのを帳消しにするってことじゃねえか
+EN: Kyousuke「Cancelling the engagement? It means writing off＿the marriage.」
+HB: Kyousuke「Cancelar o noivado? Significa anular o casamento.」
+ES: 「¿Cancelar el compromiso? Significa anular el matrimonio.」
+PT: Desfazer o noivado, ué. Não é cancelar o casamento?
+ST: ok
+
+@99 fala id=17525 locutor=沙織 alinh=id
+JP: 違うのです……違うのですよ、京介氏……
+EN: Saori「It's not... That's not it, Kyousuke-shi...」
+HB: Saori「Não é... Não é isso, Kyousuke-shi...」
+ES: 「No es... Eso no es, Kyousuke-shi...」
+PT: Não é... não é isso, Kyousuke-shi...
+ST: ok
+
+@102 fala id=17526 locutor=沙織 alinh=id
+JP: そんな簡単な話じゃないのでござる……
+EN: Saori「It's not such a simple matter...」
+HB: Saori「Não é uma questão tão simples...」
+ES: 「No es un asunto tan simple...」
+PT: Não é algo tão simples...
+ST: ok
+
+@103 fala id=13245 locutor=京介 alinh=id
+JP: 沙織……
+EN: Kyousuke「Saori...」
+HB: Kyousuke「Saori...」
+ES: 「Saori...」
+PT: Saori...
+NT: reaproveitado de BKIR_0107A@102
+ST: ok
+
+@107 fala id=17527 locutor=沙織 alinh=id
+JP: 拙者だけの問題ではござらんのです……
+EN: Saori「It doth not concern me only.」
+HB: Saori「Isso não diz respeito apenas a mim.」
+ES: 「No me concierne solo a mí.」
+PT: Não é um problema só desta humilde pessoa...
+ST: ok
+
+@112 fala id=17528 locutor=沙織 alinh=id
+JP: 両家の問題だから、拙者一人の我を貫くわけにはいきません
+EN: Saori「Since it implicate both families, it is not something I＿can do on my own accord.」
+HB: Saori「Uma vez que envolve ambas as famílias, não é algo＿que eu possa fazer por conta própria.」
+ES: 「Ya que implica a ambas familias, no es algo que pueda＿hacer por mi propia voluntad.」
+PT: É um problema entre as duas famílias; não posso impor a minha vontade sozinha.
+ST: ok
+
+@113 fala id=13246 locutor=京介 alinh=id
+JP: そ、そうだよな
+EN: Kyousuke「I-I guess so...」
+HB: Kyousuke「E-Eu acho que sim...」
+ES: 「S-Supongo que es cierto...」
+PT: É-é, verdade.
+ST: ok
+
+@117 fala id=17529 locutor=沙織 alinh=id
+JP: ……拙者とて、この話が無くなれば……と思わなかったわけではありません
+EN: Saori「Even if I cannot say that what you're saying hasn't＿crossed my mind...」
+HB: Saori「Mesmo que eu não possa dizer que o que você está＿dizendo não me passou pela cabeça...」
+ES: 「Incluso si no puedo decir que lo que dices no ha cruzado＿por mi mente...」
+PT: ......Não é que esta humilde pessoa nunca tenha pensado: se esse compromisso deixasse de existir...
+ST: ok
+
+@122 fala id=17530 locutor=沙織 alinh=id
+JP: しかし、一人の娘がワガママを言って許される世界では無いのでござる
+EN: Saori「However, it isn't a world where a single girl can act＿selfishly and get away with it...」
+HB: Saori「Entretanto, não é um mundo onde uma única garota＿possa agir de forma egoísta e sair impune...」
+ES: 「Sin embargo, no es un mundo donde una sola chica pueda＿actuar egoístamente y salirse con la suya...」
+PT: Porém, não é um mundo onde uma filha possa fazer caprichos e ser perdoada.
+ST: ok
+
+@124 fala id=17531 locutor=沙織 alinh=id
+JP: ですから、今まで婚約解消の話はしなかったのですぞ
+EN: Saori「That's why, consider that all this talk about an＿engagement cancellation hasn't happened.」
+HB: Saori「Por isso, considere que toda essa conversa sobre＿cancelamento de noivado não aconteceu.」
+ES: 「Por eso, considera que toda esta charla sobre cancelar＿el compromiso no ha pasado.」
+PT: Por isso, até agora, não toquei no assunto de desfazer o noivado.
+ST: ok
+
+@125 narracao id=8272 alinh=id
+JP: そっか、こいつも今日まで色々我慢してたんだな……
+EN: I see, she endured quite a bit by herself.
+HB: Entendo, ela suportou um pouco sozinha.
+ES: Ya veo, ella soportó bastante por sí sola.
+PT: Entendi, ela também vinha aguentando muita coisa até hoje...
+ST: ok
+
+@126 narracao id=8273 alinh=id
+JP: それを俺はいとも簡単に口にして……。あーくそっ、失敗した……！
+EN: And I made mockery of it with my words... Gah,＿dammit, I failed...!
+HB: E eu zombava disso com minhas palavras...＿Nossa, caramba, eu falhei...!
+ES: Y yo me burlé de eso con mis palabras... Gah, maldición, fallé...!
+PT: E eu falei aquilo assim, sem mais nem menos... Ah, droga, vacilei...!
+ST: ok
+
+@130 narracao id=8275 alinh=id
+JP: ……そうだ。こいつだって色々と考えがあって、結婚を受け入れたんだからな
+EN: That's right... She lengthily considered it, and＿accepted this marriage.
+HB: É isso mesmo ... Ela considerou longamente＿e aceitou este casamento.
+ES: Así es... Ella lo consideró largamente, y aceptó este matrimonio.
+PT: ......É mesmo. Ela também pensou muito antes de aceitar o casamento.
+ST: ok
+
+@131 narracao id=8276 alinh=id
+JP: 部外者の俺が、易々と口に出すことじゃ無かったのかも……
+EN: It probably was difficult for her to talk about it to＿me, an outsider.
+HB: Provavelmente foi difícil para ela falar sobre＿isso comigo, um estranho.
+ES: Probablemente le fue difícil hablar de eso conmigo, un extraño.
+PT: Talvez não fosse coisa pra eu, que sou de fora, ficar falando assim, tão fácil...
+ST: ok
+
+@136 fala id=17532 locutor=沙織 alinh=id
+JP: 京介氏、聞いているでござるか？
+EN: Saori「Kyousuke-shi? Are you listening?」
+HB: Saori「Kyousuke-shi? Você está ouvindo?」
+ES: 「¿Kyousuke-shi? ¿Me estás escuchando?」
+PT: Kyousuke-shi, está ouvindo?
+ST: ok
+
+@137 fala id=13247 locutor=京介 alinh=id
+JP: あ、ああ……。もちろんだ
+EN: Kyousuke「Ah, yeah... Of course.」
+HB: Kyousuke「Ah, sim... Claro.」
+ES: 「Ah, sí... Por supuesto.」
+PT: A-ah... claro.
+ST: ok
+
+@138 fala id=13248 locutor=京介 alinh=id
+JP: 婚約の解消がどんだけ大変かはわかってるつもりだ。両家の問題だから、色々あるんだろ？
+EN: Kyousuke「I know just how grave an engagement cancellation＿is. It implicates both families after all.」
+HB: Kyousuke「Eu sei o quão grave é o cancelamento de um noivado.＿Afinal, envolve ambas as famílias.」
+ES: 「Sé lo grave que es cancelar un compromiso. Implica＿a ambas familias después de todo.」
+PT: Acho que entendo o quanto é complicado desfazer um noivado. É um problema entre as duas famílias, tem muita coisa envolvida, né?
+ST: ok
+
+@142 fala id=17533 locutor=沙織 alinh=id
+JP: おお！？　さすが、京介氏！
+EN: Saori「Oooh! As expected from Kyousuke-shi!」
+HB: Saori「Oooh! Como esperado de Kyousuke-shi!」
+ES: 「¡Oooh! ¡Como era de esperarse de Kyousuke-shi!」
+PT: Oh!? Como esperado de Kyousuke-shi!
+ST: ok
+
+@146 fala id=17534 locutor=沙織 alinh=id
+JP: 拙者のことをそこまで理解していてくださったとは……いやはやおみそれいりました
+EN: Saori「That you understand this much about me...! How is＿it that I failed to be aware of this?」
+HB: Saori「Que você entenda tanto sobre mim...! Como é que eu＿falhei em estar ciente disso?」
+ES: 「¡Que entiendas tanto de mí...! ¿Cómo es que no fui＿consciente de esto?」
+PT: Que compreendesse esta humilde pessoa a esse ponto... ora, ora, subestimei-o.
+ST: ok
+
+@149 fala id=17535 locutor=沙織 alinh=id
+JP: ……拙者、一瞬肝を冷やしかけたでござるよ
+EN: Saori「You had me frightened for a moment here.」
+HB: Saori「Você me assustou por um momento aqui.」
+ES: 「Me habías asustado por un momento aquí.」
+PT: ......Esta humilde pessoa chegou a gelar por um instante.
+ST: ok
+
+@152 fala id=13249 locutor=京介 alinh=id
+JP: でもな、ちょっと頭を冷やして聞いてくれないか？
+EN: Kyousuke「But you see, could you try to listen to me with a＿clear mind?」
+HB: Kyousuke「Mas veja, você poderia tentar me ouvir com a mente＿limpa?」
+ES: 「Pero verás, ¿podrías intentar escucharme con la mente＿clara?」
+PT: Mas, olha, dá pra esfriar a cabeça e me ouvir um pouco?
+ST: ok
+
+@153 fala id=13250 locutor=京介 alinh=id
+JP: おまえは俺に相談を持ちかけてるわりに、俺の案に『無理だ』とか『駄目』とか言うだろ？
+EN: Kyousuke「In response to the advice I provided, you said stuff＿like "It's impossible" or "It's useless", right?」
+HB: Kyousuke「Em resposta ao conselho que dei, você disse coisas＿como "É impossível" ou "É inútil", certo?」
+ES: 「En respuesta al consejo que te di, dijiste cosas como «Es＿imposible» o «Es inútil», ¿verdad?」
+PT: Você vem me pedir conselho, mas, pra cada ideia minha, diz "impossível" ou "não dá", né?
+ST: ok
+
+@154 fala id=13251 locutor=京介 alinh=id
+JP: どうして最初っからそうやって決めつけるんだ？
+EN: Kyousuke「Why did you decide to do so right from the start?」
+HB: Kyousuke「Por que você decidiu fazer isso desde o início?」
+ES: 「¿Por qué decidiste hacerlo así desde el principio?」
+PT: Por que você já decide assim, logo de cara?
+ST: ok
+
+@159 fala id=17536 locutor=沙織 alinh=id
+JP: それは……
+EN: Saori「That's...」
+HB: Saori「Isso...」
+ES: 「Eso es...」
+PT: Isso...
+NT: reaproveitado de DSAO_0029A@181
+ST: ok
+
+@160 fala id=13252 locutor=京介 alinh=id
+JP: 案を否定されちゃ、相談に乗ってやることも悩みを解決することもできねえ
+EN: Kyousuke「By refusing suggestions, you cannot follow advice,＿nor resolve your troubles.」
+HB: Kyousuke「Ao recusar sugestões, você não pode seguir＿conselhos nem resolver seus problemas.」
+ES: 「Al rechazar sugerencias, no puedes seguir un consejo, ni＿resolver tus problemas.」
+PT: Se você rejeita as ideias, eu não consigo te aconselhar nem resolver o seu problema.
+ST: ok
+
+@161 fala id=13253 locutor=京介 alinh=id
+JP: 沙織は、俺になんて言ってほしいんだ？
+EN: Kyousuke「What is it that you want to me to say, Saori?」
+HB: Kyousuke「O que você quer que eu diga, Saori?」
+ES: 「¿Qué es lo que quieres que diga, Saori?」
+PT: O que você quer que eu te diga, Saori?
+ST: ok
+
+@165 fala locutor=沙織 alinh=seq
+JP: …………
+EN: Saori「...」
+HB: Saori「...」
+ES: 「...」
+PT: ............
+NT: reaproveitado de DSAO_0000A@117
+ST: ok
+
+@166 fala id=13254 locutor=京介 alinh=id
+JP: 可能性を潰してちゃ、なんにもならねーだろ。無理とかできないとか決める前に、やってみようぜ？
+EN: Kyousuke「Nothing will happen if you keep crushing＿possibilities. Let's try something before deciding＿that it's impossible!」
+HB: Kyousuke「Nada vai acontecer se você continuar esmagando as＿possibilidades. Vamos tentar algo antes de decidir＿que é impossível!」
+ES: 「Nada pasará si sigues aplastando posibilidades.＿¡Intentemos algo antes de decidir que es imposible!」
+PT: Matando as possibilidades, não se chega a lugar nenhum. Antes de decidir que é impossível, vamos tentar, tá?
+ST: ok
+
+@169 fala id=17537 locutor=沙織 alinh=id
+JP: でも、今の状況は……
+EN: Saori「But the present situation is...」
+HB: Saori「Mas a situação atual é...」
+ES: 「Pero la situación actual es...」
+PT: Mas a situação atual...
+ST: ok
+
+@176 fala id=17538 locutor=沙織 alinh=id
+JP: 将棋にたとえるとするなら、『詰み』状態でござる
+EN: Saori「If I were to compare this situation to a game of＿shogi, it would be "Checkmate".」
+HB: Saori「Se eu fosse comparar esta situação a um jogo de＿shogi, seria "xeque-mate".」
+ES: 「Si tuviera que comparar esta situación con un juego＿de shogi, sería «Jaque Mate».」
+PT: comparando com o shogi, é um "xeque-mate".
+ST: ok
+
+@179 fala id=13255 locutor=京介 alinh=id
+JP: 詰みがなんだ！　行き止まりが怖いなら、将棋盤をひっくり返せ！
+EN: Kyousuke「What's a checkmate! If you're afraid of being in a＿dead end, then turn it around!」
+HB: Kyousuke「O que é um xeque-mate! Se você tem medo de estar＿em um beco sem saída, então dê a volta por cima!」
+ES: 「¿¡Qué es un jaque mate! Si tienes miedo de estar en＿un callejón sin salida, ¡dale la vuelta!」
+PT: E daí que é xeque-mate! Se tem medo de beco sem saída, vira o tabuleiro!
+ST: ok
+
+@183 fala id=17539 locutor=沙織 alinh=id
+JP: な、なんて大それたジャイアニズム……！
+EN: Saori「S-Such outrageous disregard for personal＿property!」
+HB: Saori「Q-Que desrespeito ultrajante aos bens pessoais!」
+ES: 「S-Semejante desconsideración escandalosa por＿la propiedad personal!」
+PT: Q-que egoísmo descarado, à la Gigante...!
+NT: ジャイアニズム = egoísmo à la Gian ('Gigante' na dublagem brasileira de Doraemon).
+ST: ok
+
+@188 fala id=17540 locutor=沙織 alinh=id
+JP: しかし、それはフェアではありませんぞ？
+EN: Saori「However, this isn't fair, you know?」
+HB: Saori「No entanto, isso não é justo, sabe?」
+ES: 「Sin embargo, esto no es justo, ¿sabes?」
+PT: Porém, isso não é justo, sabia?
+ST: ok
+
+@189 fala id=13256 locutor=京介 alinh=id
+JP: フェアプレイを気にしてていい状況でもねえだろ
+EN: Kyousuke「This isn't a situation that calls for fair play!」
+HB: Kyousuke「Esta não é uma situação que exija jogo limpo!」
+ES: 「¡Esta no es una situación que requiera juego limpio!」
+PT: Também não é situação pra se preocupar com jogo limpo.
+ST: ok
+
+@193 fala id=17541 locutor=沙織 alinh=id
+JP: そうやって《喚：わめ》いているようでは、子ども《の癇癪と：　かんしゃく　》変わりません
+EN: Saori「Doing so while screaming, it is no different than a＿child's tantrum!」
+HB: Saori「Fazer isso enquanto grita, não é diferente de uma＿birra de criança!」
+ES: 「Hacerlo mientras gritas, ¡no es diferente a un berrinche＿de niño!」
+PT: Gritando desse jeito, não é diferente de uma birra de criança.
+ST: ok
+
+@194 fala id=13257 locutor=京介 alinh=id
+JP: っ、そうかもしれねえけど！
+EN: Kyousuke「Hgnn! That may be the case but...!」
+HB: Kyousuke「Hgnn! Pode ser o caso, mas...!」
+ES: 「¡Hgnn! ¡Eso puede ser cierto pero...!」
+PT: Ngh, pode até ser, mas!
+ST: ok
+
+@198 fala id=13258 locutor=京介 alinh=id
+JP: ……くそっ、打つ手なしかよ
+EN: Kyousuke「Damn... Don't I have something up my sleeve?」
+HB: Kyousuke「Droga... Será que não tenho nada na manga?」
+ES: 「Maldición... ¿No tengo algo bajo la manga?」
+PT: ......Droga, não tem saída?
+ST: ok
+
+@202 fala id=17542 locutor=沙織 alinh=id
+JP: いいんですよ、京介氏。薄々こうなるのではと覚悟はしておりましたから
+EN: Saori「It's fine, Kyousuke-shi. After all this, I have made my＿resolution.」
+HB: Saori「Está tudo bem, Kyousuke-shi. Depois de tudo isso,＿tomei minha resolução.」
+ES: 「Está bien, Kyousuke-shi. Después de todo esto, he tomado＿mi resolución.」
+PT: Está tudo bem, Kyousuke-shi. Eu já estava vagamente preparada para que fosse assim.
+ST: ok
+
+@206 fala id=17543 locutor=沙織 alinh=id
+JP: 拙者が勝手に思いつめて、京介氏に無茶を押し付けたのが間違いだったのでござる
+EN: Saori「I selfishly over thought this, it was my mistake to＿unreasonably press my concerns on Kyousuke-shi.」
+HB: Saori「Eu egoisticamente pensei nisso, foi meu erro＿pressionar irracionalmente minhas preocupações em＿Kyousuke-shi.」
+ES: 「Pensé demasiado en esto de forma egoísta, fue mi error＿presionar irrazonablemente mis preocupaciones sobre＿Kyousuke-shi.」
+PT: O erro foi meu, de me afligir por conta própria e jogar esse absurdo nas costas de Kyousuke-shi.
+ST: ok
+
+@207 fala id=13259 locutor=京介 alinh=id
+JP: 間違いとか……。そんなこと言うんじゃねえよ
+EN: Kyousuke「A mistake...? Don't say things like that!」
+HB: Kyousuke「Um erro...? Não diga coisas assim!」
+ES: 「¿Un error...? ¡No digas cosas así!」
+PT: Erro... Não diz uma coisa dessas.
+ST: ok
+
+@211 fala id=17544 locutor=沙織 alinh=id
+JP: ……ありがとうございます。そう言ってもらえるだけでも、拙者は良い友人を持ったと胸を張れるでござる
+EN: Saori「Thank you very much. Simply hearing those words＿is enough to tighten my heart over the fact that I＿have such a good friend.」
+HB: Saori「Muito obrigada. Simplesmente ouvir estas palavras é＿suficiente para apertar meu coração pelo fato de＿ter um amigo tão bom.」
+ES: 「Muchas gracias. El simple hecho de escuchar esas palabras＿es suficiente para apretar mi corazón por el hecho de＿que tengo un amigo tan bueno.」
+PT: ......Muito obrigada. Só de ouvir isso, posso estufar o peito e dizer que tenho um bom amigo.
+NT: 良い友人 sem gênero marcado; PT 'um bom amigo' (masculino genérico, referente: Kyousuke).
+ST: ok
+
+@215 fala id=17545 locutor=沙織 alinh=id
+JP: しかし、拙者は京介氏に迷惑しか掛けておりませぬ
+EN: Saori「However, all I did was cause you trouble.」
+HB: Saori「No entanto, tudo o que fiz foi causar-lhe＿problemas.」
+ES: 「Sin embargo, todo lo que hice fue causarte problemas.」
+PT: Porém, esta humilde pessoa só causou transtornos a Kyousuke-shi.
+ST: ok
+
+@218 fala id=17546 locutor=沙織 alinh=id
+JP: だから……もう、いいのです
+EN: Saori「That's why, it's enough.」
+HB: Saori「Por isso, basta.」
+ES: 「Por eso, es suficiente.」
+PT: Por isso... já basta.
+ST: ok
+
+@223 fala id=17547 locutor=沙織 alinh=id
+JP: 頭を冷やすのは京介殿でござるよ
+EN: Saori「The one who should think clearly is Kyousuke-shi!」
+HB: Saori「Quem deve pensar com clareza é Kyousuke-shi!」
+ES: 「¡El que debería pensar con claridad es Kyousuke-shi!」
+PT: Quem precisa esfriar a cabeça é Kyousuke-dono.
+NT: Aqui a Saori usa 京介殿 ('-dono') em vez de 京介氏.
+ST: ok
+
+@224 fala id=13260 locutor=京介 alinh=id
+JP: なにぃ？
+EN: Kyousuke「What?」
+HB: Kyousuke「O que?」
+ES: 「¿Qué?」
+PT: Quê?
+ST: ok
+
+@227 fala id=17548 locutor=沙織 alinh=id
+JP: そうやってカッカッしてては、纏まる思考も纏まりません
+EN: Saori「When you act so rashly, any form of rational＿thinking is gone!」
+HB: Saori「Quando você age de forma tão imprudente, qualquer＿forma de pensamento racional desaparece!」
+ES: 「¡Cuando actúas tan precipitadamente, cualquier forma＿de pensamiento racional desaparece!」
+PT: Esquentado desse jeito, os pensamentos não se organizam.
+ST: ok
+
+@231 fala id=17549 locutor=沙織 alinh=id
+JP: ほら、気分転換にかき氷でも食べに行きませぬか？　ここは拙者が持ちます故──
+EN: Saori「Anyway, how about taking a break to eat some＿shaved ice? I'll treat you, so-」
+HB: Saori「De qualquer forma, que tal fazer uma pausa para＿comer um pouco de raspadinha? Eu vou te convidar,＿então...」
+ES: 「De todos modos, ¿qué tal tomarnos un descanso＿para comer algo de hielo raspado? Te invito, así que-」
+PT: Vamos, que tal irmos tomar uma raspadinha de gelo para espairecer? Esta humilde pessoa paga, então—
+ST: ok
+
+@234 fala id=13261 locutor=京介 alinh=id
+JP: 沙織のくせにいい人ぶってんじゃねえ！
+EN: Kyousuke「Saori! Don't pretend to be a "nice" person!」
+HB: Kyousuke「Saori! Não finja ser uma pessoa "legal"!」
+ES: 「¡Saori! ¡No te hagas la persona «agradable»!」
+PT: Não vem bancar a boazinha, logo você, Saori!
+ST: ok
+
+@239 fala id=17550 locutor=沙織 alinh=id
+JP: な……！　沙織のくせにとは失敬な！
+EN: Saori「Wha...! That's very rude of you to say that!」
+HB: Saori「O que...! É muito rude da sua parte dizer isso!」
+ES: 「¡Qué...! ¡Es muy grosero de tu parte decir eso!」
+PT: Q...! "Logo você"? Que indelicadeza!
+ST: ok
+
+@241 fala id=13262 locutor=京介 alinh=id
+JP: 黙れコンチクショウ！　いい人ってのはな、どうでもいい人の第一歩なんだよ！
+EN: Kyousuke「Shut up, damn it! Being a "nice" person, is the first＿step to being a nobody!」
+HB: Kyousuke「Cale a boca, droga! Ser uma pessoa "legal",＿é o primeiro passo para ser um zé-ninguém!」
+ES: 「¡Cállate, maldición! ¡Ser una persona «agradable» es＿el primer paso para ser un don nadie!」
+PT: Cala a boca, droga! Ser bonzinho é o primeiro passo pra virar alguém que tanto faz!
+NT: いい人 / どうでもいい人 (jogo: 'gente boa' → 'gente que tanto faz').
+ST: ok
+
+@242 fala id=13263 locutor=京介 alinh=id
+JP: 俺はおまえに恩を売ってもらって、おまえを都合のいい人間にしたくはねえ
+EN: Kyousuke「I don't want you to act like a "nice" person that＿people only hang out with for their own benefit.」
+HB: Kyousuke「Não quero que você aja como uma pessoa "legal"＿com quem as pessoas só saem para benefício próprio.」
+ES: 「No quiero que actúes como una persona «agradable»＿con la que la gente solo pasa el rato por su propio beneficio.」
+PT: Não quero ficar te devendo favor e fazer de você uma pessoa conveniente.
+ST: ok
+
+@245 fala id=17551 locutor=沙織 alinh=id
+JP: …………ぷっ！　なんでありますか、その滅茶苦茶な理論は
+EN: Saori「*giggle*! What's with that messed up theory?」
+HB: Saori「*risos*! O que há com essa teoria confusa?」
+ES: 「¡*risita*! ¿Qué es esa teoría desordenada?」
+PT: ............Pff! Que teoria mais maluca é essa?
+ST: ok
+
+@246 fala id=13264 locutor=京介 alinh=id
+JP: 滅茶苦茶でも何でも、俺は自分が可能性があると思ったことに懸けたいんだ
+EN: Kyousuke「Messed up or not, I want to argue my belief that＿there IS a possibility.」
+HB: Kyousuke「Confuso ou não, quero defender minha crença de＿que EXISTE uma possibilidade.」
+ES: 「¿Desordenada o no, quiero discutir mi creencia de que SÍ＿hay una posibilidad.」
+PT: Maluca ou não, eu quero apostar naquilo em que eu acho que tem uma chance.
+ST: ok
+
+@251 fala id=17552 locutor=沙織 alinh=id
+JP: ……まったく、これだから京介氏は……
+EN: Saori「Seriously... That's why Kyousuke-shi is...」
+HB: Saori「Sério... É por isso que Kyousuke-shi é...」
+ES: 「En serio... Por eso Kyousuke-shi es...」
+PT: ......Francamente, é por isso que Kyousuke-shi...
+ST: ok
+
+@256 fala id=13265 locutor=京介 alinh=id
+JP: かき氷か……
+EN: Kyousuke「Shaved ice, huh...」
+HB: Kyousuke「Raspadinha, hein...」
+ES: 「Hielo raspado, huh...」
+PT: Raspadinha, é...
+ST: ok
+
+@259 fala id=17553 locutor=沙織 alinh=id
+JP: この季節なら最高でござる。しゃくしゃくの氷を口いっぱいに詰め込んで──
+EN: Saori「They're awesome in this season! You stuff your＿mouth with flakes of ice-」
+HB: Saori「Eles são incríveis nesta temporada! Você enche a＿boca com flocos de gelo-」
+ES: 「¡Son increíbles en esta temporada! Te llenas la boca＿con escamas de hielo-」
+PT: Nesta estação, é o máximo. Enche a boca de gelo crocante—
+ST: ok
+
+@260 fala id=13266 locutor=京介 alinh=id
+JP: 頭キーンってしたり、ベロをシロップの色にしたり？
+EN: Kyousuke「And get a brain-freeze, and turn your tongue into＿the color of the syrup?」
+HB: Kyousuke「E congelar o cérebro e transformar sua língua na＿cor da calda?」
+ES: 「¿Y te congelas el cerebro, y te vuelves la lengua del color＿del jarabe?」
+PT: e dá aquela pontada na cabeça, e a língua fica da cor da calda?
+ST: ok
+
+@265 fala id=17554 locutor=沙織 alinh=id
+JP: そうそう！　考えるだけでも楽しくなってくるでござろう？
+EN: Saori「Right right! You're enjoying yourself just thinking＿about it!」
+HB: Saori「Certo, certo! Você está se divertindo só de＿pensar nisso!」
+ES: 「¡Cierto cierto! ¡Te estás divirtiendo solo de pensarlo!」
+PT: Isso, isso! Só de pensar já fica divertido, não fica?
+ST: ok
+
+@269 fala id=17555 locutor=沙織 alinh=id
+JP: ですから、暗い話はお開きにして拙者とかき氷を──
+EN: Saori「So, let's bring this gloomy talk to a close, and get＿some shaved ice with me-」
+HB: Saori「Então, vamos encerrar essa conversa sombria＿e pegar um pouco de raspadinha comigo-」
+ES: 「Entonces, démosle un cierre a esta conversación sombría,＿y comamos algo de hielo raspado conmigo-」
+PT: Então, vamos encerrar essa conversa sombria e tomar raspadinha comigo—
+ST: ok
+
+@270 fala id=13267 locutor=京介 alinh=id
+JP: いや……お開きなんかにゃさせねえぞ
+EN: Kyousuke「No, I won't bring it to a close.」
+HB: Kyousuke「Não, não vou encerrar.」
+ES: 「No, no le daré un cierre.」
+PT: Não... eu não vou deixar encerrar coisa nenhuma.
+ST: ok
+
+@275 fala id=17556 locutor=沙織 alinh=id
+JP: とにかく、今度お別れ会を開きますから……
+EN: Saori「Anyway, let's have a parting ceremony...」
+HB: Saori「Enfim, vamos fazer uma cerimônia de despedida...」
+ES: 「De todos modos, hagamos＿una ceremonia de despedida...」
+PT: Seja como for, em breve farei uma festa de despedida...
+ST: ok
+
+@281 fala id=17557 locutor=沙織 alinh=id
+JP: そのときは京介氏も是非出席してくだされ
+EN: Saori「When the time comes, I'd like you to take a seat as＿an attendee.」
+HB: Saori「Quando chegar a hora, gostaria que você se sentasse＿como participante.」
+ES: 「Cuando llegue el momento, me gustaría que tomaras＿asiento como asistente.」
+PT: e, nessa ocasião, gostaria muito que Kyousuke-shi comparecesse.
+ST: ok
+
+@284 fala id=13268 locutor=京介 alinh=id
+JP: 俺の席はいらねえから！！
+EN: Kyousuke「I don't need a seat!」
+HB: Kyousuke「Eu não preciso de um assento!」
+ES: 「¡No necesito un asiento!」
+PT: Não precisa reservar lugar pra mim!!
+ST: ok
+
+@288 fala id=17558 locutor=沙織 alinh=id
+JP: きょ、京介氏！？
+EN: Saori「Kyo-Kyousuke-shi!?」
+HB: Saori「Kyo-Kyousuke-shi!?」
+ES: 「¡¿Kyo-Kyousuke-shi?!」
+PT: Kyo-Kyousuke-shi!?
+NT: reaproveitado de DSAO_0024A@214
+ST: ok
+
+@289 fala id=13269 locutor=京介 alinh=id
+JP: お別れ会なんてそんなもん認めねえ。俺の席を用意したって、俺は出席しねえから
+EN: Kyousuke「I refuse to accept something like a parting＿ceremony either! You might make arrangements to＿have a seat for me, but I won't take it.」
+HB: Kyousuke「Também me recuso a aceitar algo como uma cerimônia＿de despedida! Você pode providenciar um assento＿para mim, mas não vou aceitar.」
+ES: 「¡También me niego a aceptar algo como una ceremonia＿de despedida! Podrías hacer arreglos para tenerme un asiento,＿pero no lo tomaré.」
+PT: Festa de despedida? Não aceito uma coisa dessas. Pode reservar o meu lugar, que eu não vou.
+ST: ok
+
+@290 fala id=13270 locutor=京介 alinh=id
+JP: 頼むから、お別れとかそういうこと、簡単に言うなって……
+EN: Kyousuke「I'm begging you, don't say something like＿"separation" so easily...」
+HB: Kyousuke「Eu imploro, não diga algo como "separação" tão＿facilmente...」
+ES: 「Te lo ruego, no digas algo como «separación» tan＿fácilmente...」
+PT: Por favor, não fala de despedida e essas coisas assim, tão fácil...
+ST: ok
+
+@294 fala id=17559 locutor=沙織 alinh=id
+JP: あ……
+EN: Saori「Ah...」
+HB: Saori「Ah...」
+ES: 「Ah...」
+PT: Ah...
+ST: ok
+
+@295 fala id=13271 locutor=京介 alinh=id
+JP: ベストかどうかはわかんねえけど、考えはあるんだ
+EN: Kyousuke「I don't know if there's a best way or not, but I have＿thoughts on this.」
+HB: Kyousuke「Não sei se existe uma maneira melhor ou não,＿mas tenho pensamentos sobre isso.」
+ES: 「No sé si hay una mejor manera o no, pero tengo＿pensamientos sobre esto.」
+PT: Não sei se é o melhor caminho, mas eu tenho uma ideia.
+ST: ok
+
+@296 fala id=13272 locutor=京介 alinh=id
+JP: だから、俺の話を聞いてくれ
+EN: Kyousuke「So please, listen to what I have to say.」
+HB: Kyousuke「Então, por favor, ouça o que tenho a dizer.」
+ES: 「Así que por favor, escucha lo que tengo que decir.」
+PT: Por isso, escuta o que eu tenho a dizer.
+ST: ok
+
+@302 fala id=17560 locutor=沙織 alinh=id
+JP: ではそういうことで……
+EN: Saori「So, that's how it is...」
+HB: Saori「Então, é assim...」
+ES: 「Entonces, así es como es...」
+PT: Então, fica assim...
+ST: ok
+
+@303 fala id=13273 locutor=京介 alinh=id
+JP: そういうこと、じゃねえええええええ！！
+EN: Kyousuke「It's nooooooot!!!」
+HB: Kyousuke「É nãããããão!!!」
+ES: 「¡NOOOO es así en absoluto!!!」
+PT: Fica assim, uma ova!!
+ST: ok
+
+@308 fala id=17561 locutor=沙織 alinh=id
+JP: ひいいぃぃっ！？　京介氏！　声が大きいでありますぞ！
+EN: Saori「Hiiiiiiiii?! Kyousuke-shi! You're very loud!」
+HB: Saori「Oiiiiiiii?! Kyousuke-shi! Você fala muito alto!」
+ES: 「¡¿Hiiiiiiiii?! ¡Kyousuke-shi! ¡Estás muy ruidoso!」
+PT: Hiiiii!? Kyousuke-shi! A voz está alta!
+ST: ok
+
+@310 fala id=13274 locutor=京介 alinh=id
+JP: これが叫ばずにいられるかってんだよ、バカ！
+EN: Kyousuke「Like I can take that without shouting! Stupid!」
+HB: Kyousuke「Como se eu pudesse aguentar isso sem gritar!＿Estúpida!」
+ES: 「¡¿Cómo puedo aceptar eso sin gritar! Estúpido!」
+PT: E como é que eu não vou gritar, sua tonta!
+ST: ok
+
+@314 fala id=17562 locutor=沙織 alinh=id
+JP: この清純な乙女を捕まえて、バカとは酷い言いようでござる！
+EN: Saori「Abducting this pure and innocent maiden and＿calling her stupid is very cruel!」
+HB: Saori「Raptar esta donzela pura e inocente e chamá-la＿de estúpida é muito cruel!」
+ES: 「¡Secuestrar a esta doncella pura e inocente y llamarla＿estúpida es muy cruel!」
+PT: Pegar esta donzela pura e chamá-la de tonta é uma crueldade!
+ST: ok
+
+@316 fala id=13275 locutor=京介 alinh=id
+JP: うるせー！　バカだからバカって言ったまでだ
+EN: Kyousuke「Shut up! You're stupid, so I'll call you stupid!」
+HB: Kyousuke「Cale-se! Você é estúpida, então eu vou chamá-la＿de estúpida!」
+ES: 「¡Cállate! Eres estúpida, ¡así que te llamaré estúpida!」
+PT: Cala a boca! Chamei de tonta porque é tonta!
+ST: ok

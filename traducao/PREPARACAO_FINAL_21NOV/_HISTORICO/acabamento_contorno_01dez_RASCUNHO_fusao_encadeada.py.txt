@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""Acabamento do contorno amarelo (01/12, pedido do Mike) — balões do D2, sobre a candidata MAIS RECENTE de cada um (ultimas_d2_01dez).
+Defeito comprovado: no contorno ORIGINAL intacto (pixels coloridos do contorno e seu antisserrilhado no JP, croma ≥ 12, onde a saída do tukkomi
+sem P8 = JP e fora do lettering PT), o PT não tem os valores do JP — a requantização P8 da imagem inteira (com os verdes do anel do texto na
+paleta) puxou as cores do contorno para entradas vizinhas (desvios de 1 a > 24 níveis) → irregularidade de cor/opacidade ao longo do contorno.
+Correção: esses pixels recebem os valores RGBA EXATOS do JP. Miolo, degradê, lettering, anel do texto e correções anteriores intactos.
+Paleta P8: se passar de 256 cores, fundem-se as cores NÃO protegidas mais próximas (distância máx. por canal registrada; cores do contorno
+restaurado protegidas). Uso: build/venv/bin/python acabamento_contorno_01dez.py [NOME ...]  (sem nomes: os 90)
+Saída: candidatas/d2/contorno_jp_01dez/<NOME>_contorno_01dez.png (0444; recusa sobrescrever) + medidas.tsv"""
+import sys
+from pathlib import Path
+import numpy as np
+from PIL import Image
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ultimas_d2_01dez as U  # noqa: E402
+import faixa_branca_baloes_01dez as K  # noqa: E402
+import fundo_bordas_baloes_01dez as F  # noqa: E402
+
+OUT = U.C / "contorno_jp_01dez"
+
+
+def banda(n, jp, inter):
+    texto, _ = F.area_texto(n)
+    cr = jp[..., :3].max(-1) - jp[..., :3].min(-1)
+    return (cr >= 12) & (jp[..., 3] > 0) & (inter == jp).all(-1) & ~texto
+
+
+def reduzir(o, protegido):
+    flat = o.reshape(-1, 4); cores, inv, cnt = np.unique(flat, axis=0, return_inverse=True, return_counts=True); inv = inv.ravel()
+    prot = np.zeros(len(cores), bool); prot[np.unique(inv[protegido.ravel()])] = True
+    ativo = np.ones(len(cores), bool); mapa = np.arange(len(cores)); maxd = 0; nm = 0
+    while ativo.sum() > 256:
+        best = None; alvo = np.where(ativo)[0]
+        for i in np.where(ativo & ~prot)[0]:
+            d = np.abs(cores[alvo].astype(int) - cores[i].astype(int)).max(-1); d[alvo == i] = 999; key = (int(d.min()), int(cnt[i]))
+            if best is None or key < best[0]:
+                best = (key, i, alvo[d.argmin()])
+        (dd, _), i, j = best; ativo[i] = False; mapa[mapa == i] = j; cnt[j] += cnt[i]; maxd = max(maxd, dd); nm += 1
+    return cores[mapa[inv]].reshape(o.shape), maxd, nm
+
+
+def corrigir(n, p):
+    a = np.array(Image.open(p).convert("RGBA")).astype(int)
+    jp = np.array(Image.open(U.R / f"build/imagens/disco2/jp/image_tukkomi__{n}.gim.png").convert("RGBA")).astype(int)
+    inter = np.array(Image.open(K.inter_de(n)).convert("RGBA")).astype(int)
+    b = banda(n, jp, inter); o = a.copy(); m = b & (a != jp).any(-1); o[m] = jp[m]
+    maxd = nm = 0
+    if len(np.unique(o.reshape(-1, 4), axis=0)) > 256:
+        o, maxd, nm = reduzir(o, b)
+    assert (o[b] == jp[b]).all()
+    return a, o, m, maxd, nm
+
+
+def main():
+    OUT.mkdir(exist_ok=True); u = U.ultimas(); nomes = sys.argv[1:] or sorted(u)
+    med = OUT / "medidas.tsv"; linhas = [] if med.exists() else ["balão\tbase\torigem\trestaurados\tfusoes\tfusao_max\tpx_fusao\tcores"]
+    for n in nomes:
+        p, orig = u[n]; a, o, m, maxd, nm = corrigir(n, p)
+        dst = OUT / f"{n}_contorno_01dez.png"; assert not dst.exists(), dst
+        Image.fromarray(o.astype(np.uint8), "RGBA").save(dst); dst.chmod(0o444)
+        fus = int(((o != a).any(-1) & ~m).sum()); cores = len(np.unique(o.reshape(-1, 4), axis=0))
+        linhas.append("\t".join(map(str, [n, p, orig, int(m.sum()), nm, maxd, fus, cores]))); print(n, int(m.sum()), nm, maxd, fus, cores)
+    with med.open("a", encoding="utf-8") as f:
+        f.write("\n".join(linhas) + "\n")
+
+
+if __name__ == "__main__":
+    main()

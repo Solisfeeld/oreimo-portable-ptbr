@@ -1,0 +1,884 @@
+# CENA FAYA_0013A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: あやせ編・あやせとデート編
+EN: Ayase Route ・ Ayase's Date Arc
+HB: Rota Ayase ・ Arco de Encontro de Ayase
+ES: Ruta de Ayase · El Arco De La Cita De Ayase
+PT: Rota Ayase · O encontro com a Ayase
+ST: ok
+
+@7 narracao id=9329 alinh=id
+JP: そしてあやせとの約束の日が来た──
+EN: And so, the promised day with Ayase arrived.
+HB: E assim, o dia prometido com Ayase chegou.
+ES: Y así, el día prometido con Ayase llegó.
+PT: E chegou o dia combinado com a Ayase—
+ST: ok
+
+@15 fala locutor=京介 alinh=seq
+JP: …………………………
+EN: Kyousuke「......」
+HB: Kyousuke「......」
+ES: 「......」
+PT: ..............................
+ST: ok
+
+@16 fala locutor=あやせ alinh=seq
+JP: …………………………
+EN: Ayase「......」
+HB: Ayase「......」
+ES: 「......」
+PT: ..............................
+NT: reaproveitado de FAYA_0004A@247
+ST: ok
+
+@17 fala id=14046 locutor=京介 alinh=id
+JP: ……なあ
+EN: Kyousuke「...Hey.」
+HB: Kyousuke「...Ei.」
+ES: 「...Oye.」
+PT: ......Escuta.
+ST: ok
+
+@19 fala id=493 locutor=あやせ alinh=id
+JP: はい？
+EN: Ayase「Yes?」
+HB: Ayase「Sim?」
+ES: 「¿Sí?」
+PT: Sim?
+ST: ok
+
+@20 fala id=14047 locutor=京介 alinh=id
+JP: 電車を降りたときから、ずっと我慢していたんだが、そろそろ突っ込んでもいいか？
+EN: Kyousuke「I've been wanting to say something since we got off＿the train, but... would you mind?」
+HB: Kyousuke「Estou querendo dizer uma coisa desde que saímos do＿trem, mas... você se importaria?」
+ES: 「He querido decir algo desde que bajamos del tren, pero...＿¿te importa?」
+PT: Tô me segurando desde que a gente desceu do trem; já posso comentar?
+ST: ok
+
+@21 fala id=494 locutor=あやせ alinh=id
+JP: なんです？
+EN: Ayase「What is it?」
+HB: Ayase「O que é?」
+ES: 「¿Qué es?」
+PT: O quê?
+ST: ok
+
+@22 fala id=14048 locutor=京介 alinh=id
+JP: ──どうして俺があやせと一緒にアキバにいるの？
+EN: Kyousuke「Why are we together in Akiba?」
+HB: Kyousuke「Por que estamos juntos em Akiba?」
+ES: 「¿Por qué estamos juntos en Akiba?」
+PT: —Por que eu tô em Akiba com a Ayase?
+ST: ok
+
+@23 narracao id=9331 alinh=id
+JP: そう。あやせに導かれるままに連れてこられた先は、なんと秋葉原だったのだ
+EN: Indeed. Having followed Ayase, the place that we'd＿finally arrived at was Akihabara.
+HB: De fato. Tendo seguido Ayase, o lugar que finalmente＿chegamos foi Akihabara.
+ES: En efecto. Habiendo seguido a Ayase, el lugar al＿que finalmente habíamos llegado era Akihabara.
+PT: Isso. O lugar aonde a Ayase me guiou foi, nada mais, nada menos, que Akihabara.
+ST: ok
+
+@24 narracao id=9332 alinh=id
+JP: アキバともっとも縁遠い存在であるあやせが、どういうつもりでこんなことをしたのか
+EN: This is a place that should have absolutely no＿connection whatsoever to Ayase, so what are we＿doing here?
+HB: Este é um lugar que não deveria ter absolutamente＿nenhuma conexão com Ayase, então o que estamos＿fazendo aqui?
+ES: Este es un lugar que no debería tener absolutamente ninguna＿conexión con Ayase, así que ¿qué estamos haciendo aquí?
+PT: Com que intenção a Ayase, a criatura mais distante de Akiba que existe, fez isso?
+ST: ok
+
+@25 narracao id=9333 alinh=id
+JP: 裏があるかもしれないとは、薄々思っちゃいたが
+EN: I can't help but think she's planning something.
+HB: Não posso deixar de pensar que ela está＿planejando algo.
+ES: No puedo evitar pensar que está planeando algo.
+PT: Eu já desconfiava que tinha alguma coisa por trás, mas...
+ST: ok
+
+@26 narracao id=9334 alinh=id
+JP: ……何を考えていやがる、この女……？
+EN: ...What the hell is she thinking?
+HB: ...Que diabos ela está pensando?
+ES: ...¿Qué demonios está pensando?
+PT: ......o que é que essa garota tá pensando...?
+ST: ok
+
+@32 fala id=495 locutor=あやせ alinh=id
+JP: えっと。実は、今日はお兄さんに、この町を案内してもらおうかなって
+EN: Ayase「Well, I was thinking that maybe you could show me＿around this place today, Onii-san.」
+HB: Ayase「Bem, eu estava pensando que talvez você pudesse＿me mostrar este lugar hoje, Onii-san.」
+ES: 「Bueno, estaba pensando que quizás podrías mostrarme＿este lugar hoy, Onii-san.」
+PT: Hã, na verdade, hoje pensei em pedir ao Onii-san que me mostrasse esta cidade.
+ST: ok
+
+@33 fala id=14049 locutor=京介 alinh=id
+JP: な、なんだと……？
+EN: Kyousuke「W-What...?」
+HB: Kyousuke「O-O que...?」
+ES: 「¿Q-¿Qué...?」
+PT: C-como é...?
+ST: ok
+
+@34 fala id=14050 locutor=京介 alinh=id
+JP: 俺に……アキバを案内しろって、言ったか？
+EN: Kyousuke「You... want me to show you around Akiba?」
+HB: Kyousuke「Você... quer que eu lhe mostre Akiba?」
+ES: 「¿Tú... quieres que te muestre Akiba?」
+PT: Você disse... pra eu te mostrar Akiba?
+ST: ok
+
+@40 fala id=496 locutor=あやせ alinh=id
+JP: はい
+EN: Ayase「Yes.」
+HB: Ayase「Sim.」
+ES: 「Sí.」
+PT: Sim.
+ST: ok
+
+@42 fala id=497 locutor=あやせ alinh=id
+JP: その……『桐乃がよく行くところ』に、わたしも行ってみたくて
+EN: Ayase「Well... I wanted to try going to the places that Kirino＿usually goes to.」
+HB: Ayase「Bem... eu queria tentar ir nos lugares que a＿Kirino costuma frequentar.」
+ES: 「Bueno... quería intentar ir a los lugares a los que Kirino＿suele ir.」
+PT: É que... eu também queria conhecer os "lugares aonde a Kirino costuma ir".
+ST: ok
+
+@43 fala id=14051 locutor=京介 alinh=id
+JP: あー……そういうこと
+EN: Kyousuke「Ah... That's it.」
+HB: Kyousuke「Ah... É isso.」
+ES: 「Ah... Eso es.」
+PT: Ah... então é isso.
+ST: ok
+
+@44 narracao id=9335 alinh=id
+JP: 考えてみれば、当たり前のことだった
+EN: Now that I think about it, that should've been＿obvious.
+HB: Agora que penso nisso, deveria ter sido óbvio.
+ES: Ahora que lo pienso, eso debería haber sido obvio.
+PT: Pensando bem, era óbvio.
+ST: ok
+
+@45 narracao id=9336 alinh=id
+JP: あやせの行動はいつだって、桐乃がらみなのだから
+EN: Everything Ayase does has to do with Kirino.
+HB: Tudo o que Ayase faz tem a ver com Kirino.
+ES: Todo lo que hace Ayase tiene que ver con Kirino.
+PT: Tudo o que a Ayase faz sempre tem a ver com a Kirino.
+ST: ok
+
+@46 fala id=14052 locutor=京介 alinh=id
+JP: 『オタク克服作戦』の第二弾ってわけね
+EN: Kyousuke「So this is take two of 'Operation Overcome＿Otaku-phobia', huh.」
+HB: Kyousuke「Portanto, esta é a segunda parte da "Operação＿Superar Otaku-fobia", huh.」
+ES: 「Entonces esta es la segunda ronda de la «Operación＿Superar La Otaku-fobia», huh.」
+PT: A segunda fase da "Operação Superar os Otakus", é?
+NT: オタク克服作戦 = 'Operação Superar os Otakus'.
+ST: ok
+
+@48 fala id=498 locutor=あやせ alinh=id
+JP: ……はい
+EN: Ayase「...Yes.」
+HB: Ayase「...Sim.」
+ES: 「...Sí.」
+PT: ......Sim.
+NT: reaproveitado de FAYA_0000A@46
+ST: ok
+
+@49 narracao id=9337 alinh=id
+JP: 別に、俺とデートしたかったわけじゃ……ないんだ
+EN: It's not like she wanted to go on a date with me＿anyway.
+HB: Não é como se ela quisesse sair comigo de＿qualquer maneira.
+ES: No es como si quisiera ir a una cita conmigo de todos modos.
+PT: Não é que ela quisesse ter um encontro comigo...
+ST: ok
+
+@50 narracao id=9338 alinh=id
+JP: そうかもしれないとは思ってたから……別にダメージはない
+EN: Thinking of it that way... it doesn't really hurt that＿much.
+HB: Pensar nisso dessa maneira... não dói muito.
+ES: Pensándolo de esa manera... no duele tanto.
+PT: Eu já desconfiava, então... nem doeu.
+ST: ok
+
+@51 fala id=14053 locutor=京介 alinh=id
+JP: ……はぁ
+EN: Kyousuke「*sigh*」
+HB: Kyousuke「*suspiro*」
+ES: 「*suspiro*」
+PT: ......Haa.
+NT: reaproveitado de AKYO_0072A@89
+ST: ok
+
+@57 fala id=499 locutor=あやせ alinh=id
+JP: あ、あれ？　あの……お兄さん？
+EN: Ayase「E-Eh? Um... Onii-san?」
+HB: Ayase「E-Eh? Um... Onii-san?」
+ES: 「¿E-Eh? Um... ¿Onii-san?」
+PT: U-ué? É... Onii-san?
+ST: ok
+
+@58 fala id=14054 locutor=京介 alinh=id
+JP: ん？　なんだ？
+EN: Kyousuke「Hm? What?」
+HB: Kyousuke「Hm? O que?」
+ES: 「¿Hm? ¿Qué?」
+PT: Hm? Que foi?
+NT: reaproveitado de AKYO_0061A@91
+ST: ok
+
+@64 fala id=500 locutor=あやせ alinh=id
+JP: お兄さんって……この町のこと、詳しいし……好きなんですよね？
+EN: Ayase「Onii-san, you... know a lot about this place and all...＿Do you like it?」
+HB: Ayase「Onii-san, você... sabe muito sobre esse lugar e＿tudo... Você gosta dele?」
+ES: 「Onii-san, tú... sabes mucho sobre este lugar y todo... ¿Te＿gusta?」
+PT: O Onii-san... conhece bem esta cidade... e gosta dela, não é?
+ST: ok
+
+@65 fala id=14055 locutor=京介 alinh=id
+JP: まあ、おまえよりはな
+EN: Kyousuke「Well, more than you at least.」
+HB: Kyousuke「Bem, mais do que você, pelo menos.」
+ES: 「Bueno, más que tú al menos.」
+PT: Bom, mais do que você.
+ST: ok
+
+@71 fala id=501 locutor=あやせ alinh=id
+JP: ……なら、この町で遊ぶ方が、お礼になるのかなって、思ったんですけど……
+EN: Ayase「...Then it might be suitable to play around here as a＿way of returning the favor.」
+HB: Ayase「...Então, pode ser adequado divertir-se por aqui＿como uma forma de retribuir o favor.」
+ES: 「...Entonces podría ser adecuado jugar por aquí como＿una forma de devolver el favor.」
+PT: ......Então achei que me divertir com você nesta cidade seria um agradecimento melhor...
+ST: ok
+
+@72 narracao id=9339 alinh=id
+JP: まさかこいつ。俺に気を遣って、デートの場所をアキバにしやがったのか？
+EN: Wait, could Ayase have taken me into consideration＿and chosen Akiba because of that?
+HB: Espere, Ayase poderia ter me levado em consideração＿e escolhido Akiba por causa disso?
+ES: Espera, ¿podría Ayase haberme tomado en cuenta y elegido＿Akiba por eso?
+PT: Não me diga que ela escolheu Akiba como lugar do encontro pensando em mim?
+ST: ok
+
+@73 fala id=14056 locutor=京介 alinh=id
+JP: まだ誤解が残っているようだな
+EN: Kyousuke「Seems like we're not quite in the clear yet.」
+HB: Kyousuke「Parece que ainda não estamos totalmente＿esclarecidos.」
+ES: 「Parece que todavía no estamos fuera de peligro.」
+PT: Parece que ainda resta um mal-entendido.
+ST: ok
+
+@75 fala id=502 locutor=あやせ alinh=id
+JP: え？
+EN: Ayase「Eh?」
+HB: Ayase「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@76 fala id=14057 locutor=京介 alinh=id
+JP: 俺はおまえが思ってるほど、ディープなオタクじゃないぞ
+EN: Kyousuke「Despite what you think, I'm not that deep into otaku＿culture.」
+HB: Kyousuke「Apesar do que você pensa, não estou tão envolvido＿com a cultura otaku.」
+ES: 「A pesar de lo que piensas, no estoy tan metido en la cultura＿otaku.」
+PT: Eu não sou tão otaku de raiz quanto você pensa.
+ST: ok
+
+@77 fala id=503 locutor=あやせ alinh=id
+JP: そ、そうなんですか？
+EN: Ayase「I-Is that so?」
+HB: Ayase「É mesmo?」
+ES: 「¿E-Es así?」
+PT: É-é mesmo?
+ST: ok
+
+@78 fala id=14058 locutor=京介 alinh=id
+JP: ああ。だから、アキバについても、そんなに詳しくはない
+EN: Kyousuke「Yeah, so I'm not really all that familiar with Akiba.」
+HB: Kyousuke「Sim, então não estou muito＿familiarizado com Akiba.」
+ES: 「Sí, así que en realidad no estoy muy familiarizado＿con Akiba.」
+PT: É. Por isso, de Akiba também eu não sei tanto assim.
+ST: ok
+
+@79 fala id=14059 locutor=京介 alinh=id
+JP: 毎回、桐乃のあとにくっついてるだけって感じだ
+EN: Kyousuke「It's usually just Kirino dragging me along.」
+HB: Kyousuke「Geralmente é apenas Kirino me arrastando.」
+ES: 「Normalmente es solo Kirino arrastrándome.」
+PT: Toda vez, é mais eu indo atrás da Kirino.
+ST: ok
+
+@80 fala locutor=あやせ alinh=seq
+JP: ……………………
+EN: Ayase「......」
+HB: Ayase「......」
+ES: 「......」
+PT: ........................
+ST: ok
+
+@86 fala id=504 locutor=あやせ alinh=id
+JP: ……あ、じゃあ……お礼で出かけるのがこの町じゃ……ダメでした、よね？
+EN: Ayase「Then... I guess it won't do to choose this place to go＿to as a way of saying thanks...」
+HB: Ayase「Então... Acho que não adianta escolher esse lugar＿para ir como forma de agradecimento...」
+ES: 「Entonces... supongo que no servirá elegir este lugar para ir＿como una forma de dar las gracias...」
+PT: ......Ah, então... sair nesta cidade como agradecimento... não foi uma boa ideia, não é?
+ST: ok
+
+@87 fala id=505 locutor=あやせ alinh=id
+JP: ごめんなさい、わたし──
+EN: Ayase「I'm sorry, I--」
+HB: Ayase「Sinto muito, Eu--」
+ES: 「Lo siento, yo--」
+PT: Desculpe, eu—
+ST: ok
+
+@88 fala id=14060 locutor=京介 alinh=id
+JP: ああいや、気にすんな
+EN: Kyousuke「Ah, it's fine. Don't worry.」
+HB: Kyousuke「Ah, tudo bem. Não se preocupe.」
+ES: 「Ah, está bien. No te preocupes.」
+PT: Ah, não, não esquenta.
+ST: ok
+
+@89 fala id=14061 locutor=京介 alinh=id
+JP: おまえも色々考えてくれてたみたいだし、むしろ嬉しいよ
+EN: Kyousuke「In fact, I'm quite happy that you even thought about＿me.」
+HB: Kyousuke「Na verdade, estou muito feliz por você ter＿pensado em mim.」
+ES: 「De hecho, estoy bastante feliz de que siquiera hayas＿pensado en mí.」
+PT: Parece que você pensou bastante em mim; pelo contrário, fico feliz.
+ST: ok
+
+@91 fala id=506 locutor=あやせ alinh=id
+JP: ほんとですか？
+EN: Ayase「Really?」
+HB: Ayase「Sério?」
+ES: 「¿En serio?」
+PT: Sério?
+ST: ok
+
+@92 fala id=14062 locutor=京介 alinh=id
+JP: ああ
+EN: Kyousuke「Yeah.」
+HB: Kyousuke「Sim.」
+ES: 「Sí.」
+PT: É.
+ST: ok
+
+@93 fala id=14063 locutor=京介 alinh=id
+JP: 任せろって。『桐乃がよく行くところ』──連れてってやるよ
+EN: Kyousuke「Leave it to me. I'll take you to the places Kirino＿usually goes to.」
+HB: Kyousuke「Deixe comigo. Vou levar você aos lugares que＿Kirino costuma frequentar.」
+ES: 「Déjamelo a mí. Te llevaré a los lugares a los que Kirino＿suele ir.」
+PT: Deixa comigo. Os "lugares aonde a Kirino costuma ir"— eu te levo.
+ST: ok
+
+@95 fala id=507 locutor=あやせ alinh=id
+JP: はい！　ありがとうございます！
+EN: Ayase「Okay! Thank you very much!」
+HB: Ayase「OK! Muito obrigada!」
+ES: 「¡De acuerdo! ¡Muchas gracias!」
+PT: Sim! Muito obrigada!
+ST: ok
+
+@97 narracao id=9340 alinh=id
+JP: しかし──『桐乃がよく行くところ』って……
+EN: However, regarding the places that Kirino＿frequents...
+HB: No entanto, em relação aos lugares que Kirino＿frequenta...
+ES: Sin embargo, en cuanto a los lugares que Kirino frecuenta...
+PT: Mas— "lugares aonde a Kirino costuma ir"...
+ST: ok
+
+@98 narracao id=9342 alinh=id
+JP: あやせをどこに案内してやればいいんだ？
+EN: Where would be appropriate to bring Ayase?
+HB: Onde seria apropriado trazer Ayase?
+ES: ¿Dónde sería apropiado llevar a Ayase?
+PT: pra onde eu levo a Ayase?
+ST: ok
+
+@99 fala id=14064 locutor=京介 alinh=id
+JP: ……うーん
+EN: Kyousuke「Hmm...」
+HB: Kyousuke「Hmm...」
+ES: 「Hmm...」
+PT: ......Hmm.
+NT: reaproveitado de EMAN_0020A@91
+ST: ok
+
+@101 narracao id=9343 alinh=id
+JP: まっさきに脳裏をよぎった場所があるのだが、さすがに＿『あんな場所』へ、あやせを連れて行くわけにはいかない
+EN: One place automatically came to mind, but bringing＿Ayase to "that place" is definitely out of the＿question.l
+HB: Um lugar veio automaticamente à mente, mas trazer＿Ayase para "aquele lugar" está definitivamente＿fora de questão. 
+ES: Un lugar vino automáticamente a mi mente, pero llevar＿a Ayase a «ese lugar» está definitivamente fuera de discusión.
+PT: Tem um lugar que me veio à cabeça na hora, mas levar a Ayase "naquele lugar" não dá, né.
+NT: O JP tem ＿ (quebra manual).
+ST: ok
+
+@102 narracao id=9344 alinh=id
+JP: いくら何でもハードルが高すぎる
+EN: That place is on a whole different level.
+HB: Esse lugar está em um nível totalmente diferente.
+ES: Ese lugar está en un nivel completamente diferente.
+PT: Por mais que seja, o nível é alto demais.
+ST: ok
+
+@103 narracao id=9345 alinh=id
+JP: 今日はあくまでソフトな場所を見せて、少しずつあやせの偏見を解きほぐして行くとしよう
+EN: Today I'll bring her somewhere more common and＿gradually melt her prejudice.
+HB: Hoje vou trazê-la para um lugar mais comum e＿gradualmente derreter seus preconceitos.
+ES: Hoy la llevaré a algún lugar más común y derretiré＿gradualmente su prejuicio.
+PT: Hoje vou mostrar só lugares leves e ir desfazendo aos poucos o preconceito da Ayase.
+ST: ok
+
+@106 fala id=508 locutor=あやせ alinh=id
+JP: お兄さん、まずはどこに行くんですか？
+EN: Ayase「Onii-san, where are we going first?」
+HB: Ayase「Onii-san, para onde vamos primeiro?」
+ES: 「Onii-san, ¿a dónde vamos primero?」
+PT: Onii-san, aonde vamos primeiro?
+ST: ok
+
+@107 fala id=14065 locutor=京介 alinh=id
+JP: 【エッチなゲーム】を売ってるお店とかどうだ？
+EN: Kyousuke「How about a place that sells 【H-games】?」
+HB: Kyousuke「Que tal um lugar que vende 【H-games】?」
+ES: 「¿Qué tal un lugar que venda 【H-games】?」
+PT: Que tal uma loja que vende 【Jogos eróticos】?
+ST: ok
+
+@115 fala id=15471 locutor=京介 alinh=id
+JP: ！！
+EN: Kyousuke「!!」
+HB: Kyousuke「!!」
+ES: 「!!」
+PT: !!
+ST: ok
+
+@116 fala id=509 locutor=あやせ alinh=id
+JP: 行くわけありませんっ！　な、なんでそうなるんですかっ！
+EN: Ayase「Definitely not! W-Why would we go to a place like＿that?!」
+HB: Ayase「Definitivamente não! P-Por que iríamos para um＿lugar como aquele?!」
+ES: 「¡Definitivamente no! ¿P-Por qué iríamos a un lugar así?!」
+PT: Claro que não vou! P-por que isso!?
+ST: ok
+
+@117 fala id=14066 locutor=京介 alinh=id
+JP: 『桐乃がよく行くところ』に案内しろって言ったじゃん！？
+EN: Kyousuke「Didn't you say you wanted to go to places that＿Kirino usually goes to!?」
+HB: Kyousuke「Você não disse que queria ir a lugares que＿Kirino costuma ir!?」
+ES: 「¡¿No dijiste que querías ir a los lugares a los que Kirino＿suele ir?!」
+PT: Você não disse pra te levar nos "lugares aonde a Kirino costuma ir"!?
+ST: ok
+
+@123 fala locutor=あやせ alinh=seq
+JP: ………………
+EN: Ayase「......」
+HB: Ayase「......」
+ES: 「......」
+PT: ..................
+NT: reaproveitado de FAYA_0000A@50
+ST: ok
+
+@124 fala id=510 locutor=あやせ alinh=id
+JP: ……お兄さん、わざとやっているでしょう？
+EN: Ayase「Onii-san, you're doing it on purpose, aren't you?」
+HB: Ayase「Onii-san, você está fazendo isso de propósito,＿não é?」
+ES: 「Onii-san, lo estás haciendo a propósito, ¿no?」
+PT: ......Onii-san, está fazendo de propósito, não está?
+ST: ok
+
+@125 fala id=14067 locutor=京介 alinh=id
+JP: な、なんで？
+EN: Kyousuke「D-Doing what?」
+HB: Kyousuke「F-Fazendo o quê?」
+ES: 「¿Q-Qué haciendo?」
+PT: P-por quê?
+ST: ok
+
+@126 fala id=511 locutor=あやせ alinh=id
+JP: 目付きが楽しそうでした
+EN: Ayase「You looked as if you were enjoying yourself just＿now.」
+HB: Ayase「Parecia que você estava se divertindo agora mesmo.」
+ES: 「Parecías como si te estuvieras divirtiendo hace＿un momento.」
+PT: Os seus olhos pareciam estar se divertindo.
+ST: ok
+
+@127 fala id=14068 locutor=京介 alinh=id
+JP: ふ、バレたか
+EN: Kyousuke「Heh, you found out.」
+HB: Kyousuke「Heh, você descobriu.」
+ES: 「Heh, lo descubriste.」
+PT: Hmph, fui descoberto.
+ST: ok
+
+@133 fala id=512 locutor=あやせ alinh=id
+JP: 私に蹴られて悦ぶなんて……本当に変態ですね
+EN: Ayase「You're even delighted when I kick you... You're＿really a pervert.」
+HB: Ayase「Você até fica encantado quando eu te chuto...＿Você é realmente um pervertido.」
+ES: 「Incluso te alegras cuando te pateo... Realmente eres＿un pervertido.」
+PT: Ficar contente por levar um chute meu... é mesmo um pervertido.
+NT: Implica que ela o chutou (cena).
+ST: ok
+
+@134 fala id=14069 locutor=京介 alinh=id
+JP: 蹴られたかったわけじゃないよ！　さすがにそこまで変態じゃない！
+EN: Kyousuke「It's not like I want you to kick me! I'm not that＿perverted!」
+HB: Kyousuke「Não é como se eu quisesse que você me chutasse!＿Eu não sou tão pervertido!」
+ES: 「¡No es como si quisiera que me patearas! ¡No soy tan＿pervertido!」
+PT: Eu não queria levar chute! Também não sou tão pervertido assim!
+ST: ok
+
+@140 fala id=513 locutor=あやせ alinh=id
+JP: と、とにかく……
+EN: Ayase「A-Anyway...」
+HB: Ayase「D-De qualquer forma...」
+ES: 「A-De todos modos...」
+PT: E-enfim...
+ST: ok
+
+@142 fala id=514 locutor=あやせ alinh=id
+JP: わ、わたし……『桐乃の趣味を、ちゃんとわかりたい』と言いましたけど
+EN: Ayase「I-I did say that I... wanted to properly understand＿Kirino's hobby.」
+HB: Ayase「E-Eu disse que... queria entender corretamente＿o hobby de Kirino.」
+ES: 「Y-Yo sí dije que... quería entender adecuadamente la afición＿de Kirino.」
+PT: e-eu... disse que "queria entender direito o hobby da Kirino", mas
+ST: ok
+
+@144 fala id=515 locutor=あやせ alinh=id
+JP: さすがに【エッチなゲーム】を見に行くのは無理です
+EN: Ayase「But on second thought, 【H-games】 are still too＿much.」
+HB: Ayase「Mas, pensando bem, 【H-games】 ainda são demais.」
+ES: 「Pero pensándolo mejor, los 【H-games】 todavía son＿demasiado.」
+PT: ir ver 【Jogos eróticos】 não dá.
+ST: ok
+
+@145 fala id=14070 locutor=京介 alinh=id
+JP: そうだな、わかった
+EN: Kyousuke「Alright, I get it.」
+HB: Kyousuke「Tudo bem, entendi.」
+ES: 「Muy bien, lo entiendo.」
+PT: É, tá bom, entendi.
+ST: ok
+
+@146 narracao id=9346 alinh=id
+JP: 今日はあくまでソフトな場所を見せて、少しずつあやせの偏見を解きほぐして行くとしよう
+EN: Today I'll bring her somewhere more common and＿gradually melt her prejudice.
+HB: Hoje vou trazê-la para um lugar mais comum e aos＿poucos derrubo o preconceito dela.
+ES: Hoy la llevaré a algún lugar más común y derretiré＿gradualmente su prejuicio.
+PT: Hoje vou mostrar só lugares leves e ir desfazendo aos poucos o preconceito da Ayase.
+ST: ok
+
+@163 narracao id=9347 alinh=id
+JP: まず、俺達が向かったのは……
+EN: Our first stop was...
+HB: Nossa primeira parada foi...
+ES: Nuestra primera parada fue...
+PT: Primeiro, fomos...
+ST: ok
+
+@164 narracao id=9348 alinh=id
+JP: 桐乃たちがよく行く、同人ショップだ
+EN: The doujin shop that Kirino frequents.
+HB: A loja de doujins que Kirino frequenta.
+ES: La tienda doujin que Kirino frecuenta.
+PT: à loja de doujin aonde a Kirino e as outras sempre vão.
+ST: ok
+
+@165 narracao id=9349 alinh=id
+JP: 一階部分は普通の本屋とあまり変わらないので、あやせに見せても大丈夫だろう
+EN: It shouldn't be a problem bringing Ayase here,＿since the first floor is more or less an ordinary＿book store..
+HB: Não deve ser um problema trazer Ayase aqui, já que＿o primeiro andar é mais ou menos uma livraria＿comum...
+ES: No debería ser un problema llevar a Ayase aquí, ya que＿el primer piso es más o menos una librería ordinaria..
+PT: O primeiro andar não é muito diferente de uma livraria comum, então deve dar pra mostrar pra Ayase.
+ST: ok
+
+@170 fala id=516 locutor=あやせ alinh=id
+JP: うぅ……なんだか漫画ばっかり……
+EN: Ayase「Uu... It's all manga here...」
+HB: Ayase「Uu... Aqui é tudo mangá...」
+ES: 「Uu... Todo aquí es manga...」
+PT: Uuu... é só mangá...
+ST: ok
+
+@171 narracao id=9350 alinh=id
+JP: あれ、すでにダメっぽいぞ
+EN: Huh? She's already bailing?
+HB: Hã? Ela já está se libertando?
+ES: ¿Huh? ¿Ya se está echando atrás?
+PT: Ué, já parece que não deu certo.
+ST: ok
+
+@172 fala id=14071 locutor=京介 alinh=id
+JP: おまえもしかして、漫画嫌いなの？
+EN: Kyousuke「Say, do you hate manga?」
+HB: Kyousuke「Diga, você odeia mangá?」
+ES: 「Dime, ¿odias el manga?」
+PT: Você, por acaso, não gosta de mangá?
+ST: ok
+
+@173 fala id=517 locutor=あやせ alinh=id
+JP: ……好きでも嫌いでもありませんけど
+EN: Ayase「...I neither hate nor like it.」
+HB: Ayase「...Eu não odeio nem gosto disso.」
+ES: 「...Ni lo odio ni me gusta.」
+PT: ......Nem gosto, nem desgosto.
+ST: ok
+
+@174 narracao id=9351 alinh=id
+JP: 興味ないってことか
+EN: So she's totally uninterested then.
+HB: Então ela está totalmente desinteressada.
+ES: Entonces está totalmente desinteresada.
+PT: Quer dizer, não tem interesse.
+ST: ok
+
+@175 narracao id=9353 alinh=id
+JP: ……これは厳しい
+EN: ...This'll be tricky.
+HB: ...Isso vai ser complicado.
+ES: ...Esto será complicado.
+PT: ......Isso vai ser difícil.
+ST: ok
+
+@176 narracao id=9354 alinh=id
+JP: 漫画の面白さがわからんとは……こいつとは趣味が合わんな
+EN: If she can't see why manga can be interesting...＿She'll have a hard time accepting this hobby..
+HB: Se ela não consegue ver por que o mangá pode ser＿interessante... Ela terá dificuldade em aceitar＿esse hobby.
+ES: Si no puede ver por qué el manga puede ser interesante...＿Tendrá dificultades para aceptar esta afición..
+PT: Não entender a graça do mangá... eu e ela não temos os mesmos gostos mesmo.
+ST: ok
+
+@177 fala id=14072 locutor=京介 alinh=id
+JP: ……桐乃が好きな漫画、読んでみるか？
+EN: Kyousuke「Want to try reading a manga that Kirino likes?」
+HB: Kyousuke「Quer tentar ler um mangá que Kirino goste?」
+ES: 「¿Quieres intentar leer un manga que le guste a Kirino?」
+PT: ......Quer ler os mangás de que a Kirino gosta?
+ST: ok
+
+@179 fala id=518 locutor=あやせ alinh=id
+JP: え？
+EN: Ayase「Eh?」
+HB: Ayase「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@180 fala id=14073 locutor=京介 alinh=id
+JP: 確か……これと、これと、あとこのあたりが、面白いって言ってたな
+EN: Kyousuke「Let's see... This, this and this over here, Kirino＿mentioned they're pretty interesting...」
+HB: Kyousuke「Vejamos... Isso, isso e isso aqui, Kirino＿mencionou que são bem interessantes...」
+ES: 「Veamos... Este, este y este de aquí, Kirino mencionó＿que son bastante interesantes...」
+PT: Se não me engano... ela disse que este, este e uns desta parte são legais.
+ST: ok
+
+@181 narracao id=9355 alinh=id
+JP: 俺は幾つか、桐乃が好きだと言っていた漫画を選んで、あやせに見せた
+EN: I picked a couple of volumes which Kirino likes and＿showed them to Ayase.
+HB: Peguei alguns volumes que Kirino gosta e＿mostrei para Ayase.
+ES: Escogí un par de volúmenes que a Kirino le gustan y se＿los mostré a Ayase.
+PT: Escolhi alguns mangás de que a Kirino disse gostar e mostrei pra Ayase.
+ST: ok
+
+@182 narracao id=9356 alinh=id
+JP: 桐乃にムリヤリすすめられて、俺も読んだことがあるが、どれも女の子向けのものだ
+EN: I've read these since Kirino forced me, but they're＿mainly aimed at girls..
+HB: Eu os li desde que Kirino me obrigou, mas eles＿são voltados principalmente para meninas.
+ES: He leído estos desde que Kirino me obligó, pero están＿principalmente dirigidos a chicas..
+PT: A Kirino me obrigou a ler, então eu também conheço; todos são voltados pra garotas.
+ST: ok
+
+@183 fala id=14074 locutor=京介 alinh=id
+JP: 変な漫画じゃないから。試しに読んでみたら？
+EN: Kyousuke「These aren't strange at all, so you should try them.」
+HB: Kyousuke「Eles não são nada estranhos, então você deveria＿experimentá-los.」
+ES: 「Estos no son nada raros, así que deberías intentarlos.」
+PT: Não são mangás estranhos. Que tal tentar ler?
+ST: ok
+
+@189 fala id=519 locutor=あやせ alinh=id
+JP: わ、わかりました。……帰ってから、読んでみます
+EN: Ayase「O-Okay. I'll try reading them when I get home.」
+HB: Ayase「O-OK. Vou tentar lê-los quando chegar em casa.」
+ES: 「E-Está bien. Intentaré leerlos cuando llegue a casa.」
+PT: E-entendido. ......Vou ler quando chegar em casa.
+ST: ok
+
+@190 fala id=14075 locutor=京介 alinh=id
+JP: うん、そうしろ
+EN: Kyousuke「Great, you do that.」
+HB: Kyousuke「Ótimo, faça isso.」
+ES: 「Genial, haz eso.」
+PT: Isso, faz isso.
+ST: ok
+
+@191 fala id=14076 locutor=京介 alinh=id
+JP: じゃ、買ってくるから、ちょっと待ってろよ
+EN: Kyousuke「I'll just go and pay for them, so just wait here.」
+HB: Kyousuke「Eu vou pagar por eles, então espere aqui.」
+ES: 「Solo iré a pagarlos, así que espera aquí.」
+PT: Então vou pagar; espera um pouco.
+ST: ok
+
+@193 fala id=520 locutor=あやせ alinh=id
+JP: えっ……わたし、払いますよ
+EN: Ayase「Eh... I'll pay.」
+HB: Ayase「Eh... Eu pago.」
+ES: 「Eh... Yo pagaré.」
+PT: Hã... eu pago.
+ST: ok
+
+@194 fala id=14077 locutor=京介 alinh=id
+JP: いーって。俺がすすめたんだからさ
+EN: Kyousuke「It's okay. I picked them for you anyway.」
+HB: Kyousuke「Tudo bem. Eu os escolhi para você de qualquer＿maneira.」
+ES: 「Está bien. Los escogí por ti de todos modos.」
+PT: Deixa. Fui eu que recomendei.
+ST: ok
+
+@200 fala id=521 locutor=あやせ alinh=id
+JP: あ、ありがとうございます
+EN: Ayase「Ah, thank you very much.」
+HB: Ayase「Ah, Muito obrigada.」
+ES: 「Ah, muchas gracias.」
+PT: M-muito obrigada.
+ST: ok
+
+@201 narracao id=9357 alinh=id
+JP: 小さなことからコツコツと、だよな
+EN: She minds even the smallest details, huh.
+HB: Ela se importa até com os mínimos detalhes, hein.
+ES: Se fija incluso en los detalles más pequeños, huh.
+PT: Pequenos passos, um de cada vez, né.
+NT: 小さなことからコツコツと (bordão: 'aos pouquinhos'). EN errou.
+ST: ok
+
+@214 narracao id=9358 alinh=id
+JP: 会計を済ませて戻ってくると、あやせがいなくなっていた
+EN: Ayase was gone when I returned from the register.
+HB: Ayase tinha ido embora quando voltei do caixa.
+ES: Ayase había desaparecido cuando volví de la caja registradora.
+PT: Quando voltei do caixa, a Ayase tinha sumido.
+ST: ok
+
+@215 fala id=14078 locutor=京介 alinh=id
+JP: あれ？　どこ行きやがった、あいつ……
+EN: Kyousuke「Huh? Where did she go?」
+HB: Kyousuke「Hã? Onde ela foi?」
+ES: 「¿Huh? ¿A dónde fue?」
+PT: Ué? Pra onde ela foi...
+ST: ok
+
+@216 narracao id=9359 alinh=id
+JP: 店内を見回してみるが、どこにもいない
+EN: I looked around the shop but she was nowhere to＿be seen.
+HB: Olhei ao redor da loja, mas ela não estava em＿lugar nenhum.
+ES: Busqué por toda la tienda pero no estaba por ningún lado.
+PT: Olhei pela loja, e nada.
+ST: ok
+
+@217 fala id=14079 locutor=京介 alinh=id
+JP: ……ま、まさか
+EN: Kyousuke「S-She couldn't have...」
+HB: Kyousuke「E-Ela não poderia...」
+ES: 「N-No podría haber...」
+PT: ......N-não pode ser...
+ST: ok
+
+@234 fala id=522 locutor=あやせ alinh=id
+JP: お、お兄さん！
+EN: Ayase「O-Onii-san!」
+HB: Ayase「O-Onii-san!」
+ES: 「¡O-Onii-san!」
+PT: O-Onii-san!
+ST: ok
+
+@236 fala id=14080 locutor=京介 alinh=id
+JP: うおっ
+EN: Kyousuke「Whoa!」
+HB: Kyousuke「Caramba!」
+ES: 「¡Whoa!」
+PT: Uoh.
+ST: ok
+
+@242 fala id=523 locutor=あやせ alinh=id
+JP: な、なんですかこのお店はっ！　二階にのぼったとたん……え、えええ、エッチな本がいっぱいじゃないですかぁ──っ！
+EN: Ayase「W-What is wrong with this store?! As I stepped onto＿the second floor... H-H-H-books everywhere-!」
+HB: Ayase「O-O que há de errado com esta loja?! Quando entrei＿no segundo andar... L-L-L-livros por toda parte-!」
+ES: 「¡¿Qué tiene de malo esta tienda?! En cuanto pisé el segundo＿piso... ¡L-L-L-ibros por todos lados!」
+PT: Q-que loja é essa!? Assim que eu subi para o segundo andar... é-é-é só livro erótico!
+ST: ok
+
+@243 fala id=14081 locutor=京介 alinh=id
+JP: そういう売場なんだよ
+EN: Kyousuke「That's just what they sell here.」
+HB: Kyousuke「Isso é apenas o que eles vendem aqui.」
+ES: 「Eso es justo lo que venden aquí.」
+PT: É essa a seção, ué.
+ST: ok
+
+@249 fala id=524 locutor=あやせ alinh=id
+JP: さ、さてはわたしにセクハラをするために、このお店に連れてきたんですね！
+EN: Ayase「I-I knew you brought me here so you could sexually＿harass me!」
+HB: Ayase「E-Eu sabia que você me trouxe aqui para me assediar＿sexualmente!」
+ES: 「¡S-Sabía que me trajiste aquí para poder acosarme＿sexualmente!」
+PT: E-então você me trouxe a esta loja para me assediar!
+ST: ok
+
+@250 fala id=14082 locutor=京介 alinh=id
+JP: 誤解だって！　注意書きをろくに見ないで、勝手にのぼっていくやつが悪い
+EN: Kyousuke「That's a misunderstanding! It's not my fault you＿went up to the second floor without looking at the＿signs!!」
+HB: Kyousuke「Isso é um mal-entendido! Não tenho culpa de você＿ter subido ao segundo andar sem olhar as placas!!」
+ES: 「¡Eso es un malentendido! ¡No es mi culpa que subieras＿al segundo piso sin mirar los letreros!」
+PT: Mal-entendido! A culpa é de quem sobe sem nem ler os avisos.
+ST: ok
+
+@252 fala id=525 locutor=あやせ alinh=id
+JP: う、うう……でも……でも……
+EN: Ayase「U-Uu... But... But...」
+HB: Ayase「U-Uu... Mas... Mas...」
+ES: 「U-Uu... Pero... Pero...」
+PT: U-uuu... mas... mas...
+ST: ok
+
+@253 fala id=526 locutor=あやせ alinh=id
+JP: もう無理です……外に出ましょう
+EN: Ayase「I can't take it anymore... Let's go out.」
+HB: Ayase「Não aguento mais... Vamos sair.」
+ES: 「No puedo soportarlo más... Salgamos.」
+PT: Não aguento mais... vamos sair.
+ST: ok
+
+@254 fala id=14083 locutor=京介 alinh=id
+JP: ……大丈夫かよ
+EN: Kyousuke「...Are you okay?」
+HB: Kyousuke「...Você está bem?」
+ES: 「...¿Estás bien?」
+PT: ......Tá tudo bem?
+ST: ok
+
+@255 narracao id=9360 alinh=id
+JP: アキバをあやせと二人で見て回るなんて、どだい無理があるんだよな！
+EN: So walking around Akiba with Ayase is still＿impossible, I see!
+HB: Então andar por Akiba com Ayase ainda é impossível,＿entendo!
+ES: ¡Así que caminar por Akiba con Ayase todavía es imposible,＿ya veo!
+PT: Andar por Akiba com a Ayase é, desde o começo, missão impossível!
+ST: ok
+
+@256 narracao id=9361 alinh=id
+JP: 軽く請け負ってしまったのはいいが……
+EN: It was a light one this time, but...
+HB: Foi leve dessa vez, mas...
+ES: Esta vez fue una leve, pero...
+PT: Topei sem pensar muito, mas...
+ST: ok
+
+@257 narracao id=9362 alinh=id
+JP: い、胃が痛い……
+EN: M-My stomach still hurts...
+HB: M-Minha barriga ainda dói...
+ES: A-Aún me duele el estómago...
+PT: o-o estômago dói...
+ST: ok

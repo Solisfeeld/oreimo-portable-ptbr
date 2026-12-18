@@ -1,0 +1,287 @@
+{
+ "resultado": true,
+ "verificacoes": {
+  "consolidado: SHA-256 = o registrado na verificação da recuperação": {
+   "ok": true,
+   "detalhe": "e993ec59e247bbe392fcdb74c34058b641514ab33b868c59f668ca86791efa15"
+  },
+  "consolidado: 2.610 linhas, sem chave duplicada": {
+   "ok": true,
+   "detalhe": "2610 linhas; duplicadas []"
+  },
+  "consolidado: nenhum PT vazio": {
+   "ok": true,
+   "detalhe": "0"
+  },
+  "base F10: cada cena = hash registrado no build da Fase 10": {
+   "ok": true,
+   "detalhe": "269 cenas; diferentes []"
+  },
+  "base F10 × oficial: só as 6 cenas do patch das 7 diferem": {
+   "ok": true,
+   "detalhe": "['_GSEN_0003A', '_GSEN_0013T', '_GSEN_0022A', '_GSEN_0023A', '_GSEN_0025A', '_GSEN_0027E']"
+  },
+  "consolidado: todas as chaves existem nas cenas (nenhuma ausente)": {
+   "ok": true,
+   "detalhe": "[]"
+  },
+  "consolidado: JP = JP do arquivo de cena (nenhuma chave deslocada)": {
+   "ok": true,
+   "detalhe": "[]"
+  },
+  "consolidado: JP = texto do bloco no OBJ JP original": {
+   "ok": true,
+   "detalhe": "[]"
+  },
+  "43: 43 chaves distintas, todas no consolidado": {
+   "ok": true,
+   "detalhe": "43"
+  },
+  "43: são exatamente as chaves do consolidado com PT na base F10": {
+   "ok": true,
+   "detalhe": "com PT 43; fora das 43 []"
+  },
+  "43: idem no oficial": {
+   "ok": true,
+   "detalhe": "43"
+  },
+  "7: chaves distintas e todas dentro das 43": {
+   "ok": true,
+   "detalhe": "[('_GSEN_0003A', 69), ('_GSEN_0013T', 124), ('_GSEN_0022A', 28), ('_GSEN_0023A', 77), ('_GSEN_0025A', 156), ('_GSEN_0027E', 13), ('_GSEN_0027E', 15)]"
+  },
+  "7: na base F10, PT = texto completo restaurado": {
+   "ok": true,
+   "detalhe": "[]"
+  },
+  "7: no oficial, PT = o texto truncado (patch ainda não aplicado)": {
+   "ok": true,
+   "detalhe": "[]"
+  },
+  "7: consolidado (cópia restaurada) = texto completo": {
+   "ok": true,
+   "detalhe": "[]"
+  },
+  "43: PT da base F10 = PT da cópia restaurada": {
+   "ok": true,
+   "detalhe": "[]"
+  },
+  "2.567: chaves do consolidado sem PT na base F10": {
+   "ok": true,
+   "detalhe": "2567"
+  },
+  "2.567 = todas as unidades sem PT nas cenas (nenhuma unidade sem PT fora do consolidado)": {
+   "ok": true,
+   "detalhe": "sem PT nas cenas: 2567; fora do consolidado: []"
+  },
+  "partição: 43 + 2.567 = 2.610, sem sobreposição": {
+   "ok": true,
+   "detalhe": ""
+  }
+ },
+ "sha256_copia_restaurada": "e993ec59e247bbe392fcdb74c34058b641514ab33b868c59f668ca86791efa15",
+ "k43": [
+  [
+   "_CKUR_0017B",
+   75
+  ],
+  [
+   "_CKUR_0017B",
+   88
+  ],
+  [
+   "_CKUR_0018A",
+   64
+  ],
+  [
+   "_CKUR_0018A",
+   65
+  ],
+  [
+   "_CKUR_0018A",
+   70
+  ],
+  [
+   "_CKUR_0018A",
+   73
+  ],
+  [
+   "_CKUR_0018A",
+   78
+  ],
+  [
+   "_CKUR_0018A",
+   92
+  ],
+  [
+   "_CKUR_0018B",
+   73
+  ],
+  [
+   "_CKUR_0018B",
+   80
+  ],
+  [
+   "_CKUR_0018B",
+   85
+  ],
+  [
+   "_CKUR_0020T",
+   67
+  ],
+  [
+   "_DSAO_0031A",
+   70
+  ],
+  [
+   "_FAYA_0002A",
+   121
+  ],
+  [
+   "_FAYA_0027A",
+   65
+  ],
+  [
+   "_FAYA_0027A",
+   75
+  ],
+  [
+   "_FAYA_0027A",
+   77
+  ],
+  [
+   "_FAYA_0027A",
+   81
+  ],
+  [
+   "_FAYA_0027A",
+   83
+  ],
+  [
+   "_FAYA_0032A",
+   57
+  ],
+  [
+   "_GSEN_0001T",
+   54
+  ],
+  [
+   "_GSEN_0002A",
+   51
+  ],
+  [
+   "_GSEN_0003A",
+   55
+  ],
+  [
+   "_GSEN_0003A",
+   67
+  ],
+  [
+   "_GSEN_0003A",
+   69
+  ],
+  [
+   "_GSEN_0005T",
+   65
+  ],
+  [
+   "_GSEN_0006A",
+   93
+  ],
+  [
+   "_GSEN_0009T",
+   163
+  ],
+  [
+   "_GSEN_0013T",
+   124
+  ],
+  [
+   "_GSEN_0014G",
+   1
+  ],
+  [
+   "_GSEN_0022A",
+   28
+  ],
+  [
+   "_GSEN_0023A",
+   77
+  ],
+  [
+   "_GSEN_0025A",
+   156
+  ],
+  [
+   "_GSEN_0027E",
+   13
+  ],
+  [
+   "_GSEN_0027E",
+   15
+  ],
+  [
+   "_GSEN_0028A",
+   279
+  ],
+  [
+   "_GSEN_0028A",
+   280
+  ],
+  [
+   "_KIFK_0003A",
+   86
+  ],
+  [
+   "_KIFK_0007A",
+   120
+  ],
+  [
+   "_LTAM_0000A",
+   138
+  ],
+  [
+   "_LTAM_0000A",
+   164
+  ],
+  [
+   "_LTAM_0001A",
+   354
+  ],
+  [
+   "_LTAM_0003A",
+   1
+  ]
+ ],
+ "k7": [
+  [
+   "_GSEN_0003A",
+   69
+  ],
+  [
+   "_GSEN_0013T",
+   124
+  ],
+  [
+   "_GSEN_0022A",
+   28
+  ],
+  [
+   "_GSEN_0023A",
+   77
+  ],
+  [
+   "_GSEN_0025A",
+   156
+  ],
+  [
+   "_GSEN_0027E",
+   13
+  ],
+  [
+   "_GSEN_0027E",
+   15
+  ]
+ ],
+ "n2567": 2567
+}

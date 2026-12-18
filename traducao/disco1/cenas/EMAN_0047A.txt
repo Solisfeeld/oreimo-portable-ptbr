@@ -1,0 +1,222 @@
+# CENA EMAN_0047A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 麻奈実編・黒猫は見た
+EN: Manami Route ・ What Kuroneko Saw
+HB: Rota Manami ・ O que Kuroneko viu
+ES: Ruta de Manami · Lo Que Vio Kuroneko
+PT: Rota Manami · O que a Kuroneko viu
+NT: reaproveitado de EMAN_0046A@1
+ST: ok
+
+@14 narracao id=8870 alinh=id
+JP: あいつ、目が合ったってのに──
+EN: That girl... our eyes even met. And yet...
+HB: Aquela garota... nossos olhares até se encontraram.＿E ainda...
+ES: Esa chica... incluso nuestras miradas se cruzaron. Y sin＿embargo...
+PT: Aquela lá, mesmo com os nossos olhares se cruzando—
+ST: ok
+
+@15 narracao id=8871 alinh=id
+JP: さっき、黒猫は絶対にこっちを見てた。そのくせ、無表情ですたすた歩いていくなんて……
+EN: Kuroneko was definitely looking this way earlier. In＿spite of that, she just turned and briskly walked＿away with that expressionless face...
+HB: Kuroneko certamente estava olhando para cá antes.＿Apesar disso, ela apenas se virou e se afastou＿rapidamente com aquele rosto inexpressivo...
+ES: Kuroneko definitivamente estaba mirando hacia aquí antes.＿A pesar de eso, simplemente se dio la vuelta y se alejó＿con paso ligero con esa cara sin expresión...
+PT: agora há pouco, a Kuroneko com certeza tava olhando pra cá. E, mesmo assim, sair andando a passos rápidos, sem expressão nenhuma...
+ST: ok
+
+@17 fala id=12273 locutor=京介 alinh=id
+JP: おい！　おい、黒猫！！
+EN: Kyousuke「Hey! Hey, Kuroneko!!」
+HB: Kyousuke「Ei! Ei, Kuroneko!!」
+ES: 「¡Oye! ¡Oye, Kuroneko!!」
+PT: Ei! Ei, Kuroneko!!
+ST: ok
+
+@22 fala id=4868 locutor=黒猫 alinh=id
+JP: ……なにかしら
+EN: Kuroneko「...What might it be this time?」
+HB: Kuroneko「...O que pode ser desta vez?」
+ES: 「...¿Qué podría ser esta vez?」
+PT: ......O que foi?
+NT: reaproveitado de DSAO_0040A@270
+ST: ok
+
+@23 fala id=12274 locutor=京介 alinh=id
+JP: い、いやこっちのことも気づいてたんだろ？　なのに行っちまおうとしてたからさ──
+EN: Kyousuke「J-just, just that you noticed us too, right? But now＿you're just leaving...」
+HB: Kyousuke「S-só, só que você nos notou também, certo?＿as agora você está indo embora...」
+ES: 「S-solo, solo que también nos notaste, ¿verdad? Pero ahora＿te estás yendo...」
+PT: É, é que você percebeu a gente, né? Mesmo assim, ia indo embora—
+ST: ok
+
+@25 fala id=4869 locutor=黒猫 alinh=id
+JP: ……フッ、無様ね
+EN: Kuroneko「Hmph. How uncouth.」
+HB: Kuroneko「Hmph. Que grosseiro.」
+ES: 「Hmph. Qué inculto.」
+PT: ......Hmph, que deplorável.
+ST: ok
+
+@27 narracao id=8872 alinh=id
+JP: ぶ、ぶざま……？
+EN: U-Uncouth...?
+HB: G-Grosseiro...?
+ES: ¿I-Inculto...?
+PT: D-deplorável...?
+ST: ok
+
+@28 narracao id=8873 alinh=id
+JP: おおよそ日常生活で聞くことのないその単語が、今の俺ってか……？
+EN: That's not the kind of word you hear everyday. Is＿she talking about me...?
+HB: Esse não é o tipo de palavra que você ouve todos＿os dias. Ela está falando de mim...?
+ES: Ese no es el tipo de palabra que se escucha todos los días.＿¿Está hablando de mí...?
+PT: Uma palavra que quase nunca se ouve no dia a dia... sou eu, agora...?
+ST: ok
+
+@29 narracao id=8874 alinh=id
+JP: いや、ちがうちがう！　そうじゃなくて！
+EN: Ahh, whatever, never mind that!
+HB: Ahh, tanto faz, não importa!
+ES: Ahh, lo que sea, ¡olvidemos eso!
+PT: Não, não, não! Não é isso!
+ST: ok
+
+@31 fala id=12275 locutor=京介 alinh=id
+JP: あのさ、その──
+EN: Kyousuke「Listen, about-」
+HB: Kyousuke「Ouça, sobre-」
+ES: 「Escucha, sobre-」
+PT: Escuta, é que—
+ST: ok
+
+@33 fala id=4870 locutor=黒猫 alinh=id
+JP: しっ。黙りなさい
+EN: Kuroneko「Shh. Be silent.」
+HB: Kuroneko「Shh. Fique em silencio.」
+ES: 「Shh. Guarda silencio.」
+PT: Shh. Cale-se.
+ST: ok
+
+@34 fala id=12276 locutor=京介 alinh=id
+JP: ええ！？
+EN: Kyousuke「EH!?」
+HB: Kyousuke「EH!?」
+ES: 「¡¿EH!?」
+PT: Hã!?
+ST: ok
+
+@36 fala id=4871 locutor=黒猫 alinh=id
+JP: 妖気が辺りを満たしているわ。迂闊なことは喋らないで
+EN: Kuroneko「I can feel this area welling up with negative energy.＿Don't speak of such trivial things.」
+HB: Kuroneko「Posso sentir esta área se enchendo de energia＿negativa. Não fale dessas coisas triviais.」
+ES: 「Puedo sentir esta zona rebosando de energía negativa.＿No hables de cosas tan triviales.」
+PT: Uma aura maligna enche este lugar. Não diga nada imprudente.
+ST: ok
+
+@37 fala id=12277 locutor=京介 alinh=id
+JP: ま、またそういうのか……
+EN: Kyousuke「T-That stuff again...」
+HB: Kyousuke「E-Essa coisa de novo...」
+ES: 「E-Eso otra vez...」
+PT: L-lá vem ela com isso de novo...
+ST: ok
+
+@39 fala id=4872 locutor=黒猫 alinh=id
+JP: …………ふう。もう去ったようね。いいわよ話をしても
+EN: Kuroneko「Hm, it's gone already. Very well, we shall speak.」
+HB: Kuroneko「Hum, já foi. Muito bem, vamos falar.」
+ES: 「Hm, ya se fue. Muy bien, hablemos.」
+PT: ............Ufa. Parece que já se foi. Pode falar.
+ST: ok
+
+@40 fala id=12278 locutor=京介 alinh=id
+JP: あ、ああ。あのさ、黒猫としては、パッと見、ギャルゲーみたいなシチュエーションって思ったかもしんねーけどよ……
+EN: Kyousuke「Y-Yeaah... See, at first glance, you may have＿thought it was a Galge-eqsue situation but...」
+HB: Kyousuke「S-Sim... Veja, à primeira vista, você pode ter＿pensado que era uma situação do tipo Galge, mas...」
+ES: 「S-Sí... Verás, a primera vista, puede que hayas pensado＿que era una situación de Galge pero...」
+PT: A-ah. Escuta, pra você, à primeira vista, pode ter parecido uma situação de galge, mas...
+ST: ok
+
+@50 fala id=12280 locutor=京介 alinh=id
+JP: えっと、あのさ、これは──
+EN: Kyousuke「Hm... You see, this is-」
+HB: Kyousuke「Hm... Veja, isso é-」
+ES: 「Hm... Verás, esto es-」
+PT: Hã, escuta, isto é—
+ST: ok
+
+@52 fala id=4873 locutor=黒猫 alinh=id
+JP: 聞く価値があるとは思えないわね
+EN: Kuroneko「I don't think this merits listening.」
+HB: Kuroneko「Acho que isto não merece ser ouvido.」
+ES: 「No creo que esto merezca ser escuchado.」
+PT: Não creio que valha a pena ouvir.
+ST: ok
+
+@53 fala id=12281 locutor=京介 alinh=id
+JP: ちょっと待て、俺はまだ何も言ってないぞ
+EN: Kyousuke「Wait, I didn't even say anything yet.」
+HB: Kyousuke「Espere, eu nem disse nada ainda.」
+ES: 「Espera, ni siquiera he dicho nada todavía.」
+PT: Peraí, eu ainda nem disse nada.
+ST: ok
+
+@55 fala id=4874 locutor=黒猫 alinh=id
+JP: ……無様ね
+EN: Kuroneko「...So uncouth.」
+HB: Kuroneko「...Que grosseiro.」
+ES: 「...Tan inculto.」
+PT: ......Que deplorável.
+ST: ok
+
+@56 fala id=12282 locutor=京介 alinh=id
+JP: な、何度も言うなよ！
+EN: Kyousuke「D-Don't say that again!」
+HB: Kyousuke「N-Não diga isso de novo!」
+ES: 「¡N-No digas eso otra vez!」
+PT: N-não fica repetindo!
+ST: ok
+
+@62 fala id=4875 locutor=黒猫 alinh=id
+JP: いいえ。大事なことだから何度でも言うわ。今のあなたは無様。間違いない
+EN: Kuroneko「No. It's important, so I'll say it as many times as＿needed. Right now, you are uncouth. There's no＿doubt about it.」
+HB: Kuroneko「Não. É importante, então vou dizer quantas vezes＿forem necessárias. Neste momento, você é rude.＿Não há dúvida sobre isso.」
+ES: 「No. Es importante, así que lo diré tantas veces como sea＿necesario. Ahora mismo, eres inculto. No hay duda＿al respecto.」
+PT: Não. Por ser importante, repito quantas vezes for preciso. Você, agora, está deplorável. Sem dúvida.
+NT: 大事なことだから何度でも言う (eco do meme 大事なことなので二回言いました).
+ST: ok
+
+@63 fala id=12283 locutor=京介 alinh=id
+JP: ……くっ
+EN: Kyousuke「Guh!」
+HB: Kyousuke「Guh!」
+ES: 「¡Guh!」
+PT: ......Ngh.
+ST: ok
+
+@64 narracao id=8875 alinh=id
+JP: な、なんか、今日の黒猫は相当お怒りモードだな……！
+EN: Jeez, Kuroneko sure is in "wrath" mode today!
+HB: Caramba, Kuroneko com certeza está no modo "ira"＿hoje!
+ES: Dios, ¡Kuroneko seguro que está en modo «ira» hoy!
+PT: P-parece que hoje a Kuroneko tá em modo fúria total...!
+ST: ok
+
+@66 fala id=4876 locutor=黒猫 alinh=id
+JP: “《刻：とき》”が呼んでいるわ……。さようなら
+EN: Kuroneko「"Time" is beckoning... Farewell.」
+HB: Kuroneko「"Tempo" está acenando... Adeus.」
+ES: 「El «tiempo» está llamando... Adiós.」
+PT: O "Tempo" me chama... Adeus.
+NT: 《刻：とき》 = 'Tempo' (chuuni).
+ST: ok
+
+@70 fala id=12284 locutor=京介 alinh=id
+JP: 一体、なんなんだよ……
+EN: Kyousuke「The heck was that...?」
+HB: Kyousuke「O que diabos foi isso...?」
+ES: 「¿Qué demonios fue eso...?」
+PT: Que é que foi isso, afinal...
+ST: ok

@@ -1,0 +1,155 @@
+{
+ "execucao": "f13__FAYA_0032A_REV_L07",
+ "iso_sha256": "0b44ba5cc21cb352f542f8baef1c61a062cba1ddaa9547bd7bf598aa76011499",
+ "fim": "ate",
+ "duracao_s": 65.7,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-10_09:58:25; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-10_10:00:55",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [],
+ "escolhas": [],
+ "replicas": [],
+ "trilha": {
+  "_FAYA_0032A": [
+   19,
+   20,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   37,
+   38,
+   40,
+   41,
+   44,
+   46,
+   47,
+   53,
+   54,
+   57,
+   58,
+   64,
+   65,
+   66,
+   67,
+   68,
+   74
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_FAYA_0032A",
+   "bloco": 64,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0032A",
+   "bloco": 65,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0032A",
+   "bloco": 66,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0032A",
+   "bloco": 67,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0032A",
+   "bloco": 68,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_FAYA_0032A",
+   "idx_jp": 67,
+   "tipo": "alterada_f13",
+   "blocos": [
+    67
+   ],
+   "caixas": [
+    {
+     "bloco": 67,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0003__FAYA_0032A_b0067.png",
+     "estavel": true,
+     "medida": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 1,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 68,
+        "x_fim": 360,
+        "x_fim_previsto": 360.5,
+        "desvio_bruto_px": -0.5,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": -0.5,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 1059
+     },
+     "placa": {
+      "locutor_obj": null,
+      "dif_outra_caixa_da_mesma_fala": null,
+      "pixels_nome": 1059,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 65,
+      "dif_min_outro_locutor": 56,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0003__FAYA_0032A_b0067.png",
+     "medida_ultimo_quadro": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 1,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 68,
+        "x_fim": 360,
+        "x_fim_previsto": 360.5,
+        "desvio_bruto_px": -0.5,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": -0.5,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 1059
+     }
+    }
+   ]
+  }
+ ]
+}

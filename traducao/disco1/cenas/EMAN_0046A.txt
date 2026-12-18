@@ -1,0 +1,361 @@
+# CENA EMAN_0046A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 麻奈実編・黒猫は見た
+EN: Manami Route ・ What Kuroneko Saw
+HB: Rota Manami ・ O que Kuroneko viu
+ES: Ruta de Manami · Lo Que Vio Kuroneko
+PT: Rota Manami · O que a Kuroneko viu
+ST: ok
+
+@16 fala locutor=黒猫 alinh=seq
+JP: …………
+EN: Kuroneko「...」
+HB: Kuroneko「...」
+ES: 「...」
+PT: ............
+NT: reaproveitado de AKYO_0048A@112
+ST: ok
+
+@17 fala id=12263 locutor=京介 alinh=id
+JP: お、おおおい、黒猫！
+EN: Kyousuke「H-Heeeey! Kuroneko!」
+HB: Kyousuke「E-Eeeeei! Kuroneko!」
+ES: 「H-Heeeey! ¡Kuroneko!」
+PT: Ô-ô-ôô, Kuroneko!
+ST: ok
+
+@22 fala id=4855 locutor=黒猫 alinh=id
+JP: ……なにか？
+EN: Kuroneko「...What?」
+HB: Kuroneko「...O que?」
+ES: 「...¿Qué?」
+PT: ......Algum problema?
+ST: ok
+
+@23 fala id=12264 locutor=京介 alinh=id
+JP: おまえ……み、見てたのか？
+EN: Kyousuke「Were... Were you looking at us?」
+HB: Kyousuke「Você estava... Você estava olhando para nós?」
+ES: 「¿Es-Estabas... mirándonos?」
+PT: Você... v-viu?
+ST: ok
+
+@29 fala id=4856 locutor=黒猫 alinh=id
+JP: 見ようとして見たものじゃないけれど
+EN: Kuroneko「It's not like I did it on purpose.」
+HB: Kuroneko「Não é como se eu tivesse feito de propósito.」
+ES: 「No es como si lo hubiera hecho a propósito.」
+PT: Não foi algo que eu tenha visto por querer.
+ST: ok
+
+@30 fala id=12265 locutor=京介 alinh=id
+JP: いや～こ、これは……な？
+EN: Kyousuke「No, I mean... this is just... you know?」
+HB: Kyousuke「Não, quero dizer... isso é só... sabe?」
+ES: 「No, quiero decir... esto es solo... ¿sabes?」
+PT: Não～ i-isso aqui é... sabe?
+ST: ok
+
+@31 fala id=4857 locutor=黒猫 alinh=id
+JP: これは？
+EN: Kuroneko「This is just...?」
+HB: Kuroneko「Isso é só...?」
+ES: 「¿Esto es solo...?」
+PT: É o quê?
+ST: ok
+
+@32 fala id=12266 locutor=京介 alinh=id
+JP: えーと、なんて言ったらいいか……
+EN: Kyousuke「Err... How should I put it...」
+HB: Kyousuke「Err... Como devo dizer...」
+ES: 「Err... ¿Cómo debería decirlo...」
+PT: Hã, como posso dizer...
+ST: ok
+
+@33 narracao id=8853 alinh=id
+JP: つか、俺なんで浮気現場見られた夫が妻に釈明してる、みたいな感じになっちゃってんの！？
+EN: Why do I feel like an unfaithful husband explaining＿himself to his wife at the scene of an affair? Has it＿gotten to that point?!
+HB: Por que me sinto como um marido infiel se explicando＿para a esposa na cena de um caso? Chegou a esse＿ponto?!
+ES: ¿Por qué me siento como un esposo infiel explicándose ante＿su esposa en la escena de una aventura? ¿Hemos llegado＿a ese punto?!
+PT: Aliás, por que isso tá parecendo um marido pego em flagrante se explicando pra esposa!?
+ST: ok
+
+@34 narracao id=8854 alinh=id
+JP: そもそも……俺の彼女は、麻奈実だろう
+EN: In the first place... Manami is my girlfriend, right?
+HB: Em primeiro lugar... Manami é minha namorada, certo?
+ES: En primer lugar... Manami es mi novia, ¿verdad?
+PT: Pra começar... a minha namorada é a Manami.
+ST: ok
+
+@35 narracao id=8855 alinh=id
+JP: こうしている今も、麻奈実を待たしてるわけだからな。彼女にわるいってもんだ
+EN: Even now, Manami is still waiting... such a lame＿thing to do to your girlfriend...
+HB: Mesmo agora, Manami ainda está esperando...＿uma coisa tão idiota de se fazer com sua namorada...
+ES: Incluso ahora, Manami sigue esperando... qué cosa tan＿patética hacerle a tu novia...
+PT: Agora mesmo, eu tô deixando a Manami esperando. É uma desfeita com a namorada.
+ST: ok
+
+@36 fala id=12267 locutor=京介 alinh=id
+JP: えっと、じつは麻奈実なんだけど、俺の──
+EN: Kyousuke「Well, the truth about Manami is... she is...」
+HB: Kyousuke「Bem, a verdade sobre Manami é... ela é...」
+ES: 「Bueno, la verdad sobre Manami es... ella es...」
+PT: Hã, na verdade, a Manami é a minha—
+ST: ok
+
+@38 fala id=4858 locutor=黒猫 alinh=id
+JP: 恋人、なのでしょう？
+EN: Kuroneko「She's your lover, am I right?」
+HB: Kuroneko「Ela é sua amante, estou certa?」
+ES: 「Es tu amante, ¿tengo razón?」
+PT: Namorada, não é?
+ST: ok
+
+@39 fala id=12268 locutor=京介 alinh=id
+JP: ──あ、え？
+EN: Kyousuke「Oh... Eh?」
+HB: Kyousuke「Oh... Eh?」
+ES: 「Oh... ¿Eh?」
+PT: —Ah, hã?
+ST: ok
+
+@45 fala id=4859 locutor=黒猫 alinh=id
+JP: あなたの妹から、二人は付き合っていると聞いたわ
+EN: Kuroneko「I heard from your sister, that you two are going out.」
+HB: Kuroneko「Eu ouvi de sua irmã, que vocês dois estão saindo.」
+ES: 「Lo escuché de tu hermana,＿que ustedes dos están saliendo.」
+PT: Ouvi da sua irmã que vocês dois estão namorando.
+ST: ok
+
+@46 fala id=12269 locutor=京介 alinh=id
+JP: 桐乃から？
+EN: Kyousuke「Kirino told you?」
+HB: Kyousuke「Kirino te contou?」
+ES: 「¿Kirino te lo contó?」
+PT: Da Kirino?
+ST: ok
+
+@48 fala id=4860 locutor=黒猫 alinh=id
+JP: ええ。そうよ
+EN: Kuroneko「Yes, indeed.」
+HB: Kuroneko「Sim, de fato.」
+ES: 「Sí, de hecho.」
+PT: Sim. Isso mesmo.
+ST: ok
+
+@50 fala id=4861 locutor=黒猫 alinh=id
+JP: 田村先輩のことを、あなたは『俺の彼女』と言った、と……
+EN: Kuroneko「Speaking about the topic of Tamura-senpai. You＿told Kirino, "She is my girlfriend."」
+HB: Kuroneko「Falando sobre o tema Tamura-senpai. Você disse a＿Kirino: "Ela é minha namorada."」
+ES: 「Hablando del tema de Tamura-senpai. Le dijiste a Kirino,＿«Ella es mi novia.»」
+PT: Que você chamou a Tamura-senpai de "minha namorada"...
+ST: ok
+
+@51 fala locutor=京介 alinh=seq
+JP: ……
+EN: Kyousuke「...」
+HB: Kyousuke「...」
+ES: 「...」
+PT: ......
+ST: ok
+
+@52 narracao id=8856 alinh=id
+JP: 『俺の彼女』──確かに間違いなく、そう言った
+EN: "My girlfriend." Yeah, I definitely said that.
+HB: "Minha namorada." Sim, eu definitivamente disse＿isso.
+ES: «Mi novia.» Sí, definitivamente dije eso.
+PT: "Minha namorada" — sem dúvida, eu disse isso.
+ST: ok
+
+@53 narracao id=8858 alinh=id
+JP: それはいいんだが……ここでひとつ、とても大事な問題がある
+EN: That's true but... there is one major problem here.
+HB: Isso é verdade, mas... há um grande problema aqui.
+ES: Eso es verdad pero... hay un gran problema aquí.
+PT: Tudo bem, mas... aqui tem um problema muito importante.
+ST: ok
+
+@54 narracao id=8859 alinh=id
+JP: 目の前にいる後輩は、桐乃、そして俺の友達だ。そう思ってはいるが、黒猫と俺は、すこーしだけ良い雰囲気……になった、かもしれなかったからだ
+EN: Before my very eyes was my underclassman.＿Kirino's friend, and mine as well. With that said,＿there was a point when things were getting pretty
+EN: good between the two of us...
+HB: Diante dos meus próprios olhos estava minha caloura.＿A amiga de Kirino, e minha também. Dito isto,＿havia um ponto em que as coisas
+HB: estavam ficando boas entre nós dois...
+ES: Ante mis propios ojos estaba mi compañera de grados＿menores. Amiga de Kirino, y también mía. Dicho esto, hubo＿un punto en el que las cosas se estaban poniendo bastante
+ES: bien entre nosotros dos...
+PT: A caloura na minha frente é amiga da Kirino e minha. Penso assim, mas é que eu e a Kuroneko talvez tenhamos chegado... a um clima um pouquinho romântico.
+NT: Revisão: 良い雰囲気 = clima romântico.
+ST: ok
+
+@55 narracao id=8860 alinh=id
+JP: こんなに表現が曖昧なのは……正直俺にも『あのこと』が黒猫にとってどういう意味を持つのか、さっぱりわからないままになっているからだ
+EN: This is a vague way to put it... honestly, I'm not even＿completely sure how Kuroneko feels about this＿whole thing.
+HB: Esta é uma maneira vaga de colocar isso...＿honestamente, nem tenho certeza de como Kuroneko＿se sente sobre tudo isso.
+ES: Esto es una forma vaga de decirlo... honestamente, ni siquiera＿estoy completamente seguro de cómo se siente Kuroneko＿sobre todo este asunto.
+PT: Falo de um jeito tão vago porque, sinceramente, eu continuo sem fazer a menor ideia do que "aquilo" significou pra Kuroneko.
+ST: ok
+
+@61 fala id=4862 locutor=黒猫 alinh=id
+JP: 無言……ということは、翻せないととらえてもいいのかしら？
+EN: Kuroneko「Silence... in other words, seizing your fluttering＿feelings to keep them from showing.」
+HB: Kuroneko「Silêncio... em outras palavras, apreenda seus＿sentimentos agitados para evitar que eles se＿manifestem.」
+ES: 「Silencio... en otras palabras, aferrándose a tus sentimientos＿revoloteantes para evitar que se noten.」
+PT: Silêncio... posso entender que não há como voltar atrás?
+NT: EN errou; JP 翻せないととらえてもいい = posso entender que não volta atrás.
+ST: ok
+
+@62 fala id=12270 locutor=京介 alinh=id
+JP: ……確かに、言った
+EN: Kyousuke「I did say that.」
+HB: Kyousuke「Eu disse isso.」
+ES: 「Eso sí lo dije.」
+PT: ......Sim, eu disse.
+ST: ok
+
+@64 fala id=4863 locutor=黒猫 alinh=id
+JP: そう……間違いないのね
+EN: Kuroneko「Yes... There's no doubt about it then.」
+HB: Kuroneko「Sim... Não há dúvida sobre isso então.」
+ES: 「Sí... No hay duda entonces.」
+PT: Entendo... não há engano, então.
+ST: ok
+
+@65 fala id=12271 locutor=京介 alinh=id
+JP: ……ああ。間違いない
+EN: Kyousuke「Yeah, no doubt.」
+HB: Kyousuke「Sim, sem dúvida.」
+ES: 「Sí, sin duda.」
+PT: ......É. Não há engano.
+ST: ok
+
+@71 fala locutor=黒猫 alinh=seq
+JP: ……
+EN: Kuroneko「......」
+HB: Kuroneko「......」
+ES: 「......」
+PT: ......
+ST: ok
+
+@72 narracao id=8861 alinh=id
+JP: こ、このプレッシャー……！　一見は無表情でいつもとかわんねーが、俺にはわかる。こいつすげー怒ってる！！　腹の奥底でマグマがたぎってるようだぜ……！？
+EN: T-This pressure..! Her expressionless gaze hasn't＿changed but... I know. She's really mad!! There's＿magma bubbling up in her core...?!
+HB: E-Essa pressão..! Seu olhar inexpressivo não mudou,＿mas... eu sei. Ela está muito brava!! Há magma＿borbulhando em seu núcleo...?!
+ES: ¡E-Esta presión..! Su mirada sin expresión no ha cambiado＿pero... lo sé. ¡¡Está realmente enojada!! ¿¡Hay magma＿burbujeando en su núcleo...?!
+PT: E-essa pressão...! À primeira vista, ela tá inexpressiva, igual a sempre, mas eu sei. Ela tá furiosa!! Parece que tem magma fervendo no fundo dela...!?
+ST: ok
+
+@74 fala id=4864 locutor=黒猫 alinh=id
+JP: 自分の言ったことに責任を持つのは、いいことだわ
+EN: Kuroneko「Taking responsibility for what you said... that's＿good.」
+HB: Kuroneko「Assumir a responsabilidade pelo que você disse...＿isso é bom.」
+ES: 「Asumir la responsabilidad＿por lo que dijiste... eso es bueno.」
+PT: Assumir a responsabilidade pelo que diz é uma boa coisa.
+ST: ok
+
+@75 narracao id=8862 alinh=id
+JP: 見える……黒猫の背中で揺れる暗黒のオーラが
+EN: I can see it... the aura of swirling darkness behind＿her!
+HB: Eu posso ver... a aura de escuridão rodopiante atrás＿dela!
+ES: Puedo verlo... ¡el aura de oscuridad arremolinándose detrás＿de ella!
+PT: Dá pra ver... a aura escura ondulando nas costas da Kuroneko.
+ST: ok
+
+@76 narracao id=8863 alinh=id
+JP: このオーラを見て、俺は、ようやく悟ったぜ。やっぱり、黒猫は俺に好意を持っていてくれてたんだ
+EN: Seeing that aura, I finally realized it. As I thought,＿Kuroneko had feelings for me all along.
+HB: Vendo aquela aura, eu finalmente percebi.＿Como eu pensei, Kuroneko tinha sentimentos＿por mim o tempo todo.
+ES: Al ver ese aura, finalmente me di cuenta. Como pensaba,＿Kuroneko había tenido sentimientos por mí todo este tiempo.
+PT: Vendo essa aura, finalmente me dei conta. A Kuroneko, afinal, gostava de mim.
+ST: ok
+
+@77 narracao id=8864 alinh=id
+JP: そして、その好意に対する返答を、俺は最悪のかたちでやってのけちまっている
+EN: And then, in response to that good will, I rebuffed it＿in the worst possible way.
+HB: E então, em resposta a essa boa vontade,＿rejeitei da pior maneira possível.
+ES: Y entonces, en respuesta a esa buena voluntad, la rechacé＿de la peor manera posible.
+PT: E eu respondi a esse sentimento da pior forma possível.
+ST: ok
+
+@78 narracao alinh=seq
+JP: ……
+EN: ...
+HB: ...
+ES: ...
+PT: ......
+ST: ok
+
+@79 narracao id=8865 alinh=id
+JP: ……だけど、俺は……
+EN: But... I...
+HB: Mas eu...
+ES: Pero... yo...
+PT: ......Mas eu...
+ST: ok
+
+@80 narracao id=8866 alinh=id
+JP: 俺は、自分が選んだ行いについて、悔いはない
+EN: I chose this behavior of my own accord. I regret＿nothing.
+HB: Escolhi esse comportamento por vontade própria.＿Não me arrependo de nada.
+ES: Elegí este comportamiento por mi propia voluntad. No＿me arrepiento de nada.
+PT: eu não me arrependo do que escolhi fazer.
+ST: ok
+
+@81 narracao id=8867 alinh=id
+JP: だってそうだろう。ここで後悔なんてすれば、麻奈実が可哀相すぎる。俺は──俺は、『ちゃんとしたい』んだ
+EN: That's how it should be, right? If I had regrets now,＿then Manami would be the one in a sorry state. I... I＿want to do things the right way.
+HB: É assim que deve ser, certo? Se eu me arrependesse＿agora, então Manami estaria em um estado lastimável.＿Eu... eu quero fazer as coisas do jeito certo.
+ES: Así debe ser, ¿verdad? Si tuviera arrepentimientos ahora,＿entonces Manami sería la que estaría en un mal estado. Yo...＿quiero hacer las cosas de la manera correcta.
+PT: Porque é assim, né? Se eu me arrepender agora, a Manami vai ser a maior coitada. Eu— eu quero "fazer as coisas direito".
+ST: ok
+
+@82 narracao id=8869 alinh=id
+JP: だから──
+EN: This is why...
+HB: Isso é por que...
+ES: Por eso...
+PT: Por isso—
+ST: ok
+
+@83 fala id=12272 locutor=京介 alinh=id
+JP: ……麻奈実は、俺の彼女だ。これからは、そうなる。だから、よろしくな？　黒猫
+EN: Kyousuke「Manami is my girlfriend. That's the way things will＿be, Kuroneko!」
+HB: Kyousuke「Manami é minha namorada. É assim que as coisas＿serão, Kuroneko!」
+ES: 「Manami es mi novia. Así serán las cosas, ¡Kuroneko!」
+PT: ......A Manami é a minha namorada. Daqui pra frente, vai ser assim. Então, conto com você, tá? Kuroneko.
+ST: ok
+
+@85 fala locutor=黒猫 alinh=seq
+JP: ………
+EN: Kuroneko「......」
+HB: Kuroneko「......」
+ES: 「......」
+PT: .........
+ST: ok
+
+@91 fala id=4865 locutor=黒猫 alinh=id
+JP: …………そう
+EN: Kuroneko「...I see.」
+HB: Kuroneko「...Entendo.」
+ES: 「...Ya veo.」
+PT: ............Entendo.
+NT: reaproveitado de CKUR_0035T@161
+ST: ok
+
+@93 fala id=4866 locutor=黒猫 alinh=id
+JP: 今あなたが黙っていた間に、どんな想いがかけめぐっていたのか……。私には理解ができないけれど
+EN: Kuroneko「While you were silent, what kinds of thoughts were＿dashing through your mind... That is beyond my＿comprehension.」
+HB: Kuroneko「Enquanto você estava em silêncio, que tipos de＿pensamentos estavam passando por sua mente...＿Isso está além da minha compreensão.」
+ES: 「Mientras guardabas silencio, qué clase de pensamientos＿pasaban a toda velocidad por tu mente... Eso está más allá＿de mi comprensión.」
+PT: Que pensamentos passaram pela sua cabeça enquanto você ficou calado agora... isso eu não consigo compreender, mas
+ST: ok
+
+@99 fala id=4867 locutor=黒猫 alinh=id
+JP: それが答えということね。わかったわ。ごきげんよう
+EN: Kuroneko「So this is your answer, then. Understood. Farewell.」
+HB: Kuroneko「Então esta é a sua resposta. Entendido.＿Adeus.」
+ES: 「Así que esta es tu respuesta, entonces. Entendido. Adiós.」
+PT: essa é a sua resposta, então. Entendido. Passar bem.
+ST: ok

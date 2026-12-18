@@ -1,0 +1,406 @@
+# CENA BKIR_0103T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹が親友の話を聞かないわけがない
+EN: Kirino Route · There's No Way My Little Sister Won't Listen To Her Best Friend
+HB: Rota Kirino · Não há como minha irmãzinha não ouvir sua melhor amiga
+ES: Ruta de Kirino · Es Imposible Que Mi Hermanita No Escuche＿A Su Mejor Amiga
+PT: Rota Kirino · Não tem como minha irmã não ouvir a melhor amiga
+ST: ok
+
+@31 narracao id=7126 alinh=id
+JP: ふぅ……あやせをなんとかしのいだのはいいが、もうすっかり夜になっちまったな
+EN: Phew... We finally got Ayase under control, but it's＿already night time.
+HB: Ufa... Finalmente conseguimos controlar Ayase, mas＿já é noite.
+ES: Uf... Finalmente controlamos a Ayase, pero ya es de noche.
+PT: Ufa... conseguimos escapar da Ayase, mas já anoiteceu de vez.
+ST: ok
+
+@32 fala id=2237 locutor=桐乃 alinh=id
+JP: ……で、聞くけど、何であんたとあやせが仲良くなってんの？
+EN: Kirino「...So, let me get this straight, why are you and Ayase＿on good terms?」
+HB: Kirino「...Então, deixe-me ver se entendi, por que você e＿Ayase se dão bem?」
+ES: 「...Entonces, déjame ser clara, ¿por qué estás tú y Ayase＿en buenos términos?」
+PT: ......E aí, me diz: por que você e a Ayase ficaram próximos?
+ST: ok
+
+@33 fala id=10164 locutor=京介 alinh=id
+JP: ……あれのどこが仲良く見えたんだ？
+EN: Kyousuke「...Just where did you see us being on good terms＿back there?」
+HB: Kyousuke「...Onde você viu que estávamos nos dando bem lá＿atrás?」
+ES: 「...¿Dónde exactamente nos viste en buenos términos ahí?」
+PT: ......Onde é que aquilo pareceu proximidade?
+ST: ok
+
+@38 fala id=2238 locutor=桐乃 alinh=id
+JP: チッ……うっざ……
+EN: Kirino「Tch... so annoying...」
+HB: Kirino「Tch... tão irritante...」
+ES: 「Tch... tan molesto...」
+PT: Tsc... que saco...
+ST: ok
+
+@39 fala id=10175 locutor=京介 alinh=id
+JP: なんか言ったか？
+EN: Kyousuke「Did you just say something?」
+HB: Kyousuke「Você disse alguma coisa?」
+ES: 「¿Acabas de decir algo?」
+PT: Falou alguma coisa?
+ST: ok
+
+@43 fala id=2239 locutor=桐乃 alinh=id
+JP: ……べつに
+EN: Kirino「...Not really.」
+HB: Kirino「...Não realmente.」
+ES: 「...En realidad no.」
+PT: ......Nada.
+ST: ok
+
+@44 fala id=10186 locutor=京介 alinh=id
+JP: それじゃ、思い出したこととかは？　あのフィギュアを手に入れるために、あやせも相当頑張ってたんだぜ？
+EN: Kyousuke「Well then, have you remembered anything? Ayase＿worked extremely hard for the sake of obtaining＿that figurine, you know?」
+HB: Kyousuke「Bem, então, você se lembrou de alguma coisa? Ayase＿trabalhou muito duro para obter aquela estatueta,＿sabe?」
+ES: 「Bueno entonces, ¿has recordado algo? Ayase trabajó＿extremadamente duro por el bien de obtener esa figura,＿¿sabes?」
+PT: E aí, lembrou de alguma coisa? A Ayase se esforçou muito pra conseguir aquela figure, sabia?
+ST: ok
+
+@48 fala id=2240 locutor=桐乃 alinh=id
+JP: ……全然思い出せない。メルルのイベントってなんなの？　バカなの？
+EN: Kirino「...I can't remember anything at all. What was that＿Meruru event you mentioned earlier? Isn't it just＿stupid?」
+HB: Kirino「...Não consigo me lembrar de nada. O que foi aquele＿evento Meruru que você mencionou anteriormente?＿Não é apenas estúpido?」
+ES: 「...No puedo recordar nada en absoluto. ¿Qué era ese＿evento de Meruru que mencionaste antes? ¿No es＿simplemente estúpido?」
+PT: ......Não lembro de nada. Que evento da Meruru é esse? Que idiotice é essa?
+NT: Revisão: バカなの？ precisa conter 'idiota' — Kyousuke retoma em @60 e @65 ('foi você mesma que disse').
+ST: ok
+
+@50 fala id=10197 locutor=京介 alinh=id
+JP: そこにおまえがいたんだっつーの！
+EN: Kyousuke「I've already said you were there too!」
+HB: Kyousuke「Eu já disse que você estava lá também!」
+ES: 「¡Ya te dije que tú también estabas ahí!」
+PT: Você tava lá, já falei!
+ST: ok
+
+@54 fala id=2241 locutor=桐乃 alinh=id
+JP: ううぅ……ああぁぁぁ……ま、マジありえない……
+EN: Kirino「Uuu... Aaaaah... T-That's impossible...」
+HB: Kirino「Uuu... Aaaaah... I-Isso é impossível...」
+ES: 「Uuu... Aaaaah... E-Eso es imposible...」
+PT: Uuuh... aaaah... i-impossível, sério...
+ST: ok
+
+@60 fala id=10208 locutor=京介 alinh=id
+JP: まあ、確かにあの時のおまえは……バカ以外の何者でもなかったな……
+EN: Kyousuke「Well, there's indeed no other word to describe＿yourself back then except "stupid"...」
+HB: Kyousuke「Bem, de fato não há outra palavra para te descrever＿naquela ocasião, exceto "estúpida"...」
+ES: 「Bueno, de hecho no hay otra palabra para describirte en ese＿entonces excepto «estúpida»...」
+PT: Bom, é verdade que, naquela hora, você era... a idiotice em pessoa...
+ST: ok
+
+@64 fala id=2242 locutor=桐乃 alinh=id
+JP: バカにすんな
+EN: Kirino「Don't call me stupid.」
+HB: Kirino「Não me chame de estúpida.」
+ES: 「No me llames estúpida.」
+PT: Não me chama de idiota.
+ST: ok
+
+@65 fala id=10219 locutor=京介 alinh=id
+JP: い、いや、おまえが自分で言ったんじゃん……
+EN: Kyousuke「N-No, that's what you said yourself...」
+HB: Kyousuke「N-Não, foi o que você mesmo disse...」
+ES: 「N-No, eso es lo que dijiste tú misma...」
+PT: N-não, mas foi você mesma que disse...
+ST: ok
+
+@69 fala id=2243 locutor=桐乃 alinh=id
+JP: それでも、あんたに言われんのはムカつくの
+EN: Kirino「Even if that's the case, it's irritating coming from＿you.」
+HB: Kirino「Mesmo que seja esse o caso, é irritante vindo de＿você.」
+ES: 「Incluso si ese es el caso, es irritante viniendo de ti.」
+PT: Mesmo assim, ouvir isso de você me irrita.
+ST: ok
+
+@70 fala id=10230 locutor=京介 alinh=id
+JP: ……それはあんまりと言えばあんまりだろ
+EN: Kyousuke「...That's rather harsh.」
+HB: Kyousuke「...Isso foi um pouco duro.」
+ES: 「...Eso es bastante duro.」
+PT: ......Isso aí já é demais, convenhamos.
+ST: ok
+
+@77 fala id=2244 locutor=桐乃 alinh=id
+JP: う、嘘だって！　あたしが、アレのイベントにかじりついてハァハァ……なんてするはずないから！
+EN: Kirino「T-That's a lie! There's no reason for me to go crazy＿over that kind of event!」
+HB: Kirino「I-Isso é mentira! Não há razão para eu enlouquecer＿com esse tipo de evento!」
+ES: 「¡E-Eso es mentira! ¡No hay razón para que yo me vuelva＿loca por ese tipo de evento!」
+PT: M-mentira! Eu, grudada num evento daqueles, toda ofegante... não tem como!
+ST: ok
+
+@80 fala id=10241 locutor=京介 alinh=id
+JP: いや、今のおまえも興奮しすぎですから！
+EN: Kyousuke「No, you're overly excited right now too!」
+HB: Kyousuke「Não, você está muito animada agora também!」
+ES: 「¡No, estás demasiado emocionada ahora mismo también!」
+PT: Não, a você de agora também tá agitada demais!
+ST: ok
+
+@81 fala id=10252 locutor=京介 alinh=id
+JP: と、とにかく落ち着けって！　ほら、深呼吸
+EN: Kyousuke「A-Anyway, calm down! Come on, take deep breaths.」
+HB: Kyousuke「E-Enfim, calma! Vamos, respire fundo.」
+ES: 「D-De todos modos, ¡cálmate! Vamos, respira＿profundamente.」
+PT: E-enfim, se acalma! Vai, respira fundo.
+ST: ok
+
+@85 fala id=2245 locutor=桐乃 alinh=id
+JP: すーはー……すーはー……
+EN: Kirino「Hu...ha... Hu...ha...」
+HB: Kirino「Hu...ha... Hu...ha...」
+ES: 「Hu...ja... Hu...ja...」
+PT: Inspira... expira... inspira... expira...
+ST: ok
+
+@90 fala id=2246 locutor=桐乃 alinh=id
+JP: む、無理。全然落ち着けない……
+EN: Kirino「I-I can't do it. I can't calm down at all...」
+HB: Kirino「Eu-eu não posso fazer isso. Não consigo me acalmar＿de jeito nenhum...」
+ES: 「N-No puedo hacerlo. No puedo calmarme en absoluto...」
+PT: N-não dá. Não consigo me acalmar...
+ST: ok
+
+@94 fala id=10263 locutor=京介 alinh=id
+JP: 桐乃、過去は変えられん。これが越えられない壁ってやつだ
+EN: Kyousuke「Kirino, the past can't be changed. It's an obstacle＿that cannot be overcome.」
+HB: Kyousuke「Kirino, o passado não pode ser mudado. É um＿obstáculo que não pode ser superado.」
+ES: 「Kirino, el pasado no puede cambiarse. Es un obstáculo＿que no puede superarse.」
+PT: Kirino, o passado não muda. É o tal do muro intransponível.
+NT: 越えられない壁 = meme 'muro intransponível'.
+ST: ok
+
+@99 fala id=2247 locutor=桐乃 alinh=id
+JP: いや……！！
+EN: Kirino「No...!!」
+HB: Kirino「Não...!!」
+ES: 「¡¡No...!!」
+PT: Nããão...!!
+ST: ok
+
+@104 fala id=2248 locutor=桐乃 alinh=id
+JP: はぁはぁ……
+EN: Kirino「Hah, hah..」
+HB: Kirino「Hah, hah..」
+ES: 「Jaj, jaj..」
+PT: Haa, haa...
+ST: ok
+
+@110 fala id=2249 locutor=桐乃 alinh=id
+JP: ね、ねえ……ということはあたし……よくテレビで見るようなキモオタと同類だったの？
+EN: Kirino「H-Hey... So that means... I'm the same as those＿disgusting otaku that are seen a lot on television?」
+HB: Kirino「E-Ei... Então isso quer dizer... Eu sou igual a＿esses otakus nojentos que são muito vistos na＿televisão?」
+ES: 「O-Oye... Así que eso significa... ¿soy igual que esos otakus＿asquerosos que se ven mucho en la televisión?」
+PT: E-escuta... então quer dizer que eu... era igual àqueles otakus nojentos que aparecem direto na TV?
+ST: ok
+
+@113 fala id=10274 locutor=京介 alinh=id
+JP: いや、おまえはあいつらとは違う！
+EN: Kyousuke「No, you're different from them!」
+HB: Kyousuke「Não, você é diferente deles!」
+ES: 「¡No, eres diferente de ellos!」
+PT: Não, você é diferente deles!
+ST: ok
+
+@114 fala id=10285 locutor=京介 alinh=id
+JP: 汗と脂まみれのでっぷりとしたオタクたちの中で、ノリノリで踊りまくる女子中学生の姿は……
+EN: Kyousuke「Among the otaku crowd full of perspiration and＿grease, to have the figure of a spirited middle＿school girl wildly dancing...」
+HB: Kyousuke「Entre a multidão de otaku cheia de suor e graxa,＿ter a figura de uma garota animada do ensino＿médio dançando loucamente...」
+ES: 「Entre la multitud otaku llena de transpiración y grasa, tener＿la figura de una enérgica chica de secundaria bailando＿salvajemente...」
+PT: No meio de otakus rechonchudos, encharcados de suor e gordura, a imagem de uma aluna do fundamental dançando toda empolgada...
+ST: ok
+
+@115 fala id=10296 locutor=京介 alinh=id
+JP: オタクたちの中でも明らかに異彩を放っていた
+EN: Kyousuke「You were clearly conspicuous even among those＿otaku.」
+HB: Kyousuke「Você era claramente notável mesmo entre aqueles＿otaku.」
+ES: 「Eras claramente llamativa incluso entre esos otakus.」
+PT: se destacava claramente até entre os otakus.
+ST: ok
+
+@116 fala id=10307 locutor=京介 alinh=id
+JP: つまり……がっつり浮いていた
+EN: Kyousuke「In other words... You were very out of place.」
+HB: Kyousuke「Em outras palavras... Você estava muito deslocada.」
+ES: 「En otras palabras... Estabas muy fuera de lugar.」
+PT: Ou seja... você tava totalmente deslocada.
+ST: ok
+
+@121 fala id=2250 locutor=桐乃 alinh=id
+JP: 自信たっぷりに言うなああああ！！
+EN: Kirino「Don't say that with such confidence!!」
+HB: Kirino「Não diga isso com tanta confiança!!」
+ES: 「¡¡No digas eso con tanta confianza!!」
+PT: Não diz isso com tanta convicçããão!!
+ST: ok
+
+@126 fala id=10318 locutor=京介 alinh=id
+JP: 大丈夫、おまえは……
+EN: Kyousuke「It's all right, back then you were...」
+HB: Kyousuke「Está tudo bem, naquela ocasião você estava...」
+ES: 「Está bien, en ese entonces eras...」
+PT: Tudo bem, você...
+ST: ok
+
+@129 fala id=2251 locutor=桐乃 alinh=id
+JP: ……え？
+EN: Kirino「...Eh?」
+HB: Kirino「...Eh?」
+ES: 「...¿Eh?」
+PT: ......Hã?
+ST: ok
+
+@130 fala id=10329 locutor=京介 alinh=id
+JP: あいつらに輪をかけて、言語道断空前絶後に気持ち悪かった
+EN: Kyousuke「You were on a level above those guys, so absurdly＿gross that you had no equal.」
+HB: Kyousuke「Você estava em um nível acima desses caras, tão＿absurdamente nojento que não tinha igual.」
+ES: 「Estabas en un nivel por encima de esos tipos, tan＿absurdamente asquerosa que no tenías igual.」
+PT: era mais nojenta que todos eles juntos, de um jeito inominável, sem precedentes na história.
+NT: 言語道断空前絶後: exagero de quatro-caracteres em sequência.
+ST: ok
+
+@136 fala id=2252 locutor=桐乃 alinh=id
+JP: ふざけないで！！！
+EN: Kirino「Stop messing with me!!!」
+HB: Kirino「Para de brincar comigo!!!」
+ES: 「¡¡¡Deja de molestarme!!!」
+PT: Para com isso!!!
+ST: ok
+
+@141 fala id=10340 locutor=京介 alinh=id
+JP: 俺も否定してやりたいけど、事実は事実だしなぁ
+EN: Kyousuke「I wish I could deny it too, but the truth is the truth.」
+HB: Kyousuke「Eu gostaria de poder negar isso também, mas a＿verdade é a verdade.」
+ES: 「Desearía poder negarlo también, pero la verdad es＿la verdad.」
+PT: Eu também queria negar, mas fato é fato.
+ST: ok
+
+@147 fala id=2253 locutor=桐乃 alinh=id
+JP: も、もうダメ……こうなったら切腹しかない……
+EN: Kirino「I-I can't take it anymore... I have no choice but to＿commit seppuku if that's how things are...」
+HB: Kirino「E-eu não aguento mais... não tenho escolha a não＿ser cometer seppuku se é assim que as coisas＿são...」
+ES: 「N-No puedo soportarlo más... No tengo más remedio＿que cometer seppuku si así están las cosas...」
+PT: N-não dá mais... a esse ponto, só me resta o seppuku...
+ST: ok
+
+@150 fala id=10351 locutor=京介 alinh=id
+JP: 待て！　俺はおまえよりも恥ずかしいやつらを知ってるぞ！
+EN: Kyousuke「Hold it! I know people who are much more shameful＿than you!」
+HB: Kyousuke「Espere! Eu conheço pessoas que são muito mais＿vergonhosas do que você!」
+ES: 「¡Espera! ¡Conozco personas que son mucho más＿vergonzosas que tú!」
+PT: Espera! Eu conheço gente mais vergonhosa que você!
+ST: ok
+
+@154 fala id=2254 locutor=桐乃 alinh=id
+JP: あ、あたしよりも！？
+EN: Kirino「M-More than me!?」
+HB: Kirino「M-Mais do que eu!?」
+ES: 「¡¿M-Más que yo?!」
+PT: M-mais que eu!?
+ST: ok
+
+@155 fala id=10362 locutor=京介 alinh=id
+JP: 深夜の路上で、美少女ゲームをやり始める《益荒男：ますらお》。フォークとスプーンを見て不健全な絡みを想像するド腐れ女子──
+EN: Kyousuke「A manly person who would start playing H-games at＿anytime, anywhere on the darkest streets. A fujoshi＿that lets her imagination run wild upon seeing a」
+EN: Kyousuke「fork and spoon...」
+HB: Kyousuke「Uma pessoa viril que começaria a jogar H-games a＿qualquer hora, em qualquer lugar nas ruas mais＿escuras. Uma fujoshi que deixa sua imaginação」
+HB: Kyousuke「correr solta ao ver um garfo e uma colher.」
+ES: 「Una persona varonil que empezaría a jugar juegos H＿en cualquier momento, en cualquier lugar, en las calles más＿oscuras. Una fujoshi que deja volar su imaginación al ver un」
+ES: 「tenedor y una cuchara...」
+PT: Um bravo varão que começa a jogar jogo de garotas bonitas na rua no meio da madrugada. Uma fujoshi podre que vê um garfo e uma colher e imagina relações indecentes—
+NT: Referências: o próprio Kyousuke (益荒男 jogando galge na rua, episódio do original) e Sena (fujoshi).
+ST: ok
+
+@156 fala id=10373 locutor=京介 alinh=id
+JP: ふっ、あいつらとくらべれば、オマエなどまだまだ小物よ
+EN: Kyousuke「Hmph, you're just a beginner compared to them.」
+HB: Kyousuke「Hmph, você é apenas uma iniciante comparado a＿eles.」
+ES: 「Hmph, eres solo una principiante comparada con ellos.」
+PT: Hmph, comparada com eles, você ainda é peixe pequeno.
+ST: ok
+
+@161 fala id=2255 locutor=桐乃 alinh=id
+JP: ……あ、あたしをそんなやつらと比べんなぁ！
+EN: Kirino「...D-Don't compare me with those kind of people!」
+HB: Kirino「...N-Não me compare com esse tipo de gente!」
+ES: 「...¡N-No me compares con esa clase de personas!」
+PT: ......N-não me compara com gente desse tipo!
+ST: ok
+
+@166 fala id=10384 locutor=京介 alinh=id
+JP: それはあんまりお勧めできねえなぁ
+EN: Kyousuke「I really recommend that you don't do that.」
+HB: Kyousuke「Eu realmente recomendo que você não faça isso.」
+ES: 「Realmente recomiendo que no hagas eso.」
+PT: Isso aí eu não recomendo muito.
+NT: Ramo em que Kirino ameaça algo drástico (seppuku, @147).
+ST: ok
+
+@169 fala id=2256 locutor=桐乃 alinh=id
+JP: と、止めないで
+EN: Kirino「D-Don't stop me.」
+HB: Kirino「Não me pare.」
+ES: 「N-No me detengas.」
+PT: N-não me impede.
+ST: ok
+
+@170 fala id=10395 locutor=京介 alinh=id
+JP: でもここで止めとかないと、メルルの記憶を失った悲しみで自殺した美少女とか騙られて、オタク《の鑑と：　かがみ　》して崇拝されちまうかもしれないぜ？
+EN: Kyousuke「However, if I don't stop you now, you might be＿falsely portrayed as the girl who committed suicide＿due to her grief of being unable to recover her」
+EN: Kyousuke「memories of Meruru, and be worshiped by the＿otaku community, you know?」
+HB: Kyousuke「No entanto, se eu não parar você agora, você pode＿ser falsamente retratada como a menina que cometeu＿suicídio devido à sua dor」
+HB: Kyousuke「por não conseguir recuperar suas memórias de Meruru,＿e ser adorada pela comunidade otaku, sabe?」
+ES: 「Sin embargo, si no te detengo ahora, podrías ser＿falsamente retratada como la chica que se suicidó debido a＿su pena de no poder recuperar sus」
+ES: 「recuerdos de Meruru, y ser adorada por la comunidad＿otaku, ¿sabes?」
+PT: Mas, se eu não te impedir, vão inventar que uma garota linda se matou de tristeza por perder as lembranças da Meruru, e talvez você seja venerada como exemplo de otaku, viu?
+NT: 騙られて = ser retratada falsamente ('vão inventar'); オタクの鑑 = exemplo de otaku; かもしれない = talvez.
+ST: ok
+
+@171 fala id=10406 locutor=京介 alinh=id
+JP: おまえ、オタクの間で永遠の伝説になりたいのか？
+EN: Kyousuke「Do you really want to be a legend for eternity within＿the otaku community?」
+HB: Kyousuke「Você realmente quer ser uma lenda para toda a＿eternidade dentro da comunidade otaku?」
+ES: 「¿Realmente quieres ser una leyenda por la eternidad dentro＿de la comunidad otaku?」
+PT: Você quer virar lenda eterna entre os otakus?
+ST: ok
+
+@177 fala id=2257 locutor=桐乃 alinh=id
+JP: イヤ！　今のはなしで！
+EN: Kirino「No! I take back what I just said!」
+HB: Kirino「Não! Retiro o que acabei de dizer!」
+ES: 「¡No! ¡Retiro lo que acabo de decir!」
+PT: Não! Esquece o que eu disse!
+ST: ok
+
+@183 fala id=2258 locutor=桐乃 alinh=id
+JP: もうダメ！　た、耐えられない……！
+EN: Kirino「No...! I-I can't take it anymore...!」
+HB: Kirino「Não...! E-eu não aguento mais...!」
+ES: 「¡No...! N-No puedo soportarlo más...!」
+PT: Não dá mais! E-eu não aguento...!
+ST: ok
+
+@190 fala id=2259 locutor=桐乃 alinh=id
+JP: うぅぅ……もう勘弁して……
+EN: Kirino「Uuuu... Spare me already....」
+HB: Kirino「Uuuu... Me poupe...」
+ES: 「Uuuu... Por favor, ten piedad de mí....」
+PT: Uuuh... me poupa...
+ST: ok
+
+@191 narracao id=7127 alinh=id
+JP: あ、あまりに哀れすぎて、かける言葉が見つからねえ……
+EN: I-I can't find any words for such a pitiful response...
+HB: E-eu não consigo encontrar palavras para uma＿resposta tão lamentável...
+ES: N-No puedo encontrar palabras para una respuesta tan＿lastimera...
+PT: É-é tão lamentável que não sei nem o que dizer...
+ST: ok

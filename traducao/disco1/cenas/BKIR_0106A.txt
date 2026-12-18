@@ -1,0 +1,478 @@
+# CENA BKIR_0106A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・妹の親友達が協力してくれないわけがない
+EN: Kirino Route · There's No Way My Little Sister's Friends Won't Help
+HB: Rota Kirino · Não há como os amigos da minha irmãzinha não ajudarem
+ES: Ruta de Kirino · Es Imposible Que Las Amigas De＿Mi Hermanita No Ayuden
+PT: Rota Kirino · Não tem como as melhores amigas da minha irmã não ajudarem
+NT: 妹の親友達: as melhores amigas (Kuroneko e Saori).
+ST: ok
+
+@12 fala id=10450 locutor=京介 alinh=id
+JP: はぁ……手はある、なんて言ったものの、なーんも考えてないんだよな
+EN: Kyousuke「*sigh*... I said there are 'other ways', but in reality, I＿have no ideas at all.」
+HB: Kyousuke「*suspiro*... Eu disse que existem 'outras＿maneiras', mas, na realidade, não tenho nenhuma＿ideia.」
+ES: 「*suspiro*... Dije que hay «otras maneras», pero en realidad,＿no tengo ninguna idea en absoluto.」
+PT: Haa... eu disse que "ainda tem um jeito", mas não pensei em nada.
+ST: ok
+
+@13 narracao id=7133 alinh=id
+JP: まったく勢いでとんでもねえことを喋っちまうのは俺の悪い癖だ
+EN: It's a bad habit of mine to say shocking things when＿caught up in the moment.
+HB: É um péssimo hábito meu dizer coisas chocantes＿quando estou no momento.
+ES: Es un mal hábito mío decir cosas impactantes cuando＿me dejo llevar por el momento.
+PT: Falar umas coisas absurdas no calor do momento é um péssimo hábito meu.
+ST: ok
+
+@14 narracao id=7134 alinh=id
+JP: しかも、夜通し頭をひねって何も思いつかないんだから、我ながら情けない話
+EN: Furthermore, I still have no idea even after racking＿my brain over it throughout the night. I'm really＿pitiful.
+HB: Além disso, ainda não tenho a menor idéia mesmo＿depois de pensar nisso durante toda a noite. Sou＿realmente deplorável.
+ES: Además, sigo sin tener idea incluso después de devanarme＿los sesos durante toda la noche. Soy realmente lastimoso.
+PT: E ainda por cima passei a noite quebrando a cabeça sem pensar em nada. Que vergonha.
+ST: ok
+
+@15 fala id=10451 locutor=京介 alinh=id
+JP: でも、しょうがねーよなぁ……
+EN: Kyousuke「However, it can't be helped...」
+HB: Kyousuke「No entanto, não há nada que possa ser feito...」
+ES: 「Sin embargo, no hay más remedio...」
+PT: Mas fazer o quê...
+ST: ok
+
+@16 narracao id=7135 alinh=id
+JP: オタグッズも、友達との思い出も、桐乃の記憶を呼び覚ますことはできなかったんだぞ
+EN: Neither her otaku goods nor the time she spent＿with her friends could restore her memories.
+HB: Nem seus bens de otaku nem o tempo que ela passou＿com seus amigos puderam restaurar suas memórias.
+ES: Ni sus artículos otaku ni el tiempo que pasó con sus amigas＿pudieron restaurar sus recuerdos.
+PT: Nem os produtos otaku nem as lembranças com as amigas conseguiram despertar a memória da Kirino.
+ST: ok
+
+@17 narracao id=7137 alinh=id
+JP: その上、何かできることがあんのかよ？
+EN: What else can I do?
+HB: O que mais eu posso fazer?
+ES: ¿Qué más puedo hacer?
+PT: O que mais dá pra fazer?
+ST: ok
+
+@19 fala id=10452 locutor=京介 alinh=id
+JP: このままだと、桐乃が諦めちまうかもしれねえ。ただでさえ、元に戻る手がかりがないんだからな
+EN: Kyousuke「If this carries on, Kirino may well give up. Even＿under the best of circumstances, there aren't any＿clues as to returning her to normal.」
+HB: Kyousuke「Se isto continuar, Kirino pode muito bem desistir.＿Mesmo sob as melhores circunstâncias, não há＿indícios de que ela volte ao normal.」
+ES: 「Si esto continúa, Kirino bien podría rendirse. Incluso en las＿mejores circunstancias, no hay pistas sobre cómo volverla a＿la normalidad.」
+PT: Desse jeito, a Kirino pode acabar desistindo. Já não tem nenhuma pista de como fazer ela voltar ao normal.
+ST: ok
+
+@20 narracao id=7138 alinh=id
+JP: ここで本人が諦めちまったら、二度と記憶が戻らなくなるかもしれねえ
+EN: If she herself were to give up as well, her memories＿could end up gone for good.
+HB: Se ela mesma desistisse também, suas memórias＿poderiam acabar perdidas para sempre.
+ES: Si ella misma se rindiera también, sus recuerdos podrían＿desaparecer para siempre.
+PT: Se ela mesma desistir agora, talvez a memória nunca mais volte.
+ST: ok
+
+@21 fala id=10453 locutor=京介 alinh=id
+JP: 何か……いままで試してないことはないか
+EN: Kyousuke「Is there anything... I haven't tried yet?」
+HB: Kyousuke「Tem alguma coisa... que ainda não experimentei?」
+ES: 「¿Hay algo... que aún no haya probado?」
+PT: Será que tem alguma coisa... que eu ainda não tentei?
+ST: ok
+
+@22 narracao id=7139 alinh=id
+JP: どんな些細なことだっていいから、今は手がかりが欲しいんだけど……
+EN: No matter how trivial it is, I'd really like some help＿right now...
+HB: Não importa o quão trivial seja, eu realmente＿gostaria de alguma ajuda agora...
+ES: No importa cuán trivial sea, realmente me gustaría algo＿de ayuda ahora mismo...
+PT: Por menor que seja, agora eu queria uma pista...
+ST: ok
+
+@24 fala id=10454 locutor=京介 alinh=id
+JP: いや……そんな曖昧なもんじゃダメだ
+EN: Kyousuke「No... such a vague method won't work.」
+HB: Kyousuke「Não... um método tão vago não funcionará.」
+ES: 「No... un método tan vago no funcionará.」
+PT: Não... algo vago assim não serve.
+ST: ok
+
+@25 fala id=10455 locutor=京介 alinh=id
+JP: こんな焦った状態で考えついた付け焼刃のアイデアなんか、うまくいくはずない
+EN: Kyousuke「Any pretentious idea I think of in my current＿impatient state will certainly not succeed.」
+HB: Kyousuke「Qualquer idéia pretensiosa que eu pense em meu＿atual estado impaciente certamente não terá＿sucesso.」
+ES: 「Cualquier idea pretenciosa que se me ocurra en mi estado＿impaciente actual ciertamente no tendrá éxito.」
+PT: Uma ideia improvisada nesse estado de afobação não tem como dar certo.
+ST: ok
+
+@26 fala id=10456 locutor=京介 alinh=id
+JP: ……そうだな。最近、ちょっと余裕がなさすぎたみたいだ
+EN: Kyousuke「...That's right. Lately, I've been overextending myself＿too much.」
+HB: Kyousuke「...Isso mesmo. Ultimamente, tenho me sobrecarregado＿demais.」
+ES: 「...Así es. Últimamente, me he estado excediendo＿demasiado.」
+PT: ......É. Ultimamente eu ando sem fôlego nenhum.
+ST: ok
+
+@27 narracao id=7140 alinh=id
+JP: ……はっ、俺らしくもない
+EN: ...*sigh*, this isn't like me.
+HB: ...*suspiro*, isso não é como eu.
+ES: ...*suspiro*, no soy yo mismo.
+PT: ......Rá, não tem nada a ver comigo.
+ST: ok
+
+@28 narracao id=7141 alinh=id
+JP: ここのところ考え過ぎて寝不足だし、たまにはゆっくり寝て、それから対策を練るとするか
+EN: I've been deprived of sleep recently due to＿overthinking. I'll think of a solution after I get some＿proper shut-eye.
+HB: Fui privado do sono recentemente por pensar demais.＿Pensarei em uma solução depois de dormir direito.
+ES: He estado privado de sueño recientemente por pensar＿demasiado. Pensaré en una solución después de dormir＿un poco.
+PT: Tô dormindo mal de tanto pensar; vou dormir direito pra variar e depois bolo um plano.
+ST: ok
+
+@36 fala id=10457 locutor=京介 alinh=id
+JP: そうだ！　オタク側の友達──黒猫と沙織に頼むってのはどうだ！？
+EN: Kyousuke「That's right! How about asking for help from her＿otaku friends -- Kuroneko and Saori!」
+HB: Kyousuke「Isso mesmo! Que tal pedir ajuda a suas amigas otaku＿Kuroneko e Saori!」
+ES: 「¡Así es! ¿Qué tal pedir ayuda a sus amigas otaku --＿Kuroneko y Saori!」
+PT: Já sei! E se eu pedir ajuda às amigas do lado otaku — a Kuroneko e a Saori!?
+ST: ok
+
+@37 narracao id=7142 alinh=id
+JP: あやせと違って、あの二人はオタクとしての桐乃の友達……
+EN: They are different from Ayase, they're both Kirino's＿otaku friends...
+HB: Elas são diferentes de Ayase, ambos são amigas otaku＿de Kirino...
+ES: Ellas son diferentes de Ayase, ambas son las amigas otaku＿de Kirino...
+PT: Diferente da Ayase, aquelas duas são amigas da Kirino como otaku...
+ST: ok
+
+@38 narracao id=7143 alinh=id
+JP: あいつらなら桐乃のオタク趣味を取り戻すために、手を貸してくれるはずだ！
+EN: If it's them, I'm sure they'll lend a hand in order for＿Kirino to get back her otaku hobbies!
+HB: Se forem elas, tenho certeza que darão uma mão para＿que Kirino recupere seus passatempos de otaku!
+ES: Si son ellas, estoy seguro de que darán una mano para＿que Kirino recupere sus aficiones otaku!
+PT: Elas com certeza vão dar uma mão pra Kirino recuperar o hobby otaku!
+ST: ok
+
+@39 narracao id=7144 alinh=id
+JP: そりゃ、桐乃は二人のことを覚えてないしチャットや写メの画像を見せても思いだすことはなかった
+EN: Well, Kirino doesn't remember either of them right＿now, and couldn't recall anything after looking at＿the chatroom and the photographs.
+HB: Bem, Kirino não se lembra de nenhuma delas agora, e＿não conseguiu se lembrar de nada depois de olhar＿para a sala de bate-papo e as fotos.
+ES: Bueno, Kirino no recuerda a ninguna de las dos ahora mismo,＿y no pudo recordar nada después de mirar la sala de chat＿y las fotografías.
+PT: Tá, a Kirino não lembra das duas, e nem o chat nem as fotos fizeram ela lembrar.
+ST: ok
+
+@40 narracao id=7145 alinh=id
+JP: でも直接顔を見れば、何か違うかもしれない！
+EN: But if they were to meet personally, maybe things＿will turn out differently!
+HB: Mas se elas se encontrarem pessoalmente, talvez as＿coisas sejam diferentes!
+ES: Pero si se reunieran personalmente, ¡tal vez las cosas resulten＿diferente!
+PT: Mas, vendo as duas pessoalmente, pode ser diferente!
+ST: ok
+
+@41 fala id=10458 locutor=京介 alinh=id
+JP: そうだな、やらないよりはやった方がましかもな
+EN: Kyousuke「That's right, it's better to do something than to do＿nothing.」
+HB: Kyousuke「Isso mesmo, é melhor fazer alguma coisa do que não＿fazer nada.」
+ES: 「Así es, es mejor hacer algo que no hacer nada.」
+PT: É, fazer é melhor do que não fazer.
+ST: ok
+
+@42 narracao id=7146 alinh=id
+JP: そうと決まればさっそく沙織に連絡をとろう
+EN: Since I've decided on that, I better contact Saori＿right away.
+HB: Já que decidi isso, é melhor eu entrar em contat＿com Saori imediatamente.
+ES: Ya que he decidido eso, mejor contacto a Saori de inmediato.
+PT: Decidido: vou falar logo com a Saori.
+ST: ok
+
+@43 fala id=10459 locutor=京介 alinh=id
+JP: ……でも……本当にこれしか手はないのか？
+EN: Kyousuke「...But... is this really the only way?」
+HB: Kyousuke「...Mas... esse é mesmo o único jeito?」
+ES: 「...Pero... ¿es esta realmente la única manera?」
+PT: ......Mas... será mesmo que esse é o único jeito?
+ST: ok
+
+@44 narracao id=7148 alinh=id
+JP: 確かに、黒猫たちと直接会って話すうちに記憶を取り戻す可能性はある
+EN: It's true that there's a chance Kirino might recover＿her memories if she were to talk to the two of them＿directly.
+HB: É verdade que há uma chance de Kirino recuperar suas＿memórias se ela falar diretamente com as duas.
+ES: Es cierto que hay una posibilidad de que Kirino recupere sus＿recuerdos si hablara con las dos directamente.
+PT: É verdade que, conversando pessoalmente com a Kuroneko e a Saori, existe a chance de ela recuperar a memória.
+ST: ok
+
+@45 narracao id=7149 alinh=id
+JP: でも桐乃の記憶を取り戻すために、黒猫たちに余計な心配をかけてもいいもんだろうか？
+EN: But is it all right to give them unnecessary worries＿just for the sake of recovering Kirino's memories?
+HB: Mas será correto causar-lhes preocupações＿desnecessárias apenas para recuperar as＿memórias de Kirino?
+ES: Pero, ¿está bien darles preocupaciones innecesarias solo＿por el bien de recuperar los recuerdos de Kirino?
+PT: Mas tudo bem preocupar as duas à toa só pra recuperar a memória da Kirino?
+ST: ok
+
+@46 narracao id=7150 alinh=id
+JP: しかも今の桐乃はあの通り、オタクに対する嫌悪感を隠そうともしてねえ
+EN: Moreover, the current Kirino doesn't even hide her＿disgust for otakus, as seen from her previous＿behavior.
+HB: Além disso, a atual Kirino nem esconde seu desgosto＿pelos otakus, como visto em seu comportamento＿anterior.
+ES: Además, la Kirino actual ni siquiera oculta su disgusto por＿los otakus, como se vio en su comportamiento anterior.
+PT: E a Kirino de agora, como se viu, nem tenta esconder o nojo que sente de otaku.
+ST: ok
+
+@47 narracao id=7151 alinh=id
+JP: そんな桐乃がオタク丸出しのあいつらに会ったら──？
+EN: If the current Kirino were to meet them, what would＿she do if she meets such blatant otakus like＿them...?
+HB: Se a atual Kirino se encontrasse com elas, o que ela＿faria se encontrasse com otakus tão notórios como＿elas...?
+ES: Si la Kirino actual se reuniera con ellas, ¿qué haría si＿se encuentra con otakus tan descarados como ellas...?
+PT: Se a Kirino desse jeito encontrar aquelas duas, otakus assumidíssimas—?
+ST: ok
+
+@48 fala id=10460 locutor=京介 alinh=id
+JP: その場の空気に合わせて切り抜ける……ってことはないよな、間違いなく
+EN: Kyousuke「There's no way they'll be able to pull through with＿the atmosphere between them earlier. There's no＿doubt about it.」
+HB: Kyousuke「Não há como elas conseguirem sobreviver com a＿atmosfera entre elas mais cedo. Não há dúvidas＿sobre isso.」
+ES: 「No hay manera de que puedan salir adelante con＿el ambiente entre ellas de antes. No hay duda sobre ello.」
+PT: Não tem como ela acompanhar o clima e se sair bem... disso eu tenho certeza.
+ST: ok
+
+@50 narracao id=7152 alinh=id
+JP: ……本当に二人に会わせてもいいのか
+EN: ...Is it really okay to let them meet?
+HB: ...É realmente certo deixá-las se encontrar?
+ES: ...¿Realmente está bien dejarlas reunirse?
+PT: ......Será que tudo bem mesmo fazer ela encontrar as duas?
+ST: ok
+
+@51 narracao id=7153 alinh=id
+JP: でも、このまま放っておくわけにもいかないし、他にいい手が思いつかないのも確かなんだよなぁ
+EN: However, I can't just leave it like this, and I can't＿think of any other better ideas, that much is＿certain.
+HB: No entanto, não posso simplesmente deixar assim e＿não consigo pensar em nenhuma outra ideia melhor,＿isso é certo.
+ES: Sin embargo, no puedo simplemente dejarlo así, y no puedo＿pensar en ninguna otra idea mejor, eso es seguro.
+PT: Mas também não dá pra deixar assim, e é fato que eu não consigo pensar em outra ideia melhor.
+ST: ok
+
+@52 narracao id=7154 alinh=id
+JP: それに、あいつらは桐乃の親友なんだぜ
+EN: Besides, they are Kirino's close friends.
+HB: Além disso, eles são as amigas próximas de Kirino.
+ES: Además, ellas son las amigas cercanas de Kirino.
+PT: Além disso, elas são as melhores amigas da Kirino.
+ST: ok
+
+@53 narracao id=7155 alinh=id
+JP: 桐乃のちょっとした言動や態度で、その友情が壊れるもんだろうか？
+EN: Will Kirino's petty words and attitude destroy their＿friendship?
+HB: As palavras mesquinhas e a atitude de Kirino＿destruirão sua amizade?
+ES: ¿Las palabras y actitud mezquinas de Kirino destruirán＿su amistad?
+PT: Será que uma palavra ou atitude à toa da Kirino destruiria essa amizade?
+ST: ok
+
+@54 narracao id=7156 alinh=id
+JP: 確かにあいつらは親友だ
+EN: It's true that they're close friends.
+HB: É verdade que elas são amigas próximas.
+ES: Es cierto que son amigas cercanas.
+PT: É verdade que elas são melhores amigas.
+ST: ok
+
+@55 narracao id=7157 alinh=id
+JP: でも、友達でも、いや友達だからこそ、隠さなきゃならないこともあるんじゃないのか？
+EN: But, even if they are friends, no, because they are＿friends, there are things you would want to hide＿from them no matter what, right?
+HB: Mas, mesmo que sejam amigas, não, porque são＿amigas, há coisas que você gostaria de esconder＿delas não importa o quê, certo?
+ES: Pero, incluso si son amigas, no, porque son amigas, hay＿cosas que querrías ocultarles sin importar qué, ¿verdad?
+PT: Mas, mesmo entre amigos — não, justamente por serem amigos —, não tem coisas que a gente precisa esconder?
+NT: 友達 genérico (provérbio sobre amizade) → masculino genérico 'amigos'.
+ST: ok
+
+@56 narracao id=7159 alinh=id
+JP: たとえば、桐乃が学校の連中にオタク趣味を隠しているのだってそうだよ
+EN: The way Kirino hides her otaku hobby from the＿people at her school is an example of that.
+HB: A maneira como Kirino esconde seu hobby otaku＿das pessoas em sua escola é um exemplo disso.
+ES: La manera en que Kirino oculta su afición otaku de＿las personas de su escuela es un ejemplo de eso.
+PT: Por exemplo, a Kirino escondendo o hobby otaku do pessoal da escola.
+NT: 学校の連中 = o pessoal da escola (sem gênero).
+ST: ok
+
+@57 narracao id=7160 alinh=id
+JP: 仲間外れにされるのが怖いってだけじゃねえ
+EN: It's not only because she's afraid to be cut off from＿her friends.
+HB: Não é só porque ela tem medo de ficar separada de＿suas amigas.
+ES: No es solo porque tiene miedo de ser excluida por sus amigas.
+PT: Não é só medo de ser excluída.
+ST: ok
+
+@58 narracao id=7161 alinh=id
+JP: 教えれば、お互いに傷つくのがわかっているから黙ってるんだ
+EN: If she were to tell them, it would end up hurting＿both parties, and that's why she keeps quiet about＿it.
+HB: Se ela contasse a elas, isso acabaria prejudicando＿ambas as partes, e é por isso que ela fica calada＿sobre isso.
+ES: Si se lo contara, terminaría lastimando a ambas partes, y＿por eso se mantiene callada al respecto.
+PT: Ela fica quieta porque sabe que, se contar, os dois lados vão sair magoados.
+ST: ok
+
+@59 narracao id=7162 alinh=id
+JP: なら、桐乃は誰を頼ればいい？
+EN: Then, who should Kirino rely on?
+HB: Então, em quem Kirino deve confiar?
+ES: Entonces, ¿en quién debería apoyarse Kirino?
+PT: Então, em quem a Kirino pode se apoiar?
+ST: ok
+
+@60 narracao id=7163 alinh=id
+JP: オタク趣味を話す友達もなく、親にも相談できない
+EN: She didn't have any friends to discuss her otaku＿hobbies with and also couldn't consult our parents.
+HB: Ela não tinha amigos com quem discutir seus hobbies＿de otaku e também não podia consultar nossos pais.
+ES: No tenía amigas con quienes discutir sus aficiones otaku＿y tampoco podía consultar a nuestros padres.
+PT: Sem amigos com quem falar do hobby otaku, sem poder pedir conselho aos pais.
+ST: ok
+
+@61 narracao id=7164 alinh=id
+JP: そんな時に桐乃が頼りにできるのは……
+EN: At those times, the only one Kirino can rely on is....
+HB: Nessas horas, a única pessoa em quem Kirino pode＿confiar é...
+ES: En esos momentos, la única en quien Kirino puede apoyarse＿es....
+PT: Numa hora dessas, quem a Kirino tem pra se apoiar é...
+ST: ok
+
+@62 fala id=10461 locutor=京介 alinh=id
+JP: ……俺しかいないじゃねえか
+EN: Kyousuke「...Me alone, right?」
+HB: Kyousuke「...Só eu, certo?」
+ES: 「...Solo yo, ¿verdad?」
+PT: ......Só eu, não é?
+ST: ok
+
+@63 narracao id=7165 alinh=id
+JP: 結局、妹の面倒をみるのは兄貴の役目。これは愛情とか友情とか関係ない、義務なんだよ
+EN: In the end, looking after the little sister is the big＿brother's job. This has nothing to do with love or＿friendship, it's an obligation.
+HB: Afinal, cuidar da irmãzinha é tarefa do irmão mais＿velho. Isso não tem nada a ver com amor ou amizade,＿é uma obrigação.
+ES: Al final, cuidar de la hermanita es el trabajo del hermano＿mayor. Esto no tiene nada que ver con amor o amistad, es＿una obligación.
+PT: No fim, cuidar da irmã é papel do irmão mais velho. Não tem nada a ver com amor nem amizade: é obrigação.
+ST: ok
+
+@64 narracao id=7166 alinh=id
+JP: そんなこと一年前からわかってたんじゃねえか
+EN: I knew that since a year ago, didn't I?
+HB: Eu sabia disso há um ano, não é?
+ES: Lo sabía desde hace un año, ¿no?
+PT: Isso eu já sabia desde um ano atrás, não sabia?
+ST: ok
+
+@65 narracao id=7167 alinh=id
+JP: なんだ。そうとわかれば、逆に落ち着いてきたな
+EN: Wow. When I realized that, I calmed down all of a＿sudden.
+HB: Uau. Quando percebi isso, me acalmei de repente.
+ES: Wow. Cuando me di cuenta de eso, me calmé de repente.
+PT: Ora. Sabendo disso, até me acalmei.
+ST: ok
+
+@66 fala id=10462 locutor=京介 alinh=id
+JP: もう少し、もう少しだけ考えてみよう
+EN: Kyousuke「Just a bit more, let's think about it just a bit more.」
+HB: Kyousuke「Só um pouco mais, vamos pensar sobre isso um pouco＿mais.」
+ES: 「Solo un poco más, pensemos en ello solo un poco más.」
+PT: Mais um pouco, vou pensar só mais um pouco.
+ST: ok
+
+@67 narracao id=7168 alinh=id
+JP: 兄貴として、まだやれることがあるはずだ
+EN: There must be something I can do as a big brother.
+HB: Deve haver algo que eu possa fazer como irmão mais＿velho.
+ES: Debe haber algo que pueda hacer como hermano mayor.
+PT: Como irmão mais velho, ainda deve ter alguma coisa que eu possa fazer.
+ST: ok
+
+@76 fala id=10463 locutor=京介 alinh=id
+JP: チッ……何迷ってんだよ、俺は
+EN: Kyousuke「Tch... What am I hesitating for?」
+HB: Kyousuke「Tch... Por que estou hesitando?」
+ES: 「Tch... ¿Para qué estoy dudando?」
+PT: Tsc... por que é que eu tô hesitando?
+ST: ok
+
+@77 narracao id=7170 alinh=id
+JP: そうだよ、あいつらは大切な親友同士じゃねえか。困っているなら、お互いに助け合うのが当たり前だろ
+EN: Right, aren't they precious friends too? It's only＿natural to help one another when in need.
+HB: Certo, elas também não são amigas preciosas?＿É natural que nos ajudemos uns aos outros＿quando precisamos.
+ES: Cierto, ¿no son también amigas valiosas? Es solo natural＿ayudarse mutuamente cuando se está en apuros.
+PT: É isso: elas são melhores amigas, preciosas umas pras outras. Se uma está em apuros, é natural que se ajudem.
+ST: ok
+
+@78 narracao id=7171 alinh=id
+JP: そうと決まったら、まず沙織に連絡だな
+EN: Now that I've decided that, I should first contact＿Saori.
+HB: Agora que decidi isso, devo primeiro entrar em＿contato com Saori.
+ES: Ahora que he decidido eso, debería contactar primero a Saori.
+PT: Decidido: primeiro, falar com a Saori.
+ST: ok
+
+@85 fala id=16933 locutor=沙織 alinh=id
+JP: もしもし、沙織でござる。京介氏お久しぶりでござるなぁ！
+EN: Saori「Hello. This is Saori. It has been a long time,＿Kyousuke-shi!」
+HB: Saori「Olá. Aqui é Saori. Já faz muito tempo,＿Kyousuke-shi!」
+ES: 「Hola. Soy Saori. ¡Ha pasado＿mucho tiempo, Kyousuke-shi!」
+PT: Pronto, aqui fala Saori! Há quanto tempo, Kyousuke-shi!
+NT: もしもし…でござる: 'Pronto' (atendimento antiquado ao telefone) marca o registro arcaico da Saori.
+ST: ok
+
+@86 fala id=10464 locutor=京介 alinh=id
+JP: いきなり電話して悪いな。今大丈夫か？
+EN: Kyousuke「Sorry to have called you all of a sudden. Are you＿free right now?」
+HB: Kyousuke「Desculpe ter chamado você de repente.＿Você está livre agora?」
+ES: 「Perdón por haberte llamado de repente. ¿Estás libre ahora＿mismo?」
+PT: Desculpa ligar assim do nada. Pode falar agora?
+ST: ok
+
+@87 fala id=16934 locutor=沙織 alinh=id
+JP: はっは、拙者と京介氏の間で何を水臭いことを。もしや京都土産の件でお電話くださったのですかな？
+EN: Saori「Haha, thou need not act so formal between us,＿Kyousuke-shi. I suppose thou be calling me due to＿the matter of the Kyoto souvenir?」
+HB: Saori「Haha, você não precisa agir de forma tão formal＿entre nós, Kyousuke-shi. Suponho que você esteja me＿ligando por causa dos souvenir de Kyoto?」
+ES: 「Jaja, no necesitas ser tan formal entre nosotros,＿Kyousuke-shi. ¿Supongo que me llamas por el asunto＿del recuerdo de Kioto?」
+PT: Hahá, entre esta humilde pessoa e Kyousuke-shi, para que cerimônia? Acaso telefonou pelas lembrancinhas de Kyoto?
+ST: ok
+
+@88 fala id=10465 locutor=京介 alinh=id
+JP: あ、ああ悪い、その話じゃないんだ。……実はおまえに頼みがあってさ
+EN: Kyousuke「A-Aah, sorry, it's not about that... Actually, I have a＿favor to ask of you.」
+HB: Kyousuke「A-Aah, desculpe, não é sobre isso... Na verdade,＿tenho um favor a pedir a você.」
+ES: 「A-Aah, perdón, no es sobre eso... En realidad, tengo＿un favor que pedirte.」
+PT: A-ah, desculpa, não é isso... Na verdade, tenho um favor pra te pedir.
+ST: ok
+
+@89 fala id=16935 locutor=沙織 alinh=id
+JP: ……ひょっとして、きりりん氏のことですか？
+EN: Saori「...By any chance, is it about Kiririn-shi?」
+HB: Saori「...Por acaso, é sobre Kiririn-shi?」
+ES: 「...Por casualidad, ¿es sobre Kiririn-shi?」
+PT: ......Por acaso, seria sobre Kiririn-shi?
+ST: ok
+
+@101 narracao id=7172 alinh=id
+JP: やっぱ沙織はすげえ奴だ。察しがいいっていうか、本当に周りのことをよく見てるよ
+EN: Saori is indeed an amazing person. Either she has＿good guessing skills, or she's really observant of＿things happening around her.
+HB: Saori é realmente uma pessoa incrível. Ou ela tem＿boas habilidades de adivinhação ou é realmente＿observadora das coisas que acontecem ao seu redor.
+ES: Saori es de hecho una persona asombrosa. O tiene buenas＿habilidades de adivinación, o es realmente observadora de＿las cosas que pasan a su alrededor.
+PT: A Saori é mesmo incrível. Não sei se é intuição, mas ela observa muito bem o que acontece em volta.
+ST: ok
+
+@102 narracao id=7173 alinh=id
+JP: ……いや、きっとそれだけじゃねえ
+EN: ...No, that's not the only thing.
+HB: ...Não, não é só isso.
+ES: ...No, no es solo eso.
+PT: ......Não, com certeza não é só isso.
+ST: ok
+
+@103 narracao id=7174 alinh=id
+JP: こないだのチャットの時からずっと、桐乃のこと心配してくれてたんだろうな
+EN: She probably has been constantly worried about＿Kirino since that day in the chatroom.
+HB: Ela provavelmente tem estado constantemente＿preocupada com Kirino desde aquele dia na sala＿de bate-papo.
+ES: Probablemente ha estado constantemente preocupada＿por Kirino desde ese día en la sala de chat.
+PT: Ela deve estar preocupada com a Kirino desde aquele chat.
+ST: ok
+
+@104 narracao id=7175 alinh=id
+JP: やっぱり、沙織を頼って正解だったぜ
+EN: As I thought, I was right to have relied on Saori.
+HB: Como pensei, estava certo em confiar em Saori.
+ES: Como pensé, hice bien en apoyarme en Saori.
+PT: Como eu pensava, foi a escolha certa contar com a Saori.
+ST: ok

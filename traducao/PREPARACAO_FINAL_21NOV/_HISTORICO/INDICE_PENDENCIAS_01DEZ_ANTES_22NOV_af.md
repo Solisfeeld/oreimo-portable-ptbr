@@ -1,0 +1,214 @@
+# Índice de pendências — estado no encerramento da sessão de 01/12/2026
+
+> **Atualização 01/12 (manifesto 22NOV_ae, VIGENTE; sha256 c721447038ba3d76fcea3ad24eb2113a6479cdb5e22b3ddddd781017fd4e898e):** faixa branca corrigida nos 81 balões D2 aprovados (aprovações preservadas;
+> anel contínuo preservado). Os 7 reservados seguem candidatas (`IF/candidatas/d2/faixa_branca_01dez/<NOME>_v2.png`, com anel + faixa). D1 intocado.
+> A3 `PADRAO = "22NOV_ae"`; testes 32/32; `teste_anel_continuo` e `teste_faixa_branca` OK (0 balões D2 com a faixa no manifesto). Progresso: D1 99,7 % / 99,7 %;
+> D2 92,4 % / 98,4 %; total 96,7 % / 99,2 %. **Próximo: CKUR_0016TC** (`IF/folhas/CKUR_0016TC_JP_EN_PT_atual_01dez.png`), aguarda avaliação.
+
+
+> **Atualização 01/12 (manifesto 22NOV_ad, VIGENTE; sha256 4f20b831b45be79fd737f6ee4f62aa6cb5af351227cee7574fdacdf43015a654):** CKUR_0016TB V2 APROVADO (acabamento branco sem a faixa da quantização P8).
+> Auditoria da faixa branca (`IF/auditoria_faixa_branca_01dez/`): D2 81 de 83 aprovados + 7 de 7 reservados com o defeito; D1 0 de 242.
+> Correções = CANDIDATAS (`IF/candidatas/d2/faixa_branca_01dez/`: `<NOME>_faixa_01dez.png` aprovados, `<NOME>_v2.png` reservados; conferência 89/89 OK);
+> folha `IF/folhas/FAIXA_BRANCA_D2_representativos_01dez.png`. Origem corrigida: `baloes_reservados_d2_final_29nov.py` etapa 5 (OREIMO_FAIXA_LEGADA=1 =
+> 29/11); teste `testes/teste_faixa_branca.py`. A3 `PADRAO = "22NOV_ad"`; testes 32/32. Progresso: D1 99,7 % / 99,7 %; D2 92,4 % / 98,4 %; total 96,7 % / 99,2 %.
+> **Aguarda o Mike:** avaliação das correções da faixa (88 balões); depois, próximo reservado (CKUR_0016TC).
+
+
+> **Atualização 01/12 (manifesto 22NOV_ac, VIGENTE; sha256 dcd1618a5f7e25036dfca8435beca82851686fe857ba4df5333df7738d648ad9):** CKUR_0016TA V2 APROVADO (anel amarelo contínuo); correção do anel
+> escurecido aplicada nos 9 balões D2 aprovados afetados (BKIR_0020TB, BKIR_0030TA, CKUR_0001TC, DSAO_0003TB, EMAN_0008TC, EMAN_0015TC, FAYA_0013TA,
+> FAYA_0013TB, GSEN_0001TA; FAYA_0009TA era falso positivo). Acentos da FONTE.PGF aprovados (Á 2 px; nenhum outro glifo alterado).
+> CKUR_0016TC e GSEN_0005TA corrigidos = candidatas (`IF/candidatas/d2/anel_continuo_01dez/*_v2.png`). Origem: gerador D2 passa a usar
+> `ferramentas/tukkomi.py` (anel sobre a sombra); teste `testes/teste_anel_continuo.py`. D1: 54 aprovados + 34 das 119 candidatas com núcleo
+> escurecido (critério refinado) — só registro, sem autorização. A3 `PADRAO = "22NOV_ac"`; testes 32/32. Progresso: D1 99,7 % / 99,7 %; D2 92,0 % /
+> 98,4 %; total 96,5 % / 99,2 %. **Próximo: CKUR_0016TB** (`IF/folhas/CKUR_0016TB_JP_EN_PT_01dez.png`), aguarda avaliação.
+
+
+> **Atualização 01/12 (manifesto 22NOV_ab, VIGENTE):** glifo Á APROVADO DEFINITIVO (Mike): agudo deslocado 2 px (`FONTE_A_agudo_v1_desl2.pgf`, md5 fabd7365…),
+> D1 e D2; grave, circunflexo e til intactos; a variante de 3 px fica só como histórico (0444, sem teste). `IF/MANIFESTO_IMAGENS_FINAIS_22NOV_ab.tsv`
+> (sha256 9a2f4e4444bd38816a8bb9063c28617c0423dadb26b2c17ea98f18f2b48b8091); A3 `PADRAO = "22NOV_ab"`, Á fora da `PENDENTES_LISTA`; testes 32/32; simulações D1 (ENT) e D2 (F14) OK (só FONTE.PGF, 67 bytes).
+> Progresso: D1 99,7 % / 99,7 %; D2 91,6 % / 98,4 %; total 96,3 % / 99,2 %. **Próximo: CKUR_0016TA** (1º dos 9 balões reservados D2; folha
+> `IF/folhas/CKUR_0016TA_JP_EN_PT_01dez.png`), aguarda avaliação. O resto deste documento descreve o estado anterior (22NOV_aa).
+
+
+Este índice substitui, como lista vigente, o `PAINEL_PENDENCIAS_29NOV/INDICE_PAINEL_29NOV.md` e os índices dos ZIPs de 30/11. Os anteriores
+ficam como histórico.
+
+**Manifesto vigente:** `IF/MANIFESTO_IMAGENS_FINAIS_22NOV_aa.tsv` (sha256 2ae654e2ad35d5c825106b71cfe4bfc57f62e67d72ec70aabe9140d5437e8a1b, 0444).
+A A3 está sincronizada com ele (`PADRAO = "22NOV_aa"`) e passou nos testes (32/32).
+
+**ZIP das pendências gráficas:** `PF/OREIMO_PENDENCIAS_GRAFICAS_01DEZ.zip`.
+
+Abreviações: IF = `traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/`, PF = `traducao/PREPARACAO_FINAL_21NOV/`,
+EG = `traducao/ETAPA_GRAFICA_CONJUNTA_13NOV/`.
+
+---
+
+## 0. Ponto de retomada
+
+A próxima sessão começa **exclusivamente pela avaliação do glifo Á da FONTE.PGF** (D1 e D2). O Mike **não** aprovou nenhuma variante.
+Ninguém escolhe por ele.
+
+---
+
+## 1. Progresso gráfico
+
+| | D1 | D2 | Total |
+|---|---|---|---|
+| Itens no escopo | 347 | 251 | 598 |
+| Resolvidos (aprovados) | 340 | 216 | 556 |
+| Mantidos por decisão | 5 | 13 | 18 |
+| Aguardam aprovação visual | 1 (Á) | 10 (Á + 9 balões) | 11 |
+| Só formalização | 0 | 8 (derivados dos Records) | 8 |
+| Decisões do Mike | 1 (bd_thelp01) | 4 (ORN126 ×3, bd_thelp01) | 5 |
+| Correções, envios ou traduções faltando | 0 | 0 | 0 |
+| **% feito** | **99,4 %** | **91,2 %** | **96,0 %** |
+| **% pronto** (feito + candidatas prontas + só formalização) | **99,7 %** | **98,4 %** | **99,2 %** |
+
+A tabela segue o critério fixo do §9 do handoff. O progresso gráfico não mede a conclusão do jogo; essa está na seção 5.
+
+---
+
+## 2. Pendências gráficas
+
+### 2.1 Aguardam aprovação visual
+
+#### A. Glifo Á da FONTE.PGF (D1 e D2) — PRIMEIRO ITEM DA PRÓXIMA SESSÃO
+
+O agudo do "Á" se lê como grave, parecido com "À". O problema aparece no cabeçalho "Álbum" e em 2 falas do D1 e 6 do D2.
+
+O manifesto tem uma linha só para os dois discos: "1 e 2 / FONTE.PGF (glifo Á)", com texto "CANDIDATA PROVISÓRIA". Ela continua na
+`PENDENTES_LISTA` da A3 para os dois discos.
+
+| Variante | Arquivo | md5 | sha256 | Situação |
+|---|---|---|---|---|
+| Original (glifo atual) | `build/fonte/fonte_aprovada.pgf` — é a FONTE.PGF da ISO D1 entregue e da F14 | 225271460b9bff835200612d9a090871 | 5d015b910d4d658e0931a9869a2bd91309c5534e800cc258a7b0ea04ef31bc8d | em uso nas ISOs |
+| Agudo deslocado 2 px | `EG/RECURSOS_CORRIGIDOS/fonte/FONTE_A_agudo_v1_desl2.pgf` | fabd736574b674828ae6b9a71c3b2e3e | a5cdd6c856ab807a5ce38c2b5b0d37aa0b75d000fd76afe91e765f6b8292d0c8 | candidata do manifesto (provisória); **não aprovada** |
+| Agudo deslocado 3 px | `EG/RECURSOS_CORRIGIDOS/fonte/FONTE_A_agudo_v1_desl3.pgf` | 6a8871be75eed3867d17d84f323a1063 | 752d75f11d0dffaba0ef5b54a2c39e44ceb51797ad9f8d4668d3dffe7f214af1 | alternativa guardada; **não aprovada; sem folha comparativa e sem captura no jogo** |
+
+- **Gerador:** `EG/scripts/corrigir_glifo_A_agudo.py <ISO de origem> <saída.pgf> --deslocar N`. Ele desloca só as linhas do acento,
+  sem mudar o tamanho do arquivo. Foram conferidos 9.885 glifos idênticos.
+- **Material existente (13/11)**, em `EG/PREVIAS_PARA_AVALIACAO/LOTE_01/`:
+  - `01a_G01_glifo_A_matriz.png`: matriz Á atual × Á corrigido (2 px) × À × Ó;
+  - `01b`: cabeçalho "Álbum" no D2, no PPSSPP, antes × depois;
+  - `01c`: o mesmo no D1;
+  - `01d`: uma fala do D2.
+- **Capturas antigas:** `testes/visuais/acentos_album/` e `testes/visuais/v83_acentos/` são de 23/10, anteriores à correção. Mostram só
+  o Á original.
+- **Ao avaliar, mostrar** as variantes existentes: original, 2 px e 3 px. A de 3 px só tem o arquivo .pgf. **Não gerar candidata nova
+  antes da avaliação do Mike.**
+- **Depois da escolha:** novo manifesto, tirar o Á da `PENDENTES_LISTA` (D1 e D2), testes A3 e simulações. A fonte do D1 entregue só
+  muda numa ISO nova do D1, que depende de autorização de integração.
+
+#### B. Nove balões reservados (D2)
+
+Os nove: CKUR_0016TA, CKUR_0016TB, CKUR_0016TC, CKUR_0020TB, CKUR_0020TC, FAYA_0005TC, GSEN_0001TC, GSEN_0005TA e KIFK_0030TA.
+
+- **Candidatas de 29/11:** `IF/candidatas/d2/baloes_reservados_29nov/final/*_v1.png`. Folha: `IF/folhas/BALOES_RESERVADOS_D2_29nov.png`.
+- **Contorno corrigido (30/11):** existe para 5 deles, em `IF/candidatas/contorno_baloes_30nov/d2/`: CKUR_0016TA, CKUR_0016TC, FAYA_0005TC,
+  GSEN_0001TC e GSEN_0005TA. Essas são as versões a apresentar. Os outros 4 não tinham falha de contorno.
+- Ainda não estão no manifesto. Na aprovação, entram com o contorno corrigido quando houver.
+
+### 2.2 Só formalização (D2)
+
+Oito derivados dos Records ORN102, 103, 120 e 149: os pequenos `image_main/ORN1xx` (64×48) e os cut-ins `CUT_ORN1xx`.
+
+- Os ícones grandes estão aprovados desde 18/11 e o "Pegou!" está aprovado.
+- A conferência de 30/11 não achou defeito: `IF/candidatas/d2/records/conferencia_derivados_102_103_120_149_30nov.txt`.
+- Folha: `IF/folhas/RECORDS_DERIVADOS_102_103_120_149_pegou_final_30nov.png`.
+- Falta só a confirmação do Mike.
+
+### 2.3 Decisões do Mike
+
+- **ORN126** (D2; ícone, pequeno e cut-in): o recuo da linha. O texto "Garotas otaku, unidas!" já está aprovado. Folhas:
+  `IF/folhas/ORN126_decisao_pegou_final_30nov.png` e `ORN126_recuo.png`. As variantes com o recuo do EN cortam o "!".
+- **bd_thelp01** (D1 e D2): escolher entre a PT atual (do construtor) e a PT corrigida de 20/11 (md5 2349a899…). Folha:
+  `traducao/AUDITORIA_GRAFICA_COMPLETA_21NOV/folhas/BD_THELP01_escolha.png`. Depois da escolha, entram 2 linhas no manifesto.
+
+### 2.4 Correções sem autorização (registradas e separadas; NÃO integrar)
+
+- **119 correções de contorno dos balões do D1:** `IF/candidatas/contorno_baloes_30nov/d1/`. Folhas:
+  `IF/folhas/CONTORNO_BALOES_D1_localizadas_30nov_01..07.png`. Aguardam a autorização do Mike. O D1 entregue não muda.
+- **Inconsistência do subtítulo do bd_tbg entre D1 e D2:**
+  - o D2 tem a V3 aprovada (Jost, peso do JP, sem restos);
+  - o D1 entregue tem o subtítulo antigo (M PLUS Rounded, mais fino, com restos do romaji);
+  - fica só registrada (regra do D1); corrigir exige autorização e uma ISO nova do D1.
+  - Folha do D2: `IF/folhas/D2_bd_tbg_subtitulo_JP_v1_v2_v3_01dez.png`.
+
+### 2.5 Riscos técnicos registrados
+
+- **`ferramentas/tukkomi.py` aplica a correção do contorno por padrão (30/11).** Um build futuro do D1 sem `OREIMO_ANEL_LEGADO=1`
+  reproduziria automaticamente as 119 correções do D1, que não foram autorizadas. Isso acontece porque `construir.py` →
+  `imagens_pt._pngs()` → `tukkomi.py gerar`. Para manter os balões do D1 como na ISO entregue: `OREIMO_ANEL_LEGADO=1`.
+  A saída legada foi conferida byte a byte em 10 balões.
+- **Números de linha do manifesto:** o 22NOV_y inseriu a linha 522 (fl_info) e o 22NOV_z inseriu a linha 352 (bd_tbg). As linhas
+  seguintes andaram. Os testes da A3 não dependem do número da linha, mas referências antigas "linha N" valem só para o manifesto da época.
+- **Fontes acrescentadas a `ferramentas/fontes/`** (OFL, com licença):
+  - `jost/`: subtítulo do bd_tbg D2;
+  - `archivo/`: "Missão" dos letreiros do D1.
+- **`missao_letreiros_01dez.py`:** ganhou em 01/12 um tratamento para linhas encostadas na função `linhas()`. Não muda nenhuma
+  candidata já gerada.
+- **ISOs de teste antigas:** as capturas de acentos (23/10) e várias colunas "ppsspp" do manifesto descrevem versões anteriores. Ver 2.6.
+
+### 2.6 Validação no PPSSPP pendente (teste manual do Mike)
+
+Contagem pela coluna `ppsspp` do 22NOV_aa:
+
+| Situação | Linhas |
+|---|---|
+| Amostra vista | 323 |
+| Conferido só na textura | 118 (+4 "nesta versão") |
+| Não testado no jogo | 62 (+4 "nesta versão", +2 "não testado") |
+| Uso no jogo não localizado | 14 |
+| Não alcançado (exige vencer a fase) | 10 |
+| Não exibido nos percursos | 4 |
+| Não testável (minijogo do D1 sem acesso) | 7 |
+
+Itens desta sessão ainda sem captura no jogo:
+- letreiros de missão do D2 V2;
+- bd_tbg D2;
+- fl_info e fl_info2 D2;
+- tt_cesa (D1 e D2);
+- KIFK_0028TD e os 41 balões D2 com contorno novo;
+- glifo Á: a variante de 3 px nunca foi capturada.
+
+Áudio, sincronia e animações também são teste manual do Mike.
+
+---
+
+## 3. Formalizações
+
+São as 8 da seção 2.2. Não há outra.
+
+## 4. Decisões
+
+São as 2 da seção 2.3. Também dependem de autorização: as 119 correções do D1 (2.4), qualquer mudança no D1 entregue, a integração e a
+publicação.
+
+## 5. Fora da etapa gráfica
+
+| Frente | Estado |
+|---|---|
+| Tradução textual | D2: **2.567 unidades sem PT** nos arquivos de cena (inventário `PF/INVENTARIO_A6_2567.tsv`); importação **não autorizada** |
+| Revisão editorial | D1: 18.852 unidades `ok`. D2: 16.378 em `rev1` e **0 `ok`**; a revisão do D2 está por fazer |
+| Integração | Nada integrado. As imagens novas exigem uma ISO nova do D1 (o ENT não muda) e a ISO do D2. Só com autorização |
+| A3 | Simulações OK. O teste real de gravação e recuperação numa ISO descartável **não foi feito**; só com autorização |
+| QA | QA visual e de áudio do D2 no PPSSPP (Mike); ver também 2.6 |
+| Publicação | Nada público; exige autorização (regra 5 do CLAUDE.md) |
+
+---
+
+## 6. Encerrados nesta etapa (não reabrir)
+
+**Antes desta sessão:** Extras (et_bg/et_bg2), "CUIDADO!", ícones e círculo "Disc", CGs, PIC1 V2, selos V5b, SIM/NÃO, "Pegou!" (lote
+final), Records ORN123/124/146/155, CG201C.
+
+**Nesta sessão (30/11–01/12):**
+
+| Recurso | Manifesto |
+|---|---|
+| KIFK_0028TD + contorno dos 41 balões D2 aprovados | 22NOV_v |
+| tt_cesa (D1 e D2) | 22NOV_w |
+| fl_info2 D2 | 22NOV_x |
+| fl_info D2 | 22NOV_y |
+| bd_tbg D2, subtítulo V3 | 22NOV_z |
+| Letreiros de missão (D1 V3b, D2 V2) | 22NOV_aa |

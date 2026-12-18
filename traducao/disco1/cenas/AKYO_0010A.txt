@@ -1,0 +1,497 @@
+# CENA AKYO_0010A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: バーストする部屋
+EN: Bursting Into The Room
+HB: Estourando para dentro do quarto
+ES: Irrumpiendo en la Habitación
+PT: Burst no quarto
+NT: バーストする部屋: trocadilho com God Eater Burst + Kirino irrompendo no quarto.
+ST: ok
+
+@18 fala id=5128 locutor=京介 alinh=id
+JP: へぶぱっ！
+EN: Kyousuke「Gwah!」
+HB: Kyousuke「Gwah!」
+ES: 「¡Gwah!」
+PT: Hebupá!
+ST: ok
+
+@22 fala id=5129 locutor=京介 alinh=id
+JP: ってーな、おい！
+EN: Kyousuke「That hurts, hey!」
+HB: Kyousuke「Isso dói, ei!」
+ES: 「¡Eso duele, oye!」
+PT: Ai, isso dói, ô!
+ST: ok
+
+@23 fala id=1384 locutor=？？？ alinh=id
+JP: うっさい
+EN: ???「Shut it.」
+HB: ???「Cale-se.」
+ES: 「Cállate.」
+PT: Cala a boca.
+ST: ok
+
+@24 narracao id=5130 alinh=id
+JP: 俺の部屋に入って来るや、いきなり兄貴の後頭部を蹴飛ばしてくれたこの女は──
+EN: This girl that kicks her brother in the back of the＿head right after entering the room is...
+HB: Esta garota que chuta seu irmão na nuca logo após＿entrar no quarto é...
+ES: Esta chica que patea a su hermano en la parte＿trasera de la cabeza justo después de entrar＿al cuarto es...
+PT: Essa garota que, mal entrou no meu quarto, já foi chutando a nuca do irmão mais velho, é—
+ST: ok
+
+@32 narracao id=5131 alinh=id
+JP: ──高坂桐乃。俺の妹だ
+EN: Kousaka Kirino : my little sister.
+HB: Kousaka Kirino : minha irmã mais nova.
+ES: Kousaka Kirino: mi hermanita.
+PT: —Kousaka Kirino. A minha irmã.
+ST: ok
+
+@33 fala id=1385 locutor=桐乃 alinh=id
+JP: これ、どういうコト！
+EN: Kirino「What's the meaning of this?」
+HB: Kirino「Qual é o significado disto?」
+ES: 「¿Qué significa esto?」
+PT: O que significa isso?!
+ST: ok
+
+@34 fala id=5132 locutor=京介 alinh=id
+JP: なんだよこれって
+EN: Kyousuke「What are you talking about?」
+HB: Kyousuke「Do que você está falando?」
+ES: 「¿De qué hablas?」
+PT: Isso o quê?
+ST: ok
+
+@35 fala id=1386 locutor=桐乃 alinh=id
+JP: だから──な、なんでアンタの部屋に集まって、ゴッドイーターやってるわけ！？
+EN: Kirino「W-Why have they gathered in your room to play God＿Eater?!」
+HB: Kirino「Por que elas se reuniram em seu quarto para jogar＿God Eater?!」
+ES: 「¡P-Por qué se han reunido en tu cuarto＿para jugar God Eater?!」
+PT: Tô falando de... P-por que tá todo mundo reunido no SEU quarto jogando God Eater?!
+NT: Sujeito oculto no JP; o grupo inclui Kyousuke (misto) — 'reunidas' corrigido na revisão de pronomes.
+ST: ok
+
+@43 fala id=16784 locutor=沙織 alinh=id
+JP: お邪魔しております、きりりん氏！　登場するなりどうしたでござるか？
+EN: Saori「Pray pardon for the intrusion, Kiririn-shi! What's＿with the sudden appearance?」
+HB: Saori「Desculpe a intrusão, Kiririn-shi! Por que a súbita＿aparição?」
+ES: 「¡Perdón por la intrusión, Kiririn-shi! ¿A qué＿se debe tu repentina aparición?」
+PT: Pedimos licença pela intrusão, Kiririn-shi! Que se passa, aparecendo assim de repente?
+ST: ok
+
+@44 narracao id=5133 alinh=id
+JP: こいつは沙織・バジーナ（ハンドルネーム）
+EN: This is Saori Bajeena (online handle name).
+HB: Esta é Saori Bajeena (apelido online).
+ES: Ella es Saori Bajeena (nombre de usuario en línea).
+PT: Esta é Saori Bajeena (nome de usuária).
+ST: ok
+
+@45 narracao id=5134 alinh=id
+JP: 身長が１８０センチ以上あって、ファッションセンスと口調はキモオタそのもの
+EN: With her fashion sense and style of speech, she's a＿typical otaku over 180cm tall.
+HB: Com seu senso de moda e estilo de falar, ela é uma＿típica otaku com mais de 180cm de altura.
+ES: Con su sentido de la moda y su forma de hablar,＿es una otaku típica de más de 180cm.
+PT: Tem mais de 1,80 m de altura, e o senso de moda e o jeito de falar são a própria imagem de uma otaku esquisitona.
+ST: ok
+
+@46 narracao id=5135 alinh=id
+JP: 面倒見が良くて、桐乃が所属してるオタクコミュニティ＿『オタクっ娘あつまれー』の管理人
+EN: Good at helping people, she is the leader of the＿anime community "Otaku Girls Unite!" that Kirino＿joined.
+HB: Boa em ajudar as pessoas, ela é a líder da comunidade＿anime "Garotas otaku unidas!" a que Kirino＿se juntou.
+ES: Buena para ayudar a la gente, es la líder de＿la comunidad de anime «Otaku Girls Unite!» a＿la que se unió Kirino.
+PT: Prestativa, ela é a administradora de "Garotas Otaku, Juntem-se!", a comunidade otaku da qual Kirino faz parte.
+NT: 『オタクっ娘あつまれー』 -> "Garotas Otaku, Juntem-se!" (GLOSSARIO).
+ST: ok
+
+@47 narracao id=5136 alinh=id
+JP: いまや、俺の大切な親友である
+EN: And now, she is a good friend of mine.
+HB: E agora, ela é uma boa amiga minha.
+ES: Y ahora, es una buena amiga mía.
+PT: Hoje em dia, é uma grande amiga, muito importante pra mim.
+ST: ok
+
+@48 narracao id=5137 alinh=id
+JP: ちなみに『きりりん』というのは、桐乃のハンドルネームである
+EN: On a side note, "Kiririn" is Kirino's handle name.
+HB: Observação, "Kiririn" é o apelido de Kirino.
+ES: Por cierto, «Kiririn» es el nombre de usuario＿de Kirino.
+PT: Aliás, "Kiririn" é o nome de usuária de Kirino.
+ST: ok
+
+@56 fala id=3761 locutor=黒猫 alinh=id
+JP: ……っふ……何か問題が？
+EN: Kuroneko「Hmph... Is there a problem?」
+HB: Kuroneko「Hmph... Há algum problema?」
+ES: 「Hmph... ¿Hay algún problema?」
+PT: ......Hmph... Algum problema?
+ST: ok
+
+@57 fala id=3762 locutor=黒猫 alinh=id
+JP: 『ゴッドイーターバースト』をやるために私たちを招待したのはあなたでしょう？
+EN: Kuroneko「Wasn't it you who invited us to play "God Eater＿Burst"?」
+HB: Kuroneko「Não foi você quem nos convidou para jogar "God Eater＿Burst"?」
+ES: 「¿No fuiste tú quien nos invitó a jugar «God＿Eater Burst»?」
+PT: Não foi você quem nos convidou para jogar "God Eater Burst"?
+NT: あなた = Kirino (ela convidou as duas; vieram ao quarto errado por engano, cf. @76).
+ST: ok
+
+@58 narracao id=5138 alinh=id
+JP: こいつは、黒猫（ハンドルネーム）
+EN: This is Kuroneko (online handle name).
+HB: Esta é Kuroneko (apelido online).
+ES: Ella es Kuroneko (nombre de usuario en línea).
+PT: Esta é Kuroneko (nome de usuária).
+ST: ok
+
+@59 narracao id=5139 alinh=id
+JP: 一見したところ無表情で無愛想。その上毒舌という大変困ったやつである
+EN: At first glance, she's expressionless and unsociable.＿A troublesome girl with a sharp tongue.
+HB: À primeira vista, ela não tem expressão e é＿insociável. Uma garota problemática com uma língua＿afiada.
+ES: A primera vista, es inexpresiva y poco sociable.＿Una chica problemática con una lengua afilada.
+PT: À primeira vista, inexpressiva e antipática. E, para piorar, tem a língua afiada — uma figura bem complicada.
+ST: ok
+
+@60 narracao id=5140 alinh=id
+JP: 本当は、心優しいやつなんだけどな……
+EN: But in reality, she's a very kind hearted person...
+HB: Mas, na realidade, ela é uma pessoa de coração muito＿gentil...
+ES: Pero en realidad, es una persona muy bondadosa...
+PT: Mas, no fundo, ela tem um bom coração...
+ST: ok
+
+@61 narracao id=5141 alinh=id
+JP: ちなみに最近、俺と同じ学校に進学して、後輩になった
+EN: On a side note, she was recently admitted into my＿school, becoming my junior in the process.
+HB: Por outro lado, ela foi recentemente admitida em minha＿escola, tornando-se minha kouhai no processo.
+ES: Por cierto, fue admitida recientemente en＿mi escuela, convirtiéndose en mi kouhai.
+PT: Aliás, recentemente ela entrou na mesma escola que eu e virou minha caloura.
+ST: ok
+
+@62 narracao id=5142 alinh=id
+JP: さらに俺と同じ部活に所属しており……二人だけの秘密なんかもあったりして……
+EN: She also belongs to the same club as me, but that's＿kind of a secret between us...
+HB: Ela também pertence ao mesmo clube que eu, mas isso é＿um segredo entre nós...
+ES: También pertenece al mismo club que yo, pero＿eso es una especie de secreto entre nosotros...
+PT: Além disso, está no mesmo clube que eu... e temos até uns segredos só nossos...
+ST: ok
+
+@63 narracao id=5143 alinh=id
+JP: 俺にとっては、放っておけない後輩で、ちょっと気になる女の子……ってところかな
+EN: She's a worrisome junior to me, a girl I kinda care＿about... I guess.
+HB: Ela é uma kouhai preocupante para mim, uma garota de＿quem gosto... Eu acho.
+ES: Es una kouhai preocupante para mí, una chica＿por la que me importa... supongo.
+PT: Pra mim, ela é uma caloura que não dá pra deixar de lado, uma garota que me chama um pouco a atenção... por aí.
+ST: ok
+
+@72 fala id=1387 locutor=桐乃 alinh=id
+JP: そうじゃなくて！　なんでコイツの部屋に集まってるのって、聞いてるわけ！
+EN: Kirino「That's not it! I'm asking why you are all gathered in＿his room!」
+HB: Kirino「Não é isso! Estou perguntando porque vocês estão＿todos reunidos em seu quarto!」
+ES: 「¡Eso no es! ¡Pregunto por qué están todos＿reunidos en su cuarto!」
+PT: Não é isso! Tô perguntando por que vocês tão reunidas no quarto DESSE AÍ!
+ST: ok
+
+@74 fala id=1388 locutor=桐乃 alinh=id
+JP: あたしの部屋に集まればいいじゃん！　これまではそうしてたでしょ！
+EN: Kirino「Wasn't my room just fine? That's what we did until＿now!」
+HB: Kirino「O meu quarto não estava bom? Foi o que fizemos até＿agora!」
+ES: 「¿No estaba bien mi cuarto? ¡Eso es lo＿que hacíamos hasta ahora!」
+PT: Era só se reunirem no meu quarto! Sempre foi assim até agora!
+ST: ok
+
+@75 fala id=3763 locutor=黒猫 alinh=id
+JP: ……ああ、そのこと
+EN: Kuroneko「Ah, that.」
+HB: Kuroneko「Ah, isso.」
+ES: 「Ah, eso.」
+PT: ......Ah, isso.
+ST: ok
+
+@76 fala id=3764 locutor=黒猫 alinh=id
+JP: ふふっ……最近は、いつもこの部屋に集まっていたものだから、つい間違えてしまったわ
+EN: Kuroneko「Heh. ...It is because we have been gathering in his＿room a lot recently, so we mistakenly came here.」
+HB: Kuroneko「Heh... É porque estivemos nos reunindo muito＿recentemente em seu quarto, por isso viemos aqui por＿engano.」
+ES: 「Je. ...Es porque últimamente nos hemos estado＿reuniendo mucho en su cuarto, así que vinimos＿aquí por error.」
+PT: Fufu... É que, ultimamente, sempre nos reuníamos neste quarto, então acabei me confundindo.
+ST: ok
+
+@80 fala id=1389 locutor=桐乃 alinh=id
+JP: ……っ！
+EN: Kirino「......!!!」
+HB: Kirino「......!!!」
+ES: 「......!!!」
+PT: ......!
+ST: ok
+
+@84 fala id=5144 locutor=京介 alinh=id
+JP: なんで俺を蹴るんだよ！
+EN: Kyousuke「Why did you kick me?!」
+HB: Kyousuke「Por que você me chutou?!」
+ES: 「¡¿Por qué me pateaste?!」
+PT: Por que você tá me chutando?!
+ST: ok
+
+@91 fala id=1390 locutor=桐乃 alinh=id
+JP: チッ……なんでもいいでしょ
+EN: Kirino「Tch... It doesn't matter.」
+HB: Kirino「Tch... Isso não importa.」
+ES: 「Tsk... No importa.」
+PT: Tch... Tanto faz, né?
+ST: ok
+
+@97 fala id=1391 locutor=桐乃 alinh=id
+JP: どういうコトなのか、聞かせてもらうから
+EN: Kirino「What's going on? Let me hear it.」
+HB: Kirino「O que foi? Deixe-me ouvir.」
+ES: 「¿Qué está pasando? Déjame escuchar.」
+PT: Agora você vai me explicar o que tá acontecendo.
+ST: ok
+
+@103 fala id=1392 locutor=桐乃 alinh=id
+JP: なにあんた、あたしがいない間、妹の友達を自分の部屋に連れ込んでたわけ？
+EN: Kirino「What's with you? Did you bring your sister's friends＿into your room when I wasn't around?」
+HB: Kirino「O que há com você? Você trouxe as amigas de sua＿irmã para o seu quarto quando eu não estava＿por perto?」
+ES: 「¿Qué te pasa? ¿Trajiste a las amigas de＿tu hermana a tu cuarto cuando no estaba?」
+PT: O que é isso? Enquanto eu tava fora, você ficava trazendo as amigas da sua irmã pro seu quarto?
+ST: ok
+
+@104 fala id=5145 locutor=京介 alinh=id
+JP: 人聞きの悪いことを言うな！
+EN: Kyousuke「Don't make me look like a villain!」
+HB: Kyousuke「Não me faça parecer um vilão!」
+ES: 「¡No me hagas parecer un villano!」
+PT: Não diga coisas que pegam mal!
+ST: ok
+
+@105 narracao id=6061 alinh=id
+JP: ……完全に誤解してやがる
+EN: ...I've been completely misunderstood.
+HB: ...Fui completamente mal interpretado.
+ES: ...Me han malentendido por completo.
+PT: ......Ela entendeu tudo completamente errado.
+ST: ok
+
+@109 narracao id=5146 alinh=id
+JP: 一応説明しておこう
+EN: I'll explain things here.
+HB: Vou explicar as coisas aqui.
+ES: Explicaré las cosas aquí.
+PT: Deixa eu explicar, só por garantia.
+ST: ok
+
+@110 narracao id=5147 alinh=id
+JP: 桐乃は冬から春にかけての三ヶ月間、とある理由によって家を長く空けていた
+EN: For some reason, Kirino hasn't been home for three＿months between winter and spring.
+HB: Por algumas razões, Kirino não voltou para casa por＿três meses entre o inverno e a primavera.
+ES: Por alguna razón, Kirino no estuvo en casa＿durante tres meses entre invierno y primavera.
+PT: Durante três meses, do inverno até a primavera, Kirino ficou longe de casa por um certo motivo.
+ST: ok
+
+@111 narracao id=5148 alinh=id
+JP: 最近帰ってきたばかりで、だから自分がいない間に何が起こったのか、わかっていない
+EN: She returned home just recently, and that's why＿she doesn't know what's happened during her＿absence.
+HB: Ela voltou para casa recentemente, e é por isso que＿ela não sabe o que aconteceu durante sua ausência.
+ES: Regresó a casa hace poco, y por eso no sabe＿lo que ha pasado durante su ausencia.
+PT: Ela voltou faz pouco tempo, por isso não sabe o que aconteceu enquanto esteve fora.
+ST: ok
+
+@112 narracao id=5149 alinh=id
+JP: たんに桐乃がいない間、沙織と黒猫は『俺の友達』として、この部屋に遊びに来ていたのだ
+EN: It's just that when Kirino wasn't at home, Saori and＿Kuroneko became "my friends" and used to come＿over to play.
+HB: É que quando Kirino não estava em casa, Saori e＿Kuroneko se tornaram "minhas amigas" e costumavam vir＿para jogar.
+ES: Es solo que cuando Kirino no estaba en casa,＿Saori y Kuroneko se volvieron «mis amigas»＿y solían venir a jugar.
+PT: Acontece só que, enquanto Kirino não estava, Saori e Kuroneko vinham passar o tempo neste quarto como "amigas minhas".
+ST: ok
+
+@113 narracao id=5150 alinh=id
+JP: 桐乃が邪推するようなことは、もちろんあるわけない
+EN: There's obviously no way what Kirino was＿suspecting would happen.
+HB: Obviamente, não há como Kirino suspeitar do que iria＿acontecer.
+ES: Obviamente no hay manera de que ocurriera＿lo que Kirino sospechaba.
+PT: Claro que não aconteceu nada do tipo que Kirino anda desconfiando.
+ST: ok
+
+@114 narracao id=5151 alinh=id
+JP: 表面上は邪険に扱うけれども、桐乃は友達のことが大好きで
+EN: Although her attitude seems vicious, Kirino just＿really likes her friends.
+HB: Embora sua atitude pareça feroz, Kirino apenas gosta＿muito de suas amigas.
+ES: Aunque su actitud parece cruel, a Kirino de verdad＿le agradan sus amigas.
+PT: Por fora, ela trata as amigas com grosseria, mas Kirino adora as amigas,
+ST: ok
+
+@115 narracao id=5152 alinh=id
+JP: だから俺に友達を取られてしまったみたいで、悔しかったんだろう
+EN: That's why she was mortified when it looked like I＿took her friends from her.
+HB: Foi por isso que ela ficou chocada quando parecia que＿eu havia tirado suas amigas dela.
+ES: Por eso se sintió mortificada cuando parecía＿que le había quitado a sus amigas.
+PT: então deve ter ficado ressentida por parecer que eu tinha roubado as amigas dela.
+ST: ok
+
+@121 fala id=3765 locutor=黒猫 alinh=id
+JP: ……ふふっ
+EN: Kuroneko「......Hehe...」
+HB: Kuroneko「...... Hehe...」
+ES: 「......Jeje...」
+PT: ......Fufu.
+ST: ok
+
+@122 fala id=1393 locutor=桐乃 alinh=id
+JP: ……？
+EN: Kirino「......?」
+HB: Kirino「......?」
+ES: 「......?」
+PT: ......?
+ST: ok
+
+@123 fala id=3766 locutor=黒猫 alinh=id
+JP: ……どういうコト、と、言われても、ね
+EN: Kuroneko「...Even though you asked what was the meaning of＿this... Right?」
+HB: Kuroneko「...Apesar de você ter perguntado qual era o＿significado disso... Não é verdade?」
+ES: 「...Aunque preguntaste qué significaba esto...＿¿Cierto?」
+PT: ......Mesmo que você pergunte "o que significa isso"... não é?
+ST: ok
+
+@124 fala id=3767 locutor=黒猫 alinh=id
+JP: ……っふ……ねぇ、“きょうちゃん”？＿私たちの関係を、“桐乃ちゃん”にどう説明してあげればいいのかしら
+EN: Kuroneko「Hehe... Hey, Kyou-chan? How are we going to＿explain our relationship to Kirino-chan?」
+HB: Kuroneko「Hehe... Ei, Kyou-chan? Como vamos explicar nossa＿relação para Kirino-chan?」
+ES: 「Jeje... Oye, ¿Kyou-chan? ¿Cómo vamos＿a explicarle nuestra relación a Kirino-chan?」
+PT: ......Hmph... Diga, "Kyou-chan"? Como será que devemos explicar o nosso relacionamento para a "Kirino-chan"?
+NT: Aspas “ ” do JP: Kuroneko imita o jeito de Manami chamar Kyousuke.
+ST: ok
+
+@125 fala id=5153 locutor=京介 alinh=id
+JP: ただならない関係っぽく言ってんじゃねえよ！
+EN: Kyousuke「Don't say that as if there's a particular relationship＿between us!」
+HB: Kyousuke「Não diga isso como se houvesse uma relação＿particular entre nós!」
+ES: 「¡No digas eso como si hubiera una relación＿especial entre nosotros!」
+PT: Não fala como se a gente tivesse um relacionamento suspeito!
+ST: ok
+
+@126 fala id=1394 locutor=桐乃 alinh=id
+JP: ……“きょうちゃん”だって。……キモ
+EN: Kirino「Kyou-chan, huh... Disgusting...」
+HB: Kirino「Kyou-chan, huh... Repugnante...」
+ES: 「Kyou-chan, eh... Qué asco...」
+PT: ......"Kyou-chan", é? ......Que nojo.
+ST: ok
+
+@127 fala id=3768 locutor=黒猫 alinh=id
+JP: ……あら、“桐乃ちゃん”が怒ってしまったわね。……どうしましょうか“きょうちゃん”？
+EN: Kuroneko「Oh my, Kirino-chan is angry now... What should we＿do, Kyou-chan?」
+HB: Kuroneko「Oh meu Deus, Kirino-chan está com raiva agora...＿O que devemos fazer, Kyou-chan?」
+ES: 「Oh, cielos, Kirino-chan está enojada ahora...＿¿Qué haremos, Kyou-chan?」
+PT: ......Ora, a "Kirino-chan" ficou zangada. ......O que faremos, "Kyou-chan"?
+ST: ok
+
+@128 fala id=5154 locutor=京介 alinh=id
+JP: そ、そのへんにしとけって
+EN: Kyousuke「P-Please just leave it at that...」
+HB: Kyousuke「Por favor, deixe isso assim...」
+ES: 「P-Por favor, déjalo así...」
+PT: J-já chega, tá?
+ST: ok
+
+@129 fala id=3769 locutor=黒猫 alinh=id
+JP: どうしたの？　顔が赤くなっているわ？
+EN: Kuroneko「What's wrong? Your face is all red.」
+HB: Kuroneko「O que houve? Seu rosto está todo vermelho.」
+ES: 「¿Qué te pasa? Tienes la cara toda roja.」
+PT: O que foi? Seu rosto está ficando vermelho.
+ST: ok
+
+@130 fala id=5155 locutor=京介 alinh=id
+JP: くっ……
+EN: Kyousuke「Ghk......」
+HB: Kyousuke「Ghk......」
+ES: 「Ghk......」
+PT: Ngh......
+ST: ok
+
+@132 fala id=16785 locutor=沙織 alinh=id
+JP: ……京介氏の位置からだと、黒猫氏のぱんつが見えるからでは？
+EN: Saori「Is that not because he can see Kuroneko-shi's＿panties from his position?」
+HB: Saori「Não é porque ele pode ver as calcinhas de＿Kuroneko-shi de sua posição?」
+ES: 「¿No será porque puede ver las bragas＿de Kuroneko-shi desde su posición?」
+PT: ......Não seria porque, da posição de Kyousuke-shi, dá para ver a calcinha de Kuroneko-shi?
+ST: ok
+
+@137 fala id=3770 locutor=黒猫 alinh=id
+JP: ！？
+EN: Kuroneko「?!」
+HB: Kuroneko「?!」
+ES: 「?!」
+PT: !?
+ST: ok
+
+@138 fala id=5156 locutor=京介 alinh=id
+JP: ちょ、沙織！　余計なことを言うんじゃない！
+EN: Kyousuke「Wait! Saori! Don't say unnecessary stuff like that!」
+HB: Kyousuke「Espere! Saori! Não diga coisas desnecessárias como＿essa!」
+ES: 「¡Espera! ¡Saori! ¡No digas cosas innecesarias así!」
+PT: Ei, Saori! Não diga coisas desnecessárias!
+ST: ok
+
+@139 fala id=3771 locutor=黒猫 alinh=id
+JP: ……あ、あああ、あなた……あなた……
+EN: Kuroneko「Y-Y-You...You...You..!」
+HB: Kuroneko「V-V-Você... Você... Você..!」
+ES: 「¡T-T-Tú... Tú... Tú..!」
+PT: ......V-v-v-você... você...
+ST: ok
+
+@140 fala id=5157 locutor=京介 alinh=id
+JP: 見てないよ！　誤解だって！
+EN: Kyousuke「I didn't see anything! It's a misunderstanding!」
+HB: Kyousuke「Eu não vi nada! É um mal-entendido!」
+ES: 「¡No vi nada! ¡Es un malentendido!」
+PT: Eu não vi nada! É um mal-entendido!
+ST: ok
+
+@141 narracao id=6062 alinh=id
+JP: やばい！　ただでさえ桐乃が妙な誤解をしちまってるってのに──
+EN: Crap! I've just been misunderstood by Kirino, and＿now...
+HB: Porcaria! Acabei de ser mal interpretado por Kirino,＿e agora...
+ES: ¡Mierda! Me acaban de malentender Kirino,＿y ahora...
+PT: Droga! Como se já não bastasse Kirino ter entendido tudo errado—
+ST: ok
+
+@156 fala id=5158 locutor=京介 alinh=id
+JP: ぐあっ！
+EN: Kyousuke「Gwah!」
+HB: Kyousuke「Gwah!」
+ES: 「¡Gwah!」
+PT: Guah!
+ST: ok
+
+@162 fala id=1395 locutor=桐乃 alinh=id
+JP: さ……最ッ悪！！　最悪最悪最悪ッ！　死んでよ＿も──ッ！
+EN: Kirino「Y-You're the worst! The worst, the worst, the worst!＿Just die already!」
+HB: Kirino「V-Você é o pior! O pior, o pior, o pior! Apenas＿morra logo!」
+ES: 「¡E-Eres lo peor! ¡Lo peor, lo peor, lo peor! ¡Solo＿muérete ya!」
+PT: Vo... você é péssimo!! Péssimo, péssimo, péssimo! Morre de uma vez, droga—!
+ST: ok
+
+@172 narracao id=6063 alinh=id
+JP: ……完全に機嫌を損ねちまった
+EN: ...It completely destroyed the mood.
+HB: ...Destruiu completamente o clima.
+ES: ...Eso arruinó por completo el ambiente.
+PT: ......O humor dela azedou de vez.
+NT: Revisão: 機嫌を損ねちまった não diz quem causou; evitado 'Deixei ela de mau humor'.
+ST: ok
+
+@173 narracao id=6064 alinh=id
+JP: 怒れる妹を、なんとかなだめなければ──
+EN: I have to somehow appease her anger...
+HB: Tenho que de alguma forma apaziguar sua raiva...
+ES: Tengo que apaciguar su ira de alguna manera...
+PT: Preciso dar um jeito de acalmar a minha irmã＿furiosa—
+NT: Quebra forçada antes de "furiosa—" a pedido do Mike (01/11/2026): ajuste pontual de apresentação.
+ST: ok

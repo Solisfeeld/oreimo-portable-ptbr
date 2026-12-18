@@ -1,0 +1,526 @@
+{
+ "execucao": "f13__FAYA_0028A_N1",
+ "iso_sha256": "d09f457202a9b8664863088a27c0eebef8a52fa713670f9c8a2ac8ba30a72cf7",
+ "fim": "ate",
+ "duracao_s": 96.2,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-10_09:55:14; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-10_09:58:15",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [],
+ "escolhas": [],
+ "replicas": [],
+ "trilha": {
+  "_FAYA_0028A": [
+   13,
+   19,
+   20,
+   26,
+   27,
+   33,
+   38,
+   45,
+   46,
+   52,
+   53,
+   54,
+   55,
+   56,
+   60,
+   61,
+   63,
+   69,
+   70,
+   72,
+   73,
+   74,
+   80
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_FAYA_0028A",
+   "bloco": 52,
+   "esq": 0,
+   "dir": 96,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0028A",
+   "bloco": 53,
+   "esq": 0,
+   "dir": 96,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0028A",
+   "bloco": 54,
+   "esq": 0,
+   "dir": 96,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0028A",
+   "bloco": 55,
+   "esq": 0,
+   "dir": 96,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0028A",
+   "bloco": 56,
+   "esq": 0,
+   "dir": 96,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0028A",
+   "bloco": 60,
+   "esq": 0,
+   "dir": 96,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0028A",
+   "bloco": 61,
+   "esq": 0,
+   "dir": 96,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0028A",
+   "bloco": 63,
+   "esq": 0,
+   "dir": 96,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0028A",
+   "bloco": 69,
+   "esq": 0,
+   "dir": 96,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0028A",
+   "bloco": 70,
+   "esq": 0,
+   "dir": 96,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0028A",
+   "bloco": 72,
+   "esq": 0,
+   "dir": 96,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0028A",
+   "bloco": 73,
+   "esq": 0,
+   "dir": 96,
+   "janela_1301": null
+  },
+  {
+   "cena": "_FAYA_0028A",
+   "bloco": 74,
+   "esq": 0,
+   "dir": 96,
+   "janela_1301": null
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_FAYA_0028A",
+   "idx_jp": 55,
+   "tipo": "alterada_f13",
+   "blocos": [
+    55
+   ],
+   "caixas": [
+    {
+     "bloco": 55,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0003__FAYA_0028A_b0055.png",
+     "estavel": true,
+     "medida": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 65,
+        "x_fim": 376,
+        "x_fim_previsto": 379.9,
+        "desvio_bruto_px": -3.9,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": -4.1,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": false
+       },
+       {
+        "linha": 2,
+        "x_ini": 64,
+        "x_fim": 270,
+        "x_fim_previsto": 269.9,
+        "desvio_bruto_px": 0.1,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": -0.1,
+        "espacos_previstos": 5,
+        "espacos_alinhados": 5,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 249
+     },
+     "placa": {
+      "locutor_obj": null,
+      "dif_outra_caixa_da_mesma_fala": null,
+      "pixels_nome": 249,
+      "dif_min_mesmo_locutor": 213,
+      "bloco_mais_parecido_mesmo_locutor": 69,
+      "dif_min_outro_locutor": 39,
+      "confere": false
+     },
+     "ultimo_quadro": "u/0003__FAYA_0028A_b0055.png",
+     "medida_ultimo_quadro": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 65,
+        "x_fim": 376,
+        "x_fim_previsto": 379.9,
+        "desvio_bruto_px": -3.9,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": -4.1,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": false
+       },
+       {
+        "linha": 2,
+        "x_ini": 64,
+        "x_fim": 270,
+        "x_fim_previsto": 269.9,
+        "desvio_bruto_px": 0.1,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": -0.1,
+        "espacos_previstos": 5,
+        "espacos_alinhados": 5,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 249
+     }
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0028A",
+   "idx_jp": 69,
+   "tipo": "alterada_f13",
+   "blocos": [
+    69
+   ],
+   "caixas": [
+    {
+     "bloco": 69,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0008__FAYA_0028A_b0069.png",
+     "estavel": true,
+     "medida": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 64,
+        "x_fim": 421,
+        "x_fim_previsto": 420.4,
+        "desvio_bruto_px": 0.6,
+        "correcao_ultimo_glifo": 0.85,
+        "desvio_px": -0.2,
+        "espacos_previstos": 10,
+        "espacos_alinhados": 10,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 64,
+        "x_fim": 258,
+        "x_fim_previsto": 257.1,
+        "desvio_bruto_px": 0.9,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": 0.9,
+        "espacos_previstos": 4,
+        "espacos_alinhados": 4,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 262
+     },
+     "placa": {
+      "locutor_obj": null,
+      "dif_outra_caixa_da_mesma_fala": null,
+      "pixels_nome": 262,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 74,
+      "dif_min_outro_locutor": 39,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0008__FAYA_0028A_b0069.png",
+     "medida_ultimo_quadro": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 64,
+        "x_fim": 421,
+        "x_fim_previsto": 420.4,
+        "desvio_bruto_px": 0.6,
+        "correcao_ultimo_glifo": 0.85,
+        "desvio_px": -0.2,
+        "espacos_previstos": 10,
+        "espacos_alinhados": 10,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 64,
+        "x_fim": 258,
+        "x_fim_previsto": 257.1,
+        "desvio_bruto_px": 0.9,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": 0.9,
+        "espacos_previstos": 4,
+        "espacos_alinhados": 4,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 262
+     }
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0028A",
+   "idx_jp": 74,
+   "tipo": "alterada_f13",
+   "blocos": [
+    74
+   ],
+   "caixas": [
+    {
+     "bloco": 74,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0012__FAYA_0028A_b0074.png",
+     "estavel": true,
+     "medida": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 3,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 381,
+        "x_fim_previsto": 381.4,
+        "desvio_bruto_px": -0.4,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": -0.8,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 64,
+        "x_fim": 379,
+        "x_fim_previsto": 378.5,
+        "desvio_bruto_px": 0.5,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": 0.1,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 3,
+        "x_ini": 64,
+        "x_fim": 260,
+        "x_fim_previsto": 260.1,
+        "desvio_bruto_px": -0.1,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": -0.3,
+        "espacos_previstos": 5,
+        "espacos_alinhados": 5,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 262
+     },
+     "placa": {
+      "locutor_obj": null,
+      "dif_outra_caixa_da_mesma_fala": null,
+      "pixels_nome": 262,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 69,
+      "dif_min_outro_locutor": 39,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0012__FAYA_0028A_b0074.png",
+     "medida_ultimo_quadro": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 3,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 381,
+        "x_fim_previsto": 381.4,
+        "desvio_bruto_px": -0.4,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": -0.8,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 64,
+        "x_fim": 379,
+        "x_fim_previsto": 378.5,
+        "desvio_bruto_px": 0.5,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": 0.1,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 3,
+        "x_ini": 64,
+        "x_fim": 260,
+        "x_fim_previsto": 260.1,
+        "desvio_bruto_px": -0.1,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": -0.3,
+        "espacos_previstos": 5,
+        "espacos_alinhados": 5,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 85
+     }
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0028A",
+   "idx_jp": 73,
+   "tipo": "alterada_f13",
+   "blocos": [
+    73
+   ],
+   "caixas": [
+    {
+     "bloco": 73,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0011__FAYA_0028A_b0073.png",
+     "estavel": true,
+     "medida": {
+      "locutor": "Atendente",
+      "fala": true,
+      "linhas_previstas": 1,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 209,
+        "x_fim_previsto": 209.8,
+        "desvio_bruto_px": -0.8,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -0.4,
+        "espacos_previstos": 2,
+        "espacos_alinhados": 2,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 342
+     },
+     "placa": {
+      "locutor_obj": "Atendente",
+      "dif_outra_caixa_da_mesma_fala": null,
+      "pixels_nome": 342,
+      "dif_min_mesmo_locutor": 213,
+      "bloco_mais_parecido_mesmo_locutor": 54,
+      "dif_min_outro_locutor": 80,
+      "confere": false
+     },
+     "ultimo_quadro": "u/0011__FAYA_0028A_b0073.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Atendente",
+      "fala": true,
+      "linhas_previstas": 1,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 209,
+        "x_fim_previsto": 209.8,
+        "desvio_bruto_px": -0.8,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -0.4,
+        "espacos_previstos": 2,
+        "espacos_alinhados": 2,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 342
+     }
+    }
+   ]
+  }
+ ]
+}

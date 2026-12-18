@@ -1,0 +1,939 @@
+# CENA _BKIR_0019A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 遭遇！　赤城兄妹
+EN: Encounter! The Akagi Siblings
+ES: Encuentro! Los Hermanos Akagi
+PT: Encontro! Os irmãos Akagi
+ST: rev1
+
+@18 fala id=891 locutor=桐乃 alinh=id
+JP: ……このあたりなら、いいかな
+EN: Kirino「...This place should be fine.」
+ES: 「...Este lugar debería estar bien.」
+PT: ......Aqui deve dar.
+ST: rev1
+
+@19 fala id=2435 locutor=京介 alinh=id
+JP: ん……
+EN: Kyousuke「Hmm...」
+ES: 「Hmm...」
+PT: Hmm...
+ST: rev1
+
+@20 narracao alinh=seq
+JP: きょろきょろと辺りを見回す。
+EN: I look around restlessly.
+ES: Miro alrededor con inquietud.
+PT: Olho em volta, desconfiado.
+ST: rev1
+
+@21 fala id=2436 locutor=京介 alinh=id
+JP: よし、誰もいないみたいだ
+EN: Kyousuke「Alright, looks like there's no one around.」
+ES: 「Vale, parece que no hay nadie alrededor.」
+PT: Beleza, parece que não tem ninguém.
+ST: rev1
+
+@23 fala id=892 locutor=桐乃 alinh=id
+JP: そ、そか
+EN: Kirino「I-I see.」
+ES: 「E-Entiendo.」
+PT: T-tá.
+ST: rev1
+
+@25 fala id=893 locutor=桐乃 alinh=id
+JP: じゃ、じゃあ……
+EN: Kirino「T-Then...」
+ES: 「E-Entonces...」
+PT: E-então...
+ST: rev1
+
+@26 fala id=2437 locutor=京介 alinh=id
+JP: ……おう
+EN: Kyousuke「...Yeah.」
+ES: 「...Sí.」
+PT: ......Tá.
+ST: rev1
+
+@36 fala id=191 locutor=赤城 alinh=id
+JP: おっ、高坂じゃねえか
+EN: Akagi「Oh, if it isn't Kousaka?」
+ES: 「Oh, si no es Kousaka?」
+PT: Opa, se não é o Kousaka!
+ST: rev1
+
+@45 fala id=359 locutor=桐乃＆京介 alinh=id
+JP: ひいっ
+EN: Kirino & Kyousuke「Eek!」
+ES: 「Ep!」
+PT: Iiih!
+ST: rev1
+
+@57 fala id=2439 locutor=京介 alinh=id
+JP: あ、ああああ、赤城！？
+EN: Kyousuke「A-A-A-A-A-Akagi!?」
+ES: 「A-A-A-A-A-Akagi!?」
+PT: A-a-a-a-Akagi!?
+ST: rev1
+
+@59 fala id=192 locutor=赤城 alinh=id
+JP: おう、おまえの親友、ラブリーユアエンジェル浩平くんですよ
+EN: Akagi「Yeah, it's your best friend, Lovely Angel Kouhei-kun＿here.」
+PT: É, o seu melhor amigo, o Lovely Your Angel Kouhei-kun.
+NT: Paródia de 'Lovely My Angel Ayase-tan' (Kyousuke) → 'Lovely Your Angel Kouhei-kun'.
+ST: rev1
+
+@60 fala id=2440 locutor=京介 alinh=id
+JP: 気色悪い自己紹介すんなや！
+EN: Kyousuke「Don't give yourself such a sickening＿self-introduction!」
+PT: Não se apresenta desse jeito nojento!
+ST: rev1
+
+@62 fala id=193 locutor=赤城 alinh=id
+JP: はははは、なーに怒ってんだよ
+EN: Akagi「Hahahaha, what's gotten you all worked up?」
+ES: 「Jajajaja, qué te tiene tan alterado?」
+PT: Hahahaha, tá bravo com o quê?
+ST: rev1
+
+@63 narracao alinh=seq
+JP: 怒るに決まってんだろ！　最悪のタイミングで現われやがって！！
+EN: Of course I'm angry! You appeared at the worst＿possible timing!!
+PT: Claro que eu tô bravo! Aparecer na pior hora possível!!
+ST: rev1
+
+@64 narracao alinh=seq
+JP: いや……決定的瞬間を目撃されなかっただけマシだけど。
+EN: No... It's better that he didn't witness the actual＿decisive moment.
+PT: Não... pelo menos ele não viu o momento decisivo.
+ST: rev1
+
+@65 narracao alinh=seq
+JP: くっ……数秒前までは確かに誰もいなかったのに。
+EN: Grr... Even though there was definitely no one＿around until a few seconds ago.
+PT: Ngh... até uns segundos atrás não tinha ninguém, com certeza.
+ST: rev1
+
+@66 fala id=2441 locutor=京介 alinh=id
+JP: どっから湧いて出やがった
+EN: Kyousuke「Where did you jump out from?」
+ES: 「De dónde saltaste?」
+PT: De onde você brotou?
+ST: rev1
+
+@72 fala id=194 locutor=赤城 alinh=id
+JP: 湧いて出たはヒデーな。そっちから走ってきただけだぞ
+EN: Akagi「Calling it "jumping out" is terrible. I just ran here＿from over there.」
+PT: "Brotou" é maldade. Eu só vim correndo daquele lado.
+ST: rev1
+
+@73 narracao alinh=seq
+JP: さすがサッカー部、足が速えーな。
+EN: As expected of a member of the soccer club, he＿sure is fast.
+PT: Como era de se esperar do clube de futebol, que rapidez.
+ST: rev1
+
+@74 fala id=2442 locutor=京介 alinh=id
+JP: すごいね。おまえって常に全力疾走で移動すんの？
+EN: Kyousuke「Amazing. Do you always move around with a＿full-power dash?」
+PT: Impressionante. Você sempre anda por aí correndo a toda velocidade?
+ST: rev1
+
+@76 fala id=195 locutor=赤城 alinh=id
+JP: そんなバカがこの世に存在してたまるかバカ
+EN: Akagi「As if such an idiot would exist in this world, stupid.」
+ES: 「Como si semejante idiota existiera en este mundo,＿estúpido.」
+PT: Como se existisse um idiota desses no mundo, seu idiota.
+ST: rev1
+
+@77 fala id=2443 locutor=京介 alinh=id
+JP: 嫌味に決まってんだろバカ
+EN: Kyousuke「I was obviously being sarcastic, stupid.」
+ES: 「Obviamente estaba siendo sarcástico, idiota.」
+PT: Era ironia, óbvio, seu idiota.
+ST: rev1
+
+@78 narracao alinh=seq
+JP: ちなみにそういうバカは実在する。
+EN: Incidentally, such an idiot does actually exist.
+ES: Incidentalmente, semejante idiota sí que existe.
+PT: Aliás, um idiota desses existe, sim.
+ST: rev1
+
+@79 narracao alinh=seq
+JP: 某『世界一脚の速い小学生』とかね。
+EN: It's a certain "world's fastest elementary school＿girl".
+PT: A tal "aluna do primário mais rápida do mundo", por exemplo.
+NT: 世界一脚の速い小学生: Ria Hagry, do Disco 1/série — por isso 'aluna' e 'aquela' (@80).
+ST: rev1
+
+@80 narracao alinh=seq
+JP: いやあ、あいつは実にバカだったなあ。
+EN: Now, that girl sure is an idiot.
+ES: Ahora bien, esa chica seguro que es una idiota.
+PT: Ah, aquela era idiota de verdade.
+ST: rev1
+
+@86 fala id=196 locutor=赤城 alinh=id
+JP: 瀬菜ちゃんを探して走り回ってたんだよ
+EN: Akagi「I was running around looking for Sena-chan.」
+ES: 「Estaba corriendo por ahí buscando a Sena-chan.」
+PT: Eu tava correndo atrás da Sena-chan.
+ST: rev1
+
+@87 fala id=2444 locutor=京介 alinh=id
+JP: 瀬菜ぁ？
+EN: Kyousuke「Sena?」
+ES: 「Sena?」
+PT: A Sena?
+ST: rev1
+
+@88 narracao alinh=seq
+JP: 瀬菜というのは、こいつの妹で、眼鏡をかけた腐女子（巨乳）である。
+EN: Sena is this guy's little sister and a glasses-wearing＿(and big breasted) fujoshi.
+PT: Sena é a irmã desse cara: uma fujoshi de óculos (peituda).
+NT: 腐女子（巨乳） → 'fujoshi de óculos (peituda)'.
+ST: rev1
+
+@90 fala id=197 locutor=赤城 alinh=id
+JP: さっきまで一緒に歩いてたんだけど――はぐれちまってさ
+EN: Akagi「We were walking together until a little while ago,＿but... she got lost.」
+PT: A gente tava andando junto até agora há pouco, mas—acabou se separando.
+ST: rev1
+
+@91 narracao alinh=seq
+JP: そんで心配になって全力疾走ってことか。
+EN: So he got worried and dashed around at full＿strength.
+PT: E aí ele ficou preocupado e saiu em disparada, é isso.
+ST: rev1
+
+@92 narracao alinh=seq
+JP: やれやれ、こいつもまれにみるシスコンだぜ。
+EN: Really now, this guy is also an extraordinary siscon.
+ES: En serio ya, este tipo también es un siscon extraordinario.
+PT: Ai, ai, esse aí também é um siscon dos raros.
+ST: rev1
+
+@94 fala id=198 locutor=赤城 alinh=id
+JP: なぁ、瀬菜ちゃん見なかった？
+EN: Akagi「Hey, have you seen Sena-chan?」
+ES: 「Oye, has visto a Sena-chan?」
+PT: Ei, você não viu a Sena-chan?
+ST: rev1
+
+@95 fala id=2445 locutor=京介 alinh=id
+JP: 知らん
+EN: Kyousuke「I haven't.」
+ES: 「No la he visto.」
+PT: Não sei.
+ST: rev1
+
+@96 narracao alinh=seq
+JP: どっかでマッチョの二人連れでも見つけて、フラフラついて行っちゃったんじゃないスかね。
+EN: She probably saw two macho guys together＿somewhere, and went after them in a daze.
+PT: Vai ver ela viu dois marombados andando juntos em algum lugar e foi atrás, toda distraída.
+ST: rev1
+
+@102 fala id=199 locutor=赤城 alinh=id
+JP: そっか。んじゃ見かけたら携帯で連絡くれ――っていうか捕まえといてくれ
+EN: Akagi「I see. Then, if you see her, call my cell phone...＿actually, please get ahold of her.」
+PT: Entendi. Então, se vir, me liga no celular—aliás, segura ela pra mim.
+ST: rev1
+
+@103 fala id=2446 locutor=京介 alinh=id
+JP: わーったよ。見つけたらな
+EN: Kyousuke「Got it. If I see her.」
+ES: 「Entendido. Si la veo.」
+PT: Tá bom, tá bom. Se eu encontrar.
+ST: rev1
+
+@104 fala id=2447 locutor=京介 alinh=id
+JP: ところでおまえ、妹と二人でどこ行くつもりだったんだ？
+EN: Kyousuke「By the way, where were you going with your little＿sister?」
+PT: Aliás, você e a sua irmã iam aonde?
+ST: rev1
+
+@106 fala id=200 locutor=赤城 alinh=id
+JP: 映画館。――妹とデートだぜ。ふはは、羨ましいだろう
+EN: Akagi「The movie theater... It's a date with my little sister.＿Fuhaha, you're jealous, right?」
+PT: No cinema. —É um encontro com a minha irmã. Fuhahá, tá com inveja, né?
+ST: rev1
+
+@107 fala id=2448 locutor=京介 alinh=id
+JP: 全然。俺も妹とデートだし
+EN: Kyousuke「Not at all. I'm also on a date with my little sister.」
+ES: 「Para nada. Yo también estoy＿en una cita con mi hermanita.」
+PT: Nem um pouco. Eu também tô num encontro com a minha irmã.
+ST: rev1
+
+@111 fala id=201 locutor=赤城 alinh=id
+JP: な、なにぃ！？
+EN: Akagi「W-What!?」
+ES: 「Q-Qué!?」
+PT: O-o quêêê!?
+ST: rev1
+
+@112 fala id=2449 locutor=京介 alinh=id
+JP: フッ、紹介してやろう――ありがたく思いやがれ
+EN: Kyousuke「Hmph, let me introduce you... and be thankful.」
+ES: 「Hmph, déjame presentarte... Y agradece.」
+PT: Hmpf, deixa eu te apresentar—e fica agradecido.
+ST: rev1
+
+@113 narracao alinh=seq
+JP: 俺はさっきから黙って大人しくしていた桐乃の肩に、ぽんと触れる。
+EN: I plopped my hand on Kirino's shoulder, who had＿been silent and docile for a while now.
+PT: Dou um tapinha no ombro de Kirino, que até agora estava quieta e comportada.
+ST: rev1
+
+@114 fala id=895 locutor=桐乃 alinh=id
+JP: ――高坂桐乃です。初めまして
+EN: Kirino「...I'm Kousaka Kirino. Nice to meet you.」
+ES: 「...Soy Kousaka Kirino. Mucho gusto.」
+PT: —Sou Kousaka Kirino. Muito prazer.
+ST: rev1
+
+@120 fala id=202 locutor=赤城 alinh=id
+JP: ……あ、ああ
+EN: Akagi「...Y-Yeah.」
+ES: 「...S-Sí.」
+PT: ......A-ah, sim.
+ST: rev1
+
+@122 fala id=203 locutor=赤城 alinh=id
+JP: 初めまして、赤城浩平です
+EN: Akagi「Nice to meet you, I'm Akagi Kouhei.」
+ES: 「Mucho gusto, soy Akagi Kouhei.」
+PT: Muito prazer, eu sou Akagi Kouhei.
+ST: rev1
+
+@128 fala id=204 locutor=赤城 alinh=id
+JP: ええと……高坂の……妹さん？
+EN: Akagi「Err... you're Kousaka's... little sister?」
+ES: 「Err... eres la... hermanita de Kousaka?」
+PT: Hã... você é a... irmã do Kousaka?
+ST: rev1
+
+@129 fala id=896 locutor=桐乃 alinh=id
+JP: はい
+EN: Kirino「Yes.」
+ES: 「Sí.」
+PT: Sou.
+ST: rev1
+
+@130 narracao alinh=seq
+JP: …………初めて直視したぜ。
+EN: ......First time I've gotten a clear look at this.
+ES: ......Primera vez que observo esto con claridad.
+PT: ............Primeira vez que eu vejo isso de frente.
+ST: rev1
+
+@131 narracao alinh=seq
+JP: これが――桐乃の本気のブリッコか。
+EN: This is... Kirino's serious cutesy-girl mode.
+ES: Este es... el serio modo chica linda de Kirino.
+PT: Então esse é—o modo boazinha de verdade da Kirino.
+NT: ブリッコ → 'modo boazinha'; @154 猫を被る → 'fingir ser outra pessoa'.
+ST: rev1
+
+@132 narracao alinh=seq
+JP: こりゃクラスメイトも騙されるわ。
+EN: No wonder her classmates were all fooled by this.
+ES: Con razón sus compañeros de clase fueron engañados por esto.
+PT: Assim até os colegas de classe caem.
+ST: rev1
+
+@133 narracao alinh=seq
+JP: 桐乃は赤城に向かって丁寧にお辞儀をして――
+EN: Kirino politely bowed to Akagi, and then--
+ES: Kirino se inclinó cortésmente ante Akagi, y entonces--
+PT: Kirino fez uma reverência educada para o Akagi e—
+ST: rev1
+
+@134 fala id=897 locutor=桐乃 alinh=id
+JP: いつも兄がお世話になっています
+EN: Kirino「Thank you for always taking care of my older＿brother.」
+PT: Obrigada por sempre cuidar do meu irmão.
+ST: rev1
+
+@136 fala id=205 locutor=赤城 alinh=id
+JP: ああいや、こちらこそ妹がお世話になってます
+EN: Akagi「Ah, no, in fact, I should thank you for taking care of＿my little sister.」
+PT: Ah, não, eu é que agradeço por cuidarem da minha irmã.
+ST: rev1
+
+@138 fala id=206 locutor=赤城 alinh=id
+JP: …………
+EN: Akagi「......」
+ES: 「......」
+PT: ............
+ST: rev1
+
+@144 fala id=207 locutor=赤城 alinh=id
+JP: お、おい高坂。おまえ妹さんと仲悪いんじゃなかったのかよ
+EN: Akagi「H-Hey, Kousaka. Weren't you on bad terms with＿your little sister?」
+PT: E-ei, Kousaka. Você não se dava mal com a sua irmã?
+ST: rev1
+
+@146 fala id=208 locutor=赤城 alinh=id
+JP: 話に聞いてたのと全然違うぞ。すげえいい娘じゃないか
+EN: Akagi「She's completely different from what you told me.＿She seems like a really good girl.」
+PT: É totalmente diferente do que você contou. Que menina ótima!
+ST: rev1
+
+@147 fala id=2450 locutor=京介 alinh=id
+JP: 実は俺もびっくりしている
+EN: Kyousuke「Truth is, I'm also surprised.」
+ES: 「La verdad es que yo también estoy sorprendido.」
+PT: Na verdade, eu também tô surpreso.
+ST: rev1
+
+@148 fala id=898 locutor=桐乃 alinh=id
+JP: ？　どうして？
+EN: Kirino「? Why?」
+ES: 「? Por qué?」
+PT: ? Por quê?
+ST: rev1
+
+@149 fala id=2451 locutor=京介 alinh=id
+JP: ――――
+EN: Kyousuke「......」
+ES: 「......」
+PT: ————
+ST: rev1
+
+@150 narracao alinh=seq
+JP: うう……気持ち悪いよう。
+EN: Uuh... This is disgusting.
+ES: Uuh... Esto es asqueroso.
+PT: Uuh... que coisa estranha.
+ST: rev1
+
+@151 narracao alinh=seq
+JP: こんなの桐乃じゃない！！
+EN: This isn't Kirino!!
+ES: Esta no es Kirino!!
+PT: Essa não é a Kirino!!
+ST: rev1
+
+@152 narracao alinh=seq
+JP: ああ、いや、でも――
+EN: Ah, no, but...
+ES: Ah, no, pero...
+PT: Ah, não, mas—
+ST: rev1
+
+@153 narracao alinh=seq
+JP: これはこれで、こいつの一面――“素”の桐乃ではあるんだろうな。
+EN: This is also another side of her... of the "real" Kirino.
+ES: Esto también es otro lado de ella... De la Kirino «real».
+PT: isso também deve ser um lado dela—a Kirino "de verdade".
+ST: rev1
+
+@154 narracao alinh=seq
+JP: ブリッコしてるとか、猫を被っているってのとは、ちょいと違うんだ。
+EN: The way she acts like a cutesy girl is slightly＿different from just feigning friendliness.
+PT: É um pouco diferente de fazer pose de boazinha ou de fingir ser outra pessoa.
+ST: rev1
+
+@157 narracao alinh=seq
+JP: 俺は赤城に聞こえないよう、そっと囁いた。
+EN: I whispered quietly so Akagi couldn't hear.
+ES: Susurré silenciosamente para que Akagi no pudiera oír.
+PT: Sussurrei baixinho, para o Akagi não ouvir:
+ST: rev1
+
+@158 fala id=2452 locutor=京介 alinh=id
+JP: ……やれやれ。自慢の彼女だよ、おまえは
+EN: Kyousuke「...Really now. I feel so proud of you being my＿girlfriend.」
+PT: ......Ai, ai. Você é uma namorada de dar orgulho.
+NT: @158/@161: dois ramos ('namorada' × 'irmã').
+ST: rev1
+
+@159 fala id=899 locutor=桐乃 alinh=id
+JP: ……ばか
+EN: Kirino「...Idiot.」
+ES: 「...Idiota.」
+PT: ......Bobo.
+ST: rev1
+
+@161 fala id=2453 locutor=京介 alinh=id
+JP: ……やれやれ。自慢の妹だよ、おまえは
+EN: Kyousuke「...Really now. I feel so proud of you being my little＿sister.」
+PT: ......Ai, ai. Você é uma irmã de dar orgulho.
+ST: rev1
+
+@162 fala id=900 locutor=桐乃 alinh=id
+JP: へへ……ありがと
+EN: Kirino「Hehe... Thank you.」
+ES: 「Jeje... Gracias.」
+PT: Hehe... obrigada.
+ST: rev1
+
+@164 fala id=209 locutor=赤城 alinh=id
+JP: 仲いいなあ、おまえら
+EN: Akagi「You guys get along well, don't you?」
+ES: 「Se llevan bien ustedes dos, no?」
+PT: Vocês se dão bem, hein.
+ST: rev1
+
+@170 fala id=210 locutor=赤城 alinh=id
+JP: デートの邪魔して悪かったな。俺はもう行くよ
+EN: Akagi「Sorry for interrupting your date. I'll go now.」
+ES: 「Perdón por interrumpir su cita. Ya me voy.」
+PT: Desculpa atrapalhar o encontro. Já vou indo.
+ST: rev1
+
+@171 fala id=2454 locutor=京介 alinh=id
+JP: おう
+EN: Kyousuke「Yeah.」
+ES: 「Sí.」
+PT: Tá.
+ST: rev1
+
+@172 fala id=901 locutor=桐乃 alinh=id
+JP: せなちー。すぐに見つかるといいですね
+EN: Kirino「I hope you find Senachi soon.」
+ES: 「Espero que encuentres pronto a Senachi.」
+PT: Tomara que encontre a Senachi logo.
+NT: せなちー → 'Senachi' (apelido da Kirino para a Sena).
+ST: rev1
+
+@174 fala id=211 locutor=赤城 alinh=id
+JP: サンキュ
+EN: Akagi「Thank you.」
+ES: 「Gracias.」
+PT: Valeu.
+ST: rev1
+
+@175 fala id=2455 locutor=京介 alinh=id
+JP: 俺らも見かけたら、連絡するよ
+EN: Kyousuke「If we catch sight of her, we'll call you.」
+ES: 「Si la vemos, te llamamos.」
+PT: Se a gente vir, a gente te liga.
+ST: rev1
+
+@177 fala id=212 locutor=赤城 alinh=id
+JP: 頼む。んじゃ――
+EN: Akagi「Thanks. Well then-」
+ES: 「Gracias. Bueno entonces-」
+PT: Conto com vocês. Então—
+ST: rev1
+
+@181 narracao alinh=seq
+JP: 赤城は片手を挙げ――
+EN: Akagi waved...
+ES: Akagi saludó con la mano...
+PT: O Akagi ergueu uma mão—
+ST: rev1
+
+@182 narracao alinh=seq
+JP: 再び妹を探して走り去っていった。
+EN: And then ran off to search for his little sister once＿again.
+PT: e saiu correndo de novo atrás da irmã.
+ST: rev1
+
+@185 fala id=2456 locutor=京介 alinh=id
+JP: あれ？　いま気付いたんだけどよ
+EN: Kyousuke「Hmm? I just noticed.」
+ES: 「Hmm? Recién ahora lo noto.」
+PT: Ué? Agora que eu percebi...
+ST: rev1
+
+@186 fala id=2457 locutor=京介 alinh=id
+JP: 桐乃おまえ……瀬菜と知り合いなのか？
+EN: Kyousuke「Kirino, do you... know Sena?」
+ES: 「Kirino, tú... conoces a Sena?」
+PT: Kirino, você... conhece a Sena?
+ST: rev1
+
+@187 narracao alinh=seq
+JP: 俺の記憶では――
+EN: According to my memories...
+ES: Según mis recuerdos...
+PT: Pelo que eu me lembro—
+ST: rev1
+
+@188 narracao alinh=seq
+JP: 瀬菜と桐乃が顔を合わせたことは、なかったはずだ。
+EN: Sena and Kirino shouldn't have met.
+ES: Sena y Kirino no deberían haberse conocido.
+PT: a Sena e a Kirino nunca tinham se visto.
+ST: rev1
+
+@194 fala id=902 locutor=桐乃 alinh=id
+JP: うん、まーね
+EN: Kirino「Yeah, kinda.」
+ES: 「Sip, más o menos.」
+PT: Conheço, mais ou menos.
+ST: rev1
+
+@195 fala id=2458 locutor=京介 alinh=id
+JP: へえ、いつの間に――
+EN: Kyousuke「Heh, when...?」
+ES: 「Je, cuándo...?」
+PT: Hum, desde quando—
+ST: rev1
+
+@201 fala id=903 locutor=桐乃 alinh=id
+JP: 夏コミで、黒いのに紹介してもらったの
+EN: Kirino「The black one introduced us to each other at the＿Summer Comiket.」
+PT: No Comiket de Verão, a de preto me apresentou.
+ST: rev1
+
+@202 fala id=2459 locutor=京介 alinh=id
+JP: ふうん
+EN: Kyousuke「Hoh.」
+ES: 「Hoh.」
+PT: Hum.
+ST: rev1
+
+@203 narracao alinh=seq
+JP: 俺がいないところで、そんな出来事があったのか。
+EN: So that happened while I wasn't around.
+ES: Así que eso pasó mientras yo no estaba.
+PT: Quer dizer que aconteceu isso sem eu estar lá.
+ST: rev1
+
+@204 narracao alinh=seq
+JP: 前回の夏コミ。
+EN: The previous Summer Comiket.
+ES: El Comiket de Verano anterior.
+PT: O último Comiket de Verão.
+ST: rev1
+
+@205 narracao alinh=seq
+JP: 俺も桐乃に付いて行っていたら、オタクな妹たちの初遭遇シーンを、目撃することができたのに。
+EN: If I had gone there with Kirino too, I would have＿been able to witness the first encounter scene＿between the two otaku little sisters.
+PT: Se eu tivesse ido com Kirino, teria visto o primeiro encontro das irmãs otakus.
+ST: rev1
+
+@206 fala id=2460 locutor=京介 alinh=id
+JP: ずいぶん親しくなったのな。『せなちー』なんて呼んじゃってさ
+EN: Kyousuke「You two seem fairly close. You even called her＿"Senachi".」
+PT: Ficaram bem próximas, hein. Até chamando de "Senachi".
+ST: rev1
+
+@212 fala id=904 locutor=桐乃 alinh=id
+JP: うん、なんか、気が合うんだよね。向こうもオタクだしさ
+EN: Kirino「Yeah, for some reason, I get along with her. She's＿also an otaku after all.」
+PT: É, sei lá, a gente se dá bem. Ela também é otaku, né.
+ST: rev1
+
+@213 fala id=2461 locutor=京介 alinh=id
+JP: ……変な趣味だけは真似すんなよ？
+EN: Kyousuke「...Don't copy her strange interests, okay?」
+ES: 「...No copies sus intereses raros, de acuerdo?」
+PT: ......Só não vai copiar aquele gosto estranho, hein?
+ST: rev1
+
+@222 fala id=905 locutor=桐乃 alinh=id
+JP: えっ？　あ、うん……あったり前じゃん！　な、何言ってんの？
+EN: Kirino「Eh? Ah, yeah... but of course! W-What are you＿talking about?」
+PT: Hã? Ah, tá... claro que não! O-o que você tá dizendo?
+ST: rev1
+
+@223 fala id=2462 locutor=京介 alinh=id
+JP: …………
+EN: Kyousuke「......」
+ES: 「......」
+PT: ............
+ST: rev1
+
+@224 narracao alinh=seq
+JP: ……遅かったか。
+EN: ...So I was too late.
+ES: ...Así que llegué demasiado tarde.
+PT: ......Tarde demais?
+ST: rev1
+
+@225 fala id=2463 locutor=京介 alinh=id
+JP: 一応言っておくけど……
+EN: Kyousuke「I'll say this just in case, but...」
+ES: 「Lo diré solo por si acaso, pero...」
+PT: Só pra constar...
+ST: rev1
+
+@226 fala id=2464 locutor=京介 alinh=id
+JP: 俺、赤城みたいに腐女子の列に混じってＢＬゲーを買いに行くのは御免だぞ
+EN: Kyousuke「I'm not going to be like Akagi and end up getting＿mixed in a line of fujoshi girls to buy a BL game,＿okay?」
+PT: eu não vou, que nem o Akagi, entrar na fila das fujoshis pra comprar jogo de BL, hein.
+ST: rev1
+
+@232 fala id=906 locutor=桐乃 alinh=id
+JP: だ、大丈夫だって！　｛70：……たぶん｝
+EN: Kirino「I-I said it's fine! ｛70：...Probably.｝」
+ES: 「D-Dije que está bien! ｛70：...Probablemente.｝」
+PT: J-já disse que tá tudo bem! ｛70：......Acho.｝
+NT: ｛70｝ do JP mantido (o 'acho' sai pequenininho).
+ST: rev1
+
+@233 narracao alinh=seq
+JP: 語尾に余計な一言が付いてきたところをみると……
+EN: I caught her adding that extra word at the end...
+ES: La cacé agregando esa palabra extra al final...
+PT: Pela palavrinha a mais no final...
+ST: rev1
+
+@234 narracao alinh=seq
+JP: 感染レベル１ってところか。
+EN: So she's at infection level 1.
+ES: Así que está en nivel de infección 1.
+PT: nível de infecção 1, é isso.
+ST: rev1
+
+@235 narracao alinh=seq
+JP: まだ……まだ大丈夫だ……いまのところは。
+EN: She's... She's still okay... for now.
+ES: Está... Está todavía bien... Por ahora.
+PT: Ainda... ainda tá tudo bem... por enquanto.
+ST: rev1
+
+@236 narracao alinh=seq
+JP: ま、まぁ……暗い未来に想いを馳せるのはほどほどにして、だ。
+EN: W-Well... Now is not the time to speculate on that＿dark future.
+PT: B-bom... chega de imaginar um futuro sombrio.
+ST: rev1
+
+@238 fala id=2465 locutor=京介 alinh=id
+JP: ………………
+EN: Kyousuke「.........」
+ES: 「.........」
+PT: ..................
+ST: rev1
+
+@244 fala id=907 locutor=桐乃 alinh=id
+JP: ………………
+EN: Kirino「.........」
+ES: 「.........」
+PT: ..................
+ST: rev1
+
+@246 fala id=2466 locutor=京介 alinh=id
+JP: さて……邪魔者は消えた
+EN: Kyousuke「Now then... that nuisance has disappeared.」
+ES: 「Ahora entonces... esa molestia desapareció.」
+PT: Bem... o estorvo sumiu.
+ST: rev1
+
+@252 fala id=908 locutor=桐乃 alinh=id
+JP: う、うん
+EN: Kirino「Y-Yeah.」
+ES: 「Y-Ya veo.」
+PT: T-tá.
+ST: rev1
+
+@258 narracao alinh=seq
+JP: 俺と桐乃は、改めて向かい合い――――
+EN: Kirino and I once again faced each other......
+ES: Kirino y yo una vez más nos enfrentamos el uno al otro......
+PT: Eu e Kirino ficamos frente a frente de novo————
+ST: rev1
+
+@261 narracao alinh=seq
+JP: ――ぎりぎりのタイミングで、周囲の視線に気付くことができた。
+EN: ...And we noticed, just barely in time, the＿surrounding gazes aimed at us.
+PT: —e, por um triz, percebemos os olhares ao redor.
+ST: rev1
+
+@263 fala id=363 locutor=京介＆桐乃 alinh=id
+JP: ――――
+EN: Kyousuke & Kirino「......」
+ES: 「......」
+PT: ————
+ST: rev1
+
+@277 fala id=2945 locutor=クソガキ alinh=id
+JP: ねーねーおかーさーん。あのひとたちチューすんのー？
+EN: Brats「Hey, hey, Mom. Are those two going to kiss?」
+ES: 「Oigan, oigan, mamá. Esos dos se van a besar?」
+PT: Ei, ei, mãããe. Aquelas pessoas vão dar beijinho?
+NT: Locutor クソガキ → 'Pestinha' (uma criança; gênero não dito; nomes.tsv do Disco 2).
+ST: rev1
+
+@278 narracao alinh=seq
+JP: い、いつの間にか、人が増えてやがったー！！
+EN: W-Without our noticing, the number of people＿nearby had increased!
+PT: S-sem a gente perceber, tinha aparecido um monte de gente!!
+ST: rev1
+
+@279 narracao alinh=seq
+JP: あ、危ねえ――！！　あとちょっとで衆目の面前でバカップルをやっちまうところだったぜ！！
+EN: T-That was dangerous...! A little further, and we＿would've acted like an idiot couple with all eyes on＿us!
+PT: Q-que perigooo—!! Por pouco a gente não bancava o casal de bobos na frente de todo mundo!!
+ST: rev1
+
+@285 fala id=910 locutor=桐乃 alinh=id
+JP: い、行くよ！
+EN: Kirino「L-Let's go!」
+ES: 「V-Vámonos!」
+PT: V-vamos!
+ST: rev1
+
+@294 narracao alinh=seq
+JP: 慌てて移動したものの――
+EN: While we frantically left that area...
+ES: Mientras huíamos frenéticamente de esa área...
+PT: Saímos correndo, afobados, mas—
+ST: rev1
+
+@295 narracao alinh=seq
+JP: 手遅れだったよーな気がしないでもない。
+EN: I had a hunch that it's too late for that.
+ES: Tuve la corazonada de que ya era demasiado tarde para eso.
+PT: algo me diz que já era tarde.
+ST: rev1
+
+@307 fala id=2468 locutor=京介 alinh=id
+JP: はぁ……はぁ……
+EN: Kyousuke「*gasp*... *gasp*...」
+ES: 「jadeo... jadeo...」
+PT: Haah... haah...
+ST: rev1
+
+@308 fala id=911 locutor=桐乃 alinh=id
+JP: はぁ……はぁ……
+EN: Kirino「*gasp*... *gasp*...」
+ES: 「jadeo... jadeo...」
+PT: Haah... haah...
+ST: rev1
+
+@309 narracao alinh=seq
+JP: 数百メートルほど走って、俺たちはようやくいつもの公園で立ち止まった。
+EN: We ran hundreds of meters, and then finally＿stopped at the usual park.
+PT: Depois de correr umas centenas de metros, finalmente paramos no parque de sempre.
+ST: rev1
+
+@315 fala id=912 locutor=桐乃 alinh=id
+JP: ふぅ……
+EN: Kirino「*sigh*...」
+ES: 「suspiro...」
+PT: Ufa...
+ST: rev1
+
+@317 fala id=913 locutor=桐乃 alinh=id
+JP: よ、よし……ここなら
+EN: Kirino「O-Okay... This place should do.」
+ES: 「V-Vale... Este lugar debería servir.」
+PT: B-beleza... aqui dá.
+ST: rev1
+
+@318 fala id=2469 locutor=京介 alinh=id
+JP: ……おまえもがんばるね
+EN: Kyousuke「...You sure are full of energy.」
+ES: 「...Qué energía tienes.」
+PT: ......Você é persistente, hein.
+ST: rev1
+
+@319 narracao alinh=seq
+JP: ここまでめちゃくちゃ元気に走ってきたしさ。
+EN: She just ran here with absurd vigor.
+ES: Acababa de correr hasta aquí con vigor absurdo.
+PT: Ela veio correndo até aqui cheia de energia.
+ST: rev1
+
+@320 narracao alinh=seq
+JP: 充電切れたとかいう名目は、もはや意味を成してねーぞ。
+EN: And she said she needed to be recharged. Doesn't＿seem like that was ever a problem.
+PT: A desculpa da bateria acabada já não faz o menor sentido.
+ST: rev1
+
+@326 fala id=914 locutor=桐乃 alinh=id
+JP: うっさい。一度やるって決めたんだから、やるの
+EN: Kirino「Shut up. Once I've decided to do it, I'll do it.」
+ES: 「Cállate. Una vez que decido hacerlo, lo hago.」
+PT: Cala a boca. Já decidi que vou fazer, então eu faço.
+ST: rev1
+
+@327 fala id=2470 locutor=京介 alinh=id
+JP: そうかい
+EN: Kyousuke「Oh yeah?」
+ES: 「Ah sí?」
+PT: Ah, é?
+ST: rev1
+
+@328 fala id=2471 locutor=京介 alinh=id
+JP: ……おまえらしいよ
+EN: Kyousuke「...That's so like you.」
+ES: 「...Qué típico de ti.」
+PT: ......Bem a sua cara.
+ST: rev1
+
+@334 fala id=915 locutor=桐乃 alinh=id
+JP: ふん
+EN: Kirino「Hmph.」
+ES: 「Hmph.」
+PT: Hmpf.
+ST: rev1
+
+@341 fala id=916 locutor=桐乃 alinh=id
+JP: じゃ……ほら
+EN: Kirino「Then... come on.」
+ES: 「Entonces... vamos.」
+PT: Então... vai.
+ST: rev1
+
+@345 fala id=917 locutor=桐乃 alinh=id
+JP: ん
+EN: Kirino「Hnn.」
+ES: 「Hnn.」
+PT: Mm.
+ST: rev1
+
+@346 fala id=2472 locutor=京介 alinh=id
+JP: お、おう……
+EN: Kyousuke「Y-Yeah...」
+ES: 「S-Sí...」
+PT: T-tá...
+ST: rev1
+
+@347 fala id=2473 locutor=京介 alinh=id
+JP: じゃあ……いくぞ
+EN: Kyousuke「Then... here I go.」
+ES: 「Entonces... aquí voy.」
+PT: Então... lá vou eu.
+ST: rev1
+
+@348 fala id=2887 locutor=瀬菜 alinh=id
+JP: ｛150：ギャ―――――――――ッ！！！！｝
+EN: Sena「｛150：Gyaaaaaaaaaaaaaah!!!!｝」
+ES: 「｛150：Gyaaaaaaaaaaaaaah!!!!｝」
+PT: ｛150：Gyaaaaaaaaaaa——!!!!｝
+ST: rev1
+
+@352 fala id=360 locutor=京介＆桐乃 alinh=id
+JP: ｛125：！？！？！？｝
+EN: Kyousuke & Kirino「｛125：!?!?!?｝」
+ES: 「｛125：!?!?!｝」
+PT: ｛125：!?!?!?｝
+ST: rev1
+
+@364 fala id=919 locutor=桐乃 alinh=id
+JP: せ、せなちー！？
+EN: Kirino「S-Senachi?!」
+ES: 「S-Senachi?!」
+PT: S-Senachi!?
+ST: rev1
+
+@392 fala id=2888 locutor=瀬菜 alinh=id
+JP: ｛150：ギャ――ッ！｝　｛125：ギャ――ッ！｝　ギャ――ッ！
+EN: Sena「｛150：Gyaaah!｝　｛125：Gyaaah!｝ Gyaaah!」
+ES: 「｛150：Gyaaah!｝ ｛125：Gyaaah!｝ Gyaaah!」
+PT: ｛150：Gyaaah!｝ ｛125：Gyaaah!｝ Gyaaah!
+NT: Escalas decrescentes ｛150｝ ｛125｝ e a terceira sem comando, como no JP.
+ST: rev1
+
+@393 narracao alinh=seq
+JP: スゲー声出すなこいつ。
+EN: That girl's making some crazy sounds.
+ES: Esa chica hace unos sonidos locos.
+PT: Que grito essa garota solta.
+ST: rev1
+
+@394 narracao alinh=seq
+JP: 殺人現場でも目撃したよーな狂いっぷりだった。
+EN: She's acting in a frenzy, almost like she just＿witnessed a murder scene.
+PT: Um escândalo de quem tivesse visto um assassinato.
+ST: rev1

@@ -1,0 +1,844 @@
+# CENA DSAO_0040A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・黒猫から詰問でござる
+EN: Saori Route ・ Interrogated by Kuroneko
+HB: Rota Saori ・ Interrogado por Kuroneko
+ES: Ruta de Saori · Interrogado Por Kuroneko
+PT: Rota Saori · Do interrogatório da Kuroneko
+ST: ok
+
+@14 narracao id=8210 alinh=id
+JP: ──翌日
+EN: ...The next day.
+HB: ...No dia seguinte.
+ES: ...El día siguiente.
+PT: —No dia seguinte.
+ST: ok
+
+@15 narracao id=8211 alinh=id
+JP: 俺は沙織から預かった資料を黒猫に渡すため、夏休みの学校を訪れていた
+EN: I went to school during the summer holidays to＿pass Kuroneko the information I got from Saori.
+HB: Eu fui para a escola durante as férias de verão para＿passar a Kuroneko as informações que recebi de＿Saori.
+ES: Fui a la escuela durante las vacaciones de verano para pasarle＿a Kuroneko la información que obtuve de Saori.
+PT: Fui à escola, em plenas férias de verão, entregar à Kuroneko o material que a Saori tinha me confiado.
+ST: ok
+
+@22 fala id=13176 locutor=京介 alinh=id
+JP: ほら、頼まれてたヤツ
+EN: Kyousuke「Here, the stuff you wanted.」
+HB: Kyousuke「Aqui, as coisas que você queria.」
+ES: 「Aquí, las cosas que querías.」
+PT: Toma, o que você pediu.
+ST: ok
+
+@27 fala id=4899 locutor=黒猫 alinh=id
+JP: ……確かに。受け取らせてもらったわ
+EN: Kuroneko「...Certainly. I'll take it.」
+HB: Kuroneko「...Certamente. Eu vou levar.」
+ES: 「...Ciertamente. La tomaré.」
+PT: ......De fato. Recebido.
+ST: ok
+
+@28 fala id=4900 locutor=黒猫 alinh=id
+JP: ──それで
+EN: Kuroneko「...So.」
+HB: Kuroneko「...Então.」
+ES: 「...Así que.」
+PT: —E então,
+ST: ok
+
+@34 fala id=4901 locutor=黒猫 alinh=id
+JP: 私をダシにして、沙織に会おうとした理由はなに？
+EN: Kuroneko「While using me as an excuse, what did you want to＿meet Saori for?」
+HB: Kuroneko「Enquanto me usa como desculpa, por que você quer＿encontrar Saori?」
+ES: 「Mientras me usas como excusa, ¿para qué querías＿encontrarte con Saori?」
+PT: qual o motivo de me usar como pretexto para se encontrar com a Saori?
+ST: ok
+
+@35 fala id=13177 locutor=京介 alinh=id
+JP: ぶっ！！
+EN: Kyousuke「Pfft!!」
+HB: Kyousuke「Pfft!!」
+ES: 「¡Pfft!!」
+PT: Pff!!
+ST: ok
+
+@37 fala id=13178 locutor=京介 alinh=id
+JP: だ、ダシってなんのことだよ？
+EN: Kyousuke「U-Using you as an excuse?」
+HB: Kyousuke「U-Usando você como desculpa?」
+ES: 「¿U-Usándote como excusa?」
+PT: P-pretexto? Do que você tá falando?
+ST: ok
+
+@43 fala id=4902 locutor=黒猫 alinh=id
+JP: とぼけないで頂戴
+EN: Kuroneko「Please don't act dumb.」
+HB: Kuroneko「Por favor, não aja como um idiota.」
+ES: 「Por favor, no te hagas el tonto.」
+PT: Não se faça de desentendido.
+ST: ok
+
+@44 fala id=4903 locutor=黒猫 alinh=id
+JP: あなた、私に言ったでしょう？
+EN: Kuroneko「You told me, right?」
+HB: Kuroneko「Você me disse, certo?」
+ES: 「Me lo dijiste, ¿verdad?」
+PT: Você me disse, não disse?
+ST: ok
+
+@45 fala id=4904 locutor=黒猫 alinh=id
+JP: 『沙織に聞きたいことがある』って……
+EN: Kuroneko「You said "I had something to ask Saori"...」
+HB: Kuroneko「Você disse "Eu tinha algo para perguntar a＿Saori"...」
+ES: 「Dijiste «tenía algo que preguntarle a Saori»...」
+PT: "Eu queria perguntar uma coisa pra Saori"...
+ST: ok
+
+@46 fala id=13179 locutor=京介 alinh=id
+JP: そ、そうだっけ……？
+EN: Kyousuke「Is, is that so...?」
+HB: Kyousuke「É, é isso...?」
+ES: 「¿Es, es así...?」
+PT: E-eu disse isso...?
+ST: ok
+
+@52 fala id=4905 locutor=黒猫 alinh=id
+JP: ええ。先輩の発言・動向は私の《深層意識：アカシックレコード》にしっかりと記録されているから間違いないわ
+EN: Kuroneko「Yes. Senpai's speech and movements are carefully＿recorded in my deep consciousness, so there can＿be no mistakes.」
+HB: Kuroneko「Sim. A fala e os movimentos do Senpai são＿cuidadosamente registrados em minha consciência＿profunda, para que não haja erros.」
+ES: 「Sí. El discurso y los movimientos del senpai están＿cuidadosamente registrados en mi consciencia profunda, así＿que no puede haber errores.」
+PT: Disse. Tudo o que o senpai diz e faz fica bem gravado no meu inconsciente profundo, o Registro Akáshico. Não há engano.
+NT: 深層意識（アカシックレコード） = inconsciente profundo, com leitura 'Akashic Records'.
+ST: ok
+
+@53 narracao id=8212 alinh=id
+JP: レコーダーかよ！？
+EN: Are you a recorder?!
+HB: Você é uma gravadora?!
+ES: ¡¿Eres una grabadora?!
+PT: Você é um gravador, é!?
+ST: ok
+
+@59 fala id=4906 locutor=黒猫 alinh=id
+JP: 沙織は先輩と私の共通の友人。彼女のことを私が知っても、問題は無いでしょう？
+EN: Kuroneko「Saori's our mutual friend. There shouldn't be any＿problems letting me know stuff regarding her,＿right?」
+HB: Kuroneko「Saori é nossa amiga em comum. Não deve haver＿nenhum problema em me deixar saber coisas＿sobre ela, certo?」
+ES: 「Saori es nuestra amiga mutua. No debería haber ningún＿problema en dejarme saber cosas sobre ella, ¿verdad?」
+PT: A Saori é amiga em comum do senpai e minha. Não há problema algum em eu saber sobre ela, há?
+ST: ok
+
+@61 fala id=4907 locutor=黒猫 alinh=id
+JP: それとも、私には言えないような内容なのかしら？
+EN: Kuroneko「Or could it be that it's something which cannot be＿told to me?」
+HB: Kuroneko「Ou será que é algo que não pode ser dito a mim?」
+ES: 「¿O podría ser que es algo＿que no se me puede decir a mí?」
+PT: Ou será um assunto que não pode ser dito a mim?
+ST: ok
+
+@62 narracao id=8213 alinh=id
+JP: 言えない……わけじゃねえけど、お見合いの話をこの場でするのは、なあ……
+EN: It's not... that I can't tell her. But telling her about＿the marriage interview here, is...
+HB: Não é... que eu não possa contar a ela. Mas contar＿a ela sobre a entrevista de casamento aqui, é...
+ES: No es que... no pueda decírselo. Pero contarle aquí sobre＿la entrevista de matrimonio, es...
+PT: Não é que... eu não possa contar, mas falar do encontro arranjado aqui, agora...
+ST: ok
+
+@63 narracao id=8214 alinh=id
+JP: 入院のことさえ、口止めしてきた沙織のことだ。お見合いのことなんか、絶対に知られたくないはず……
+EN: Saori didn't want me to tell anyone about her＿hospitalization. She probably doesn't want anyone＿know about her marriage interview either...
+HB: Saori não quis que eu contasse a ninguém sobre sua＿hospitalização. Ela provavelmente também não quer＿que ninguém saiba sobre sua entrevista de casamento.
+ES: Saori no quería que le contara a nadie sobre＿su hospitalización. Probablemente tampoco quiere que nadie＿sepa sobre su entrevista de matrimonio...
+PT: É a Saori, que me pediu segredo até sobre a internação. Do encontro arranjado, então, ela não deve querer que ninguém saiba...
+ST: ok
+
+@64 narracao id=8215 alinh=id
+JP: 桐乃や黒猫に心配させたくないって沙織の気持ちは、わからなくもねーからな
+EN: Saori doesn't want Kirino or Kuroneko to worry,＿which I can understand.
+HB: Saori não quer que Kirino ou Kuroneko se preocupem,＿o que eu entendo.
+ES: Saori no quiere que Kirino o Kuroneko se preocupen, lo cual＿puedo entender.
+PT: Até entendo a Saori não querer deixar a Kirino e a Kuroneko preocupadas.
+ST: ok
+
+@70 fala id=4908 locutor=黒猫 alinh=id
+JP: ほら、早く白状なさい
+EN: Kuroneko「Come on, confess already.」
+HB: Kuroneko「Vamos, confesse logo.」
+ES: 「Vamos, confiesa ya.」
+PT: Vamos, confesse logo.
+ST: ok
+
+@71 fala id=13180 locutor=京介 alinh=id
+JP: 白状も何も、大したことじゃねーし……
+EN: Kyousuke「It's nothing to confess; it's not really important...」
+HB: Kyousuke「Não é nada para confessar. não é muito＿importante...」
+ES: 「No hay nada que confesar; realmente no es importante...」
+PT: Confessar o quê? Não é nada de mais...
+ST: ok
+
+@77 fala id=4909 locutor=黒猫 alinh=id
+JP: 大したことないなら、言ったって構わないでしょう
+EN: Kuroneko「If it's nothing important, then it should be okay to＿say it.」
+HB: Kuroneko「Se não for nada importante, então não há problema＿em dizer isso.」
+ES: 「Si no es importante, entonces debería estar bien decirlo.」
+PT: Se não é nada de mais, não há problema em contar.
+ST: ok
+
+@78 fala id=13181 locutor=京介 alinh=id
+JP: それは……
+EN: Kyousuke「That's...」
+HB: Kyousuke「Isso...」
+ES: 「Eso es...」
+PT: Isso...
+NT: reaproveitado de CKUR_0175T@251
+ST: ok
+
+@79 fala id=4910 locutor=黒猫 alinh=id
+JP: 隠すと身のためにならないわよ？
+EN: Kuroneko「It's not good for your body to keep it bottled up.」
+HB: Kuroneko「Não é bom para o seu corpo mantê-lo engarrafado.」
+ES: 「No es bueno para tu cuerpo mantenerlo embotellado.」
+PT: Esconder não vai lhe fazer bem, sabia?
+ST: ok
+
+@85 fala id=4911 locutor=黒猫 alinh=id
+JP: ……そうね。たとえば──
+EN: Kuroneko「...Let's see. For example...」
+HB: Kuroneko「...Vamos ver. Por exemplo...」
+ES: 「...Veamos. Por ejemplo...」
+PT: ......Vejamos. Por exemplo—
+ST: ok
+
+@91 fala id=4912 locutor=黒猫 alinh=id
+JP: 闇の眷属たちの力を借りて、私の呪詛を夜な夜な先輩の元へ運ぶかも……
+EN: Kuroneko「I could borrow the power of the Denizens of＿Darkness, and send curses to you night after＿night...」
+HB: Kuroneko「Eu poderia pegar emprestado o poder dos Habitantes＿das Trevas e enviar maldições para você noite após＿noite...」
+ES: 「Podría pedir prestado el poder de los Moradores de＿las Tinieblas, y enviarte maldiciones noche tras noche...」
+PT: com o poder da estirpe das trevas, eu poderia enviar as minhas maldições até o senpai, noite após noite...
+ST: ok
+
+@92 narracao id=8216 alinh=id
+JP: 正常な思考の人間はそれを、『夜、携帯に電話して留守電を吹き込む』と、言う
+EN: A normal person would say "I'll give you missed calls＿every night" instead.
+HB: Uma pessoa normal diria, em vez disso, "eu lhe darei＿chamadas perdidas todas as noites".
+ES: Una persona normal diría «te daré llamadas perdidas todas＿las noches» en su lugar.
+PT: Uma pessoa de raciocínio normal chamaria isso de "ligar à noite pro celular e deixar recado na caixa postal".
+ST: ok
+
+@93 fala id=13182 locutor=京介 alinh=id
+JP: だから、本当に大したことじゃねーんだって
+EN: Kyousuke「Like I said, it's really nothing important.」
+HB: Kyousuke「Como eu disse, não é nada importante.」
+ES: 「Como dije, realmente no es nada importante.」
+PT: Já disse, não é nada de mais, sério.
+ST: ok
+
+@99 fala id=4913 locutor=黒猫 alinh=id
+JP: どうかしら？　そこまで頑なに出られると、こっちは疑うしかないのだけれど
+EN: Kuroneko「Who knows? If you're being that stubborn, I'll be＿more suspicious instead.」
+HB: Kuroneko「Quem sabe? Se você está sendo tão teimoso,＿vou ficar mais desconfiada.」
+ES: 「Quién sabe. Si eres tan terco,＿me pondré más sospechosa.」
+PT: Será? Com você tão irredutível assim, só me resta desconfiar.
+ST: ok
+
+@100 fala id=13183 locutor=京介 alinh=id
+JP: でも、入院っつっても本当に数日で退院してたしさ
+EN: Kyousuke「But, although she lost consciousness, she only＿stayed at the hospital for a few days before getting＿discharged.」
+HB: Kyousuke「Mas, embora ela tenha perdido a consciência,＿ela só ficou no hospital por alguns dias antes＿de receber alta.」
+ES: 「Pero, aunque perdió la conciencia, solo se quedó en＿el hospital unos días antes de que la dieran de alta.」
+PT: Mas, internação ou não, ela teve alta em poucos dias, sério.
+NT: EN errou ('lost consciousness'); JP 入院 = internação (Kyousuke deixa escapar).
+ST: ok
+
+@107 fala id=4914 locutor=黒猫 alinh=id
+JP: ……入院？
+EN: Kuroneko「...Lost consciousness?」
+HB: Kuroneko「...Consciência perdida?」
+ES: 「...¿Perdió la conciencia?」
+PT: ......Internação?
+ST: ok
+
+@114 fala id=4915 locutor=黒猫 alinh=id
+JP: 入院ってどういうことなの？
+EN: Kuroneko「What do you mean by lost consciousness?」
+HB: Kuroneko「O que você quer dizer com perda de consciência?」
+ES: 「¿Qué quieres decir con perdió la conciencia?」
+PT: Que história é essa de internação?
+ST: ok
+
+@115 fala id=13184 locutor=京介 alinh=id
+JP: え……
+EN: Kyousuke「Eh...」
+HB: Kyousuke「Eh...」
+ES: 「Eh...」
+PT: Hã...
+ST: ok
+
+@116 fala id=13185 locutor=京介 alinh=id
+JP: いやー、まあ……
+EN: Kyousuke「Well, you see...」
+HB: Kyousuke「Bem, veja...」
+ES: 「Bueno, ya ves...」
+PT: Bom, é que...
+ST: ok
+
+@117 fala id=13186 locutor=京介 alinh=id
+JP: そうそう！　入院じゃなくて『ＹＯＵ　ＷＩＮ！』だ！　ほら、格ゲーとかのあの勝ち台詞！
+EN: Kyousuke「Oh yes! I said "YOU LOST"! You know, like in the＿fighting games!」
+HB: Kyousuke「Oh sim! Eu disse "VOCÊ PERDEU"! Você sabe,＿como nos jogos de luta!」
+ES: 「¡Oh sí! ¡Dije «PERDISTE»! Ya sabes, ¡como en los juegos＿de pelea!」
+PT: Isso, isso! Eu não disse "internou", disse "YOU WIN!"! Sabe, aquela fala de vitória dos jogos de luta!
+NT: Trocadilho 入院 (nyuuin) × 'YOU WIN'; mantido o 'YOU WIN' (desculpa esfarrapada).
+ST: ok
+
+@119 fala id=4916 locutor=黒猫 alinh=id
+JP: 入院、していたのね？
+EN: Kuroneko「She got hospitalized, right?」
+HB: Kuroneko「Ela foi hospitalizada, certo?」
+ES: 「Fue hospitalizada, ¿verdad?」
+PT: Ela esteve internada, não esteve?
+ST: ok
+
+@127 fala id=13187 locutor=京介 alinh=id
+JP: おおう！？　そ、そんなに近寄られると……
+EN: Kyousuke「Ooh?! I-If you come that close...」
+HB: Kyousuke「Ooh?! S-Se você chegar tão perto...」
+ES: 「¡Ooh?! ¡Si-Si te acercas tanto...」
+PT: Uou!? S-se você chega tão perto assim...
+ST: ok
+
+@133 fala id=4917 locutor=黒猫 alinh=id
+JP: 近寄られると？　なんだと言うの？
+EN: Kuroneko「If you come that close? What are you saying?」
+HB: Kuroneko「Se você chegar tão perto? O que você está dizendo?」
+ES: 「¿Si me acerco tanto? ¿Qué estás diciendo?」
+PT: Se eu chego perto? O quê?
+ST: ok
+
+@139 fala id=4918 locutor=黒猫 alinh=id
+JP: 困ることがあると言うなら、早く白状した方がいいんじゃないのかしら
+EN: Kuroneko「If that's a problem, then quickly confess.」
+HB: Kuroneko「Se isso for um problema, confesse rapidamente.」
+ES: 「Si eso es un problema, entonces confiesa rápido.」
+PT: Se isso o incomoda, não seria melhor confessar logo?
+ST: ok
+
+@140 fala id=13188 locutor=京介 alinh=id
+JP: そ、そうだよ！　沙織は入院してたんだ！
+EN: Kyousuke「T-That's right! Saori was hospitalized!」
+HB: Kyousuke「I-Isso mesmo! Saori foi hospitalizada!」
+ES: 「¡E-Eso es! ¡Saori fue hospitalizada!」
+PT: T-tá bom! A Saori ficou internada!
+ST: ok
+
+@141 fala id=13189 locutor=京介 alinh=id
+JP: でも数日で退院してたし、特に問題があるわけじゃないから！
+EN: Kyousuke「But she got discharged after a few days; there's＿nothing particularly wrong!」
+HB: Kyousuke「Mas ela recebeu alta depois de alguns dias,＿não há nada de errado!」
+ES: 「Pero la dieron de alta después de unos días; ¡no hay nada＿particularmente malo!」
+PT: Mas ela teve alta em poucos dias, então não tem nenhum problema!
+ST: ok
+
+@143 fala id=4919 locutor=黒猫 alinh=id
+JP: そう……
+EN: Kuroneko「I see...」
+HB: Kuroneko「Entendo...」
+ES: 「Ya veo...」
+PT: Entendo...
+NT: reaproveitado de CKUR_0108T@72
+ST: ok
+
+@149 fala id=4920 locutor=黒猫 alinh=id
+JP: 私には黙ってるくせに、あなたには伝えたってことね
+EN: Kuroneko「She told you while keeping me in the dark.」
+HB: Kuroneko「Ela disse a você enquanto me manteve às cegas.」
+ES: 「Te lo dijo a ti mientras me mantenía a mí en la oscuridad.」
+PT: Então, para mim ela não disse nada, mas para você contou.
+ST: ok
+
+@157 narracao id=8217 alinh=id
+JP: ……もしかして俺、さっきから地雷踏みまくってる？
+EN: ...Could it be that I stepped on a land mine just＿now?
+HB: ...Será que eu pisei em uma mina terrestre agora?
+ES: ...¿Podría ser que acabo de pisar una mina terrestre?
+PT: ......Será que eu tô pisando numa mina atrás da outra desde agora há pouco?
+ST: ok
+
+@158 narracao id=8218 alinh=id
+JP: 黒猫の表情からは、『二人だけの秘密ごとなんて《破廉恥：はれんち》』といった感情がひしひしと伝わってくるようだぜ……
+EN: Kuroneko's look transmitted to me a fierce feeling＿as if it said "A secret between only you two, how＿shameless..."
+HB: O olhar de Kuroneko me transmitiu um sentimento＿feroz como se dissesse "Um segredo só entre vocês＿dois, que vergonha..."
+ES: La mirada de Kuroneko me transmitió un sentimiento feroz＿como si dijera «Un secreto entre solo ustedes dos, qué＿descarado...»
+PT: A expressão da Kuroneko parece transmitir com toda a força: "segredinho só de vocês dois? Que indecência"...
+ST: ok
+
+@159 narracao id=8219 alinh=id
+JP: 心なしか、黒猫の後ろに《般若：はんにゃ》が見える気がするし……
+EN: I don't know whether it's just an illusion, but I feel＿the presence of a demon behind Kuroneko.
+HB: Não sei se é apenas uma ilusão, mas sinto a presença＿de um demônio atrás de Kuroneko.
+ES: No sé si es solo una ilusión, pero siento la presencia de＿un demonio detrás de Kuroneko.
+PT: Talvez seja impressão, mas parece ter uma máscara de hannya atrás da Kuroneko...
+NT: 般若 = máscara de demônio do teatro nô (mulher enciumada).
+ST: ok
+
+@160 fala id=13190 locutor=京介 alinh=id
+JP: いや、これには色々あってだなぁ
+EN: Kyousuke「Actually, it's rather complicated.」
+HB: Kyousuke「Na verdade, é bastante complicado.」
+ES: 「En realidad, es bastante complicado.」
+PT: Não, é que isso tem toda uma história.
+ST: ok
+
+@161 fala id=13191 locutor=京介 alinh=id
+JP: なんつーか、その……言いにくいんだけど……
+EN: Kyousuke「How do I put it... It's a little hard to say...」
+HB: Kyousuke「Como posso explicar... É um pouco difícil dizer...」
+ES: 「¿Cómo decirlo... Es un poco difícil de decir...」
+PT: Sei lá, é que... é difícil de falar, mas...
+ST: ok
+
+@167 fala id=4921 locutor=黒猫 alinh=id
+JP: ……何を《狼狽：うろた》えているの？
+EN: Kuroneko「...Why are you flustered?」
+HB: Kuroneko「...Por que você está nervosa?」
+ES: 「...¿Por qué estás tan nervioso?」
+PT: ......Por que está tão atrapalhado?
+ST: ok
+
+@173 fala id=4922 locutor=黒猫 alinh=id
+JP: 別に、あなたたちの仲を勘繰ったりはしていないわ
+EN: Kuroneko「It's not like I'm suspicious about the relationship＿between you two.」
+HB: Kuroneko「Não é como se eu suspeitasse do relacionamento＿entre vocês dois.」
+ES: 「No es como si sospechara＿de la relación entre ustedes dos.」
+PT: Não estou desconfiando da relação de vocês dois.
+ST: ok
+
+@179 fala id=4923 locutor=黒猫 alinh=id
+JP: どうせ沙織のことだから
+EN: Kuroneko「Saori probably told you:」
+HB: Kuroneko「Saori provavelmente disse a você:」
+ES: 「Saori probablemente te dijo:」
+PT: Conhecendo a Saori,
+ST: ok
+
+@185 fala id=4924 locutor=黒猫 alinh=id
+JP: 『きりりん氏や黒猫氏には秘密にしておいてくだされ』
+EN: Kuroneko「"Please keep this a secret from Kiririn-shi and＿Kuroneko-shi"」
+HB: Kuroneko「"Por favor, mantenha isso em segredo de＿Kiririn-shi e Kuroneko-shi"」
+ES: 「«Por favor, mantén esto en secreto de Kiririn-shi＿y Kuroneko-shi»」
+PT: "Por favor, mantenha segredo de Kiririn-shi e Kuroneko-shi"
+ST: ok
+
+@191 fala id=4925 locutor=黒猫 alinh=id
+JP: ──と、あなたに釘を刺していたのでしょう？
+EN: Kuroneko「and you were bearing that in mind, right?」
+HB: Kuroneko「e você estava tendo isso em mente, certo?」
+ES: 「y estabas teniendo eso en mente, ¿verdad?」
+PT: —foi isso que ela o fez prometer, não foi?
+ST: ok
+
+@192 narracao id=8221 alinh=id
+JP: ……黒猫には、俺の心が透けて見えているのだろうか
+EN: ...It's like Kuroneko could see through my heart.
+HB: ...É como se Kuroneko pudesse ver através do meu＿coração.
+ES: ...Es como si Kuroneko pudiera ver a través de mi corazón.
+PT: ......Será que a Kuroneko consegue ler o meu coração?
+ST: ok
+
+@193 narracao id=8222 alinh=id
+JP: それとも、女に備わった特殊な勘ってやつなのだろうか
+EN: Or is this the so-called "woman's intuition"?
+HB: Ou esta é a chamada "intuição feminina"?
+ES: ¿O es esto el llamado «intuición femenina»?
+PT: Ou será essa tal intuição especial que as mulheres têm?
+ST: ok
+
+@194 narracao id=8223 alinh=id
+JP: なんにしろ、事情をわかってくれるなら助かるってもんだ
+EN: Anyway, it's good that she understood the situation.
+HB: Enfim, que bom que ela entendeu a situação.
+ES: De todos modos, es bueno que haya entendido la situación.
+PT: Seja como for, se ela entende a situação, já ajuda muito.
+ST: ok
+
+@195 fala id=13192 locutor=京介 alinh=id
+JP: ……わーった。白状するよ
+EN: Kyousuke「...I got it. I'll confess.」
+HB: Kyousuke「...Eu entendi. vou confessar.」
+ES: 「...Lo tengo. Confesaré.」
+PT: ......Tá bom. Eu confesso.
+ST: ok
+
+@197 narracao id=8224 alinh=id
+JP: 俺は一も二も無く頷いたよ。変な疑いは掛けられたくねーしな
+EN: I nodded without hesitation. I didn't want to draw＿suspicion.
+HB: Eu balancei a cabeça sem hesitar. Eu não queria＿levantar suspeitas.
+ES: Asentí sin dudar. No quería despertar sospechas.
+PT: Assenti sem pensar duas vezes. Não queria levantar suspeitas estranhas.
+ST: ok
+
+@200 fala id=4926 locutor=黒猫 alinh=id
+JP: フッ、やはりね……
+EN: Kuroneko「Hmph, as expected...」
+HB: Kuroneko「Hm, como esperado...」
+ES: 「Hmph, como era de esperarse...」
+PT: Hmph, como eu pensava...
+ST: ok
+
+@201 fala id=13193 locutor=京介 alinh=id
+JP: おまえの観察眼には恐れ入ったよ
+EN: Kyousuke「I admit defeat to your observant eye.」
+HB: Kyousuke「Admito a derrota aos seus olhos observadores.」
+ES: 「Admito la derrota ante tu ojo observador.」
+PT: Tiro o chapéu pra sua capacidade de observação.
+ST: ok
+
+@207 fala id=4927 locutor=黒猫 alinh=id
+JP: 当然でしょう？　選ばれし者のみに与えられた能力だもの
+EN: Kuroneko「Isn't that obvious? That's the power only given to＿the chosen one.」
+HB: Kuroneko「Isso não é óbvio? Esse é o poder dado apenas ao＿escolhido.」
+ES: 「¿No es obvio? Ese es el poder que solo se les da a＿los elegidos.」
+PT: Naturalmente. É um poder concedido apenas aos escolhidos.
+ST: ok
+
+@208 fala id=13194 locutor=京介 alinh=id
+JP: へーへー、さいですか
+EN: Kyousuke「Yes yes, just like that.」
+HB: Kyousuke「Sim sim, assim mesmo.」
+ES: 「Sí sí, justo así.」
+PT: Tá, tá, se você diz.
+ST: ok
+
+@210 fala id=4928 locutor=黒猫 alinh=id
+JP: それはともかく、沙織にはこの資料の恩もあるし……
+EN: Kuroneko「Never mind that, I have to return the favor for＿Saori's information.」
+HB: Kuroneko「Não importa, eu tenho que retribuir o favor pela＿informação de Saori.」
+ES: 「Dejando eso de lado, tengo que devolver el favor por＿la información de Saori.」
+PT: Seja como for, estou em dívida com a Saori por este material...
+ST: ok
+
+@216 fala id=4929 locutor=黒猫 alinh=id
+JP: もし、先輩が近々彼女に会うようなら、この【ブレスレット】を渡してもらえないかしら？
+EN: Kuroneko「If you meet her, could you pass this 【bracelet】 to＿her?」
+HB: Kuroneko「Se você a conhecer, poderia passar esta 【bracelete】＿para ela?」
+ES: 「Si te encuentras con ella, ¿podrías＿pasarle esta 【pulsera】?」
+PT: Se o senpai for encontrá-la em breve, poderia entregar-lhe esta 【Pulseira】?
+NT: Termo O.R.E. ブレスレット = 'Pulseira'.
+ST: ok
+
+@217 fala id=13195 locutor=京介 alinh=id
+JP: なんだ、この《禍々：まがまが》しいブレスレットは……
+EN: Kyousuke「What's with this ominous bracelet...」
+HB: Kyousuke「O que há com este bracelete sinistre...」
+ES: 「¿Qué pasa con esta pulsera ominosa...」
+PT: Que pulseira sinistra é essa...
+ST: ok
+
+@218 fala id=4930 locutor=黒猫 alinh=id
+JP: お守りよ。それも、ただのお守りじゃない
+EN: Kuroneko「It's an amulet. But, it's not just a simple amulet.」
+HB: Kuroneko「É um amuleto. Mas, não é apenas um simples＿amuleto.」
+ES: 「Es un amuleto. Pero, no es solo un amuleto simple.」
+PT: É um amuleto. E não é um amuleto qualquer.
+ST: ok
+
+@219 fala id=4931 locutor=黒猫 alinh=id
+JP: 堕天聖の加護があるお守り
+EN: Kuroneko「It's an amulet with the blessing of the Fallen Angel.」
+HB: Kuroneko「É um amuleto com a benção do Anjo Caído.」
+ES: 「Es un amuleto con la bendición del Ángel Caído.」
+PT: É um amuleto com a proteção da Santa Caída.
+NT: 堕天聖 = 'Santa Caída' (GLOSSARIO).
+ST: ok
+
+@220 narracao id=8225 alinh=id
+JP: 堕天聖って、なんか呪われそうなデザインだけど……
+EN: What Fallen Angel... The design looks like it has a＿curse instead...
+HB: Que anjo caído... O design parece ter uma＿maldição...
+ES: ¿Qué Ángel Caído... El diseño parece que tiene una maldición＿en su lugar...
+PT: Santa Caída... o design tem cara de que vai me amaldiçoar...
+ST: ok
+
+@221 fala id=13196 locutor=京介 alinh=id
+JP: つーか、おまえいつもこんなもんしてたっけ？
+EN: Kyousuke「By the way, do you always carry around this kind of＿stuff?」
+HB: Kyousuke「A propósito, você sempre carrega esse tipo de＿coisa?」
+ES: 「A propósito, ¿siempre cargas con este tipo de cosas?」
+PT: Aliás, você sempre usou isso?
+ST: ok
+
+@222 fala id=4932 locutor=黒猫 alinh=id
+JP: してないわ
+EN: Kuroneko「No.」
+HB: Kuroneko「Não.」
+ES: 「No.」
+PT: Não.
+ST: ok
+
+@223 fala id=4933 locutor=黒猫 alinh=id
+JP: 幸運のお守りとして入手したのだけれど、どうも私とは波長が合わないようなの
+EN: Kuroneko「I obtained the lucky amulet, but it's of a conflicting＿wavelength with me.」
+HB: Kuroneko「Eu obtive o amuleto da sorte, mas é um comprimento＿de onda conflitante comigo.」
+ES: 「Obtuve el amuleto de la suerte, pero está en una longitud＿de onda conflictiva conmigo.」
+PT: Obtive-a como amuleto da sorte, mas parece que a frequência dela não combina com a minha.
+ST: ok
+
+@224 fala id=13197 locutor=京介 alinh=id
+JP: どういうことだ？
+EN: Kyousuke「What do you mean?」
+HB: Kyousuke「O que você quer dizer?」
+ES: 「¿Qué quieres decir?」
+PT: Como assim?
+NT: reaproveitado de DSAO_0000A@104
+ST: ok
+
+@225 fala id=4934 locutor=黒猫 alinh=id
+JP: 身に付けていると目眩がしたり、カラスが頭の上を飛んだり……
+EN: Kuroneko「I get dizzy when I wear it, and crows fly over me...」
+HB: Kuroneko「Fico tonta quando o uso, e os corvos voam sobre＿mim...」
+ES: 「Me mareo cuando lo uso, y los cuervos vuelan sobre mí...」
+PT: Quando a uso, fico tonta, corvos voam sobre a minha cabeça...
+ST: ok
+
+@226 fala id=4935 locutor=黒猫 alinh=id
+JP: しまいには、靴紐が切れて困っていたところをあなたの妹に……
+EN: Kuroneko「In the end, when my shoelace broke and I was＿troubled over it, your sister was like...」
+HB: Kuroneko「No final, quando meu cadarço quebrou e eu fiquei＿preocupado com isso, sua irmã ficou tipo...」
+ES: 「Al final, cuando se me rompió la agujeta del zapato＿y estaba preocupada por eso, tu hermana estaba como...」
+PT: e, por fim, o cadarço arrebentou, e, quando eu estava em apuros, a sua irmã...
+ST: ok
+
+@227 fala id=4936 locutor=黒猫 alinh=id
+JP: 『あんたってまともな靴も買えないほどビンボーなの？　カワイソーｗｗｗｗｗ』
+EN: Kuroneko「"Are you so poor you can't get a proper shoelace?＿That's so sad lolololol"」
+HB: Kuroneko「"Você é tão pobre que não consegue comprar um＿cadarços adequado? Isso é tão triste, lolololol".」
+ES: 「«¿Eres tan pobre que no puedes conseguir una agujeta＿adecuada? Qué triste lolololol»」
+PT: "Você é tão pobre que nem consegue comprar um sapato decente? Que dóóó kkkkk"
+NT: JP カワイソーｗｗｗｗｗ: risada de internet do original -> 'kkkkk'.
+ST: ok
+
+@228 fala id=4937 locutor=黒猫 alinh=id
+JP: ──と、力いっぱい馬鹿にされたわ
+EN: Kuroneko「And that's how she made fun of me.」
+HB: Kuroneko「E foi assim que ela zombou de mim.」
+ES: 「Y así fue como se burló de mí.」
+PT: —zombou de mim com todas as forças.
+ST: ok
+
+@229 fala id=13198 locutor=京介 alinh=id
+JP: それやっぱ呪いのブレスレットなんじゃねーの！？
+EN: Kyousuke「Then isn't it a cursed bracelet?!」
+HB: Kyousuke「Então não é um bracelete amaldiçoada?!」
+ES: 「¡¿Entonces no es una pulsera maldita?!」
+PT: Isso não é uma pulseira amaldiçoada!?
+ST: ok
+
+@230 fala id=4938 locutor=黒猫 alinh=id
+JP: ……効果がある証拠よ
+EN: Kuroneko「...This is proof of its effectiveness.」
+HB: Kuroneko「...Esta é a prova da sua eficácia.」
+ES: 「...Esto es prueba de su efectividad.」
+PT: ......É a prova de que ela funciona.
+ST: ok
+
+@231 narracao id=8226 alinh=id
+JP: 力いっぱい負の効果だけどな
+EN: More like proof of the opposite effect.
+HB: Mais como uma prova do efeito oposto.
+ES: Más bien, prueba del efecto contrario.
+PT: Funciona com todas as forças, sim, mas pro mal.
+ST: ok
+
+@232 fala id=4939 locutor=黒猫 alinh=id
+JP: ただ残念なことに、私とは波長が合わないだけ
+EN: Kuroneko「Unfortunately, it isn't of the same wavelength as＿me.」
+HB: Kuroneko「Infelizmente, meu comprimento de onda simplesmente＿não corresponde」
+ES: 「Desafortunadamente, no es de la misma longitud de onda＿que yo.」
+PT: O único problema é que a frequência dela não combina com a minha.
+ST: ok
+
+@233 fala id=13199 locutor=京介 alinh=id
+JP: それじゃどんなに効果があったって、宝の持ち腐れなんじゃないか？
+EN: Kyousuke「So it's wasted even if it has any effect?」
+HB: Kyousuke「Então é um desperdício, mesmo que tenha algum＿efeito?」
+ES: 「¿Entonces se desperdicia incluso si tiene algún efecto?」
+PT: Então, por mais que funcione, não tá sendo desperdiçada?
+ST: ok
+
+@234 fala id=4940 locutor=黒猫 alinh=id
+JP: ……でも、私と異なる属性を持つ人間なら、このブレスレットの波動に打ち勝てるかもしれない
+EN: Kuroneko「...But, if a human who is different from me takes it,＿they might be able to conquer it.」
+HB: Kuroneko「...Mas, se um humano que é diferente de mim o＿tomar, eles podem ser capazes de conquistá-lo.」
+ES: 「...Pero, si un humano que es diferente a mí la toma, podrían＿ser capaces de conquistarla.」
+PT: ......Mas uma pessoa com um atributo diferente do meu talvez consiga sobrepujar as ondas desta pulseira.
+ST: ok
+
+@235 fala id=4941 locutor=黒猫 alinh=id
+JP: だから、私は彼女に賭けのつもりでこれを託すの
+EN: Kuroneko「That's why I want to pass it to her; to see whether＿she can do it.」
+HB: Kuroneko「É por isso que eu quero passar para ela para ver＿se ela pode fazer isso.」
+ES: 「Por eso quiero pasársela; para ver si ella puede hacerlo.」
+PT: Por isso, confio-a a ela, como uma aposta.
+ST: ok
+
+@236 fala id=13200 locutor=京介 alinh=id
+JP: おまえ……
+EN: Kyousuke「You...」
+HB: Kyousuke「Você...」
+ES: 「Tú...」
+PT: Você...
+ST: ok
+
+@237 fala id=13201 locutor=京介 alinh=id
+JP: 沙織を実験材料にしようとしてるだろ
+EN: Kyousuke「just want to experiment on Saori.」
+HB: Kyousuke「só quer experimentar em Saori.」
+ES: 「solo quieres experimentar con Saori.」
+PT: tá querendo usar a Saori de cobaia, né?
+ST: ok
+
+@238 fala id=4942 locutor=黒猫 alinh=id
+JP: あら？　そんなことはないわ……フフフ……
+EN: Kuroneko「Oh? That's not true... Ufufu...」
+HB: Kuroneko「Oh? Isso não é verdade... Ufufu...」
+ES: 「¿Oh? Eso no es cierto... Ufufu...」
+PT: Ora? De forma alguma... fufufu...
+ST: ok
+
+@239 narracao id=8227 alinh=id
+JP: そう言う割に、邪悪な笑い方してんのな
+EN: She might say that, but she laughed evilly.
+HB: Ela pode dizer isso, mas ela riu maliciosamente.
+ES: Puede que diga eso, pero se rió malvadamente.
+PT: Pra quem diz isso, tá rindo de um jeito bem maligno.
+ST: ok
+
+@240 narracao id=8228 alinh=id
+JP: まあ、こいつは普段から、言動と思っていることが一致しない奴だ
+EN: Well, this is the usual for her, not having her＿actions and thoughts aligned.
+HB: Bem, isso é o normal para ela, não ter suas ações＿e pensamentos alinhados.
+ES: Bueno, esto es lo usual en ella, que sus acciones＿y pensamientos no estén alineados.
+PT: Bom, essa aí sempre fala uma coisa e pensa outra.
+ST: ok
+
+@241 narracao id=8229 alinh=id
+JP: 口ではそう言いつつ、本心では沙織を心配しているはずだ
+EN: She says that, but she's actually worried for Saori.
+HB: Ela diz isso, mas na verdade está preocupada com＿Saori.
+ES: Dice eso, pero en realidad está preocupada por Saori.
+PT: Diz isso da boca pra fora, mas, no fundo, deve estar preocupada com a Saori.
+ST: ok
+
+@242 narracao id=8230 alinh=id
+JP: 今もブレスレットを渡しながら、照れ臭そうに肩を震わせてるもん
+EN: Even as she passed me the bracelet, her shoulder's＿awkwardly trembling.
+HB: Mesmo enquanto ela me passava o bracelete,＿seu ombro tremia desconfortavelmente.
+ES: Incluso mientras me pasaba la pulsera, su hombro temblaba＿torpemente.
+PT: Até agora, entregando a pulseira, tá com os ombros tremendo, toda encabulada.
+ST: ok
+
+@259 fala id=4943 locutor=黒猫 alinh=id
+JP: それじゃあ、私は忙しいからこの辺で……
+EN: Kuroneko「Well then, I'm busy here...」
+HB: Kuroneko「Bem, estou ocupada aqui...」
+ES: 「Bueno entonces, estoy ocupada aquí...」
+PT: Bem, estou ocupada, então fico por aqui...
+ST: ok
+
+@260 fala id=4944 locutor=黒猫 alinh=id
+JP: 彼女に会ったら、よろしく
+EN: Kuroneko「If you meet her, please pass it on.」
+HB: Kuroneko「Se você a encontrar, por favor, passe adiante.」
+ES: 「Si te encuentras con ella, por favor pásasela.」
+PT: Quando encontrá-la, mande lembranças.
+ST: ok
+
+@265 fala id=13202 locutor=京介 alinh=id
+JP: あ、ちょい待ち！
+EN: Kyousuke「Hey, wait!」
+HB: Kyousuke「Ei, espere!」
+ES: 「Oye, ¡espera!」
+PT: Ah, espera aí!
+ST: ok
+
+@270 fala id=4945 locutor=黒猫 alinh=id
+JP: ……なにかしら
+EN: Kuroneko「...What is it?」
+HB: Kuroneko「...O que é?」
+ES: 「...¿Qué es?」
+PT: ......O que foi?
+ST: ok
+
+@271 fala id=13203 locutor=京介 alinh=id
+JP: 一つだけ、聞いてもいいか？
+EN: Kyousuke「Can I ask one question?」
+HB: Kyousuke「Posso fazer uma pergunta?」
+ES: 「¿Puedo hacer una pregunta?」
+PT: Posso perguntar só uma coisa?
+ST: ok
+
+@272 fala id=13204 locutor=京介 alinh=id
+JP: 波長が合わないっつーなら、何でこのブレスレット持ってたんだ？
+EN: Kyousuke「If it's not on the same wavelength, then why were＿you hanging onto it?」
+HB: Kyousuke「Se não está no mesmo comprimento de onda, então＿por que você estava se agarrando a ele?」
+ES: 「Si no es de la misma longitud de onda, entonces ¿por qué＿la estabas guardando?」
+PT: Se a frequência não combina, por que você tava com essa pulseira?
+ST: ok
+
+@273 fala id=4946 locutor=黒猫 alinh=id
+JP: ……そんなの、決まってるじゃない
+EN: Kuroneko「...Isn't it obvious?」
+HB: Kuroneko「...Não é óbvio?」
+ES: 「...¿No es obvio?」
+PT: ......Isso é óbvio, não?
+ST: ok
+
+@274 fala id=4947 locutor=黒猫 alinh=id
+JP: あなたにあげようと思ってたのよ
+EN: Kuroneko「I was thinking of giving it to you.」
+HB: Kuroneko「Eu estava pensando em dar a você.」
+ES: 「Estaba pensando en dártela a ti.」
+PT: Eu pretendia dá-la a você.
+ST: ok
+
+@275 fala id=13205 locutor=京介 alinh=id
+JP: …………俺に？　なんで？
+EN: Kyousuke「...To me? Why?」
+HB: Kyousuke「...Para mim? Por que?」
+ES: 「...¿A mí? ¿Por qué?」
+PT: ............Pra mim? Por quê?
+ST: ok
+
+@281 fala id=4948 locutor=黒猫 alinh=id
+JP: ……それくらいは察して頂戴
+EN: Kuroneko「...Please think about it yourself.」
+HB: Kuroneko「...Por favor, pense sobre isso você mesmo.」
+ES: 「...Por favor, piénsalo tú mismo.」
+PT: ......Isso, pelo menos, adivinhe sozinho.
+ST: ok
+
+@291 narracao id=8231 alinh=id
+JP: ……もしかして
+EN: ...Could it be.
+HB: ...Poderia ser.
+ES: ...¿Podría ser.
+PT: ......Será que...
+ST: ok
+
+@292 narracao id=8232 alinh=id
+JP: 黒猫なりに、資料を取りに行ったお礼をしてくれたってことか？
+EN: It's her way of thanking me for getting the＿information for her?
+HB: É a forma dela me agradecer por conseguir as＿informações para ela?
+ES: ¿Es su forma de agradecerme por conseguirle la información?
+PT: é o jeito da Kuroneko de me agradecer por ter ido buscar o material?
+ST: ok
+
+@293 narracao id=8233 alinh=id
+JP: そんなこと考えなくていいのに、いちいち律義なやつだよ、黒猫は
+EN: There's actually no need for that; Kuroneko's really＿thoughtful.
+HB: Na verdade, não há necessidade de que Kuroneko＿seja realmente pensativa.
+ES: En realidad no hay necesidad de eso; Kuroneko es muy＿considerada.
+PT: Não precisava se preocupar com isso; a Kuroneko é certinha até demais.
+ST: ok

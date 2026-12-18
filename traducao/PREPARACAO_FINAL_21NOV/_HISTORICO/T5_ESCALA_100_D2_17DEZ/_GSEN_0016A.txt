@@ -1,0 +1,963 @@
+# CENA _GSEN_0016A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 猛る赤城×半泣き真壁
+EN: Raging Akagi x Almost-crying Makabe
+ES: Akagi Furioso x Makabe Casi Llorando
+PT: Akagi furioso × Makabe à beira das lágrimas
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@11 narracao alinh=seq
+JP: 赤城は目を血走らせ、鼻息荒くそこに立っていた。
+EN: Akagi stood there with bloodshot eyes and heavy＿breathing.
+PT: O Akagi estava ali parado, com os olhos injetados e bufando.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@13 fala id=13108 locutor=赤城 alinh=id
+JP: ……フー……フー……！
+EN: Akagi「Huff... huff...」
+ES: 「Jof... Jof...」
+PT: ......Ffff...... Ffff......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@14 fala id=14241 locutor=京介 alinh=id
+JP: な、なにやってんだ赤城……
+EN: Kyousuke「W-What are you doing, Akagi...」
+ES: 「Q-Qué estás haciendo, Akagi...」
+PT: O q-que você tá fazendo, Akagi......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@15 fala id=14897 locutor=瀬菜 alinh=id
+JP: お……お兄ちゃん？　どうしてここに？
+EN: Sena「O-Onii-chan? Why are you here?」
+ES: 「O-Onii-chan? Por qué estás aquí?」
+PT: M...... mano? O que você tá fazendo aqui?
+NT: お兄ちゃん (Sena → Akagi) → 'maninho' no tom de bronca (como 'meu irmão' na narração dela). | Claude: revisada e integrada 2026-11-04 | A6 06/12 (importação oficial): alteração editorial F13 M2 (troca condicionada)
+ST: rev1
+
+@16 fala id=14567 locutor=真壁 alinh=id
+JP: ああ、赤城さんのお兄さんですか。どうされました？　もしかして新入部員とか──
+EN: Makabe「Ahh, Akagi-san's big brother. What's the matter? Are＿you here to join the-」
+PT: Ah, o irmão da Akagi-san. O que houve? Será que veio entrar no clube—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@17 fala id=13109 locutor=赤城 alinh=id
+JP: …………｛150：ああん！？？｝
+EN: Akagi「...｛150：Huuuuh!??｝」
+ES: 「...｛150：Huuuuh!??｝」
+PT: ............｛150：Hein!?｝
+NT: ああん!? (encarando) → 'Hein!?'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@18 fala id=14568 locutor=真壁 alinh=id
+JP: ひいっ！？
+EN: Makabe「Eek!?」
+ES: 「Eek!?」
+PT: Iii!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@19 narracao alinh=seq
+JP: なんつー殺気をたたえた目で睨んでやがるんだ、こいつは……。＿真壁くん、半泣きじゃねーか。
+EN: That bloodlust filled glare is just taking things too＿far. Look, Makabe is about to cry.
+PT: Que olhar assassino é esse que ele tá lançando...... O Makabe-kun tá quase chorando.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@20 fala id=14569 locutor=真壁 alinh=id
+JP: ｛80：あ、あの……。なんで僕、こんなに睨まれてるんでしょう……？｝
+EN: Makabe「｛80：U-Um... Why are you glaring so intently at me...?｝」
+ES: 「｛80：U-Um... Por qué me miras con tanta intensidad...?｝」
+PT: ｛80：É...... é...... por que ele tá me encarando desse jeito......?｝
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@22 fala id=13110 locutor=赤城 alinh=id
+JP: がるるる！！
+EN: Akagi「Grrrr!!」
+ES: 「Grrrr!!」
+PT: Grrrr!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=14570 locutor=真壁 alinh=id
+JP: ひいぃっ！？
+EN: Makabe「Eeeek!?」
+ES: 「Eeeek!?」
+PT: Iiiih!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 narracao alinh=seq
+JP: ダメだ……。この獣は人の言葉を話さない……。
+EN: He's too far gone... This beast can't understand＿human language anymore.
+PT: Não dá...... essa fera não fala a língua dos homens......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@26 fala id=13908 locutor=黒猫 alinh=id
+JP: ……ハァ。だから、痴話喧嘩は外で終わらせておきなさいと言ったのよ
+EN: Kuroneko「*sigh* This is why I told you to end your lover's＿quarrel outside...」
+PT: ......Aff. Por isso eu disse para resolverem a briga de casal lá fora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=14242 locutor=京介 alinh=id
+JP: お、俺のせいじゃないからな、これは！
+EN: Kyousuke「I-It's not my fault!」
+ES: 「I-No es mi culpa!」
+PT: N-não é culpa minha, isso!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 fala id=13111 locutor=赤城 alinh=id
+JP: ああ。高坂は関係ねえ
+EN: Akagi「Yeah. This has nothing to do with him.」
+ES: 「Sí. Esto no tiene nada que ver con él.」
+PT: É. O Kousaka não tem nada a ver.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@29 fala id=14898 locutor=瀬菜 alinh=id
+JP: もう、お兄ちゃんなにしに来たの？　部活動の邪魔しに来たなら帰ってよ！
+EN: Sena「Geez, why did you come here, Onii-chan? If you＿came to interfere with club activities, then go＿home!」
+PT: Poxa, mano, o que você veio fazer? Se veio atrapalhar o clube, vai embora!
+NT: Claude: revisada e integrada 2026-11-04 | A6 06/12 (importação oficial): alteração editorial F13 M2 (troca condicionada)
+ST: rev1
+
+@30 fala id=13112 locutor=赤城 alinh=id
+JP: 邪魔をしに来たわけじゃないんだ……
+EN: Akagi「I'm not here to cause trouble...」
+ES: 「No estoy aquí para causar problemas...」
+PT: Eu não vim atrapalhar......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 narracao alinh=seq
+JP: 赤城はギロリと部員一同を見渡すと、言葉を続けた。
+EN: Giving the crowded room a cursory glance, Akagi＿continued.
+PT: O Akagi passa um olhar feroz por todos os membros do clube e continua.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 fala id=13113 locutor=赤城 alinh=id
+JP: 皆さん……いつもうちの妹が世話になってます。瀬菜の兄の赤城浩平です
+EN: Akagi「Everyone... Thank you for taking care of my sister all＿this time. I'm Sena's older brother, Kouhei Akagi.」
+PT: Pessoal...... obrigado por sempre cuidarem da minha irmã. Sou o irmão da Sena, Akagi Kouhei.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 fala id=13286 locutor=部長 alinh=id
+JP: あ、ああ。こちらこそ妹さんにはいつも助けてもらってるぞ。俺は部長の三浦だ
+EN: President「Y-Yeah. We should be thanking you. Your sister is＿always helping us. I'm the club president, Miura.」
+PT: A-ah. Nós é que sempre recebemos ajuda da sua irmã. Sou o presidente, Miura.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 fala id=13114 locutor=赤城 alinh=id
+JP: どうも
+EN: Akagi「Hello.」
+ES: 「Hola.」
+PT: Prazer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 fala id=13909 locutor=黒猫 alinh=id
+JP: 五更よ
+EN: Kuroneko「I'm Gokou.」
+ES: 「Soy Gokou.」
+PT: Gokou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 fala id=13115 locutor=赤城 alinh=id
+JP: よろしく
+EN: Akagi「It's a pleasure.」
+ES: 「Es un placer.」
+PT: Muito prazer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 fala id=14571 locutor=真壁 alinh=id
+JP: ｛80：ま……真壁です｝
+EN: Makabe「｛80：I-I'm Makabe.｝」
+ES: 「｛80：S-Soy Makabe.｝」
+PT: ｛80：S...... sou o Makabe｝
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 fala id=13116 locutor=赤城 alinh=id
+JP: ｛150：ああんんンン！？？？｝
+EN: Akagi「｛150：HUUUUHHHH!???｝」
+ES: 「｛150：HUUUUHHHH!???｝」
+PT: ｛150：Heeeeein!???｝
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@39 fala id=14572 locutor=真壁 alinh=id
+JP: ひいいぃ！？
+EN: Makabe「Eeek!?」
+ES: 「Eeek!?」
+PT: Iiiiih!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 fala id=14243 locutor=京介 alinh=id
+JP: ちょっとおまえいい加減にしろよ！　用がないなら出てけって！
+EN: Kyousuke「Hey, cut it out! If you don't have any reason to be＿here, then leave!」
+PT: Ei, para com isso! Se não tem nada pra fazer aqui, sai!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@41 fala id=13117 locutor=赤城 alinh=id
+JP: 用があるならいてもいいんだろ？　なら見学だ！
+EN: Akagi「So if I have a reason, I can stay? Then this is＿observational study!」
+PT: Se tiver o que fazer, posso ficar, né? Então vou observar!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@42 fala id=13118 locutor=赤城 alinh=id
+JP: 俺はゲー研に興味があって見に来たんだ！　肌身離さずゲームを持ち歩いてるぐらいゲーム好きだしな、ほら！
+EN: Akagi「I'm here because I'm interested in the Game＿Research Club! I love games so much; I always＿carry one around, see?!」
+PT: Eu me interessei pelo clube de games e vim ver! Gosto tanto de games que ando com eles sempre junto ao corpo, olha!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=14899 locutor=瀬菜 alinh=id
+JP: それ、あたしがこの前あげたやつじゃない！　なんで学校に持って来てるの？
+EN: Sena「Isn't this... the game I gave you recently?! Why did＿you bring it to school?」
+PT: Isso é o que eu te dei outro dia! Por que você trouxe pra escola?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@44 fala id=13119 locutor=赤城 alinh=id
+JP: 瀬菜ちゃんがくれたものは、だいたい持ち歩くか、家の金庫にしまってあるんだよー①　バレンタインのチョコとか毎年保存してあるよ①
+EN: Akagi「I carry most things my dear Sena-chan gives me,＿or stash them in my safe① I've saved your＿Valentine's chocolate from every year there①」
+PT: As coisas que a Sena-chan me dá, ou eu carrego comigo, ou guardo no cofre de casa①. Os chocolates de Dia dos Namorados eu guardo todo ano①
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 fala id=14900 locutor=瀬菜 alinh=id
+JP: なっ……も、もうチョコあげないんだから！
+EN: Sena「Wha... I-I'm never giving you chocolates ever again!」
+ES: 「QuQué... N-Nunca más te daré chocolates!」
+PT: O q-quê...... nunca mais te dou chocolate!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 fala id=13120 locutor=赤城 alinh=id
+JP: そんなあ瀬菜ちゃん！　そういう精神的に来るお仕置きは、お兄ちゃん別に嬉しくないよ？
+EN: Akagi「No please, Sena-chan! That kind of mental＿punishment won't make me happy, you know?」
+PT: Ah, não, Sena-chan! Esse tipo de castigo que atinge o psicológico não deixa o maninho feliz, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 fala id=14901 locutor=瀬菜 alinh=id
+JP: 喜ばせようと思って言ってるんじゃないもん！　お兄ちゃん気持ち悪い！
+EN: Sena「I didn't say it to please you! You're too creepy!」
+ES: 「No lo dije para complacerte!＿Eres demasiado espeluznante!」
+PT: Eu não tô falando isso pra te deixar feliz! Mano, que nojo!
+NT: Claude: revisada e integrada 2026-11-04 | A6 06/12 (importação oficial): alteração editorial F13 M2 (troca condicionada)
+ST: rev1
+
+@48 narracao alinh=seq
+JP: おいおい、せっかく仲直りしたはずなのに、また関係が悪化するんじゃねーのか、こいつら。
+EN: Hey now, it took so much effort just to get on good＿terms, but sparks are already flying between you＿two.
+PT: Ei, ei, eles tinham feito as pazes, e agora a relação vai piorar de novo, não?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@51 fala id=13287 locutor=部長 alinh=id
+JP: ……ほう。このサッカーゲームをやったことがあるとは、興味深いなぁ
+EN: President「...Hmm. You've actually played this soccer game,＿how interesting.」
+PT: ......Hum. Interessante você ter jogado este jogo de futebol.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@52 narracao alinh=seq
+JP: ……今度は意外な人が食いついてきたぞ。
+EN: ...This time, someone unexpected spoke up.
+ES: ...Esta vez, alguien inesperado habló.
+PT: ...... Agora quem mordeu a isca foi alguém inesperado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@53 fala id=13288 locutor=部長 alinh=id
+JP: このゲームは、期末にあわせてムリヤリ出したという黒い噂があったんだが……
+EN: President「There were some horrible stories about how this＿game was rushed to meet the deadline...」
+PT: Corria o boato sombrio de que este jogo foi lançado à força pra fechar o balanço do trimestre......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@54 fala id=13289 locutor=部長 alinh=id
+JP: 選手が芝生にめり込む、ボールが蹴った方向に進まない、試合時間が巻き戻り、セーブデータが破損するなど……
+EN: President「Players sinking into the ground, the ball veering in＿random directions, the clock going backward, even＿save data corruption...」
+PT: Jogadores afundando no gramado, a bola não indo pra onde se chuta, o tempo de jogo voltando, o save corrompendo......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@55 fala id=13290 locutor=部長 alinh=id
+JP: プレイヤーを地獄に叩き落とした｛125：伝説のゲーム｝なんだ！
+EN: President「The ｛125：legendary game｝ that sends the＿player to hell!」
+PT: É um ｛125：jogo lendário｝ que lançou os jogadores no inferno!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@56 fala id=13121 locutor=赤城 alinh=id
+JP: 自慢じゃないけど、全選手のデータを｛125：パラメータＭＡＸ｝まで育て上げたぜ
+EN: Akagi「I'm not one to brag, but I managed to＿raise all the players to ｛125：max stats.｝」
+PT: Não é pra me gabar, mas criei todos os jogadores até ｛125：atributos no máximo｝.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@57 fala id=13291 locutor=部長 alinh=id
+JP: ｛150：なんだって！？｝　サッカーゲーム界のクソゲー金字塔と呼ばれたこのゲームで、そこまでの成果を……っ？　＿なにが君をそこまで駆り立てる……！？
+EN: President「｛150：What!?｝ You spent that much time on the mother of＿all shitty soccer games? What madness drove you to＿do that!?」
+PT: ｛150：Como é!?｝ Nesse jogo, chamado de monumento dos jogos ruins de futebol, você chegou a esse ponto......? O que te leva tão longe......!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@58 fala id=13122 locutor=赤城 alinh=id
+JP: 選手の名前を『天使の瀬菜ちゃん』に変更した段階で、俺の勝ちは決まりだったね
+EN: Akagi「The moment I made the player's name "The Angel＿Sena-chan", my victory was guaranteed.」
+PT: Quando eu mudei o nome dos jogadores para "Anjo Sena-chan", a minha vitória estava garantida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@59 fala id=14902 locutor=瀬菜 alinh=id
+JP: サッカーゲームで妹を育てないでよ！　まさか選手全員あたしにしたの？
+EN: Sena「Don't go raising me up in a soccer game! Did you＿name all the players after me!?」
+PT: Não cria a sua irmã em jogo de futebol! Não me diga que todos os jogadores sou eu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@60 fala id=13123 locutor=赤城 alinh=id
+JP: もちろんだよ～。瀬菜ちゃんが守り、瀬菜ちゃんが攻め立て、スタメンも瀬菜ちゃん控えも瀬菜ちゃん、これ以上ない最強のフォーメーションが出来たよ？
+EN: Akagi「But of course~ Sena-chan on defense, Sena-chan on＿offense, starting member Sena-chan, and Sena-chan＿on reserve! There is no better formation than this!」
+PT: Claro que são~. A Sena-chan defende, a Sena-chan ataca, os titulares são a Sena-chan, os reservas são a Sena-chan; ficou a formação mais forte que existe, sabia?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=13124 locutor=赤城 alinh=id
+JP: そしてそのチームの監督は俺……！　これぞまさしく、赤城ＪＡＰＡＮ……！
+EN: Akagi「And the team's coach is none other than me...! This is＿truly Akagi Japan...!」
+PT: E o técnico desse time sou eu......! Isto, sim, é o Akagi JAPAN......!
+NT: 赤城ＪＡＰＡＮ: paródia de 'Okada Japan' (seleção japonesa). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 fala id=13292 locutor=部長 alinh=id
+JP: なるほどなるほど……。なあ君、ものは相談なんだが
+EN: President「I see, I see... Hey listen, I have a proposition to make.」
+ES: 「Ya veo, ya veo... Oigan escuchen, tengo una propuesta＿que hacer.」
+PT: Entendi, entendi...... Escuta, rapaz, tenho uma proposta.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@63 fala id=13293 locutor=部長 alinh=id
+JP: よければウチのゲーム制作を手伝わないか？
+EN: President「If it's alright with you, can you lend your talents to＿our game development team?」
+PT: Se quiser, não ajuda na criação do nosso jogo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@65 fala id=14244 locutor=京介 alinh=id
+JP: ｛150：はあ！？？　なに言ってんすか部長！｝
+EN: Kyousuke「｛150：Huh!?? What are you saying,＿President?!｝」
+PT: ｛150：Hein!?? Que história é essa, presidente!｝
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@66 fala id=13294 locutor=部長 alinh=id
+JP: だって彼、見たところゲームのセンスもありそうだし。ゲー研に興味があるなら、ただここで作業を眺めるだけなのはもったいないだろ
+EN: President「But don't you see? He has good taste in games. If＿he's interested in game creation, it would be a＿waste for him just to look.」
+PT: Ué, pelo que vi, ele parece ter senso pra games. Se se interessa pelo clube, é um desperdício só ficar olhando.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@67 fala id=14573 locutor=真壁 alinh=id
+JP: 部長のクソゲーセンスの琴線に触れちゃったんですね……
+EN: Makabe「He struck a nerve with your preference for shitty＿games, didn't he...」
+PT: Ele tocou no fundo do senso do presidente pra jogos ruins......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@68 fala id=13323 locutor=ふたり alinh=id
+JP: ｛135：あ｝｛150：あ｝｛115：ん｝｛150：ン｝｛135：！？？｝
+EN: Both「｛135：W｝｛150：H｝｛115：A｝｛150：A｝｛135：!??｝」
+ES: 「｛135：W｝｛150：H｝｛115：A｝｛150：A｝｛135：!??｝」
+PT: ｛135：H｝｛150：e｝｛115：i｝｛150：n｝｛135：!??｝
+NT: Cinco comandos de escala no 'Hein' dos dois: mantidos. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 fala id=14574 locutor=真壁 alinh=id
+JP: ひいいいぃ！？
+EN: Makabe「Eeeeek!?」
+ES: 「Eeeeek!?」
+PT: Iiiiiih!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 narracao alinh=seq
+JP: 今度は二人同時に睨まれてるし。＿部長と赤城、実はいいコンビなのかもしれん。
+EN: This time they both yelled in unison. The president＿and Akagi make for a good combination.
+PT: Agora os dois o encaram ao mesmo tempo. O presidente e o Akagi, na verdade, devem formar uma boa dupla.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@71 fala id=13296 locutor=部長 alinh=id
+JP: 改めて相談だ。君、いまウチで作ってるゲームの制作を手伝ってくれ
+EN: President「Let's get back to the topic at hand. Will you assist＿us in the production of our game?」
+PT: De novo a proposta. Rapaz, ajude a fazer o jogo que estamos criando.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@72 fala id=14903 locutor=瀬菜 alinh=id
+JP: あたしは断固反対です！　お兄ちゃんがいて横でジロジロ見てるところで部活動なんて、絶対に嫌です！
+EN: Sena「I am completely against this! I definitely don't want＿him staring at me throughout club activities!」
+PT: Eu sou totalmente contra! Fazer atividade do clube com o meu irmão do lado me encarando, de jeito nenhum!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=13126 locutor=赤城 alinh=id
+JP: 俺は大賛成です！　横で瀬菜ちゃんをジロジロ見ながら部活動ができるなんて、ここは天国ですか？
+EN: Akagi「I am in complete agreement! Being able to stare at＿Sena-chan while working on club activities, is this＿heaven on Earth?」
+PT: Eu sou totalmente a favor! Poder fazer atividade de clube encarando a Sena-chan do lado: isto aqui é o paraíso?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@74 fala id=14904 locutor=瀬菜 alinh=id
+JP: あーもーお兄ちゃんったら……最悪……！
+EN: Sena「Ah geez, Onii-chan... you're the absolute worst...!」
+ES: 「Ah caramba, Onii-chan... eres el peor en absoluto...!」
+PT: Aaah, poxa, mano...... que horror......!
+NT: Claude: revisada e integrada 2026-11-04 | A6 06/12 (importação oficial): alteração editorial F13 M2 (troca condicionada)
+ST: rev1
+
+@75 fala id=13297 locutor=部長 alinh=id
+JP: まあまあ。そうもめるな二人共。お互い主張したいことは多々あるだろうが、まずは直前にある問題にも目を向けにゃいかん
+EN: President「Calm down. Don't argue, you two. You both have＿your reasons, but let's look at the problem at hand＿here.」
+PT: Calma, calma. Não briguem, vocês dois. Cada um deve ter muito o que defender, mas primeiro tem que olhar pro problema que está na frente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 fala id=13298 locutor=部長 alinh=id
+JP: 我が部のゲーム制作は、ただいま深刻な人員不足に悩まされている。そうだな、高坂？
+EN: President「Our club is severely lacking in members now. Ain't＿that right, Kousaka?」
+PT: A criação de jogos do nosso clube está sofrendo com uma séria falta de pessoal. Não é, Kousaka?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=14245 locutor=京介 alinh=id
+JP: あ、はい……確かにそれはそうすけど
+EN: Kyousuke「Ah, yeah... That's for certain.」
+ES: 「Ah, sí... Eso es seguro.」
+PT: Ah, sim...... isso é verdade, mas
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@78 fala id=13299 locutor=部長 alinh=id
+JP: お前の組んだスケジュールだと、今の人数で作業を続けても文化祭まで間に合うかどうか、微妙なラインだっただろ？
+EN: President「According to your schedule, there's a possibility＿that we'll miss the deadline for the festival with this＿amount of people, right?」
+PT: Pelo cronograma que você montou, continuando com o número de pessoas de agora, era incerto se ficaria pronto até o festival cultural, não era?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@79 fala id=13300 locutor=部長 alinh=id
+JP: 幽霊部員たちも捕まる様子がないし、ここはひとつ、彼で手を打とうじゃねーか
+EN: President「We can't use the club members who don't even＿show up, so why don't we make use of that guy＿here?」
+PT: Os membros fantasmas não aparecem; vamos resolver com ele.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@80 fala id=14905 locutor=瀬菜 alinh=id
+JP: そんなの、はんた──
+EN: Sena「I'm agains--」
+ES: 「Estoy en cont--」
+PT: Isso, eu sou contr—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 fala id=13910 locutor=黒猫 alinh=id
+JP: 賛成だわ
+EN: Kuroneko「I approve.」
+ES: 「Yo apruebo.」
+PT: Eu concordo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@82 fala id=14246 locutor=京介 alinh=id
+JP: えっ？
+EN: Kyousuke「Eh?」
+ES: 「Eh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@83 narracao alinh=seq
+JP: 瀬菜の声を遮って黒猫が手を挙げる。＿今日は予想外のことが色々と起きやがるな。
+EN: Kuroneko interrupted Sena and raised her hand.＿Lots of things I didn't expect are happening on this＿very day.
+PT: Interrompendo a Sena, a Kuroneko levantou a mão. Hoje tá acontecendo um monte de coisa inesperada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 fala id=13911 locutor=黒猫 alinh=id
+JP: ここのところ、人手不足は実感していたわ。赤城さんがその分作業を増やして対応していたけれど、いつまでもそれができるとは限らないもの
+EN: Kuroneko「Lately, it feels that we are short-handed. Akagi-san＿has been handling more work than usual, but＿there's no guarantee she can keep this up.」
+PT: Ultimamente eu tenho sentido a falta de pessoal. A Akagi-san vem compensando com mais trabalho, mas não dá pra garantir que ela aguente para sempre.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 fala id=13912 locutor=黒猫 alinh=id
+JP: それに──すでに現状、ここで起きているこの騒動で、我々の作業が滞っているじゃない。時間が惜しいわ
+EN: Kuroneko「And besides that, our work is at a standstill now＿thanks to this dispute. We don't have the time to＿waste.」
+PT: Além disso — esta confusão aqui já está atrasando o nosso trabalho. Não temos tempo a perder.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=13913 locutor=黒猫 alinh=id
+JP: 血反吐を吐いて画面を見つめるデバッガーでも、可愛い妹の肩もみ役でも、適当な役職を与えてそれに没入してもらうべきよ。そうは思わない？
+EN: Kuroneko「Either a debugger staring at the screen till he vomits＿blood, or a masseur for his cute sister, we ought to give＿him a suitable task. Don't you think so?」
+PT: Seja como depurador que cospe sangue encarando a tela, seja como massagista de ombros da irmã fofa, devemos lhe dar uma função qualquer e deixar que se dedique a ela. Não acha?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@87 narracao alinh=seq
+JP: 黒猫は俺に目線を送ってくる。＿確かに……こいつや部長の言うことも、もっともではあるんだよな。
+EN: Kuroneko looked my way. Well... both the president＿and Kuroneko are right.
+PT: A Kuroneko me lança um olhar. De fato...... o que ela e o presidente dizem faz sentido.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@88 fala id=14247 locutor=京介 alinh=id
+JP: あ、ああ……そうだな。このまま赤城の件でもめているのは時間の無駄だ。部長が制作陣に加えたいって言うなら、とりあえずそれに従うことにしよう
+EN: Kyousuke「Y-Yeah... that's right. Our bickering over Akagi is just＿a waste of precious time. Since our club president＿said to include him, let's go with that for now.」
+PT: A-ah...... é verdade. Ficar brigando por causa do Akagi é perda de tempo. Se o presidente quer ele na equipe, por enquanto vamos fazer assim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@89 fala id=13127 locutor=赤城 alinh=id
+JP: よし、決まりだな？　なら遠慮無く俺は部室にいることにする！
+EN: Akagi「Okay, then it's settled? I'll come in here as I please＿then!」
+PT: Pronto, decidido, né? Então vou ficar na sala do clube sem cerimônia!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@90 fala id=14906 locutor=瀬菜 alinh=id
+JP: ええーっ！
+EN: Sena「Whaaa-!」
+ES: 「Quée-!」
+PT: Hããã!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 fala id=14575 locutor=真壁 alinh=id
+JP: ｛75：……えー……｝
+EN: Makabe「｛75：...Eh...｝」
+ES: 「｛75：...Eh...｝」
+PT: ｛75：......Ai......｝
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 narracao alinh=seq
+JP: 真壁くん……今回なにかと受難だな。＿が、がんばれ？
+EN: Makabe... You're screwed one way or another this＿time. H-Hang in there, okay?
+PT: Makabe-kun...... desta vez tá sofrendo em tudo. F-força?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@104 narracao alinh=seq
+JP: そんなこんなで作業は開始され……。
+EN: With that out of the way, work began...
+ES: Con eso fuera del camino, el trabajo comenzó...
+PT: E assim o trabalho começou......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@105 fala id=13914 locutor=黒猫 alinh=id
+JP: 赤城さん。ＣＧの塗り、こんなものかしら
+EN: Kuroneko「Akagi-san. Is this CG okay with you?」
+ES: 「Akagi-san. Está bien este CG para ti?」
+PT: Akagi-san. A pintura da CG ficou assim, serve?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@106 fala id=14907 locutor=瀬菜 alinh=id
+JP: そーですね……。もう少し汁を多めに出来ません？　鎖骨に汁を貯めこむ勢いで
+EN: Sena「Hmm... Can you increase the amount of juices?＿There should be so much that it's collecting on his＿collarbone.」
+PT: É... Pode colocar um pouco mais de fluidos? A ponto de eles ficarem acumulados na clavícula.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@107 narracao alinh=seq
+JP: ……女子二人がなんかすげー会話してんな。＿こっちはこっちで画面とにらめっこだから、ツッコまねーけどよ。
+EN: ...The two girls are having an unbelievable＿conversation. I'm so engrossed with the screen over＿here that I can't make a remark though.
+PT: ...... As duas garotas estão tendo uma conversa e tanto. Eu tô aqui encarando a tela, então não vou retrucar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@108 fala id=13915 locutor=黒猫 alinh=id
+JP: ……こんな感じかしら
+EN: Kuroneko「...How about this?」
+ES: 「...Qué tal esto?」
+PT: ......Algo assim?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@109 fala id=14908 locutor=瀬菜 alinh=id
+JP: うーん、なんていうか質感とかテカリをもうちょい艶かしく……なんですけど
+EN: Sena「Ummm, I think something similar to an oily texture＿would look captivating... Get it?」
+PT: Hum, como eu diria... a textura e o brilho poderiam ser um pouco mais... provocantes... sabe?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@110 fala id=13916 locutor=黒猫 alinh=id
+JP: ニュアンスがわかりにくいわね
+EN: Kuroneko「It's hard to understand the nuance.」
+ES: 「Es difícil entender el matiz.」
+PT: A nuance é difícil de entender.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@111 fala id=14909 locutor=瀬菜 alinh=id
+JP: すみませーん、部長と真壁先輩で、実践してもらっていいですか？
+EN: Sena「Sorry to be a bother, but can the President and＿Makabe try this out?」
+PT: Com licença, o Presidente e o Makabe-senpai poderiam fazer a demonstração prática?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@112 fala id=14576 locutor=真壁 alinh=id
+JP: ｛125：嫌ですよ！？｝
+EN: Makabe「｛125：No way!?｝」
+ES: 「｛125：De ninguna manera!?｝」
+PT: ｛125：Nem pensar!?｝
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@113 fala id=13301 locutor=部長 alinh=id
+JP: ……おい、真壁がモデルの絵なのに、なんでいまオレも呼んだんだ？
+EN: President「...Hey, if Makabe's the model for the game, why'd＿you call me too?」
+PT: ......Ei, se o desenho tem o Makabe de modelo, por que você me chamou também?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@114 fala id=14910 locutor=瀬菜 alinh=id
+JP: それは決まってるじゃないですか！　かける側とかけられる側がいないと成立しないシーンなので、＿部長にぶっか──
+EN: Sena「Isn't it obvious?! It won't work if we don't have the＿side that's shooting and the side that's shot on, for＿the President's Bukka--」
+PT: Mas isso é óbvio! A cena não funciona se não tivermos quem aplica e quem recebe, então o Presidente vai ter que ser o bukka—
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@115 fala id=14248 locutor=京介 alinh=id
+JP: ｛150：それ以上は言わんでいい！｝
+EN: Kyousuke「｛150：Stop whatever you're saying, right＿now!｝」
+PT: ｛150：Não precisa dizer mais nada!｝
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@116 fala id=13128 locutor=赤城 alinh=id
+JP: なあ高坂、うちの瀬菜ちゃんはリアル志向だろ？　プロっぽくてかっこいいよなあ
+EN: Akagi「Hey Kousaka, my little Sena's knows a thing or two,＿huh? She's so cool, almost like a pro.」
+PT: Escuta, Kousaka, a minha Sena-chan é realista, né? Parece profissional, que demais.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@117 fala id=14249 locutor=京介 alinh=id
+JP: なんのプロだよ！　おまえがそうやって甘やかすからこんなに立派に腐っちゃったんだぞ？
+EN: Kyousuke「What kind of pro?! It's cause you pampered her so＿much that she turned out this way!」
+PT: Profissional do quê! É porque você mima ela assim que ela ficou fujoshi desse jeito!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@118 fala id=13129 locutor=赤城 alinh=id
+JP: ねえ瀬菜ちゃん、資料が必要なんだったら、お兄ちゃんが一肌脱いであげてもいいよ？
+EN: Akagi「Hey Sena-chan, if you need some more materials,＿Onii-chan can pitch in and help, you know?」
+PT: Ei, Sena-chan, se você precisar de materiais, o seu maninho aqui pode dar uma mãozinha, sabe?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@119 fala id=14911 locutor=瀬菜 alinh=id
+JP: お兄ちゃんは黙ってて
+EN: Sena「Shut up, Onii-chan.」
+ES: 「Cállate, Onii-chan.」
+PT: Mano, fica quieto.
+NT: Claude: revisada e integrada 2026-11-04 | A6 06/12 (importação oficial): alteração editorial F13 M2 (troca condicionada)
+ST: rev1
+
+@120 fala id=13130 locutor=赤城 alinh=id
+JP: はい
+EN: Akagi「Kay.」
+ES: 「Okay.」
+PT: Sim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@121 narracao alinh=seq
+JP: ……ガタイの良いイケメンが、妹の一言であっさり縮こまっちまいやがった。
+EN: ...Such a noble, good-looking man reduced to nothing＿with just a single phrase from his sister.
+PT: Um bonitão grandalhão encolhido assim, com uma palavra da irmã.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@122 fala id=14912 locutor=瀬菜 alinh=id
+JP: あ、でも……。高坂先輩もいるってことは、お兄ちゃんが先輩の顔にぶっか──
+EN: Sena「Ah, but... Kousaka-senpai is here too, so you can use＿his face for bukka--」
+PT: Ah, mas... Já que o Kousaka-senpai também está aqui, o meu irmão pode usar o rosto dele pra bukka—
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@123 fala id=14250 locutor=京介 alinh=id
+JP: ｛150：おいいい！　勘弁してくれえ！！｝
+EN: Kyousuke「｛150：Heeeey! Give me a break!!｝」
+ES: 「｛150：Heeeey! Denme una tregua!!｝」
+PT: ｛150：Eeeei! Dá um tempo!!｝
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@125 narracao alinh=seq
+JP: そんな俺達のやり取りを見て、ため息混じりに黒猫が口を挟んでくる。
+EN: Watching us arguing back and forth, Kuroneko＿sighed and interjected.
+PT: Vendo a nossa troca, a Kuroneko se mete, suspirando.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@126 fala id=13917 locutor=黒猫 alinh=id
+JP: …………赤城さん、あなた…………
+EN: Kuroneko「...Akagi-san... You...」
+ES: 「...Akagi-san... Tú...」
+PT: ............Akagi-san, você............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@127 fala id=13918 locutor=黒猫 alinh=id
+JP: この間からずっと気になっていたのだけれど……。結局このゲームでも、自分の好きなＢＬについて、自重する気はないんじゃないのかしら
+EN: Kuroneko「I've been wondering for a while now but... Even in＿this game, do you not plan on holding back on your＿precious love of BL?」
+PT: Desde outro dia isso está me incomodando...... No fim, nem neste jogo você pretende se conter quanto ao BL de que gosta, não é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@128 fala id=14913 locutor=瀬菜 alinh=id
+JP: そ、そんなこと……そんなことないです
+EN: Sena「O-Of course... Of course I do.」
+ES: 「C-Claro... Claro que sí.」
+PT: N-não...... não é nada disso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@129 fala id=13919 locutor=黒猫 alinh=id
+JP: むしろお兄さんの後ろ盾を得て、妄想が増しているかのようにすら見えるわ
+EN: Kuroneko「In fact, with your brother's presence, it's obvious＿that your delusions have been getting increasingly＿worse.」
+PT: Pelo contrário: com o apoio do seu irmão, parece até que a imaginação aumentou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@130 fala id=14914 locutor=瀬菜 alinh=id
+JP: お兄ちゃんは関係無いでしょ！
+EN: Sena「Onii-chan has nothing to do with this!」
+ES: 「Onii-chan no tiene nada que ver con esto!」
+PT: O meu irmão não tem nada a ver!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@131 fala id=14577 locutor=真壁 alinh=id
+JP: まあまあ、二人ともそうケンカしないで……
+EN: Makabe「Hey hey, don't quarrel, you two...」
+ES: 「Hey hey, no peleen, ustedes dos...」
+PT: Calma, calma, não briguem vocês duas......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@132 fala id=13131 locutor=赤城 alinh=id
+JP: おいこらテメエ、仲裁するフリして瀬菜ちゃんに触ろうとしてんじゃねえぞ？　ああん！？
+EN: Akagi「Hey you bastard, acting like you're trying to＿mediate, but you're just trying to sneak a feel of＿Sena-chan!? Huuuuhhhh!?」
+PT: Ei, você, fingindo que vai apartar e querendo encostar na Sena-chan? Hein!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@134 fala id=14578 locutor=真壁 alinh=id
+JP: ひいいいい！？
+EN: Makabe「Eeeeek!?」
+ES: 「Eeeeek!?」
+PT: Iiiiiih!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@135 narracao alinh=seq
+JP: 赤城に睨まれた真壁くんは、また縮こまってしまった。＿とことん不遇だ……。
+EN: Makabe scowled at by Akagi caused him to curl＿himself up again. He's having a real bad day...
+PT: Encarado pelo Akagi, o Makabe-kun se encolheu de novo. Sem sorte nenhuma......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@136 fala id=14915 locutor=瀬菜 alinh=id
+JP: いい加減にしてよお兄ちゃん！　制作手伝うとか言って結局何もしてないし！　邪魔ばっかりじゃない！
+EN: Sena「That's enough, Onii-chan! You said you would help,＿but you aren't even doing anything! You're just in＿the way!」
+PT: Chega, mano! Disse que ia ajudar na criação e, no fim, não fez nada! Só atrapalha!
+NT: Claude: revisada e integrada 2026-11-04 | A6 06/12 (importação oficial): alteração editorial F13 M2 (troca condicionada)
+ST: rev1
+
+@137 fala id=14916 locutor=瀬菜 alinh=id
+JP: 時間もったいないんだから、なにか手伝ってよね？
+EN: Sena「We're short on time, so go help out with something,＿got it?」
+PT: Tempo é precioso, então ajuda em alguma coisa, tá?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@138 fala id=13132 locutor=赤城 alinh=id
+JP: ご、ごめん瀬菜ちゃん。もちろん俺も手伝うよ？
+EN: Akagi「S-Sorry Sena-chan. Of course I'll help, yeah?」
+ES: 「P-Perdón Sena-chan. Claro que ayudaré, sí?」
+PT: D-desculpa, Sena-chan. Claro que eu ajudo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@139 fala id=13133 locutor=赤城 alinh=id
+JP: えーっと……？　おい高坂、ダブルクリックってどうやるんだ？
+EN: Akagi「Ummmm...? Hey Kousaka, how do you do this＿"double click" thing?」
+PT: Hã......? Ei, Kousaka, como é que dá clique duplo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@140 fala id=14251 locutor=京介 alinh=id
+JP: ……おまえ、俺より使えねーな……
+EN: Kyousuke「...Wow, you're more useless than I am...」
+ES: 「...Guau, eres más inútil que yo...」
+PT: ......Você é mais inútil que eu......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@141 fala id=13302 locutor=部長 alinh=id
+JP: なあ、手伝えることねーなら、さっきのサッカーゲームの対戦しねえ？
+EN: President「Hey, if you can't help out, wanna face me in that＿soccer game?」
+PT: Escuta, se não tem como ajudar, que tal uma partida daquele jogo de futebol?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@142 fala id=13134 locutor=赤城 alinh=id
+JP: あ、いいね！
+EN: Akagi「Ah, sounds good!」
+ES: 「Ah, suena bien!」
+PT: Ah, boa!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@143 fala id=14917 locutor=瀬菜 alinh=id
+JP: いいねじゃないでしょ！
+EN: Sena「Sound good? Get real!」
+ES: 「Suena bien? Sé realista!」
+PT: Boa nada!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@144 fala id=14252 locutor=京介 alinh=id
+JP: 部長もなに遊んでんすか！
+EN: Kyousuke「Why the heck are you even trying to play,＿President!?」
+PT: Presidente, por que tá jogando também!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@145 narracao alinh=seq
+JP: ……カオスだ。＿もともとカオスな部だったが、赤城が加わって、よりカオスだ。
+EN: ...Utter chaos. I mean, it was chaotic before, but＿Akagi just made it more chaotic...
+PT: ...... É o caos. O clube já era um caos, mas, com o Akagi, ficou mais caos ainda.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@146 narracao alinh=seq
+JP: このままじゃ文化祭までにゲームなんか完成しねえぞ？
+EN: At this rate, we won't make it in time for the school＿festival.
+PT: Desse jeito, o jogo não fica pronto até o festival cultural.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@147 fala id=14253 locutor=京介 alinh=id
+JP: とりあえず部長、ゲームやめてください。赤城も誘うとか、なんなんすか
+EN: Kyousuke「For the time being, stop playing at once, President.＿What are you even planning, inviting Akagi along＿with this charade?」
+PT: Por enquanto, presidente, para com o jogo. E chamar o Akagi também, que é isso?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@148 fala id=14918 locutor=瀬菜 alinh=id
+JP: そうです！　部長も部長ですよ！
+EN: Sena「Yeah! You're the club's president for goodness＿sake!」
+PT: É isso aí! O presidente também, francamente!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@149 fala id=13303 locutor=部長 alinh=id
+JP: いやぁ、新しく来た奴が少しでも部に馴染めるようにと思ってよ。オレなりに気を使ってるんだぜ？
+EN: President「Geez, I was just helping the new member break＿the ice. Even I of all people do consider the needs＿of others.」
+PT: Ah, é que eu queria que o novato se enturmasse um pouco no clube. Do meu jeito, tô sendo atencioso, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@150 narracao alinh=seq
+JP: まあ、この人が意外と気を使うところがあるってのは、事実なのかもしんねーけど。
+EN: Well, it is true that he does things in his own way＿for the club.
+PT: Bom, pode ser que esse cara tenha mesmo um lado inesperadamente atencioso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@151 fala id=14254 locutor=京介 alinh=id
+JP: でもいまはそれどころじゃないんすよ。スケジュール遅れてるからって手駒増やしたのに、そいつと遊んでちゃダメでしょ
+EN: Kyousuke「But now's not the time for that. He joined us to＿alleviate our work and to keep to the schedule, but＿playing games will ruin everything.」
+PT: Mas agora não é hora disso. A gente aumentou a equipe porque o cronograma tá atrasado; ficar brincando com ele não dá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@152 fala id=13304 locutor=部長 alinh=id
+JP: ははは、痛いところを突かれたな。んじゃ、ゲームはやめとくわ
+EN: President「Hahaha, You really hit where it hurts. Let's call it＿quits with the game then.」
+PT: Hahaha, me pegou. Então paro com o jogo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@153 fala id=14919 locutor=瀬菜 alinh=id
+JP: はあ……良かった
+EN: Sena「*sigh* ...Thank goodness.」
+ES: 「*suspiro* ...Menos mal.」
+PT: Aff...... que bom.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@154 narracao alinh=seq
+JP: 部長がゲーム機をしまう横で、赤城は指をくわえてそれを眺めていた。
+EN: The President kept the game console while Akagi＿just looked on enviously while contributing nothing.
+PT: Ao lado do presidente guardando o videogame, o Akagi olhava, com vontade.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@155 fala id=13135 locutor=赤城 alinh=id
+JP: 俺の赤城ＪＡＰＡＮのデータ、見せたかったのに……
+EN: Akagi「I wanted to show him my Akagi Japan save data...」
+ES: 「Quería mostrarle mis datos guardados del Japón Akagi...」
+PT: E eu querendo mostrar os dados do meu Akagi JAPAN......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@156 fala id=14920 locutor=瀬菜 alinh=id
+JP: 見せなくていいよ恥ずかしいから！　んもー、手伝えることがないんだったら出てってって言ってるのに！！
+EN: Sena「You don't have to show him something so＿embarrassing! Good grief, I've told you that if you＿can't help then get out!」
+PT: Não precisa mostrar, que vergonha! Poxa, se não tem como ajudar, já falei pra você sair!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@157 narracao alinh=seq
+JP: とうとう瀬菜が怒りだしてしまった。
+EN: The usually calm Sena finally lost her temper.
+ES: La usualmente tranquila Sena finalmente perdió la paciencia.
+PT: Finalmente a Sena ficou brava.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@158 narracao alinh=seq
+JP: ヤバイ、このままでは遅れているゲームがますます遅れてしまう。
+EN: This is bad, we're already behind schedule to begin＿with, but if this keeps up...
+PT: Droga, desse jeito o jogo, que já tá atrasado, vai atrasar ainda mais.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

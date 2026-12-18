@@ -1,0 +1,72 @@
+# _FAYA_0011A — rev1, do JP. Rota Ayase (3º ano do fundamental): o passeio em Odaiba (loja de roupas, café). Traduzida a
+# parte logística/neutra; reservados o encanto romântico, os elogios de casal e o carinho.
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "ferramentas"))
+from lote_util import espelhar  # noqa: E402
+
+RA = "romance envolvendo personagem menor de idade (Ayase, 3º ano do fundamental)"
+RESERVADAS = {"_FAYA_0011A": {i: RA for i in (
+    1, 14, 15, 16, 17, 26, 27, 28, 29, 42, 44, 45, 53, 55, 66, 67, 74, 75, 77, 78, 84, 85, 86, 87, 93, 94, 100, 101, 102,
+    103, 116, 117, 118, 169, 170, 171, 204, 205, 215, 227, 251, 261, 262, 263, 269, 270, 291, 292, 293, 294, 302)}}
+P = {
+    13: "O céu que vi do ponto de encontro estava de um azul ofuscante.",
+    18: "Desculpe a demora, Onii-san.",
+    30: "Não, nem esperei tanto.",
+    36: "Que bom. ......Aliás, você não chegou cedo demais?",
+    37: "A Ayase me olha de baixo, com um sorriso meio sem jeito.",
+    38: "Na mão, ela carrega uma cesta meio grande...... o que será?",
+    39: "Será?",
+    41: "Chegou, sim. Ainda faltam dez minutos pro horário combinado.",
+    51: "Então, vamos?",
+    52: "Vamos.",
+    54: "Bom, eu mesmo não conheço bem esta região, então só me resta seguir, quietinho.",
+    109: "Então, primeiro vamos ver roupas?",
+    110: "D-deixo com você.",
+    132: "Ao entrar no shopping, a Ayase foi direto pra uma loja. Parece que ela vai lá sempre.",
+    133: "Bom, até aí tudo bem, mas......",
+    134: "Não tem mesmo lugar pra mim aqui......",
+    135: "As roupas da loja, claro, são todas femininas. Sinceramente, se a Ayase não estivesse do meu lado, não iam me achar suspeito?",
+    141: "Esta loja é bem famosa; uso muito as roupas daqui no trabalho de modelo.",
+    142: "Ah, é......",
+    143: "Então, será que a Kirino também vem aqui?",
+    149: "Ah, aquela roupa não é fofa?",
+    153: "Enquanto eu olhava a loja em volta, a Ayase parece ter achado umas roupas interessantes e correu até uma prateleira.",
+    154: "Oniii-saaan! Aqui, aqui~",
+    160: "Que tal esta? Ou será que esta......",
+    161: "Toda contente, a Ayase segura as roupas na frente do corpo pra me mostrar—mas......",
+    162: "A-acho que tá bom, não?",
+    163: "É só o que eu consigo responder.",
+    177: "N-não é isso que eu quero dizer......",
+    178: "É que......",
+    180: "Poxa, pense direito.",
+    181: "E-então...... esta?",
+    182: "Apontei pra roupa que a Ayase segurava na mão esquerda.",
+    188: "......Tá bom. Espere um pouquinho, tá?",
+    192: "Dizendo isso, a Ayase entrou no provador ali perto.",
+    193: "Depois de um tempo......",
+    203: "Que tal? Ficou bem em mim?",
+    211: "Então, vou levar esta.",
+    212: "Ah, é? Então eu compro pra você.",
+    214: "Hã!?",
+    221: "Onii-san......, muito obrigada!",
+    231: "Dizendo isso, a Ayase entrou de novo no provador.",
+    232: "......Só ficar esperando também não dá.",
+    233: "Enquanto ela troca de roupa, vou pagando a conta......",
+    242: "......Ué? A conta......",
+    243: "Ah, já tá paga.",
+    249: "Desculpe, não foi caro?",
+    250: "Não esquenta.",
+    257: "Muito obrigada mesmo. ......Então, vamos?",
+    258: "Hã? Mas e as outras roupas?",
+    259: "Ela parecia bem indecisa.",
+    282: "Depois, viemos a um café que até eu percebia à primeira vista que era de bom gosto.",
+    288: "Faz tempo que eu tinha curiosidade sobre este lugar.",
+    289: "Sentando na mesa indicada, a Ayase me explicou.",
+    300: "Parece que a especialidade daqui é a torta de queijo.",
+    301: "Então eu também vou nessa.",
+    304: "Ah, depois disso vem o almoço, então não coma demais, tá?",
+    305: "Eu sei.",
+    306: "Pelo jeito, hoje vai ser um dia de ser arrastado pela Ayase de um lado pro outro.",
+}
+T = {"_FAYA_0011A": {"pt": espelhar("_FAYA_0011A", P), "nt": {}}}

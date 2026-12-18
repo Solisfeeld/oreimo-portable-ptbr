@@ -1,0 +1,444 @@
+# CENA BKIR_0033T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹が無視するはず……あるよな
+EN: Kirino Route · For My Little Sister To Ignore Me Isn't...Is Possible
+HB: Rota Kirino · Para minha irmãzinha me ignorar não é... é possível
+ES: Ruta de Kirino · Para Que Mi Hermanita Me Ignore No Es...Es＿Posible
+PT: Rota Kirino · Não tem como minha irmã me ignorar... tem, sim
+ST: ok
+
+@31 fala id=2014 locutor=桐乃 alinh=id
+JP: はぁ？　あたしが作った曲！？
+EN: Kirino「Huh? A song that I composed?!」
+HB: Kirino「Hã? Uma música que eu compus?!」
+ES: 「¿Huh? ¡¿Una canción que yo compuse?!」
+PT: Hã? Música que eu compus!?
+ST: ok
+
+@36 fala id=2015 locutor=桐乃 alinh=id
+JP: そんな嘘吐くために、こんなくだらないもん用意して何が面白いの？
+EN: Kirino「Just what exactly is so interesting about preparing＿such a stupid thing in order to tell a lie like that?」
+HB: Kirino「O que é exatamente tão interessante em preparar uma＿coisa tão estúpida para contar uma mentira como＿essa?」
+ES: 「¿Qué exactamente es tan interesante de preparar algo tan＿estúpido para contar una mentira así?」
+PT: Preparar uma besteira dessas só pra contar uma mentira dessas: qual é a graça?
+ST: ok
+
+@39 fala id=7466 locutor=京介 alinh=id
+JP: 面白いとか面白くないとかじゃねー！　俺は本当のことを言ってるだけだ！
+EN: Kyousuke「It's not about whether it's interesting or not! I'm just＿speaking the truth!」
+HB: Kyousuke「Não é sobre se é interessante ou não!＿Só estou falando a verdade!」
+ES: 「¡No es sobre si es interesante o no! ¡Solo estoy diciendo＿la verdad!」
+PT: Não tem nada a ver com graça! Eu só tô falando a verdade!
+ST: ok
+
+@43 fala id=2016 locutor=桐乃 alinh=id
+JP: 説得力ないから
+EN: Kirino「You have no persuasive power.」
+HB: Kirino「Você não tem poder persuasivo.」
+ES: 「No tienes poder persuasivo.」
+PT: Não convence.
+ST: ok
+
+@44 fala id=7477 locutor=京介 alinh=id
+JP: 俺を信じろって
+EN: Kyousuke「Believe in me.」
+HB: Kyousuke「Acredite em mim.」
+ES: 「Confía en mí.」
+PT: Confia em mim.
+ST: ok
+
+@49 fala id=2017 locutor=桐乃 alinh=id
+JP: ……じゃあ、これはあたしが作ったってこと？
+EN: Kirino「...Then, you're saying this is something I made?」
+HB: Kirino「...Então, você está dizendo que isso é algo que eu＿fiz?」
+ES: 「...Entonces, ¿estás diciendo que esto es algo que hice?」
+PT: ......Então quer dizer que fui eu que fiz isso?
+ST: ok
+
+@50 narracao id=6947 alinh=id
+JP: はぁ……ようやく信じてくれたか?
+EN: *sigh*... She's finally willing to believe me?
+HB: *suspiro*... Ela está finalmente disposta a＿acreditar em mim?
+ES: *suspiro*... ¿Finalmente está dispuesta a creerme?
+PT: Haa... finalmente ela acreditou?
+ST: ok
+
+@57 fala id=2018 locutor=桐乃 alinh=id
+JP: そんなわけないじゃん！
+EN: Kirino「As if!」
+HB: Kirino「Até parece!」
+ES: 「¡Como si!」
+PT: Claro que não!
+ST: ok
+
+@63 fala id=7488 locutor=京介 alinh=id
+JP: もう一度言う。これはおまえが作ったんだ
+EN: Kyousuke「I'll say it once more. This was made by you.」
+HB: Kyousuke「Vou dizer mais uma vez. Isso foi feito por você.」
+ES: 「Lo diré una vez más. Esto fue hecho por ti.」
+PT: Vou repetir. Foi você que fez isso.
+ST: ok
+
+@69 fala id=2019 locutor=桐乃 alinh=id
+JP: ないないない！　ありえないから！
+EN: Kirino「No, no, no! That's impossible!」
+HB: Kirino「Não não não! Isso é impossível!」
+ES: 「¡No, no, no! ¡Eso es imposible!」
+PT: Não, não, não! Impossível!
+ST: ok
+
+@71 fala id=7499 locutor=京介 alinh=id
+JP: お、おま……根拠もなく全否定ですか
+EN: Kyousuke「Y-You... Are you just going to completely deny it＿without any basis for it?」
+HB: Kyousuke「V-Você... Você vai simplesmente negar isso＿completamente sem nenhuma base para isso?」
+ES: 「¿T-Tú...? ¿Solo vas a negarlo por completo sin ninguna＿base para ello?」
+PT: V-você... nega tudo sem argumento nenhum, é?
+ST: ok
+
+@76 fala id=2020 locutor=桐乃 alinh=id
+JP: ……うっさいなー
+EN: Kirino「...How annoying...」
+HB: Kirino「...Que irritante...」
+ES: 「...Qué molesto...」
+PT: ......Que chato.
+ST: ok
+
+@79 fala id=7510 locutor=京介 alinh=id
+JP: 歌だっておまえの声だっただろ？　そこはどう説明すんだよ？
+EN: Kyousuke「The voice in the song belongs to you, right? How do＿you explain that?」
+HB: Kyousuke「A voz da música pertence a você, certo?＿Como você explica isso?」
+ES: 「La voz en la canción te pertenece,＿¿no? ¿Cómo explicas eso?」
+PT: A voz da música era sua, não era? Como você explica isso?
+ST: ok
+
+@83 fala id=2021 locutor=桐乃 alinh=id
+JP: 確かこういうのってさぁ、パソコンで編集とか合成とかできるんじゃなかったっけ？
+EN: Kirino「Although that's the case, isn't it possible to edit or＿synthesize voices on the computer?」
+HB: Kirino「Embora seja esse o caso, não é possível editar ou＿sintetizar vozes no computador?」
+ES: 「Aunque ese sea el caso, ¿no es posible editar o sintetizar＿voces en la computadora?」
+PT: Mas esse tipo de coisa dá pra editar ou sintetizar no computador, não dá?
+ST: ok
+
+@88 fala id=2022 locutor=桐乃 alinh=id
+JP: 詐欺師とか誘拐犯がよく使う手らしいじゃん？
+EN: Kirino「Isn't this the kind of method that swindlers and＿kidnappers often use?」
+HB: Kirino「Não é este o tipo de método que os vigaristas e＿sequestradores costumam usar?」
+ES: 「¿No es este el tipo de método que los estafadores＿y secuestradores suelen usar?」
+PT: Dizem que é um truque que golpista e sequestrador usa muito, né?
+ST: ok
+
+@91 fala id=7521 locutor=京介 alinh=id
+JP: 俺を犯罪者みたいに言うんじゃねえ！
+EN: Kyousuke「Don't say it like I'm a criminal!」
+HB: Kyousuke「Não diga isso como se eu fosse um criminoso!」
+ES: 「¡No lo digas como si yo fuera un criminal!」
+PT: Não fala como se eu fosse um criminoso!
+ST: ok
+
+@95 fala id=2023 locutor=桐乃 alinh=id
+JP: じゃあ犯罪者じゃないって証拠出して、ほら
+EN: Kirino「Then quickly produce the evidence that proves＿that you're not a criminal. Come on.」
+HB: Kirino「Em seguida, apresente rapidamente as evidências＿que provam que você não é um criminoso. Vamos.」
+ES: 「Entonces produce rápidamente la evidencia que pruebe＿que no eres un criminal. Vamos.」
+PT: Então mostra a prova de que não é criminoso, vai.
+ST: ok
+
+@96 fala id=7532 locutor=京介 alinh=id
+JP: そんなもんはない。なら逆に聞くけど、俺が偽造したって証拠はどこにあんだよ
+EN: Kyousuke「There isn't such a thing. Then, let me ask you＿instead, why would I forge evidence?」
+HB: Kyousuke「Não existe tal coisa. Então, deixe-me perguntar,＿por que eu falsificaria evidências?」
+ES: 「No existe tal cosa. Entonces, déjame preguntarte en＿su lugar, ¿por qué forjaría evidencia?」
+PT: Não existe prova disso. Então eu é que pergunto: cadê a prova de que eu falsifiquei?
+NT: EN errou; JP: 俺が偽造したって証拠はどこにある = cadê a prova de que eu falsifiquei.
+ST: ok
+
+@100 fala id=2024 locutor=桐乃 alinh=id
+JP: は？　屁理屈とかマジうざいんですけど？
+EN: Kirino「Huh? It's really gross to argue for argument's sake,＿you know?」
+HB: Kirino「Hã? É muito nojento discutir só por argumentar,＿sabe?」
+ES: 「¿Huh? Es realmente asqueroso＿discutir por discutir, ¿sabes?」
+PT: Hã? Essa enrolação é um saco, sabia?
+ST: ok
+
+@101 fala id=7543 locutor=京介 alinh=id
+JP: 屁理屈言ってんのはおまえの方だろうがぁぁ！
+EN: Kyousuke「It's you that's arguing for argument's sake!」
+HB: Kyousuke「É você que está discutindo por causa do argumento!」
+ES: 「¡Eres tú la que está discutiendo por discutir!」
+PT: Quem tá enrolando é vocêêê!
+ST: ok
+
+@105 fala id=7554 locutor=京介 alinh=id
+JP: おまえマジで言ってんの？　俺がそんなスキル持ってるはずないじゃん
+EN: Kyousuke「Are you for real? There's no way I could possess＿such skills.」
+HB: Kyousuke「Você é de verdade? Não há como eu possuir tais＿habilidades.」
+ES: 「¿Hablas en serio? No hay forma de que pueda poseer tales＿habilidades.」
+PT: Tá falando sério? Não tem como eu ter essa habilidade.
+ST: ok
+
+@108 fala id=2025 locutor=桐乃 alinh=id
+JP: だってさぁ、オタクってそういうの得意そうじゃん？
+EN: Kirino「But, aren't otakus experts in that field?」
+HB: Kirino「Mas, os otakus não são especialistas nessa área?」
+ES: 「Pero, ¿no son los otakus expertos en ese campo?」
+PT: Mas otaku parece ser bom nessas coisas, né?
+ST: ok
+
+@109 fala id=7565 locutor=京介 alinh=id
+JP: オタクにだって色々なやつがいるんだよ。つか、俺がオタクだとう！？
+EN: Kyousuke「There are also many types of otakus. Wait, are you＿saying I'm an otaku now?!」
+HB: Kyousuke「Existem também muitos tipos de otakus. Espere,＿você está dizendo que eu sou um otaku agora?!」
+ES: 「También hay muchos tipos de otakus. Espera, ¡¿estás＿diciendo que soy un otaku ahora?!」
+PT: Tem otaku de todo tipo. Aliás, peraí, eu, otaku!?
+ST: ok
+
+@114 fala id=2026 locutor=桐乃 alinh=id
+JP: うわー……いまさらオタクじゃないって？　手遅れだっつーの
+EN: Kirino「Whoa～... Now you're saying you're not one? That's＿too late.」
+HB: Kirino「Nossa～... Agora você está dizendo que não é um?＿Já é tarde demais.」
+ES: 「Whoa～... ¿Ahora dices que no lo eres? Eso es demasiado＿tarde.」
+PT: Nossa... agora vai dizer que não é otaku? Tarde demais.
+ST: ok
+
+@116 narracao id=6948 alinh=id
+JP: 俺がオタクだったら、全国津々浦々、ガチオタの皆様に申し訳ねー！
+EN: If I were an otaku, that would be rude to the real＿otakus all over the country!
+HB: Se eu fosse um otaku, isso seria rude com os＿verdadeiros otakus de todo o país!
+ES: ¡Si yo fuera un otaku, eso sería una grosería con los otakus＿reales de todo el país!
+PT: Se eu fosse otaku, ia ser uma ofensa aos otakus de verdade do Japão inteiro!
+NT: 全国津々浦々 = de todos os cantos do país.
+ST: ok
+
+@117 fala id=7576 locutor=京介 alinh=id
+JP: そもそも、俺は自分のパソコン持ってねえんだぞ。どうやってこんな音源を作れるっていうんだよ？
+EN: Kyousuke「Besides, I don't have my own computer. How am I＿supposed to create these sounds?」
+HB: Kyousuke「Além disso, eu não tenho meu próprio computador.＿Como poderia criar estes sons?」
+ES: 「Además, no tengo mi propia computadora. ¿Cómo＿se supone que creo estos sonidos?」
+PT: Pra começar, eu nem tenho computador. Como é que eu ia fazer uma faixa dessas?
+ST: ok
+
+@120 fala id=2027 locutor=桐乃 alinh=id
+JP: そんなの、あたしが知るわけないじゃん
+EN: Kirino「How am I supposed to know about that?」
+HB: Kirino「Como vou saber disso?」
+ES: 「¿Cómo se supone que yo sé eso?」
+PT: E eu é que vou saber?
+ST: ok
+
+@126 fala id=2028 locutor=桐乃 alinh=id
+JP: っていうかさ、本気で、あたしがこんな曲作ったって言ってんの？
+EN: Kirino「Rather, are you seriously saying that I'm the one＿who made this song?」
+HB: Kirino「Em vez disso, você está realmente dizendo que fui＿eu quem fez essa música?」
+ES: 「Más bien, ¿estás diciendo seriamente que yo soy la＿que hizo esta canción?」
+PT: Aliás, você tá dizendo a sério que fui eu que fiz essa música?
+ST: ok
+
+@131 fala id=2029 locutor=桐乃 alinh=id
+JP: だとしたらマジ引くんですけど？
+EN: Kirino「If so, I'm not going to be able to take you seriously,＿you know?」
+HB: Kirino「Se sim, não vou conseguir te levar a sério, sabe?」
+ES: 「Si es así, no voy a poder tomarte en serio, ¿sabes?」
+PT: Se for, me dá até arrepio, sério.
+ST: ok
+
+@134 fala id=7587 locutor=京介 alinh=id
+JP: なに言ってんだ！？　自分の趣味を棚に上げやがって……！
+EN: Kyousuke「What are you saying?! Playing innocent when it＿comes to your own hobby...!」
+HB: Kyousuke「O que você está dizendo?! Bancando-se de inocente＿quando se trata de seu próprio hobby...!」
+ES: 「¡¿Qué estás diciendo?! ¡Haciéndote la inocente cuando＿se trata de tu propia afición...!」
+PT: Que história é essa?! Fingindo que o hobby não é seu...!
+ST: ok
+
+@138 fala id=2030 locutor=桐乃 alinh=id
+JP: は？　趣味って？
+EN: Kirino「Huh? What hobby?」
+HB: Kirino「Hã? Que hobby?」
+ES: 「¿Huh? ¿Qué afición?」
+PT: Hã? Que hobby?
+ST: ok
+
+@139 fala id=7598 locutor=京介 alinh=id
+JP: だから、おまえの部屋に隠してあった数々のオタクグッズだよ。この曲だって、その延長線だっつーの
+EN: Kyousuke「Like I've said, you have many otaku goods that＿you've hidden inside your room. This song too is an＿extension of your hobby.」
+HB: Kyousuke「Como já disse, você tem muitos mercadorias otaku＿que você escondeu dentro do seu quarto. Esta canção＿também é uma extensão do seu hobby.」
+ES: 「Como he dicho, tienes muchos artículos otaku que has＿escondido dentro de tu habitación. Esta canción también es＿una extensión de tu afición.」
+PT: Tô falando dos montes de produtos otaku escondidos no seu quarto. Essa música é a continuação disso.
+ST: ok
+
+@140 fala id=7609 locutor=京介 alinh=id
+JP: まさか、わざと誤魔化してんじゃねえだろうな？
+EN: Kyousuke「Could it be that you're acting dumb on purpose?」
+HB: Kyousuke「Será que você está agindo como um idiota de＿propósito?」
+ES: 「¿Podría ser que te estás haciendo la tonta a propósito?」
+PT: Não vai me dizer que tá se fazendo de desentendida de propósito?
+ST: ok
+
+@144 fala id=7620 locutor=京介 alinh=id
+JP: 俺はそのコメントにどん引きだっての……
+EN: Kyousuke「Your comments are making me shrink away...」
+HB: Kyousuke「Fiquei abismado com esse comentário...」
+ES: 「Tus comentarios me están haciendo encogerme...」
+PT: Eu é que fico chocado com esse comentário...
+ST: ok
+
+@148 fala id=2031 locutor=桐乃 alinh=id
+JP: は、なに？　あたし間違ってる事言った？
+EN: Kirino「Huh, what? Have I said anything wrong?」
+HB: Kirino「Hã, O quê? Eu disse algo errado?」
+ES: 「¿Huh, qué? ¿He dicho algo mal?」
+PT: Hã, que foi? Eu falei alguma coisa errada?
+ST: ok
+
+@149 fala id=7631 locutor=京介 alinh=id
+JP: 開き直んな。言っとくけど、俺はマジで嘘ついてねえからな。誓ってもいい
+EN: Kyousuke「Don't be so defiant. I'm telling you, I'm really not＿lying. I'll even take an oath.」
+HB: Kyousuke「Não seja tão exigente. Estou lhe dizendo, eu＿realmente não estou mentindo. Vou até fazer um＿juramento.」
+ES: 「No seas tan desafiante. Te digo, de verdad no estoy＿mintiendo. Incluso haré un juramento.」
+PT: Não vem bancar a cara de pau. Já vou avisando: eu não tô mentindo. Posso até jurar.
+ST: ok
+
+@152 fala id=2032 locutor=桐乃 alinh=id
+JP: じゃあ、嘘だったら死んでよ
+EN: Kirino「Then, if you're lying, die.」
+HB: Kirino「Então, se estiver mentindo, morra.」
+ES: 「Entonces, si estás mintiendo, muere.」
+PT: Então, se for mentira, morre.
+ST: ok
+
+@153 fala id=7642 locutor=京介 alinh=id
+JP: ……別に構わねえよ。それでおまえの記憶戻るなら
+EN: Kyousuke「...I don't mind. If you can recover your memories＿that way.」
+HB: Kyousuke「...Eu não me importo. Se você puder recuperar＿suas memórias dessa maneira.」
+ES: 「...No me importa. Si puedes recuperar tus recuerdos de esa＿manera.」
+PT: ......Tudo bem. Se isso fizer você recuperar a memória.
+ST: ok
+
+@157 fala id=2033 locutor=桐乃 alinh=id
+JP: なっ！？
+EN: Kirino「Wha-?!」
+HB: Kirino「O que-?!」
+ES: 「¡¿Qué-?!」
+PT: Q-quê!?
+ST: ok
+
+@160 fala id=7653 locutor=京介 alinh=id
+JP: いい加減、認めろって！　これは確かにおまえの作った曲なんだよ！
+EN: Kyousuke「Just acknowledge it already! This song really was＿composed by you!」
+HB: Kyousuke「Basta reconhecê-la já! Esta canção foi realmente＿composta por você!」
+ES: 「¡Solo reconócelo ya! ¡Esta canción de verdad fue compuesta＿por ti!」
+PT: Admite logo! Essa música foi feita por você, sim!
+ST: ok
+
+@167 fala id=2034 locutor=桐乃 alinh=id
+JP: だーかーらー、こんなの記憶にないって言ってるでしょ！
+EN: Kirino「Like～I～said, didn't I say that I don't remember＿anything about this!」
+HB: Kirino「Como～Eu～disse, eu não disse que não me lembro de＿nada sobre isso!」
+ES: 「¡Co～mo～di～je, no dije＿que no recuerdo nada sobre esto!」
+PT: Já~ fa~lei~, eu não tenho lembrança nenhuma disso!
+ST: ok
+
+@170 fala id=7664 locutor=京介 alinh=id
+JP: いい加減思い出してくれよ！　確かに記憶にあるはずなんだ！　おまえはこの歌がすげー気に入ってたんだよ！
+EN: Kyousuke「Just remember it already! You definitely should be＿able to remember it! You really liked this song!」
+HB: Kyousuke「Basta se lembrar disso! Você definitivamente deve＿ser capaz de lembrar-se disso! Você gostou muito＿desta música!」
+ES: 「¡Solo recuérdalo ya! ¡Definitivamente deberías poder＿recordarlo! ¡De verdad te gustaba esta canción!」
+PT: Lembra logo! Tem que estar na sua memória! Você gostava demais dessa música!
+ST: ok
+
+@175 fala id=2035 locutor=桐乃 alinh=id
+JP: あんたこそ、もういい加減にしてくんない？
+EN: Kirino「You too, isn't it about time you cut it out?」
+HB: Kirino「Você também, não é hora de parar com isso?」
+ES: 「Tú también, ¿no es hora de que lo dejes?」
+PT: Você é que podia parar com isso, não?
+ST: ok
+
+@179 fala id=2036 locutor=桐乃 alinh=id
+JP: どんだけ否定しても、しつこく食い下がってきてさ！
+EN: Kirino「No matter how much I deny it, you're just＿persistently hanging on to it.」
+HB: Kirino「Não importa o quanto eu negue, você está＿persistentemente se agarrando a isso.」
+ES: 「No importa cuánto lo niegue, solo te aferras a ello＿persistentemente.」
+PT: Por mais que eu negue, você fica insistindo e insistindo!
+ST: ok
+
+@183 fala id=2037 locutor=桐乃 alinh=id
+JP: これじゃ、まるで洗脳されてるみたいじゃん！
+EN: Kirino「It's like you're brainwashing me!」
+HB: Kirino「É como se você estivesse fazendo uma lavagem＿cerebral em mim!」
+ES: 「¡Es como si me estuvieras lavando el cerebro!」
+PT: Assim parece até que você tá tentando me fazer lavagem cerebral!
+ST: ok
+
+@186 fala id=12010 locutor=京介 alinh=id
+JP: え！？　え？！
+EN: Kyousuke「Eh?! EH?!」
+HB: Kyousuke「Eh?! EH?!」
+ES: 「¡¿Eh?! ¡¿EH?!」
+PT: Hã!? Hã?!
+ST: ok
+
+@190 fala id=7675 locutor=京介 alinh=id
+JP: せ、洗脳っておまえ……
+EN: Kyousuke「Y-You actually mentioned brainwashing...」
+HB: Kyousuke「V-Você realmente mencionou lavagem cerebral...」
+ES: 「T-Tú de hecho mencionaste lavado de cerebro...」
+PT: L-lavagem cerebral, você...
+ST: ok
+
+@195 fala id=7686 locutor=京介 alinh=id
+JP: ……おまえふざけんなよ
+EN: Kyousuke「...Stop joking with me.」
+HB: Kyousuke「...Pare de brincar comigo.」
+ES: 「...Deja de bromear conmigo.」
+PT: ......Para de brincadeira.
+ST: ok
+
+@200 fala id=2038 locutor=桐乃 alinh=id
+JP: あんたこそ、ふざけないでよ。さっきからネチネチネチネチ……
+EN: Kirino「You too, stop joking with me. You've been babbling＿persistently since earlier on...」
+HB: Kirino「Você também, pare de brincar comigo. Você tem＿balbuciado persistentemente desde antes...」
+ES: 「Tú también, deja de bromear conmigo. Has estado＿balbuceando persistentemente desde hace rato...」
+PT: Você é que tem que parar de brincadeira. Desde agora há pouco, fica nessa ladainha, ladainha...
+ST: ok
+
+@203 fala id=2039 locutor=桐乃 alinh=id
+JP: あーもー……ムカつく！！
+EN: Kirino「Ah geez...This is so irritating!」
+HB: Kirino「Ah nossa... Isso é tão irritante!」
+ES: 「Ah Dios...¡Esto es tan irritante!」
+PT: Aaah... que raiva!!
+ST: ok
+
+@210 fala id=2040 locutor=桐乃 alinh=id
+JP: こ、言葉だけならなんとだって言えるじゃん……
+EN: Kirino「Y-you're just all empty talk...」
+HB: Kirino「V-você é só conversa fiada...」
+ES: 「S-solo eres pura charla vacía...」
+PT: F-falar, qualquer um fala...
+ST: ok
+
+@216 fala id=2041 locutor=桐乃 alinh=id
+JP: とにかく、あたしはあんな曲作った覚えないから！
+EN: Kirino「In any case, I don't remember making a song like＿this!」
+HB: Kirino「De qualquer forma, não me lembro de ter feito＿uma música assim!」
+ES: 「En cualquier caso, ¡no recuerdo haber hecho una canción＿como esta!」
+PT: Enfim, eu não me lembro de ter feito uma música dessas!
+ST: ok
+
+@219 fala id=7697 locutor=京介 alinh=id
+JP: ……本気か？　こんなあからさまな証拠を前にして、おまえはまだ否定するっていうのか？
+EN: Kyousuke「...Are you serious? You're still denying it even with＿such direct proof right in front of you?」
+HB: Kyousuke「...Você está falando sério? Você ainda está negando＿mesmo com essa prova direta bem na sua frente?」
+ES: 「...¿Hablas en serio? ¿Todavía lo niegas incluso con＿una prueba tan directa frente a ti?」
+PT: ......Tá falando sério? Com uma prova tão óbvia na sua frente, ainda vai negar?
+ST: ok
+
+@223 fala id=2042 locutor=桐乃 alinh=id
+JP: 何度も言わせんな。つか本気とかマジとか言い飽きたし、聞き飽きたから
+EN: Kirino「Don't make me keep repeating myself. Rather, I'm＿tired of having to tell you I'm being honest, but still＿having to listen to you.」
+HB: Kirino「Não me obrigue a continuar me repetindo. Pelo＿contrário, estou cansada de ter que lhe dizer que＿estou sendo honesta, mas ainda tenho que ouvi-lo.」
+ES: 「No me hagas seguir repitiéndome. Más bien, estoy cansada＿de tener que decirte que soy honesta, pero aún así tener＿que escucharte.」
+PT: Não me faz repetir. Aliás, já cansei de dizer e de ouvir "sério" e "de verdade".
+ST: ok

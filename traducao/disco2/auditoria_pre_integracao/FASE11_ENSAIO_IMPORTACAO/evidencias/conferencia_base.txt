@@ -1,0 +1,20 @@
+OK    consolidado: SHA-256 = o registrado na verificação da recuperação — e993ec59e247bbe392fcdb74c34058b641514ab33b868c59f668ca86791efa15
+OK    consolidado: 2.610 linhas, sem chave duplicada — 2610 linhas; duplicadas []
+OK    consolidado: nenhum PT vazio — 0
+OK    base F10: cada cena = hash registrado no build da Fase 10 — 269 cenas; diferentes []
+OK    base F10 × oficial: só as 6 cenas do patch das 7 diferem — ['_GSEN_0003A', '_GSEN_0013T', '_GSEN_0022A', '_GSEN_0023A', '_GSEN_0025A', '_GSEN_0027E']
+OK    consolidado: todas as chaves existem nas cenas (nenhuma ausente) — []
+OK    consolidado: JP = JP do arquivo de cena (nenhuma chave deslocada) — []
+OK    consolidado: JP = texto do bloco no OBJ JP original — []
+OK    43: 43 chaves distintas, todas no consolidado — 43
+OK    43: são exatamente as chaves do consolidado com PT na base F10 — com PT 43; fora das 43 []
+OK    43: idem no oficial — 43
+OK    7: chaves distintas e todas dentro das 43 — [('_GSEN_0003A', 69), ('_GSEN_0013T', 124), ('_GSEN_0022A', 28), ('_GSEN_0023A', 77), ('_GSEN_0025A', 156), ('_GSEN_0027E', 13), ('_GSEN_0027E', 15)]
+OK    7: na base F10, PT = texto completo restaurado — []
+OK    7: no oficial, PT = o texto truncado (patch ainda não aplicado) — []
+OK    7: consolidado (cópia restaurada) = texto completo — []
+OK    43: PT da base F10 = PT da cópia restaurada — []
+OK    2.567: chaves do consolidado sem PT na base F10 — 2567
+OK    2.567 = todas as unidades sem PT nas cenas (nenhuma unidade sem PT fora do consolidado) — sem PT nas cenas: 2567; fora do consolidado: []
+OK    partição: 43 + 2.567 = 2.610, sem sobreposição
+RESULTADO: OK

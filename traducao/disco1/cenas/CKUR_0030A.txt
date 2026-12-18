@@ -1,0 +1,146 @@
+# CENA CKUR_0030A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・フライパンと魚
+EN: Kuroneko Route · The Frying Pan and the Fish
+HB: Rota Kuroneko · A Frigideira e o Peixe
+ES: Ruta de Kuroneko · El Sartén Y El Pescado
+PT: Rota Kuroneko · A frigideira e o peixe
+ST: ok
+
+@8 narracao id=7485 alinh=id
+JP: そんでもって、放課後の帰り道
+EN: And so, on the way home after school.
+HB: E assim, a caminho de casa depois da escola.
+ES: Y así, de camino a casa después de la escuela.
+PT: E aí, no caminho de volta depois da aula.
+ST: ok
+
+@20 fala id=15796 locutor=麻奈実 alinh=id
+JP: きょうちゃん、黒猫さんにお土産渡せたの？
+EN: Manami「Kyou-chan, did you give that souvenir to＿Kuroneko-san?」
+HB: Manami「Kyou-chan, você deu aquele souvenir a＿Kuroneko-san?」
+ES: 「Kyou-chan, ¿le diste ese recuerdo a Kuroneko-san?」
+PT: Kyou-chan, conseguiu entregar a lembrancinha pra Kuroneko-san?
+ST: ok
+
+@21 fala id=10924 locutor=京介 alinh=id
+JP: まだ
+EN: Kyousuke「Not yet.」
+HB: Kyousuke「Ainda não.」
+ES: 「Todavía no.」
+PT: Ainda não.
+ST: ok
+
+@30 fala id=15797 locutor=麻奈実 alinh=id
+JP: もう、駄目じゃない。明日からお休みだよ？
+EN: Manami「Geez, that won't do. Holidays start tomorrow, you＿know?」
+HB: Manami「Nossa, assim não dá. As férias começam amanhã,＿sabe?」
+ES: 「Dios, eso no servirá. Las vacaciones empiezan mañana,＿¿sabes?」
+PT: Poxa, assim não dá. Amanhã começa o feriado, sabia?
+ST: ok
+
+@31 fala id=10925 locutor=京介 alinh=id
+JP: そのへん歩いてねえかな、あいつ
+EN: Kyousuke「I wonder if she usually passes through here...」
+HB: Kyousuke「Será que ela costuma passar por aqui...」
+ES: 「Me pregunto si suele pasar por aquí...」
+PT: Será que ela não tá andando por aqui?
+ST: ok
+
+@37 fala id=15798 locutor=麻奈実 alinh=id
+JP: あっ……きょうちゃん、いたよ、黒猫さん
+EN: Manami「Ah... Kyou-chan, there she is, Kuroneko-san!」
+HB: Manami「Ah... Kyou-chan, aí está ela, Kuroneko-san!」
+ES: 「Ah... Kyou-chan, ahí está, ¡Kuroneko-san!」
+PT: Ah... Kyou-chan, olha ela lá, a Kuroneko-san.
+ST: ok
+
+@46 fala id=15799 locutor=麻奈実 alinh=id
+JP: ほら、あそこ。少し遠いけど、あれ、黒猫さんだよね？
+EN: Manami「Look, over there. It's a little far but that's＿Kuroneko-san, right?」
+HB: Manami「Veja, ali. É um pouco longe, mas aquela é＿Kuroneko-san, certo?」
+ES: 「Mira, allá. Está un poco lejos pero esa es Kuroneko-san,＿¿no?」
+PT: Olha, ali. Tá meio longe, mas aquela é a Kuroneko-san, né?
+ST: ok
+
+@47 fala id=10926 locutor=京介 alinh=id
+JP: お、ほんとだ
+EN: Kyousuke「Oh, you're right.」
+HB: Kyousuke「Ah, você está certa.」
+ES: 「Oh, tienes razón.」
+PT: Opa, é mesmo.
+ST: ok
+
+@56 fala id=15800 locutor=麻奈実 alinh=id
+JP: きょうちゃん、ほら
+EN: Manami「Go on, Kyou-chan.」
+HB: Manami「Vá em frente, Kyou-chan.」
+ES: 「Ve, Kyou-chan.」
+PT: Vai, Kyou-chan.
+ST: ok
+
+@57 fala id=10927 locutor=京介 alinh=id
+JP: わ、わかってるよ
+EN: Kyousuke「I-I get it.」
+HB: Kyousuke「Entendido.」
+ES: 「Y-Ya voy.」
+PT: T-tá, já sei.
+ST: ok
+
+@70 fala id=10928 locutor=京介 alinh=id
+JP: お～い、黒猫っ
+EN: Kyousuke「Hey～, Kuroneko!」
+HB: Kyousuke「Ei～, Kuroneko!」
+ES: 「¡Oye～, Kuroneko!」
+PT: Eeei, Kuroneko!
+ST: ok
+
+@76 fala id=4056 locutor=黒猫 alinh=id
+JP: ……先輩？
+EN: Kuroneko「...Senpai?」
+HB: Kuroneko「...Senpai?」
+ES: 「...¿Senpai?」
+PT: ......Senpai?
+ST: ok
+
+@77 fala id=10929 locutor=京介 alinh=id
+JP: はぁ、はぁ……よう
+EN: Kyousuke「*panting*... Yo.」
+HB: Kyousuke「*ofegante* ... Oi.」
+ES: 「*jadeando*... Hola.」
+PT: Haa, haa... e aí.
+ST: ok
+
+@83 fala id=4057 locutor=黒猫 alinh=id
+JP: ……わざわざ、私を追いかけてきたの？
+EN: Kuroneko「...Were you going out of your way to run after me?」
+HB: Kuroneko「...Você saiu do seu caminho para correr atrás de＿mim?」
+ES: 「...¿Estabas yendo fuera de tu camino para correr detrás＿de mí?」
+PT: ......Você veio correndo atrás de mim só pra isso?
+ST: ok
+
+@84 fala id=10930 locutor=京介 alinh=id
+JP: まあな
+EN: Kyousuke「Well, yeah.」
+HB: Kyousuke「Bem, sim.」
+ES: 「Bueno, sí.」
+PT: Pois é.
+ST: ok
+
+@90 fala id=4058 locutor=黒猫 alinh=id
+JP: そ、そう……
+EN: Kuroneko「I-I see...」
+HB: Kuroneko「Entendo...」
+ES: 「Y-Ya veo...」
+PT: A-ah, é...
+ST: ok
+
+@96 fala id=4059 locutor=黒猫 alinh=id
+JP: それで、なんの用かしら？
+EN: Kuroneko「So then, what is it you need of me?」
+HB: Kuroneko「Então, o que você precisa de mim?」
+ES: 「Entonces, ¿qué es lo que necesitas de mí?」
+PT: E então, o que deseja?
+ST: ok

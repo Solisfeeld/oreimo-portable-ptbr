@@ -1,0 +1,534 @@
+# CENA EMAN_0050G
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 麻奈実編・お風呂あそび
+EN: Manami Route ・ Bathtime Fun
+HB: Rota Manami ・ Diversão na hora do banho
+ES: Ruta de Manami · Diversión En El Baño
+PT: Rota Manami · Brincadeiras no banho
+ST: ok
+
+@13 fala id=12297 locutor=京介 alinh=id
+JP: はあ……なんか今日はやけに長げー一日だったな
+EN: Kyousuke「*sigh*... Today sure was an awfully long day.」
+HB: Kyousuke「*suspiro*... Hoje com certeza foi um dia＿terrivelmente longo.」
+ES: 「*suspiro*... Hoy sí que fue un día terriblemente largo.」
+PT: Haa... hoje foi um dia comprido demais.
+ST: ok
+
+@14 narracao id=8881 alinh=id
+JP: 麻奈実のヘンな態度、とか。黒猫の思わせぶりな言葉とか
+EN: Manami's weird behavior, Kuroneko's＿thought-provoking words...
+HB: O comportamento estranho de Manami, as palavras＿instigantes de Kuroneko...
+ES: El comportamiento raro de Manami, las palabras＿provocadoras de Kuroneko...
+PT: O jeito estranho da Manami. As palavras cheias de mistério da Kuroneko.
+ST: ok
+
+@15 fala id=12298 locutor=京介 alinh=id
+JP: 別にさ……そういうの、焦らなくてもいいのに
+EN: Kyousuke「Oh well, I'm not in any rush...」
+HB: Kyousuke「Oh Bem, não estou com pressa...」
+ES: 「Oh bueno, no tengo prisa...」
+PT: Sei lá... não precisava ter pressa com essas coisas.
+ST: ok
+
+@16 narracao id=8882 alinh=id
+JP: 黒猫に言われたからってワケじゃないけど──さ
+EN: It's not like it has anything to do with the fact that＿Kuroneko said it...
+HB: Não é como se tivesse algo a ver com o fato de＿Kuroneko ter dito isso...
+ES: No es como si tuviera algo que ver con el hecho de＿que Kuroneko lo dijo...
+PT: Não que seja por causa do que a Kuroneko disse, mas—
+ST: ok
+
+@17 narracao id=8883 alinh=id
+JP: 麻奈実とは、ずっと一緒だったんだし、……これからも一緒なワケなんだし
+EN: As for Manami, we've always been together, and it's＿to be expected that we'll stay together from now on＿as well...
+HB: Quanto a Manami, sempre estivemos juntos, e é de＿se esperar que continuemos juntos de agora em＿diante também...
+ES: En cuanto a Manami, siempre hemos estado juntos, y es de＿esperarse que sigamos juntos de ahora en adelante también...
+PT: com a Manami, a gente sempre esteve junto... e vai continuar junto daqui pra frente.
+ST: ok
+
+@18 narracao id=8884 alinh=id
+JP: 焦ってもしゃーねよな。麻奈実もホントはそう思ってるんじゃ……
+EN: No need to rush, right...? Manami thinks so too...
+HB: Não preciso se apressar, certo...? Manami também＿pensa assim...
+ES: No hay necesidad de apresurarse, ¿verdad...? Manami＿también piensa así...
+PT: Não adianta ter pressa. A Manami, no fundo, também deve pensar assim...
+ST: ok
+
+@19 narracao id=8885 alinh=id
+JP: ……違うのか？
+EN: ...Or does she?
+HB: ...Ou ela?
+ES: ...¿O no?
+PT: ......Ou não?
+ST: ok
+
+@20 fala id=12299 locutor=京介 alinh=id
+JP: って、あーもうワケわかんねえ。とりあえず風呂でさっぱりするか！
+EN: Kyousuke「Gaah, I can't make any sense of it. Anyway, time to＿take a bath and clear my head!」
+HB: Kyousuke「Gaah, Eu não consigo entender isso. Enfim,＿hora de tomar um banho e clarear a cabeça!」
+ES: 「Gaah, no puedo darle sentido a esto. De todos modos,＿¡hora de tomar un baño y despejar mi cabeza!」
+PT: Ah, que droga, não tô entendendo nada. Por ora, vou me refrescar no banho!
+ST: ok
+
+@34 fala id=12300 locutor=京介 alinh=id
+JP: くぅ～！！　やっぱ風呂はいいねえ
+EN: Kyousuke「Fuaaaaah!! Baths sure are nice!」
+HB: Kyousuke「Fuaaaaah!! Banhos com certeza são bons!」
+ES: 「¡Fuaaaaah!! ¡Los baños son tan agradables!」
+PT: Kuuu～!! Banho é bom demais.
+ST: ok
+
+@35 narracao id=8886 alinh=id
+JP: 熱くもなく、温くもなくベストな湯加減だ
+EN: Not too hot, not even warm, but the water feels just＿right!
+HB: Não muito quente, nem mesmo morno, mas a água＿parece perfeita!
+ES: Ni muy caliente, ni siquiera tibia, pero el agua se siente＿perfecta!
+PT: Nem quente, nem morno: a temperatura perfeita.
+ST: ok
+
+@36 narracao id=8887 alinh=id
+JP: ああ、マジ日本人で良かったぜ……
+EN: Aaaaaah, I sure am glad to be Japanese...!
+HB: Aaaaaaah, com certeza estou feliz por ser＿japonês...!
+ES: Aaaaaah, ¡qué suerte ser japonés...!
+PT: Ah, que bom ter nascido japonês...
+ST: ok
+
+@37 narracao id=8888 alinh=id
+JP: こうしてると、さっきまで頭の中をぐるぐる回ってた悩み事がさっぱり流れていく
+EN: Right now, all my worries from earlier are just＿drifting away...
+HB: Agora, todas as minhas preocupações de antes＿estão se afastando...
+ES: Ahora mismo, todas mis preocupaciones de antes＿simplemente se están desvaneciendo...
+PT: Assim, as preocupações que tavam girando na minha cabeça vão escorrendo embora.
+ST: ok
+
+@38 fala id=12301 locutor=京介 alinh=id
+JP: ……麻奈実も……
+EN: Kyousuke「Manami too...」
+HB: Kyousuke「Manami também...」
+ES: 「Manami también...」
+PT: ......A Manami também...
+ST: ok
+
+@39 fala id=12302 locutor=京介 alinh=id
+JP: 麻奈実も、今頃風呂でも入ってるかな
+EN: Kyousuke「Manami's probably entering her bath right now too.」
+HB: Kyousuke「Manami provavelmente está entrando no banho＿agora também.」
+ES: 「Manami probablemente está entrando a su baño justo＿ahora también.」
+PT: Será que a Manami também tá tomando banho agora?
+ST: ok
+
+@40 narracao id=8889 alinh=id
+JP: こうやって湯船につかって、ほっこりして……んで、俺と同じように、さっぱりしてたらいいんだけどさ
+EN: Soaking in the bathtub, getting rid of stress... I hope＿she can relax and clear her head like I am...
+HB: Mergulhar na banheira, livrar-se do stress...＿Espero que ela possa relaxar e limpar a cabeça＿como eu estou.
+ES: Sumergiéndose en la bañera, deshaciéndose del estrés...＿Espero que pueda relajarse y despejar su mente como yo...
+PT: Mergulhada na banheira, relaxando... tomara que ela também esteja se refrescando, como eu.
+ST: ok
+
+@41 fala id=12303 locutor=京介 alinh=id
+JP: ……はあ
+EN: Kyousuke「Haaaa...」
+HB: Kyousuke「Haaaa...」
+ES: 「Haaaa...」
+PT: ......Haa.
+NT: reaproveitado de EMAN_0015A@102
+ST: ok
+
+@42 narracao id=8891 alinh=id
+JP: 今日の麻奈実、ほんっとどうしたんだろーな……
+EN: Really, what was up with Manami today...
+HB: Sério, o que estava acontecendo com Manami hoje...
+ES: En serio, ¿qué pasaba con Manami hoy...
+PT: O que será que deu na Manami hoje...
+ST: ok
+
+@45 fala id=12304 locutor=京介 alinh=id
+JP: ……ん？
+EN: Kyousuke「Hmm?」
+HB: Kyousuke「Hmm?」
+ES: 「¿Hmm?」
+PT: ......Hm?
+NT: reaproveitado de BKIR_0130G@26
+ST: ok
+
+@50 fala id=16257 locutor=麻奈実 alinh=id
+JP: きょうちゃん、お湯加減はどう？
+EN: Manami「Kyou-chan, how's the water?」
+HB: Manami「Kyou-chan, como está a água?」
+ES: 「Kyou-chan, ¿cómo está el agua?」
+PT: Kyou-chan, como tá a temperatura da água?
+NT: Cena de sonho (revelado no @101).
+ST: ok
+
+@51 fala id=12305 locutor=京介 alinh=id
+JP: は、はああ！？
+EN: Kyousuke「Hu-HUUUH!?」
+HB: Kyousuke「Hu-HUUUH!?」
+ES: 「¿¡Hu-HUUUH!?」
+PT: H-hããã!?
+ST: ok
+
+@52 fala id=16258 locutor=麻奈実 alinh=id
+JP: 熱いかな？
+EN: Manami「Is it too hot?」
+HB: Manami「Está muito quente?」
+ES: 「¿Está demasiado caliente?」
+PT: Tá quente demais?
+ST: ok
+
+@53 fala id=12306 locutor=京介 alinh=id
+JP: いや、ちょうどいい……じゃなくて！！
+EN: Kyousuke「No, it's quite good... That's not the point!」
+HB: Kyousuke「Não, está muito boa... Não é esse o ponto!」
+ES: 「No, está bastante bien... ¡Ese no es el punto!」
+PT: Não, tá ótima... não é isso!!
+ST: ok
+
+@54 fala id=12307 locutor=京介 alinh=id
+JP: ど、どうしておまえがいるんだ！？
+EN: Kyousuke「W-Why are you here?!」
+HB: Kyousuke「P-Por quê você está aqui?!」
+ES: 「¿¡P-Por qué estás aquí?!」
+PT: P-por que você tá aqui!?
+ST: ok
+
+@55 fala id=16259 locutor=麻奈実 alinh=id
+JP: いちゃ、だめかな？
+EN: Manami「Is something wrong?」
+HB: Manami「Algum problema?」
+ES: 「¿Pasa algo?」
+PT: Não posso estar aqui?
+ST: ok
+
+@56 fala id=12308 locutor=京介 alinh=id
+JP: だめとかじゃねー！　ここは俺ん家の風呂だぞ！
+EN: Kyousuke「It's not a matter of right or wrong! This is MY bath＿in MY house!」
+HB: Kyousuke「Não é uma questão de certo ou errado! Este é o＿MEU banho na MINHA casa!」
+ES: 「¡No es una cuestión de si pasa algo! ¡Este es MI baño en＿MI casa!」
+PT: Não é questão de poder! Esse é o banheiro da minha casa!
+ST: ok
+
+@57 fala id=16260 locutor=麻奈実 alinh=id
+JP: うん、おばさんに、入れてもらったんだ。おじさんにもご挨拶したよ
+EN: Manami「Yes, your mom let me in. I also greeted your dad.」
+HB: Manami「Sim, sua mãe me deixou entrar.＿Também cumprimentei seu pai.」
+ES: 「Sí, tu mamá me dejó entrar. También saludé a tu papá.」
+PT: Uhum, a sua mãe me deixou entrar. Cumprimentei o seu pai também.
+ST: ok
+
+@59 narracao id=8892 alinh=id
+JP: ちょ、待て待て。い、いまの音は──！？
+EN: No, wait a second, t-that sound just now...?!
+HB: Não, espere um segundo, e-esse som agora...?!
+ES: No, espera un segundo, ¿¿ese sonido de hace un momento...?!
+PT: E-ei, peraí, peraí. E-esse barulho agora—!?
+ST: ok
+
+@60 fala id=16261 locutor=麻奈実 alinh=id
+JP: ふふ～ん
+EN: Manami「La la～」
+HB: Manami「La la～」
+ES: 「La la～」
+PT: Hum, hum～
+ST: ok
+
+@61 fala id=12309 locutor=京介 alinh=id
+JP: 麻奈実……ゴクリ……。おまえ、今なにしてる？
+EN: Kyousuke「Manami... *gulp*, What are you doing right now?」
+HB: Kyousuke「Manami... *gulp*, O que você está fazendo agora?」
+ES: 「Manami... *gulp*, ¿qué estás haciendo ahora mismo?」
+PT: Manami... glup... o que você tá fazendo agora?
+ST: ok
+
+@62 fala id=16262 locutor=麻奈実 alinh=id
+JP: んー？　きょうちゃんのお背中を流そうとね……んしょっと
+EN: Manami「Hmm? I'm here to wash your back... Here we go.」
+HB: Manami「Hmm? Estou aqui para lavar suas costas...＿Aqui vamos nós.」
+ES: 「¿Hmm? Vine a lavarte la espalda... Aquí vamos.」
+PT: Hmm? Vou lavar as costas do Kyou-chan... upa.
+ST: ok
+
+@63 fala id=12310 locutor=京介 alinh=id
+JP: きたあああああ！　何この展開！！　てめえ麻奈実、んしょっとじゃねええ！！
+EN: Kyousuke「She's hereeeee! What's with this development?!＿Damnit, Manami, don't decide things on your own!」
+HB: Kyousuke「Ela está aquiiii! O que há com esse＿desenvolvimento?! Droga, Manami, não decida＿as coisas sozinha!」
+ES: 「¡Está aaquíííí! ¡¿Qué es este desarrollo?! ¡Maldita sea,＿Manami, no decidas las cosas por tu cuenta!」
+PT: Chegouuuuu! Que enredo é esse!! Ô, Manami, que "upa" que nada!!
+NT: Revisão: てめえ麻奈実 — 'sua' solto ficava incompleto.
+ST: ok
+
+@64 fala id=16263 locutor=麻奈実 alinh=id
+JP: あれ、もしかしてもう体洗っちゃったのかな……
+EN: Manami「Oh? Are you already done...?」
+HB: Manami「Oh? Você já terminou...?」
+ES: 「¿Oh? ¿Ya terminaste...?」
+PT: Ué, será que você já se lavou...
+ST: ok
+
+@65 fala id=12311 locutor=京介 alinh=id
+JP: いや、まだだけど
+EN: Kyousuke「No, not yet.」
+HB: Kyousuke「Não, ainda não.」
+ES: 「No, todavía no.」
+PT: Não, ainda não, mas...
+ST: ok
+
+@66 narracao id=8893 alinh=id
+JP: って、俺も素直に答えてる場合か！
+EN: Damn! Is this really the time to answer so＿obediently?!
+HB: Droga! Este é realmente o momento de responder＿tão obedientemente?!
+ES: ¡Maldición! ¿¡Es realmente el momento de responder tan＿obedientemente?!
+PT: —Peraí, isso é hora de responder obediente!
+ST: ok
+
+@67 fala id=16264 locutor=麻奈実 alinh=id
+JP: 良かった
+EN: Manami「Thank goodness.」
+HB: Manami「Obrigado Senhor.」
+ES: 「Gracias a Dios.」
+PT: Que bom.
+ST: ok
+
+@68 fala id=16265 locutor=麻奈実 alinh=id
+JP: あう。ボタン引っかかっちゃった……
+EN: Manami「Aw, this button got stuck...」
+HB: Manami「Aw, este botão ficou preso...」
+ES: 「Aww, este botón se atascó...」
+PT: Au. O botão enganchou...
+ST: ok
+
+@69 fala id=12312 locutor=京介 alinh=id
+JP: えっ？　ボ、ボタン──
+EN: Kyousuke「Eh? B-Button?」
+HB: Kyousuke「Eh? B-Botão?」
+ES: 「¿Eh? ¿B-Botón?」
+PT: Hã? B-botão—
+ST: ok
+
+@70 fala id=16266 locutor=麻奈実 alinh=id
+JP: はうう、ちょっとまってね、んしょ、えいっ
+EN: Manami「Aww, Just wait a moment.... okay!」
+HB: Manami「Aww, apenas espere um momento .... ok!」
+ES: 「Aww, solo espera un momento.... ¡ya!」
+PT: Hauu, espera um pouco, upa, pronto.
+ST: ok
+
+@72 fala id=16267 locutor=麻奈実 alinh=id
+JP: ほふう。やっと外れた～。待たせてごめんね
+EN: Manami「Ahhh! It finally came off, sorry to keep you waiting.」
+HB: Manami「Ahhh! Finalmente saiu, desculpe por deixá-lo＿esperando.」
+ES: 「¡Ahhh! Al fin se soltó, perdón por hacerte esperar.」
+PT: Ufa. Finalmente saiu～. Desculpa a demora.
+ST: ok
+
+@73 fala id=12313 locutor=京介 alinh=id
+JP: イヤ待て！　待ってねーから！
+EN: Kyousuke「No, wait! Don't! Wait!」
+HB: Kyousuke「Não, espere! Não! Espere!」
+ES: 「¡No, espera! ¡No! ¡Espera!」
+PT: Não, espera! Eu não tô esperando!
+ST: ok
+
+@74 fala id=16268 locutor=麻奈実 alinh=id
+JP: ほんと？　よかった～。じゃあ、お背中流すね
+EN: Manami「Don't wait? Great! Then... I'll wash your back.」
+HB: Manami「Não espere? Ótimo! Então... vou lavar suas costas.」
+ES: 「¿No esperar? ¡Genial! Entonces... te lavaré la espalda.」
+PT: Sério? Que bom～. Então, vou lavar as suas costas.
+ST: ok
+
+@75 fala id=12314 locutor=京介 alinh=id
+JP: ちょ、い、いい！　いいから！！
+EN: Kyousuke「Wait! It's fine, really, you don't have to!!」
+HB: Kyousuke「Espere! Está tudo bem, sério, não precisa!!」
+ES: 「¡Espera! ¡Está bien, de verdad, no tienes que hacerlo!!」
+PT: E-ei, n-não precisa! Não precisa!!
+ST: ok
+
+@76 fala id=16269 locutor=麻奈実 alinh=id
+JP: 遠慮しなくていいのに～
+EN: Manami「No need to be so embarrassed～」
+HB: Manami「Não precisa ficar tão envergonhado～」
+ES: 「No hay necesidad de estar tan avergonzado～」
+PT: Não precisa fazer cerimônia～
+ST: ok
+
+@77 fala id=12315 locutor=京介 alinh=id
+JP: 遠慮じゃねええ！　てか麻奈実！　おまえどうしたんだ？　ちょっとおかしいぞ？
+EN: Kyousuke「I'm not embarrassed! Seriously, Manami! What's＿wrong with you? You're acting so strange!」
+HB: Kyousuke「Eu não estou envergonhado! Sério, Manami!＿O que você tem? Você está agindo tão estranha!」
+ES: 「¡No estoy avergonzado! ¡En serio, Manami! ¿Qué te pasa?＿¡Estás actuando tan rara!」
+PT: Não é cerimônia! Aliás, Manami! O que deu em você? Você tá meio estranha!
+ST: ok
+
+@78 fala id=16270 locutor=麻奈実 alinh=id
+JP: どうして？　わたしは大丈夫だよ？
+EN: Manami「What's wrong? I'm totally fine with it!」
+HB: Manami「O que foi? Eu estou totalmente bem com isso!」
+ES: 「¿Qué pasa? ¡Estoy totalmente de acuerdo con esto!」
+PT: Por quê? Eu tô bem, viu?
+ST: ok
+
+@79 fala id=12316 locutor=京介 alinh=id
+JP: 俺が大丈夫じゃねえ！　てか、く、くるのか？　ほんとにくるのか！？　お、俺は今ハダカだぞ！！　そしておまえも今ハダカだ！
+EN: Kyousuke「I'm not! I mean... are you coming in...? Are you really＿coming in?!! I-I'm naked right now!! Also, you're＿naked too!」
+HB: Kyousuke「Eu não estou! Digo... você está entrando...? Você＿está mesmo entrando?!! Eu estou nu agora mesmo!!＿Além disso, você também está nua!」
+ES: 「¡Yo no! Quiero decir... ¿vas a entrar...? ¿¡De verdad vas＿a entrar?! ¡¡Y-Yo estoy desnudo ahora mismo!! ¡¡Además, tú＿también estás desnuda!」
+PT: Eu é que não tô! Aliás, v-vai entrar? Vai entrar mesmo!? E-eu tô pelado!! E você também tá pelada!
+ST: ok
+
+@80 fala id=16271 locutor=麻奈実 alinh=id
+JP: うん。だってお風呂だよ？
+EN: Manami「Yup. Because... we're taking a bath, right?」
+HB: Manami「Sim. Porque... a gente tá tomando banho né?」
+ES: 「Sip. Porque... estamos tomando un baño, ¿verdad?」
+PT: Uhum. Ué, é banho, né?
+ST: ok
+
+@81 narracao id=8894 alinh=id
+JP: それはわかってるけどよ！　ってことはつまり、すりガラスの向こうの麻奈実は……もしかして……
+EN: I know that! Which means... On the other side of the＿frosted glass, Manami is... Is she...?!
+HB: Eu sei disso! O que significa... Do outro lado do＿vidro fosco, Manami é... Ela está...?!
+ES: ¡Lo sé! Lo que significa... Al otro lado del vidrio esmerilado,＿Manami está... ¿¿Está...?!
+PT: Isso eu sei! Quer dizer, então, que a Manami do outro lado do vidro fosco tá... será...
+ST: ok
+
+@82 narracao id=8895 alinh=id
+JP: ……なんだこの感覚は！　昔はよく一緒に風呂入ってただろーが！　最近も、麻奈実のことをこんな風に意識したことなかったってのに！
+EN: What's with this feeling?! Sure, we've taken＿plenty of baths together before but..! Even recently,＿I haven't thought of her in "that" way...
+HB: O que há com esse sentimento?! Claro, já tomamos＿muitos banhos juntos antes, mas...! Mesmo＿recentemente, eu não pensei nela dessa maneira...
+ES: ¿¡Qué es esta sensación?! Claro, hemos tomado muchos＿baños juntos antes pero..! Incluso recientemente, no he＿pensado en ella de «esa» manera...
+PT: ......Que sensação é essa! A gente tomava banho junto direto quando era pequeno! E nem ultimamente eu reparava na Manami desse jeito!
+ST: ok
+
+@83 narracao id=8896 alinh=id
+JP: こ、これがまさか『付き合う』ってやつなのか！？　『付き合う』ってすげえなおい！
+EN: C-Can it be a part of the much-rumored "dating"＿thing!? Man, "dating" is awesome!
+HB: I-Isso pode ser parte do tão falado "namoro"!?＿Cara, "namorar" é demais!
+ES: ¿¡P-Puede ser parte de la tan rumoreada cosa de «salir»!?＿Amigo, ¡«salir» es increíble!
+PT: I-isso será o tal do "namorar"!? "Namorar" é demais, ô!
+ST: ok
+
+@84 fala id=12317 locutor=京介 alinh=id
+JP: ──ハッ！　考えてるばあいじゃねえ！　麻奈実、ちょ、だめだってば！
+EN: Kyousuke「*gasp* This is not the time to think of that! Manami!＿Wai-, I said wait!」
+HB: Kyousuke「*gasp* Não é hora de pensar nisso! Manami!＿Esp-, eu disse espere!」
+ES: 「*jadeo* ¡Este no es el momento de pensar en eso! Manami!＿¡Espe-, dije espera!」
+PT: —Ah! Não é hora de pensar nisso! Manami, e-ei, já disse que não pode!
+ST: ok
+
+@85 fala id=16272 locutor=麻奈実 alinh=id
+JP: もう、きょうちゃん。遠慮しないでいいんだから～
+EN: Manami「Aww, Kyou-chan, there's no need to be＿embarrassed, you know.」
+HB: Manami「Aww, Kyou-chan, não precisa ficar envergonhado,＿sabe.」
+ES: 「Aww, Kyou-chan, no hay necesidad de estar avergonzado,＿ya sabes.」
+PT: Poxa, Kyou-chan. Não precisa fazer cerimônia～
+ST: ok
+
+@93 fala id=12318 locutor=京介 alinh=id
+JP: わわわわあああああ！！
+EN: Kyousuke「Waaaaaaaaaaa!!」
+HB: Kyousuke「Waaaaaaaaaaa!!」
+ES: 「¡Waaaaaaaaaaa!!」
+PT: Uaaaaaaaaaah!!
+ST: ok
+
+@101 fala id=12319 locutor=京介 alinh=id
+JP: ──はっ！！
+EN: Kyousuke「*gasp*」
+HB: Kyousuke「*gasp*」
+ES: 「*jadeo*」
+PT: —Ah!!
+ST: ok
+
+@102 fala id=12320 locutor=京介 alinh=id
+JP: …………麻奈実？
+EN: Kyousuke「Hmm... Huh...? Manami?」
+HB: Kyousuke「Hmm... Huh...? Manami?」
+ES: 「Hmm... ¿Huh...? ¿Manami?」
+PT: ............Manami?
+ST: ok
+
+@103 narracao id=8897 alinh=id
+JP: ──は、いるわけもなく
+EN: Ah, she's no longer here.
+HB: Ah, ela não está mais aqui.
+ES: Ah, ya no está aquí.
+PT: —claro que não tinha ninguém.
+ST: ok
+
+@104 narracao id=8898 alinh=id
+JP: 見えたのは、見慣れた天井だ
+EN: What I'm seeing is just my familiar ceiling.
+HB: O que estou vendo é apenas meu teto familiar.
+ES: Lo que estoy viendo es solo mi familiar techo.
+PT: O que eu via era o teto de sempre.
+ST: ok
+
+@105 fala id=12321 locutor=京介 alinh=id
+JP: え、な、なんだ？
+EN: Kyousuke「Huh? W-What the?」
+HB: Kyousuke「Huh? O-O que?」
+ES: 「¿Huh? ¿Q-Qué?」
+PT: Hã, o-o que é isso?
+ST: ok
+
+@106 narracao id=8899 alinh=id
+JP: さっきまで風呂につかってた……よな？
+EN: I was taking a bath just then... Wasn't I?
+HB: Eu estava tomando banho naquele momento...＿Não estava?
+ES: Estaba tomando un baño hace un momento... ¿No?
+PT: Eu tava agora mesmo de molho na banheira... não tava?
+ST: ok
+
+@107 narracao id=8900 alinh=id
+JP: さっぱり気分でさ……ってあれ？
+EN: Freshening up and all? ...What?
+HB: Refrescando-se e tudo? ...O que?
+ES: ¿Refrescándome y todo? ...¿Qué?
+PT: Todo refrescado... ué?
+ST: ok
+
+@108 fala id=12322 locutor=京介 alinh=id
+JP: うわ
+EN: Kyousuke「Ughhh...」
+HB: Kyousuke「Ughhh...」
+ES: 「Ughhh...」
+PT: Eca.
+ST: ok
+
+@109 narracao id=8902 alinh=id
+JP: Ｔシャツがべったべたになってる
+EN: My T-shirt is all sticky.
+HB: Minha camiseta está toda pegajosa.
+ES: Mi camiseta está toda pegajosa.
+PT: A camiseta tá encharcada de suor.
+ST: ok
+
+@110 fala id=12323 locutor=京介 alinh=id
+JP: なんだ……あれって……夢だったのか
+EN: Kyousuke「What... Was that... All a dream?」
+HB: Kyousuke「O que... Isso foi... Tudo um sonho?」
+ES: 「¿Qué... fue eso...? ¿Todo un sueño?」
+PT: Então... aquilo... foi um sonho?
+ST: ok
+
+@111 narracao id=8903 alinh=id
+JP: ……やれやれ
+EN: Oh well...
+HB: Ah bem...
+ES: Oh bueno...
+PT: ......Francamente.
+ST: ok
+
+@112 narracao id=8904 alinh=id
+JP: ほんっとおおおおに今日は……長げー一日だな
+EN: Today reaaaaaally was a loooooong day...
+HB: Hoje reaaaaaaalmente foi um dia muuuito longo...
+ES: Hoy de verdad que fue un díiiiiia laaaargo...
+PT: Hoje foi um dia muuuuuuito comprido mesmo...
+ST: ok

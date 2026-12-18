@@ -1,0 +1,119 @@
+# P07 — nomes e falas em japonês no Histórico (D2) — DIAGNÓSTICO (06/12/2026)
+
+Estado: **CAUSA COMPROVADA por leitura** (scripts JP/EN e RES.DAT da ISO de teste). Proposta de tradução pronta, **não aplicada**.
+Teste no jogo da ramificação: não realizado (depende de save do jogo anterior no cartão isolado; ver §5).
+
+## 1. Onde estão as falas
+
+- Disco 2, cena `_AKYO_0000A` (prólogo com Kiririn e Kuronyan), blocos JP **240–304**.
+- São **18 falas do tipo de bloco 104**, uma variante de fala com o mesmo leiaute do tipo 100 (campo de texto no offset 11, mesmo
+  cabeçalho, id de mensagem na mesma sequência dos blocos 100 vizinhos: 0x16, 0x17 nos blocos 221/223 → 0x18 no 240 …; ou seja,
+  falas normais, com voz).
+- O nome do locutor faz parte do texto do bloco (`きりりん「…」`), como nos blocos 100; por isso o Histórico mostra o nome em japonês.
+
+## 2. Causa
+
+`ferramentas/oreimo_script.py` define `GAME_TEXT_TYPES = (100, 700, 302)`. O `alinhar.py` (extração para os arquivos de cena) e o
+`construir.py` (linha 156: `if b.type not in osc.GAME_TEXT_TYPES`) só tratam esses tipos. **O tipo 104 nunca foi extraído**, então
+essas 18 falas não existem em `traducao/disco2/cenas/_AKYO_0000A.txt`, nem no inventário das 2.567 unidades sem PT, e passam
+intactas (JP) para o build. O patch EN traduziu as 18 (o EN tem os mesmos 18 blocos 104 em inglês).
+
+No Disco 1 o tipo 104 só existe em `AASTARTPOINT` (113 blocos de depuração: "DEBUG", "テスト終了", "NODE_000" …), cena que o
+jogador não acessa — **o D1 não tem essa lacuna** (verificado nos OBJ JP e EN do D1). No D2 há também 2 blocos 104 em
+`_AASTARTPOINT` (depuração, não traduzir).
+
+## 3. Ramificação (lida no OBJ JP)
+
+Depois de @217 "você já jogou o anterior?" / @218 "já completou tudo?" (janela de Record do bloco 215) e de @221 "Aham, aham, claro
+que sim, né～." / @223 "Então tá, é isso aí.", os blocos 1900 (224/225) consultam os dados salvos dos jogos anteriores (flags 0x0d e
+0x0e) e os condicionais 226–237 escolhem:
+
+| ramo | condição | blocos | volta para |
+|---|---|---|---|
+| A — sem dados salvos | flags = 0 | 240, 242, 248, 249, 251, 258 | 305 |
+| B — dados salvos encontrados | flag = 1 | 261, 263, 266 | 305 |
+| C — jogo anterior completo | flag = 2 | 271, 277, 279, 281, 287, 289, 295, 302, 304 | 373 (salto 0x174) |
+
+A captura do Mike (@221 → @223 → 261 → 263 → 266) é o **ramo B**: o PPSSPP do Mike tem dados salvos do jogo anterior.
+Quem não tem save vê o ramo A (também em japonês); quem tem o jogo completo vê o ramo C (9 falas em japonês, incluindo
+「ありがとね、兄貴」).
+
+## 4. Integração conferida
+
+RES.DAT extraído da ISO de teste `Oreimo_D2_teste_ORN149_22NOV_ap.iso` (sha256 do RES.DAT 96b89c34…1394), todos os blocos
+100/104/700/302 de todas as cenas (menos `_AASTARTPOINT`) com caracteres japoneses: **só estas 18 falas** + 2 falas com kaomoji
+legítimos (`_FAYA_0002A` @105 "|ω・`)", `_KIFK_0026A` @135 "ヽ(`Д´)ﾉ"). Ou seja: no D2 integrado não há outra fala com japonês
+remanescente. (Verificação por caractere; não prova que todas as falas estão corretas — só que não sobrou japonês.)
+
+## 5. Proposta (arquivo separado, NÃO aplicada)
+
+- Tradução: `PROPOSTA_P07_falas_tipo104.tsv` (JP × EN × PT atual × PT proposto, com bloco e ramo). Nomes pelo glossário
+  (Kiririn / Kuronyan); "んじゃ、そーゆうことで" = "Então tá, é isso aí." como @223; "セーブデータ" = "dados salvos" (termo do envpsp);
+  兄貴 como chamado = "Aniki" (GLOSSARIO l.39); reticências pelo GLOSSARIO l.22.
+  Alternativas registradas: 295 "Valeu, Aniki." × "Brigada, Aniki." (marca gênero; o JP ありがとね é neutro-casual);
+  261 "tão aqui, ó～" × "tá aí, ó～".
+- **Integração (precisa de autorização — muda o pipeline textual):**
+  1. `alinhar.py`/`tradfile`: extrair também o tipo 104 **só no D2 e fora de `_AASTARTPOINT`** (ex.: `TEXT_TYPES_D2 = (100, 104, 700, 302)`
+     com exclusão explícita da cena de depuração), gerando as 18 entradas `@240 … @304` no `_AKYO_0000A.txt` sem mexer nas demais;
+  2. `construir.py` linha 156: aceitar 104 com o mesmo tratamento do 100 (leiaute já previsto em `TEXT_LAYOUT[104]`); as falas são curtas
+     (sem caixas de continuação, o que evita renumerar blocos);
+  3. testes: `teste_roundtrip` do D2, `verificar.py`, `auditar_caixas.py`; conferir no OBJ gerado que só os 18 blocos mudaram;
+  4. ISO de teste nova (autorização própria) e PPSSPP: os três ramos precisam de três estados de save diferentes no cartão
+     isolado: sem save do jogo anterior (A), com save (B), com save completo (C). Hoje o cartão isolado tem saves de teste do
+     D1 (NPJH50568, pouco progresso) e do D2; qual ramo eles produzem (0x0d/0x0e = D1 e/ou jogo de 2010) será conferido no PPSSPP. **Não fabricar save**: o ramo B/C depende de uma cópia de save
+     legítimo do Mike (só copiada para o cartão isolado, nunca movida).
+  5. Validar na cena e no Histórico (△) que nome e fala aparecem em PT, sem corte.
+
+## 6. Atualização 06/12 (noite) — REPRODUZIDO NO JOGO (ramo B), D2 22NOV_ap, software 1×
+Sessões `testes/visuais/etapaD_06dez/s17_…` e `s18_d2_22NOV_ap_sw1x_P07_ramo_tipo104_b`.
+- **s17:** passou a janela 215 sem Record, porque um ○ dado durante o @217 conta como "Não". O jogo seguiu para o @309
+  ("Ei, peraí, você!…"). Encerrada sem salvar. Aprendizado: a janela 215 fica aberta durante a fala @217 e não segura o avanço.
+- **s18:**
+  1. Novo jogo → janela-tutorial (@175) → ← □ (SIM) → **salvo No. 05** (checkpoint `build/checkpoints/D2_22NOV_ap_slot05_AKYO0000A_p175_tutorial_SIM_antes_janela215/`);
+  2. ○ até o @217 → ← □ (SIM, USOU!!) → @221 "Aham, aham, claro que sim, né～." (PT) → @223 "Então tá, é isso aí." (PT);
+  3. mensagens do sistema: **"Não foram encontrados os dados salvos correspondentes no cartão de memória. O processo será interrompido."** e,
+     em seguida, **"Leitura dos dados salvos concluída."** (duas consultas, os blocos 1900 224/225; uma encontra o save NPJH50568 do
+     cartão isolado, o save de teste do D1);
+  4. **ramo B em japonês**: 261 「……おお、マジだ。前作のセーブデータあるじゃーん」, 263 「ちゃんと前作もプレイしてくれたのね。有り難う」,
+     266 「んじゃ、そーゆうことで」, com **o nome do locutor em japonês na placa** (きりりん / くろにゃん);
+  5. o bloco 305 volta ao PT ("Opa, aqui é…", placa "Kiririn");
+  6. **Histórico (△):** as três falas e os nomes em japonês, igual à captura do Mike.
+- Evidências: `evidencias_jogo_s18_sw1x/`
+  - `P07_s18_janela215_SIM_221_223_leitura_dos_saves.png`
+  - `P07_s18_ramo_B_261_263_266_em_japones_e_305_PT.png`
+  - `P07_s18_Historico_ramo_B_nomes_e_falas_JP.png`
+- **Ramos A e C não vistos.** O A exige um cartão sem o save do D1; o C exige um save de jogo completo, que não será fabricado.
+  O A pode ser obtido com um cartão isolado sem NPJH50568 (cópia de trabalho, sem tocar em saves pessoais), numa próxima sessão.
+- Estado: **CONFIRMADO NO JOGO**. Proposta textual pronta (`PROPOSTA_P07_falas_tipo104.tsv`), **não aplicada**. A integração muda o
+  pipeline textual (§5) e precisa de autorização do Mike.
+
+## 7. Atualização 07/12 (noite) — RAMO A VISTO NO JOGO; requisitos do ramo C
+**Ramo A** (autorização do Mike, item 7). Sessão `testes/visuais/etapaE_07dez/s42_d2EXP_sw1x_ramoA_tipo104_cartao_sem_D1/`, ISO EXP do D2
+(0f8c3adc…), software 1×, **execução normal do jogo** (save No.05 do D2 carregado pelo menu, sem ISO de inspeção nem escrita na RAM).
+Manipulação do AMBIENTE de teste, só no cartão isolado `build/ppsspp/config/ppsspp/PSP/SAVEDATA/`:
+1. hashes dos 12 arquivos do cartão (`SHA256_CARTAO_ANTES.txt`); cópia de `NPJH50568` (save do D1) conferida por hash em
+   `build/checkpoints/_RAMO_A_07dez_backup_cartao/`;
+2. `NPJH50568` retirado do cartão isolado só durante a sessão;
+3. sessão: janela 215 → SIM → o jogo mostra **"Não foram encontrados os dados salvos correspondentes no cartão de memória. O processo
+   será interrompido."** → ramo A;
+4. `NPJH50568` devolvido; **cartão conferido: 12/12 hashes idênticos aos de antes** (`SHA256_CARTAO_DEPOIS.txt`; cópias dos dois
+   arquivos de hash em `PF/_HISTORICO/RAMOS_104_07DEZ/`). Saves pessoais do Mike: não tocados.
+Resultado: as **6 falas do ramo A em PT**: 240 "Ei～, acabei de dar uma olhada, mas não achei os dados salvos do anterior, hein?",
+242 "Você... jogou mesmo, né?", 248 "Concluir que ele não jogou só porque os dados salvos não foram encontrados é precipitado.",
+249 "Se ele diz que já jogou, acredite nele.", 251 "Tá bom～.", 258 "Então tá, é isso aí." Todas aparecem no **Histórico** (hist_11–16),
+com os nomes Kiririn/Kuronyan; 5 delas também foram capturadas na caixa (a 249 passou entre duas capturas). A cena segue para o 305
+e as perguntas seguintes (cut-ins "Pegou!" e "Então vou deixar estes Records com você").
+Com a s32 (ramo B, 07/12), os ramos A e B ficam vistos no jogo: **9 das 18 falas**.
+
+**Ramo C — requisitos legítimos** (só investigação; nada fabricado):
+- No OBJ JP, os blocos 1900 224/225 consultam dados salvos de dois títulos (índices 0 e 1) e gravam o resultado nas variáveis 0x0d e
+  0x0e. Os condicionais 226–237 testam primeiro "= 2" (→ C, bloco 268), depois "= 1" (→ B, 260) e por fim "= 0" (→ A, 239). Valores:
+  0 = nenhum save, 1 = save encontrado, 2 = jogo anterior **completo** ("コンプした？").
+- O D1 do Tsuzuku pergunta, na Conexão de dados (visto no jogo, s43): "Deseja transferir dados salvos e conectar dados do jogo
+  anterior, 'Ore no Imouto ga Konna ni Kawaii Wake ga Nai Portable'?". A Kirino do D2 pergunta pelo mesmo 前作 (Portable, 2011). O
+  cartão isolado só tem o save do D1 do Tsuzuku (NPJH50568), que dá o valor 1.
+- Os IDs dos títulos consultados não aparecem em texto plano no EBOOT decifrado. A regra exata do "completo" (qual flag do save do
+  jogo anterior) **não foi localizada**.
+- Caminho legítimo: um save real de jogo completo (do Portable de 2011, ou do D1 com a conexão feita a partir dele). Não existe no
+  ambiente isolado. **Não será fabricado nem simulado por escrita na RAM.** Se o Mike tiver esse save no PPSSPP pessoal, uma CÓPIA
+  dele (sem alterar o original) no cartão isolado seria progresso legítimo; isso exige autorização, porque fica fora do projeto.

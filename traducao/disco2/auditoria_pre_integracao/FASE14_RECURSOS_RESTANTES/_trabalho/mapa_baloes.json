@@ -1,0 +1,2772 @@
+{
+ "n_global": 91,
+ "nomes": [
+  "BKIR_0004TA",
+  "BKIR_0004TB",
+  "BKIR_0013TA",
+  "BKIR_0020TA",
+  "BKIR_0020TB",
+  "BKIR_0023TA",
+  "BKIR_0030TA",
+  "BKIR_0030TB",
+  "CKUR_0001TA",
+  "CKUR_0001TB",
+  "CKUR_0001TC",
+  "CKUR_0005TA",
+  "CKUR_0005TB",
+  "CKUR_0005TC",
+  "CKUR_0009TA",
+  "CKUR_0009TB",
+  "CKUR_0009TC",
+  "CKUR_0016TA",
+  "CKUR_0016TB",
+  "CKUR_0016TC",
+  "CKUR_0020TA",
+  "CKUR_0020TB",
+  "CKUR_0020TC",
+  "DSAO_0003TA",
+  "DSAO_0003TB",
+  "DSAO_0025TA",
+  "EMAN_0002TA",
+  "EMAN_0002TB",
+  "EMAN_0002TC",
+  "EMAN_0008TA",
+  "EMAN_0008TB",
+  "EMAN_0008TC",
+  "EMAN_0015TA",
+  "EMAN_0015TB",
+  "EMAN_0015TC",
+  "EMAN_0018TA",
+  "EMAN_0018TB",
+  "EMAN_0018TC",
+  "EMAN_0023TA",
+  "EMAN_0023TB",
+  "EMAN_0023TC",
+  "FAYA_0005TA",
+  "FAYA_0005TB",
+  "FAYA_0005TC",
+  "FAYA_0009TA",
+  "FAYA_0009TB",
+  "FAYA_0009TC",
+  "FAYA_0013TA",
+  "FAYA_0013TB",
+  "FAYA_0013TC",
+  "FAYA_0017TA",
+  "FAYA_0017TB",
+  "FAYA_0017TC",
+  "FAYA_0025TA",
+  "FAYA_0025TB",
+  "FAYA_0025TC",
+  "GSEN_0001TA",
+  "GSEN_0001TB",
+  "GSEN_0001TC",
+  "GSEN_0005TA",
+  "GSEN_0005TB",
+  "GSEN_0005TC",
+  "GSEN_0009TA",
+  "GSEN_0009TB",
+  "GSEN_0009TC",
+  "GSEN_0013TA",
+  "GSEN_0013TB",
+  "GSEN_0013TC",
+  "GSEN_0017TA",
+  "GSEN_0017TB",
+  "GSEN_0017TC",
+  "GSEN_0020TA",
+  "GSEN_0020TB",
+  "GSEN_0020TC",
+  "IYAM_0003TA",
+  "IYAM_0003TB",
+  "KIFK_0001TA",
+  "KIFK_0001TB",
+  "KIFK_0001TC",
+  "KIFK_0006TA",
+  "KIFK_0006TB",
+  "KIFK_0019TA",
+  "KIFK_0019TB",
+  "KIFK_0019TC",
+  "KIFK_0028TA",
+  "KIFK_0028TB",
+  "KIFK_0028TC",
+  "KIFK_0028TD",
+  "KIFK_0030TA",
+  "KIFK_0033TA",
+  "KIFK_0033TB"
+ ],
+ "nao_usadas": [],
+ "copias_por_cena": {
+  "BKIR_0004TA": [
+   [
+    "script/_BKIR_0004T/000/003image_tukkomi/BKIR_0004TA.gim",
+    "d9c8d3e42e6141b9482e09035508ad71"
+   ]
+  ],
+  "BKIR_0004TB": [
+   [
+    "script/_BKIR_0004T/000/003image_tukkomi/BKIR_0004TB.gim",
+    "4f9f13964cfb165036471894c5bc2ce4"
+   ]
+  ],
+  "BKIR_0013TA": [
+   [
+    "script/_BKIR_0013T/000/003image_tukkomi/BKIR_0013TA.gim",
+    "6c0df7043fc47f568a20117e8cdf5ede"
+   ]
+  ],
+  "BKIR_0020TA": [
+   [
+    "script/_BKIR_0020T/000/003image_tukkomi/BKIR_0020TA.gim",
+    "03077b450093e25684039ee085fc97cb"
+   ]
+  ],
+  "BKIR_0020TB": [
+   [
+    "script/_BKIR_0020T/000/003image_tukkomi/BKIR_0020TB.gim",
+    "e55203759debbb40fe0ef82376ea3d27"
+   ]
+  ],
+  "BKIR_0023TA": [
+   [
+    "script/_BKIR_0023T/000/003image_tukkomi/BKIR_0023TA.gim",
+    "188a3a3b26fec7cd8e999d097263651b"
+   ]
+  ],
+  "BKIR_0030TA": [
+   [
+    "script/_BKIR_0030T/000/003image_tukkomi/BKIR_0030TA.gim",
+    "20744b782b3567837102412105585bff"
+   ]
+  ],
+  "BKIR_0030TB": [
+   [
+    "script/_BKIR_0030T/000/003image_tukkomi/BKIR_0030TB.gim",
+    "678fe84235c52c5dcd38a292a4142305"
+   ]
+  ],
+  "CKUR_0001TA": [
+   [
+    "script/_CKUR_0001T/000/003image_tukkomi/CKUR_0001TA.gim",
+    "db6bba9429ede4d18e0923bcf80f588d"
+   ]
+  ],
+  "CKUR_0001TB": [
+   [
+    "script/_CKUR_0001T/000/003image_tukkomi/CKUR_0001TB.gim",
+    "27583d65e3a64a52335b61879fd5998e"
+   ]
+  ],
+  "CKUR_0001TC": [
+   [
+    "script/_CKUR_0001T/000/003image_tukkomi/CKUR_0001TC.gim",
+    "83395bc4ae415a94b6714e727b239207"
+   ]
+  ],
+  "CKUR_0005TA": [
+   [
+    "script/_CKUR_0005T/000/003image_tukkomi/CKUR_0005TA.gim",
+    "c7df5342f76c73d569e6817bc2ce7f48"
+   ]
+  ],
+  "CKUR_0005TB": [
+   [
+    "script/_CKUR_0005T/000/003image_tukkomi/CKUR_0005TB.gim",
+    "e903722d4bf15e6dd07b52c3ee8ed0e5"
+   ]
+  ],
+  "CKUR_0005TC": [
+   [
+    "script/_CKUR_0005T/000/003image_tukkomi/CKUR_0005TC.gim",
+    "ba8e63690cdab551a392c3a1424fe8f4"
+   ]
+  ],
+  "CKUR_0009TA": [
+   [
+    "script/_CKUR_0009T/000/003image_tukkomi/CKUR_0009TA.gim",
+    "001974fb37dcc16a1f302919637a3521"
+   ]
+  ],
+  "CKUR_0009TB": [
+   [
+    "script/_CKUR_0009T/000/003image_tukkomi/CKUR_0009TB.gim",
+    "6fafdd6f8d32781579e3de29ea734110"
+   ]
+  ],
+  "CKUR_0009TC": [
+   [
+    "script/_CKUR_0009T/000/003image_tukkomi/CKUR_0009TC.gim",
+    "44fb4cc6ca7eb2d1dae26498e30070da"
+   ]
+  ],
+  "CKUR_0016TA": [
+   [
+    "script/_CKUR_0016T/000/003image_tukkomi/CKUR_0016TA.gim",
+    "053f8b848d36661ab79b2168bfe105cb"
+   ]
+  ],
+  "CKUR_0016TB": [
+   [
+    "script/_CKUR_0016T/000/003image_tukkomi/CKUR_0016TB.gim",
+    "90d97ee4a4a3bff2ca4e7be2f07ff36a"
+   ]
+  ],
+  "CKUR_0016TC": [
+   [
+    "script/_CKUR_0016T/000/003image_tukkomi/CKUR_0016TC.gim",
+    "d69a091481d77bd1c044e2f49074a896"
+   ]
+  ],
+  "CKUR_0020TA": [
+   [
+    "script/_CKUR_0020T/000/003image_tukkomi/CKUR_0020TA.gim",
+    "3c7a9a3c89e1e191312ed33502e6a36f"
+   ]
+  ],
+  "CKUR_0020TB": [
+   [
+    "script/_CKUR_0020T/000/003image_tukkomi/CKUR_0020TB.gim",
+    "46923f2ee801ad19035fbcc7d6fcf097"
+   ]
+  ],
+  "CKUR_0020TC": [
+   [
+    "script/_CKUR_0020T/000/003image_tukkomi/CKUR_0020TC.gim",
+    "a61b4a19294d74a388c48c5c4a0a8c11"
+   ]
+  ],
+  "DSAO_0003TA": [
+   [
+    "script/_DSAO_0003T/000/003image_tukkomi/DSAO_0003TA.gim",
+    "af6ecfb751605b4ea809129321897a4d"
+   ]
+  ],
+  "DSAO_0003TB": [
+   [
+    "script/_DSAO_0003T/000/003image_tukkomi/DSAO_0003TB.gim",
+    "9b50e022abef38300d9ee0c3c84c2ce8"
+   ]
+  ],
+  "DSAO_0025TA": [
+   [
+    "script/_DSAO_0025T/000/003image_tukkomi/DSAO_0025TA.gim",
+    "2c7ebd2838071e79b736d1c208c4b884"
+   ]
+  ],
+  "EMAN_0002TA": [
+   [
+    "script/_EMAN_0002T/000/003image_tukkomi/EMAN_0002TA.gim",
+    "1e2f121b5b140fc511ffcf13618872e8"
+   ]
+  ],
+  "EMAN_0002TB": [
+   [
+    "script/_EMAN_0002T/000/003image_tukkomi/EMAN_0002TB.gim",
+    "4dc48cafd9150e00fca0dfe7bb286fa8"
+   ]
+  ],
+  "EMAN_0002TC": [
+   [
+    "script/_EMAN_0002T/000/003image_tukkomi/EMAN_0002TC.gim",
+    "0761c49697b7a755a1241d4cf1b0248b"
+   ]
+  ],
+  "EMAN_0008TA": [
+   [
+    "script/_EMAN_0008T/000/003image_tukkomi/EMAN_0008TA.gim",
+    "4a66ee17fe87ea61b68245255bdc0d02"
+   ]
+  ],
+  "EMAN_0008TB": [
+   [
+    "script/_EMAN_0008T/000/003image_tukkomi/EMAN_0008TB.gim",
+    "cd68caac9d58b0c8fcb4727b4a483a6f"
+   ]
+  ],
+  "EMAN_0008TC": [
+   [
+    "script/_EMAN_0008T/000/003image_tukkomi/EMAN_0008TC.gim",
+    "0c15f27d0e392d2a51a67bcd656fcd93"
+   ]
+  ],
+  "EMAN_0015TA": [
+   [
+    "script/_EMAN_0015T/000/003image_tukkomi/EMAN_0015TA.gim",
+    "09c1454993d22bf25c951e7d9a028281"
+   ]
+  ],
+  "EMAN_0015TB": [
+   [
+    "script/_EMAN_0015T/000/003image_tukkomi/EMAN_0015TB.gim",
+    "2bfaf7eed7316a320e2156fc6f56af5a"
+   ]
+  ],
+  "EMAN_0015TC": [
+   [
+    "script/_EMAN_0015T/000/003image_tukkomi/EMAN_0015TC.gim",
+    "496ef3fb3aa4ea396b432f443bcb66d5"
+   ]
+  ],
+  "EMAN_0018TA": [
+   [
+    "script/_EMAN_0018T/000/003image_tukkomi/EMAN_0018TA.gim",
+    "5cd4f4f94b20f87336d64b95cbc4927e"
+   ]
+  ],
+  "EMAN_0018TB": [
+   [
+    "script/_EMAN_0018T/000/003image_tukkomi/EMAN_0018TB.gim",
+    "10279f4331222ddf41345a3f4c4581d0"
+   ]
+  ],
+  "EMAN_0018TC": [
+   [
+    "script/_EMAN_0018T/000/003image_tukkomi/EMAN_0018TC.gim",
+    "d92980004ee6a2e16c8b806da9266050"
+   ]
+  ],
+  "EMAN_0023TA": [
+   [
+    "script/_EMAN_0023T/000/003image_tukkomi/EMAN_0023TA.gim",
+    "56911a261c20f99bf7ca252071acaa81"
+   ]
+  ],
+  "EMAN_0023TB": [
+   [
+    "script/_EMAN_0023T/000/003image_tukkomi/EMAN_0023TB.gim",
+    "c56fec0c132ccaafa63757265910b579"
+   ]
+  ],
+  "EMAN_0023TC": [
+   [
+    "script/_EMAN_0023T/000/003image_tukkomi/EMAN_0023TC.gim",
+    "550da308452fe67742b66e1f80f8b4ae"
+   ]
+  ],
+  "FAYA_0005TA": [
+   [
+    "script/_FAYA_0005T/000/003image_tukkomi/FAYA_0005TA.gim",
+    "bcb6d66be96ba1b06a989395234e1980"
+   ]
+  ],
+  "FAYA_0005TB": [
+   [
+    "script/_FAYA_0005T/000/003image_tukkomi/FAYA_0005TB.gim",
+    "bf448af11985ab208506dd0a00413e60"
+   ]
+  ],
+  "FAYA_0005TC": [
+   [
+    "script/_FAYA_0005T/000/003image_tukkomi/FAYA_0005TC.gim",
+    "f29c50f76aa7b1284463e5f2de14def0"
+   ]
+  ],
+  "FAYA_0009TA": [
+   [
+    "script/_FAYA_0009T/000/003image_tukkomi/FAYA_0009TA.gim",
+    "621534d52212ee412e26e46c817f9023"
+   ]
+  ],
+  "FAYA_0009TB": [
+   [
+    "script/_FAYA_0009T/000/003image_tukkomi/FAYA_0009TB.gim",
+    "dc70060a5d8123528ff3955680612ade"
+   ]
+  ],
+  "FAYA_0009TC": [
+   [
+    "script/_FAYA_0009T/000/003image_tukkomi/FAYA_0009TC.gim",
+    "cf36d24049254476560dbd4075315ba2"
+   ]
+  ],
+  "FAYA_0013TA": [
+   [
+    "script/_FAYA_0013T/000/003image_tukkomi/FAYA_0013TA.gim",
+    "1be4a66150b3c9ff0fb50dffb629ed42"
+   ]
+  ],
+  "FAYA_0013TB": [
+   [
+    "script/_FAYA_0013T/000/003image_tukkomi/FAYA_0013TB.gim",
+    "9c323a337d6c40127ac1813c54567043"
+   ]
+  ],
+  "FAYA_0013TC": [
+   [
+    "script/_FAYA_0013T/000/003image_tukkomi/FAYA_0013TC.gim",
+    "50519d8874ad1d9bf96fd72fbbf05ba5"
+   ]
+  ],
+  "FAYA_0017TA": [
+   [
+    "script/_FAYA_0017T/000/003image_tukkomi/FAYA_0017TA.gim",
+    "518e59acc88e9b0f08f432924795e0d8"
+   ]
+  ],
+  "FAYA_0017TB": [
+   [
+    "script/_FAYA_0017T/000/003image_tukkomi/FAYA_0017TB.gim",
+    "0a19dc7d63ef879a5805657baefb3ad2"
+   ]
+  ],
+  "FAYA_0017TC": [
+   [
+    "script/_FAYA_0017T/000/003image_tukkomi/FAYA_0017TC.gim",
+    "d3435cb211a5bcae48cfa13c4440cd35"
+   ]
+  ],
+  "FAYA_0025TA": [
+   [
+    "script/_FAYA_0025T/000/003image_tukkomi/FAYA_0025TA.gim",
+    "b11691c1c894a43774925fd9b841b980"
+   ]
+  ],
+  "FAYA_0025TB": [
+   [
+    "script/_FAYA_0025T/000/003image_tukkomi/FAYA_0025TB.gim",
+    "c11da36bfcfa333ee9dd78dc4b2a6dc7"
+   ]
+  ],
+  "FAYA_0025TC": [
+   [
+    "script/_FAYA_0025T/000/003image_tukkomi/FAYA_0025TC.gim",
+    "9024e12eb0e6d08eb946cae4c0cf7ae7"
+   ]
+  ],
+  "GSEN_0001TA": [
+   [
+    "script/_GSEN_0001T/000/003image_tukkomi/GSEN_0001TA.gim",
+    "a9b8c438f0bfd0b3eb2cf0aa971385c0"
+   ]
+  ],
+  "GSEN_0001TB": [
+   [
+    "script/_GSEN_0001T/000/003image_tukkomi/GSEN_0001TB.gim",
+    "343b96aebbe262e3e3b456f30d7e2c14"
+   ]
+  ],
+  "GSEN_0001TC": [
+   [
+    "script/_GSEN_0001T/000/003image_tukkomi/GSEN_0001TC.gim",
+    "e38e0f5c28efb4b0383928f6848676cc"
+   ]
+  ],
+  "GSEN_0005TA": [
+   [
+    "script/_GSEN_0005T/000/003image_tukkomi/GSEN_0005TA.gim",
+    "362aa73effba0acff619e9c8a2997ed3"
+   ]
+  ],
+  "GSEN_0005TB": [
+   [
+    "script/_GSEN_0005T/000/003image_tukkomi/GSEN_0005TB.gim",
+    "9de64bc0e339186e6893a5969c2d1fc4"
+   ]
+  ],
+  "GSEN_0005TC": [
+   [
+    "script/_GSEN_0005T/000/003image_tukkomi/GSEN_0005TC.gim",
+    "88bfd90c2e5e7357357dcd28a097e2a2"
+   ]
+  ],
+  "GSEN_0009TA": [
+   [
+    "script/_GSEN_0009T/000/003image_tukkomi/GSEN_0009TA.gim",
+    "006c7003c18cba88b02975cf4c5dbebd"
+   ]
+  ],
+  "GSEN_0009TB": [
+   [
+    "script/_GSEN_0009T/000/003image_tukkomi/GSEN_0009TB.gim",
+    "fd03f76edbb11124f7dd33846fb5678a"
+   ]
+  ],
+  "GSEN_0009TC": [
+   [
+    "script/_GSEN_0009T/000/003image_tukkomi/GSEN_0009TC.gim",
+    "4fc29cfb43e641ef290b5f93a3103219"
+   ]
+  ],
+  "GSEN_0013TA": [
+   [
+    "script/_GSEN_0013T/000/003image_tukkomi/GSEN_0013TA.gim",
+    "00261550410b7dd85341510796ad9daa"
+   ]
+  ],
+  "GSEN_0013TB": [
+   [
+    "script/_GSEN_0013T/000/003image_tukkomi/GSEN_0013TB.gim",
+    "987cb4f1bb9525091490cd48087a188c"
+   ]
+  ],
+  "GSEN_0013TC": [
+   [
+    "script/_GSEN_0013T/000/003image_tukkomi/GSEN_0013TC.gim",
+    "36f37e67b52533ad93a41b9ba71adb84"
+   ]
+  ],
+  "GSEN_0017TA": [
+   [
+    "script/_GSEN_0017T/000/003image_tukkomi/GSEN_0017TA.gim",
+    "9fe09ad62a7af60cd70fa53873ab3fbd"
+   ]
+  ],
+  "GSEN_0017TB": [
+   [
+    "script/_GSEN_0017T/000/003image_tukkomi/GSEN_0017TB.gim",
+    "63023cedc2b1038514c22451c5a170c2"
+   ]
+  ],
+  "GSEN_0017TC": [
+   [
+    "script/_GSEN_0017T/000/003image_tukkomi/GSEN_0017TC.gim",
+    "27920dee97599301af600f3488740dd8"
+   ]
+  ],
+  "GSEN_0020TA": [
+   [
+    "script/_GSEN_0020T/000/003image_tukkomi/GSEN_0020TA.gim",
+    "c23eb133fafba3f049ec229de0858918"
+   ]
+  ],
+  "GSEN_0020TB": [
+   [
+    "script/_GSEN_0020T/000/003image_tukkomi/GSEN_0020TB.gim",
+    "93ef3e56c5077efb7f4e0a9fa5727440"
+   ]
+  ],
+  "GSEN_0020TC": [
+   [
+    "script/_GSEN_0020T/000/003image_tukkomi/GSEN_0020TC.gim",
+    "13aa4b130440f3dfd4ed85cb257d76fa"
+   ]
+  ],
+  "IYAM_0003TA": [
+   [
+    "script/_IYAM_0003T/000/003image_tukkomi/IYAM_0003TA.gim",
+    "a05f10fab87987c03a84bac7048e8b36"
+   ]
+  ],
+  "IYAM_0003TB": [
+   [
+    "script/_IYAM_0003T/000/003image_tukkomi/IYAM_0003TB.gim",
+    "0bdc5b724ae3a638775e9bd464c51523"
+   ]
+  ],
+  "KIFK_0001TA": [
+   [
+    "script/_KIFK_0001T/000/003image_tukkomi/KIFK_0001TA.gim",
+    "6627563faecb7fee8ac48a60e94d4de9"
+   ]
+  ],
+  "KIFK_0001TB": [
+   [
+    "script/_KIFK_0001T/000/003image_tukkomi/KIFK_0001TB.gim",
+    "d5cb8ba2d348ee73b372d72d8a43881c"
+   ]
+  ],
+  "KIFK_0001TC": [
+   [
+    "script/_KIFK_0001T/000/003image_tukkomi/KIFK_0001TC.gim",
+    "852cc52d2b2363d6a619bc12b0c4e1a1"
+   ]
+  ],
+  "KIFK_0006TA": [
+   [
+    "script/_KIFK_0006T/000/003image_tukkomi/KIFK_0006TA.gim",
+    "56e144a427aeff39508ba3e9d60818cb"
+   ]
+  ],
+  "KIFK_0006TB": [
+   [
+    "script/_KIFK_0006T/000/003image_tukkomi/KIFK_0006TB.gim",
+    "127293c8f09f8d01e8b2f9c10ef92347"
+   ]
+  ],
+  "KIFK_0019TA": [
+   [
+    "script/_KIFK_0019T/000/003image_tukkomi/KIFK_0019TA.gim",
+    "ce11edbd83cfed16e00371ce30610aca"
+   ]
+  ],
+  "KIFK_0019TB": [
+   [
+    "script/_KIFK_0019T/000/003image_tukkomi/KIFK_0019TB.gim",
+    "3a14662389bcedfd5a224cba3bce0029"
+   ]
+  ],
+  "KIFK_0019TC": [
+   [
+    "script/_KIFK_0019T/000/003image_tukkomi/KIFK_0019TC.gim",
+    "9d807f492661e514a284138dd606bfd3"
+   ]
+  ],
+  "KIFK_0028TA": [
+   [
+    "script/_KIFK_0028T/000/003image_tukkomi/KIFK_0028TA.gim",
+    "09b545a1fbd0e35930f8a566913ac8f0"
+   ]
+  ],
+  "KIFK_0028TB": [
+   [
+    "script/_KIFK_0028T/000/003image_tukkomi/KIFK_0028TB.gim",
+    "57186cfd90e18ec0277b3209610f60f5"
+   ]
+  ],
+  "KIFK_0028TC": [
+   [
+    "script/_KIFK_0028T/000/003image_tukkomi/KIFK_0028TC.gim",
+    "4664a3fb8b308c40ebd7cfe985571cce"
+   ]
+  ],
+  "KIFK_0028TD": [
+   [
+    "script/_KIFK_0028T/000/003image_tukkomi/KIFK_0028TD.gim",
+    "ec2563d707f6901679cadf2bdd6f423c"
+   ]
+  ],
+  "KIFK_0030TA": [
+   [
+    "script/_KIFK_0030T/000/003image_tukkomi/KIFK_0030TA.gim",
+    "69740ebffffd76074c82857d4973fcd7"
+   ]
+  ],
+  "KIFK_0033TA": [
+   [
+    "script/_KIFK_0033T/000/003image_tukkomi/KIFK_0033TA.gim",
+    "204632bb317bdcca18ee91f6fa81195d"
+   ]
+  ],
+  "KIFK_0033TB": [
+   [
+    "script/_KIFK_0033T/000/003image_tukkomi/KIFK_0033TB.gim",
+    "8a5f1cc9bdc5bc3a290bc27cc9f6bd3d"
+   ]
+  ]
+ },
+ "copia_difere": [],
+ "sem_copia": [],
+ "janelas": [
+  {
+   "cena": "_BKIR_0004T",
+   "bloco": 33,
+   "id": 0,
+   "imagem": "BKIR_0004TA",
+   "com": 37,
+   "sem": 46,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 39,
+     "jp": "京介「ちょっと待て！」",
+     "pt": "Peraí!"
+    },
+    {
+     "idx": 40,
+     "jp": "脊髄反射でツッコミをしてしまったぜ。",
+     "pt": "Dei a réplica por puro reflexo."
+    }
+   ]
+  },
+  {
+   "cena": "_BKIR_0004T",
+   "bloco": 130,
+   "id": 1,
+   "imagem": "BKIR_0004TB",
+   "com": 134,
+   "sem": 144,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 136,
+     "jp": "京介「｛150：最後だけ違う！！｝」",
+     "pt": "｛150：Só o final tá errado!!｝"
+    },
+    {
+     "idx": 137,
+     "jp": "我慢できずツッコんでしまった。",
+     "pt": "Não aguentei e dei a réplica."
+    }
+   ]
+  },
+  {
+   "cena": "_BKIR_0013T",
+   "bloco": 32,
+   "id": 2,
+   "imagem": "BKIR_0013TA",
+   "com": 36,
+   "sem": 61,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 38,
+     "jp": "京介「実は――」",
+     "pt": "A verdade é que—"
+    },
+    {
+     "idx": 39,
+     "jp": "京介「俺たち、いま付き合ってるんだ」",
+     "pt": "a gente tá namorando."
+    }
+   ]
+  },
+  {
+   "cena": "_BKIR_0020T",
+   "bloco": 32,
+   "id": 3,
+   "imagem": "BKIR_0020TA",
+   "com": 36,
+   "sem": 41,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 37,
+     "jp": "京介「人の芸風をパクるんじゃない！」",
+     "pt": "Não copia o bordão dos outros!"
+    },
+    {
+     "idx": 38,
+     "jp": "桐乃「そんな些細なことにツッコんでる場合じゃないでしょ！」",
+     "pt": "Não é hora de dar réplica pra uma bobagem dessas!"
+    }
+   ]
+  },
+  {
+   "cena": "_BKIR_0020T",
+   "bloco": 65,
+   "id": 4,
+   "imagem": "BKIR_0020TB",
+   "com": 69,
+   "sem": 76,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 70,
+     "jp": "京介「嘘に決まってんだろバーカ」",
+     "pt": "É mentira, óbvio, sua boba."
+    },
+    {
+     "idx": 72,
+     "jp": "瀬菜「ひどい！！　騙したんですね！！」",
+     "pt": "Que maldade!! Vocês me enganaram!!"
+    }
+   ]
+  },
+  {
+   "cena": "_BKIR_0023T",
+   "bloco": 39,
+   "id": 5,
+   "imagem": "BKIR_0023TA",
+   "com": 42,
+   "sem": 50,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 44,
+     "jp": "京介「おまえ、頭大丈夫か？」",
+     "pt": "Você tá bem da cabeça?"
+    },
+    {
+     "idx": 45,
+     "jp": "喋っていることの何もかもがおかしい。",
+     "pt": "Tudo o que ela diz tá errado."
+    }
+   ]
+  },
+  {
+   "cena": "_BKIR_0030T",
+   "bloco": 41,
+   "id": 6,
+   "imagem": "BKIR_0030TA",
+   "com": 44,
+   "sem": 66,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 46,
+     "jp": "京介「別れないから大丈夫だ」",
+     "pt": "A gente não vai terminar, então tudo bem."
+    },
+    {
+     "idx": 48,
+     "jp": "麻奈実「自信満々だねえ」",
+     "pt": "Quanta confiança, hein."
+    }
+   ]
+  },
+  {
+   "cena": "_BKIR_0030T",
+   "bloco": 100,
+   "id": 7,
+   "imagem": "BKIR_0030TB",
+   "com": 104,
+   "sem": 126,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 105,
+     "jp": "京介「｛150：しねぇ――よ！！！｝」",
+     "pt": "｛150：Não vou—!!!｝"
+    },
+    {
+     "idx": 106,
+     "jp": "麻奈実てめえ！　自信満々、何言っちゃってくれてんの！？",
+     "pt": "Manami, sua peste! Que é isso que você tá falando, toda confiante?!"
+    }
+   ]
+  },
+  {
+   "cena": "_CKUR_0001T",
+   "bloco": 35,
+   "id": 8,
+   "imagem": "CKUR_0001TA",
+   "com": 39,
+   "sem": 60,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 41,
+     "jp": "京介「俺は、今話したいんだ」",
+     "pt": "Eu quero falar agora."
+    },
+    {
+     "idx": 42,
+     "jp": "黒猫「……」",
+     "pt": "......"
+    }
+   ]
+  },
+  {
+   "cena": "_CKUR_0001T",
+   "bloco": 86,
+   "id": 9,
+   "imagem": "CKUR_0001TB",
+   "com": 89,
+   "sem": 106,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 91,
+     "jp": "京介「｛125：そうじゃねえって！｝」",
+     "pt": "｛125：Não é nada disso!｝"
+    },
+    {
+     "idx": 93,
+     "jp": "黒猫「そ、そうなの？」",
+     "pt": "N-não é?"
+    }
+   ]
+  },
+  {
+   "cena": "_CKUR_0001T",
+   "bloco": 127,
+   "id": 10,
+   "imagem": "CKUR_0001TC",
+   "com": 130,
+   "sem": 138,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 132,
+     "jp": "京介「おい、黒猫。大丈夫か？」",
+     "pt": "Ei, Kuroneko. Tá tudo bem?"
+    },
+    {
+     "idx": 135,
+     "jp": "黒猫「だ、大丈夫よ。なんの問題もないわ」",
+     "pt": "E-está tudo bem. Não há problema algum."
+    }
+   ]
+  },
+  {
+   "cena": "_CKUR_0005T",
+   "bloco": 27,
+   "id": 11,
+   "imagem": "CKUR_0005TA",
+   "com": 31,
+   "sem": 42,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 33,
+     "jp": "京介「同感だ。なんていうか、住み慣れないって感じだよな」",
+     "pt": "Concordo. Como é que eu posso dizer, é um lugar onde a gente não se sente em casa, né."
+    },
+    {
+     "idx": 36,
+     "jp": "黒猫「なんというか、空気が肌に合わないわ」",
+     "pt": "Como direi, o ar não combina comigo."
+    }
+   ]
+  },
+  {
+   "cena": "_CKUR_0005T",
+   "bloco": 58,
+   "id": 12,
+   "imagem": "CKUR_0005TB",
+   "com": 61,
+   "sem": 71,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 63,
+     "jp": "京介「電器屋にでも行くか。ちょっと見たいものもあるし」",
+     "pt": "Vamos numa loja de eletrônicos? Tem uma coisa que eu queria ver."
+    },
+    {
+     "idx": 65,
+     "jp": "黒猫「そうね……」",
+     "pt": "Pode ser......"
+    }
+   ]
+  },
+  {
+   "cena": "_CKUR_0005T",
+   "bloco": 89,
+   "id": 13,
+   "imagem": "CKUR_0005TC",
+   "com": 92,
+   "sem": 103,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 94,
+     "jp": "京介「ここは俺が払っとくよ」",
+     "pt": "Esta eu pago."
+    },
+    {
+     "idx": 97,
+     "jp": "黒猫「そういうわけにはいかないわ」",
+     "pt": "Assim não pode ser."
+    }
+   ]
+  },
+  {
+   "cena": "_CKUR_0009T",
+   "bloco": 32,
+   "id": 14,
+   "imagem": "CKUR_0009TA",
+   "com": 35,
+   "sem": 45,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 37,
+     "jp": "京介「お、おう」",
+     "pt": "Q-quero."
+    },
+    {
+     "idx": 40,
+     "jp": "黒猫「そ、そう……」",
+     "pt": "E-entendo......"
+    }
+   ]
+  },
+  {
+   "cena": "_CKUR_0009T",
+   "bloco": 63,
+   "id": 15,
+   "imagem": "CKUR_0009TB",
+   "com": 66,
+   "sem": 81,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 68,
+     "jp": "京介「今のままでも、十分可愛いと思うけど」",
+     "pt": "Acho que você já tá bem fofa assim."
+    },
+    {
+     "idx": 71,
+     "jp": "黒猫「……っ」",
+     "pt": "......Ngh."
+    }
+   ]
+  },
+  {
+   "cena": "_CKUR_0009T",
+   "bloco": 111,
+   "id": 16,
+   "imagem": "CKUR_0009TC",
+   "com": 115,
+   "sem": 127,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 117,
+     "jp": "京介「んなわけあるかっ！　ほら、さっさと行くぞ！」",
+     "pt": "Claro que não! Anda, vamos logo!"
+    },
+    {
+     "idx": 118,
+     "jp": "できれば、誰の目にも触れないうちにな。",
+     "pt": "De preferência, antes que alguém veja."
+    }
+   ]
+  },
+  {
+   "cena": "_CKUR_0016T",
+   "bloco": 30,
+   "id": 17,
+   "imagem": "CKUR_0016TA",
+   "com": 33,
+   "sem": 45,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 35,
+     "jp": "京介「いや、ならいいんだ」",
+     "pt": "Nada, então tudo bem."
+    },
+    {
+     "idx": 37,
+     "jp": "黒猫「……なんだか、様子がおかしいわよ？」",
+     "pt": "......Você está meio estranho, sabia?"
+    }
+   ]
+  },
+  {
+   "cena": "_CKUR_0016T",
+   "bloco": 65,
+   "id": 18,
+   "imagem": "CKUR_0016TB",
+   "com": 69,
+   "sem": 76,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 71,
+     "jp": "京介「な、なんでもない……ですよ？」",
+     "pt": "N-não é nada... não, senhora."
+    },
+    {
+     "idx": 73,
+     "jp": "黒猫「怪しいわね。ちょっと見せて頂戴」",
+     "pt": "Que suspeito. Deixe-me ver."
+    }
+   ]
+  },
+  {
+   "cena": "_CKUR_0016T",
+   "bloco": 94,
+   "id": 19,
+   "imagem": "CKUR_0016TC",
+   "com": 98,
+   "sem": 110,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 100,
+     "jp": "京介「ご、誤解だ、黒猫！」",
+     "pt": "É-é um mal-entendido, Kuroneko!"
+    }
+   ]
+  },
+  {
+   "cena": "_CKUR_0020T",
+   "bloco": 32,
+   "id": 20,
+   "imagem": "CKUR_0020TA",
+   "com": 36,
+   "sem": 46,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 38,
+     "jp": "京介「そんなことねぇって」",
+     "pt": "Que nada."
+    },
+    {
+     "idx": 41,
+     "jp": "黒猫「気休めは止めて頂戴」",
+     "pt": "Pare com esse consolo."
+    }
+   ]
+  },
+  {
+   "cena": "_CKUR_0020T",
+   "bloco": 59,
+   "id": 21,
+   "imagem": "CKUR_0020TB",
+   "com": 63,
+   "sem": 72,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 65,
+     "jp": "京介「見てないって！」",
+     "pt": "Já disse que não vi!"
+    },
+    {
+     "idx": 67,
+     "jp": "黒猫「つまり、私の身体には見る価値がないということなのね……」",
+     "pt": "Ou seja, meu corpo não vale a pena ser visto..."
+    }
+   ]
+  },
+  {
+   "cena": "_CKUR_0020T",
+   "bloco": 86,
+   "id": 22,
+   "imagem": "CKUR_0020TC",
+   "com": 89,
+   "sem": 102,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 91,
+     "jp": "京介「もちろんだ」",
+     "pt": "Claro."
+    },
+    {
+     "idx": 93,
+     "jp": "黒猫「……それまで私のこと、好きでいてくれる？」",
+     "pt": "......E até lá, você vai continuar gostando de mim?"
+    }
+   ]
+  },
+  {
+   "cena": "_DSAO_0003T",
+   "bloco": 26,
+   "id": 23,
+   "imagem": "DSAO_0003TA",
+   "com": 31,
+   "sem": 43,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 33,
+     "jp": "京介「なんでいきなり逃げたんだ？」",
+     "pt": "Por que você fugiu assim, do nada?"
+    }
+   ]
+  },
+  {
+   "cena": "_DSAO_0003T",
+   "bloco": 95,
+   "id": 24,
+   "imagem": "DSAO_0003TB",
+   "com": 98,
+   "sem": 120,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 100,
+     "jp": "京介「バジーナで来ればいいじゃん」",
+     "pt": "Era só vir de Bajeena, ué."
+    },
+    {
+     "idx": 101,
+     "jp": "京介「あのカッコなら、ふつーに喋れるんだろ？」",
+     "pt": "Daquele jeito você fala normalmente, né?"
+    }
+   ]
+  },
+  {
+   "cena": "_DSAO_0025T",
+   "bloco": 34,
+   "id": 25,
+   "imagem": "DSAO_0025TA",
+   "com": 37,
+   "sem": 49,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 39,
+     "jp": "京介「おまえらだよ」",
+     "pt": "Em vocês."
+    },
+    {
+     "idx": 42,
+     "jp": "沙織「は？」",
+     "pt": "Hã?"
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0002T",
+   "bloco": 33,
+   "id": 26,
+   "imagem": "EMAN_0002TA",
+   "com": 38,
+   "sem": 53,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 40,
+     "jp": "京介「まかせとけ！　お前が好きな物をおごってやる！」",
+     "pt": "Deixa comigo! Eu pago o que você gostar!"
+    },
+    {
+     "idx": 43,
+     "jp": "麻奈実「どんなものでもいいの？」",
+     "pt": "Pode ser qualquer coisa?"
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0002T",
+   "bloco": 82,
+   "id": 27,
+   "imagem": "EMAN_0002TB",
+   "com": 84,
+   "sem": 101,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 86,
+     "jp": "京介「それは麻奈実だな」",
+     "pt": "Isso é a Manami."
+    },
+    {
+     "idx": 88,
+     "jp": "麻奈実「えっ？　えっ？　きょうちゃん、なんて言ったの？」",
+     "pt": "Hã? Hã? Kyou-chan, o que você disse?"
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0002T",
+   "bloco": 125,
+   "id": 28,
+   "imagem": "EMAN_0002TC",
+   "com": 128,
+   "sem": 142,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 130,
+     "jp": "京介「特に決まってないな」",
+     "pt": "Não decidi nada."
+    },
+    {
+     "idx": 132,
+     "jp": "麻奈実「それじゃあ、きょうちゃんもわたしと同じだね」",
+     "pt": "Então o Kyou-chan tá igual a mim, né."
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0008T",
+   "bloco": 29,
+   "id": 29,
+   "imagem": "EMAN_0008TA",
+   "com": 31,
+   "sem": 47,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 33,
+     "jp": "京介「麻奈実の気のせいだって」",
+     "pt": "É impressão sua, Manami."
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0008T",
+   "bloco": 72,
+   "id": 30,
+   "imagem": "EMAN_0008TB",
+   "com": 76,
+   "sem": 87,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 78,
+     "jp": "京介「すげードキドキした」",
+     "pt": "Meu coração disparou."
+    },
+    {
+     "idx": 80,
+     "jp": "麻奈実「どきどきしたの？」",
+     "pt": "Disparou?"
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0008T",
+   "bloco": 105,
+   "id": 31,
+   "imagem": "EMAN_0008TC",
+   "com": 108,
+   "sem": 125,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 110,
+     "jp": "京介「もう一度見に行くか？」",
+     "pt": "Quer ir ver de novo?"
+    },
+    {
+     "idx": 112,
+     "jp": "麻奈実「ううん、いろいろ見えたし」",
+     "pt": "Não, já vi bastante coisa."
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0008T",
+   "bloco": 185,
+   "id": 29,
+   "imagem": "EMAN_0008TA",
+   "com": 187,
+   "sem": 203,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 189,
+     "jp": "京介「麻奈実の気のせいだって」",
+     "pt": "É impressão sua, Manami."
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0008T",
+   "bloco": 228,
+   "id": 30,
+   "imagem": "EMAN_0008TB",
+   "com": 232,
+   "sem": 243,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 234,
+     "jp": "京介「すげードキドキした」",
+     "pt": "Meu coração disparou."
+    },
+    {
+     "idx": 236,
+     "jp": "麻奈実「どきどきしたの？」",
+     "pt": "Disparou?"
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0008T",
+   "bloco": 261,
+   "id": 31,
+   "imagem": "EMAN_0008TC",
+   "com": 264,
+   "sem": 281,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 266,
+     "jp": "京介「もう一度見に行くか？」",
+     "pt": "Quer ir ver de novo?"
+    },
+    {
+     "idx": 268,
+     "jp": "麻奈実「ううん、いろいろ見えたし」",
+     "pt": "Não, já vi bastante coisa."
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0015T",
+   "bloco": 30,
+   "id": 32,
+   "imagem": "EMAN_0015TA",
+   "com": 33,
+   "sem": 51,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 35,
+     "jp": "京介「なんで今頃ありがとうなんだよ？」",
+     "pt": "Por que esse obrigada agora?"
+    },
+    {
+     "idx": 38,
+     "jp": "麻奈実「だって、思い出したら言いたくなっちゃって」",
+     "pt": "Porque, quando eu lembrei, deu vontade de falar."
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0015T",
+   "bloco": 68,
+   "id": 33,
+   "imagem": "EMAN_0015TB",
+   "com": 72,
+   "sem": 99,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 74,
+     "jp": "京介「こっ……答えなきゃダメか？」",
+     "pt": "T-tenho que responder?"
+    },
+    {
+     "idx": 76,
+     "jp": "麻奈実「む、無理に答えなくてもいいんだよ？」",
+     "pt": "N-não precisa responder se não quiser, tá?"
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0015T",
+   "bloco": 132,
+   "id": 34,
+   "imagem": "EMAN_0015TC",
+   "com": 135,
+   "sem": 150,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 137,
+     "jp": "京介「足っていうより、他のところが……」",
+     "pt": "Mais que o pé, outra parte é que......"
+    },
+    {
+     "idx": 139,
+     "jp": "麻奈実「ん？　肩？　腰？」",
+     "pt": "Hm? Ombro? Lombar?"
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0015T",
+   "bloco": 211,
+   "id": 32,
+   "imagem": "EMAN_0015TA",
+   "com": 214,
+   "sem": 232,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 216,
+     "jp": "京介「なんで今頃ありがとうなんだよ？」",
+     "pt": "Por que esse obrigada agora?"
+    },
+    {
+     "idx": 219,
+     "jp": "麻奈実「だって、思い出したら言いたくなっちゃって」",
+     "pt": "Porque, quando eu lembrei, deu vontade de falar."
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0015T",
+   "bloco": 249,
+   "id": 33,
+   "imagem": "EMAN_0015TB",
+   "com": 253,
+   "sem": 280,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 255,
+     "jp": "京介「こっ……答えなきゃダメか？」",
+     "pt": "T-tenho que responder?"
+    },
+    {
+     "idx": 257,
+     "jp": "麻奈実「む、無理に答えなくてもいいんだよ？」",
+     "pt": "N-não precisa responder se não quiser, tá?"
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0015T",
+   "bloco": 313,
+   "id": 34,
+   "imagem": "EMAN_0015TC",
+   "com": 316,
+   "sem": 331,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 318,
+     "jp": "京介「足っていうより、他のところが……」",
+     "pt": "Mais que o pé, outra parte é que......"
+    },
+    {
+     "idx": 320,
+     "jp": "麻奈実「ん？　肩？　腰？」",
+     "pt": "Hm? Ombro? Lombar?"
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0018T",
+   "bloco": 36,
+   "id": 35,
+   "imagem": "EMAN_0018TA",
+   "com": 39,
+   "sem": 49,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 41,
+     "jp": "京介「それくらい分かるぜ。鹿苑寺だろ？」",
+     "pt": "Essa eu sei. Rokuon-ji, né?"
+    },
+    {
+     "idx": 43,
+     "jp": "麻奈実「正解～。今見ているのは舎利殿で、これを金閣っていうんだよね」",
+     "pt": "Certo~. O que a gente tá vendo é o salão das relíquias, que chamam de Kinkaku."
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0018T",
+   "bloco": 63,
+   "id": 36,
+   "imagem": "EMAN_0018TB",
+   "com": 66,
+   "sem": 84,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 68,
+     "jp": "京介「いや、違うだろ」",
+     "pt": "Não, não foi."
+    },
+    {
+     "idx": 70,
+     "jp": "麻奈実「ふぇっ？」",
+     "pt": "Hã?"
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0018T",
+   "bloco": 103,
+   "id": 37,
+   "imagem": "EMAN_0018TC",
+   "com": 105,
+   "sem": 118,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 107,
+     "jp": "京介「１３９４年だろ？」",
+     "pt": "Foi em 1394, não?"
+    },
+    {
+     "idx": 110,
+     "jp": "麻奈実「残念。不正解～」",
+     "pt": "Que pena. Errado~"
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0018T",
+   "bloco": 203,
+   "id": 35,
+   "imagem": "EMAN_0018TA",
+   "com": 206,
+   "sem": 216,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 208,
+     "jp": "京介「それくらい分かるぜ。鹿苑寺だろ？」",
+     "pt": "Essa eu sei. Rokuon-ji, né?"
+    },
+    {
+     "idx": 210,
+     "jp": "麻奈実「正解～。今見ているのは舎利殿で、これを金閣っていうんだよね」",
+     "pt": "Certo~. O que a gente tá vendo é o salão das relíquias, que chamam de Kinkaku."
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0018T",
+   "bloco": 230,
+   "id": 36,
+   "imagem": "EMAN_0018TB",
+   "com": 233,
+   "sem": 251,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 235,
+     "jp": "京介「いや、違うだろ」",
+     "pt": "Não, não foi."
+    },
+    {
+     "idx": 237,
+     "jp": "麻奈実「ふぇっ？」",
+     "pt": "Hã?"
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0018T",
+   "bloco": 270,
+   "id": 37,
+   "imagem": "EMAN_0018TC",
+   "com": 272,
+   "sem": 285,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 274,
+     "jp": "京介「１３９４年だろ？」",
+     "pt": "Foi em 1394, não?"
+    },
+    {
+     "idx": 277,
+     "jp": "麻奈実「残念。不正解～」",
+     "pt": "Que pena. Errado~"
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0023T",
+   "bloco": 39,
+   "id": 38,
+   "imagem": "EMAN_0023TA",
+   "com": 42,
+   "sem": 56,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 44,
+     "jp": "京介「悪代官とかか？」",
+     "pt": "Tipo magistrado corrupto?"
+    },
+    {
+     "idx": 47,
+     "jp": "麻奈実「ちがうよぉ、おさむらいさんの衣装なら似合うかなって。きっとカッコイイと思うよ？」",
+     "pt": "Nãããão, achei que a de samurai ia ficar bem. Com certeza ia ficar bonitão, sabia?"
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0023T",
+   "bloco": 79,
+   "id": 39,
+   "imagem": "EMAN_0023TB",
+   "com": 82,
+   "sem": 98,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 84,
+     "jp": "京介「実際落ちそうになっただろ」",
+     "pt": "Você quase caiu de verdade, né."
+    },
+    {
+     "idx": 86,
+     "jp": "麻奈実「きょうちゃんが助けてくれたもん」",
+     "pt": "O Kyou-chan me salvou."
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0023T",
+   "bloco": 110,
+   "id": 40,
+   "imagem": "EMAN_0023TC",
+   "com": 113,
+   "sem": 123,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 115,
+     "jp": "京介「おお、もちろんだ。今度は京都以外にも行ってみようぜ」",
+     "pt": "Claro que vamos. Da próxima vez, vamos a outros lugares além de Kyoto."
+    },
+    {
+     "idx": 117,
+     "jp": "麻奈実「そうだね。もっと色々なところに一緒に行きたいな」",
+     "pt": "É mesmo. Quero ir junto a muitos outros lugares."
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0023T",
+   "bloco": 245,
+   "id": 38,
+   "imagem": "EMAN_0023TA",
+   "com": 248,
+   "sem": 262,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 250,
+     "jp": "京介「悪代官とかか？」",
+     "pt": "Tipo magistrado corrupto?"
+    },
+    {
+     "idx": 253,
+     "jp": "麻奈実「ちがうよぉ、おさむらいさんの衣装なら似合うかなって。きっとカッコイイと思うよ？」",
+     "pt": "Nãããão, achei que a de samurai ia ficar bem. Com certeza ia ficar bonitão, sabia?"
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0023T",
+   "bloco": 285,
+   "id": 39,
+   "imagem": "EMAN_0023TB",
+   "com": 288,
+   "sem": 304,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 290,
+     "jp": "京介「実際落ちそうになっただろ」",
+     "pt": "Você quase caiu de verdade, né."
+    },
+    {
+     "idx": 292,
+     "jp": "麻奈実「きょうちゃんが助けてくれたもん」",
+     "pt": "O Kyou-chan me salvou."
+    }
+   ]
+  },
+  {
+   "cena": "_EMAN_0023T",
+   "bloco": 316,
+   "id": 40,
+   "imagem": "EMAN_0023TC",
+   "com": 319,
+   "sem": 329,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 321,
+     "jp": "京介「おお、もちろんだ。今度は京都以外にも行ってみようぜ」",
+     "pt": "Claro que vamos. Da próxima vez, vamos a outros lugares além de Kyoto."
+    },
+    {
+     "idx": 323,
+     "jp": "麻奈実「そうだね。もっと色々なところに一緒に行きたいな」",
+     "pt": "É mesmo. Quero ir junto a muitos outros lugares."
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0005T",
+   "bloco": 33,
+   "id": 41,
+   "imagem": "FAYA_0005TA",
+   "com": 37,
+   "sem": 53,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 39,
+     "jp": "京介「勿論だ。俺は実際、あいつがコスプレしたところを見たことがある」",
+     "pt": "Claro. Eu já vi ela de cosplay, de verdade."
+    },
+    {
+     "idx": 41,
+     "jp": "あやせ「ほ、本当なんだ……」",
+     "pt": "É-é verdade......"
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0005T",
+   "bloco": 77,
+   "id": 42,
+   "imagem": "FAYA_0005TB",
+   "com": 81,
+   "sem": 92,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 83,
+     "jp": "京介「いいか、あやせ。これは桐乃のためでもあるんだ」",
+     "pt": "Escuta, Ayase. Isto também é pela Kirino."
+    },
+    {
+     "idx": 86,
+     "jp": "あやせ「……どういうことです？」",
+     "pt": "......Como assim?"
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0005T",
+   "bloco": 106,
+   "id": 43,
+   "imagem": "FAYA_0005TC",
+   "com": 110,
+   "sem": 118,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 112,
+     "jp": "京介「あやせのタナトスコス、見てみたかったなあ」",
+     "pt": "Queria tanto ver a Ayase de cosplay da Thanatos..."
+    },
+    {
+     "idx": 115,
+     "jp": "あやせ「……だ、ダメなものはダメですっ」",
+     "pt": "......N-não é não, e pronto."
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0009T",
+   "bloco": 35,
+   "id": 44,
+   "imagem": "FAYA_0009TA",
+   "com": 38,
+   "sem": 48,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 40,
+     "jp": "京介「俺が好きなのは、お前だけだ……！」",
+     "pt": "A única de quem eu gosto é você...!"
+    },
+    {
+     "idx": 43,
+     "jp": "あやせ「そ、そんな大声で言わなくても」",
+     "pt": "N-não precisa falar tão alto assim."
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0009T",
+   "bloco": 61,
+   "id": 45,
+   "imagem": "FAYA_0009TB",
+   "com": 64,
+   "sem": 77,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 66,
+     "jp": "京介「それじゃあ……」",
+     "pt": "Então..."
+    },
+    {
+     "idx": 67,
+     "jp": "俺はお言葉に甘えて、ちょっとだけ羽目を外してみる＿ことにした。",
+     "pt": "Aproveitando a deixa, resolvi me soltar um pouquinho."
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0009T",
+   "bloco": 100,
+   "id": 46,
+   "imagem": "FAYA_0009TC",
+   "com": 104,
+   "sem": 117,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 106,
+     "jp": "京介「途中で止めんなって。気になるだろ？」",
+     "pt": "Não para no meio. Fiquei curioso, né?"
+    },
+    {
+     "idx": 108,
+     "jp": "あやせ「え？　でも、恥ずかしいですし……」",
+     "pt": "Hã? Mas é que dá vergonha..."
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0013T",
+   "bloco": 28,
+   "id": 47,
+   "imagem": "FAYA_0013TA",
+   "com": 32,
+   "sem": 42,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 34,
+     "jp": "京介「てことは、人目がなければしてくれるってこと？」",
+     "pt": "Quer dizer que, sem ninguém olhando, você deixa?"
+    },
+    {
+     "idx": 37,
+     "jp": "あやせ「そ、そういうことではなくてですねっ」",
+     "pt": "N-não é bem isso que eu quis dizer!"
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0013T",
+   "bloco": 57,
+   "id": 48,
+   "imagem": "FAYA_0013TB",
+   "com": 61,
+   "sem": 70,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 63,
+     "jp": "京介「なあ、本当にダメか？」",
+     "pt": "Escuta, não pode mesmo?"
+    },
+    {
+     "idx": 65,
+     "jp": "あやせ「だって、恥ずかしいじゃないですか」",
+     "pt": "Mas é que dá vergonha, ué."
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0013T",
+   "bloco": 82,
+   "id": 49,
+   "imagem": "FAYA_0013TC",
+   "com": 86,
+   "sem": 99,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 88,
+     "jp": "京介「じゃあ、そこの木陰とか？」",
+     "pt": "Então, ali na sombra da árvore?"
+    },
+    {
+     "idx": 91,
+     "jp": "あやせ「……え？」",
+     "pt": "......Hã?"
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0017T",
+   "bloco": 31,
+   "id": 50,
+   "imagem": "FAYA_0017TA",
+   "com": 35,
+   "sem": 45,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 37,
+     "jp": "京介「俺は今、あやせを見るのに忙しいからな」",
+     "pt": "É que agora eu tô ocupado olhando pra Ayase."
+    },
+    {
+     "idx": 40,
+     "jp": "あやせ「……え？　お、お兄さんっ、恥ずかしいこと言わないでくださいよっ」",
+     "pt": "......Hã? O-Onii-san, não diga coisas vergonhosas!"
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0017T",
+   "bloco": 70,
+   "id": 51,
+   "imagem": "FAYA_0017TB",
+   "com": 73,
+   "sem": 85,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 75,
+     "jp": "京介「……手、握ってもいいか？」",
+     "pt": "......Posso segurar a sua mão?"
+    },
+    {
+     "idx": 78,
+     "jp": "あやせ「えっ！？　……い、いいですよ？」",
+     "pt": "Hã!? ......P-pode, ué."
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0017T",
+   "bloco": 99,
+   "id": 52,
+   "imagem": "FAYA_0017TC",
+   "com": 103,
+   "sem": 120,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 105,
+     "jp": "京介「それじゃあ、抱きしめててやろうか？」",
+     "pt": "Então, quer que eu te abrace?"
+    },
+    {
+     "idx": 107,
+     "jp": "あやせ「え？　い、いきなりなにを言うんですか！？」",
+     "pt": "Hã? O-o que você tá dizendo do nada!?"
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0025T",
+   "bloco": 33,
+   "id": 53,
+   "imagem": "FAYA_0025TA",
+   "com": 37,
+   "sem": 49,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 39,
+     "jp": "京介「悪かったよ」",
+     "pt": "Foi mal."
+    },
+    {
+     "idx": 40,
+     "jp": "確かに、あやせを置いていったのは事実だ。＿そのせいで結果的にひとりになったわけで……。",
+     "pt": "De fato, eu deixei a Ayase pra trás. Por isso, no fim, ela ficou sozinha......"
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0025T",
+   "bloco": 61,
+   "id": 54,
+   "imagem": "FAYA_0025TB",
+   "com": 64,
+   "sem": 81,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 66,
+     "jp": "京介「そういえばさ、あやせ」",
+     "pt": "Por falar nisso, Ayase."
+    },
+    {
+     "idx": 69,
+     "jp": "あやせ「……なんですか？」",
+     "pt": "......O que foi?"
+    }
+   ]
+  },
+  {
+   "cena": "_FAYA_0025T",
+   "bloco": 102,
+   "id": 55,
+   "imagem": "FAYA_0025TC",
+   "com": 106,
+   "sem": 114,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 108,
+     "jp": "京介「当たり前だ。あやせの方を追いかけるに決まってるだろ」",
+     "pt": "Óbvio. Claro que eu ia atrás de você, Ayase."
+    },
+    {
+     "idx": 111,
+     "jp": "あやせ「……桐乃を放っておいてでも？」",
+     "pt": "......Mesmo largando a Kirino?"
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0001T",
+   "bloco": 26,
+   "id": 56,
+   "imagem": "GSEN_0001TA",
+   "com": 30,
+   "sem": 38,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 32,
+     "jp": "京介「言い訳じゃねーって、不可抗力だっただろ今のは！」",
+     "pt": "Não é desculpa, aquilo foi força maior!"
+    },
+    {
+     "idx": 35,
+     "jp": "瀬菜「ふっ、不可抗力とはいえ、人の胸に飛び込んでくることはないと思いますけど？」",
+     "pt": "M-mesmo sendo força maior, não precisava se jogar no peito dos outros, né?"
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0001T",
+   "bloco": 43,
+   "id": 57,
+   "imagem": "GSEN_0001TB",
+   "com": 46,
+   "sem": 57,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 48,
+     "jp": "京介「い、いや、そういうつもりじゃなかったんだが……気ぃ悪くしたなら謝るよ。すまんこの通りだ」",
+     "pt": "N-não, não era essa a intenção...... se te deixei chateada, peço desculpas. Foi mal, de verdade."
+    },
+    {
+     "idx": 49,
+     "jp": "瀬菜「べっ、別に、謝ってほしいわけじゃないですけど……」",
+     "pt": "N-não é que eu queira que você peça desculpas......"
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0001T",
+   "bloco": 63,
+   "id": 58,
+   "imagem": "GSEN_0001TC",
+   "com": 66,
+   "sem": 75,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 68,
+     "jp": "京介「あ、あ……あまりの出来事でその、気が動転したっつーか」",
+     "pt": "É-é que... com uma coisa daquelas, eu fiquei atordoado, sei lá."
+    },
+    {
+     "idx": 69,
+     "jp": "京介「お前と会った時のこととか、つい回想しちゃってよ……。離れるタイミングを失ったっつーか……」",
+     "pt": "Fiquei lembrando de quando te conheci e tal... e perdi a hora de sair, sei lá..."
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0005T",
+   "bloco": 42,
+   "id": 59,
+   "imagem": "GSEN_0005TA",
+   "com": 46,
+   "sem": 60,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 49,
+     "jp": "京介「｛125：大問題じゃねーか！｝」",
+     "pt": "｛125：Mas isso é um problemão!｝"
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0005T",
+   "bloco": 79,
+   "id": 60,
+   "imagem": "GSEN_0005TB",
+   "com": 83,
+   "sem": 89,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 85,
+     "jp": "京介「そりゃヒデエ話だが……あいつにもそれなりの事情があるのかもしれねーぜ？」",
+     "pt": "Que coisa horrível...... mas ele deve ter os motivos dele, não acha?"
+    },
+    {
+     "idx": 86,
+     "jp": "前に押し入れに隠れたものの妹が帰ってきて外に出られないって、メールで相談された事あったな……。",
+     "pt": "Uma vez ele me pediu ajuda por e-mail porque tinha se escondido no armário e a irmã voltou, e ele não conseguia sair......"
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0005T",
+   "bloco": 106,
+   "id": 61,
+   "imagem": "GSEN_0005TC",
+   "com": 109,
+   "sem": 120,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 111,
+     "jp": "京介「おまえもしたのかよ！？」",
+     "pt": "Você também fez isso!?"
+    },
+    {
+     "idx": 113,
+     "jp": "瀬菜「絵にリアリティを与えるために必要だったんですよ」",
+     "pt": "Era necessário pra dar realismo ao desenho."
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0009T",
+   "bloco": 49,
+   "id": 62,
+   "imagem": "GSEN_0009TA",
+   "com": 51,
+   "sem": 64,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 53,
+     "jp": "京介「いわゆるサポートだな」",
+     "pt": "O de apoio, digamos."
+    },
+    {
+     "idx": 54,
+     "jp": "京介「黒猫は話が書ける、絵も描ける、プログラムもできる。だけど今回はメインの作業は、瀬菜が自分でやりたいだろ？」",
+     "pt": "A Kuroneko escreve história, desenha e programa. Mas, desta vez, o trabalho principal você quer fazer sozinha, né?"
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0009T",
+   "bloco": 78,
+   "id": 63,
+   "imagem": "GSEN_0009TB",
+   "com": 82,
+   "sem": 108,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 84,
+     "jp": "京介「部長には、テストプレイヤーをしてもらったらどうかと思うんだ」",
+     "pt": "Pro presidente, que tal ele ser o testador?"
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0009T",
+   "bloco": 161,
+   "id": 64,
+   "imagem": "GSEN_0009TC",
+   "com": 164,
+   "sem": 175,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 166,
+     "jp": "京介「もうやめろ、真壁くんのライフがゼロだぞ」",
+     "pt": "Para com isso, a vida do Makabe-kun tá zerada."
+    },
+    {
+     "idx": 169,
+     "jp": "瀬菜「……はっ！」",
+     "pt": "......Ah!"
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0013T",
+   "bloco": 32,
+   "id": 65,
+   "imagem": "GSEN_0013TA",
+   "com": 35,
+   "sem": 49,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 37,
+     "jp": "京介「あーもういいかげんにしろよ！！　赤城は俺の彼氏じゃねえ！」",
+     "pt": "Ah, chega, para com isso!! O Akagi não é meu namorado!"
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0013T",
+   "bloco": 87,
+   "id": 66,
+   "imagem": "GSEN_0013TB",
+   "com": 89,
+   "sem": 97,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 91,
+     "jp": "京介「好きな奴とかいるのか？」",
+     "pt": "de alguém?"
+    },
+    {
+     "idx": 93,
+     "jp": "瀬菜「えっ、そ、それは……」",
+     "pt": "Hã? I-isso......"
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0013T",
+   "bloco": 115,
+   "id": 67,
+   "imagem": "GSEN_0013TC",
+   "com": 118,
+   "sem": 131,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 120,
+     "jp": "京介「そこがメインかよ？」",
+     "pt": "Essa é a parte principal?"
+    },
+    {
+     "idx": 123,
+     "jp": "瀬菜「もちろん！　ここは抑えておかなければいけないポイントです！」",
+     "pt": "Claro! É um ponto que não pode faltar!"
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0017T",
+   "bloco": 16,
+   "id": 68,
+   "imagem": "GSEN_0017TA",
+   "com": 18,
+   "sem": 23,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 20,
+     "jp": "京介「まあまあ、そうカリカリすんなよ」",
+     "pt": "Calma, calma, não fica tão irritada."
+    },
+    {
+     "idx": 21,
+     "jp": "俺は瀬菜をなだめに入った。＿兄妹ゲンカでこの場の空気を悪くするわけにもいかねーからな。",
+     "pt": "Fui acalmar a Sena. Não dá pra deixar briga de irmãos estragar o clima daqui."
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0017T",
+   "bloco": 43,
+   "id": 69,
+   "imagem": "GSEN_0017TB",
+   "com": 45,
+   "sem": 61,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 47,
+     "jp": "京介「まあ、赤城の扱いには慣れてるからな」",
+     "pt": "Bom, eu tô acostumado a lidar com o Akagi."
+    },
+    {
+     "idx": 50,
+     "jp": "瀬菜「ふふふふ……いただきました。いただきましたよそのお言葉……！」",
+     "pt": "Fufufufu...... consegui. Consegui essas palavras......!"
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0017T",
+   "bloco": 72,
+   "id": 70,
+   "imagem": "GSEN_0017TC",
+   "com": 74,
+   "sem": 82,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 76,
+     "jp": "京介「黒猫も言ってただろ？　自重が足りねーって」",
+     "pt": "A Kuroneko também disse, né? Que você não se contém."
+    },
+    {
+     "idx": 77,
+     "jp": "瀬菜「はい、すみません……」",
+     "pt": "Sim, desculpa......"
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0020T",
+   "bloco": 27,
+   "id": 71,
+   "imagem": "GSEN_0020TA",
+   "com": 30,
+   "sem": 37,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 32,
+     "jp": "京介「別にいいんじゃねえの？」",
+     "pt": "Acho que não tem problema, né?"
+    },
+    {
+     "idx": 33,
+     "jp": "京介「うまく言えねえけど、腐女子自体は悪いことじゃねえんだし……結局そいつ自身がどういうやつかってのが一番大事だと思うぞ、俺は」",
+     "pt": "Não sei dizer direito, mas ser fujoshi em si não é nada de errado...... no fim, acho que o mais importante é como a pessoa é."
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0020T",
+   "bloco": 50,
+   "id": 72,
+   "imagem": "GSEN_0020TB",
+   "com": 53,
+   "sem": 66,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 55,
+     "jp": "京介「瀬菜は……その……」",
+     "pt": "A Sena é...... bom......"
+    },
+    {
+     "idx": 56,
+     "jp": "京介「かっ……可愛いんじゃ……ねーかな？」",
+     "pt": "f...... fofa, não......?"
+    }
+   ]
+  },
+  {
+   "cena": "_GSEN_0020T",
+   "bloco": 82,
+   "id": 73,
+   "imagem": "GSEN_0020TC",
+   "com": 85,
+   "sem": 101,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 87,
+     "jp": "京介「そんなの……いいに決まってるだろ」",
+     "pt": "Isso...... é claro que pode."
+    },
+    {
+     "idx": 89,
+     "jp": "京介「人を好きになるのに、腐女子かどうかとか、気にしなくてもいいだろ。人目を気にしすぎなんだよ、おまえは」",
+     "pt": "Pra gostar de alguém, não precisa se preocupar se é fujoshi ou não. Você se preocupa demais com o que os outros vão pensar."
+    }
+   ]
+  },
+  {
+   "cena": "_IYAM_0003T",
+   "bloco": 28,
+   "id": 74,
+   "imagem": "IYAM_0003TA",
+   "com": 31,
+   "sem": 38,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 33,
+     "jp": "京介「どっちでもいい。闇猫でも黒猫でも」",
+     "pt": "Tanto faz. Yamineko ou Kuroneko."
+    },
+    {
+     "idx": 34,
+     "jp": "京介「話をしよう。ちゃんとさ」",
+     "pt": "Vamos conversar. Direito."
+    }
+   ]
+  },
+  {
+   "cena": "_IYAM_0003T",
+   "bloco": 48,
+   "id": 75,
+   "imagem": "IYAM_0003TB",
+   "com": 51,
+   "sem": 58,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 53,
+     "jp": "京介「おまえが心配なんだよ」",
+     "pt": "Eu tô preocupado com você."
+    },
+    {
+     "idx": 56,
+     "jp": "黒猫「……そ、そう」",
+     "pt": "......É-é?"
+    }
+   ]
+  },
+  {
+   "cena": "_KIFK_0001T",
+   "bloco": 45,
+   "id": 76,
+   "imagem": "KIFK_0001TA",
+   "com": 49,
+   "sem": 58,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 51,
+     "jp": "加奈子「へへぇ～♪　加奈子ぉ、今日ぉ、デートなんだよねぇ～ん」",
+     "pt": "Hehe~♪ A Kanako, hoje, tem encontro, sabiaaa~"
+    },
+    {
+     "idx": 54,
+     "jp": "あやせ「ええっ！？　デート！？　加奈子が！？」",
+     "pt": "Hããã!? Encontro!? A Kanako!?"
+    }
+   ]
+  },
+  {
+   "cena": "_KIFK_0001T",
+   "bloco": 87,
+   "id": 77,
+   "imagem": "KIFK_0001TB",
+   "com": 90,
+   "sem": 96,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 92,
+     "jp": "加奈子「男に決まってんだろ？　デートなんだから」",
+     "pt": "Óbvio que é homem, né? É encontro."
+    },
+    {
+     "idx": 94,
+     "jp": "あやせ「だよね、ごめん」",
+     "pt": "É, né, desculpa."
+    }
+   ]
+  },
+  {
+   "cena": "_KIFK_0001T",
+   "bloco": 116,
+   "id": 78,
+   "imagem": "KIFK_0001TC",
+   "com": 119,
+   "sem": 130,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 121,
+     "jp": "加奈子「京介」",
+     "pt": "O Kyousuke."
+    }
+   ]
+  },
+  {
+   "cena": "_KIFK_0006T",
+   "bloco": 34,
+   "id": 79,
+   "imagem": "KIFK_0006TA",
+   "com": 37,
+   "sem": 46,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 39,
+     "jp": "京介「ぷっ」",
+     "pt": "Pff!"
+    },
+    {
+     "idx": 40,
+     "jp": "京介「なに言ってんだおまえ」",
+     "pt": "Que é que você tá falando?"
+    }
+   ]
+  },
+  {
+   "cena": "_KIFK_0006T",
+   "bloco": 55,
+   "id": 80,
+   "imagem": "KIFK_0006TB",
+   "com": 58,
+   "sem": 69,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 60,
+     "jp": "京介「いや、最近ロリコンに目覚めた」",
+     "pt": "Não, é que recentemente eu despertei como um lolicon."
+    },
+    {
+     "idx": 62,
+     "jp": "加奈子「な、なんだそれっ」",
+     "pt": "Q-que é isso?!"
+    }
+   ]
+  },
+  {
+   "cena": "_KIFK_0019T",
+   "bloco": 25,
+   "id": 81,
+   "imagem": "KIFK_0019TA",
+   "com": 28,
+   "sem": 43,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 30,
+     "jp": "加奈子「……ども」",
+     "pt": "......E aí."
+    },
+    {
+     "idx": 31,
+     "jp": "加奈子「えーっと」",
+     "pt": "Hã......"
+    }
+   ]
+  },
+  {
+   "cena": "_KIFK_0019T",
+   "bloco": 80,
+   "id": 82,
+   "imagem": "KIFK_0019TB",
+   "com": 83,
+   "sem": 99,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 85,
+     "jp": "加奈子「……まあ、そんなとこっす」",
+     "pt": "......Bom, mais ou menos."
+    },
+    {
+     "idx": 86,
+     "jp": "ちょっと違うけど。",
+     "pt": "Não é bem isso."
+    }
+   ]
+  },
+  {
+   "cena": "_KIFK_0019T",
+   "bloco": 121,
+   "id": 83,
+   "imagem": "KIFK_0019TC",
+   "com": 124,
+   "sem": 133,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 126,
+     "jp": "加奈子「あの……」",
+     "pt": "É......"
+    },
+    {
+     "idx": 127,
+     "jp": "麻奈実「ん？」",
+     "pt": "Hm?"
+    }
+   ]
+  },
+  {
+   "cena": "_KIFK_0028T",
+   "bloco": 24,
+   "id": 84,
+   "imagem": "KIFK_0028TA",
+   "com": 26,
+   "sem": 33,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 28,
+     "jp": "京介「おい、聞いてんのか？」",
+     "pt": "Ei, tá me ouvindo?"
+    },
+    {
+     "idx": 30,
+     "jp": "桐乃「なに」",
+     "pt": "O quê?"
+    }
+   ]
+  },
+  {
+   "cena": "_KIFK_0028T",
+   "bloco": 49,
+   "id": 85,
+   "imagem": "KIFK_0028TB",
+   "com": 52,
+   "sem": 65,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 54,
+     "jp": "京介「俺が哀しいだろ」",
+     "pt": "Porque eu fico triste, ué."
+    },
+    {
+     "idx": 57,
+     "jp": "桐乃「は、はあ？」",
+     "pt": "H-hã?"
+    }
+   ]
+  },
+  {
+   "cena": "_KIFK_0028T",
+   "bloco": 81,
+   "id": 86,
+   "imagem": "KIFK_0028TC",
+   "com": 85,
+   "sem": 105,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 87,
+     "jp": "京介「なんでそこで加奈子の話が出てくるんだ？」",
+     "pt": "Por que a Kanako entra no assunto agora?"
+    },
+    {
+     "idx": 88,
+     "jp": "関係なくないか？",
+     "pt": "Não tem nada a ver, tem?"
+    }
+   ]
+  },
+  {
+   "cena": "_KIFK_0028T",
+   "bloco": 92,
+   "id": 87,
+   "imagem": "KIFK_0028TD",
+   "com": 96,
+   "sem": 105,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 98,
+     "jp": "京介「話をそらすなよ」",
+     "pt": "Não muda de assunto."
+    },
+    {
+     "idx": 100,
+     "jp": "桐乃「そらしてないよ」",
+     "pt": "Não tô mudando."
+    }
+   ]
+  },
+  {
+   "cena": "_KIFK_0030T",
+   "bloco": 46,
+   "id": 88,
+   "imagem": "KIFK_0030TA",
+   "com": 57,
+   "sem": 74,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 59,
+     "jp": "京介「『《妹×妹～し：しすたーしすたー　》すこんラブすとーりぃ～』というゲームだ」",
+     "pt": "É um jogo chamado \"Sister×Sister ~Siscon Love Story~\"."
+    },
+    {
+     "idx": 61,
+     "jp": "加奈子「死ねよ」",
+     "pt": "Morre."
+    }
+   ]
+  },
+  {
+   "cena": "_KIFK_0033T",
+   "bloco": 61,
+   "id": 89,
+   "imagem": "KIFK_0033TA",
+   "com": 64,
+   "sem": 86,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 67,
+     "jp": "加奈子「｛125：なにぃー！　どういうコト！？｝」",
+     "pt": "｛125：O quêêê! Como assim!?｝"
+    },
+    {
+     "idx": 69,
+     "jp": "あやせ「……お兄さんは、いま、桐乃と二人きりで話をしているころじゃないかな」",
+     "pt": "......O Onii-san deve estar agora conversando a sós com a Kirino."
+    }
+   ]
+  },
+  {
+   "cena": "_KIFK_0033T",
+   "bloco": 136,
+   "id": 90,
+   "imagem": "KIFK_0033TB",
+   "com": 139,
+   "sem": 146,
+   "prazo_ms": 4000,
+   "falas_com": [
+    {
+     "idx": 141,
+     "jp": "加奈子「知るかよｗｗ」",
+     "pt": "E eu com isso? kk"
+    },
+    {
+     "idx": 142,
+     "jp": "加奈子「つーか、妹だろ？」",
+     "pt": "Aliás, ela não é irmã dele?"
+    }
+   ]
+  }
+ ]
+}

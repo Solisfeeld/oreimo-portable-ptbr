@@ -1,0 +1,34 @@
+OK    N1_disco_errado — código 2 (esperado 2); trecho achado: 'ISO-base é NPJH50569'
+OK    N2_saida_em_entrega — código 2 (esperado 2); trecho achado: 'saída proibida'
+OK    N3_saida_existente — código 2 (esperado 2); trecho achado: 'build/iso_teste/'
+OK    N4_saida_existente_iso_teste — código 2 (esperado 2); trecho achado: 'já existe'
+OK    N5_saida_fora_iso_teste — código 2 (esperado 2); trecho achado: 'build/iso_teste/'
+OK    N6_pendente_sem_TESTE — código 2 (esperado 2); trecho achado: 'TESTE no nome'
+OK    N7_zano_sem_hud — código 2 (esperado 2); trecho achado: 'exige --hud'
+OK    N8_icon0_destino — código 2 (esperado 2); trecho achado: 'DESTINO DIVERGENTE'
+OK    N9_pendente_fica_fora — código 0 (esperado 0); trecho achado: '"fora_por_estado": 1'
+OK    N10_pic1_um_destino_21nov — código 2 (esperado 2); trecho achado: 'decidir se troca os dois'
+OK    I1_manifesto_alterado — 1 divergência(s); esperado trecho 'manifesto com sha256': sim — ['manifesto com sha256 8e8597273eb19361… ≠ esperado 7d8a61d077c2dc68…']
+OK    I2_md5_errado — 1 divergência(s); esperado trecho 'hash do candidato': sim — ['linha 509 CG302A.gim: hash do candidato ≠ manifesto (md5 DIFERENTE, sha256 ok)']
+OK    I3_chave_duplicada — 1 divergência(s); esperado trecho 'ambíguo': sim — ['linha 575 CG303A.gim: chave CG303A.gim também na linha 510 (ambíguo)']
+OK    I4_caminho_trocado — 1 divergência(s); esperado trecho 'não corresponde': sim — ['linha 509 CG302A.gim: caminho_completo /home/mike/Documentos/Oreimo/traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/candidatas/_pt_CG30x/CG303A_pt_APROVADA_maiusculas_V1_21nov.png não corresponde a candidata_escolhida traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/candidatas/_pt_CG30x/CG302A_pt_APROVADA_maiusculas_V1_21nov.png']
+OK    I5_pic1_irma_incoerente — 3 divergência(s); esperado trecho 'destino-irmão': sim — ['linha 530 ISO:PSP_GAME/INSDIR/PIC1.PNG: hash do candidato ≠ manifesto (md5 DIFERENTE, sha256 ok)', 'linha 567 first.dat:save/PIC1.PNG: destino-irmão /PSP_GAME/INSDIR/PIC1.PNG com candidata ou estado diferente — os dois lugares têm de receber o mesmo arquivo']
+OK    N11_first_icon0_icon1_trocados — 2 divergência(s); esperado trecho 'destino-irmão': sim — ['linha 557 first.dat:save/ICON1.PNG: destino-irmão /PSP_GAME/INSDIR/ICON0.PNG com candidata ou estado diferente — os dois lugares têm de receber o mesmo arquivo', 'linha 531 ISO:PSP_GAME/INSDIR/ICON0.PNG: destino-irmão first.dat:save/ICON1.PNG com candidata ou estado diferente — os dois lugares têm de receber o mesmo arquivo']
+OK    N12_first_duplicado — 2 divergência(s); esperado trecho 'ambíguo': sim — ['linha 575 first.dat:save/ICON0.PNG: chave save/ICON0.PNG também na linha 558 (ambíguo)', 'linha 575 first.dat:save/ICON0.PNG: first.dat:save/ICON0.PNG: duas linhas para o mesmo destino']
+OK    N13_first_inexistente — 1 divergência(s); esperado trecho 'caminho exato': sim — ['linha 558 first.dat:save/ICON9.PNG: first.dat:save/ICON9.PNG: 0 entradas com esse caminho exato na ISO-base (esperado 1)']
+OK    N14_first_mesmo_candidato — 1 divergência(s); esperado trecho 'mesmo candidato': sim — ['linha 558 first.dat:save/ICON0.PNG: mesmo candidato para PNGs JP diferentes (first.dat:save/ICON1.PNG e first.dat:save/ICON0.PNG) — destino trocado?']
+OK    N15_first_sem_irma — 1 divergência(s); esperado trecho 'sem linha no manifesto': sim — ['linha 531 ISO:PSP_GAME/INSDIR/ICON0.PNG: o mesmo PNG JP também está em first.dat:save/ICON1.PNG, sem linha no manifesto — um aprovado entra em todos os destinos']
+OK    N16_first_dimensoes — 1 divergência(s); esperado trecho 'dimensões': sim — ['linha 558 first.dat:save/ICON0.PNG: first.dat:save/ICON0.PNG: dimensões 480x272 ≠ JP 144x80']
+OK    N17_save_pic1_candidata_diferente — 3 divergência(s); esperado trecho 'destino-irmão': sim — ['linha 566 first.dat:save/PIC1.PNG: first.dat:save/PIC1.PNG: dimensões 144x80 ≠ JP 480x272', 'linha 527 ISO:PSP_GAME/PIC1.PNG: destino-irmão first.dat:save/PIC1.PNG com candidata ou estado diferente — os dois lugares têm de receber o mesmo arquivo']
+OK    P1_CG30x_D2 — código 0 (esperado 0); trecho achado: '"resultado": "OK"'
+OK    P2_hud_D1 — código 0 (esperado 0); trecho achado: '"resultado": "OK"'
+OK    P3_D1_aprovados_22nov — código 0 (esperado 0); trecho achado: '"resultado": "OK"'
+OK    N18_irmao_fora_do_filtro — código 2 (esperado 2); trecho achado: 'fora do filtro'
+OK    P6_CG201A_D1_8_destinos — código 0 (esperado 0); trecho achado: '"entradas_resdat": 8'
+OK    P7_icones_selos_first_D1 — código 0 (esperado 0); trecho achado: '"entradas_first": 2'
+OK    P8_icones_selos_first_D2 — código 0 (esperado 0); trecho achado: '"entradas_first": 2'
+OK    P9_pic1_tres_destinos_D1 — código 0 (esperado 0); trecho achado: '"entradas_first": 1'
+OK    P10_pic1_tres_destinos_D2 — código 0 (esperado 0); trecho achado: '"entradas_first": 1'
+OK    P5_pic1_dois_destinos_D2 — código 0 (esperado 0); trecho achado: '"resultado": "OK"'
+32/32
+saida 0

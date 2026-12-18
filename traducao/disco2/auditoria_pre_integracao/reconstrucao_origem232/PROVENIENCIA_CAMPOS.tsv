@@ -1,0 +1,14 @@
+campo	fonte	situacao
+cena	lacunas (pt-br vazio) de TRADUCOES_CONSOLIDADAS_DISCO2_2610_RECUPERADAS.tsv	RECUPERADO E CONFERIDO: conjunto de chaves = evidência base_original/CONFERENCIA_232.tsv
+idx	idem	RECUPERADO E CONFERIDO (idem)
+fontes_encontradas	log do notebook (.ipynb) + xlsx + FRESCURA.tsv	RECALCULADO das fontes preservadas pela regra do consolidador; sem evidência independente do valor original
+pt_notebook	log do notebook + FRESCURA.tsv	RECALCULADO (idem); sem evidência independente
+pt_revisada_xlsx	xlsx	RECUPERADO E CONFERIDO: = coluna versao_excel da evidência, nas 232 chaves
+pt_frescura_tsv	FRESCURA.tsv	RECUPERADO E CONFERIDO: = coluna versao_frescura da evidência, nas 232 chaves
+fonte_utilizada	regra de escolha do consolidador	RECALCULADO; CONFERIDO INDIRETAMENTE: o PT escolhido reproduz o FINAL oficial byte a byte
+versoes_alternativas	xlsx × FRESCURA.tsv	parte do Excel RECUPERADA E CONFERIDA (= relacao_excel_frescura da evidência); demais partes recalculadas
+problemas_alinhamento	reservadas.tsv × FRESCURA.tsv × xlsx	RECALCULADO das fontes preservadas; sem evidência independente
+problemas_tecnicos	conferir_codigos (determinístico) + humana_disco2._conferir sobre os arquivos de cena ATUAIS e o construir/quebra ATUAIS	RECALCULADO COM O ESTADO ATUAL: os avisos de caixa podem diferir do original se cenas/layout mudaram; NÃO VERIFICÁVEL contra o original
+problemas_tecnicos_alternativa_xlsx	conferir_codigos sobre a versão xlsx	RECALCULADO (determinístico); sem evidência independente
+revisao_humana	texto fixo do consolidador + observacoes do FRESCURA.tsv + códigos	RECALCULADO (determinístico); é um rótulo de procedência, NÃO um parecer de revisão
+pt_alternativa_xlsx	xlsx (texto integral)	RECUPERADO: texto integral da célula do xlsx; consistência com a evidência via versao_excel

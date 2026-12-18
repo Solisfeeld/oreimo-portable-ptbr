@@ -1,0 +1,594 @@
+# CENA DSAO_0067A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・両親殿のお言葉でござる
+EN: Saori Route ・ My Parent's Words
+HB: Rota Saori ・ Palavras de meus pais
+ES: Ruta de Saori · Las Palabras De Mis Padres
+PT: Rota Saori · Das palavras dos honrados pais
+NT: 両親殿 = 'honrados pais' (registro samurai do título).
+ST: ok
+
+@12 narracao id=8360 alinh=id
+JP: 秋葉原で沙織と会ってから早数日──
+EN: It has been a few days after I met Saori in＿Akihabara.
+HB: Já se passaram alguns dias desde que encontrei＿Saori em Akihabara.
+ES: Han pasado unos días desde que conocí a Saori en Akihabara.
+PT: Já faz alguns dias desde que encontrei a Saori em Akihabara—
+ST: ok
+
+@13 narracao id=8361 alinh=id
+JP: あれから、沙織とは音信不通になっている
+EN: Since then, I have not been in contact with her.
+HB: Desde então, não tive mais contato com ela.
+ES: Desde entonces, no he estado en contacto con ella.
+PT: Desde então, não tive mais notícias da Saori.
+ST: ok
+
+@14 narracao id=8363 alinh=id
+JP: 携帯も駄目、チャットにもログインなし
+EN: She won't pick up her cell phone or log into the＿chat.
+HB: Ela não pega seu celular ou entra no chat.
+ES: No contesta su celular ni entra al chat.
+PT: Celular, nada; no chat, nenhum login.
+ST: ok
+
+@15 narracao id=8364 alinh=id
+JP: ＳＮＳへの書き込みもなく、桐乃たちとも連絡を取っていないようだ
+EN: She hasn't been on any social network sites, and＿hasn't contacted Kirino or anyone else.
+HB: Ela não esteve em nenhum site de rede social e não＿entrou em contato com Kirino ou qualquer outra＿pessoa.
+ES: No ha estado en ningún sitio de redes sociales, y no ha＿contactado a Kirino ni a nadie más.
+PT: Nenhuma postagem nas redes sociais, e parece que ela também não falou com a Kirino e as outras.
+ST: ok
+
+@16 narracao id=8365 alinh=id
+JP: 打つ手の無くなった俺は、鳴らない携帯を眺めてはボーッと過ごす日々を送っていた
+EN: With nothing to do, I spent my days staring at my＿silent cellphone.
+HB: Sem nada para fazer, passei meus dias olhando para＿o meu celular silencioso.
+ES: Sin nada que hacer, pasé mis días mirando fijamente＿mi celular silencioso.
+PT: Sem ter mais o que fazer, eu passava os dias olhando, abobado, o celular que não tocava.
+ST: ok
+
+@22 fala id=18183 locutor=佳乃 alinh=id
+JP: どうしたの、携帯とにらめっこなんかしちゃって
+EN: Yoshino「What's wrong, having a staring contest with your＿phone?」
+HB: Yoshino「O que há de errado em fazer uma competição de＿encarar o telefone?」
+ES: 「¿Qué pasa, teniendo un concurso de miradas con＿tu teléfono?」
+PT: O que foi, fazendo duelo de olhares com o celular?
+ST: ok
+
+@23 fala id=13419 locutor=京介 alinh=id
+JP: べっつにー
+EN: Kyousuke「Not really...」
+HB: Kyousuke「Nada realmente...」
+ES: 「Realmente no...」
+PT: Nadaaa.
+ST: ok
+
+@25 fala id=18184 locutor=佳乃 alinh=id
+JP: ふふ……。麻奈実ちゃんは直ぐご近所でしょ。悩むくらいなら会いに行ってみたら？
+EN: Yoshino「Fufu... Manami is your neighbor. If you're worried,＿why don't you go see her?」
+HB: Yoshino「Fufu... Manami é sua vizinha. Se você está＿preocupado, por que não vai vê-la?」
+ES: 「Fufu... Manami es tu vecina. Si estás preocupado, ¿por qué＿no vas a verla?」
+PT: Fufu... A Manami-chan mora logo ali, não mora? Se está tão aflito, por que não vai vê-la?
+ST: ok
+
+@26 narracao id=8366 alinh=id
+JP: なにをいきなり言いだすんだ？　……ああ、携帯見てたのを勘違いしたのか
+EN: What is she talking about all of a sudden? Ah, she＿must have misunderstood why I was looking at my＿cellphone.
+HB: Do que ela está falando de repente? Ah, ela deve＿ter entendido errado porque eu estava olhando＿para o meu celular.
+ES: ¿De qué está hablando de repente? Ah, debe haber＿malinterpretado por qué estaba mirando mi celular.
+PT: Do que ela tá falando assim do nada? ......Ah, entendeu errado por me ver olhando o celular.
+ST: ok
+
+@27 fala id=13420 locutor=京介 alinh=id
+JP: だから、俺と麻奈実はそういうんじゃねーって
+EN: Kyousuke「Manami and I aren't like that.」
+HB: Kyousuke「Manami e eu não somos assim.」
+ES: 「Manami y yo no somos así.」
+PT: Já disse, eu e a Manami não somos isso.
+ST: ok
+
+@29 fala id=18185 locutor=佳乃 alinh=id
+JP: はいはい、わかってますよ
+EN: Yoshino「Yes, yes, I know.」
+HB: Yoshino「Sim, sim, eu sei.」
+ES: 「Sí, sí, lo sé.」
+PT: Sei, sei, eu entendo.
+ST: ok
+
+@30 narracao id=8367 alinh=id
+JP: なぜこのババアは、俺と麻奈実が付き合っていると思い込んでるんだ？
+EN: Why does this old hag think Manami and I are＿dating?
+HB: Por que essa velha pensa que Manami e eu estamos＿namorando?
+ES: ¿Por qué esta vieja piensa que Manami y yo estamos saliendo?
+PT: Por que essa velha tá convencida de que eu e a Manami namoramos?
+ST: ok
+
+@31 narracao id=8368 alinh=id
+JP: あいつとはそんな仲じゃねえって何度言っても、こんな感じだ
+EN: I don't know how many times I told her we don't＿have that kind of relationship.
+HB: Não sei quantas vezes eu disse a ela que não temos＿esse tipo de relacionamento.
+ES: No sé cuántas veces le dije que no tenemos ese tipo＿de relación.
+PT: Por mais que eu diga que não temos esse tipo de relação, é sempre assim.
+ST: ok
+
+@32 narracao id=8369 alinh=id
+JP: 確かに麻奈実のことは好きだよ？　でも、色恋沙汰の好きって感情とは違う
+EN: Sure, I like Manami, but not in that way.
+HB: Claro, eu gosto de Manami, mas não desse jeito.
+ES: Claro, me gusta Manami, pero no de esa manera.
+PT: Claro que eu gosto da Manami, né? Mas é diferente do gostar de romance.
+ST: ok
+
+@33 narracao id=8370 alinh=id
+JP: それに、俺にだって選ぶ権利はあるだろ！
+EN: Besides, I have the right to decide that!
+HB: Além disso, tenho o direito de decidir isso!
+ES: Además, ¡tengo el derecho de decidir eso!
+PT: E, além disso, eu também tenho o direito de escolher!
+ST: ok
+
+@34 narracao id=8371 alinh=id
+JP: ──選ぶ権利、か
+EN: "The right to decide", huh...
+HB: "O direito de decidir", hein...
+ES: «El derecho de decidir», huh...
+PT: —O direito de escolher, é?
+ST: ok
+
+@35 fala id=13421 locutor=京介 alinh=id
+JP: なあ、もしもの話だ
+EN: Kyousuke「Hey, just what if though...」
+HB: Kyousuke「Ei, e se...」
+ES: 「Oye, solo por decir...」
+PT: Escuta, é só uma hipótese.
+ST: ok
+
+@37 fala id=13422 locutor=京介 alinh=id
+JP: 自分の娘が嫁に行くとしたら、どう思う？
+EN: Kyousuke「If your daughter went and got married, what would＿you think?」
+HB: Kyousuke「Sua filha fosse e se casasse, o que você pensaria?」
+ES: 「Si tu hija se fuera a casar, ¿qué pensarías?」
+PT: Se a sua filha fosse casar, o que você acharia?
+ST: ok
+
+@38 fala id=13423 locutor=京介 alinh=id
+JP: それも望んでいない形で
+EN: Kyousuke「I mean, married in a way you don't want.」
+HB: Kyousuke「Quer dizer, casada de um jeito que você não quer.」
+ES: 「Quiero decir, casarse de una manera que no quieres.」
+PT: E de um jeito que ela não quer.
+ST: ok
+
+@40 fala id=18186 locutor=佳乃 alinh=id
+JP: なあに？　いきなり変なこと聞いて
+EN: Yoshino「Huh? Why are you asking this so suddenly?」
+HB: Yoshino「Hã? Por que você está perguntando isso tão de＿repente?」
+ES: 「¿Huh? ¿Por qué preguntas esto tan de repente?」
+PT: O quê? Perguntando uma coisa estranha dessas assim, do nada?
+ST: ok
+
+@41 fala id=13424 locutor=京介 alinh=id
+JP: いいから。ちょっと気になってさ
+EN: Kyousuke「Just roll with it. I'm just curious.」
+HB: Kyousuke「Simplesmente. Só estou curioso.」
+ES: 「Solo déjalo fluir. Solo tengo curiosidad.」
+PT: Deixa. É que fiquei curioso.
+ST: ok
+
+@43 fala id=18187 locutor=佳乃 alinh=id
+JP: そうねえ……。少なくとも私は──
+EN: Yoshino「Hmmm... At the least, I...」
+HB: Yoshino「Hmmm... Pelo menos, eu...」
+ES: 「Hmmm... Al menos, yo...」
+PT: Bom... pelo menos eu—
+ST: ok
+
+@44 fala id=18188 locutor=佳乃 alinh=id
+JP: 桐乃だったら、そんなことにはならないって思ってる
+EN: Yoshino「Think that Kirino would not do that.」
+HB: Yoshino「Penso que Kirino não faria isso.」
+ES: 「Pienso que Kirino no haría eso.」
+PT: acho que, sendo a Kirino, isso não aconteceria.
+ST: ok
+
+@45 narracao id=8372 alinh=id
+JP: 自信たっぷりだな……
+EN: She sure is confident...
+HB: Ela com certeza está confiante...
+ES: Ella sí que está segura...
+PT: Quanta confiança...
+ST: ok
+
+@47 fala id=18189 locutor=佳乃 alinh=id
+JP: あんただって、そう思うでしょ？
+EN: Yoshino「You think so too, right?」
+HB: Yoshino「Você também acha, certo?」
+ES: 「Tú también piensas eso, ¿verdad?」
+PT: Você também acha, não acha?
+ST: ok
+
+@48 fala id=13425 locutor=京介 alinh=id
+JP: うん……
+EN: Kyousuke「Yeah...」
+HB: Kyousuke「Sim...」
+ES: 「Sí...」
+PT: É...
+ST: ok
+
+@49 narracao id=8374 alinh=id
+JP: お袋の言う通りだ
+EN: Exactly as my mother says...
+HB: Exatamente como minha mãe diz...
+ES: Exactamente como dice mi madre...
+PT: É como a minha mãe diz.
+ST: ok
+
+@50 narracao id=8375 alinh=id
+JP: 桐乃だったら、そんなヘマは踏まないだろ
+EN: If it was Kirino, this kind of blunder wouldn't＿happen.
+HB: Se fosse Kirino, este tipo de engano não＿aconteceria.
+ES: Si fuera Kirino, este tipo de error no pasaría.
+PT: A Kirino não ia cometer uma burrada dessas.
+ST: ok
+
+@51 narracao id=8376 alinh=id
+JP: お袋は自分の娘のことを信頼しているから、胸を張って答えることができたんだ
+EN: My mother trusts Kirino, so she can say that with＿complete confidence.
+HB: Minha mãe confia em Kirino, então ela pode dizer＿isso com total confiança.
+ES: Mi madre confía en Kirino, así que puede decir eso con total＿confianza.
+PT: A minha mãe confia na filha, por isso pôde responder de cabeça erguida.
+ST: ok
+
+@53 fala id=18190 locutor=佳乃 alinh=id
+JP: それじゃ、お母さんは買い物に行ってくるから
+EN: Yoshino「Well, I'm going shopping now.」
+HB: Yoshino「Bem, vou fazer compras agora.」
+ES: 「Bueno, voy de compras ahora.」
+PT: Bom, a mamãe vai às compras.
+ST: ok
+
+@55 fala id=18191 locutor=佳乃 alinh=id
+JP: あんたは留守番よろしくね
+EN: Yoshino「Watch the house for me, alright?」
+HB: Yoshino「Vigie a casa por mim, está bem?」
+ES: 「Cuida la casa por mí, ¿de acuerdo?」
+PT: Cuida da casa, tá?
+ST: ok
+
+@59 fala id=13426 locutor=京介 alinh=id
+JP: 自分の娘か……
+EN: Kyousuke「One's own daughter...」
+HB: Kyousuke「A própria filha...」
+ES: 「Una hija propia...」
+PT: A própria filha, é...
+ST: ok
+
+@60 narracao id=8377 alinh=id
+JP: そういや、沙織の両親は今回の結婚のことどう思ってるんだろうな……
+EN: Speaking of which, what do Saori's parents think of＿the engagement...
+HB: Falando nisso, o que os pais de Saori acham do＿noivado...
+ES: Una hija propia...
+PT: Falando nisso, o que será que os pais da Saori acham desse casamento...
+ST: ok
+
+@61 narracao id=8378 alinh=id
+JP: 沙織は『両親の面子のため』って言ってたけど……
+EN: Saori said it was for the "Honor of my parents," but...
+HB: Saori disse que era pela "honra de seus pais",＿mas...
+ES: Hablando de eso, ¿qué piensan los padres de Saori＿del compromiso...
+PT: A Saori disse que era "pela honra dos pais", mas...
+ST: ok
+
+@62 fala id=13427 locutor=京介 alinh=id
+JP: うーむ……
+EN: Kyousuke「Hmm...」
+HB: Kyousuke「Hmm...」
+ES: 「Hmm...」
+PT: Hmmm...
+NT: reaproveitado de DSAO_0005A@223
+ST: ok
+
+@74 narracao id=8379 alinh=id
+JP: ──その夜
+EN: That night...
+HB: Naquela noite...
+ES: Esa noche...
+PT: —Naquela noite.
+ST: ok
+
+@75 narracao id=8380 alinh=id
+JP: 俺は帰宅した親父の前でこんな話をした
+EN: I tried having the same conversation with my dad＿who just came home.
+HB: Tentei ter a mesma conversa com meu pai,＿que acabou de chegar em casa.
+ES: Intenté tener la misma conversación con mi papá＿que acababa de llegar a casa.
+PT: Puxei este assunto com o meu pai, que tinha acabado de chegar em casa.
+ST: ok
+
+@85 fala id=13428 locutor=京介 alinh=id
+JP: なあ、もしも……。もしもの話だ
+EN: Kyousuke「Hey, just what if though...」
+HB: Kyousuke「Ei, e se...」
+ES: 「Oye, solo por decir...」
+PT: Escuta, e se... É só uma hipótese.
+ST: ok
+
+@86 fala id=13429 locutor=京介 alinh=id
+JP: すごく性格のいい子がいるとしてさ
+EN: Kyousuke「If there was this really good person...」
+HB: Kyousuke「Se existisse essa pessoa realmente boa...」
+ES: 「Si hubiera esta persona realmente buena...」
+PT: Digamos que exista uma pessoa de ótimo caráter,
+NT: すごく性格のいい子 / その子: sem gênero no JP; PT 'pessoa' mantém a ambiguidade (o pai pensa na Kirino).
+ST: ok
+
+@87 fala id=13430 locutor=京介 alinh=id
+JP: その子は両親のためだと思って、親の言いなりになってるんだ
+EN: Kyousuke「And because she thought it was for her parents'＿sake, she followed them to the dot.」
+HB: Kyousuke「E porque ela pensou que era para o bem de seus＿pais, ela os seguiu até o ponto.」
+ES: 「Y porque pensaba que era por el bien de sus padres,＿los siguió al pie de la letra.」
+PT: que, achando que é pelo bem dos pais, faz tudo o que eles mandam.
+ST: ok
+
+@88 fala id=13431 locutor=京介 alinh=id
+JP: それで、自分の人生をふいにしちまってるんだけど……
+EN: Kyousuke「To the point that it starts messing with her own＿life...」
+HB: Kyousuke「A ponto de começar a mexer com a própria vida＿dela...」
+ES: 「Hasta el punto de que empieza a arruinar su propia vida...」
+PT: E, com isso, tá jogando a própria vida fora...
+ST: ok
+
+@89 fala id=13432 locutor=京介 alinh=id
+JP: もし、そんな子が自分の子どもだったら親父はどうする？
+EN: Kyousuke「If this was your child, what would you do?」
+HB: Kyousuke「Se essa fosse sua filho, o que você faria?」
+ES: 「Si este fuera tu hijo, ¿qué harías?」
+PT: Se fosse um filho seu, o que você faria, pai?
+NT: Revisão: 自分の子ども sem gênero; 'filha sua' contradizia a ambiguidade de @86 ('pessoa') → 'um filho seu' (genérico).
+ST: ok
+
+@91 fala id=1081 locutor=大介 alinh=id
+JP: ……それは桐乃のことか？
+EN: Daisuke「...Are we talking about Kirino?」
+HB: Daisuke「...Estamos falando de Kirino?」
+ES: 「...¿Estamos hablando de Kirino?」
+PT: ......Isso é sobre a Kirino?
+ST: ok
+
+@92 fala id=13433 locutor=京介 alinh=id
+JP: ンなわきゃねーだろ。たとえ話だってば
+EN: Kyousuke「Of course not. This is just a hypothetical question.」
+HB: Kyousuke「Claro que não. Esta é apenas uma questão＿hipotética.」
+ES: 「Por supuesto que no. Esto es＿solo una pregunta hipotética.」
+PT: Claro que não, né. É só um exemplo.
+ST: ok
+
+@93 narracao id=8381 alinh=id
+JP: つーか俺、すごく性格のいい子って言ったじゃねーか！
+EN: Besides, I said someone who was a good person!
+HB: Além disso, eu disse alguém que era uma boa pessoa!
+ES: Además, dije que alguien que era una buena persona!
+PT: Aliás, eu falei "uma pessoa de ótimo caráter", pô!
+ST: ok
+
+@94 narracao id=8382 alinh=id
+JP: 親馬鹿も大概にしろよ、このクソ親父！
+EN: Stay within some bounds of doting on your＿daughter, damn old man!
+HB: Fique dentro dos limites de mimar sua filha,＿maldito velho!
+ES: ¡Mantente dentro de algunos límites de mimar a tu hija,＿maldito viejo!
+PT: Paparicação tem limite, seu velho!
+ST: ok
+
+@95 narracao id=8383 alinh=id
+JP: ──などとは……恐ろしくて、口が裂けても言えませんが
+EN: Which I would never say even if my mouth was torn＿open, but...
+HB: O que eu nunca diria mesmo que minha boca＿estivesse aberta, mas...
+ES: Lo cual nunca diría ni siquiera si me rasgaran la boca, pero...
+PT: —isso, claro... dá medo; nem que me rasgassem a boca eu diria.
+ST: ok
+
+@97 fala id=1082 locutor=大介 alinh=id
+JP: たとえ、か……
+EN: Daisuke「Hypothetical, huh...」
+HB: Daisuke「Hipotetico, né...」
+ES: 「¿Hipotética, huh...」
+PT: Um exemplo, é...
+ST: ok
+
+@98 fala id=1083 locutor=大介 alinh=id
+JP: ……【子どもの不幸】は親の責任だ
+EN: Daisuke「...【The Misery of a Child】 is a parent's responsibility.」
+HB: Daisuke「...【A miséria de uma criança】 é responsabilidade＿dos pais.」
+ES: 「...【La Miseria De Un Hijo】 es responsabilidad de＿los padres.」
+PT: ......【A infelicidade dos filhos】 é responsabilidade dos pais.
+NT: Termo O.R.E. 子どもの不幸 = 'A infelicidade dos filhos'.
+ST: ok
+
+@99 fala id=13434 locutor=京介 alinh=id
+JP: どういうこと？
+EN: Kyousuke「What do you mean?」
+HB: Kyousuke「O que você quer dizer?」
+ES: 「¿Qué quieres decir?」
+PT: Como assim?
+ST: ok
+
+@101 fala id=1084 locutor=大介 alinh=id
+JP: 子どもが成長するのは、その子の勝手だ
+EN: Daisuke「How a kid grows is their own choice.」
+HB: Daisuke「Como uma criança cresce é uma escolha própria.」
+ES: 「Cómo crece un niño es su propia elección.」
+PT: Como o filho cresce, isso é com ele.
+ST: ok
+
+@103 fala id=1085 locutor=大介 alinh=id
+JP: だが、その子の成長の指針となるのは親だ
+EN: Daisuke「But the compass that guides them is their parents.」
+HB: Daisuke「Mas a bússola que os guia são seus pais.」
+ES: 「Pero la brújula que los guía son sus padres.」
+PT: Mas quem serve de bússola pra esse crescimento são os pais.
+ST: ok
+
+@105 fala id=1086 locutor=大介 alinh=id
+JP: 子どもは、自分の一番身近にいる存在の背中を見て育つものだからな
+EN: Daisuke「A child is the closest thing to your own existence＿that you raise.」
+HB: Daisuke「Uma criança é a coisa mais próxima de sua própria＿existência que você cria.」
+ES: 「Un hijo es lo más cercano a tu propia existencia que crías.」
+PT: Porque os filhos crescem olhando as costas de quem está mais perto deles.
+NT: EN errou; JP: os filhos crescem olhando as costas de quem está mais perto.
+ST: ok
+
+@106 fala id=13435 locutor=京介 alinh=id
+JP: 一番身近にいる、ね……
+EN: Kyousuke「The closest thing to yourself, huh...」
+HB: Kyousuke「A coisa mais próxima de você, hein...」
+ES: 「Lo más cercano a ti mismo, huh...」
+PT: De quem está mais perto, é...
+ST: ok
+
+@107 narracao id=8385 alinh=id
+JP: 俺は沙織のことを思い出していた
+EN: I remembered Saori.
+HB: Lembrei-me de Saori.
+ES: Recordé a Saori.
+PT: Lembrei da Saori.
+ST: ok
+
+@108 narracao id=8386 alinh=id
+JP: マンションに一人で暮らしている沙織は、いったい誰が一番近くにいるのだろう
+EN: Who is closest to Saori, since she lives alone in an＿apartment?
+HB: Quem é mais próximo de Saori, já que ela mora＿sozinha em um apartamento?
+ES: ¿Quién es lo más cercano a Saori, ya que vive sola en＿un departamento?
+PT: A Saori mora sozinha num apartamento; quem será, afinal, a pessoa mais próxima dela?
+ST: ok
+
+@109 narracao id=8387 alinh=id
+JP: 誰が今のあいつを支えているのか。誰があいつの指針となってやっているのか
+EN: Who is supporting her? Who is her compass?
+HB: Quem a está apoiando? Quem é a bússola dela?
+ES: ¿Quién la está apoyando? ¿Quién es su brújula?
+PT: Quem estará apoiando ela agora? Quem estará servindo de bússola pra ela?
+ST: ok
+
+@110 narracao id=8388 alinh=id
+JP: 俺は沙織のことを知っているつもりだったけど──
+EN: I believed I knew Saori, but...
+HB: Eu acreditava que conhecia Saori, mas...
+ES: Creía conocer a Saori, pero...
+PT: Eu achava que conhecia a Saori, mas—
+ST: ok
+
+@111 narracao id=8389 alinh=id
+JP: ぜんぜん、まったく、これっぽっちも、知らなかった
+EN: I hadn't the faintest, slightest idea.
+HB: Eu não tinha a menor, a mais leve idéia.
+ES: No tenía la más mínima idea.
+PT: não conhecia nada, absolutamente nada, nem um pouquinho.
+ST: ok
+
+@113 fala id=1087 locutor=大介 alinh=id
+JP: でも、だからこそ──
+EN: Daisuke「But, that's why...」
+HB: Daisuke「Mas, é por isso...」
+ES: 「Pero, por eso...」
+PT: Mas, justamente por isso—
+ST: ok
+
+@115 fala id=1088 locutor=大介 alinh=id
+JP: 子を不幸にした親は、自分を一生恨むことになるだろう
+EN: Daisuke「Parents who bring their children misfortune are＿resented for the rest of their lives.」
+HB: Daisuke「Os pais que trazem infortúnio para seus filhos＿são ressentidos pelo resto de suas vidas.」
+ES: 「Los padres que traen desgracia a sus hijos son resentidos＿por el resto de sus vidas.」
+PT: os pais que fizerem os filhos infelizes vão se culpar pelo resto da vida.
+NT: EN errou; JP 自分を一生恨む = culpar-se (a si mesmos) a vida inteira.
+ST: ok
+
+@116 fala id=13436 locutor=京介 alinh=id
+JP: そういう、ものなのか？
+EN: Kyousuke「So it's like that?」
+HB: Kyousuke「Então é assim?」
+ES: 「¿Es así?」
+PT: É assim que funciona?
+ST: ok
+
+@118 fala id=1089 locutor=大介 alinh=id
+JP: 親というものは、子どもが思う以上に不器用なものだ
+EN: Daisuke「Parents who think about things other than their＿children are useless.」
+HB: Daisuke「Os pais que pensam em outras coisas além dos＿filhos são inúteis.」
+ES: 「Los padres que piensan en cosas que no sean sus hijos son＿inútiles.」
+PT: Os pais são mais desajeitados do que os filhos imaginam.
+NT: EN errou; JP 親は子どもが思う以上に不器用 = os pais são mais desajeitados do que os filhos pensam.
+ST: ok
+
+@121 narracao id=8390 alinh=id
+JP: 親父は新聞に目を落とし、それっきりなにも言わなかった
+EN: After putting his eyes on his newspaper, he said＿nothing more.
+HB: Depois de colocar os olhos no jornal, não disse＿mais nada.
+ES: Después de poner sus ojos en su periódico, no dijo nada más.
+PT: O meu pai baixou os olhos pro jornal e não disse mais nada.
+ST: ok
+
+@140 narracao id=8391 alinh=id
+JP: ベッドの中、俺は親父の言葉を思い出していた
+EN: In my bed, I started remembering what my dad said.
+HB: Na minha cama, comecei a me lembrar do que meu＿pai disse.
+ES: En mi cama, comencé a recordar lo que dijo mi papá.
+PT: Na cama, eu me lembrava das palavras do meu pai.
+ST: ok
+
+@141 narracao id=8392 alinh=id
+JP: 『子どもの不幸は親の責任』『親は子どもが思う以上に不器用』
+EN: "The Misery of a Child is a parent's responsibility."＿"Parents who think about things other than their＿children are useless."
+HB: "A miséria de uma criança é responsabilidade dos＿pais." "Os pais que pensam em outras coisas além＿dos filhos são inúteis."
+ES: «La Miseria De Un Hijo Es responsabilidad de los padres.»＿«Los padres que piensan en cosas que no sean sus hijos son＿inútiles.»
+PT: "A infelicidade dos filhos é responsabilidade dos pais." "Os pais são mais desajeitados do que os filhos imaginam."
+ST: ok
+
+@142 narracao id=8393 alinh=id
+JP: ……沙織の両親は、どうなんだ？
+EN: What about Saori's parents?
+HB: E os pais de Saori?
+ES: ¿Qué hay de los padres de Saori?
+PT: ......E os pais da Saori, como será?
+ST: ok
+
+@143 narracao id=8394 alinh=id
+JP: 娘が望まぬ結婚をしようとして、何も思わないのだろうか？
+EN: Do they not think anything of forcing their＿daughter into a marriage she doesn't want?
+HB: Será que eles não pensam em forçar sua filha a um＿casamento que ela não quer?
+ES: ¿No piensan nada de forzar a su hija a un matrimonio que ella＿no quiere?
+PT: A filha vai casar contra a vontade, e eles não sentem nada?
+ST: ok
+
+@144 fala id=13437 locutor=京介 alinh=id
+JP: ………………チッ
+EN: Kyousuke「...Tch.」
+HB: Kyousuke「...Tch.」
+ES: 「...Tch.」
+PT: ..................Tsc.
+ST: ok
+
+@145 narracao id=8396 alinh=id
+JP: 何気なく携帯を見ても、いつもの待ち受けが表示されているだけ
+EN: I casually look at my cellphone, expecting to see＿some sort of update.
+HB: Eu casualmente olho para o meu celular, esperando＿ver algum tipo de atualização.
+ES: Miro casualmente mi celular, esperando ver algún tipo＿de actualización.
+PT: Olho o celular sem pensar, mas só aparece o papel de parede de sempre.
+ST: ok
+
+@146 narracao id=8397 alinh=id
+JP: 着信も、メール受信を知らせるランプも点いちゃいねえ
+EN: No new mail, no notifications.
+HB: Nenhum novo e-mail, sem notificações.
+ES: No hay correos nuevos, ni notificaciones.
+PT: Nenhuma chamada, nem a luz de mensagem recebida acesa.
+ST: ok
+
+@147 narracao id=8398 alinh=id
+JP: 浮かんだ疑問を解決する手段は、今の俺には＿無かった──
+EN: There was nothing I could do to solve the problem＿in my own mind.
+HB: Não havia nada que eu pudesse fazer para resolver＿o problema em minha própria mente.
+ES: No había nada que pudiera hacer para resolver el problema＿en mi propia mente.
+PT: Pra resolver a dúvida que me surgiu, eu agora não tinha meio nenhum—
+ST: ok

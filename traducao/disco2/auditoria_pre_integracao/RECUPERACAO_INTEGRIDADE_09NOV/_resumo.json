@@ -1,0 +1,85 @@
+{
+ "pasta": "/home/mike/Documentos/Oreimo/traducao/disco2/auditoria_pre_integracao/RECUPERACAO_INTEGRIDADE_09NOV",
+ "sha256_fontes": {
+  "TRAB": "4011e34b413549f6e3097aaa049f86411f4498dd42e24310e6bc655f86deb988",
+  "V3": "fdb13868d7531859f0c3db33da85fab5161cf2b4a2fcd294a5d11a7ea57f6ae7",
+  "V4": "0366f463d075b7b19004d343bb8eacac771d672c5a6007f462b2ad5205554910",
+  "CAND": "c6b85eb963523faccda5ba6365161bdc017ec2767663041383a45fe55d1d21d3",
+  "TAB43": "28ce6d14b15358de43fc481a4489bdc89082c356f79e79575260a9020635dae7",
+  "PROP": "cf19c3a981c467ad96925eb01fc8e4b4dfc0786b0be6deaa5c48ee671046923e",
+  "PAR": "fe43b69e83c5663cbe775a5df4beaaf217313069dc01d16425b060160daba7cb",
+  "REA": "137d2d07631ba026770a288bd4d967a4c495db58caac604be66c9ab24768ffb2",
+  "REAF": "6d502309b3a28d882cea8d6dedfc4a53172fc77524d30273c67e238a0e2ece0d",
+  "INTEG": "297f2961de1d61b71ad9e988eaffcdc3fbd9e0e20ce3ce233ec5ee581d88a625",
+  "DIFV4": "626b268d46c2f5b7c3de7155d894bb4cee7cd4e54a689a7983109ef4b04ad802",
+  "T37": "5c0b30fdf1e4351ee492283b912e611eb7804727ca12f0efd6803a0d82bdbf1e",
+  "TES": "1d214e5b1f1c2b1f8244fa30a6b194b6f6593d98bc9d3c4611a86ae299f2878d",
+  "R303": "66637b2467d2ce6edae109388071e03251557028e20fc5ee47a7e85f68db9bba",
+  "R6": "fc11c66a0838f3b82433c7d2167f5166dd927030188b1241342bdd4ef30670bf",
+  "C46": "73b64a0b13ed25422380615855ae4d287fbec9c65a7e838f020cd15a4107e4e3",
+  "C6": "f591378e12d1acf0a895139a6e6a219b60f9d3dd39436ae0de40a4e3e1e840c5",
+  "D52": "a9632709c3e595f0fa3f497d2108c64626cef811091ecc4dc46048d873dd19c5",
+  "SEM": "d020c7a14fb32b82bccbad4659bf1fab34f8efe18b87b9cb2c1b546d201ba4d0",
+  "C438": "3215994f7ea457216a6c6a39cc3f2bfc4411634fae5ffdd508acfd2198365db7",
+  "F438": "ce2dc68f79fb55522d3467a6b59115444aecd0fce7b419a70370352ca0133bf3",
+  "R1122": "ef4eb2bdeec723b37ef370934cca53064cfe553a1d2956b85d97716ff225e5a2"
+ },
+ "trunc": 7,
+ "cat43": {
+  "IGUAL (proposta = texto integrado)": 18,
+  "DIVERGENTE": 18,
+  "TRUNCADA (proposta = reavaliação)": 6,
+  "TRUNCADA E DIVERGENTE": 1
+ },
+ "copia": {
+  "linhas": 2610,
+  "chaves_unicas": 2610,
+  "ordem_igual_TRABALHO": true,
+  "cabecalho_igual": true,
+  "campos_nao_pt_identicos": true,
+  "pt_diferente_de_TRABALHO": 42,
+  "pt_diferente_fora_das_43": 0,
+  "linhas_brutas_identicas": 2568,
+  "linhas_brutas_alteradas_fora_das_43": 0,
+  "modo_de_gravacao_das_43": {
+   "campo trocado (linha sem escape)": 42,
+   "linha regravada pelo csv (tinha escape)": 1
+  },
+  "43_iguais_a_cena_exceto_restauradas": true,
+  "restauradas_iguais_a_V4": true,
+  "nenhum_pt_comeca_com_..._sem_base": [
+   "_FAYA_0009T@127",
+   "_KIFK_0012A@382"
+  ],
+  "codigos_escala_presenca_igual_ao_JP": 0,
+  "codigos_escala_balanceados": 0,
+  "marcadores_circulados_iguais_ao_JP": 0,
+  "pt_vazio": 0,
+  "sha256_copia": "e993ec59e247bbe392fcdb74c34058b641514ab33b868c59f668ca86791efa15"
+ },
+ "cobertura": {
+  "303 novas|N1": 203,
+  "303 novas|N3": 43,
+  "303 novas|N0": 14,
+  "303 novas|N2": 43,
+  "6 antigas|N1": 6
+ },
+ "c438": {
+  "IA (REVISAO_SEMANTICA) veredito 'OK' sem justificativa individual": 427,
+  "IA (REVISAO_SEMANTICA) com nota individual": 5,
+  "Claude 4.6 (07/11) FIEL, com evidência individual": 6
+ },
+ "ocorrencias": {
+  "2610→RECUPERADAS": 224,
+  "RECUPERADAS→FINAL": 232,
+  "FINAL→REVISAO_FINAL": 8,
+  "REVISAO_FINAL→TRABALHO_07NOV": 3,
+  "TRABALHO_07NOV→REVISAO_NOVA": 2,
+  "TRABALHO_07NOV→CLAUDE46": 42,
+  "TRABALHO_07NOV→V2": 38,
+  "V2→V3": 1,
+  "V3→V4": 6,
+  "TRABALHO_07NOV→V4": 43,
+  "V4→CANDIDATA_PROPOSTA": 6
+ }
+}

@@ -1,0 +1,312 @@
+# CENA BKIR_0101G
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹が親友の話を聞かないわけがないＧ
+EN: Kirino Route · There's No Way My Little Sister Won't Listen To Her Best Friend - G
+HB: Rota Kirino · Não há como minha irmãzinha não ouvir sua melhor amiga - G
+ES: Ruta de Kirino · Es Imposible Que Mi Hermanita No Escuche＿A Su Mejor Amiga - G
+PT: Rota Kirino · Não tem como minha irmã não ouvir a melhor amiga G
+ST: ok
+
+@19 fala id=313 locutor=あやせ alinh=id
+JP: あのね、桐乃。あれは……そもそも陸上大会で活躍した桐乃に、何をプレゼントしたらいいんでしょうって、お兄さんに相談したことが始まりだったんだ
+EN: Ayase「Hey, Kirino. About that... It all started when I＿consulted Onii-san about what to get you for having＿participated in the track-and-field tournament.」
+HB: Ayase「Ei, Kirino. Sobre isso... Tudo começou quando＿consultei Onii-san sobre o que conseguir por ter＿participado do torneio de atletismo.」
+ES: 「Oye, Kirino. Sobre eso... Todo empezó cuando consulté＿con Onii-san sobre qué regalarte por haber participado en＿el torneo de atletismo.」
+PT: Sabe, Kirino... aquilo começou quando eu pedi conselho pro Onii-san sobre o que te dar por ter se destacado no torneio de atletismo.
+ST: ok
+
+@25 fala id=2223 locutor=桐乃 alinh=id
+JP: こいつに？　なんで？
+EN: Kirino「With this guy? Why?」
+HB: Kirino「Com esse cara? Porque?」
+ES: 「¿Con este tipo? ¿Por qué?」
+PT: Pra ele? Por quê?
+ST: ok
+
+@31 fala id=314 locutor=あやせ alinh=id
+JP: えっ……そ、それは……
+EN: Ayase「Eh... T-That's...」
+HB: Ayase「Eh... I-Isso é...」
+ES: 「¿Eh...? E-Eso es...」
+PT: Hã... é-é que...
+ST: ok
+
+@37 fala id=315 locutor=あやせ alinh=id
+JP: お兄さんなら、桐乃の趣味について詳しいし……桐乃が本当に一番欲しいものがわかるんじゃないかって……そう思ったの
+EN: Ayase「If it's Onii-san, I'm sure he knows what Kirino likes...＿and what Kirino truly desires the most... That's what＿I thought.」
+HB: Ayase「Se for Onii-san, tenho certeza que ele sabe o que＿Kirino gosta... e o que Kirino mais deseja... Isso＿foi o que eu pensei.」
+ES: 「Si es Onii-san, estoy segura de que sabe lo que le gusta＿a Kirino... y lo que Kirino realmente desea más... Eso es lo＿que pensé.」
+PT: Eu achei que... o Onii-san conhece bem os seus gostos... e devia saber o que você mais queria de verdade.
+ST: ok
+
+@39 fala id=2224 locutor=桐乃 alinh=id
+JP: ……ふ、ふうん
+EN: Kirino「...H-Hmmm.」
+HB: Kirino「...H-Hmmm.」
+ES: 「...H-Hmmm.」
+PT: ......Hã, é?
+ST: ok
+
+@40 fala id=9989 locutor=京介 alinh=id
+JP: おい桐乃、おまえはあまり喋るな。ぼろが出るぞ
+EN: Kyousuke「Hey Kirino, don't say too much. You'll expose＿yourself.」
+HB: Kyousuke「Ei Kirino, não fale muito. Você vai se expor.」
+ES: 「Oye Kirino, no digas demasiado. Te expondrás.」
+PT: Ei, Kirino, fala pouco. Senão você se entrega.
+ST: ok
+
+@46 fala id=2225 locutor=桐乃 alinh=id
+JP: ……わかった。でも、あとで説明してよね。なんであやせが……
+EN: Kirino「...I get it. However, you'll have to explain things to＿me afterwards. Why would Ayase...」
+HB: Kirino「...Já entendi. Entretanto, você terá que me＿explicar as coisas depois. Por que Ayase...」
+ES: 「...Entiendo. Sin embargo, tendrás que explicarme las cosas＿después. ¿Por qué Ayase...」
+PT: ......Tá bom. Mas depois você me explica. Por que a Ayase...
+ST: ok
+
+@52 fala id=316 locutor=あやせ alinh=id
+JP: えっと、どこまで話したっけ
+EN: Ayase「Hmm, where was I?」
+HB: Ayase「Hum, onde eu estava?」
+ES: 「Hmm, ¿dónde estaba?」
+PT: Hum, até onde eu contei?
+ST: ok
+
+@58 fala id=317 locutor=あやせ alinh=id
+JP: そうそう、それでね、お兄さんに『桐乃がいま一番欲しいもの』を調べてもらったの
+EN: Ayase「Right right, I got Onii-san to help me search for the＿"thing Kirino truly desires the most right now".」
+HB: Ayase「Certo, consegui que Onii-san me ajudasse a＿procurar a "coisa que Kirino realmente mais＿deseja neste momento".」
+ES: 「Cierto cierto, hice que Onii-san me ayudara a buscar＿la «cosa que Kirino realmente desea más ahora mismo».」
+PT: Isso, isso. Aí eu pedi pro Onii-san descobrir "o que a Kirino mais quer agora".
+ST: ok
+
+@59 narracao id=7106 alinh=id
+JP: そう、そしてそれは、コスプレ大会の優勝賞品である『ＥＸメルルの限定フィギュア』だったわけだ
+EN: That's right, and that was the championship prize＿"EX Meruru limited-edition figurine" for the cosplay＿tournament.
+HB: Isso mesmo, e esse foi o prêmio do campeonato＿"Figura de edição limitada EX Meruru" para o＿torneio de cosplay.
+ES: Así es, y esa era el premio del campeonato «figura de Meruru＿EX de edición limitada» del torneo de cosplay.
+PT: Isso mesmo. E a resposta foi a "figure limitada da EX Meruru", prêmio do campeão de um concurso de cosplay.
+ST: ok
+
+@77 fala id=318 locutor=あやせ alinh=id
+JP: ほぼ全裸じゃないですか死ねェェエェェェェ──！
+EN: Ayase「Isn't this practically nude, diiiiiiiiiie--!!」
+HB: Ayase「Isto não é praticamente nu, morraaaaaaaaaaaaaa...!」
+ES: 「¿No es esto prácticamente desnudo, miiiiiiiiue--!!」
+PT: Isso é praticamente pelada! Morraaaaaaaa—!
+ST: ok
+
+@79 fala id=319 locutor=あやせ alinh=id
+JP: わたし、絶対こんないやらしい服着ませんからね！
+EN: Ayase「I will absolutely not wear such lewd clothing!」
+HB: Ayase「Eu absolutamente não vou usar roupas tão＿indecentes!」
+ES: 「¡Definitivamente no usaré ropa tan lasciva!」
+PT: Eu nunca vou vestir uma roupa indecente dessas!
+ST: ok
+
+@81 narracao id=7107 alinh=id
+JP: あんときゃ、ホント大変だったよなあ……
+EN: It was really a horrifying time for me back then...
+HB: Foi realmente uma época horrível para mim naquela＿época...
+ES: Fue realmente un momento aterrador para mí en ese entonces...
+PT: Aquela época foi um sufoco...
+ST: ok
+
+@82 narracao id=7108 alinh=id
+JP: 俺のアドバイスを聞いたあやせは、ＥＸメルルの限定フィギュアを手に入れるためにコスプレ大会出場を決めた。といっても自分で参加するわけではなく──
+EN: After listening to my advice, Ayase decided to＿partake in the cosplay competition to win that EX＿Meruru limited-edition figurine. However, she didn't
+EN: personally join in the competition...
+HB: Depois de ouvir meu conselho, Ayase decidiu＿participar da competição de cosplay para ganhar＿aquela estatueta de edição limitada da Meruru EX.
+HB: Entretanto, ela não se juntou pessoalmente à＿competição.
+ES: Después de escuchar mi consejo, Ayase decidió participar＿en la competencia de cosplay para ganar esa figura de Meruru＿EX de edición limitada. Sin embargo, no
+ES: se unió personalmente a la competencia...
+PT: Com o meu conselho, a Ayase decidiu entrar no concurso de cosplay pela figure limitada da EX Meruru. Só que não ia participar ela mesma—
+ST: ok
+
+@90 narracao id=7109 alinh=id
+JP: メルルにそっくりなクラスメイト・加奈子に頼み、コスプレ大会に出場してもらった
+EN: She requested a classmate called Kanako that＿looked exactly like Meruru to join in her place.
+HB: Ela pediu a uma colega de classe chamada Kanako que＿se parecia exatamente com Meruru para entrar em seu＿lugar.
+ES: Le pidió a una compañera de clase llamada Kanako que＿se parecía exactamente a Meruru que participara en su lugar.
+PT: Ela pediu pra Kanako, uma colega de classe igualzinha à Meruru, participar do concurso.
+ST: ok
+
+@91 narracao id=7110 alinh=id
+JP: その結果、見事優勝をかっさらい──
+EN: In the end, she successfully claimed the＿championship...
+HB: No fim, ela conquistou o campeonato com sucesso...
+ES: Al final, reclamó con éxito el campeonato...
+PT: E o resultado foi uma vitória espetacular—
+ST: ok
+
+@107 fala id=320 locutor=あやせ alinh=id
+JP: ──というわけで、優勝賞品のフィギュアを手に入れることができたの
+EN: Ayase「...And so, she was able to get the grand prize＿figurine.」
+HB: Ayase「...E assim, ela conseguiu a estatueta do grande＿prêmio.」
+ES: 「...Y así, pudo obtener la figura del gran premio.」
+PT: —e foi assim que deu pra conseguir a figure do prêmio.
+NT: 手に入れることができた: sujeito oculto (Ayase via Kanako) → 'deu pra conseguir'.
+ST: ok
+
+@108 narracao id=7111 alinh=id
+JP: そういうことだ
+EN: And that's how it was.
+HB: E foi assim que aconteceu.
+ES: Y así fue como pasó.
+PT: Foi isso.
+ST: ok
+
+@109 narracao id=7112 alinh=id
+JP: だが、あやせの話には重要なところが一つ抜けている
+EN: However, there's something important Ayase didn't＿mention.
+HB: No entanto, há algo importante que Ayase não＿mencionou.
+ES: Sin embargo, hay algo importante que Ayase no mencionó.
+PT: Mas falta uma parte importante na história da Ayase.
+ST: ok
+
+@110 fala id=10010 locutor=京介 alinh=id
+JP: あやせ、アレも話してくれ。コスプレ大会の観客に混じってた桐乃のこと
+EN: Kyousuke「Ayase, talk about that too. About how Kirino was＿among the audience in the cosplay competition.」
+HB: Kyousuke「Ayase, fale sobre isso também. Sobre como Kirino＿estava entre o público na competição de cosplay.」
+ES: 「Ayase, habla de eso también. Sobre cómo Kirino estaba＿entre el público en la competencia de cosplay.」
+PT: Ayase, conta aquilo também. Da Kirino no meio da plateia do concurso de cosplay.
+ST: ok
+
+@112 fala id=321 locutor=あやせ alinh=id
+JP: え……あれも……話すんですか？
+EN: Ayase「Eh...that...too?」
+HB: Ayase「Eh... isso... também?」
+ES: 「¿Eh...eso...también?」
+PT: Hã... aquilo... também?
+ST: ok
+
+@113 fala id=10021 locutor=京介 alinh=id
+JP: 大丈夫だ。あの時見つかったこと、桐乃は気にしてないから。な、桐乃？
+EN: Kyousuke「It's all right. Kirino doesn't mind about you having＿seen her back then. Right, Kirino?」
+HB: Kyousuke「Está tudo bem. Kirino não se importa que você a＿tenha visto naquela vez. Certo, Kirino?」
+ES: 「Está bien. A Kirino no le importa que la hayas visto en ese＿entonces. ¿Cierto, Kirino?」
+PT: Tudo bem. A Kirino não liga de ter sido vista naquela hora. Né, Kirino?
+ST: ok
+
+@115 fala id=2226 locutor=桐乃 alinh=id
+JP: ……？　う、うん、まぁ……
+EN: Kirino「...? Y-Yeah, I guess...」
+HB: Kirino「...? S-Sim, eu acho...」
+ES: 「...? S-Sí, supongo...」
+PT: ......? T-tá, bom...
+ST: ok
+
+@121 fala id=322 locutor=あやせ alinh=id
+JP: それはそれで問題あると思いますけど……
+EN: Ayase「Although I feel there's a problem with that too...」
+HB: Ayase「Embora eu sinta que há um problema com isso＿também...」
+ES: 「Aunque siento que hay un problema con eso también...」
+PT: Acho que isso também é um problema...
+ST: ok
+
+@127 fala id=323 locutor=あやせ alinh=id
+JP: えっと、あのとき桐乃は──
+EN: Ayase「Uhh, Kirino at that time was...」
+HB: Ayase「Uhh, Kirino naquela ocasião era...」
+ES: 「Uhh, Kirino en ese momento estaba...」
+PT: Hum, naquela hora a Kirino—
+ST: ok
+
+@134 fala id=2227 locutor=桐乃 alinh=id
+JP: ひゃほー！　く・ら・ら！　く・ら・ら！　ハイハイハイハイ！
+EN: Kirino「Yahoo! Ku-ra-ra! Ku-ra-ra! Yeah yeah yeah yeah!」
+HB: Kirino「Yahoo! Ku-ra-ra! Ku-ra-ra! Yeah yeah yeah yeah!」
+ES: 「¡Yahoo! Ku-ra-ra! Ku-ra-ra! ¡Yeah yeah yeah yeah!」
+PT: Uhuul! Ku-ra-ra! Ku-ra-ra! Vai, vai, vai, vai!
+NT: Flashback: Kirino torce por 'Kurara' (Hoshino Kurara, dubladora da Meruru).
+ST: ok
+
+@153 fala id=2228 locutor=桐乃 alinh=id
+JP: バカなこと言わないでよ！
+EN: Kirino「Don't say such stupid things!」
+HB: Kirino「Não diga essas coisas estúpidas!」
+ES: 「¡No digas cosas tan estúpidas!」
+PT: Não fala besteira!
+ST: ok
+
+@156 fala id=10032 locutor=京介 alinh=id
+JP: ぐはぁっ！
+EN: Kyousuke「Guwah!」
+HB: Kyousuke「Guwah!」
+ES: 「¡Guwah!」
+PT: Guaah!
+ST: ok
+
+@157 fala id=10043 locutor=京介 alinh=id
+JP: な、なぜ俺を蹴る！？
+EN: Kyousuke「W-Why did you kick me?!」
+HB: Kyousuke「P-Por que você me chutou?!」
+ES: 「¡¿P-Por qué me pateaste?!」
+PT: P-por que você me chutou!?
+ST: ok
+
+@163 fala id=2229 locutor=桐乃 alinh=id
+JP: なんとなく！
+EN: Kirino「I just felt like it for some reason!」
+HB: Kirino「Eu apenas senti vontade por algum motivo!」
+ES: 「¡Solo me dieron ganas por alguna razón!」
+PT: Porque sim!
+ST: ok
+
+@164 narracao id=7113 alinh=id
+JP: ……あのな、桐乃
+EN: ...Hey, Kirino.
+HB: ...Ei, Kirino.
+ES: ...Oye, Kirino.
+PT: ......Escuta, Kirino.
+ST: ok
+
+@165 narracao id=7115 alinh=id
+JP: フィーリングで人を殴ってたら、人類に明日はないと思うのですよ
+EN: If you hit others based on feelings, I don't think＿humanity has a future any more.
+HB: Se você bate nos outros com base nos sentimentos,＿não creio que a humanidade tenha mais futuro.
+ES: Si golpeas a otros basándote en sentimientos, no creo que＿la humanidad tenga futuro ya.
+PT: Se a gente sai batendo nas pessoas por impulso, acho que a humanidade não tem futuro, viu.
+ST: ok
+
+@171 fala id=2230 locutor=桐乃 alinh=id
+JP: このあたしが、ピンクの半纏を着て、ペンライトとうちわを振り回しながら、キモオタどもと踊ってた！？
+EN: Kirino「I actually wore a pink hanten coat and danced＿together with gross otaku while waving around a＿lightstick and a fan!?」
+HB: Kirino「Na verdade, eu usava um casaco rosa e dançava junto＿com otakus nojentos enquanto acenava com um bastão＿de luz e um leque!?」
+ES: 「¡¿En realidad usé un abrigo hanten rosa y bailé junto con＿otakus asquerosos mientras agitaba una luz y un abanico?!」
+PT: Eu, de hanten rosa, balançando lightstick e leque, dançando com um bando de otakus nojentos!?
+NT: 半纏 = hanten (casaco tradicional), aqui o uniforme de torcida otaku.
+ST: ok
+
+@177 fala id=2231 locutor=桐乃 alinh=id
+JP: いままでで一番、信じられないっつーの！
+EN: Kirino「That's the most unbelievable of all the things I've＿been told up till now!」
+HB: Kirino「Essa é a mais inacreditável de todas as coisas que＿me contaram até agora!」
+ES: 「¡Eso es lo más increíble de todas las cosas que me han＿dicho hasta ahora!」
+PT: Isso é a coisa mais inacreditável que eu ouvi até agora!
+ST: ok
+
+@183 fala id=2232 locutor=桐乃 alinh=id
+JP: ねぇあやせ！　嘘よね！　嘘だと言って！
+EN: Kirino「Hey, Ayase! These are all lies, right!? Tell me that＿they're lies!」
+HB: Kirino「Ei, Ayase! Tudo isso são mentiras, certo!? Diga-me＿que são mentiras!」
+ES: 「¡Oye, Ayase! ¡Todo esto son mentiras, verdad!? ¡Dime＿que son mentiras!」
+PT: Ei, Ayase! É mentira, né! Diz que é mentira!
+ST: ok
+
+@189 fala id=324 locutor=あやせ alinh=id
+JP: ええ、そりゃ……わたしだって信じたくなかったけど……でも、あれを見ちゃったら……
+EN: Ayase「Well, that's... I didn't believe it myself either...＿However, when I actually saw it...」
+HB: Ayase「Bem, isso é... eu também não acreditei...＿No entanto, quando eu realmente vi...」
+ES: 「Bueno, eso es... Yo tampoco lo creí yo misma... Sin＿embargo, cuando realmente lo vi...」
+PT: Bom, é que... eu também não queria acreditar... mas, depois de ver aquilo...
+ST: ok
+
+@195 fala id=2233 locutor=桐乃 alinh=id
+JP: うう……そ、そんなことってぇ……
+EN: Kirino「Guh... H-How could this be...」
+HB: Kirino「Guh... C-Como isto pode ser...」
+ES: 「Guh... C-Cómo pudo ser esto...」
+PT: Uuh... n-não pode ser...
+ST: ok

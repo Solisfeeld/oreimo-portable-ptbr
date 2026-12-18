@@ -1,0 +1,14 @@
+n	cena	idx	campo	antes	depois	motivo
+6	_CKUR_0018A	73	classificacao	APROVAR_V4	AJUSTAR_V4	Reordenação da V4 é menos idiomática; restaurar ordem objeto→destino
+11	_CKUR_0018B	85	＿ restaurado	ausente em JP/PT	restaurado em JP, pt_anterior, pt_v4, proposta	＿ é quebra de linha forçada funcional; presente no original e nas duas versões PT
+14	_FAYA_0002A	121	＿ restaurado	ausente no JP	restaurado no JP	＿ presente no arquivo de cena; PT não usa (correto)
+19	_FAYA_0027A	83	＿ restaurado	substituído por espaço no JP	restaurado no JP	＿ presente no arquivo de cena; PT não usa (correto)
+22	_GSEN_0002A	51	proposta	aprendendo...estudando (repetição)	pertinho passo a passo...aprendendo	Corrige inversão 学ぶ→ensinar e elimina repetição
+28	_GSEN_0009T	163	confianca	ALTO	MEDIO	Duplo sentido culinário→sexual difícil de capturar; sujeito do JP é elíptico
+31	_GSEN_0022A	28	justificativa	precedente @122 (vazio)	precedentes reais em _GSEN_0016A etc.	Corrige citação de precedente; mantém APROVAR
+34	_GSEN_0027E	13	＿ restaurado	ausente no JP	restaurado no JP	＿ presente no arquivo de cena; PT não usa (correto)
+35	_GSEN_0027E	15	＿ restaurado	ausente no JP	restaurado no JP	＿ presente no arquivo de cena; PT não usa (correto)
+37	_GSEN_0028A	280	＿ restaurado	ausente no JP	restaurado no JP	＿ presente no arquivo de cena; PT não usa (correto)
+38	_KIFK_0003A	86	proposta	tava (fora do escopo V4)	estava (preserva texto anterior)	Primeira metade da frase não é alteração V4; revertido
+39	_KIFK_0007A	120	casing	Lolicons (maiúscula)	lolicons (minúscula)	Não é nome próprio; minúscula consistente com convenção de títulos do projeto
+43	_LTAM_0003A	1	casing	Lolicons (maiúscula)	lolicons (minúscula)	Sentence case conforme convenção de títulos

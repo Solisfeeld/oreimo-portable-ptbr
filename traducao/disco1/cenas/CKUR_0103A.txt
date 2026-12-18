@@ -1,0 +1,561 @@
+# CENA CKUR_0103A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・妹の視線
+EN: Kuroneko Route · The Perspective of the Little Sister
+HB: Rota Kuroneko · A Perspectiva da Irmãzinha
+ES: Ruta de Kuroneko · La Perspectiva De La Hermanita
+PT: Rota Kuroneko · O olhar da irmã
+ST: ok
+
+@12 fala id=11335 locutor=京介 alinh=id
+JP: ……ん？
+EN: Kyousuke「...Hm?」
+HB: Kyousuke「...Hm?」
+ES: 「...¿Hm?」
+PT: ......Hm?
+ST: ok
+
+@18 fala id=11336 locutor=京介 alinh=id
+JP: なんだ、どうしたよ？
+EN: Kyousuke「What's up, something wrong?」
+HB: Kyousuke「O que foi, algum problema?」
+ES: 「¿Qué pasa, algo anda mal?」
+PT: Que foi?
+ST: ok
+
+@24 fala id=2660 locutor=桐乃 alinh=id
+JP: ……べつに、なんでもない
+EN: Kirino「...It's nothing, nothing at all.」
+HB: Kirino「...Não é nada, absolutamente nada.」
+ES: 「...No es nada, nada en absoluto.」
+PT: ......Nada, não é nada.
+ST: ok
+
+@25 narracao id=7650 alinh=id
+JP: いま、思いっきりこっち見てただろ
+EN: But you were just staring over here just now.
+HB: Mas você estava olhando aqui agora há pouco.
+ES: Pero hace un momento estabas mirando fijamente hacia aquí.
+PT: Você tava me encarando agora há pouco.
+ST: ok
+
+@26 narracao id=7651 alinh=id
+JP: あ、いや……黒猫の話をしてたんだから、見るよな。当たり前だ
+EN: Ah, no... you were looking over here because I was＿talking about Kuroneko. That's natural.
+HB: Ah, não... você estava olhando para cá porque eu＿estava falando de Kuroneko. Isso é natural.
+ES: Ah, no... estabas mirando hacia aquí porque yo estaba＿hablando de Kuroneko. Eso es natural.
+PT: Ah, não... eu tava falando da Kuroneko, é claro que você ia olhar. Óbvio.
+NT: Revisão: mantida a 2ª pessoa de @25 (narração dirigida à Kirino); JP sem sujeito.
+ST: ok
+
+@27 fala id=11337 locutor=京介 alinh=id
+JP: 心配だよな
+EN: Kyousuke「You must be worried about her.」
+HB: Kyousuke「Você deve estar preocupado com ela.」
+ES: 「Debes estar preocupada por ella.」
+PT: Você tá preocupada, né.
+ST: ok
+
+@33 fala id=2661 locutor=桐乃 alinh=id
+JP: だ、誰があんな黒いのなんか
+EN: Kirino「W-Who would be worried about her?」
+HB: Kirino「Q-quem estaria preocupado com ela?」
+ES: 「¿Q-Quién estaría preocupada por ella?」
+PT: Q-quem é que ia se preocupar com aquela de preto?
+ST: ok
+
+@35 fala id=2662 locutor=桐乃 alinh=id
+JP: いなくなったって、困りゃしないっての
+EN: Kirino「I won't feel bored even if she isn't around.」
+HB: Kirino「Não vou me sentir entediada, mesmo que ela não＿esteja por perto.」
+ES: 「No me aburriré incluso si ella no está.」
+PT: Se ela sumir, não faz falta nenhuma.
+NT: EN errou ('bored'); JP: 困りゃしない = não faz falta / não me atrapalha.
+ST: ok
+
+@36 narracao id=7652 alinh=id
+JP: 翻訳すると、『心配でしょうがない』という意味である
+EN: In other words, she means "I can't help but get＿worried about her".
+HB: Em outras palavras, ela quer dizer "Não posso＿deixar de me preocupar com ela".
+ES: En otras palabras, quiere decir «no puedo evitar preocuparme＿por ella».
+PT: Traduzindo: "tô morrendo de preocupação".
+ST: ok
+
+@37 narracao id=7654 alinh=id
+JP: 桐乃のやつ、口には出さないけど……相当堪えてるみたいだなぁ
+EN: Poor Kirino, she looks like she can't bear it any＿more, even if she won't say it.
+HB: Pobre Kirino, parece que ela não aguenta mais,＿mesmo que ela não diga.
+ES: Pobre Kirino, parece que ya no puede soportarlo más, aunque＿no lo dirá.
+PT: A Kirino não diz, mas parece que tá sofrendo bastante...
+ST: ok
+
+@38 narracao id=7655 alinh=id
+JP: あれだけ仲良くしてた相手が、突然いなくなっちまったんだ
+EN: A close friend not being here, all of a sudden.
+HB: Um amigo próximo que não está aqui, de repente.
+ES: Una amiga cercana que no está aquí, de repente.
+PT: Alguém com quem ela se dava tão bem sumiu de repente.
+ST: ok
+
+@39 narracao id=7656 alinh=id
+JP: まあ、こいつは人のこと言えないけど
+EN: Well, it's not like she can say anything about other＿people.
+HB: Bem, não é como se ela pudesse dizer algo sobre＿outras pessoas.
+ES: Bueno, no es como si pudiera decir algo sobre otras personas.
+PT: Bom, ela não é a pessoa mais indicada pra falar disso.
+NT: Kirino já sumiu antes (estudar no exterior) → 'não é a mais indicada pra falar'.
+ST: ok
+
+@40 narracao id=7657 alinh=id
+JP: だからこそ、強く文句も言えないで大人しくしているんだろう
+EN: That's exactly why she didn't make a big fuss, but is＿staying quiet about it.
+HB: É exatamente por isso que ela não fez um grande＿alarde, mas está ficando calada sobre isso.
+ES: Eso es exactamente por lo que no hizo un gran escándalo,＿sino que se mantiene callada al respecto.
+PT: Justamente por isso deve estar quieta, sem conseguir reclamar muito.
+ST: ok
+
+@41 narracao id=7658 alinh=id
+JP: 『いつもの日常』が壊れる辛さは、俺にもよくわかる
+EN: The pain of having a "normal daily life" destroyed, I＿know that feeling very well.
+HB: A dor de ter um "dia a dia normal" destruído,＿conheço muito bem essa sensação.
+ES: El dolor de que una «vida diaria normal» sea destruida,＿conozco muy bien ese sentimiento.
+PT: A dor de ver o "dia a dia de sempre" se desfazer eu entendo bem.
+ST: ok
+
+@42 narracao id=7659 alinh=id
+JP: 桐乃だけじゃない。黒猫と会えない日常は、俺にとっても辛いものだ
+EN: It's not just Kirino. Even I find it quite painful being＿unable to see Kuroneko like usual.
+HB: Não é apenas Kirino. Até eu acho muito doloroso＿não poder ver Kuroneko como de costume.
+ES: No es solo Kirino. Incluso yo encuentro bastante doloroso＿no poder ver a Kuroneko como de costumbre.
+PT: Não é só a Kirino. Os dias sem ver a Kuroneko também são difíceis pra mim.
+ST: ok
+
+@44 narracao id=7660 alinh=id
+JP: 黒猫風にいうなら『俺たちの世界』は、壊れかけている
+EN: As for what Kuroneko said, "Our world" is about to＿crumble.
+HB: Quanto ao que Kuroneko disse, "Nosso mundo" está＿prestes a desmoronar.
+ES: En cuanto a lo que dijo Kuroneko, «nuestro mundo» está＿a punto de derrumbarse.
+PT: No estilo da Kuroneko, "o nosso mundo" está prestes a desmoronar.
+ST: ok
+
+@45 narracao id=7661 alinh=id
+JP: 黒猫の世界に足を踏み入れず、俺達の日常を──俺達の世界を壊すか
+EN: But if I were not to step into Kuroneko's world, then＿it will also destroy our daily lives -- Our world.
+HB: Mas se eu não entrasse no mundo de Kuroneko, isso＿também destruiria nossas vidas diárias.＿Nosso mundo.
+ES: Pero si yo no pisara el mundo de Kuroneko, entonces＿también destruiría nuestras vidas diarias -- Nuestro mundo.
+PT: Não pôr os pés no mundo da Kuroneko e deixar o nosso dia a dia — o nosso mundo — se quebrar,
+ST: ok
+
+@46 narracao id=7662 alinh=id
+JP: 黒猫の世界に足を踏み入れて、どうにかして元の日常に戻すのか。きっと、そういうことなんだろうな
+EN: Stepping into Kuroneko's world, I guess it means＿trying my best to turn things back to what it was.＿I'm sure that's it.
+HB: Entrar no mundo de Kuroneko, acho que significa＿tentar o meu melhor para fazer as coisas voltarem＿ao que eram. Tenho certeza que é isso.
+ES: Pisar el mundo de Kuroneko, supongo que significa hacer＿todo lo posible por volver las cosas a como eran. Estoy＿seguro de que eso es.
+PT: ou pôr os pés no mundo da Kuroneko e dar um jeito de voltar ao dia a dia de antes. Deve ser isso.
+ST: ok
+
+@47 narracao id=7663 alinh=id
+JP: ──ま、踏み込んだからって、元に戻せるかどうかはわかんねえんだけどさ
+EN: ...Well, I don't know if it is possible to turn it back to＿before even if I do step in.
+HB: ...Bem, eu não sei se é possível voltar para antes＿mesmo que eu intervenha.
+ES: ...Bueno, no sé si sea posible volver a como antes incluso＿si intervengo.
+PT: —Bom, mesmo pondo os pés lá, não sei se dá pra voltar ao que era.
+ST: ok
+
+@49 narracao id=7665 alinh=id
+JP: ──俺に、その資格があるのか？
+EN: --Do I have that kind of right?
+HB: --Eu tenho esse tipo de direito?
+ES: --¿Tengo ese tipo de derecho?
+PT: —Será que eu tenho esse direito?
+ST: ok
+
+@50 narracao id=7666 alinh=id
+JP: 嫌がってるってのに、踏み入れるなんてこと、してもいいのか？
+EN: She's kind of reluctant, so can I even set foot into＿her issues?
+HB: Ela é meio relutante, então posso colocar os pés em＿seus problemas?
+ES: Ella se muestra algo reacia, ¿así que puedo siquiera poner＿un pie en sus problemas?
+PT: Ela não quer, e eu vou entrar assim mesmo, tudo bem?
+ST: ok
+
+@56 fala id=2663 locutor=桐乃 alinh=id
+JP: …………ばかじゃん
+EN: Kirino「.....You're an idiot.」
+HB: Kirino「.....Você é um idiota.」
+ES: 「.....Eres un idiota.」
+PT: ............Que idiota.
+ST: ok
+
+@57 fala id=11338 locutor=京介 alinh=id
+JP: えっ？
+EN: Kyousuke「Huh?」
+HB: Kyousuke「Hã?」
+ES: 「¿Huh?」
+PT: Hã?
+ST: ok
+
+@59 fala id=2664 locutor=桐乃 alinh=id
+JP: ……なんでもない
+EN: Kirino「...It's nothing.」
+HB: Kirino「...Não é nada.」
+ES: 「...No es nada.」
+PT: ......Nada.
+ST: ok
+
+@60 fala id=2665 locutor=桐乃 alinh=id
+JP: そんなことより、さっさと、どうにかして
+EN: Kirino「But besides that, go and do something already.」
+HB: Kirino「Mas, além disso, vá e faça algo já.」
+ES: 「Pero además de eso, ve y haz algo ya.」
+PT: Mais importante: dá um jeito nisso logo.
+ST: ok
+
+@61 fala id=11339 locutor=京介 alinh=id
+JP: わかってるよ
+EN: Kyousuke「I know that.」
+HB: Kyousuke「Eu sei disso.」
+ES: 「Eso lo sé.」
+PT: Eu sei.
+ST: ok
+
+@63 fala id=2666 locutor=桐乃 alinh=id
+JP: わかってんなら、いつもみたいに動けっての……
+EN: Kirino「If you understand, then get moving as always....」
+HB: Kirino「Se você entendeu, então, mexa-se como sempre...」
+ES: 「Si lo entiendes, entonces ponte＿en marcha como siempre....」
+PT: Se sabe, se mexe que nem sempre...
+ST: ok
+
+@64 narracao id=7667 alinh=id
+JP: なんなんだよ、桐乃のやつ……
+EN: What's with Kirino...?
+HB: O que há com Kirino...?
+ES: ¿Qué le pasa a Kirino...?
+PT: O que deu na Kirino...
+ST: ok
+
+@70 narracao id=7668 alinh=id
+JP: でも踏み込まなきゃ、きっとこのまま、俺の世界は変わっちまうんだよな……
+EN: However, unless I step into her world, my world＿would surely change if this goes on...
+HB: Entretanto, a menos que eu entre no mundo dela,＿meu mundo certamente mudaria se isso continuasse...
+ES: Sin embargo, a menos que pise su mundo, mi mundo＿seguramente cambiará si esto continúa...
+PT: Mas, se eu não entrar, o meu mundo vai mudar desse jeito, com certeza...
+ST: ok
+
+@72 fala id=2667 locutor=桐乃 alinh=id
+JP: うざ……。いつまでイジけてんの？
+EN: Kirino「Geez... How long are you going to be nervous for?」
+HB: Kirino「Caramba... Por quanto tempo você vai ficar＿nervosa?」
+ES: 「Dios... ¿Cuánto tiempo vas a estar nervioso?」
+PT: Que saco... até quando vai ficar emburrado?
+ST: ok
+
+@73 fala id=11340 locutor=京介 alinh=id
+JP: ……くっく
+EN: Kyousuke「...Hehe.」
+HB: Kyousuke「...Hehe.」
+ES: 「...Jeje.」
+PT: ......Hehe.
+ST: ok
+
+@79 fala id=2668 locutor=桐乃 alinh=id
+JP: な、なに？　急に笑って……
+EN: Kirino「W-What? Suddenly laughing like that...」
+HB: Kirino「O-O quê? De repente rindo assim...」
+ES: 「¿Q-Qué? Riendo de repente así...」
+PT: Q-que foi? Rindo do nada...
+ST: ok
+
+@80 fala id=11341 locutor=京介 alinh=id
+JP: 黒猫とおまえって、ちょっと似てるよな
+EN: Kyousuke「You and Kuroneko sure have some similarities.」
+HB: Kyousuke「Você e Kuroneko com certeza têm algumas＿semelhanças.」
+ES: 「Tú y Kuroneko seguro que tienen algunas similitudes.」
+PT: Você e a Kuroneko são meio parecidas, né.
+ST: ok
+
+@86 fala id=2669 locutor=桐乃 alinh=id
+JP: はあ？
+EN: Kirino「Huh?」
+HB: Kirino「Hã?」
+ES: 「¿Huh?」
+PT: Hã?
+ST: ok
+
+@89 narracao id=7669 alinh=id
+JP: もしも黒猫が、俺の妹だったら……
+EN: If Kuroneko is my little sister...
+HB: Se Kuroneko fosse minha irmãzinha...
+ES: Si Kuroneko fuera mi hermanita...
+PT: Se a Kuroneko fosse minha irmã...
+ST: ok
+
+@101 fala id=2670 locutor=桐乃 alinh=id
+JP: この電波姉貴！　さっさと厨二病、卒業しろっつってんの
+EN: Kirino「You eccentric elder sister! Hurry up and outgrow＿your chuunibyou!」
+HB: Kirino「Sua irmã mais velha excêntrica! Apresse-se e supere＿seu chuunibyou!」
+ES: 「¡Eres una hermana mayor excéntrica! ¡Apúrate y supera＿tu chuunibyou!」
+PT: Sua irmã mais velha pirada! Larga logo esse chuunibyou, já falei!
+NT: Fantasia de Kyousuke: Kuroneko como irmã mais velha (姉貴) da Kirino.
+ST: ok
+
+@107 fala id=2671 locutor=桐乃 alinh=id
+JP: 身内がそんなんだと、こっちが見てて恥ずかしいの。わかる？
+EN: Kirino「Even if we're family, it's embarrassing just to look at＿you, don't you understand?」
+HB: Kirino「Mesmo sendo uma família, dá vergonha só de olhar＿para você, não entende?」
+ES: 「Incluso si somos familia, es embarazoso solo mirarte, ¿no＿lo entiendes?」
+PT: Ter alguém assim na família me mata de vergonha. Entendeu?
+ST: ok
+
+@113 fala id=4342 locutor=黒猫 alinh=id
+JP: ……うるさいわね
+EN: Kuroneko「...How noisy.」
+HB: Kuroneko「...Que barulheira.」
+ES: 「...Qué ruidoso.」
+PT: ......Que barulho.
+ST: ok
+
+@119 fala id=4343 locutor=黒猫 alinh=id
+JP: そろそろあなたも、相手の趣味を寛容できる程度には大人になったらどうかしら？
+EN: Kuroneko「It's about time you become more mature, and more＿tolerant to the interests of others, right?」
+HB: Kuroneko「Já é hora de você se tornar mais maduro e mais＿tolerante com os interesses dos outros, certo?」
+ES: 「Ya es hora de que te vuelvas más madura, y más tolerante＿con los intereses de los demás, ¿no?」
+PT: Que tal você também crescer o suficiente para tolerar o hobby dos outros?
+ST: ok
+
+@125 fala id=4344 locutor=黒猫 alinh=id
+JP: 私だってね、本当はあなたのケバケバしい格好、反吐が出るほど見苦しく思っていたの
+EN: Kuroneko「Just looking at you rambling on there, I feel so＿disgusted that it makes me feel nauseous.」
+HB: Kuroneko「Só de olhar para você divagando aí, sinto tanto＿nojo que me dá náuseas.」
+ES: 「Solo con mirarte divagando por ahí, me siento tan＿asqueada que me dan náuseas.」
+PT: Eu também, na verdade, acho esse seu visual espalhafatoso tão horroroso que me dá ânsia de vômito.
+ST: ok
+
+@127 fala id=4345 locutor=黒猫 alinh=id
+JP: でも、こうして隠していたじゃない？　あなたも私を見習いなさい
+EN: Kuroneko「Still, don't I keep it to myself? You should learn＿from me.」
+HB: Kuroneko「Ainda assim, não guardo para mim? Você deveria＿aprender comigo.」
+ES: 「Aun así, ¿no me lo guardo para mí? Deberías aprender＿de mí.」
+PT: Mas eu escondo, não escondo? Aprenda comigo.
+ST: ok
+
+@133 fala id=2672 locutor=桐乃 alinh=id
+JP: けっきょくアンタも言ってんじゃん！
+EN: Kirino「But didn't you say it out in the end!?」
+HB: Kirino「Mas você não disse isso no final!?」
+ES: 「¡¿Pero no lo dijiste al final?!」
+PT: No fim, você também falou!
+ST: ok
+
+@139 narracao id=7670 alinh=id
+JP: 今と大して変わらねえか……
+EN: Seems like it's not too different from what's＿happening now...
+HB: Parece que não é muito diferente do que está＿acontecendo agora...
+ES: Parece que no es muy diferente de lo que está pasando ahora...
+PT: Não é muito diferente de agora...
+ST: ok
+
+@144 fala id=2673 locutor=桐乃 alinh=id
+JP: なに一人で笑ってんの？
+EN: Kirino「Why are you laughing to yourself?」
+HB: Kirino「Por que você está rindo de si mesmo?」
+ES: 「¿Por qué te estás riendo para ti mismo?」
+PT: Tá rindo sozinho do quê?
+ST: ok
+
+@145 fala id=11342 locutor=京介 alinh=id
+JP: いや、意地っ張りなトコとか、素直じゃねえトコとか……
+EN: Kyousuke「Well, should I say both of you are similar in＿character, or should I say you're both not being＿honest...」
+HB: Kyousuke「Bem, devo dizer que vocês duas são semelhantes em＿caráter, ou devo dizer que vocês duas não estão＿sendo honestas...」
+ES: 「Bueno, ¿debería decir que ambas son similares en carácter,＿o que ambas no están siendo honestas...」
+PT: Nada, essa teimosia, esse jeito de não ser sincera...
+ST: ok
+
+@146 fala id=11343 locutor=京介 alinh=id
+JP: ホント姉妹なんじゃねえかってぐらい、そっくりだなって思ってよ
+EN: Kyousuke「I was thinking that maybe you two really are sisters＿after all.」
+HB: Kyousuke「Eu estava pensando que talvez vocês duas sejam＿realmente irmãs, afinal.」
+ES: 「Estaba pensando que quizás ustedes dos realmente son＿hermanas después de todo.」
+PT: vocês são tão parecidas que até parecem irmãs de verdade.
+ST: ok
+
+@148 fala id=2674 locutor=桐乃 alinh=id
+JP: ……バカなこと言わないでくれる？
+EN: Kirino「Can you not say such stupid things?」
+HB: Kirino「Você pode parar de dizer coisas tão estúpidas?」
+ES: 「¿No puedes dejar de decir cosas tan estúpidas?」
+PT: ......Dá pra não falar besteira?
+ST: ok
+
+@154 fala id=2675 locutor=桐乃 alinh=id
+JP: ワナビの電波とリア充のあたしの、どこが似てるっての……
+EN: Kirino「How could that deluded wannabe novelist be＿compared to a normal like me?」
+HB: Kirino「Como aquela aspirante a romancista iludida poderia＿ser comparada a uma pessoa normal como eu?」
+ES: 「¿Cómo podría compararse esa aspirante a novelista＿delirante con una normal como yo?」
+PT: O que uma wannabe pirada e eu, uma garota com a vida resolvida, têm de parecido...
+NT: リア充 = quem tem a vida social resolvida.
+ST: ok
+
+@155 narracao id=7671 alinh=id
+JP: うむ、まったく予想通りの反応だ
+EN: Yup, a reaction according to my expectations.
+HB: Sim, uma reação de acordo com minhas expectativas.
+ES: Sip, una reacción de acuerdo a mis expectativas.
+PT: É, a reação exatamente prevista.
+ST: ok
+
+@156 fala id=11344 locutor=京介 alinh=id
+JP: ばっか、そんなのはどうでもいいんだよ。大事なのは、本質だ本質。根っこってやつだな
+EN: Kyousuke「Stupid, that's not important. What's important is a＿person's true nature. What they are!」
+HB: Kyousuke「Estúpida, isso não é importante. O que é importante＿é a verdadeira natureza de uma pessoa.＿O que elas são!」
+ES: 「Estúpida, eso no es importante. Lo importante es＿la naturaleza verdadera de una persona. ¡Lo que son!」
+PT: Boba, isso não importa. O importante é a essência, a essência. A raiz da coisa.
+ST: ok
+
+@162 fala id=2676 locutor=桐乃 alinh=id
+JP: だっ、誰があんなのと姉妹なんて！　厨二で電波な妹とか……そんなの
+EN: Kirino「W-Who's the one calling us sisters?! A deluded＿chuuni like her... as my little sister...!」
+HB: Kirino「Q-quem está nos chamando de irmãs?! Uma chuuni＿iludida como ela... como minha irmãzinha...!」
+ES: 「¿Q-Quién está diciendo que somos hermanas?! Una chuuni＿delirante como ella... como mi hermanita...!」
+PT: Q-quem é que ia ser irmã daquela lá! Uma irmã chuuni e pirada... isso aí...
+ST: ok
+
+@168 fala id=2677 locutor=桐乃 alinh=id
+JP: ……わりとアリかな
+EN: Kirino「Hm... I guess it might work actually...」
+HB: Kirino「Hm... Acho que pode funcionar, na verdade...」
+ES: 「Hm... Supongo que podría funcionar en realidad...」
+PT: ......até que não seria ruim.
+ST: ok
+
+@169 fala id=11345 locutor=京介 alinh=id
+JP: いまおまえ、二次元と三次元を混同したろ！？
+EN: Kyousuke「Did you just mix 2D and 3D together?!」
+HB: Kyousuke「Você acabou de misturar 2D e 3D juntos?!」
+ES: 「¡¿Acabas de mezclar el 2D y el 3D?!」
+PT: Você acabou de misturar o 2D com o 3D, né!?
+ST: ok
+
+@175 fala id=2678 locutor=桐乃 alinh=id
+JP: えっ？
+EN: Kirino「Eh?」
+HB: Kirino「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@176 fala id=11346 locutor=京介 alinh=id
+JP: 妹ならなんでもアリなんだなおまえ──しかも黒猫の方が年上なのに、おまえが姉なんだ
+EN: Kyousuke「As long as it's sister-related, anything goes for you...＿furthermore, Kuroneko should be your elder sister＿since she's older than you.」
+HB: Kyousuke「Desde que seja relacionado à irmã, tudo vale para＿você... Além disso, Kuroneko deve ser sua irmã mais＿velha, já que ela é mais velha do que você.」
+ES: 「Mientras sea algo relacionado con hermanitas, todo＿te sirve... Además, Kuroneko debería ser tu hermana mayor ya＿que es mayor que tú.」
+PT: Se é irmãzinha, pra você vale tudo — e, mesmo a Kuroneko sendo mais velha, a irmã mais velha é você.
+ST: ok
+
+@182 fala id=2679 locutor=桐乃 alinh=id
+JP: まぁ……まあね
+EN: Kirino「W-Well... I guess.」
+HB: Kirino「B-bem... eu acho.」
+ES: 「B-Bueno... supongo.」
+PT: Bom... é.
+ST: ok
+
+@183 fala id=11347 locutor=京介 alinh=id
+JP: 得意げだし。妹が欲しいだけなんじゃないのおまえ？
+EN: Kyousuke「Look how elated you are, don't you just want to＿have a little sister?」
+HB: Kyousuke「Olha como você está feliz, você não quer apenas＿ter uma irmãzinha?」
+ES: 「Mira lo emocionada que estás, ¿no quieres tener＿una hermanita?」
+PT: Toda cheia de si. Você só quer uma irmãzinha, né?
+ST: ok
+
+@189 fala id=2680 locutor=桐乃 alinh=id
+JP: っち……うっさい
+EN: Kirino「Tch... you're noisy.」
+HB: Kirino「Tch... você é barulhento.」
+ES: 「Tch... eres ruidoso.」
+PT: Tsc... cala a boca.
+ST: ok
+
+@195 fala id=2681 locutor=桐乃 alinh=id
+JP: くだらない冗談言ってる暇あったら、さっさとあいつ、どうにかしろっての
+EN: Kirino「If you have the time to be making stupid jokes, you＿should be dealing with her right now.」
+HB: Kirino「Se você tem tempo para fazer piadas estúpidas,＿você deveria estar lidando com ela agora mesmo.」
+ES: 「Si tienes tiempo para hacer chistes estúpidos, deberías＿estar lidiando con ella ahora mismo.」
+PT: Se tem tempo pra piada boba, dá logo um jeito naquela lá.
+ST: ok
+
+@196 fala id=11348 locutor=京介 alinh=id
+JP: ……わかってる
+EN: Kyousuke「...I know.」
+HB: Kyousuke「...Eu sei.」
+ES: 「...Lo sé.」
+PT: ......Eu sei.
+ST: ok
+
+@198 fala id=2682 locutor=桐乃 alinh=id
+JP: あれは【躾の悪い猫】なんだから。誰かが強引に止めてやんなきゃいけないの。あんた、そういうの得意でしょ？
+EN: Kirino「She's like an 【untamed cat】, someone needs to＿stop her by force. Isn't that your specialty?」
+HB: Kirino「Ela é como um 【gato selvagem】, alguém precisa＿detê-la à força. Não é sua especialidade?」
+ES: 「Ella es como una 【gata indómita】, alguien necesita＿detenerla a la fuerza. ¿No es esa tu especialidad?」
+PT: Ela é uma 【Gata mal-educada】. Alguém tem que impedir ela na marra. Você é bom nisso, não é?
+NT: 【躾の悪い猫】 [provisório]: 'Gata mal-educada' (palavra-chave O.R.E.).
+ST: ok
+
+@199 fala id=11349 locutor=京介 alinh=id
+JP: ……おう
+EN: Kyousuke「Yeah...」
+HB: Kyousuke「Sim...」
+ES: 「Sí...」
+PT: ......Sou.
+ST: ok
+
+@200 narracao id=7672 alinh=id
+JP: そうやって、おまえを迎えに行ったこともあったっけな
+EN: That's how I came at you before.
+HB: Foi assim que cheguei até você antes.
+ES: Así fue como te hice frente antes.
+PT: Foi assim que eu fui te buscar uma vez, né.
+NT: EN errou; JP: foi assim que fui te buscar (episódio dos EUA no original).
+ST: ok
+
+@201 narracao id=7673 alinh=id
+JP: あれでよかったのか、俺はいまだに迷っているんだけど……
+EN: Though I still wonder if that was the correct choice.
+HB: Embora eu ainda me pergunte se essa foi a＿escolha correta.
+ES: Aunque todavía me pregunto si esa fue la elección correcta.
+PT: Se aquilo foi certo, até hoje não sei...
+ST: ok
+
+@203 fala id=2683 locutor=桐乃 alinh=id
+JP: わかったんなら、さっさとやれば？
+EN: Kirino「If you get it, then get going and try it?」
+HB: Kirino「Se você conseguir, então vá em frente e＿experimente?」
+ES: 「Si lo entiendes, entonces ve e inténtalo?」
+PT: Se entendeu, por que não vai logo?
+ST: ok
+
+@205 fala id=2684 locutor=桐乃 alinh=id
+JP: きっとあいつも、待ってるからさ
+EN: Kirino「Because she's definitely waiting.」
+HB: Kirino「Porque ela definitivamente está esperando.」
+ES: 「Porque ella definitivamente está esperando.」
+PT: Com certeza ela também tá esperando.
+ST: ok
+
+@218 fala id=11350 locutor=京介 alinh=id
+JP: ……ありがとよ
+EN: Kyousuke「...Thanks.」
+HB: Kyousuke「...Obrigado.」
+ES: 「...Gracias.」
+PT: ......Valeu.
+ST: ok
+
+@219 narracao id=7674 alinh=id
+JP: 二つの意味を込めて、呟いた
+EN: I muttered thanks, with two meanings.
+HB: Murmurei obrigado, com dois significados.
+ES: Murmuré un agradecimiento, con dos significados.
+PT: Murmurei, com dois sentidos.
+ST: ok

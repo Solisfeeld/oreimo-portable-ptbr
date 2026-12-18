@@ -1,0 +1,144 @@
+{
+ "113": {
+  "arquivo": "D2/CUT_ORN113.png",
+  "md5": "5941fa9719e46361119e8b6d77f7a383",
+  "escolhido": -1,
+  "X": 2,
+  "Y": 78,
+  "regra_posicao": "caixa do Get! = amostra",
+  "caixa_get": [
+   13,
+   114,
+   80,
+   123
+  ],
+  "caixa_forcada": false,
+  "letra_x": [
+   5,
+   123
+  ],
+  "letra_y": [
+   80,
+   124
+  ],
+  "contorno_x": [
+   3,
+   126
+  ],
+  "contorno_y": [
+   78,
+   126
+  ],
+  "espessura": 2,
+  "sombra": [
+   2.0,
+   2.0
+  ],
+  "camada_letra_identica": true,
+  "contorno_identico": true,
+  "jp": {
+   "x0": 13,
+   "x1": 114,
+   "y0": 80,
+   "y1": 124,
+   "larg": 101,
+   "alt": 44,
+   "cvx": 63.83717508582639,
+   "cvy": 104.3136341343796
+  },
+  "pt": {
+   "x0": 5,
+   "x1": 123,
+   "y0": 80,
+   "y1": 124,
+   "larg": 118,
+   "alt": 44,
+   "cvx": 63.39755794701986,
+   "cvy": 102.8853476821192
+  },
+  "dcx": -0.43961713880652553,
+  "n_pixels_requantizados": 0,
+  "erro_quant_max": 23.0,
+  "centro_get_x": 63.81,
+  "meio_get_y": 101.5,
+  "base": "\u00edcone JP (ornamentos.grande)",
+  "candidatos": {
+   "-1": {
+    "X": 2,
+    "dcx": -0.44,
+    "larg": 118
+   }
+  }
+ },
+ "117": {
+  "arquivo": "D2/CUT_ORN117.png",
+  "md5": "72c8f97fb2bc821ab29d1fcee4ae482b",
+  "escolhido": -1,
+  "X": 2,
+  "Y": 78,
+  "regra_posicao": "caixa do Get! = amostra",
+  "caixa_get": [
+   13,
+   114,
+   80,
+   123
+  ],
+  "caixa_forcada": true,
+  "letra_x": [
+   5,
+   123
+  ],
+  "letra_y": [
+   80,
+   124
+  ],
+  "contorno_x": [
+   3,
+   126
+  ],
+  "contorno_y": [
+   78,
+   126
+  ],
+  "espessura": 2,
+  "sombra": [
+   2.0,
+   2.0
+  ],
+  "camada_letra_identica": true,
+  "contorno_identico": true,
+  "jp": {
+   "x0": 13,
+   "x1": 114,
+   "y0": 68,
+   "y1": 124,
+   "larg": 101,
+   "alt": 56,
+   "cvx": 63.919818094782194,
+   "cvy": 104.18788894207755
+  },
+  "pt": {
+   "x0": 5,
+   "x1": 124,
+   "y0": 80,
+   "y1": 124,
+   "larg": 119,
+   "alt": 44,
+   "cvx": 63.77117647058823,
+   "cvy": 103.0286274509804
+  },
+  "dcx": -0.14864162419396365,
+  "n_pixels_requantizados": 3,
+  "erro_quant_max": 38.4,
+  "centro_get_x": 63.81,
+  "meio_get_y": 101.5,
+  "base": "\u00edcone JP (ornamentos.grande)",
+  "candidatos": {
+   "-1": {
+    "X": 2,
+    "dcx": -0.149,
+    "larg": 119
+   }
+  }
+ }
+}

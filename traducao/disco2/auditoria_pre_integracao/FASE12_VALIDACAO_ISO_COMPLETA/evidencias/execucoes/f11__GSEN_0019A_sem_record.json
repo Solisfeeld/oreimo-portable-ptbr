@@ -1,0 +1,93 @@
+{
+ "execucao": "f11__GSEN_0019A_sem_record",
+ "iso_sha256": "5a0c2d1569d4b59220011bd58bd3f8e37c4eb592844bea52a989c63184a29111",
+ "fim": "ate",
+ "duracao_s": 55.9,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-09_21:40:47; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-09_21:43:07",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [],
+ "escolhas": [],
+ "replicas": [],
+ "trilha": {
+  "_GSEN_0019A": [
+   10,
+   11,
+   14,
+   15,
+   16,
+   17,
+   18,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   41,
+   42,
+   43,
+   44,
+   134
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 41,
+   "esq": 312,
+   "dir": 0,
+   "janela_1301": 40
+  },
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 42,
+   "esq": 312,
+   "dir": 0,
+   "janela_1301": 40
+  },
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 43,
+   "esq": 312,
+   "dir": 0,
+   "janela_1301": 40
+  },
+  {
+   "cena": "_GSEN_0019A",
+   "bloco": 44,
+   "esq": 312,
+   "dir": 0,
+   "janela_1301": 40
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_GSEN_0019A",
+   "idx_jp": 110,
+   "tipo": "caixa_continuacao",
+   "blocos": [
+    110,
+    111
+   ],
+   "caixas": [
+    {
+     "bloco": 110,
+     "na_trilha": false,
+     "capturada": false
+    },
+    {
+     "bloco": 111,
+     "na_trilha": false,
+     "capturada": false
+    }
+   ]
+  }
+ ]
+}

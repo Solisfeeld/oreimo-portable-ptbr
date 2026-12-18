@@ -1,0 +1,234 @@
+# HANDOFF COMPLETO — Oreimo PT-BR (PSP, 2 discos) — continuidade da etapa gráfica (22/11/2026)
+
+> Para outra IA continuar SEM depender da conversa anterior. Responda ao Mike **em português**. Leia antes, nesta ordem:
+> `CLAUDE.md` (regras permanentes do projeto) → este arquivo → `traducao/PREPARACAO_FINAL_21NOV/DECISOES_MIKE_22NOV.tsv`
+> (log cronológico de 22/11, uma linha por decisão/entrega) → `STATUS.md` → `FORMATOS.md` / `GLOSSARIO.md` se mexer em texto.
+> O arquivo anterior `REPASSE_IA_22NOV.md` continua válido como resumo; ESTE é o documento completo e mais recente.
+
+Abreviações: **D1/D2** Disco 1/2 · **JP/EN/PT** original japonês / patch inglês (Rinjinbu) / tradução brasileira ·
+**IF/** = `traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/` · **PF/** = `traducao/PREPARACAO_FINAL_21NOV/` ·
+**A3** = ferramenta de sobreposição a partir do manifesto (`PF/ferramenta_a3/`) · **ENT** = `entrega/Oreimo_Disco1_PTBR.iso` (D1 entregue,
+md5 53eab298…, INTOCÁVEL) · **F14** = `build/fase14/raiz/build/iso_teste/F14_candidata_recursos.iso` (ISO de teste do D2).
+
+---
+
+## 0. ATUALIZAÇÃO — 3ª rodada de 22/11 (ler primeiro)
+* **Círculos "Disco" dos ícones 144×80 AINDA EM CORREÇÃO**: a v1 aprovada (redução automática) virou borrão. Nova candidata **V3 =
+  pixel art manual** na grade nativa (D alto, "i" com pingo claro, s/c/o com 2 px cada; limite físico: 4 linhas × 11 px livres —
+  cinco letras separadas exigiriam ≥ 14 px), em `IF/candidatas/_ICONES_DISCO_V3/` (6 arquivos, §5). NÃO aprovada; os ícones
+  aprovados (`_ICONES_FINAIS_22nov`) seguem intactos e no manifesto.
+* PIC1 V2 e selos V5b continuam aguardando a decisão do Mike (§5). Manifesto vigente continua **22NOV_e**.
+* **ZIP de pendências**: `PF/OREIMO_PENDENCIAS_GRAFICAS_22NOV.zip` (§10).
+* Estado do projeto completo (tradução/revisão/integração/testes): §11. Andamento gráfico recalculado: §9.
+
+## 1. Onde o projeto está
+
+### 1.1 Disco 1
+* Entregue em 01/11 (ENT). Nunca sobrescrever. As imagens finais novas entram numa ISO NOVA só na integração (não autorizada).
+* Manifesto vigente `IF/MANIFESTO_IMAGENS_FINAIS_22NOV_e.tsv`, D1: 340 linhas, 333 com estado APROVADO.
+* Reabertos por exceção em 22/11 (ver §5): selo `sg_title_disc` (V5b) e PIC1 (palavra "Disco" do círculo, V2).
+* Pendentes no manifesto: FONTE.PGF (glifo Á), bd_mstart/mclear/mlost/mcomp (v1 provisórias), tt_cesa (aviso), et_bg
+  (já FORMALIZADO em 22/11, o texto da linha 522 ainda diz CANDIDATA — atualizar só numa revisão autorizada).
+
+### 1.2 Disco 2
+* Só ISOs de teste (regra 4 do CLAUDE.md). Nada público.
+* Manifesto 22NOV_e, D2: 221 linhas, 187 APROVADAS, 34 pendentes (todas listadas em §6).
+* Reabertos: `sg_title_disc` (V5b) e PIC1 (V2).
+
+### 1.3 Conjunto
+* **Nada integrado em ISO.** A3 só em simulação (32/32 testes). Teste real de gravação/recuperação em ISO descartável:
+  pendente, NÃO autorizado.
+
+---
+
+## 2. Decisões já tomadas (vigentes)
+* Nomenclatura dos ícones do sistema: **DADOS DE SALVAMENTO** (セーブデータ) e **DADOS DE INSTALAÇÃO** (インストールデータ).
+* **"Disc 1/2" → "Disco 1/2" em todos os elementos**: selos da tela de título (`sg_title_disc`), círculos dos ícones (ICON0
+  raiz, INSDIR/ICON0 = save/ICON1, save/ICON0) e do PIC1. A decisão intermediária "manter o inglês" foi SUBSTITUÍDA
+  (histórico: `IF/candidatas/_DISCO/LEIA-ME_NAO_USAR.md`; estado: `LEIA-ME_ESTADO_ATUAL.md`).
+* **Regra do "Disco"**: caber na caixa da tinta do "Disc" original, mesma linha de base e mesmo eixo, menor se preciso, sem borrar;
+  corrigir só onde houver defeito visual real; reabrir aprovado = nova candidata, aprovado preservado.
+* Créditos do PIC1: **"Tradução brasileira de fã" / "por Solisfeeld"** — NÃO mudar (coerente com o aviso tt_cesa: "tradução de fã
+  … realizada pela equipe Solisfeeld" + `solisfeeld.github.io/oreimo-portable-ptbr/`). Não propor outra redação sem erro concreto.
+* Legenda DADOS DE SALVAMENTO = **VB**: M2A (M da referência do Mike) em x 100, "ENTO" +2 px, V corrigido em x 86.
+* DADOS DE INSTALAÇÃO D2 = legenda aprovada do D1 na cor do D2 (150,37,46). Cores: D1 (4,111,59), D2 (150,37,46).
+* START/SELECT: orientação provisória = manter em inglês (nomes dos botões físicos); NÃO estender a outros recursos.
+* et_bg D2: seguir o padrão aprovado em 20/11 (fonte de pixel + "_" como o et_bg2), preservando o fundo e sem aproveitar o
+  lettering do EN — **só com autorização específica**.
+
+---
+
+## 3. Aprovações registradas (definitivas)
+Registro: `IF/candidatas/REGISTRO_APROVACOES_ICONES_SELOS_22nov.tsv` (0444; MD5+SHA-256) e `IF/candidatas/_pt_CG30x/REGISTRO_APROVACOES_CG30x.tsv`.
+
+| Recurso | Disco | Arquivo aprovado (0444) | md5 |
+|---|---|---|---|
+| CG201A | D1 | `IF/candidatas/_CG201A_D1/CG201A_D1_pt_APROVADA_22nov.png` | 3579feeece26ea3f919014c94ad7a6f8 |
+| CG301A–CG311A | D2 | `IF/candidatas/_pt_CG30x/*APROVAD*` | ver registro CG30x |
+| ICON0 raiz | D1 / D2 | `IF/candidatas/_ICONES_FINAIS_22nov/D?_raiz_ICON0_FINAL_APROVADO_22nov.png` | 1d886c0e… / 98d3c171… |
+| INSDIR/ICON0 = save/ICON1 | D1 / D2 | `…/_ICONES_FINAIS_22nov/D?_INSDIR_ICON0_FINAL_APROVADO_22nov.png` | c3cb30be… / 637a4001… |
+| save/ICON0 (VB) | D1 / D2 | `…/_ICONES_FINAIS_22nov/D?_save_ICON0_FINAL_APROVADO_22nov.png` | 52fc316c… / cffd435c… |
+| VB (legenda, estágio sem círculo) | D1 / D2 | `IF/candidatas/_ICONES_SISTEMA/D?_save_ICON0_DADOS_DE_SALVAMENTO_ESCOLHIDA_VB_22nov.png` | 7cff1ae1… / a0848080… |
+| PIC1 v1 (3 destinos) — **reaberto (V2)** | D1 / D2 | `IF/candidatas/_PIC1_FINAIS_22nov/D?_PIC1_FINAL_APROVADO_22nov.png` | 4ac04759… / 62bab1bc… |
+| Selo "Disco" V4 — **reaberto (V5b)** | D1 / D2 | `IF/candidatas/_DISCO/D?_sg_title_disc_PT_APROVADA_22nov.png` | 1c8a01ba… / a328ff4a… |
+| Records 128 px ORN102/103/120/149 | D2 | `IF/candidatas/d2/records/ORN*_ornament.png` | manifesto |
+| et_bg (formalizado 22/11) | D1 | `IF/candidatas/d1/et_bg.gim.gz.png` | 7b1b24a9803ac15285cb79ece1033d7e |
+| + todas as demais linhas APROVADO do manifesto 22NOV_e | | | |
+
+---
+
+## 4. Manifestos, A3 e testes
+
+### 4.1 Manifestos (`IF/`, todos 0444; regra: revisão nova = arquivo novo com a letra seguinte; nunca sobrescrever)
+| Versão | sha256 | Mudança |
+|---|---|---|
+| 22NOV_b | 3666e1b7… | + CG201A D1 |
+| 22NOV_c | 808b874cdfa2e1bc1e1aefa00b69e29ddf02515b7ad96fa8ab99845c5084e6d6 | + ícones finais (ICON0 raiz, INSDIR/ICON0, first.dat save/ICON0 e save/ICON1) + selos V4 |
+| 22NOV_d | 88fc71462bd9d3a6c086295e42b524d9133c068ec7d0318d91cb61e95b55f186 | + PIC1 v1 aprovado nos 3 destinos (+ first.dat:save/PIC1.PNG) |
+| **22NOV_e (vigente)** | **6acc336f473c4daa8cc68d3ba0c6801d3cb0f41f321ca2609b6726d94fb6f654** | = d + correção só do texto `aprovacao_visual` da linha 520 (D2 et_bg) |
+
+Geradores: `IF/scripts/manifesto_icones_22nov_c.py`, `manifesto_pic1_22nov_d.py`, `manifesto_correcao_et_bg_d2_22nov_e.py`.
+**Quando o Mike aprovar V5b e/ou PIC1 V2**, criar 22NOV_f (a partir do e): trocar `candidata_escolhida`/`caminho_completo`/md5/sha256
+das linhas `sg_title_disc.gim.gz` (D1, D2) e das 3 linhas do PIC1 de cada disco; registrar em `MANIFESTOS` da A3 e rodar os testes.
+
+### 4.2 A3 (`PF/ferramenta_a3/sobrepor_manifesto.py`, LEIA-ME.md)
+* Modo padrão SIMULAÇÃO; manifesto padrão `22NOV_e`; `--manifesto` escolhe outro.
+* Destinos: RES.DAT (PNG→GIM no formato JP, todas as cópias por cena), first.dat GIM, **first.dat PNG inteiro** (save/ICON0,
+  save/ICON1, save/PIC1; 22/11), raiz da ISO (`ISO:PSP_GAME/…PNG`), FONTE.PGF, HUD (`--hud`).
+* Conferências: hashes do candidato, dimensões = JP, destino (PNG JP mais próximo; irmãos byte a byte recebem o mesmo arquivo:
+  INSDIR/ICON0 ↔ save/ICON1; PIC1 ↔ INSDIR/PIC1 ↔ save/PIC1), duplicados, irmão fora do filtro, releitura, recuperação byte a byte.
+* **Testes: 32/32** (`build/venv/bin/python PF/ferramenta_a3/testes_a3.py <pasta_tmp>`, ~20 min → run_in_background).
+* Simulações OK: T8 (ícones+selos D1/ENT e D2/F14), T9 (PIC1 3 destinos D1/D2), P3 (todos os aprovados do D1).
+* **Não testado**: `--aplicar` (gravar ISO nova em `build/iso_teste/`) e `--restaurar`. Exigem autorização do Mike.
+
+---
+
+## 5. Reaberturas por exceção (22/11) — candidatas aguardando
+| Recurso | Motivo (defeito real medido) | Candidata | md5 |
+|---|---|---|---|
+| Selo `sg_title_disc` D1/D2 | V4 passava da caixa do "Disc" (x 14–45 × 15–44/15–43) | `IF/candidatas/_DISCO/D?_sg_title_disc_V5b_caixa_22nov.png` (escala 0,805, x 16–43, vão do "i" aberto à mão) | bf33ecde… / 7069c686… |
+| PIC1 D1/D2 (palavra do círculo) | v1 com 4 linhas úteis, s/c/o em blocos, "i" sem pingo | `IF/candidatas/_PIC1_DISCO_V2/D?_PIC1_Disco_V2_22nov.png` (manual nativo, altura do original, mesma base e eixo) | e424e19d… / f3a873e3… |
+| Círculos "Disco" dos 6 ícones 144×80 (raiz, INSDIR = save/ICON1, save/ICON0; D1 e D2) | v1 por redução = borrão ilegível | `IF/candidatas/_ICONES_DISCO_V3/D?_{raiz_ICON0,INSDIR_ICON0,save_ICON0}_Disco_V3_22nov.png` (pixel art manual) | D1 2b7b421f…/3d232906…/a9490aad… · D2 37de04c5…/27fc7612…/d9e3ed4b… |
+Folhas: `IF/folhas/PIC1_Disco_V2_22nov.png`, `IF/folhas/ICONES_Disco_V3_manual_22nov.png`; V5b: prévia no relatório (gerar folha formal se pedirem).
+V3: no D2 o canto superior esquerdo do D é arredondado (o círculo é 1 px menor); em nenhum ícone sobra 1 px de folga até o contorno
+(a palavra encosta no antisserrilhado da borda — o espaço não permite mais). Script: `IF/scripts/icones_disco_v3_manual.py`; JSON `icones_disco_v3.json`.
+Os aprovados reabertos seguem 0444 e no manifesto. Ao aprovar V3/V2/V5b → manifesto 22NOV_f (trocar as linhas correspondentes).
+
+---
+
+## 6. Pendências restantes — lista operacional (classificadas; não misturar grupos)
+
+### 6.1 Precisa de correção gráfica
+| Recurso | Disco | Caminho | Problema | Folha | Ação |
+|---|---|---|---|---|---|
+| et_bg (versão 17/11) | D2 | `IF/candidatas/d2/et_bg.gim.gz.png` | fora do padrão de lettering aprovado em 20/11 | `PF/folhas/FORMALIZACAO_3_D2_et_bg_17nov.png` | refazer SÓ com autorização |
+
+### 6.2 Candidata pronta — só aguarda aprovação
+| Recurso | Disco | Caminho | Folha |
+|---|---|---|---|
+| Círculos "Disco" V3 dos ícones | D1, D2 | §5 | `ICONES_Disco_V3_manual_22nov.png` |
+| Selos V5b | D1, D2 | §5 | (prévia) |
+| PIC1 "Disco" V2 | D1, D2 | §5 | `PIC1_Disco_V2_22nov.png` |
+| ORN123, ORN124, ORN146 (128 + pequeno = cópia EN; cut-in com "Pegou!") | D2 | `IF/candidatas/d2/records/ORN1xx_ornament|main.png`, `…/cutins/D2/CUT_ORN1xx.png` | `IF/folhas/LOTE1_records_123_124_146_155_22nov.png` |
+| ORN155 ("GOLPE ESPECIAL"; 3 arquivos) | D2 | idem | idem |
+| CG201C ("Gya—" do Mike) | D2 | `IF/candidatas/d2/CG201C.gim.png` | `IF/folhas/LOTE1_CG201C_KIFK_0028TD_22nov.png` |
+| KIFK_0028TD (contorno laranja) | D2 | `IF/candidatas/d2/KIFK_0028TD.gim.png` | idem |
+| tt_cesa (aviso de créditos) | D1, D2 | `IF/candidatas/d?/first_dat__logo__tt_cesa.gim.png` (iguais, md5 44b95400…) | `IF/folhas/RESTANTES_A_tt_cesa_D1_D2_22nov.png` |
+| fl_info2 (decidir só o halo) e fl_info | D2 | `IF/candidatas/d2/fl_info2.gim.gz.png`; fl_info = PT da F14 (fora do manifesto) | `IF/folhas/RESTANTES_B_fluxograma_D2_halo_22nov.png` |
+| bd_tbg | D2 | PT da F14 (fora do manifesto) | `IF/folhas/RESTANTES_C_minijogo_22nov.png` |
+| bd_mstart/mclear/mlost/mcomp | D1, D2 | `traducao/ETAPA_GRAFICA_CONJUNTA_13NOV/RECURSOS_CORRIGIDOS/imagens/d1_*_v1.png`, `d2_*_v5.png` | idem |
+| FONTE.PGF (glifo Á) | D1, D2 | `…/RECURSOS_CORRIGIDOS/fonte/FONTE_A_agudo_v1_desl2.pgf` | idem (capturas `testes/visuais/v83_acentos/caixas`) |
+| et_bg2 (imagem inteira; tipografia já aprovada) | D2 | `IF/candidatas/d2/et_bg2.gim.gz.png` | `IF/folhas/FORMALIZACOES_22nov.png` |
+
+### 6.3 Só formalização (evidência pronta; falta a confirmação do Mike)
+| Recurso | Classificação |
+|---|---|
+| Pequenos ORN102/103/120 (64×48) | derivação tecnicamente verificada (rederivação do 128 aprovado = 0 px) |
+| Pequeno ORN149 | composição por script sobre a arte aprovada do Mike |
+| CUT_ORN102/103/120/149 | composição por script (128 aprovado + "Pegou!" aprovado) com arredondamento de paleta (Δ médio 2,0–2,6) |
+Folha: `IF/folhas/FORMALIZACOES_22nov.png`.
+
+### 6.4 Depende só de decisão do Mike
+bd_thelp01 (D1, D2; folha `traducao/AUDITORIA_GRAFICA_COMPLETA_21NOV/folhas/BD_THELP01_escolha.png`), ORN126 (recuo; 3 arquivos),
+ORN100/ORN101 (rejeitadas em 04/11: aprovar ou refazer), BG90A, CUT_PCUT06–10, ORN199, bd_item1 ("1up"), START/SELECT
+(sg_psp_button / first.dat sg_button), vídeos (D1 OIP_OP, OIP_ED; D2 OIP_OP, OreImo_BS_ED2, OreImo_BS_ED_KA), 9 balões reservados do D2.
+Listas-fonte: `PF/PENDENCIAS_GRAFICAS_22NOV.tsv` (+ `_POR_ARQUIVO`, `PENDENCIAS_EM_BLOCOS_22NOV.tsv`; versões anteriores em `PF/_HISTORICO/`)
+— atenção: essas listas não foram reescritas a cada aprovação de 22/11; vale o estado deste handoff + DECISOES_MIKE_22NOV.tsv.
+
+### 6.5 Já resolvido (não reabrir)
+CG201A; CG301A–CG311A (e CG312A); ícones de salvamento/instalação (VB, instalação D1/D2, ICON0 raiz); círculos "Disco" dos
+ícones 144×80; Records 128 de 102/103/120/149; et_bg D1 (formalizado); manifesto 22NOV_e.
+
+### 6.6 Casos "parecia aceitável, mas tinha defeito real" (encontrados em 22/11)
+* Selos V4: aprovados, mas passavam 1–2 px da caixa do "Disc" → V5b.
+* PIC1 v1: aprovado, mas o "Disco" estava achatado (4 linhas) e o "i" sem pingo → V2.
+* Círculos dos ícones 144×80 (v1): aprovados por "caber na caixa", mas as letras viraram borrão → V3 pixel art manual.
+* Linha 520 do manifesto (et_bg D2): texto de aprovação copiado do D1 → corrigido no 22NOV_e.
+* (Para vigiar ao aprovar: o halo do fl_info2 e os letreiros provisórios do minijogo; nenhum defeito medido ainda.)
+
+---
+
+## 7. Próximos passos recomendados (na ordem)
+1. Mike avalia: círculos V3 dos ícones, PIC1 V2 e selos V5b → se aprovar, manifesto 22NOV_f + testes A3 (32/32 esperados).
+2. Lote 1 (ORN123/124/146/155, CG201C, KIFK_0028TD), tt_cesa, fl_info2 (halo), et_bg2 → aprovar/recusar.
+3. Formalizações §6.3 → confirmar.
+4. Minijogo (bd_tbg, bd_m*, Á) → aprovar ou pedir ajuste; acrescentar bd_tbg e fl_info ao manifesto se aprovados.
+5. Decisões §6.4.
+6. et_bg D2 → só com autorização específica.
+7. Teste real da A3 numa ISO descartável (`--aplicar --saida build/iso_teste/<novo>_TESTE.iso` + `--restaurar`) → só com autorização.
+8. Integração final (ISO nova; nunca sobrescrever ENT) → só com autorização.
+
+---
+
+## 8. Restrições permanentes
+* Não apagar arquivos. Não sobrescrever ISOs (originais, ENT, testes existentes). Não gravar em `entrega/`.
+* Não executar builds nem gravar ISO sem autorização do Mike.
+* Não modificar recursos aprovados sem defeito real explicitamente identificado; se reabrir, nova candidata e aprovado preservado (0444).
+* **Não reabrir CG201A. Não reabrir CG301A–CG311A (nem CG312A).**
+* Não alterar ícones, selos ou PIC1 aprovados exceto as reaberturas já registradas (§5).
+* Não mudar a redação dos créditos (PIC1 e tt_cesa). Não importar traduções textuais sem autorização.
+* Não iniciar o et_bg do D2 sem autorização. Não aprovar nada por conta própria: apresentar folhas e parar.
+* Não publicar nada (regra 5 do CLAUDE.md); não usar a config pessoal do PPSSPP; um teste do PPSSPP por vez.
+* Python só com biblioteca padrão (+ Pillow/numpy/OpenCV/scipy em `build/venv` para imagens).
+
+---
+
+## 9. Andamento GRÁFICO (critério fixo; NÃO é a conclusão do jogo)
+**Base**: linhas do manifesto 22NOV_e por disco (cada linha = um recurso num destino; a linha "1 e 2" da FONTE.PGF conta nos dois
+discos) **+** itens fora do manifesto que ainda precisam de decisão/candidata (D1: bd_thelp01, bd_item1, 2 botões, 2 vídeos;
+D2: bd_thelp01, bd_tbg, fl_info, BG90A, 5 CUT_PCUT, 2 ORN199, 4 ORN100/101, bd_item1, 2 botões, 3 vídeos, 9 balões).
+Cópias por cena dentro do RES.DAT não contam. **Reaberturas contam como candidatas, não como feitas**: selo (1 linha/disco),
+PIC1 (3 linhas/disco) e, nesta rodada, os ícones com círculo (4 linhas/disco: ICON0 raiz, INSDIR/ICON0, save/ICON1, save/ICON0).
+ORN100/101 contam em "decisão" (aprovar como estão ou refazer); no ZIP estão na pasta B (rejeitadas).
+**% feito** = resolvidos / escopo. **% pronto** = (resolvidos + candidatas prontas + só formalização) / escopo.
+
+| | D1 | D2 | Total |
+|---|---|---|---|
+| Itens no escopo | 346 | 251 | 597 |
+| Resolvidos | 326 | 179 | 505 |
+| Candidatas prontas | 14 | 32 | 46 |
+| Só formalização | 0 | 8 | 8 |
+| Precisa correção | 0 | 1 | 1 |
+| Depende de decisão | 6 | 31 | 37 |
+| **% feito (gráfico)** | **94,2 %** | **71,3 %** | **84,6 %** |
+| **% pronto (gráfico)** | **98,3 %** | **87,3 %** | **93,6 %** |
+
+## 10. ZIP de pendências — `PF/OREIMO_PENDENCIAS_GRAFICAS_22NOV.zip` (14,9 MB, 178 arquivos)
+Gerado por `PF/scripts_pacote/montar_zip_pendencias_22nov.py` (reaproveita a auditoria e as candidatas; sem nova varredura).
+Pastas `A_SEM_TRADUCAO_OU_DECISAO` (10 itens), `B_PRECISA_CORRECAO` (2: et_bg D2, ORN100/101), `C_CANDIDATAS_PRONTAS` (20),
+`D_FORMALIZACAO` (1 grupo: derivados 102/103/120/149), `E_MANTER_ORIGINAL` (256 recursos MANTIDO_DECISAO: TSV com a justificativa +
+miniaturas por disco), cada uma por disco (D1, D2, D1_D2). Cada item: `JP_*`/`EN_*` (originais), `PT_*` (candidatos), `FOLHA_*`
+(comparações) e `LEIA.txt` (caminho no jogo, estado, problema, próxima ação, prioridade, "NÃO HÁ CANDIDATO" quando for o caso).
+Na raiz: `INDICE_PENDENCIAS.md` e `PENDENCIAS.tsv`. Uso: avaliar C (alta) → B → A → D; registrar cada decisão em DECISOES_MIKE_22NOV.tsv.
+Para regerar depois de mudanças: apagar só a pasta de trabalho no scratchpad (o script recusa sobrescrever o ZIP; gerar com outro nome/data).
+
+## 11. Estado do PROJETO COMPLETO (separado do gráfico; números verificáveis, sem % global inventado)
+| Frente | Disco 1 | Disco 2 |
+|---|---|---|
+| Tradução (arquivos de cena) | 299 cenas, 18.852 unidades com PT | 269 cenas, 16.419 unidades com PT; **2.567 sem PT nos arquivos de cena** (inventário A6, `INVENTARIO_A6_2567.tsv`; importação NÃO autorizada) |
+| Revisão editorial | 18.852 `ok` (100 %) | 16.378 `rev1` (1ª versão), **0 `ok`** — revisão editorial do D2 por fazer |
+| Gráficos | §9 (D1 94,2 % feito) | §9 (D2 71,3 % feito) |
+| Integração | ISO entregue em 01/11 (`entrega/Oreimo_Disco1_PTBR.iso`, intocável); imagens novas de 17–22/11 ainda NÃO integradas (exigem ISO nova) | só ISOs de teste (F14); nenhuma ISO final |
+| Testes | testes do pipeline/visuais do D1 até a entrega (STATUS.md); A3: simulação OK | A3: simulação OK (F14); teste real de gravação/recuperação da A3: NÃO feito; QA visual/áudio do D2 no PPSSPP: pendente (ver STATUS.md) |
+Pendências não gráficas: revisão editorial do D2 (rev1 → ok), importação das 2.567 unidades (com autorização), integração final dos
+dois discos (ISO nova do D1 com as imagens novas; ISO do D2), QA no PPSSPP (Mike), teste real da A3 em ISO descartável.

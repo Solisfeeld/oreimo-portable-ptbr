@@ -1,0 +1,22 @@
+1) ocorrências técnicas: base 207, hoje 250; só na base 0, só hoje 43
+   só hoje: ('2610', '_CKUR_0017B', '75', 'cena', 'BLOQUEANTE') a unidade já tem PT no arquivo de cena (não deveria: ainda não integra | chave na V4: True
+   só hoje: ('2610', '_CKUR_0017B', '88', 'cena', 'BLOQUEANTE') a unidade já tem PT no arquivo de cena (não deveria: ainda não integra | chave na V4: True
+   só hoje: ('2610', '_CKUR_0018A', '64', 'cena', 'BLOQUEANTE') a unidade já tem PT no arquivo de cena (não deveria: ainda não integra | chave na V4: True
+   só hoje: ('2610', '_CKUR_0018A', '65', 'cena', 'BLOQUEANTE') a unidade já tem PT no arquivo de cena (não deveria: ainda não integra | chave na V4: True
+   só hoje: ('2610', '_CKUR_0018A', '70', 'cena', 'BLOQUEANTE') a unidade já tem PT no arquivo de cena (não deveria: ainda não integra | chave na V4: True
+   só hoje: ('2610', '_CKUR_0018A', '73', 'cena', 'BLOQUEANTE') a unidade já tem PT no arquivo de cena (não deveria: ainda não integra | chave na V4: True
+   todas as chaves divergentes estão nas 43 da V4: True
+2) COBERTURA: 43 campos divergentes em 43 chaves; todas nas 43 da V4: True; campos: Counter({'validacao_estrutural': 43})
+    ('_CKUR_0017B', '75') validacao_estrutural | OK → ERRO: a unidade já tem PT no arquivo de cena (não 
+    ('_CKUR_0017B', '88') validacao_estrutural | OK → ERRO: a unidade já tem PT no arquivo de cena (não 
+    ('_CKUR_0018A', '64') validacao_estrutural | OK → ERRO: a unidade já tem PT no arquivo de cena (não 
+    ('_CKUR_0018A', '65') validacao_estrutural | OK → ERRO: a unidade já tem PT no arquivo de cena (não 
+3) modo trabalho: 43 problemas BLOQUEANTE/ALTA; categorias Counter({('cena', 'BLOQUEANTE'): 43})
+    _CKUR_0017B 75 cena BLOQUEANTE a unidade já tem PT no arquivo de cena (não deveria: ainda não integrada) | V4: True
+    _CKUR_0017B 88 cena BLOQUEANTE a unidade já tem PT no arquivo de cena (não deveria: ainda não integrada) | V4: True
+    _CKUR_0018A 64 cena BLOQUEANTE a unidade já tem PT no arquivo de cena (não deveria: ainda não integrada) | V4: True
+    _CKUR_0018A 65 cena BLOQUEANTE a unidade já tem PT no arquivo de cena (não deveria: ainda não integrada) | V4: True
+    _CKUR_0018A 70 cena BLOQUEANTE a unidade já tem PT no arquivo de cena (não deveria: ainda não integrada) | V4: True
+    _CKUR_0018A 73 cena BLOQUEANTE a unidade já tem PT no arquivo de cena (não deveria: ainda não integrada) | V4: True
+    _CKUR_0018A 78 cena BLOQUEANTE a unidade já tem PT no arquivo de cena (não deveria: ainda não integrada) | V4: True
+    _CKUR_0018A 92 cena BLOQUEANTE a unidade já tem PT no arquivo de cena (não deveria: ainda não integrada) | V4: True

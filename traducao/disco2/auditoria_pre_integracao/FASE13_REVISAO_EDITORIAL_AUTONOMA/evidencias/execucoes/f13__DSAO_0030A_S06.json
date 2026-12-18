@@ -1,0 +1,210 @@
+{
+ "execucao": "f13__DSAO_0030A_S06",
+ "iso_sha256": "88c2a403e84ef15e04593501c8d67158ee68baa962fd8f8328af6b0331f25bc9",
+ "fim": "ate",
+ "duracao_s": 114.6,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-10_09:47:04; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-10_09:50:23",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [],
+ "escolhas": [],
+ "replicas": [],
+ "trilha": {
+  "_DSAO_0030A": [
+   10,
+   11,
+   12,
+   23,
+   24,
+   25,
+   27,
+   33,
+   34,
+   35,
+   36,
+   38,
+   39,
+   40,
+   41,
+   43,
+   44,
+   45,
+   46,
+   48,
+   49,
+   51,
+   55,
+   61,
+   62,
+   64,
+   65,
+   71,
+   72,
+   74,
+   75,
+   76,
+   77,
+   79,
+   81,
+   82,
+   83,
+   84,
+   86,
+   88,
+   91,
+   98,
+   99,
+   105,
+   106,
+   113,
+   119,
+   121,
+   122,
+   123,
+   124,
+   135,
+   136,
+   142,
+   143,
+   144,
+   150,
+   151,
+   153,
+   154,
+   155
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_DSAO_0030A",
+   "bloco": 150,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_DSAO_0030A",
+   "bloco": 151,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_DSAO_0030A",
+   "bloco": 153,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_DSAO_0030A",
+   "bloco": 154,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_DSAO_0030A",
+   "idx_jp": 153,
+   "tipo": "alterada_f13",
+   "blocos": [
+    153
+   ],
+   "caixas": [
+    {
+     "bloco": 153,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0002__DSAO_0030A_b0153.png",
+     "estavel": true,
+     "medida": {
+      "locutor": "Kaori",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 410,
+        "x_fim_previsto": 413.1,
+        "desvio_bruto_px": -3.1,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": -3.1,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": false
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 247,
+        "x_fim_previsto": 247.8,
+        "desvio_bruto_px": -0.8,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -0.4,
+        "espacos_previstos": 3,
+        "espacos_alinhados": 3,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 35
+     },
+     "placa": {
+      "locutor_obj": "Kaori",
+      "dif_outra_caixa_da_mesma_fala": null,
+      "pixels_nome": 35,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 150,
+      "dif_min_outro_locutor": 35,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0002__DSAO_0030A_b0153.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Kaori",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 410,
+        "x_fim_previsto": 413.1,
+        "desvio_bruto_px": -3.1,
+        "correcao_ultimo_glifo": 0.0,
+        "desvio_px": -3.1,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": false
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 247,
+        "x_fim_previsto": 247.8,
+        "desvio_bruto_px": -0.8,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": -0.4,
+        "espacos_previstos": 3,
+        "espacos_alinhados": 3,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": false,
+      "assinatura_placa": 35
+     }
+    }
+   ]
+  }
+ ]
+}

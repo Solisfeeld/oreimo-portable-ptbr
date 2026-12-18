@@ -1,0 +1,736 @@
+# CENA EMAN_0070E
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 麻奈実編・この夏の本気
+EN: Manami Route ・ This Hot Summer
+HB: Rota Manami ・ Neste verão quente
+ES: Ruta de Manami · Este Verano Caluroso
+PT: Rota Manami · O verão pra valer
+ST: ok
+
+@14 narracao id=12572 alinh=id
+JP: ７月も終わりが近づき、夏が本気を出してきた
+EN: As the end of July came closer, the true face of＿summer approached.
+HB: À medida que o final de julho se aproximava,＿a verdadeira face do verão se aproximava.
+ES: Cuando se acercaba el final de julio, la verdadera cara＿del verano se aproximó.
+PT: Julho tava chegando ao fim, e o verão começou a mostrar pra que veio.
+ST: ok
+
+@15 narracao id=12573 alinh=id
+JP: そんな暑いなかを、俺と麻奈実はある場所に向かっていた
+EN: In this heat, Manami and I were heading somewhere.
+HB: Neste calor, Manami e eu estávamos indo＿para algum lugar.
+ES: Con este calor, Manami y yo íbamos a algún lugar.
+PT: Nesse calorão, eu e a Manami íamos rumo a certo lugar.
+ST: ok
+
+@16 narracao id=9090 alinh=id
+JP: 『千葉市民花火大会、八千発』何年ぶりだろうか、花火大会に足を運ぶなんてさ
+EN: "Chiba's 8000 Fireworks Display". How many years＿has it been, since the last time I went to see＿fireworks?
+HB: "8000 fogos de artifício de Chiba" . Quantos anos＿se passaram desde a última vez que fui ver fogos＿de artifício?
+ES: «El Espectáculo de 8000 Fuegos Artificiales de Chiba».＿¿Cuántos años han pasado desde la última vez que fui a ver＿fuegos artificiales?
+PT: "Festival de fogos dos cidadãos de Chiba, oito mil disparos." Quantos anos fazia que eu não ia a um festival de fogos?
+NT: Festival real de fogos de Chiba.
+ST: ok
+
+@17 narracao id=9091 alinh=id
+JP: おまけに、花火がよく見えるスポットまで探して……
+EN: On top of that, trying to find a good spot to watch＿them...
+HB: Além disso, tentando encontrar um bom lugar para＿observá-los...
+ES: Además, tratar de encontrar un buen lugar para verlos...
+PT: E ainda procurando um lugar de onde dá pra ver bem os fogos...
+ST: ok
+
+@18 narracao id=9092 alinh=id
+JP: まあ、いわゆる夏の定番デート──ってわけだ
+EN: Well, that's what a typical "summer date" is all＿about.
+HB: Bem, é disso que se trata um típico "encontro de＿verão".
+ES: Bueno, de eso se trata una típica «cita de verano».
+PT: Bom, é o tal do encontro clássico de verão.
+ST: ok
+
+@23 fala id=16450 locutor=麻奈実 alinh=id
+JP: きょうちゃーん、まってまってー
+EN: Manami「Kyouu-chaan, Wait! Wait!」
+HB: Manami「Kyouu-chaan, espere! Espere!」
+ES: 「Kyouu-chaan, ¡Espera! ¡Espera!」
+PT: Kyou-chaaan, espera, espera～
+ST: ok
+
+@24 fala id=12574 locutor=京介 alinh=id
+JP: お、まだ歩くの早いか？
+EN: Kyousuke「Oh, am I walking too fast?」
+HB: Kyousuke「Oh, eu estou andando muito rápido?」
+ES: 「Oh, ¿estoy caminando demasiado rápido?」
+PT: Opa, ainda tô andando rápido?
+ST: ok
+
+@25 fala id=16451 locutor=麻奈実 alinh=id
+JP: 早いよ～。下駄って歩くの大変なんだもん
+EN: Manami「You are～. It's difficult to walk that fast in geta＿sandals!」
+HB: Manami「Você está～. É difícil andar tão rápido com＿sandálias geta!」
+ES: 「Lo estás～. ¡Es difícil caminar＿tan rápido con sandalias geta!」
+PT: Tá rápido～. Andar de tamanco é difícil.
+NT: 下駄 = tamanco japonês.
+ST: ok
+
+@26 fala id=12575 locutor=京介 alinh=id
+JP: すまんすまん、てか、それ持とうか？
+EN: Kyousuke「Sorry, sorry. So, let me hold that for you.」
+HB: Kyousuke「Desculpe, desculpe. Então, deixe-me segurar＿isso para você.」
+ES: 「Perdón, perdón. Entonces, déjame llevar eso por ti.」
+PT: Foi mal, foi mal; aliás, quer que eu leve isso?
+ST: ok
+
+@27 fala id=16452 locutor=麻奈実 alinh=id
+JP: んー、いい。わたしが持ってる
+EN: Manami「Hmm, it's fine, I can carry it.」
+HB: Manami「Hmm, tudo bem, posso carregá-lo.」
+ES: 「Hmm, está bien, puedo cargarlo.」
+PT: Hum, não precisa. Eu levo.
+ST: ok
+
+@28 fala id=12576 locutor=京介 alinh=id
+JP: 両手ふさがってたら、こけた時あぶねーぞ？
+EN: Kyousuke「It's dangerous if you trip when your hands are full!」
+HB: Kyousuke「É perigoso se você tropeçar quando estiver＿com as mãos cheias!」
+ES: 「¡Es peligroso si te tropiezas＿cuando tienes las manos llenas!」
+PT: Com as duas mãos ocupadas, se tropeçar é perigoso, hein?
+ST: ok
+
+@29 fala id=16453 locutor=麻奈実 alinh=id
+JP: こけないから大丈夫だもん
+EN: Manami「I won't trip, so it's fine!」
+HB: Manami「Eu não vou tropeçar, então está tudo bem!」
+ES: 「No me tropezaré, ¡así que está bien!」
+PT: Eu não vou tropeçar, tá tudo bem.
+ST: ok
+
+@30 narracao id=9093 alinh=id
+JP: さっき買った焼きそばに、ちまっとした巾着袋。どっちもぎゅっと握ってるけど……大丈夫かな
+EN: She's holding on to the yakisoba we bought earlier＿as well as her purse. Is she going to be okay?
+HB: Ela está segurando o yakisoba que compramos antes,＿assim como sua bolsa. Ela vai ficar bem?
+ES: Está aferrándose al yakisoba que compramos antes además＿de su cartera. ¿Estará bien?
+PT: O yakisoba que a gente comprou agora há pouco e uma bolsinha de pano. Ela segura os dois com força, mas... será que tá tudo bem?
+ST: ok
+
+@31 fala id=12577 locutor=京介 alinh=id
+JP: やっぱりもっとラクな格好のが良かったかな
+EN: Kyousuke「It probably would have been better to go for＿something more comfortable.」
+HB: Kyousuke「Provavelmente, teria sido melhor optar por＿algo mais confortável.」
+ES: 「Probablemente habría sido mejor haber ido con algo más＿cómodo.」
+PT: Não era melhor ter vindo com uma roupa mais confortável?
+ST: ok
+
+@32 fala id=16454 locutor=麻奈実 alinh=id
+JP: ええー！　浴衣……似合わない？　しゅん……
+EN: Manami「Ehhhhhh? The yukata... Doesn't suit me? Boo...」
+HB: Manami「Ehhhhhh? O yukata... Não combina comigo? Boo...」
+ES: 「¿Ehhhhhh? ¿El yukata...? ¿No me queda bien? Boo...」
+PT: Hããã! O yukata... não fica bem em mim? Snif...
+ST: ok
+
+@33 fala id=12578 locutor=京介 alinh=id
+JP: じゃなくってさ、歩きにくいだろ？
+EN: Kyousuke「It's not that, it's hard to walk in right?」
+HB: Kyousuke「Não é isso, é difícil de andar, certo?」
+ES: 「No es eso, es difícil de caminar, ¿verdad?」
+PT: Não é isso; é difícil de andar, né?
+ST: ok
+
+@34 fala id=16455 locutor=麻奈実 alinh=id
+JP: それは……ちょっとはね。えへへ
+EN: Manami「Hm... a little, yes. Hehehe.」
+HB: Manami「Hum... um pouco, sim. Hehehe.」
+ES: 「Hm... un poco, sí. Jejeje.」
+PT: Isso... um pouquinho, é. Ehehe.
+ST: ok
+
+@35 fala id=16456 locutor=麻奈実 alinh=id
+JP: でもね、やっぱり浴衣着たいって思っちゃうよ
+EN: Manami「But, I really wanted to wear one!」
+HB: Manami「Mas, eu realmente queria usar um!」
+ES: 「Pero, ¡de verdad quería ponerme uno!」
+PT: Mas sabe, a gente sempre sente vontade de usar yukata.
+ST: ok
+
+@36 fala id=12579 locutor=京介 alinh=id
+JP: そんなものか？
+EN: Kyousuke「You do?」
+HB: Kyousuke「Você queria?」
+ES: 「¿Sí?」
+PT: É assim?
+ST: ok
+
+@37 fala id=16457 locutor=麻奈実 alinh=id
+JP: そんなものです～。だって可愛いんだもん
+EN: Manami「I do～ So cute, after all～」
+HB: Manami「Eu queria～ Tão fofo, afinal～」
+ES: 「Sí～ ¡Es tan lindo, después de todo～」
+PT: É assim～. Porque é fofo.
+ST: ok
+
+@38 fala id=16458 locutor=麻奈実 alinh=id
+JP: ……って、あの、浴衣がねって意味だよ？
+EN: Manami「...The yukata I mean!」
+HB: Manami「...O yukata, quero dizer!」
+ES: 「...¡El yukata quiero decir!」
+PT: ......é, quer dizer, o yukata, tá?
+ST: ok
+
+@39 fala id=12580 locutor=京介 alinh=id
+JP: ははは、わかってる
+EN: Kyousuke「Hahaha, I know.」
+HB: Kyousuke「Hahaha, Eu sei.」
+ES: 「Jajaja, lo sé.」
+PT: Hahaha, eu sei.
+ST: ok
+
+@40 fala id=16459 locutor=麻奈実 alinh=id
+JP: もう……！
+EN: Manami「Geez...!」
+HB: Manami「Caramba...!」
+ES: 「¡Dios...!」
+PT: Poxa...!
+ST: ok
+
+@41 fala id=12581 locutor=京介 alinh=id
+JP: でもさ、それなら海でも良かったんじゃねーか？
+EN: Kyousuke「If that's the case, shouldn't we have just gone to the＿beach?」
+HB: Kyousuke「Se for esse o caso, não deveríamos＿ter ido à praia?」
+ES: 「Si ese es el caso, ¿no deberíamos haber ido a la playa?」
+PT: Mas, se é assim, não era melhor ter ido à praia?
+ST: ok
+
+@42 fala id=16460 locutor=麻奈実 alinh=id
+JP: どうして？
+EN: Manami「What do you mean?」
+HB: Manami「O que você quer dizer?」
+ES: 「¿Qué quieres decir?」
+PT: Por quê?
+ST: ok
+
+@43 fala id=12582 locutor=京介 alinh=id
+JP: だって、水着だって可愛いのあんだろ？
+EN: Kyousuke「Cause swimsuits are cute too.」
+HB: Kyousuke「Porque os trajes de banho também são bonitos.」
+ES: 「Porque los trajes de baño también son lindos.」
+PT: Ué, tem maiô fofo também, né?
+ST: ok
+
+@44 fala id=16461 locutor=麻奈実 alinh=id
+JP: そ、それは、そうだけど……
+EN: Manami「T-That's true but...」
+HB: Manami「I-Isso é verdade mas...」
+ES: 「E-Eso es verdad pero...」
+PT: I-isso é verdade, mas...
+ST: ok
+
+@45 narracao id=9094 alinh=id
+JP: 夏休み、どこに行くって話になった時のことだ
+EN: It was when we talked about where to go this＿summer.
+HB: Foi quando falamos sobre onde ir neste verão.
+ES: Fue cuando hablamos sobre a dónde ir este verano.
+PT: Foi quando a gente conversou sobre aonde ir nas férias.
+ST: ok
+
+@46 narracao id=9095 alinh=id
+JP: やっぱり定番は、海だろ、プールだろうって話になった。別にさ、水着のおねーさんがいっぱいいるからってワケじゃなく
+EN: Of course it had to be the sea, or the pool. And I'm＿not saying that because of all the hotties in＿swimsuits!
+HB: Claro que tinha que ser o mar, ou a piscina.＿E não estou dizendo isso por causa de todas＿as gatas de biquíni!
+ES: Por supuesto que tenía que ser el mar, o la piscina. ¡Y no＿lo digo por todos los cuerpazos en trajes de baño!
+PT: O clássico, claro, era praia ou piscina. E não é por causa das moças de biquíni, tá?
+ST: ok
+
+@47 narracao id=9096 alinh=id
+JP: そんときの麻奈実の、頭をブンブン振る様子はすごかった
+EN: At that time, Manami's denial was a sight to behold.
+HB: Naquela ocasião, a negação de Manami era um＿espetáculo a ser contemplado.
+ES: En ese momento, la negación de Manami fue un espectáculo＿digno de ver.
+PT: Foi impressionante como a Manami balançou a cabeça naquela hora.
+ST: ok
+
+@48 fala id=16462 locutor=麻奈実 alinh=id
+JP: きょうちゃん！　花火大会がいい！
+EN: Manami「Kyou-chan! Fireworks are better!」
+HB: Manami「Kyou-chan! Fogos de artifício são melhores!」
+ES: 「Kyou-chan! ¡Los fuegos artificiales son mejores!」
+PT: Kyou-chan! Prefiro o festival de fogos!
+ST: ok
+
+@49 narracao id=9097 alinh=id
+JP: って、あんなに強く言われるとは思わなかったぜ。花火大会でも、全然かまわないんだけどさ
+EN: I didn't think she'd speak up so vehemently. Though＿I have nothing against fireworks.
+HB: Eu não pensei que ela falaria tão energicamente.＿Embora eu não tenha nada contra os fogos de＿artifício.
+ES: No pensé que hablaría tan vehementemente. Aunque＿no tengo nada en contra de los fuegos artificiales.
+PT: Nunca imaginei que ela fosse dizer com tanta força. Festival de fogos tá ótimo pra mim também, mas...
+ST: ok
+
+@50 fala id=16463 locutor=麻奈実 alinh=id
+JP: で、でもダメ！　だって……だってね
+EN: Manami「B-But I cant! 'Cause... 'Cause you know.」
+HB: Manami「M-Mas eu não posso! Porque... Porque você sabe.」
+ES: 「P-Pero no puedo! Porque... porque ya sabes.」
+PT: M-mas não pode! É que... é que...
+ST: ok
+
+@51 fala id=12583 locutor=京介 alinh=id
+JP: ……だって？
+EN: Kyousuke「'Cause?」
+HB: Kyousuke「Porque?」
+ES: 「¿Porque?」
+PT: ......É que?
+ST: ok
+
+@52 fala id=16464 locutor=麻奈実 alinh=id
+JP: だってわたし……ぷにぷにだから
+EN: Manami「Because I am... plump...」
+HB: Manami「Porque eu sou... gordinha...」
+ES: 「Porque soy... regordeta...」
+PT: é que eu... sou fofinha demais.
+NT: ぷにぷに = fofinha/rechonchuda.
+ST: ok
+
+@53 fala id=12584 locutor=京介 alinh=id
+JP: ぷにぷに？　ああ、ハラの話ね
+EN: Kyousuke「Plump? Ahh, you're talking about your stomach.」
+HB: Kyousuke「Gorda? Ahh, você está falando sobre seu estômago.」
+ES: 「¿Regordeta? Ahh, estás hablando de tu estómago.」
+PT: Fofinha? Ah, da barriga, né.
+ST: ok
+
+@54 fala id=16465 locutor=麻奈実 alinh=id
+JP: ……っ
+EN: Manami「Buhh...」
+HB: Manami「Buhh...」
+ES: 「Buhh...」
+PT: ......Ngh.
+ST: ok
+
+@55 fala id=16466 locutor=麻奈実 alinh=id
+JP: きょうちゃんのばかーっ！
+EN: Manami「Stupid Kyou-chan!」
+HB: Manami「Kyou-chan estúpido!」
+ES: 「¡Tonto Kyou-chan!」
+PT: Kyou-chan, seu bobo～!
+ST: ok
+
+@56 fala id=12585 locutor=京介 alinh=id
+JP: そんなの気にすんなよ
+EN: Kyousuke「Don't get so angry～!」
+HB: Kyousuke「Não fique tão zangada～!」
+ES: 「¡No te enojes tanto～!」
+PT: Não liga pra isso.
+ST: ok
+
+@57 fala id=16467 locutor=麻奈実 alinh=id
+JP: ……あーあ、やっぱりもうちょっと可愛くならなきゃかな……
+EN: Manami「Fuua. I need to get cuter...」
+HB: Manami「Fuua. preciso ficar mais bonita...」
+ES: 「Fuua. Necesito volverme más linda...」
+PT: ......Aaah, acho que tenho que ficar um pouquinho mais bonita...
+ST: ok
+
+@58 fala id=16468 locutor=麻奈実 alinh=id
+JP: さっきもリンゴあめ食べちゃったし……きょうちゃんが一緒にがんばろうって言ってくれた、『未来』のわたしにはまだまだだよね……
+EN: Manami「Earlier, I even ate a candy apple... And after＿Kyou-chan said "Let's do our best"... I still have a＿long way to go to be the "future" me...」
+HB: Manami「Mais cedo, eu até comi uma maçã doce... Kyou-chan＿disse "Vamos fazer o nosso melhor"... Ainda tenho um＿longo caminho a percorrer para ser a "futura" eu...」
+ES: 「Antes, incluso comí una manzana caramelizada... Y después＿de que Kyou-chan dijo «Hagamos nuestro mejor esfuerzo»...＿Todavía me falta mucho para ser la yo «futura»...」
+PT: Agora há pouco eu ainda comi maçã do amor... ainda falta muito pra eu ser a eu do "futuro" que o Kyou-chan disse pra gente se esforçar...
+ST: ok
+
+@59 fala id=12586 locutor=京介 alinh=id
+JP: そんなことないぞ。そうやって、目標を立てることが大事なんだ
+EN: Kyousuke「That's not true. You simply have to set a goal for＿yourself!」
+HB: Kyousuke「Isso não é verdade. Você simplesmente tem que＿definir uma meta para si mesmo!」
+ES: 「Eso no es verdad. ¡Simplemente tienes que ponerte＿una meta!」
+PT: Que nada. O importante é estabelecer um objetivo assim.
+ST: ok
+
+@60 fala id=16469 locutor=麻奈実 alinh=id
+JP: じー
+EN: Manami「*glare*」
+HB: Manami「*brilho*」
+ES: 「*mirada fulminante*」
+PT: *encara*
+ST: ok
+
+@61 fala id=12587 locutor=京介 alinh=id
+JP: な、なんだ？
+EN: Kyousuke「W-What?」
+HB: Kyousuke「O-O quê?」
+ES: 「¿Q-Qué?」
+PT: Q-que foi?
+ST: ok
+
+@62 fala id=16470 locutor=麻奈実 alinh=id
+JP: きょうちゃん、偉そうなこと言ってるけど、自分はどうなの？
+EN: Manami「Kyou-chan, I'm going to say something that might＿be mean, but, what about you?」
+HB: Manami「Kyou-chan, vou falar uma coisa que pode ser＿maldosa, mas e você?」
+ES: 「Kyou-chan, voy a decir algo que puede ser cruel, pero, ¿qué＿hay de ti?」
+PT: Kyou-chan, você fala como se fosse o tal, mas e você?
+ST: ok
+
+@63 fala id=12588 locutor=京介 alinh=id
+JP: うっ……
+EN: Kyousuke「Ugh...」
+HB: Kyousuke「Ugh...」
+ES: 「Ugh...」
+PT: Ugh...
+NT: reaproveitado de CKUR_0125T@139
+ST: ok
+
+@64 narracao id=9098 alinh=id
+JP: そう。そうなのだ。あの田村家でのやりとりのあと、麻奈実の誤解を解いただけでなく、もうひとつイベントがあった
+EN: Yeah, that's true. After we contacted the Tamura＿household and cleared up the misunderstanding,＿something else happened.
+HB: Sim, é verdade. Depois que entramos em contato com＿a família Tamura e esclarecemos o mal-entendido,＿outra coisa aconteceu.
+ES: Sí, eso es verdad. Después de que contactamos a la familia＿Tamura y aclaramos el malentendido, pasó algo más.
+PT: É. É isso mesmo. Depois daquela conversa na casa dos Tamura, além de desfazer o mal-entendido da Manami, rolou mais um evento:
+ST: ok
+
+@65 narracao id=9100 alinh=id
+JP: それは、俺自身も『未来』の高坂京介を目指す、という……
+EN: That is, I too, am aiming to be the "future" Kousaka＿Kyousuke.
+HB: Ou seja, eu também pretendo ser a "futura" Kousaka＿Kyousuke.
+ES: Es decir, yo también estoy apuntando a ser el «futuro»＿Kousaka Kyousuke.
+PT: eu também ia buscar ser o Kousaka Kyousuke do "futuro"...
+ST: ok
+
+@66 narracao id=9101 alinh=id
+JP: しっかし、これよー。目標が曖昧すぎて、何やって良いかわかんねーんだわ！　そりゃ麻奈実さんも困るってもんだ
+EN: But, as a goal it's so vague I have no clue where to＿start! Well, I guess that's the same thing Manami's＿going through.
+HB: Mas, como objetivo, é tão vago que não tenho ideia＿de por onde começar! Bem, acho que é a mesma coisa＿que Manami está passando.
+ES: Pero, como objetivo es tan vago que no tengo ni idea por＿dónde empezar! Bueno, supongo que es lo mismo por lo＿que está pasando Manami.
+PT: Mas, olha, o objetivo é tão vago que eu não sei o que fazer! Não é à toa que a Manami-san também fica perdida.
+ST: ok
+
+@67 fala id=12589 locutor=京介 alinh=id
+JP: あ、ま、麻奈実さーん、もうすぐ花火あがりますよー、ぼーっとしない
+EN: Kyousuke「Ah, Ma-Manami-san! The fireworks are about to＿start! Don't space out!」
+HB: Kyousuke「Ah, Ma-Manami-san! Os fogos de artifício estão＿prestes a começar!」
+ES: 「¡Ah, Ma-Manami-san! ¡Los fuegos artificiales están＿por empezar! ¡No te distraigas!」
+PT: Ah, M-Manami-saaan, os fogos já vão começar; não fica viajando.
+ST: ok
+
+@68 fala id=16471 locutor=麻奈実 alinh=id
+JP: ご、ごまかしたでしょー！
+EN: Manami「Y-You're changing the subject!」
+HB: Manami「V-Você está mudando de assunto!」
+ES: 「¡Y-Y estás cambiando de tema!」
+PT: V-você desconversou, né!
+ST: ok
+
+@69 fala id=12590 locutor=京介 alinh=id
+JP: 麻奈実、ちょっと大変だ！　目を閉じてくれ！
+EN: Kyousuke「Manami! Watch out! Close your eyes!」
+HB: Kyousuke「Manami! Atenção! Feche seus olhos!」
+ES: 「¡Manami! ¡Cuidado! ¡Cierra los ojos!」
+PT: Manami, problema! Fecha os olhos!
+ST: ok
+
+@70 fala id=16472 locutor=麻奈実 alinh=id
+JP: え？　えっえっ！？
+EN: Manami「Eh? Ohe?!」
+HB: Manami「Eh? Ohe?!」
+ES: 「¿Eh? ¿Ohe?!」
+PT: Hã? Hã, hã!?
+ST: ok
+
+@81 fala id=16473 locutor=麻奈実 alinh=id
+JP: …………え
+EN: Manami「Hah...」
+HB: Manami「Hah...」
+ES: 「Hah...」
+PT: ............Hã.
+ST: ok
+
+@86 fala id=12591 locutor=京介 alinh=id
+JP: 麻奈実、さっきリンゴあめ食べてたろ
+EN: Kyousuke「Manami, earlier you ate a candy apple right?」
+HB: Kyousuke「Manami, antes você comeu uma maçã doce, certo?」
+ES: 「Manami, antes comiste una manzana caramelizada,＿¿verdad?」
+PT: Manami, você comeu maçã do amor agora há pouco, né?
+NT: @86–@122: o Kyousuke tira o pedaço de doce com um beijo.
+ST: ok
+
+@87 fala id=16474 locutor=麻奈実 alinh=id
+JP: う、うん……
+EN: Manami「Huh, yeah.」
+HB: Manami「Hã, sim.」
+ES: 「Huh, sí.」
+PT: É... uhum...
+NT: reaproveitado de EMAN_0006A@23 (havia 3 versões)
+ST: ok
+
+@88 fala id=12592 locutor=京介 alinh=id
+JP: ついてた
+EN: Kyousuke「You still have some here.」
+HB: Kyousuke「Você ainda tem algumas aqui.」
+ES: 「Todavía tienes un poco aquí.」
+PT: Tinha um pedacinho aí.
+ST: ok
+
+@89 fala id=16475 locutor=麻奈実 alinh=id
+JP: きょ、きょうちゃ……ん
+EN: Manami「Kyo...Kyou-cha...n」
+HB: Manami「Kyo...Kyou-cha...n」
+ES: 「Kyo...Kyou-cha...n」
+PT: K-Kyou-cha... n.
+ST: ok
+
+@98 fala id=12593 locutor=京介 alinh=id
+JP: さて、花火観なきゃな
+EN: Kyousuke「Well then, let's watch the fireworks!」
+HB: Kyousuke「Pois bem, vamos assistir aos fogos de artifício!」
+ES: 「Bueno entonces, ¡veamos los fuegos artificiales!」
+PT: Bom, vamos ver os fogos.
+ST: ok
+
+@99 fala id=16476 locutor=麻奈実 alinh=id
+JP: きょ……う……
+EN: Manami「Ky...ou...」
+HB: Manami「Ky...ou...」
+ES: 「Ky...ou...」
+PT: Kyo... u...
+ST: ok
+
+@104 fala id=16477 locutor=麻奈実 alinh=id
+JP: も、もおおおおお！
+EN: Manami「G-GEEEEEEEEZZZZ!」
+HB: Manami「P-PUUUUUUXAAAA!」
+ES: 「¡G-GEEEEEEEEZZZ!」
+PT: P-poxaaaaaaa!
+ST: ok
+
+@105 fala id=12594 locutor=京介 alinh=id
+JP: おわわわっ
+EN: Kyousuke「Uowaaaa!」
+HB: Kyousuke「Uowaaaa!」
+ES: 「¡Uowaaaa!」
+PT: Uoooh!
+ST: ok
+
+@106 fala id=16478 locutor=麻奈実 alinh=id
+JP: きょうちゃんの……ばか……
+EN: Manami「Stupid... Kyou-chan!」
+HB: Manami「Estúpido... Kyou-chan!」
+ES: 「¡Tonto... Kyou-chan!」
+PT: Kyou-chan... seu... bobo...
+ST: ok
+
+@107 fala id=12595 locutor=京介 alinh=id
+JP: ……また怒られた
+EN: Kyousuke「Heh... angry again.」
+HB: Kyousuke「Heh... irritada novamente.」
+ES: 「Heh... enojada otra vez.」
+PT: ......Levei bronca de novo.
+ST: ok
+
+@108 fala id=16479 locutor=麻奈実 alinh=id
+JP: さ、さっきのとは違うもん。きょ、きょうちゃんってば……
+EN: Manami「Y-You're different than earlier. Seriously＿Kyou-chan...」
+HB: Manami「V-Você está diferente de antes.＿Sério Kyou-chan...」
+ES: 「Y-Y eres diferente a antes. En serio Kyou-chan...」
+PT: É-é diferente da de antes. K-Kyou-chan, francamente...
+ST: ok
+
+@109 fala id=16480 locutor=麻奈実 alinh=id
+JP: ……いきなりなんだもん
+EN: Manami「All of a sudden...」
+HB: Manami「De repente...」
+ES: 「De repente...」
+PT: ......foi tão de repente.
+ST: ok
+
+@110 fala id=16481 locutor=麻奈実 alinh=id
+JP: そんなの、そんなのー……！
+EN: Manami「That's... That's...!」
+HB: Manami「Isso... Isso...!」
+ES: 「Eso es... ¡Eso es...!」
+PT: Uma coisa dessas, uma coisa dessas...!
+ST: ok
+
+@111 fala id=12596 locutor=京介 alinh=id
+JP: だって麻奈実がリンゴあめのカケラくっつけてたからさ
+EN: Kyousuke「That's because you had pieces of candy apple on＿you.」
+HB: Kyousuke「Isso é porque você tinha pedaços de maçã doce em＿você.」
+ES: 「Eso es porque tenías pedazos de manzana caramelizada＿encima.」
+PT: Ué, é que tinha um pedacinho de maçã do amor grudado em você.
+ST: ok
+
+@112 fala id=16482 locutor=麻奈実 alinh=id
+JP: 関係ないです
+EN: Manami「That has absolutely nothing to do with it!」
+HB: Manami「Isso não tem absolutamente nada a ver!」
+ES: 「¡Eso no tiene absolutamente nada que ver!」
+PT: Não tem nada a ver.
+ST: ok
+
+@113 fala id=16483 locutor=麻奈実 alinh=id
+JP: こ、こういうのって、そ、そんないきなりじゃなくって
+EN: Manami「Doing that... Not doing it suddenly...」
+HB: Manami「Fazendo isso... Não fazendo de repente...」
+ES: 「Hacer eso... No hacerlo de repente...」
+PT: E-essas coisas, n-não assim de repente,
+ST: ok
+
+@114 fala id=12597 locutor=京介 alinh=id
+JP: どんなだよ
+EN: Kyousuke「What the heck are you talking about?」
+HB: Kyousuke「Do que diabos você está falando?」
+ES: 「¿¡Qué demonios estás hablando?」
+PT: Assim como, então?
+ST: ok
+
+@115 fala id=16484 locutor=麻奈実 alinh=id
+JP: う、ううう……あう……ばか……
+EN: Manami「Bu-... awww... You jerk.」
+HB: Manami「Bu-... awww... Seu idiota.」
+ES: 「Bu-... awww... Eres un grosero.」
+PT: U, uuu... au... bobo...
+ST: ok
+
+@116 fala id=12598 locutor=京介 alinh=id
+JP: 理不尽に怒られたよ……
+EN: Kyousuke「You're getting angry for no reason.」
+HB: Kyousuke「Você está ficando com raiva sem motivo.」
+ES: 「Te estás enojando sin razón.」
+PT: Levei uma bronca injusta...
+ST: ok
+
+@117 fala id=16485 locutor=麻奈実 alinh=id
+JP: 理不尽じゃないもん。ど、どうしていきなりこんなこと……き、き、き……
+EN: Manami「I'm not! W-Why so suddenly, doing something like＿that... Ki-Ki...Ki...」
+HB: Manami「Eu não sou! P-Por que tão de repente, fazendo algo＿assim... Ki-Ki...Ki...」
+ES: 「¡No lo estoy! ¿P-Por qué tan de repente, hacer algo así...?＿Ki-Ki...Ki...」
+PT: Não é injusta, não. P-por que, de repente, uma coisa dessas... b-b-b...
+ST: ok
+
+@118 fala id=12599 locutor=京介 alinh=id
+JP: リンゴあめがな、ここについてて
+EN: Kyousuke「The candy apple? It stuck right there.」
+HB: Kyousuke「A maçã doce? Parou bem ali.」
+ES: 「¿La manzana caramelizada? Se te quedó pegada justo ahí.」
+PT: É que a maçã do amor tava grudada bem aqui.
+ST: ok
+
+@119 fala id=16486 locutor=麻奈実 alinh=id
+JP: でも、きょうちゃん、あの、その……き……す……
+EN: Manami「But, Kyou-chan... Well, err... Ki...ss....」
+HB: Manami「Mas, Kyou-chan... Bem, err... Bei...jo....」
+ES: 「Pero, Kyou-chan... Bueno, err... Be...so....」
+PT: Mas, Kyou-chan, é, é que... b... ei... jo...
+ST: ok
+
+@120 fala id=12600 locutor=京介 alinh=id
+JP: どおおしても気になったんだ、それが
+EN: Kyousuke「I just couldn't ignore it there, sitting on your lips＿like that.」
+HB: Kyousuke「Eu simplesmente não podia ignorá-la ali,＿sentada em seus lábios assim.」
+ES: 「Es solo que no pude ignorarlo ahí, sentado en tus labios＿así.」
+PT: Eu não consegui deixar de reparar nisso, de jeito nenhum.
+ST: ok
+
+@121 fala id=16487 locutor=麻奈実 alinh=id
+JP: そ、そんなの！　リンゴあめとか、でもでも、言ってくれたら……
+EN: Manami「Well, sure, but... The candy apple, if, if you had just＿told me...」
+HB: Manami「Bem, claro, mas... A maçã-doce, se, se você＿tivesse acabado de me dizer...」
+ES: 「Bueno, claro, pero... La manzana caramelizada, si, si solo＿me hubieras dicho...」
+PT: M-mas isso! Maçã do amor, mas, mas, era só falar...
+ST: ok
+
+@122 fala id=16488 locutor=麻奈実 alinh=id
+JP: く、唇……で……なんて、はううっ！
+EN: Manami「O-On... The lips... Awwww!」
+HB: Manami「Os... Os lábios... Awww!」
+ES: 「E-En... Los labios... ¡Awwww!」
+PT: c-com os lábios... assim, hauuu!
+ST: ok
+
+@124 fala id=12601 locutor=京介 alinh=id
+JP: ほらほら、花火始まったばっかだぞ。そんなにぷりぷり怒ってたら、見逃すぞ～
+EN: Kyousuke「Hey hey, the fireworks just started! If you get＿yourself worked up so much, you'll miss them!」
+HB: Kyousuke「Ei, ei, os fogos de artifício acabam de começar!＿Se você se irritar tanto, vai sentir falta deles!」
+ES: 「Oye oye, ¡los fuegos artificiales acaban de empezar! Si＿te alteras tanto, ¡te los vas a perder!」
+PT: Vai, vai, os fogos mal começaram. Ficando emburrada desse jeito, vai perder～
+ST: ok
+
+@125 fala id=16489 locutor=麻奈実 alinh=id
+JP: は、はう、そうだ……
+EN: Manami「O-Ohh. That's right...」
+HB: Manami「O-Ohh. Isso mesmo...」
+ES: 「O-Ohh. Eso es cierto...」
+PT: H-hau, é mesmo...
+ST: ok
+
+@126 fala id=12602 locutor=京介 alinh=id
+JP: はい、上見てください～
+EN: Kyousuke「Okay, look up!」
+HB: Kyousuke「Ok, olhe para cima!」
+ES: 「Está bien, ¡mira hacia arriba!」
+PT: Isso, olha pra cima～
+ST: ok
+
+@127 fala id=16490 locutor=麻奈実 alinh=id
+JP: きょうちゃん！　またへんなことしたら怒るからね？
+EN: Manami「Kyou-chan. If you do something weird again I'll get＿angry.」
+HB: Manami「Kyou-chan. Se você fizer algo estranho de novo,＿eu vou ficar com raiva.」
+ES: 「Kyou-chan. Si haces algo raro otra vez me enojaré.」
+PT: Kyou-chan! Se fizer outra coisa esquisita, eu fico brava, tá?
+ST: ok
+
+@128 fala id=12603 locutor=京介 alinh=id
+JP: はいはい、もうリンゴあめついてねーから安心しな
+EN: Kyousuke「Yeah yeah, there's no candy apple pieces left, so＿you're safe.」
+HB: Kyousuke「Sim, sim, não sobrou nenhum pedaço de maçã doce,＿então você está segurA.」
+ES: 「Sí sí, ya no quedan pedazos de manzana caramelizada, así＿que estás a salvo.」
+PT: Tá, tá, não tem mais maçã do amor grudada, pode ficar tranquila.
+ST: ok
+
+@130 fala id=16491 locutor=麻奈実 alinh=id
+JP: もーっ！
+EN: Manami「Geez!」
+HB: Manami「Puxa!」
+ES: 「¡Dios!」
+PT: Poxaaa!
+ST: ok
+
+@131 narracao id=12604 alinh=id
+JP: 花火が、麻奈実の横顔をいろんな色に染めていって──
+EN: The fireworks illuminated Manami's profile with a＿rainbow of colors.
+HB: Nossa! Os fogos de artifício iluminaram o perfil de＿Manami com um arco-íris de cores.
+ES: Los fuegos artificiales iluminaron el perfil de Manami con＿un arcoíris de colores.
+PT: Os fogos tingem o perfil da Manami de várias cores—
+ST: ok
+
+@132 narracao id=12605 alinh=id
+JP: うん、いつも見てる顔だけどさ。こんなふうに思うの、久しぶりだけどさ
+EN: Yeah, it's the face I've seen so many times before.＿But, seeing it like this... it's been a while.
+HB: Sim, é o rosto que já vi tantas vezes antes.＿Mas, vendo assim... já faz um tempo.
+ES: Sí, es la cara que he visto tantas veces antes. Pero, verla así...＿ha pasado un tiempo.
+PT: É, é o rosto que eu vejo sempre. E faz tempo que eu não penso assim, mas...
+ST: ok
+
+@133 narracao id=12606 alinh=id
+JP: 麻奈実のやつ、可愛いじゃないか。暑さとか浴衣姿とかで浮かれてるだけじゃなく──本当にそう思ったのは、また今度言ってやろう
+EN: Manami, isn't she cute? And not just when she's＿wearing a yukata or having fun at a festival. Maybe＿I'll tell her this, some time...
+HB: Manami, ela não é fofa? E não apenas quando ela está＿vestindo um yukata ou se divertindo em um festival.＿Talvez eu diga isso a ela, algum dia...
+ES: Manami, ¿no es linda? Y no solo cuando lleva un yukata o＿se divierte en un festival. Quizás se lo diga, algún día...
+PT: a Manami é fofa, não é? Não só por estar empolgado com o calor ou com o yukata — que eu penso isso de verdade, eu digo pra ela outra hora.
+ST: ok
+
+@167 aviso alinh=seq
+JP: オプションに『ツーショット弾幕』が追加されました
+EN: "TwoShot Barrage" is now available in options
+HB: "TwoShot Barrage" is now available in options
+PT: "Comentários na Conversa a Dois" foi adicionado às Opções.
+NT: reaproveitado de BKIR_0109E@95
+ST: ok
+
+@169 aviso alinh=seq
+JP: オプションに『ツーショットヒント』が追加されました
+EN: "TwoShot Hint" is now available in options
+HB: "TwoShot Hint" is now available in options
+PT: "Dicas da Conversa a Dois" foi adicionado às Opções.
+NT: reaproveitado de BKIR_0109E@97
+ST: ok

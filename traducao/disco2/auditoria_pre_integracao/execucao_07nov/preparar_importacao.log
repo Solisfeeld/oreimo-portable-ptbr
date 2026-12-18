@@ -1,0 +1,19 @@
+{
+ "arquivo": "traducao/disco2/auditoria_pre_integracao/importacao_preparada/IMPORTACAO_D2_2610_AGUARDANDO.tsv",
+ "sha256": "36dc8e9a590773c03ec33ca30e606b141e6937abb7825740deb794e2cfbbf028",
+ "linhas": 2610,
+ "chaves_distintas": 2610,
+ "fonte": "traducao/disco2/humana/TRADUCOES_CONSOLIDADAS_DISCO2_2610_TRABALHO_07NOV.tsv",
+ "fonte_sha256": "4011e34b413549f6e3097aaa049f86411f4498dd42e24310e6bc655f86deb988",
+ "estado": {
+  "AGUARDANDO REVISÃO": 2610
+ },
+ "aprovadas": 0,
+ "situacao_integracao": {
+  "VERIFICADA": 2293,
+  "CORRECAO_AGUARDANDO_DECISAO": 14,
+  "SEM_REVISAO_LINGUISTICA": 303
+ },
+ "releitura_pelo_importador_ok": true,
+ "observacao": "nenhuma linha APROVADA: `humana_disco2.py importar` não grava nada com este arquivo"
+}

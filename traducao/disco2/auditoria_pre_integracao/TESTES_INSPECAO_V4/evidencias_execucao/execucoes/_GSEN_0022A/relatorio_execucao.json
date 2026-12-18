@@ -1,0 +1,278 @@
+{
+ "iso": "/home/mike/Documentos/Oreimo/build/iso_teste/Oreimo_D2_f7_inspecao__GSEN_0022A.iso",
+ "cenas": {
+  "_AKYO_0000A": {
+   "esperadas": 7,
+   "caixas": [
+    {
+     "ordem": 0,
+     "bloco": 23,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 23,
+     "largura_max": 258,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [],
+     "continuacao": false,
+     "texto": "Aaaah...... falei um monte......!",
+     "captura": "000__AKYO_0000A_b023.png",
+     "t": 96.5
+    },
+    {
+     "ordem": 1,
+     "bloco": 24,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 24,
+     "largura_max": 458,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [],
+     "continuacao": false,
+     "texto": "No embalo...... o que eu queria dizer pro senpai......!",
+     "captura": "001__AKYO_0000A_b024.png",
+     "t": 99.0
+    },
+    {
+     "ordem": 2,
+     "bloco": 25,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 25,
+     "largura_max": 466,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "é"
+     ],
+     "continuacao": false,
+     "texto": "E-e ainda por cima...... até marquei um encontro......!!",
+     "captura": "002__AKYO_0000A_b025.png",
+     "t": 117.3
+    },
+    {
+     "ordem": 3,
+     "bloco": 26,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 26,
+     "largura_max": 466,
+     "largura_ok": true,
+     "linhas": 1,
+     "linhas_ok": true,
+     "acentos": [
+      "ç"
+     ],
+     "continuacao": false,
+     "texto": "E mais...... e mais: ele aceitou! Aiii, o que eu faço......?",
+     "captura": "003__AKYO_0000A_b026.png",
+     "t": 122.1
+    },
+    {
+     "ordem": 4,
+     "bloco": 27,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 27,
+     "largura_max": 458,
+     "largura_ok": true,
+     "linhas": 3,
+     "linhas_ok": true,
+     "acentos": [
+      "á",
+      "ç",
+      "ô"
+     ],
+     "continuacao": false,
+     "texto": "Eu nunca ia imaginar que ele fosse aceitar, o que eu＿faço, já tô nervosa! O senpai podia ter recusado,＿poxa, se toca!",
+     "captura": "004__AKYO_0000A_b027.png",
+     "t": 127.4
+    },
+    {
+     "ordem": 5,
+     "bloco": 28,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 28,
+     "largura_max": 446,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [
+      "í"
+     ],
+     "continuacao": false,
+     "texto": "...Mas aí eu contaria pro maninho e pediria pra ele＿tirar toda a roupa dele ali mesmo!...",
+     "captura": "005__AKYO_0000A_b028.png",
+     "t": 135.3
+    },
+    {
+     "ordem": 6,
+     "bloco": 29,
+     "status": "ok",
+     "estavel": true,
+     "oraculo": 29,
+     "largura_max": 421,
+     "largura_ok": true,
+     "linhas": 3,
+     "linhas_ok": true,
+     "acentos": [
+      "É",
+      "ã",
+      "é",
+      "ô"
+     ],
+     "continuacao": false,
+     "texto": "Aaah, poxa, eu tô muito agitada. O que é isso?＿É porque trabalhei até quase de manhã e quase＿não dormi?",
+     "captura": "006__AKYO_0000A_b029.png",
+     "t": 142.4
+    }
+   ],
+   "divergencias": [],
+   "sem_oraculo": 0,
+   "sincronizacao": {
+    "oraculo": 23,
+    "ordem_inicial": 0,
+    "s": 0.0
+   },
+   "avancos_extras": [
+    {
+     "bloco": 25,
+     "extras": 1
+    }
+   ],
+   "resumo": "7/7 confirmadas pelo oráculo, 0 inconclusivas, problemas: []",
+   "resultado": "APROVADO"
+  }
+ },
+ "inicializacao": "OK",
+ "eventos": [
+  [
+   61.0,
+   "START (pular vídeo/logos)"
+  ],
+  [
+   76.1,
+   "START (pular vídeo/logos)"
+  ],
+  [
+   76.9,
+   "titulo_reconhecido",
+   0.0128
+  ],
+  [
+   76.9,
+   "○ (Initial start)"
+  ],
+  [
+   81.6,
+   "1a_fala_carregada_na_RAM"
+  ],
+  [
+   91.5,
+   "partida_iniciada"
+  ],
+  [
+   91.5,
+   "inicializacao",
+   "OK"
+  ],
+  [
+   113.3,
+   "circle_extra",
+   "_AKYO_0000A",
+   25,
+   24
+  ]
+ ],
+ "diferencas_px_amostra": [
+  27,
+  14,
+  0,
+  183,
+  183,
+  0,
+  520,
+  520,
+  0,
+  0,
+  94,
+  29,
+  98,
+  106,
+  0,
+  0,
+  14053,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  164,
+  61,
+  206,
+  161,
+  133,
+  75,
+  5,
+  93,
+  159,
+  177,
+  115,
+  163,
+  117,
+  27,
+  0,
+  0,
+  389,
+  339,
+  406,
+  442,
+  358,
+  111,
+  0,
+  1769,
+  0,
+  0,
+  110,
+  147,
+  121,
+  167,
+  140,
+  126,
+  125,
+  161,
+  150,
+  174,
+  123,
+  165,
+  6,
+  0,
+  0,
+  0,
+  171,
+  201,
+  169,
+  179,
+  233,
+  197,
+  218,
+  252,
+  180,
+  228,
+  60,
+  0,
+  0,
+  0
+ ],
+ "duracao_s": 143.0
+}

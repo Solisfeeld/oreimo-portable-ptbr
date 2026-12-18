@@ -1,0 +1,162 @@
+# CENA _CKUR_0002A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 帰りは大荷物
+EN: Upon Return, Some Heavy Baggage
+ES: Al Volver, Un Equipaje Pesado
+PT: Na volta, muita bagagem
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@18 fala id=4084 locutor=京介 alinh=id
+JP: そうだな。俺としては、できるだけ早いほうが嬉しいんだけど
+EN: Kyousuke「That's right. I would be happy if it were to be＿earlier.」
+PT: Pois é. Pra mim, quanto antes, melhor.
+NT: A conversa continua a de _CKUR_0001T: marcar o encontro. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=3493 locutor=黒猫 alinh=id
+JP: 私は……少し、時間が欲しいわ
+EN: Kuroneko「I... I need a bit more time.」
+ES: 「Yo... Necesito un poco más de tiempo.」
+PT: Eu...... queria um pouco de tempo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 fala id=4085 locutor=京介 alinh=id
+JP: なんか用事でもあるのか？
+EN: Kyousuke「Do you have other things to do?」
+ES: 「Tienes otras cosas que hacer?」
+PT: Tem algum compromisso?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 fala id=3494 locutor=黒猫 alinh=id
+JP: 用事、というほどではないのだけど。……いえ、用事、なのかしら？
+EN: Kuroneko「That's not it... No, actually, I might have some＿things...?」
+PT: Não chega a ser um compromisso. ......Ou será que é, sim, um compromisso?
+NT: 用事 = compromisso; a Kuroneko prepara a roupa do encontro (ver _CKUR_0003A @48). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 fala id=4086 locutor=京介 alinh=id
+JP: どっちだよ？
+EN: Kyousuke「Which one is it?」
+ES: 「Cuál es?」
+PT: É ou não é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 fala id=3495 locutor=黒猫 alinh=id
+JP: とにかく、すぐには無理ということよ
+EN: Kuroneko「Anyway, it's impossible for me to do this so soon.」
+ES: 「En cualquier caso, es imposible＿para mí hacerlo tan pronto.」
+PT: Enfim, de imediato não dá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 fala id=3496 locutor=黒猫 alinh=id
+JP: ……もちろん、できるだけ早く終わるように努力はするわ
+EN: Kuroneko「...I'll do my best to wrap things up early, of course.」
+ES: 「...Haré mi mejor esfuerzo por terminar las cosas＿temprano, por supuesto.」
+PT: ......É claro que vou me esforçar para terminar o quanto antes.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@41 fala id=4087 locutor=京介 alinh=id
+JP: わかった。それじゃあ、都合の良い日を後で教えてくれ
+EN: Kyousuke「I understand. Then let me know when it's convenient＿for you.」
+PT: Tá bom. Então me avisa depois um dia que for bom pra você.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@49 fala id=3008 locutor=日向 alinh=id
+JP: そんなことより高坂くん、ちょっとこのバケツ持ってよ～
+EN: Hinata「Forget that, Kousaka-kun, hold this bucket for me,＿please~」
+PT: Mais importante, Kousaka-kun, segura este balde pra mim~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@50 fala id=4088 locutor=京介 alinh=id
+JP: ったく、しょうがねえな……って、重！？
+EN: Kyousuke「Sheesh, guess it's on me then... Whoa, it's heavy!?」
+ES: 「Hombre, supongo que me toca a mí entonces... Whoa,＿pesa!?」
+PT: Francamente, fazer o quê...... peraí, que pesado!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@53 narracao alinh=seq
+JP: あまりの重さにバケツをのぞき込むと、中には海水が張られていた。
+EN: Peering into the seemingly light bucket, it was filled＿with seawater.
+PT: Achei pesado demais e olhei dentro do balde: estava cheio de água do mar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@59 fala id=3497 locutor=黒猫 alinh=id
+JP: 仕方がないわ。採った貝をそのままにしておいたら死んでしまうもの
+EN: Kuroneko「Of course it is. The shellfish will die if we don't store＿them this way.」
+PT: Não tem jeito. Se deixarmos os mariscos assim, eles morrem.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@60 fala id=4089 locutor=京介 alinh=id
+JP: マジかよ……
+EN: Kyousuke「Are you serious...?」
+ES: 「Estás bromeando...?」
+PT: Tá de brincadeira......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@66 fala id=4547 locutor=珠希 alinh=id
+JP: あの、お手伝いしましょうか？
+EN: Tamaki「Um, can I help?」
+ES: 「E-este, puedo ayudar?」
+PT: Hã, quer que eu ajude?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@67 fala id=4090 locutor=京介 alinh=id
+JP: 大丈夫、大丈夫
+EN: Kyousuke「I'm fine, I'm fine.」
+ES: 「Estoy bien, estoy bien.」
+PT: Tá tranquilo, tá tranquilo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@68 narracao alinh=seq
+JP: 心配そうな珠希ちゃんに笑顔を返すと、俺は気合を入れてバケツを持ち上げた。
+EN: Returning a smile to the seemingly worried＿Tamaki-chan, I psyched myself up and lifted the＿bucket.
+PT: Sorri para a Tamaki-chan, que parecia preocupada, tomei coragem e levantei o balde.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 narracao alinh=seq
+JP: ……本当にこれを持って帰るのか。＿思わずため息がこぼれちまいそうだ。
+EN: ...Do I really have to carry this bucket back home? I＿sighed just thinking about it.
+PT: ......Vou ter que levar isso pra casa mesmo.＿Dá até vontade de suspirar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 fala id=3498 locutor=黒猫 alinh=id
+JP: それじゃあ、行きましょうか
+EN: Kuroneko「Shall we get going?」
+ES: 「Vámonos?」
+PT: Então, vamos?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=4091 locutor=京介 alinh=id
+JP: そうだな
+EN: Kyousuke「Sure.」
+ES: 「Claro.」
+PT: Vamos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@78 narracao alinh=seq
+JP: 今日は楽しかったから、まぁいいか。
+EN: Oh well, I had fun today, so whatever.
+ES: Bueno, me divertí hoy, así que da igual.
+PT: Hoje foi divertido, então tudo bem.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

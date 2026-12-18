@@ -1,0 +1,109 @@
+{
+ "iso": "/home/mike/Documentos/Oreimo/build/iso_teste/Oreimo_D2_f7_inspecao__GSEN_0001T.iso",
+ "cenas": {
+  "_AKYO_0000A": {
+   "esperadas": 15,
+   "caixas": [
+    {
+     "ordem": 0,
+     "bloco": 24,
+     "status": "PULADA"
+    },
+    {
+     "ordem": 1,
+     "bloco": 25,
+     "status": "ok_apos_pulo",
+     "estavel": true,
+     "oraculo": 25,
+     "largura_max": 412,
+     "largura_ok": true,
+     "linhas": 2,
+     "linhas_ok": true,
+     "acentos": [],
+     "continuacao": false,
+     "texto": "Kyousuke「Aquilo foi, sabe, eu enrosquei naquele balde＿e tropecei......」",
+     "captura": "001__AKYO_0000A_b025.png",
+     "t": 93.7
+    }
+   ],
+   "divergencias": [
+    {
+     "esperado": 24,
+     "motor": 25
+    }
+   ],
+   "sem_oraculo": 0,
+   "sincronizacao": {
+    "oraculo": 24,
+    "ordem_inicial": 0,
+    "s": 0.0
+   }
+  }
+ },
+ "inicializacao": "OK",
+ "erro_automacao": "TimeoutError: timed out",
+ "resultado": "INCONCLUSIVO",
+ "estado_no_erro": {
+  "stepping": true,
+  "paused": false,
+  "ticks": 28806641228
+ },
+ "eventos": [
+  [
+   61.3,
+   "START (pular vídeo/logos)"
+  ],
+  [
+   76.6,
+   "START (pular vídeo/logos)"
+  ],
+  [
+   77.4,
+   "titulo_reconhecido",
+   0.0128
+  ],
+  [
+   77.4,
+   "○ (Initial start)"
+  ],
+  [
+   82.2,
+   "1a_fala_carregada_na_RAM"
+  ],
+  [
+   84.7,
+   "partida_iniciada"
+  ],
+  [
+   84.7,
+   "inicializacao",
+   "OK"
+  ]
+ ],
+ "diferencas_px_amostra": [
+  0,
+  1492,
+  134,
+  105,
+  130,
+  126,
+  155,
+  149,
+  152,
+  125,
+  174,
+  57,
+  13422,
+  13422,
+  0,
+  0,
+  2519,
+  0,
+  0
+ ],
+ "duracao_s": 153.8,
+ "replicas_dadas": [],
+ "replica_em": [
+  43
+ ]
+}

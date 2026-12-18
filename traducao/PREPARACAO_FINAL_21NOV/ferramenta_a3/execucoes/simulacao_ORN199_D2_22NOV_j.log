@@ -1,0 +1,19 @@
+{
+ "modo": "simulacao",
+ "disco": "2",
+ "iso_base": "build/fase14/raiz/build/iso_teste/F14_candidata_recursos.iso",
+ "manifesto": "traducao/IMAGENS_FINAIS_AUDITORIA_17NOV/MANIFESTO_IMAGENS_FINAIS_22NOV_j.tsv",
+ "filtro": "^image_main/ORN199\\.gim$",
+ "linhas_do_disco": 1,
+ "entram": 1,
+ "fora_por_estado": 0,
+ "chaves_prontas": 1,
+ "entradas_resdat": 1,
+ "entradas_first": 0,
+ "entradas_ja_iguais": 0,
+ "arquivos_iso_alterados": [
+  "/PSP_GAME/INSDIR/RES.DAT",
+  "/PSP_GAME/USRDIR/first.dat"
+ ],
+ "resultado": "OK"
+}

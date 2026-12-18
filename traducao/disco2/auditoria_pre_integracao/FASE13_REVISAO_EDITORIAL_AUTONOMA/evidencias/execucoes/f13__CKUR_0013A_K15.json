@@ -1,0 +1,182 @@
+{
+ "execucao": "f13__CKUR_0013A_K15",
+ "iso_sha256": "43fed54b301f415f7213f3b98ff0a31917e2443817549a768994771a846d2981",
+ "fim": "ate",
+ "duracao_s": 73.5,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-10_09:41:20; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-10_09:43:58",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [],
+ "escolhas": [],
+ "replicas": [],
+ "trilha": {
+  "_CKUR_0013A": [
+   12,
+   26,
+   28,
+   29,
+   35,
+   37,
+   38,
+   44,
+   47,
+   49,
+   51,
+   78,
+   79,
+   81,
+   82,
+   88,
+   89,
+   95,
+   101,
+   103,
+   104,
+   106,
+   107,
+   113,
+   115,
+   116,
+   118,
+   128,
+   134,
+   135,
+   137,
+   138,
+   144
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_CKUR_0013A",
+   "bloco": 134,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0013A",
+   "bloco": 135,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0013A",
+   "bloco": 137,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_CKUR_0013A",
+   "bloco": 138,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_CKUR_0013A",
+   "idx_jp": 137,
+   "tipo": "alterada_f13",
+   "blocos": [
+    137
+   ],
+   "caixas": [
+    {
+     "bloco": 137,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0002__CKUR_0013A_b0137.png",
+     "estavel": true,
+     "medida": {
+      "locutor": "Hinata",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 398,
+        "x_fim_previsto": 396.7,
+        "desvio_bruto_px": 1.3,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": 0.9,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 396,
+        "x_fim_previsto": 395.3,
+        "desvio_bruto_px": 0.7,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 1.1,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 143
+     },
+     "placa": {
+      "locutor_obj": "Hinata",
+      "dif_outra_caixa_da_mesma_fala": null,
+      "pixels_nome": 143,
+      "dif_min_mesmo_locutor": 0,
+      "bloco_mais_parecido_mesmo_locutor": 134,
+      "dif_min_outro_locutor": 82,
+      "confere": true
+     },
+     "ultimo_quadro": "u/0002__CKUR_0013A_b0137.png",
+     "medida_ultimo_quadro": {
+      "locutor": "Hinata",
+      "fala": true,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 66,
+        "x_fim": 398,
+        "x_fim_previsto": 396.7,
+        "desvio_bruto_px": 1.3,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": 0.9,
+        "espacos_previstos": 7,
+        "espacos_alinhados": 7,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 70,
+        "x_fim": 396,
+        "x_fim_previsto": 395.3,
+        "desvio_bruto_px": 0.7,
+        "correcao_ultimo_glifo": -0.4,
+        "desvio_px": 1.1,
+        "espacos_previstos": 8,
+        "espacos_alinhados": 8,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 143
+     }
+    }
+   ]
+  }
+ ]
+}

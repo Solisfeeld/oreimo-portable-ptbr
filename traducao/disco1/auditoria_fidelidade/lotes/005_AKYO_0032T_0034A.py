@@ -1,0 +1,4 @@
+# Lote 005: AKYO_0032T, AKYO_0033A, AKYO_0034A lidas inteiras. Fiéis.
+LOTE = "005_AKYO_0032T_0034A"
+DECISOES = {}
+VERIFICADAS = [("AKYO_0032T", None), ("AKYO_0033A", None), ("AKYO_0034A", None)]

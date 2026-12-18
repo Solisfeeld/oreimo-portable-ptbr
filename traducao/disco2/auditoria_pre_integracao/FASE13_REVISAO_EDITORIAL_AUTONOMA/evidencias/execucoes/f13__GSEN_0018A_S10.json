@@ -1,0 +1,168 @@
+{
+ "execucao": "f13__GSEN_0018A_S10",
+ "iso_sha256": "3527abf51587ec636ad84b958d1977c71e02b82c91d17bb15f87a7afafcb70d8",
+ "fim": "ate",
+ "duracao_s": 39.9,
+ "inicializacao": "OK",
+ "cartoes": [
+  "início 2026-11-10_10:24:50; SAVEDATA descartável restaurado ao inicial",
+  "rc=0 fim 2026-11-10_10:26:36",
+  "SAVEDATA do projeto (build/ppsspp): INALTERADO",
+  "SAVEDATA descartável: igual ao inicial"
+ ],
+ "trocas_de_cena": [],
+ "escolhas": [],
+ "replicas": [],
+ "trilha": {
+  "_GSEN_0018A": [
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ]
+ },
+ "icones": [
+  {
+   "cena": "_GSEN_0018A",
+   "bloco": 18,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0018A",
+   "bloco": 19,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0018A",
+   "bloco": 20,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0018A",
+   "bloco": 21,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  },
+  {
+   "cena": "_GSEN_0018A",
+   "bloco": 22,
+   "esq": 0,
+   "dir": 0,
+   "janela_1301": null
+  }
+ ],
+ "alvos": [
+  {
+   "cena": "_GSEN_0018A",
+   "idx_jp": 21,
+   "tipo": "alterada_f13",
+   "blocos": [
+    21
+   ],
+   "caixas": [
+    {
+     "bloco": 21,
+     "na_trilha": true,
+     "capturada": true,
+     "captura": "c/0003__GSEN_0018A_b0021.png",
+     "estavel": true,
+     "medida": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 64,
+        "x_fim": 416,
+        "x_fim_previsto": 415.1,
+        "desvio_bruto_px": 0.9,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": 0.5,
+        "espacos_previstos": 11,
+        "espacos_alinhados": 11,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 64,
+        "x_fim": 265,
+        "x_fim_previsto": 264.6,
+        "desvio_bruto_px": 0.4,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": 0.2,
+        "espacos_previstos": 4,
+        "espacos_alinhados": 4,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 68
+     },
+     "placa": {
+      "locutor_obj": null,
+      "dif_outra_caixa_da_mesma_fala": null,
+      "pixels_nome": 68,
+      "dif_min_mesmo_locutor": null,
+      "bloco_mais_parecido_mesmo_locutor": null,
+      "dif_min_outro_locutor": 48,
+      "confere": false
+     },
+     "ultimo_quadro": "u/0003__GSEN_0018A_b0021.png",
+     "medida_ultimo_quadro": {
+      "locutor": null,
+      "fala": false,
+      "linhas_previstas": 2,
+      "linhas": [
+       {
+        "linha": 1,
+        "x_ini": 64,
+        "x_fim": 416,
+        "x_fim_previsto": 415.1,
+        "desvio_bruto_px": 0.9,
+        "correcao_ultimo_glifo": 0.4,
+        "desvio_px": 0.5,
+        "espacos_previstos": 11,
+        "espacos_alinhados": 11,
+        "dentro_area_segura": true,
+        "ok": true
+       },
+       {
+        "linha": 2,
+        "x_ini": 64,
+        "x_fim": 265,
+        "x_fim_previsto": 264.6,
+        "desvio_bruto_px": 0.4,
+        "correcao_ultimo_glifo": 0.2,
+        "desvio_px": 0.2,
+        "espacos_previstos": 4,
+        "espacos_alinhados": 4,
+        "dentro_area_segura": true,
+        "ok": true
+       }
+      ],
+      "ok": true,
+      "assinatura_placa": 68
+     }
+    }
+   ]
+  }
+ ]
+}

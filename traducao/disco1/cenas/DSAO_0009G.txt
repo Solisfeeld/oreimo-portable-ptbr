@@ -1,0 +1,149 @@
+# CENA DSAO_0009G
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・愛に溢れるメールでござる
+EN: Saori Route · A Mail Filled With Love
+HB: Rota Saori · Uma correspondência cheia de amor
+ES: Ruta de Saori · Un Correo Lleno De Amor
+PT: Rota Saori · Da mensagem transbordante de amor
+ST: ok
+
+@14 fala id=12809 locutor=京介 alinh=id
+JP: ん？　メールか？
+EN: Kyousuke「Oh? Mail?」
+HB: Kyousuke「Oh? Correspondência?」
+ES: 「¿Oh? ¿Correo?」
+PT: Hm? Mensagem?
+ST: ok
+
+@16 fala id=12810 locutor=京介 alinh=id
+JP: ──沙織から？　えーと、なになに……
+EN: Kyousuke「From Saori? Eh, what is it...」
+HB: Kyousuke「De Saori? Eh, o que é...」
+ES: 「¿De Saori? Eh, ¿qué es...」
+PT: —Da Saori? Vejamos...
+ST: ok
+
+@17 fala id=12811 locutor=京介 alinh=id
+JP: な、なんだこれ？
+EN: Kyousuke「W-What's this?」
+HB: Kyousuke「O-o que é isso?」
+ES: 「¿Q-Qué es esto?」
+PT: Q-que é isso?
+ST: ok
+
+@18 narracao id=7982 alinh=id
+JP: 画面に表示された添付の写メに、俺は絶句しかけたよ
+EN: The picture attached to the mail left me completely＿speechless.
+HB: A foto anexada à correspondência me deixou＿completamente sem palavras.
+ES: La imagen adjunta al correo me dejó completamente sin＿palabras.
+PT: Quase fiquei sem palavras com a foto anexada que apareceu na tela.
+ST: ok
+
+@26 fala id=17195 locutor=沙織 alinh=id
+JP: 『拝啓、親愛なる京介氏へ』
+EN: Saori「Greetings - My beloved Kyousuke-shi.」
+HB: Saori「Saudações - Meu amado Kyousuke-shi.」
+ES: 「Saludos - Mi amado Kyousuke-shi.」
+PT: "Prezado e querido Kyousuke-shi,"
+ST: ok
+
+@27 fala id=17196 locutor=沙織 alinh=id
+JP: 『今日のお礼にと思いまして、拙者のぷりちぃな写メでござる(`・ω・´)』
+EN: Saori「To thank you for today, here's a "pretty" picture of＿myself (`・ω・´)」
+HB: Saori「Para agradecer por hoje, aqui está uma foto＿"bonita" minha (`・ω・´)」
+ES: 「Para agradecerte por hoy, aquí hay una foto 'linda' de mí＿misma (`・ω・´)」
+PT: "Como agradecimento pelo dia de hoje, uma foto fofuxa desta humilde pessoa (`・ω・´)"
+NT: ぷりちぃ = 'fofuxa'.
+ST: ok
+
+@28 fala id=12812 locutor=京介 alinh=id
+JP: 『ぷりちぃ』っておまえ……
+EN: Kyousuke「"Pretty", huh...」
+HB: Kyousuke「"Bonita", huh...」
+ES: 「'Linda', huh...」
+PT: "Fofuxa", sei...
+ST: ok
+
+@29 fala id=12813 locutor=京介 alinh=id
+JP: ぐるぐる眼鏡でシナ作られても……
+EN: Kyousuke「With those swirly "Made in China" glasses...」
+HB: Kyousuke「Com aqueles óculos de remoinho feitos na China...」
+ES: 「Con esos lentes giratorios 'Hechos en China'...」
+PT: Fazendo charminho com esses óculos espiral...
+NT: シナを作る = fazer charme. EN errou ('Made in China').
+ST: ok
+
+@30 narracao id=7983 alinh=id
+JP: 正直言って、ビミョーとしか評価のしようがねえ
+EN: Honestly, all I can say is that it's iffy.
+HB: Honestamente, tudo o que posso dizer é que é＿duvidoso.
+ES: Honestamente, todo lo que puedo decir es que es dudoso.
+PT: Sinceramente, a única avaliação possível é: duvidoso.
+ST: ok
+
+@31 narracao id=7984 alinh=id
+JP: せめて眼鏡取れ
+EN: At least take off the glasses.
+HB: Pelo menos tire os óculos.
+ES: Al menos quítate los lentes.
+PT: Pelo menos tira os óculos.
+ST: ok
+
+@32 narracao id=7985 alinh=id
+JP: と思ったけど……今感じたやり場の無いリビドーは続きの文章を読んで吹っ飛んじまった
+EN: Is what I thought... Until the line that followed killed＿any mood there was.
+HB: Foi o que pensei... Até que a linha que se seguiu＿matou qualquer ânimo que houvesse.
+ES: Es lo que pensé... Hasta que la línea que siguió mató＿cualquier humor que hubiera.
+PT: Foi o que pensei, mas... essa libido sem rumo que senti foi pelos ares quando li o resto da mensagem.
+ST: ok
+
+@33 fala id=17197 locutor=沙織 alinh=id
+JP: 『このたびは拙者の我が儘を聞いてくださり、本当にありがとうございました。かしこ』
+EN: Saori「Thank you very much for accepting all of my selfish＿requests. Yours sincerely.」
+HB: Saori「Muito obrigado por aceitar todos os meus pedidos＿egoístas. Atenciosamente.」
+ES: 「Muchas gracias por aceptar todas mis peticiones egoístas.＿Atentamente.」
+PT: "Muito obrigada, de verdade, por ter atendido ao capricho desta humilde pessoa. Respeitosamente."
+NT: かしこ = fecho formal de carta (feminino).
+ST: ok
+
+@34 narracao id=7986 alinh=id
+JP: 携帯の中で笑う沙織は、悩み一つ無さそうに見えるけど……
+EN: In the picture, Saori looked as if she's totally＿carefree...
+HB: Na foto, Saori parecia totalmente despreocupada...
+ES: En la imagen, Saori se veía como si estuviera totalmente＿despreocupada...
+PT: A Saori sorrindo no celular parece não ter preocupação nenhuma, mas...
+ST: ok
+
+@35 narracao id=7987 alinh=id
+JP: 沙織がなにかしら悩みを抱えていることは、間違いねえ
+EN: But she's definitely got something on her mind.
+HB: Mas ela definitivamente tem algo em mente.
+ES: Pero definitivamente tiene algo en mente.
+PT: não há dúvida de que a Saori tá carregando alguma preocupação.
+ST: ok
+
+@36 narracao id=7988 alinh=id
+JP: 今はそれが何なのか、俺には皆目見当もつかんが……。遅かれ早かれ、沙織の悩みを知る日は来るだろうよ
+EN: I don't quite understand what happened just now...＿It's a complete guess on my side but... Sooner or＿later, I'll find out what her troubles are.
+HB: Não entendo muito bem o que aconteceu agora... É um＿palpite completo da minha parte, mas... Mais cedo ou＿mais tarde, descobrirei quais são os problemas dela.
+ES: No entiendo del todo lo que pasó hace un momento... Es＿una suposición completa de mi parte pero... Tarde o temprano,＿descubriré cuáles son sus problemas.
+PT: No momento, não faço a menor ideia do que seja... Mas, cedo ou tarde, vai chegar o dia em que vou saber o que a aflige.
+ST: ok
+
+@41 fala id=12814 locutor=京介 alinh=id
+JP: んじゃ、そろそろ帰るとすっか
+EN: Kyousuke「Well, time to head home.」
+HB: Kyousuke「Bem, hora de ir para casa.」
+ES: 「Bueno, hora de ir a casa.」
+PT: Bom, hora de ir pra casa.
+ST: ok
+
+@46 narracao id=7989 alinh=id
+JP: ──こうして俺は、大量のオタクグッズを抱え帰宅することになったのだった
+EN: Just like this, I went home, holding on to a large＿amount of otaku goods.
+HB: Assim, fui para casa, segurando uma grande＿quantidade de mercadorias otaku.
+ES: Justo así, me fui a casa, sosteniendo una gran cantidad＿de artículos otaku.
+PT: —E assim, acabei voltando pra casa carregando uma montanha de produtos otaku.
+ST: ok

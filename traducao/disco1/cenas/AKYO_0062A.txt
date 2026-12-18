@@ -1,0 +1,589 @@
+# CENA AKYO_0062A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫の実力
+EN: Kuroneko's Ability
+HB: Habilidade de Kuroneko
+ES: La Habilidad de Kuroneko
+PT: A habilidade de Kuroneko
+ST: ok
+
+@12 fala id=16863 locutor=沙織 alinh=id
+JP: いやいや、しかし──
+EN: Saori「Well, well... But you know...」
+HB: Saori「Bem, bem... Mas você sabe...」
+ES: 「Vaya, vaya... Pero sabes...」
+PT: Ora, ora, mas—
+ST: ok
+
+@17 fala id=16864 locutor=沙織 alinh=id
+JP: 確かに黒猫氏は凄まじかったでござるな
+EN: Saori「Kuroneko-shi was indeed truly amazing.」
+HB: Saori「Kuroneko-shi foi realmente incrível.」
+ES: 「Kuroneko-shi fue de verdad asombrosa.」
+PT: Kuroneko-shi foi realmente formidável.
+ST: ok
+
+@23 fala id=16865 locutor=沙織 alinh=id
+JP: 目の肥えたギャラリーたちが何度も歓声をあげてたでござるよ
+EN: Saori「Spectators even cheered for her a few times.」
+HB: Saori「Os espectadores até aplaudiram para ela algumas＿vezes.」
+ES: 「Los espectadores incluso la aplaudieron algunas＿veces.」
+PT: A plateia de olho treinado vibrou várias vezes.
+ST: ok
+
+@26 narracao id=6397 alinh=id
+JP: ただ……。いかんせん相手が悪かったな
+EN: However... The partner was really bad.
+HB: Porém... O parceiro era muito ruim.
+ES: Sin embargo... La pareja fue realmente mala.
+PT: Só que... ela não teve sorte com o adversário.
+NT: 相手が悪かった: 相手 normalmente = adversário; Kyousuke esclarece em @27 que fala do parceiro (ele mesmo).
+ST: ok
+
+@27 narracao id=6398 alinh=id
+JP: 相手ってのは、もちろん『組んだ相手』って意味だが……
+EN: The "partner" in question is obviously her＿teammate...
+HB: O "parceiro" em questão é obviamente seu companheiro＿de equipe...
+ES: La «pareja» en cuestión es obviamente＿su compañera de equipo...
+PT: Quer dizer, "adversário" no sentido de "quem jogou do lado dela", claro...
+ST: ok
+
+@32 fala id=3947 locutor=黒猫 alinh=id
+JP: 別に……あなたのせいではないわ
+EN: Kuroneko「It's not particularly your fault.」
+HB: Kuroneko「Não é particularmente sua culpa.
+ES: 「No es particularmente tu culpa.」
+PT: Não foi... culpa sua.
+ST: ok
+
+@33 fala id=5515 locutor=京介 alinh=id
+JP: いや、すまねえと思っているよ
+EN: Kyousuke「No, I feel very sorry about it.」
+HB: Kyousuke「Não, sinto muito por isso.」
+ES: 「No, me siento muy mal por eso.」
+PT: Não, eu sinto muito mesmo.
+ST: ok
+
+@34 narracao id=6399 alinh=id
+JP: 決勝戦も、黒猫に関してはほとんどノーダメージだったからな
+EN: In the finals too, Kuroneko was practically＿unharmed.
+HB: Também na final, Kuroneko saiu praticamente ilesa.
+ES: En las finales también, Kuroneko estaba＿prácticamente ilesa.
+PT: Na final, a Kuroneko quase não levou dano.
+ST: ok
+
+@35 narracao id=6401 alinh=id
+JP: あれだけのゲームの技術なんて、多分一生やっても俺には身につかねーよ
+EN: I wouldn't get onto her level even if I practiced my＿whole life.
+HB: Eu não chegaria ao nível dela mesmo que praticasse a＿vida toda.
+ES: No llegaría a su nivel ni aunque practicara toda＿mi vida.
+PT: Uma habilidade daquelas eu não ia ter nem jogando a vida inteira.
+ST: ok
+
+@36 narracao id=6402 alinh=id
+JP: そもそも一つのゲームにそこまで一生懸命にすらなれないだろうし……
+EN: And it's not like I'd go that far to master just one＿game anyway.
+HB: E não é como se eu fosse tão longe para masterizar＿apenas um jogo de qualquer maneira.
+ES: Y no es que fuera tan lejos para dominar solo＿un juego de todos modos.
+PT: Pra começar, acho que eu nem conseguiria me dedicar tanto a um jogo só...
+ST: ok
+
+@38 fala id=5516 locutor=京介 alinh=id
+JP: やっぱおまえには、ついてけねーわ
+EN: Kyousuke「As I thought, I can't keep up with you.」
+HB: Kyousuke「Como pensei, não consigo acompanhar você.」
+ES: 「Como pensé, no puedo seguirte el ritmo.」
+PT: Eu não consigo te acompanhar mesmo.
+ST: ok
+
+@44 fala id=3948 locutor=黒猫 alinh=id
+JP: ……え？
+EN: Kuroneko「...Eh?」
+HB: Kuroneko「...Eh?」
+ES: 「...¿Eh?」
+PT: ......Hã?
+ST: ok
+
+@45 fala id=5517 locutor=京介 alinh=id
+JP: ん？　どうした？
+EN: Kyousuke「Hmm? What's wrong?」
+HB: Kyousuke「Hmm? O que foi?」
+ES: 「¿Hmm? ¿Qué pasa?」
+PT: Hm? Que foi?
+ST: ok
+
+@47 fala locutor=黒猫 alinh=seq
+JP: …………
+EN: Kuroneko「......」
+HB: Kuroneko「......」
+ES: 「......」
+PT: ............
+ST: ok
+
+@48 fala id=5518 locutor=京介 alinh=id
+JP: ……黒猫？
+EN: Kyousuke「...Kuroneko?」
+HB: Kyousuke「...Kuroneko?」
+ES: 「...¿Kuroneko?」
+PT: ......Kuroneko?
+ST: ok
+
+@50 fala id=3949 locutor=黒猫 alinh=id
+JP: ……なんでもないわ
+EN: Kuroneko「It's nothing.」
+HB: Kuroneko「Não é nada.」
+ES: 「No es nada.」
+PT: ......Não é nada.
+ST: ok
+
+@52 narracao id=6403 alinh=id
+JP: なんでもないって……。だったらなんでそんな顔してるんだ？
+EN: Nothing... Then why's she making such a face?
+HB: Nada... Então por que ela está fazendo essa cara?
+ES: ¿Nada...? Entonces ¿por qué pone esa cara?
+PT: Não é nada... Então por que essa cara?
+ST: ok
+
+@53 narracao id=6404 alinh=id
+JP: な、なんか穏やかじゃねーぞ
+EN: She's kinda flustered...
+HB: Ela está um pouco nervosa...
+ES: Está un poco agitada...
+PT: I-isso não tá com cara de coisa boa.
+ST: ok
+
+@54 narracao id=6405 alinh=id
+JP: ここは、話がややこしい方向に進まないようになんとかしねーとな
+EN: I have to do something to avoid where this＿discussion is going.
+HB: Eu tenho que fazer algo para evitar onde essa＿discussão está indo.
+ES: Tengo que hacer algo para evitar a dónde va esta＿conversación.
+PT: Preciso dar um jeito pra conversa não ir pra um lado complicado.
+ST: ok
+
+@55 narracao id=6406 alinh=id
+JP: 話の矛先が変わるような話題は──
+EN: A topic likely to redirect the conversation would＿be...
+HB: Um tópico que provavelmente redirecionaria a＿conversa seria...
+ES: Un tema que podría redirigir la conversación＿sería...
+PT: Um assunto pra mudar o rumo da conversa—
+ST: ok
+
+@59 fala id=5519 locutor=京介 alinh=id
+JP: し、しかし、よかったよな。その非売品の賞品だって立派な激レアなんだろ？
+EN: Kyousuke「S-Still, I'm happy for you! That exclusive prize is＿quite rare, isn't it?」
+HB: Kyousuke「A-Ainda assim, estou feliz por você! Esse prêmio＿exclusivo é bastante raro, não é?」
+ES: 「T-Todavía, ¡me alegro por ti! Ese premio＿exclusivo es bastante raro, ¿no?」
+PT: M-mas foi bom, né? Esse prêmio que nem é vendido também é raríssimo, não é?
+ST: ok
+
+@65 fala id=3950 locutor=黒猫 alinh=id
+JP: ……欲しければあげるわ
+EN: Kuroneko「...If you want it, I can give it to you.」
+HB: Kuroneko「...Se você quiser, eu posso dar a você.」
+ES: 「...Si lo quieres, puedo dártelo.」
+PT: ......Se quiser, pode ficar com ele.
+ST: ok
+
+@66 fala id=5520 locutor=京介 alinh=id
+JP: おいおい、おまえそんなこと言っていいのか？　それ、欲しかったんだろ？
+EN: Kyousuke「Hey hey, are you really okay with that? You wanted＿it, right?」
+HB: Kyousuke「Ei, você está realmente bem com isso? Você queria＿isso, certo?」
+ES: 「Oye oye, ¿de verdad estás bien con eso?＿Lo querías, ¿cierto?」
+PT: Ei, ei, tem certeza? Você queria isso, não queria?
+ST: ok
+
+@72 fala id=3951 locutor=黒猫 alinh=id
+JP: ここに籠められた魂は、我が肉体と合一したわ
+EN: Kuroneko「Your bound soul has already merged with my body.」
+HB: Kuroneko「Sua alma vinculada já se fundiu com meu corpo.」
+ES: 「Tu alma atada ya se ha fusionado con mi cuerpo.」
+PT: A alma contida nele já se fundiu ao meu corpo.
+NT: EN ('Your bound soul') erra: é a alma contida no prêmio que se fundiu ao corpo dela.
+ST: ok
+
+@73 fala id=5521 locutor=京介 alinh=id
+JP: は？
+EN: Kyousuke「Huh?」
+HB: Kyousuke「Hein?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@74 narracao id=6407 alinh=id
+JP: 意味がわからん。魂？　肉体と合一？　なんのこった？
+EN: I don't get it. Soul? Merged with your body? What's＿with that?
+HB: Eu não entendo. Alma? Fundida com seu corpo?＿O que há com isso?
+ES: No lo entiendo. ¿Alma? ¿Fusionada con＿tu cuerpo? ¿Qué es eso?
+PT: Não entendi nada. Alma? Fundiu ao corpo? Do que ela tá falando?
+ST: ok
+
+@80 fala id=3952 locutor=黒猫 alinh=id
+JP: どうしたの？　受け取らないのかしら？
+EN: Kuroneko「What's wrong? You don't accept it?」
+HB: Kuroneko「O que foi? Você não aceita isso?」
+ES: 「¿Qué pasa? ¿No lo aceptas?」
+PT: O que foi? Não vai aceitar?
+ST: ok
+
+@81 fala id=5522 locutor=京介 alinh=id
+JP: いやいや、受け取れねえよ。不本意な結果とはいえ、おまえが手に入れたもんだしな
+EN: Kyousuke「No, no. I can't accept it. Even though you're＿disappointed by the result, you still won it.」
+HB: Kyousuke「Não, não. Eu não posso aceitar. Apesar de estar＿decepcionada com o resultado, você ainda assim o＿ganhou.」
+ES: 「No, no. No puedo aceptarlo. Aunque estés＿decepcionada por el resultado, aun así＿lo ganaste.」
+PT: Não, não, não posso aceitar. Mesmo não sendo o resultado que você queria, foi você que ganhou.
+ST: ok
+
+@87 fala id=3953 locutor=黒猫 alinh=id
+JP: そう？
+EN: Kuroneko「Is that so?」
+HB: Kuroneko「É verdade?」
+ES: 「¿Es así?」
+PT: É mesmo?
+ST: ok
+
+@88 fala id=5523 locutor=京介 alinh=id
+JP: それに、俺が貰っても桐乃のとこに行くだけだ
+EN: Kyousuke「Furthermore, it would become Kirino's if I did take＿it.」
+HB: Kyousuke「Além disso, seria da Kirino se eu o aceitasse.」
+ES: 「Además, se convertiría en de Kirino si lo tomara.」
+PT: E outra: se eu ficar com ele, vai parar na mão da Kirino.
+ST: ok
+
+@90 fala id=3954 locutor=黒猫 alinh=id
+JP: ……シスコンだから？
+EN: Kuroneko「...Because you're a siscon?」
+HB: Kuroneko「...Porque você é um siscon?」
+ES: 「...¿Porque eres un siscon?」
+PT: ......Porque você é siscon?
+ST: ok
+
+@91 fala id=5524 locutor=京介 alinh=id
+JP: そうじゃなくてだな
+EN: Kyousuke「Obviously not.」
+HB: Kyousuke「Obviamente não.」
+ES: 「Obviamente no.」
+PT: Não é isso.
+ST: ok
+
+@97 fala id=3955 locutor=黒猫 alinh=id
+JP: ……フ。それじゃありがたく貰っておこうかしら
+EN: Kuroneko「...Heh, then just accept it graciously.」
+HB: Kuroneko「...Heh, então apenas aceite graciosamente.」
+ES: 「...Je, entonces solo acéptalo con gracia.」
+PT: ......Hmph. Então vou aceitá-lo de bom grado.
+ST: ok
+
+@98 fala id=5525 locutor=京介 alinh=id
+JP: いや、そもそもおまえのなんだって
+EN: Kyousuke「Nope, it's yours.」
+HB: Kyousuke「Não, é seu.」
+ES: 「No, es tuyo.」
+PT: Não, mas ele já é seu.
+ST: ok
+
+@101 narracao id=6408 alinh=id
+JP: しばらく黒猫と並んで歩く
+EN: Walking beside Kuroneko...
+HB: Caminhando ao lado de Kuroneko...
+ES: Caminando junto a Kuroneko...
+PT: Por um tempo, caminhei lado a lado com a Kuroneko.
+ST: ok
+
+@102 narracao id=6409 alinh=id
+JP: 桐乃はまだぶつぶつ文句を言いながら携帯をいじくっている
+EN: Kirino was fiddling with her phone while grumbling.
+HB: Kirino estava mexendo em seu telefone enquanto＿resmungava.
+ES: Kirino jugaba con su teléfono mientras＿refunfuñaba.
+PT: Kirino ainda mexe no celular, resmungando.
+ST: ok
+
+@103 narracao id=6410 alinh=id
+JP: その隣で沙織が口元《をωに：　こんなふう　》して慰めていた
+EN: And right beside was Saori consoling Kirino with a＿smirk.
+HB: E ao lado estava Saori consolando Kirino com um＿sorriso malicioso.
+ES: Y justo al lado estaba Saori consolando a Kirino＿con una sonrisa burlona.
+PT: Ao lado dela, Saori a consolava com a boca assim: ω.
+NT: Rubi 《をωに：こんなふう》: boca em forma de ω.
+ST: ok
+
+@104 fala id=5526 locutor=京介 alinh=id
+JP: ……あのさ
+EN: Kyousuke「You know...」
+HB: Kyousuke「Sabe...」
+ES: 「Sabes...」
+PT: ......Escuta.
+ST: ok
+
+@109 fala id=3956 locutor=黒猫 alinh=id
+JP: なにかしら？
+EN: Kuroneko「Is there anything else?」
+HB: Kuroneko「Mais alguma coisa?」
+ES: 「¿Hay algo más?」
+PT: O que foi?
+ST: ok
+
+@110 fala id=5527 locutor=京介 alinh=id
+JP: なんでおまえ、そこまでして大会に参加してくれたの？　直前に桐乃と喧嘩までしたのにさ
+EN: Kyousuke「In the end, why did you participate in the＿tournament? You were clearly quarreling with＿Kirino earlier.」
+HB: Kyousuke「No final das contas, por que você participou do＿torneio? Você estava claramente discutindo com＿Kirino antes.」
+ES: 「Al final, ¿por qué participaste en el torneo?＿Estabas claramente peleando con Kirino antes.」
+PT: Por que você se esforçou tanto pra participar do torneio? Logo antes, você até brigou com a Kirino.
+ST: ok
+
+@116 fala id=3957 locutor=黒猫 alinh=id
+JP: …………そうね。何故かしら
+EN: Kuroneko「...Indeed, I wonder why.」
+HB: Kuroneko「...Na verdade, eu me pergunto por quê.」
+ES: 「...En efecto, me pregunto por qué.」
+PT: ............Pois é. Por que será?
+ST: ok
+
+@117 fala id=5528 locutor=京介 alinh=id
+JP: なぜかしら……って、おまえなぁ
+EN: Kyousuke「You wonder why...? You...」
+HB: Kyousuke「Você se pergunta por que...? Você...」
+ES: 「¿Te preguntas por qué...? Tú...」
+PT: Por que será... ah, qual é.
+ST: ok
+
+@123 fala id=3958 locutor=黒猫 alinh=id
+JP: ……途方も無い可能性の一つとして、興味が湧いたのかもしれないわ
+EN: Kuroneko「As improbable as it is, it could be that you piqued＿my interest.」
+HB: Kuroneko「Por mais improvável que seja, pode ser que você＿tenha despertado meu interesse.」
+ES: 「Por improbable que sea, podría ser＿que despertaste mi interés.」
+PT: ......Talvez, como uma possibilidade remotíssima, eu tenha ficado curiosa.
+ST: ok
+
+@129 fala id=3959 locutor=黒猫 alinh=id
+JP: あなたと大会に出場したら、面白いものが見れそうだって……
+EN: Kuroneko「I felt that taking part in this tournament with you＿could be rather interesting...」
+HB: Kuroneko「Eu senti que participar deste torneio com você＿poderia ser bastante interessante...」
+ES: 「Sentí que participar en este torneo contigo＿podría ser bastante interesante...」
+PT: Achei que, se participasse do torneio com você, poderia ver algo interessante...
+ST: ok
+
+@130 fala id=5529 locutor=京介 alinh=id
+JP: それって……つまり──
+EN: Kyousuke「That... You mean--」
+HB: Kyousuke「Que... Você quer dizer--」
+ES: 「Eso... Quieres decir--」
+PT: Isso... quer dizer—
+ST: ok
+
+@136 fala id=3960 locutor=黒猫 alinh=id
+JP: あなたこそ、どうしてこの大会に参加したの？
+EN: Kuroneko「And you? Why did you take part in this＿tournament?」
+HB: Kuroneko「E você? Por que você participou deste torneio?」
+ES: 「¿Y tú? ¿Por qué participaste en este torneo?」
+PT: E você, por que participou do torneio?
+ST: ok
+
+@137 fala id=5530 locutor=京介 alinh=id
+JP: は？　だって俺がいねえと２チーム作れねーだろ？
+EN: Kyousuke「Huh? Because without me, you all wouldn't have＿been able to form two teams.」
+HB: Kyousuke「Hã? Porque sem mim vocês não teriam conseguido＿formar duas equipes.」
+ES: 「¿Eh? Porque sin mí, no habrían podido formar＿dos equipos.」
+PT: Hã? Sem mim não dava pra formar dois times, né?
+ST: ok
+
+@143 fala id=3961 locutor=黒猫 alinh=id
+JP: そうではなくて、何も得るモノがないのに……という意味よ。そもそも興味自体なかったのでしょう？
+EN: Kuroneko「I'm not referring to that, these goods clearly have＿no significance to you... To begin with, you weren't＿very interested in this either, right?」
+HB: Kuroneko「Não me refiro a isso, estes bens claramente não têm＿significado para você... Para começar, você também＿não estava muito interessado nisto, certo?」
+ES: 「No me refiero a eso, estos artículos claramente no tienen＿significado para ti... Para empezar, tampoco estabas muy＿interesado en esto, ¿cierto?」
+PT: Não é isso. Quero dizer: mesmo sem ganhar nada com isso. Você nem tinha interesse, não é?
+ST: ok
+
+@144 fala id=5531 locutor=京介 alinh=id
+JP: まあ、な。でも頼まれちまったしよ
+EN: Kyousuke「Well, yeah, but I was being relied on.」
+HB: Kyousuke「Bem, sim, mas eu estava sendo confiado.」
+ES: 「Bueno, sí, pero estaban contando conmigo.」
+PT: Bom, é. Mas me pediram, né.
+ST: ok
+
+@150 fala id=3962 locutor=黒猫 alinh=id
+JP: ……本当に、お人好しというか《莫：ば》《迦：か》というか
+EN: Kuroneko「...Good grief. Should I call you softhearted or just an＿idiot?」
+HB: Kuroneko「...Minha nossa. Devo chamá-lo de coração mole ou＿apenas um idiota?」
+ES: 「...Dios mío. ¿Debería llamarte de buen corazón＿o simplemente idiota?」
+PT: ......Francamente, não sei se você é bonzinho demais ou se é um idiota.
+ST: ok
+
+@151 fala id=5532 locutor=京介 alinh=id
+JP: なんだよその言い草は
+EN: Kyousuke「What do you mean by that?」
+HB: Kyousuke「O que você quer dizer com isso?」
+ES: 「¿Qué quieres decir con eso?」
+PT: Que jeito de falar é esse?
+ST: ok
+
+@153 fala id=3963 locutor=黒猫 alinh=id
+JP: ……やっぱりとことんシスコンね
+EN: Kuroneko「You're really a siscon in the end.」
+HB: Kuroneko「Você é realmente um siscon no final.」
+ES: 「Eres realmente un siscon al final.」
+PT: ......Você é mesmo siscon até o osso.
+ST: ok
+
+@154 fala id=5533 locutor=京介 alinh=id
+JP: だぁぁぁ！！　まだそれを言うか！？　ちげぇって言ってんだろ！
+EN: Kyousuke「Gah!! You're still saying that?! I told you I'm not!」
+HB: Kyousuke「Gah!! Você ainda está dizendo isso?! Eu disse＿que não sou!」
+ES: 「¡Gah!! ¡¿Todavía estás diciendo eso?! ¡Te dije＿que no lo soy!」
+PT: Aaaargh!! Ainda com isso?! Já falei que não sou!
+ST: ok
+
+@156 fala id=3964 locutor=黒猫 alinh=id
+JP: ふふ、冗談よ、冗談
+EN: Kuroneko「Hehe, it's a joke, just a joke.」
+HB: Kuroneko「Hehe, é uma piada, apenas uma piada.」
+ES: 「Jeje, es una broma, solo una broma.」
+PT: Fufu, brincadeira, brincadeira.
+ST: ok
+
+@168 narracao id=6412 alinh=id
+JP: 俺が言葉《に窮し：　きゅう　》ていると──
+EN: I am at a loss for words.
+HB: Estou sem palavras.
+ES: Me quedo sin palabras.
+PT: Enquanto eu ficava sem palavras—
+ST: ok
+
+@169 fala id=5534 locutor=京介 alinh=id
+JP: どうした黒猫？
+EN: Kyousuke「What's wrong, Kuroneko?」
+HB: Kyousuke「O que foi, Kuroneko?」
+ES: 「¿Qué pasa, Kuroneko?」
+PT: Que foi, Kuroneko?
+ST: ok
+
+@171 fala id=3965 locutor=黒猫 alinh=id
+JP: ……別に
+EN: Kuroneko「Nothing...」
+HB: Kuroneko「Nada...」
+ES: 「Nada...」
+PT: ......Nada.
+ST: ok
+
+@172 fala id=5535 locutor=京介 alinh=id
+JP: 別にって、おまえ……
+EN: Kyousuke「Nothing you say...」
+HB: Kyousuke「Nada do que você diz...」
+ES: 「Nada, dices...」
+PT: Nada, é? Você...
+ST: ok
+
+@173 narracao id=6413 alinh=id
+JP: やっぱり負けたのが相当悔しかったんだろうな
+EN: She really must be bitter about this loss...
+HB: Ela realmente deve estar amargurada com esta＿perda...
+ES: Ella debe estar realmente amargada por esta＿derrota...
+PT: Ela deve ter ficado muito chateada de perder.
+ST: ok
+
+@174 narracao id=6414 alinh=id
+JP: こいつ、プライドめちゃめちゃ高いから……
+EN: 'Cause she has such great pride...
+HB: Porque ela tem um orgulho tão grande
+ES: Porque tiene tanto orgullo...
+PT: Ela é orgulhosa demais...
+ST: ok
+
+@175 fala id=5536 locutor=京介 alinh=id
+JP: いや、悪いな、俺が足を引っ張っちまってさ
+EN: Kyousuke「I'm sorry, I ended up dragging you down...」
+HB: Kyousuke「Desculpa, acabei te arrastando pra baixo...」
+ES: 「Lo siento, terminé arrastrándote hacia abajo...」
+PT: Foi mal, viu? Eu acabei te atrapalhando.
+ST: ok
+
+@181 fala id=3966 locutor=黒猫 alinh=id
+JP: 私の魔力が足りなかっただけ
+EN: Kuroneko「My magical power simply wasn't enough.」
+HB: Kuroneko「Meu poder mágico simplesmente não era suficiente.」
+ES: 「Mi poder mágico simplemente no fue suficiente.」
+PT: Foi só o meu poder mágico que não bastou.
+ST: ok
+
+@182 fala id=5537 locutor=京介 alinh=id
+JP: そうは言うがな……
+EN: Kyousuke「Even if you say so...」
+HB: Kyousuke「Mesmo que você diga...」
+ES: 「Incluso si dices eso...」
+PT: Você diz isso, mas...
+ST: ok
+
+@188 fala id=3967 locutor=黒猫 alinh=id
+JP: やめて頂戴。あなたに謝られると……余計に惨めよ
+EN: Kuroneko「Please just stop. To hear your apologies is an＿unneeded disgrace.」
+HB: Kuroneko「Por favor, pare. Ouvir suas desculpas é uma＿desgraça desnecessária.」
+ES: 「Por favor, solo detente. Escuchar tus disculpas＿es una deshonra innecesaria.」
+PT: Pare com isso, por favor. Ouvir você se desculpar... só me faz sentir ainda mais miserável.
+ST: ok
+
+@189 fala id=5538 locutor=京介 alinh=id
+JP: …………そっか
+EN: Kyousuke「I see...」
+HB: Kyousuke「Entendo...」
+ES: 「Ya veo...」
+PT: ............Entendi.
+ST: ok
+
+@190 narracao id=6415 alinh=id
+JP: 難しいな……どうしていいか、わからない
+EN: This is difficult... I don't know what to say.
+HB: Isso é difícil... não sei o que dizer.
+ES: Esto es difícil... No sé qué decir.
+PT: Que difícil... Não sei o que fazer.
+ST: ok
+
+@191 fala id=5539 locutor=京介 alinh=id
+JP: ごめんな
+EN: Kyousuke「I'm sorry.」
+HB: Kyousuke「Eu sinto Muito.」
+ES: 「Lo siento.」
+PT: Desculpa.
+ST: ok
+
+@197 fala id=3968 locutor=黒猫 alinh=id
+JP: ……しつこい
+EN: Kuroneko「...You're persistent.」
+HB: Kuroneko「...Você é persistente.」
+ES: 「...Eres persistente.」
+PT: ......Insistente.
+ST: ok
+
+@198 fala id=5540 locutor=京介 alinh=id
+JP: ……ありがとう
+EN: Kyousuke「Thank you.」
+HB: Kyousuke「Obrigado.」
+ES: 「Gracias.」
+PT: ......Obrigado.
+ST: ok
+
+@204 fala id=3969 locutor=黒猫 alinh=id
+JP: …………フ
+EN: Kuroneko「.....Heh.」
+HB: Kuroneko「.....Heh.」
+ES: 「.....Je.」
+PT: ............Hmph.
+ST: ok
+
+@205 fala id=3970 locutor=黒猫 alinh=id
+JP: ……こちらこそ、楽しませてもらったわ
+EN: Kuroneko「...Me too, I've been greatly entertained.」
+HB: Kuroneko「...Eu também, tenho me divertido muito.」
+ES: 「...Yo también, me he divertido mucho.」
+PT: ......Eu é que agradeço. Eu me diverti.
+ST: ok
+
+@207 fala id=3971 locutor=黒猫 alinh=id
+JP: ありがとう……先輩
+EN: Kuroneko「Thanks... Senpai.」
+HB: Kuroneko「Obrigada... Senpai.」
+ES: 「Gracias... Senpai.」
+PT: Obrigada... senpai.
+ST: ok

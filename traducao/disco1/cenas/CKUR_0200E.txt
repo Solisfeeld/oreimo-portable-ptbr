@@ -1,0 +1,415 @@
+# CENA CKUR_0200E
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・真夏の有明のビザ－ル
+EN: Kuroneko Route · A Bizarre Midsummer's Day
+HB: Rota Kuroneko · Um Bizarro Dia de Verão
+ES: Ruta de Kuroneko · Un Extraño Día De Verano
+PT: Rota Kuroneko · A bizarrice de pleno verão em Ariake
+ST: ok
+
+@8 narracao id=7904 alinh=id
+JP: それっからは、ホントにあっという間だったな……
+EN: From there, everything happened really fast...
+HB: A partir daí, tudo aconteceu muito rápido...
+ES: Desde ahí, todo pasó realmente rápido...
+PT: Dali em diante, foi tudo num piscar de olhos, de verdade...
+ST: ok
+
+@9 narracao id=7905 alinh=id
+JP: なんとか原稿を完成させて、印刷の手続きもやって……
+EN: Finally, the manuscript was done and handed over＿for printing...
+HB: Finalmente, o manuscrito foi feito e entregue＿para impressão...
+ES: Finalmente, el manuscrito estaba terminado y entregado＿para la impresión...
+PT: De algum jeito, terminamos o original e cuidamos dos trâmites da impressão...
+ST: ok
+
+@10 narracao id=7906 alinh=id
+JP: そんでついに、当日を迎えた──わけ、なんだが……
+EN: We were looking forward to that particular day ----＿until...
+HB: Estávamos ansiosos por aquele dia em particular----＿até...
+ES: Estábamos esperando con ansias ese día en particular ----＿hasta...
+PT: E aí, finalmente, chegou o grande dia— era pra ser assim, mas...
+NT: EN errou ('looking forward… until'); JP: 当日を迎えた──わけ、なんだが = chegou o dia — só que…
+ST: ok
+
+@22 fala id=11828 locutor=京介 alinh=id
+JP: えっ、本が届いてない？
+EN: Kyousuke「Eh? The books haven't arrived yet?」
+HB: Kyousuke「Eh? Os livros ainda não chegaram?」
+ES: 「¿Eh? ¿Los libros todavía no han llegado?」
+PT: Hã? Os livros não chegaram?
+ST: ok
+
+@23 fala id=4817 locutor=黒猫 alinh=id
+JP: ええ。それで、どうにか奇跡的に業者の人を捕まえて確認できたのだけれど……
+EN: Kuroneko「Yes. I even miraculously managed to get an＿employee to confirm...」
+HB: Kuroneko「Sim. Até milagrosamente consegui que um funcionário＿confirmasse...」
+ES: 「Sí. Incluso milagrosamente logré conseguir que＿un empleado lo confirmara...」
+PT: Não. Então, por milagre, consegui encontrar alguém da empresa e confirmar, mas...
+ST: ok
+
+@24 fala id=11829 locutor=京介 alinh=id
+JP: お、おう……
+EN: Kyousuke「Y-Yeah...」
+HB: Kyousuke「S-Sim...」
+ES: 「S-Sí...」
+PT: C-certo...
+ST: ok
+
+@26 fala id=4818 locutor=黒猫 alinh=id
+JP: 書類の記入ミスがあったわ
+EN: Kuroneko「They said there was a mistake in the registration＿form.」
+HB: Kuroneko「Disseram que houve um erro no formulário de＿inscrição.」
+ES: 「Dijeron que hubo un error en el formulario de registro.」
+PT: Houve um erro no preenchimento dos documentos.
+ST: ok
+
+@27 fala id=11830 locutor=京介 alinh=id
+JP: ……えっ？　それって、もしかして俺の書いた……
+EN: Kyousuke「...Eh? Could it be, the one that I had written...」
+HB: Kyousuke「...Eh? Poderia ser, aquele que eu tinha escrito...」
+ES: 「...¿Eh? ¿Podría ser, el que yo había escrito...」
+PT: ......Hã? Será que foi o que eu preenchi...
+ST: ok
+
+@33 fala id=4819 locutor=黒猫 alinh=id
+JP: どうして、日付が一日目になっているのかしら。今日は、三日目なのだけれど？
+EN: Kuroneko「I wonder why the delivery date was on the first day.＿Considering that today is the third day.」
+HB: Kuroneko「Por que será que a data de entrega foi no primeiro＿dia? Considerando que hoje é o terceiro dia.」
+ES: 「Me pregunto por qué la fecha de entrega fue el primer día.＿Considerando que hoy es el tercer día.」
+PT: Por que será que a data está no primeiro dia? Hoje é o terceiro dia, sabia?
+ST: ok
+
+@34 fala id=11831 locutor=京介 alinh=id
+JP: なっ……も、もしかして……俺の、せい……？
+EN: Kyousuke「C-Could it be... My fault...?」
+HB: Kyousuke「Poderia ser... Minha culpa...?」
+ES: 「¿P-Podría ser...? ¿Mi culpa...?」
+PT: Q-quê... s-será que... foi... culpa minha...?
+ST: ok
+
+@40 fala id=4820 locutor=黒猫 alinh=id
+JP: 間違いないわ。こんな当たり前のこともできないなんて……救いようがない愚か者ね、あなたは
+EN: Kuroneko「Indeed. You can't even complete such a menial＿task. Quite a fool you are.」
+HB: Kuroneko「De fato. Você não pode nem completar uma tarefa tão＿servil. Você é um idiota.」
+ES: 「En efecto. Ni siquiera puedes completar una tarea tan＿insignificante. Bastante tonto eres.」
+PT: Sem dúvida. Não conseguir fazer nem uma coisa tão básica... você é um tolo sem salvação.
+ST: ok
+
+@41 fala id=11832 locutor=京介 alinh=id
+JP: ……マジかよ
+EN: Kyousuke「...You can't be serious.」
+HB: Kyousuke「...Você não pode estar falando sério.」
+ES: 「...No puede ser.」
+PT: ......É sério?
+NT: マジかよ = 'é sério?' (Kyousuke duvida; @47 ela responde sobre mentir).
+ST: ok
+
+@47 fala id=4821 locutor=黒猫 alinh=id
+JP: 私はあなたと違って、ウソを付くべきときを見定めているわ
+EN: Kuroneko「Unlike you, I am able to recognize when I should be＿lying.」
+HB: Kuroneko「Ao contrário de você, sou capaz de reconhecer＿quando deveria estar mentindo.」
+ES: 「A diferencia de ti, yo sí soy capaz de reconocer cuándo＿debería estar mintiendo.」
+PT: Ao contrário de você, eu sei discernir quando devo mentir.
+ST: ok
+
+@60 fala id=2701 locutor=桐乃 alinh=id
+JP: あんた、これの落とし前、どうするつもりなの？
+EN: Kirino「So, what are you planning to do to compensate＿her?」
+HB: Kirino「Então, o que você está planejando fazer para＿compensá-la?」
+ES: 「Entonces, ¿qué planeas hacer para compensarla?」
+PT: E aí, como é que você vai reparar isso?
+ST: ok
+
+@61 fala id=11833 locutor=京介 alinh=id
+JP: いや……落とし前っつったって……おい、黒猫？
+EN: Kyousuke「Well... when you say "compensate"... Hey, Kuroneko?」
+HB: Kyousuke「Bem... quando você diz "compensar"...＿Ei, Kuroneko?」
+ES: 「Bueno... cuando dices 'compensar'... Oye, ¿Kuroneko?」
+PT: Bom... reparar como... Ei, Kuroneko?
+ST: ok
+
+@63 fala id=4822 locutor=黒猫 alinh=id
+JP: 完成したはずなのに、こんな結末が待っているとはね……まさか、私の未来視の先をいかれるなんて……
+EN: Kuroneko「We finished it, but for such a conclusion to await＿us... Could it be that my precognition has failed＿somewhere...」
+HB: Kuroneko「Terminamos, mas para que tal conclusão nos＿espere... Será que minha precognição falhou em＿algum lugar...」
+ES: 「Lo terminamos, pero para que tal conclusión nos esperara...＿¿Podría ser que mi precognición ha fallado en algún lugar...」
+PT: Estava pronto, e mesmo assim um desfecho destes nos esperava... Quem diria que iriam além da minha visão do futuro...
+NT: 未来視 = visão do futuro (chuuni).
+ST: ok
+
+@69 fala id=4823 locutor=黒猫 alinh=id
+JP: 今日、この日に売られるため創られた本は、どこにいけばいいのかしらね？　そして、この情熱の行き先は？
+EN: Kuroneko「So then, what should I do about those books that＿should've arrived today to be sold? Also, what is the＿end result for all my passion?」
+HB: Kuroneko「Então, o que farei com esses livros que deveriam＿ter chegado hoje para serem vendidos? Além disso,＿qual é o resultado final de toda a minha paixão?」
+ES: 「Entonces, ¿qué debería hacer con esos libros que deberían＿haber llegado hoy para venderse? Además, ¿cuál es＿el resultado final de toda mi pasión?」
+PT: Os livros criados para serem vendidos hoje, neste dia... para onde devem ir? E esta paixão, para onde vai?
+ST: ok
+
+@70 fala id=11834 locutor=京介 alinh=id
+JP: う……す……、スマン……
+EN: Kyousuke「Ah...S-Sorry...」
+HB: Kyousuke「Ah...D-Deculpe...」
+ES: 「Ah...L-Lo siento...」
+PT: Ugh... d... d-desculpa...
+ST: ok
+
+@72 fala id=2702 locutor=桐乃 alinh=id
+JP: あ～あ、残念～。あんたのイロイロ全開な同人誌が見れなくて～
+EN: Kirino「Ah～ah. What a pity. I wasn't able to see your epic＿doujinshi.」
+HB: Kirino「Ah, ah. Que pena. Não consegui ver seu doujinshi＿épico.」
+ES: 「Ah～ah. Qué lástima. No pude ver tu doujinshi épico.」
+PT: Aaah, que pena～. Não vou poder ver o seu doujinshi com tudo e mais um pouco no talo～
+ST: ok
+
+@78 fala id=4824 locutor=黒猫 alinh=id
+JP: あら、あなたがそんなに楽しみにしてくれていたなんてね
+EN: Kuroneko「Oh my, I didn't think you would be looking forward＿to it so much.」
+HB: Kuroneko「Oh meu, eu não pensei que você estaria ansioso＿por isso.」
+ES: 「Vaya, no pensé que lo esperarías tanto.」
+PT: Ora, não sabia que você estava tão ansiosa por ele.
+ST: ok
+
+@84 fala id=2703 locutor=桐乃 alinh=id
+JP: あんたがドヤ顔で売り出すのに、見向きもされなくて羞恥プレイに変わっていく～って様を見るのが、楽しみでしかたなかったんだけどな～
+EN: Kirino「I was only looking forward to see your smug face＿turn sour as you get ignored and this whole thing＿becomes a shaming play～」
+HB: Kirino「Eu só estava ansioso para ver seu rosto presunçoso＿ficar azedo quando você for ignorada e tudo isso se＿tornar uma peça vergonhosa～」
+ES: 「Solo esperaba ver tu cara presumida agriarse mientras＿te ignoran y todo esto se convierte en una obra＿de humillación～」
+PT: Eu tava louca pra ver você vendendo toda cheia de pose, ninguém nem olhando, e tudo virando sessão de humilhação～
+ST: ok
+
+@90 fala id=4825 locutor=黒猫 alinh=id
+JP: ええ、そうね。私の同人誌が、ようやく世間に注目される絶好の機会だったのに
+EN: Kuroneko「Yes, this was the perfect chance to bring some＿attention to my doujinshi.」
+HB: Kuroneko「Sim, essa era a chance perfeita de chamar a＿atenção para o meu doujinshi.」
+ES: 「Sí, esta era la oportunidad perfecta para llamar algo＿de atención a mi doujinshi.」
+PT: Sim, é mesmo. Era a oportunidade perfeita para o meu doujinshi finalmente chamar a atenção do mundo.
+ST: ok
+
+@96 fala id=2704 locutor=桐乃 alinh=id
+JP: どうせまた、あんたの独りよがり全開プレイだったんでしょ？
+EN: Kirino「You were just looking to stroke your ego anyway,＿weren't you?」
+HB: Kirino「Você estava apenas tentando acariciar seu ego＿de qualquer maneira, não é?」
+ES: 「De todos modos, solo buscabas acariciar tu ego, ¿no?」
+PT: Ia ser só mais uma sessão do seu egocentrismo no talo, né?
+ST: ok
+
+@102 fala id=4826 locutor=黒猫 alinh=id
+JP: 話題を集める作品というのは、少なからずそういう色があるものよ。世間の目に留まるかどうかの違いでしかないわ
+EN: Kuroneko「This is what happens when many products are＿gathered. It's all about whether or not they catch＿the public's eyes.」
+HB: Kuroneko「Isso é o que acontece quando muitos produtos são＿reunidos. É tudo uma questão de chamar a atenção＿do público ou não.」
+ES: 「Esto es lo que pasa cuando se reúnen muchos productos.＿Se trata de si captan o no la atención del público.」
+PT: Obras que viram assunto sempre têm um pouco dessa cor. A única diferença é se chamam ou não a atenção do público.
+NT: EN errou ('many products are gathered'); JP: 話題を集める作品 = obras que viram assunto.
+ST: ok
+
+@110 fala id=17026 locutor=沙織 alinh=id
+JP: まあまあ、落ち着くでござるよ、お二人とも
+EN: Saori「Well well, both of you, calm down.」
+HB: Saori「Bem, vocês duas, acalmem-se.」
+ES: 「Bueno bueno, ambas, cálmense.」
+PT: Ora, ora, acalmem-se, vocês duas.
+ST: ok
+
+@112 fala id=2705 locutor=桐乃 alinh=id
+JP: 沙織……
+EN: Kirino「Saori...」
+HB: Kirino「Saori...」
+ES: 「Saori...」
+PT: Saori...
+ST: ok
+
+@118 fala id=4827 locutor=黒猫 alinh=id
+JP: あら、その荷物は……？
+EN: Kuroneko「Oh my, this is...?」
+HB: Kuroneko「Oh meu, isto é...?」
+ES: 「Vaya, esto es...?」
+PT: Ora, essa bagagem...?
+ST: ok
+
+@120 fala id=17027 locutor=沙織 alinh=id
+JP: ええ……今回の件は、完全に京介氏のケアレスミスでござる。故に、京介氏に、責任を取ってもらおうと思いましてな
+EN: Saori「Well... this time, it's entirely due to Kyousuke-shi's＿careless mistake. That's why, Kyousuke-shi, you＿must take responsibility.」
+HB: Saori「Bem ... desta vez, é inteiramente devido ao erro＿descuidado de Kyousuke-shi. É por isso que,＿Kyousuke-shi, você deve assumir a responsabilidade.」
+ES: 「Bueno... esta vez, es completamente debido al descuido＿de Kyousuke-shi. Por eso, Kyousuke-shi, debes asumir＿la responsabilidad.」
+PT: Pois é... desta vez, foi um descuido total do Kyousuke-shi. Por isso, pensei em fazer o Kyousuke-shi assumir a responsabilidade.
+ST: ok
+
+@121 fala id=11835 locutor=京介 alinh=id
+JP: あ、ああ……それについては申し開きもねえよ。弁解の余地もない
+EN: Kyousuke「Ah, well... I have nothing to say. I have no excuses.」
+HB: Kyousuke「Ah, bem... não tenho nada a dizer. Eu não tenho＿desculpas.」
+ES: 「Ah, bueno... No tengo nada que decir. No tengo excusas.」
+PT: A-ah... quanto a isso, não tenho o que dizer. Não tenho desculpa.
+ST: ok
+
+@123 fala id=17028 locutor=沙織 alinh=id
+JP: なので、罰ゲームとして京介氏にこれを着てもらおうかと
+EN: Saori「Then, as a punishment, Kyousuke-shi will wear this.」
+HB: Saori「Então, como punição, Kyousuke-shi usará isso.」
+ES: 「Entonces, como castigo, Kyousuke-shi usará esto.」
+PT: Então, como castigo, pensei em fazer o Kyousuke-shi vestir isto.
+NT: Fantasia (cosplay) — imagem da cena.
+ST: ok
+
+@135 fala id=2706 locutor=桐乃 alinh=id
+JP: っ！　きゃ～はははははっ！……、沙織、あんた、ナイス！
+EN: Kirino「Ahahahahahah! Saori, nice one!」
+HB: Kirino「Ahahahahahah! Saori, que legal!」
+ES: 「¡Ajajajajajaj! ¡Saori, bien hecho!」
+PT: Pff! Kya～hahahahaha!......, Saori, você é demais!
+ST: ok
+
+@136 fala id=4828 locutor=黒猫 alinh=id
+JP: ……たしかに、これは……良い選択だわ
+EN: Kuroneko「...Indeed, this is indeed... a good one.」
+HB: Kuroneko「...De fato, este é realmente... um boa.」
+ES: 「...En efecto, esto es de hecho... bueno.」
+PT: ......De fato, isto... foi uma ótima escolha.
+ST: ok
+
+@139 narracao id=7907 alinh=id
+JP: ──マジ……ですか……？
+EN: N-No way...?
+HB: Sem chance...?
+ES: ¿N-No puede ser...?
+PT: —É... sério...?
+ST: ok
+
+@154 fala id=11836 locutor=京介 alinh=id
+JP: た、頼むっ！　もうっ……カンベンしてくれっ！！
+EN: Kyousuke「Please! F-Forgive me!!」
+HB: Kyousuke「Por favor! Me perdoe!!」
+ES: 「¡Por favor! ¡P-Perdónenme!!」
+PT: P-por favor! Chega... me poupem!!
+ST: ok
+
+@156 fala id=4829 locutor=黒猫 alinh=id
+JP: あらあら、まだ始まったばかりよ？
+EN: Kuroneko「Oh my oh my, this is just the beginning?」
+HB: Kuroneko「Oh, meu Deus, isto é só o começo?」
+ES: 「Vaya vaya, ¿esto es solo el principio?」
+PT: Ora, ora, mal começou, não?
+ST: ok
+
+@157 fala id=17029 locutor=沙織 alinh=id
+JP: そうそう、まだまだダメでござるよ、京介氏
+EN: Saori「Yes, yes. This is still not over yet, Kyousuke-shi.」
+HB: Saori「Sim, sim. Isto ainda não acabou, Kyousuke-shi.」
+ES: 「Sí, sí. Esto todavía no ha terminado, Kyousuke-shi.」
+PT: Isso, isso, ainda não pode parar, Kyousuke-shi.
+ST: ok
+
+@161 fala id=2707 locutor=桐乃 alinh=id
+JP: にしても、ほんっとに似合わないわね～、あんた
+EN: Kirino「On the sidenote, it doesn't fit you at all.」
+HB: Kirino「Em nota lateral, não combina com você.」
+ES: 「De paso, no te queda nada bien.」
+PT: Mesmo assim, não combina nadinha com você, hein～
+ST: ok
+
+@162 fala id=11837 locutor=京介 alinh=id
+JP: てめぇ桐乃！　んなこと言いながら写メ取ってんじゃねぇよ！
+EN: Kyousuke「Kirino! Don't say such things while snapping away＿photos!」
+HB: Kyousuke「Kirino! Não diga essas coisas enquanto tira fotos!」
+ES: 「¡Kirino! ¡No digas esas cosas mientras tomas fotos!」
+PT: Kirino, sua...! Para de tirar foto com o celular enquanto fala isso!
+ST: ok
+
+@163 fala id=2708 locutor=桐乃 alinh=id
+JP: あんた……別にこっちは、写メ送りまくってやったっていいんだけど～？
+EN: Kirino「Y'know... This isn't something you should be able＿to get away with just a few pictures?」
+HB: Kirino「Sabe... Isso não é algo que você deveria conseguir＿com apenas algumas fotos?」
+ES: 「Sabes... Esto no es algo de lo que deberías poder librarte＿solo con unas cuantas fotos, ¿no?」
+PT: Olha... da minha parte, eu podia muito bem sair mandando essas fotos pra todo mundo, sabia～?
+NT: EN errou; JP: 写メ送りまくってやったっていい = poderia espalhar as fotos.
+ST: ok
+
+@164 fala id=11838 locutor=京介 alinh=id
+JP: すんませんすんませんマジカンベンして！　ってか、いくらなんでもそれはヒドすぎやしねーかっ！？
+EN: Kyousuke「I'm sorry, I'm sorry! Please forgive me! Whatever the＿circumstances may be, you people are really taking＿it too far!」
+HB: Kyousuke「Me desculpe, me desculpe! Por favor me perdoe!＿Quaisquer que sejam as circunstâncias, vocês＿estão indo longe demais!」
+ES: 「¡Lo siento, lo siento! ¡Por favor perdónenme! Sean cuales＿sean las circunstancias, ¡ustedes de verdad se están pasando＿de la raya!」
+PT: Desculpa, desculpa, me poupa, sério! Aliás, isso não é maldade demais, não!?
+ST: ok
+
+@165 fala id=4830 locutor=黒猫 alinh=id
+JP: 別にこちらも、本気であなたを社会的に抹殺するつもりはないわ
+EN: Kuroneko「Actually, I wasn't really serious about erasing you＿from society.」
+HB: Kuroneko「Na verdade, eu não estava falando sério sobre＿apagar você da sociedade.」
+ES: 「En realidad, no hablaba en serio sobre borrarte de＿la sociedad.」
+PT: Eu também não pretendo, a sério, aniquilá-lo socialmente.
+ST: ok
+
+@166 fala id=11839 locutor=京介 alinh=id
+JP: そ、そうなのか！？　だったら、マジで助かるんだが……
+EN: Kyousuke「I-Is that so!? Then that's really a great help there...」
+HB: Kyousuke「É mesmo!? Então isso é realmente uma grande＿ajuda...」
+ES: 「¡¿E-Es así!? ¡Entonces eso es una gran ayuda ahí...」
+PT: S-sério!? Então, que alívio...
+ST: ok
+
+@167 fala id=4831 locutor=黒猫 alinh=id
+JP: ええ、そうよ。ただ、いつでも『そう』できるんだという材料が手に入ったのは、事実だけれど
+EN: Kuroneko「Yes, that's right. However, in fact I think 'this' is＿quite a rare material to obtain...」
+HB: Kuroneko「Sim, é isso mesmo. Entretanto, na verdade,＿acho que "isto" é um material bastante raro＿de se obter...」
+ES: 「Sí, es verdad. Sin embargo, de hecho creo que 'esto' es＿un material bastante raro de obtener...」
+PT: Sim, é verdade. Só que é fato que obtive material para poder fazer "isso" a qualquer momento.
+NT: EN errou; JP: いつでも『そう』できる材料 = material para chantagem.
+ST: ok
+
+@168 fala id=11840 locutor=京介 alinh=id
+JP: え……？　く、黒猫？　いったい、なにを……
+EN: Kyousuke「Eh...? K-Kuroneko? W-What are you saying...」
+HB: Kyousuke「Eh...? K-Kuroneko? O-O que você está dizendo...」
+ES: 「¿Eh...? ¿K-Kuroneko? ¿Q-Qué estás diciendo...」
+PT: Hã...? K-Kuroneko? Do que você...
+ST: ok
+
+@169 fala id=4832 locutor=黒猫 alinh=id
+JP: 私も今回の件で学習したわ
+EN: Kuroneko「I've learned something from this incident.」
+HB: Kuroneko「Eu aprendi algo com este incidente.」
+ES: 「He aprendido algo de este incidente.」
+PT: Eu também aprendi com este incidente.
+ST: ok
+
+@170 fala id=4833 locutor=黒猫 alinh=id
+JP: あなたに、『この手』のことで好きにさせても、ろくなことにはならないと
+EN: Kuroneko「You've forced yourself into this, and yet nothing＿good came out of it.」
+HB: Kuroneko「Você se forçou a isso e, no entanto, nada de bom＿saiu disso.」
+ES: 「Te forzaste a entrar en esto, y aun así nada bueno salió＿de ello.」
+PT: Que deixá-lo fazer o que quer em "assuntos deste tipo" não dá em boa coisa.
+ST: ok
+
+@171 fala id=4834 locutor=黒猫 alinh=id
+JP: だから……
+EN: Kuroneko「That's why..」
+HB: Kuroneko「É por isso..」
+ES: 「Por eso...」
+PT: Por isso...
+ST: ok
+
+@172 fala id=4835 locutor=黒猫 alinh=id
+JP: これからは、きちんと私の命に従ってもらうわよ？　ねぇ、先輩
+EN: Kuroneko「From now on, you will do as I say, right? Senpai?」
+HB: Kuroneko「De agora em diante, você fará o que eu disser,＿certo? Senpai?」
+ES: 「De ahora en adelante, harás lo que yo diga, ¿verdad?＿¿Senpai?」
+PT: daqui em diante, você vai obedecer direitinho às minhas ordens, entendeu? Não é, senpai?
+ST: ok
+
+@197 aviso alinh=seq
+JP: オプションに『ツーショット弾幕』が追加されました
+EN: "TwoShot Barrage" is now available in options
+HB: "TwoShot Barrage" is now available in options
+PT: "Comentários na Conversa a Dois" foi adicionado às Opções.
+ST: ok
+
+@199 aviso alinh=seq
+JP: オプションに『ツーショットヒント』が追加されました
+EN: "TwoShot Hint" is now available in options
+HB: "TwoShot Hint" is now available in options
+PT: "Dicas da Conversa a Dois" foi adicionado às Opções.
+ST: ok

@@ -1,0 +1,365 @@
+# CENA CKUR_0010A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・黒猫への供物
+EN: Kuroneko Route · Offering to Kuroneko
+HB: Rota Kuroneko · Oferenda a Kuroneko
+ES: Ruta de Kuroneko · Ofrenda Para Kuroneko
+PT: Rota Kuroneko · Oferenda para a Kuroneko
+ST: ok
+
+@9 fala id=15787 locutor=麻奈実 alinh=id
+JP: それじゃ、けっきょく黒猫さん、昨日は電話に出てくれなかったんだ？
+EN: Manami「So, in the end, you couldn't get Kuroneko on the＿phone yesterday?」
+HB: Manami「Então, no fim, você não conseguiu falar com＿Kuroneko ontem?」
+ES: 「Entonces, al final, ¿no pudiste hablar con Kuroneko ayer＿por teléfono?」
+PT: Então, no fim, a Kuroneko-san não atendeu ontem?
+ST: ok
+
+@10 fala id=10898 locutor=京介 alinh=id
+JP: ああ。留守電って苦手でさ、ちょっと緊張しちまった
+EN: Kyousuke「Yeah. I'm not good at leaving voice messages, so I＿got a little nervous.」
+HB: Kyousuke「Sim. Não sou bom em deixar mensagens de voz,＿então fiquei um pouco nervoso.」
+ES: 「Sí. No soy bueno dejando mensajes de voz, así que＿me puse un poco nervioso.」
+PT: Não. Eu não sou bom com caixa postal, fiquei meio nervoso.
+ST: ok
+
+@11 fala id=15788 locutor=麻奈実 alinh=id
+JP: 黒猫さんも、残念がってたんじゃない？　しばらくぶりに、電話したんでしょ？
+EN: Manami「Wouldn't Kuroneko-san be disappointed as well?＿Hasn't it been a while since you've last called her?」
+HB: Manami「A Kuroneko-san também não ficaria desapontada?＿Já não faz um tempo desde a última vez que você＿ligou para ela?」
+ES: 「¿No estaría Kuroneko-san también decepcionada? ¿No ha＿pasado un tiempo desde que la llamaste por última vez?」
+PT: Será que a Kuroneko-san também não ficou chateada? Fazia tempo que você não ligava, né?
+NT: Revisão: 'não deve ter ficado' dizia o contrário (= provavelmente não ficou); JP 残念がってたんじゃない？ = não ficou chateada?
+ST: ok
+
+@12 fala id=10899 locutor=京介 alinh=id
+JP: おまえの言い草だと、まるで俺と黒猫が付き合ってるみたいだな
+EN: Kyousuke「The way you're putting it, it's as if I'm dating＿Kuroneko.」
+HB: Kyousuke「Do jeito que você está colocando, é como se eu＿estivesse namorando Kuroneko.」
+ES: 「Por cómo lo dices, es como si estuviera saliendo＿con Kuroneko.」
+PT: Do jeito que você fala, parece até que eu namoro a Kuroneko.
+ST: ok
+
+@13 fala id=10900 locutor=京介 alinh=id
+JP: 違うって、京都でも言ったろ
+EN: Kyousuke「I thought I told you in Kyoto that it isn't like that.」
+HB: Kyousuke「Eu pensei ter dito a você em Kyoto que não é＿assim.」
+ES: 「Pensé que te había dicho en Kioto que no es así.」
+PT: Não é nada disso, já falei em Kyoto.
+ST: ok
+
+@14 fala id=15789 locutor=麻奈実 alinh=id
+JP: でも、気になってるんでしょ？
+EN: Manami「Still, you're worried about her, aren't you?」
+HB: Manami「Mesmo assim, você está preocupado com ela,＿não está?」
+ES: 「Aun así, estás preocupado por ella, ¿no?」
+PT: Mas você se preocupa com ela, né?
+ST: ok
+
+@19 narracao id=7472 alinh=id
+JP: まあ……ちょっとだけな
+EN: Well... just a bit.
+HB: Bem... só um pouco.
+ES: Bueno... solo un poco.
+PT: Bom... um pouquinho.
+ST: ok
+
+@20 narracao id=7473 alinh=id
+JP: けど、あの『呪い』の件があったあとも……黒猫の俺への態度が変わることはなかったし
+EN: But, ever since that matter with the 'curse'...＿Kuroneko's attitude towards me hasn't changed at＿all.
+HB: Mas, desde aquela vez, com a "maldição"...＿A atitude de Kuroneko em relação a mim não＿mudou em nada.
+ES: Pero, desde ese asunto de la 'maldición'... la actitud＿de Kuroneko hacia mí no ha cambiado en absoluto.
+PT: Só que, mesmo depois daquele caso da "maldição"... a atitude da Kuroneko comigo não mudou.
+NT: Referência à 'maldição' (beijo) da Kuroneko no original.
+ST: ok
+
+@21 narracao id=7474 alinh=id
+JP: もちろん告白されるようなこともないし
+EN: Of course, it's not like I was confessed to either.
+HB: Claro, não é como se eu tivesse confessado＿também.
+ES: Por supuesto, tampoco es como si me hubieran confesado.
+PT: E, claro, também não houve nenhuma declaração.
+ST: ok
+
+@22 narracao id=7475 alinh=id
+JP: むしろ、前よりもそっけなくなったようにさえ感じる
+EN: Rather, it feels like she's colder than before.
+HB: Em vez disso, parece que ela está mais fria do que＿antes.
+ES: Más bien, se siente como si estuviera más fría que antes.
+PT: Pelo contrário, parece até que ela ficou mais seca que antes.
+ST: ok
+
+@23 narracao id=7476 alinh=id
+JP: まさしく、猫のようなやつだ。何を考えているのか──わからない
+EN: She's just like a cat. I don't understand what's on＿her mind.
+HB: Ela é como um gato. Eu não entendo o que ela está＿pensando.
+ES: Es igual que una gata. No entiendo lo que tiene en mente.
+PT: Igualzinha a um gato. Não dá pra saber o que ela pensa.
+ST: ok
+
+@24 fala id=15790 locutor=麻奈実 alinh=id
+JP: あ、噂をすれば
+EN: Manami「Ah, speak of the devil.」
+HB: Manami「Ah, falando no diabo.」
+ES: 「Ah, hablando del rey de Roma.」
+PT: Ah, falando no diabo.
+ST: ok
+
+@25 fala id=10901 locutor=京介 alinh=id
+JP: ん？
+EN: Kyousuke「Hmm?」
+HB: Kyousuke「Hmm?」
+ES: 「¿Hmm?」
+PT: Hm?
+ST: ok
+
+@31 fala id=10902 locutor=京介 alinh=id
+JP: あれって…………黒猫？
+EN: Kyousuke「That was... Kuroneko?」
+HB: Kyousuke「Aquela era... Kuroneko?」
+ES: 「¿Esa era... Kuroneko?」
+PT: Aquela é............ a Kuroneko?
+ST: ok
+
+@40 fala id=15791 locutor=麻奈実 alinh=id
+JP: あ、行っちゃった……聞こえなかった、のかな？
+EN: Manami「Ah, she left... Did she not hear us?」
+HB: Manami「Ah, ela se foi... Será que ela não nos ouviu?」
+ES: 「Ah, se fue... ¿No nos escuchó?」
+PT: Ah, foi embora... Será que não ouviu?
+ST: ok
+
+@41 fala id=10903 locutor=京介 alinh=id
+JP: ああ、たぶん。人もけっこういるしな、しょうがないだろ
+EN: Kyousuke「Yeah, probably. It's not surprising if she didn't hear＿us with so many people around.」
+HB: Kyousuke「Sim, Provavelmente. Não é surpresa que ela não＿tenha nos ouvido com tantas pessoas ao redor.」
+ES: 「Sí, probablemente. No es sorprendente que no nos haya＿escuchado con tanta gente alrededor.」
+PT: É, deve ser. Tem bastante gente, não tem jeito.
+ST: ok
+
+@47 fala id=15792 locutor=麻奈実 alinh=id
+JP: んー、でも、もう一度呼んでみようよ？
+EN: Manami「Hmm, then why not try calling out to her once＿more?」
+HB: Manami「Hmm, então por que não tenta chamá-la mais uma＿vez?」
+ES: 「Hmm, entonces ¿por qué＿no intentas llamarla una vez más?」
+PT: Hum, mas vamos chamar de novo?
+ST: ok
+
+@48 fala id=10904 locutor=京介 alinh=id
+JP: そうだな
+EN: Kyousuke「I guess so.」
+HB: Kyousuke「Acho que sim.」
+ES: 「Supongo que sí.」
+PT: Vamos.
+ST: ok
+
+@51 fala id=10905 locutor=京介 alinh=id
+JP: お～～～～い！！
+EN: Kyousuke「Hey～～～～!!」
+HB: Kyousuke「Ei～～～～!!」
+ES: 「¡¡Oye～～～～!!」
+PT: Eeeeeeei!!
+ST: ok
+
+@56 fala id=13 locutor=赤城 alinh=id
+JP: 呼んだか、親友
+EN: Akagi「Did you call for me, buddy?」
+HB: Akagi「Você me chamou, amigo?」
+ES: 「¿Me llamaste, colega?」
+PT: Me chamou, meu chapa?
+ST: ok
+
+@58 fala id=10906 locutor=京介 alinh=id
+JP: 呼んでない
+EN: Kyousuke「Nope.」
+HB: Kyousuke「Não.」
+ES: 「No.」
+PT: Não chamei.
+ST: ok
+
+@59 fala id=15793 locutor=麻奈実 alinh=id
+JP: あ、赤城くん、おはよ～
+EN: Manami「Ah, Akagi-kun, good morning.」
+HB: Manami「Ah, Akagi-kun, bom dia.」
+ES: 「Ah, Akagi-kun, buenos días.」
+PT: Ah, Akagi-kun, bom dia~
+ST: ok
+
+@65 fala id=14 locutor=赤城 alinh=id
+JP: おはよう、田村さん
+EN: Akagi「Good morning, Tamura-san.」
+HB: Akagi「Bom Dia, Tamura-san.」
+ES: 「Buenos días, Tamura-san.」
+PT: Bom dia, Tamura-san.
+ST: ok
+
+@66 fala id=10907 locutor=京介 alinh=id
+JP: うぜえ、どっか行け
+EN: Kyousuke「You're in the way, get lost.」
+HB: Kyousuke「Você está no caminho, desapareça.」
+ES: 「Estás estorbando, lárgate.」
+PT: Que saco, some daqui.
+ST: ok
+
+@69 fala id=15 locutor=赤城 alinh=id
+JP: おまえな、会うなり『うぜえ、どっか行け』はないだろ。相変わらず男には冷たいやつだな
+EN: Akagi「Now now, who would go 'You're in the way, get lost'?＿I see you're still cold as ever to guys.」
+HB: Akagi「Agora, quem iria dizer: "Você está no caminho,＿desapareça"? Vejo que você ainda continua fria＿como sempre para os caras.」
+ES: 「Ya, ya, ¿quién diría 'Estás estorbando, lárgate'? Veo＿que sigues siendo tan frío como siempre con los chicos.」
+PT: Escuta, já chegar com um "que saco, some daqui" não dá, né. Continua frio com os caras, hein.
+ST: ok
+
+@70 narracao id=7478 alinh=id
+JP: ……妹の言動がうつったのかもしれん
+EN: I'm starting to behave like my little sister...
+HB: Estou começando a me comportar como minha＿irmãzinha...
+ES: Estoy empezando a comportarme como mi hermanita...
+PT: ......Vai ver o jeito da minha irmã pegou em mim.
+ST: ok
+
+@71 fala id=10908 locutor=京介 alinh=id
+JP: いま忙しいんだよ、なんか用か？
+EN: Kyousuke「I'm busy right now, do you need anything?」
+HB: Kyousuke「Estou ocupada agora, precisa de alguma coisa?」
+ES: 「Estoy ocupado ahora mismo, ¿necesitas algo?」
+PT: Agora eu tô ocupado. Quer alguma coisa?
+ST: ok
+
+@77 fala id=16 locutor=赤城 alinh=id
+JP: フッ、よくぞ聞いてくれた。実は俺の妹がさあ
+EN: Akagi「Heh, so you saw through me. In fact, my sister...」
+HB: Akagi「Heh, então você viu através de mim. Na verdade,＿minha irmã...」
+ES: 「Jeh, entonces me viste venir. De hecho, mi hermana...」
+PT: Hehe, que bom que perguntou. É que a minha irmã...
+ST: ok
+
+@78 fala id=10909 locutor=京介 alinh=id
+JP: どうでもいい。後にしろ後に
+EN: Kyousuke「That doesn't matter right now, we'll talk about it＿later.」
+HB: Kyousuke「Isso não importa agora, falaremos sobre isso＿mais tarde.」
+ES: 「Eso no importa ahora mismo,＿hablaremos de eso después.」
+PT: Tanto faz. Depois, depois.
+ST: ok
+
+@84 fala id=17 locutor=赤城 alinh=id
+JP: どうでもいいとはなんだコラァ！！
+EN: Akagi「Whaddya mean she doesn't matter?!」
+HB: Akagi「O que quer dizer com ela não importa?!」
+ES: 「¡¿Qué quieres decir con que ella no importa?!」
+PT: Como assim tanto faz, ô!!
+ST: ok
+
+@85 fala id=10910 locutor=京介 alinh=id
+JP: おまえの妹がどうでもいいって意味じゃねーよ！　シスコンのクソ長い妹自慢に付き合っているヒマはないっつってんの！
+EN: Kyousuke「I'm not saying your sister doesn't matter! I'm saying＿I don't have time to listen to a siscon like you go on＿about his sister!」
+HB: Kyousuke「Não estou dizendo que sua irmã não importa! Estou＿dizendo que não tenho tempo para ouvir um siscon＿como você falar sobre a irmã dele!」
+ES: 「¡No estoy diciendo que tu hermana no importe! ¡Estoy＿diciendo que no tengo tiempo para escuchar a un siscon＿como tú hablar de su hermana!」
+PT: Não tô dizendo que a sua irmã tanto faz! Tô dizendo que não tenho tempo pro seu sermão comprido de siscon se gabando da irmã!
+ST: ok
+
+@87 fala id=18 locutor=赤城 alinh=id
+JP: なんだそうか。早く言えよ紛らわしい
+EN: Akagi「What, that's it? You should have said so earlier.」
+HB: Akagi「O quê, é só isso? Você deveria ter dito isso＿antes.」
+ES: 「¿Qué, ¿eso era? Deberías haberlo dicho antes.」
+PT: Ah, é isso? Fala logo, ué, confunde a gente.
+ST: ok
+
+@88 fala id=10911 locutor=京介 alinh=id
+JP: まったくメンドくさいやつだ！　ああほら……
+EN: Kyousuke「You're such a pain in the ass! Ah, look...」
+HB: Kyousuke「Você é um pé no saco! Ah, olha...」
+ES: 「¡Eres una molestia! Ah, mira...」
+PT: Que cara mais chato! Ah, olha...
+ST: ok
+
+@89 narracao id=7479 alinh=id
+JP: あーあーあー、黒猫が行っちゃったよ……
+EN: Aa-aa-h, Kuroneko already left...
+HB: Aa-aa-h, Kuroneko já se foi...
+ES: Aa-aa-h, Kuroneko ya se fue...
+PT: Aaah, a Kuroneko foi embora...
+ST: ok
+
+@95 fala id=19 locutor=赤城 alinh=id
+JP: あー、もしかして俺、なんか邪魔しちまった？
+EN: Akagi「Ah-, was I getting in the way of something?」
+HB: Akagi「Ah-, eu estava atrapalhando alguma coisa?」
+ES: 「Ah-, ¿estaba estorbando en algo?」
+PT: Ah, será que eu atrapalhei alguma coisa?
+ST: ok
+
+@96 fala id=10912 locutor=京介 alinh=id
+JP: ったく……もういい
+EN: Kyousuke「Geez... whatever.」
+HB: Kyousuke「Caramba... tanto faz.」
+ES: 「Dios... como sea.」
+PT: Francamente... deixa pra lá.
+ST: ok
+
+@105 fala id=20 locutor=赤城 alinh=id
+JP: ごめんな！
+EN: Akagi「I'm sorry!」
+HB: Akagi「Eu sinto Muito!」
+ES: 「¡Lo siento!」
+PT: Foi mal!
+ST: ok
+
+@106 fala id=10913 locutor=京介 alinh=id
+JP: くっついてくるな暑苦しい！
+EN: Kyousuke「Don't come over here! You're too clingy!」
+HB: Kyousuke「Não venha aqui! Você é muito pegajoso!」
+ES: 「¡No vengas aquí! ¡Eres demasiado pegajoso!」
+PT: Não gruda em mim, que calor!
+ST: ok
+
+@112 fala id=15794 locutor=麻奈実 alinh=id
+JP: あはは。二人って、仲良いよねえ～
+EN: Manami「Ahaha. You two get along so well～」
+HB: Manami「Ahaha. Vocês dois se dão tão bem～」
+ES: 「Ahaha. Ustedes dos se llevan tan bien～」
+PT: Ahaha. Vocês dois se dão bem, né~
+ST: ok
+
+@114 fala id=15795 locutor=麻奈実 alinh=id
+JP: なんだか妬けちゃうな
+EN: Manami「I'm a bit envious.」
+HB: Manami「Estou com um pouco de inveja.」
+ES: 「Estoy un poco envidiosa.」
+PT: Dá até ciúme.
+ST: ok
+
+@115 fala id=10914 locutor=京介 alinh=id
+JP: 冗談でもやめてくれ──こいつにはガチホモの疑いがあるんだよ
+EN: Kyousuke「Don't joke about this... This guy is suspected of＿being a raging homo.」
+HB: Kyousuke「Não brinque com isso... Esse cara é suspeito de＿ser um homossexual furioso.」
+ES: 「No bromees sobre esto... Se sospecha que este tipo es＿un homo furioso.」
+PT: Nem de brincadeira — esse cara tá sob suspeita de ser gay de verdade.
+NT: ガチホモ = gíria crua ('gay de verdade'); a fonte do boato é Sena (fujoshi), irmã do Akagi.
+ST: ok
+
+@121 fala id=21 locutor=赤城 alinh=id
+JP: やれやれ、そんな根も葉もない噂を、どこの誰が流してるんだ？
+EN: Akagi「My my, who did you hear this baseless rumor from?」
+HB: Akagi「Minha nossa, de quem você ouviu esse boato sem＿fundamento?」
+ES: 「Vaya, vaya, ¿de quién escuchaste este rumor sin＿fundamento?」
+PT: Ora, ora, quem é que anda espalhando um boato sem pé nem cabeça desses?
+ST: ok
+
+@122 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「.........」
+HB: Kyousuke「.........」
+ES: 「.........」
+PT: ............
+ST: ok
+
+@123 fala id=10915 locutor=京介 alinh=id
+JP: おまえの妹だ
+EN: Kyousuke「Your sister.」
+HB: Kyousuke「Sua irmã.」
+ES: 「De tu hermana.」
+PT: A sua irmã.
+ST: ok

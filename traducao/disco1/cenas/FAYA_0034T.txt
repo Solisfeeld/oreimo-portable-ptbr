@@ -1,0 +1,287 @@
+# CENA FAYA_0034T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: あやせ編・あやせの人生相談２　夏コミ編
+EN: Ayase Route ・ Ayase's Life Counseling 2 - Summer Comiket Arc
+HB: Rota Ayase ・ Aconselhamento de vida de Ayase 2 - Arco Comiket de verão
+ES: Ruta de Ayase · La Vida Counseling De Ayase 2 - El Arco＿Del Comiket De Verano
+PT: Rota Ayase · O conselho de vida da Ayase 2: Comiket de verão
+ST: ok
+
+@40 narracao id=9498 alinh=id
+JP: し、しまった。つい話しかけちまった
+EN: C-Crap. I unintentionally started talking.
+HB: D-Droga. Comecei a falar sem querer.
+ES: M-Maldición. Empecé a hablar sin querer.
+PT: D-droga. Falei com ela sem querer.
+ST: ok
+
+@41 narracao id=9499 alinh=id
+JP: 『ツーショット会話』で、なんとかごまかさなければ──
+EN: If I don't use this Two-Shot Conversation to cover＿this up...
+HB: Se eu não usar este diálogo Two-Shot＿para encobrir isto...
+ES: Si no uso esta Conversación De Dos Disparos para cubrir esto...
+PT: Tenho que enrolar de algum jeito com a "Conversa a Dois"—
+NT: Metalinguagem (mecânica do jogo).
+ST: ok
+
+@42 fala id=14320 locutor=京介 alinh=id
+JP: え、えーと
+EN: Kyousuke「E-Erm....」
+HB: Kyousuke「E-Erm....」
+ES: 「E-Erm...」
+PT: H-hã...
+ST: ok
+
+@46 fala id=726 locutor=あやせ alinh=id
+JP: ……お、お兄さん……何やってるんですかっ
+EN: Ayase「O-Onii-san, what do you think you're doing?」
+HB: Ayase「O-Onii-san, o que você pensa que está fazendo?」
+ES: 「O-Onii-san, ¿qué crees que estás haciendo?」
+PT: ......O-Onii-san... o que está fazendo?
+ST: ok
+
+@50 fala id=1132 locutor=加奈子 alinh=id
+JP: なに？　あやせのツレぇ？
+EN: Kanako「What? You're with Ayase?」
+HB: Kanako「O que? Você está com Ayase?」
+ES: 「¿Qué? ¿Estás con Ayase?」
+PT: Quê? É acompanhante da Ayase?
+ST: ok
+
+@53 fala id=14321 locutor=京介 alinh=id
+JP: ま、まあな
+EN: Kyousuke「Y-You could say that.」
+HB: Kyousuke「Pode-se dizer que sim.」
+ES: 「S-Se podría decir eso.」
+PT: B-bom, sou.
+NT: @53 e @69: respostas alternativas (ramos).
+ST: ok
+
+@60 fala id=1133 locutor=加奈子 alinh=id
+JP: へー……ふぅ～ん
+EN: Kanako「Huh. Hmm...」
+HB: Kanako「Huh. Hmm...」
+ES: 「Huh. Hmm...」
+PT: Hmm... hmmm.
+ST: ok
+
+@69 fala id=727 locutor=あやせ alinh=id
+JP: う、うん。まあ
+EN: Ayase「Y-Yeah, you could say that.」
+HB: Ayase「S-Sim, pode-se dizer que sim.」
+ES: 「S-Sí, se podría decir eso.」
+PT: É-é. Bom, é.
+ST: ok
+
+@73 fala id=1134 locutor=加奈子 alinh=id
+JP: へー……ふぅ～ん
+EN: Kanako「Huh. Hmm...」
+HB: Kanako「Huh. Hmm...」
+ES: 「Huh. Hmm...」
+PT: Hmm... hmmm.
+ST: ok
+
+@77 fala id=1135 locutor=加奈子 alinh=id
+JP: ……まさかとは思うけど
+EN: Kanako「I doubt it, but...」
+HB: Kanako「Eu duvido, mas...」
+ES: 「Lo dudo, pero...」
+PT: ......Duvido, mas...
+ST: ok
+
+@82 fala id=1136 locutor=加奈子 alinh=id
+JP: ……カレシぃ？
+EN: Kanako「Her boyfriend?」
+HB: Kanako「Seu namorado?」
+ES: 「¿Su novio?」
+PT: ......é namoradoo?
+ST: ok
+
+@88 fala id=14322 locutor=京介 alinh=id
+JP: ま、まあな
+EN: Kyousuke「Y-You could say that.」
+HB: Kyousuke「P-Pode-se dizer que sim.」
+ES: 「S-Se podría decir eso.」
+PT: B-bom, sou.
+NT: reaproveitado de AKYO_0143T@177 (havia 2 versões)
+ST: ok
+
+@94 fala id=1137 locutor=加奈子 alinh=id
+JP: うそっ！？　まじで？
+EN: Kanako「No way! Seriously?!」
+HB: Kanako「Sem chance! Sério?!」
+ES: 「¡No puede ser! ¡¿En serio?!」
+PT: Mentira!? Sério?
+ST: ok
+
+@99 fala id=728 locutor=あやせ alinh=id
+JP: ウソ！！　ウソだから！
+EN: Ayase「No! That's not true!」
+HB: Ayase「Não! Isso não é verdade!」
+ES: 「¡No! ¡Eso no es cierto!」
+PT: Mentira!! É mentira!
+ST: ok
+
+@104 fala id=729 locutor=あやせ alinh=id
+JP: お兄さん！　とんでもないウソ吐かないでください！！
+EN: Ayase「Onii-san, don't blurt out such blatant lies!」
+HB: Ayase「Onii-san, não deixe escapar essas mentiras＿descaradas!」
+ES: 「Onii-san, ¡no sueltes mentiras tan descaradas!」
+PT: Onii-san! Não conte uma mentira dessas!!
+ST: ok
+
+@105 fala id=14323 locutor=京介 alinh=id
+JP: ごめんごめん、ついさ
+EN: Kyousuke「Sorry, I didn't mean to.」
+HB: Kyousuke「Desculpe, eu não queria.」
+ES: 「Perdón, no fue mi intención.」
+PT: Foi mal, foi mal; escapou.
+ST: ok
+
+@108 fala id=730 locutor=あやせ alinh=id
+JP: 全然反省してませんね……！
+EN: Ayase「You're not sorry at all!」
+HB: Ayase「Você não está arrependido de jeito nenhum!」
+ES: 「¡No lo sientes en absoluto!」
+PT: Não está nada arrependido...!
+ST: ok
+
+@114 fala id=731 locutor=あやせ alinh=id
+JP: 加奈子、その、この人はね！
+EN: Ayase「Kanako, you see, he's...」
+HB: Ayase「Kanako, veja, ele é...」
+ES: 「Kanako, verás, él es...」
+PT: Kanako, é que, esta pessoa é...!
+ST: ok
+
+@118 fala id=1138 locutor=加奈子 alinh=id
+JP: や、いーよ説明しなくて。ノロケとか、うぜーし
+EN: Kanako「Nah, no need to explain. Boring lover's talk,＿whatever.」
+HB: Kanako「Não, não precisa explicar. Conversa chata de＿namorados, tanto faz.」
+ES: 「No, no hay necesidad de explicar. Charla aburrida＿de enamorados, lo que sea.」
+PT: Não, nem precisa explicar. Melação de casal é um saco.
+ST: ok
+
+@121 fala id=732 locutor=あやせ alinh=id
+JP: だ、だから違うってば！
+EN: Ayase「I-I said that's not it!」
+HB: Ayase「E-Eu disse que não é isso!」
+ES: 「Y-Yo dije que no es así!」
+PT: J-já disse que não é!
+ST: ok
+
+@123 fala id=1139 locutor=加奈子 alinh=id
+JP: はいはい、はーいはいはいっと。この話しゅーりょー
+EN: Kanako「Yeah yeah, whaaaatever. Enough of this already.」
+HB: Kanako「Sim, sim, seja o que for. Já chega disso.」
+ES: 「Sí sí, lo que sea. Basta ya de esto.」
+PT: Tá, tá, tá, táá. Fim de papo.
+ST: ok
+
+@131 fala id=14324 locutor=京介 alinh=id
+JP: 違う違う。全然違う。彼氏なんかじゃねーよ
+EN: Kyousuke「No, no. You're totally wrong. I'm not her boyfriend.」
+HB: Kyousuke「Não não. Você está totalmente errada.＿Eu não sou o namorado dela.」
+ES: 「No, no. Estás totalmente equivocada. No soy su novio.」
+PT: Não, não. Nada disso. Não sou namorado nenhum.
+ST: ok
+
+@136 fala locutor=あやせ alinh=seq
+JP: ………………
+EN: Ayase「......」
+HB: Ayase「......」
+ES: 「......」
+PT: ..................
+NT: reaproveitado de FAYA_0000A@50
+ST: ok
+
+@140 fala id=1140 locutor=加奈子 alinh=id
+JP: だよな。ぜんぜん釣り合ってねーもん
+EN: Kanako「Thought so. You two don't match at all.」
+HB: Kanako「Pensei isso. Vocês dois não combinam em nada.」
+ES: 「Lo sospechaba. Ustedes dos no combinan para nada.」
+PT: Né. Não combinam nada.
+ST: ok
+
+@141 narracao id=9500 alinh=id
+JP: ほっとけ！
+EN: Leave me alone!
+HB: Me deixe em paz!
+ES: ¡Déjenme en paz!
+PT: Não enche!
+ST: ok
+
+@148 fala id=1141 locutor=加奈子 alinh=id
+JP: ん～………
+EN: Kanako「Hmm...」
+HB: Kanako「Hmm...」
+ES: 「Hmm...」
+PT: Hmmm.........
+ST: ok
+
+@152 fala id=1142 locutor=加奈子 alinh=id
+JP: どっかで見たことあんだよなぁ～
+EN: Kanako「I think I've seen you somewhere before.」
+HB: Kanako「Acho que já te vi em algum lugar antes.」
+ES: 「Creo que te he visto en algún lugar antes.」
+PT: Eu já vi esse cara em algum lugar～
+ST: ok
+
+@159 fala id=1143 locutor=加奈子 alinh=id
+JP: ねぇ、あんたさー。加奈子とどっかで、会ったことね？
+EN: Kanako「Say... Have we met somewhere?」
+HB: Kanako「Diga... Nos encontramos em algum lugar?」
+ES: 「Dime... ¿Nos hemos conocido en algún lugar?」
+PT: Ei, você. A gente já não se conheceu em algum lugar?
+ST: ok
+
+@164 fala id=14325 locutor=京介 alinh=id
+JP: おいおい、覚えてないのかよ
+EN: Kyousuke「Hey now, you don't remember?」
+HB: Kyousuke「Ei, você não se lembra?」
+ES: 「Oye, ¿no lo recuerdas?」
+PT: Ô, você não lembra?
+ST: ok
+
+@165 fala id=14326 locutor=京介 alinh=id
+JP: ほら、これでわかるか？　くそがき
+EN: Kyousuke「Okay, then how about this, you brat?」
+HB: Kyousuke「Ok, então que tal isso, seu pirralho?」
+ES: 「De acuerdo, entonces, ¿qué tal esto, mocosa?」
+PT: Vai, assim você lembra? Pirralha.
+NT: Kyousuke foi 'empresário' da Kanako num episódio do anime/LN (com disfarce).
+ST: ok
+
+@170 narracao id=9501 alinh=id
+JP: このアホ、俺のこと、すっかり忘れてやがる
+EN: What an idiot. She's completely forgotten me.
+HB: Que idiota. Ela me esqueceu completamente.
+ES: Qué idiota. Me ha olvidado por completo.
+PT: Essa tonta esqueceu completamente de mim.
+ST: ok
+
+@171 narracao id=9502 alinh=id
+JP: ここはトボけておくか
+EN: Guess I'll just play dumb then.
+HB: Acho que vou me fazer de bobo então.
+ES: Supongo que me haré el tonto entonces.
+PT: Melhor me fazer de desentendido.
+ST: ok
+
+@172 fala id=14339 locutor=京介 alinh=id
+JP: いや……初対面だと思うぜ
+EN: Kyousuke「Nah, this is the first time.」
+HB: Kyousuke「Não, esta é a primeira vez.」
+ES: 「No, es la primera vez.」
+PT: Não... acho que é a primeira vez.
+ST: ok
+
+@175 fala id=1161 locutor=加奈子 alinh=id
+JP: ふーん……ま、いっか
+EN: Kanako「Hmm... Oh well.」
+HB: Kanako「Hmm... Oh bem.」
+ES: 「Hmm... Oh, bueno.」
+PT: Hmm... bom, deixa pra lá.
+ST: ok

@@ -1,0 +1,668 @@
+# CENA CKUR_0130A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・黒猫の補佐
+EN: Kuroneko Route · Kuroneko's Assistant
+HB: Rota Kuroneko - Assistente de Kuroneko
+ES: Ruta de Kuroneko · La Asistente De Kuroneko
+PT: Rota Kuroneko · Assistente da Kuroneko
+ST: ok
+
+@22 fala id=5070 locutor=黒猫 alinh=id
+JP: フン…………
+EN: Kuroneko「Hmph...」
+HB: Kuroneko「Hmph...」
+ES: 「Hmph...」
+PT: Hmph............
+ST: ok
+
+@24 narracao id=7749 alinh=id
+JP: 気のせいでもなんでもなく、黒猫がこっちを見る目が冷たい……
+EN: I might be imagining it, but Kuroneko seems to be＿staring at me coldly.
+HB: Eu posso estar imaginando, mas Kuroneko parece＿estar me encarando friamente.
+ES: Podría estar imaginándolo, pero Kuroneko parece estar＿mirándome con frialdad.
+PT: Não é impressão: o olhar da Kuroneko pra mim tá frio...
+ST: ok
+
+@25 narracao id=7750 alinh=id
+JP: これは一言、なんか声を掛けておくべきか……？
+EN: Am I supposed to say something here...?
+HB: Devo dizer algo aqui...?
+ES: ¿Se supone que debo decir algo aquí...?
+PT: Será que eu devia dizer alguma coisa...?
+ST: ok
+
+@31 fala id=5071 locutor=黒猫 alinh=id
+JP: はあ……あなたにはがっかりしたけど、ここで目くじらを立てていても仕方の無いこと
+EN: Kuroneko「*sigh*... I am disappointed by you, but getting angry＿at you now is pointless.」
+HB: Kuroneko「*suspiro*... Estou desapontada com você,＿mas ficar com raiva de você agora é inútil.」
+ES: 「*suspiro*... Estoy decepcionada de ti, pero enojarme＿contigo ahora no tiene sentido.」
+PT: Haa... você me decepcionou, mas não adianta me irritar com isso agora.
+ST: ok
+
+@37 fala id=5072 locutor=黒猫 alinh=id
+JP: 時間が無駄にしたくはないわ。作業の説明をしましょう
+EN: Kuroneko「I don't want to waste any time. I'll explain the details＿of this task.」
+HB: Kuroneko「Não quero perder tempo. Vou explicar os detalhes＿desta tarefa.」
+ES: 「No quiero perder tiempo. Te explicaré los detalles de esta＿tarea.」
+PT: Não quero perder tempo. Vou explicar o trabalho.
+ST: ok
+
+@38 fala id=15428 locutor=京介 alinh=id
+JP: お、おう。頼むわ
+EN: Kyousuke「Y-Yes, I'll leave that to you.」
+HB: Kyousuke「S-Sim, vou deixar isso para você.」
+ES: 「S-Sí, te lo dejo a ti.」
+PT: T-tá. Conto com você.
+ST: ok
+
+@39 narracao id=7751 alinh=id
+JP: ……なんとか機嫌を直してくれたみたいだな
+EN: ....Somehow, it seems her good mood has returned.
+HB: ...De alguma forma, parece que seu bom humor＿voltou.
+ES: ....De algún modo, parece que su buen humor ha regresado.
+PT: ......Parece que ela desfez a cara feia, de algum jeito.
+ST: ok
+
+@41 fala id=15429 locutor=京介 alinh=id
+JP: 黒猫、悪かったよ。俺はおまえの手伝いをしに来た。それだけだ
+EN: Kyousuke「Kuroneko, I'm sorry. I only came to help you.」
+HB: Kyousuke「Kuroneko, me desculpe. Eu só vim para te ajudar.」
+ES: 「Kuroneko, lo siento. Solo vine a ayudarte.」
+PT: Kuroneko, foi mal. Eu vim ajudar você. Só isso.
+ST: ok
+
+@42 fala id=15430 locutor=京介 alinh=id
+JP: だから機嫌治してくれねーか？　な？
+EN: Kyousuke「So please cheer up a little, okay?」
+HB: Kyousuke「Então, por favor, anime-se um pouco.」
+ES: 「Así que por favor anímate un poco, ¿de acuerdo?」
+PT: Então desfaz essa cara, vai? Tá?
+ST: ok
+
+@48 fala id=5073 locutor=黒猫 alinh=id
+JP: ……本当に仕方の無い人ね
+EN: Kuroneko「You're really hopeless...」
+HB: Kuroneko「Você é realmente sem esperança...」
+ES: 「Eres realmente desesperanzador...」
+PT: ......Você não tem jeito mesmo.
+ST: ok
+
+@54 fala id=5074 locutor=黒猫 alinh=id
+JP: でも、いいわ。ここで言い合っていても時間の無駄だし、今のことは忘れてあげる
+EN: Kuroneko「But it's fine. It's only wasting time if we were to chat＿idly here, so let's forget about what just happened.」
+HB: Kuroneko「Mas está tudo bem. Só estamos perdendo tempo se＿conversarmos ociosamente aqui, então vamos＿esquecer o que acabou de acontecer.」
+ES: 「Pero está bien. Solo estamos perdiendo tiempo＿si charláramos aquí, así que olvidémonos de lo que acaba＿de pasar.」
+PT: Mas tudo bem. Discutir aqui é perda de tempo, então vou esquecer o que houve.
+ST: ok
+
+@58 fala id=4550 locutor=黒猫 alinh=id
+JP: さて、手伝うと言ったからには、さっそく働いてもらうわ
+EN: Kuroneko「Well then, since you said you're going to help out,＿let's hurry and get some work done.」
+HB: Kuroneko「Bem, então, já que você disse que vai ajudar,＿vamos nos apressar e fazer algum trabalho.」
+ES: 「Bueno entonces, ya que dijiste que vas a ayudar,＿apurémonos y hagamos algo de trabajo.」
+PT: Bem, já que disse que vai ajudar, vai começar a trabalhar agora mesmo.
+ST: ok
+
+@59 fala id=4551 locutor=黒猫 alinh=id
+JP: でも、完全に素人のあなたにできることは、実はあまりないの
+EN: Kuroneko「However, there isn't anything you, a complete＿novice, can help out with.」
+HB: Kuroneko「Entretanto, não há nada em que você,＿um completo novato, possa ajudar.」
+ES: 「Sin embargo, no hay nada en lo que tú, un completo＿novato, puedas ayudar.」
+PT: Mas, na verdade, não há muito que você, um completo amador, possa fazer.
+ST: ok
+
+@60 fala id=11550 locutor=京介 alinh=id
+JP: …………え、そうなの？
+EN: Kyousuke「...Eh, is that so?」
+HB: Kyousuke「...Eh, é mesmo?」
+ES: 「...¿Eh, en serio?」
+PT: ............Hã, sério?
+ST: ok
+
+@71 fala id=4552 locutor=黒猫 alinh=id
+JP: あなた、マンガの創作について、どこまで知っているのかしら？
+EN: Kuroneko「How much do you know about the creation of＿manga?」
+HB: Kuroneko「Quanto você sabe sobre a criação de mangá?」
+ES: 「¿Cuánto sabes sobre la creación de manga?」
+PT: O que você sabe sobre criação de mangá?
+ST: ok
+
+@72 fala id=11551 locutor=京介 alinh=id
+JP: ぶっちゃけ、なんにも知らねえ
+EN: Kyousuke「Honestly, pretty much nothing at all.」
+HB: Kyousuke「Honestamente, praticamente nada.」
+ES: 「Honestamente, casi nada en absoluto.」
+PT: Sinceramente? Nada.
+ST: ok
+
+@74 fala id=4553 locutor=黒猫 alinh=id
+JP: そう……なら、基本的なことから解説しましょうか
+EN: Kuroneko「I see... If so, I'll start from the basics.」
+HB: Kuroneko「Entendo... Se sim, vou começar do básico.」
+ES: 「Ya veo... Si es así, empezaré desde lo básico.」
+PT: Entendo... então vou explicar do básico.
+ST: ok
+
+@76 narracao id=7753 alinh=id
+JP: ──こうして、黒猫による超初級、即席アシスタント用同人マンガ創作活動講座が始まった
+EN: And like that, my total beginner lecture on being a＿doujin assistant began.
+HB: E assim começou minha palestra de iniciante total＿sobre ser um assistente de doujin.
+ES: Y así, comenzó mi conferencia de principiante total sobre ser＿asistente de doujin.
+PT: —E assim começou o curso relâmpago de produção de mangá doujin para assistentes, nível superiniciante, ministrado pela Kuroneko.
+ST: ok
+
+@80 fala id=4554 locutor=黒猫 alinh=id
+JP: マンガを創る、ということを段階的に分けると、３つの段階に分けられるの
+EN: Kuroneko「There are three phases during the creation of＿manga if we were to divide it accordingly.」
+HB: Kuroneko「Há três fases durante a criação de manga,＿se a dividíssemos de acordo.」
+ES: 「Hay tres fases durante la creación de manga si la dividimos＿de manera correspondiente.」
+PT: Dividindo a criação de mangá em etapas, dá para separar em três.
+ST: ok
+
+@81 fala id=4555 locutor=黒猫 alinh=id
+JP: まずはプロット。これは、話を創る、というカテゴリーに分けられるのなら、どのジャンルでも同じね。小説でも映画でも、変わらないわ
+EN: Kuroneko「First, the plot. This refers to creating a type of＿story, whatever the genre or category. It's the same＿for a novel and movie as well.」
+HB: Kuroneko「Primeiro, o enredo. Isso se refere à criação de uma＿história, seja qual for o gênero ou categoria.＿É o mesmo para uma novel e um filme também.」
+ES: 「Primero, la trama. Esto se refiere a crear un tipo de historia,＿sea cual sea el género o la categoría. Es lo mismo para＿una novela y una película también.」
+PT: Primeiro, o enredo. Isso é igual em qualquer gênero que se enquadre em "criar uma história". Romance, filme, tanto faz.
+ST: ok
+
+@82 fala id=4556 locutor=黒猫 alinh=id
+JP: マンガでも同じ。文章だけで、話のあらすじを決めるの。プロでも、この段階までを創って、原作として活動してる人もいるわ
+EN: Kuroneko「Even the same goes for manga. We just need to＿write down the outline of the story. Even among＿professionals, there are people who only work on」
+EN: Kuroneko「this to bring out original works.」
+HB: Kuroneko「O mesmo vale para o mangá. Só precisamos escrever o＿esboço da história. Mesmo entre os profissionais,＿há pessoas que só trabalham」
+HB: Kuroneko「nisto para trazer à tona obras originais.」
+ES: 「Incluso lo mismo va para el manga. Solo necesitamos＿escribir el esquema de la historia. Incluso entre profesionales,＿hay personas que solo trabajan en」
+ES: 「esto para sacar a la luz obras originales.」
+PT: No mangá também: define-se a sinopse só com texto. Mesmo entre profissionais, há quem trabalhe só até aí, como roteirista.
+ST: ok
+
+@83 fala id=4557 locutor=黒猫 alinh=id
+JP: その次が、ネームと呼ばれるもの。この段階から、マンガ独特になっていくわね。簡単に言えば、マンガの下書きみたいなものよ
+EN: Kuroneko「Up next is the storyboard. From this phase＿onwards, it's something only manga has. In simpler＿terms, it means to draw a rough copy.」
+HB: Kuroneko「A seguir é o storyboard. A partir desta fase,＿é algo que só o mangá tem. Em termos mais simples,＿significa desenhar uma cópia aproximada.」
+ES: 「Lo siguiente es el storyboard. A partir de esta fase, es algo＿que solo tiene el manga. En términos más simples, significa＿dibujar un boceto aproximado.」
+PT: Depois vem o que se chama de "name". Daqui em diante, é algo próprio do mangá. Em resumo, é tipo um rascunho do mangá.
+NT: ネーム = 'name' (rascunho/storyboard do mangá, termo técnico).
+ST: ok
+
+@84 fala id=4558 locutor=黒猫 alinh=id
+JP: コマ割りとか、人物の位置とかを決めていくの。ここまでやって、原作とする人もいるわね
+EN: Kuroneko「Deciding the panel layout and character positions＿for example. There are also people who only work＿specifically on this phase of the creation.」
+HB: Kuroneko「Decidir o layout do painel e as posições dos＿personagens, por exemplo. Há também pessoas que só＿trabalham especificamente nesta fase da criação.」
+ES: 「Decidir el diseño de los paneles y las posiciones de＿los personajes, por ejemplo. También hay personas que solo＿trabajan específicamente en esta fase de la creación.」
+PT: Define-se a divisão dos quadros, a posição dos personagens. Também há quem trabalhe como roteirista até essa etapa.
+ST: ok
+
+@90 fala id=4559 locutor=黒猫 alinh=id
+JP: ま、色々言ったけど、はっきり言ってこの辺りのことは知らなくていいわ。アシスタントには、まったく関係のないことだから
+EN: Kuroneko「Well, even though I said quite a bit, it doesn't matter＿if you don't get it. These things have no relation to＿an assistant's job.」
+HB: Kuroneko「Bem, embora eu tenha falado bastante, não importa＿se você não entendeu. Essas coisas não têm relação＿com o trabalho de um assistente.」
+ES: 「Bueno, aunque dije bastante, no importa si no lo entiendes.＿Estas cosas no tienen relación con el trabajo de＿un asistente.」
+PT: Bem, falei bastante, mas, sendo direta, você não precisa saber disso. Não tem nada a ver com o trabalho de assistente.
+ST: ok
+
+@91 fala id=11552 locutor=京介 alinh=id
+JP: さいですか……
+EN: Kyousuke「Is that so...」
+HB: Kyousuke「É mesmo...」
+ES: 「¿En serio...」
+PT: Ah, é...
+ST: ok
+
+@93 fala id=4560 locutor=黒猫 alinh=id
+JP: だけど、マンガを創る、という工程においては、とても重要なことなのよ。だから一応知識として知っておきなさい
+EN: Kuroneko「However, this is essential for the process of＿creating a manga. That's why it's required of you to＿know this.」
+HB: Kuroneko「No entanto, isso é essencial para o processo de＿criação de um mangá. É por isso que é necessário＿que você saiba disso.」
+ES: 「Sin embargo, esto es esencial para el proceso de crear＿un manga. Por eso se requiere que lo sepas.」
+PT: Mas, no processo de criação de um mangá, é algo muito importante. Por isso, guarde pelo menos como conhecimento.
+ST: ok
+
+@99 fala id=4561 locutor=黒猫 alinh=id
+JP: そして、最後になるのが原稿。あなたの作業は、ここの仕上げにあたる部分ね
+EN: Kuroneko「Finally, the last phase is the manuscript. Your work,＿is to do the final touching up on it.」
+HB: Kuroneko「Finalmente, a última fase é o manuscrito.＿Seu trabalho é fazer o retoque final nele.」
+ES: 「Finalmente, la última fase es el manuscrito. Tu trabajo, es＿hacer el toque final en él.」
+PT: E, por último, vem o original. O seu trabalho corresponde à parte de acabamento.
+ST: ok
+
+@101 fala id=4562 locutor=黒猫 alinh=id
+JP: さすがのあなたでも、『ベタ』ぐらいの単語は知ってるわよね？
+EN: Kuroneko「Even if it's you, I believe you should at least know＿what 'fill in the colors' means, right?」
+HB: Kuroneko「Mesmo que seja você, acredito que deveria ao menos＿saber o que significa "preencher as cores", certo?」
+ES: 「Incluso para ti, creo que deberías saber al menos qué＿significa 'rellenar los colores', ¿verdad?」
+PT: Até você deve conhecer a palavra "beta", não?
+NT: ベタ = 'beta' (preenchimento de preto).
+ST: ok
+
+@102 fala id=11553 locutor=京介 alinh=id
+JP: おう。たしか、黒く塗りつぶすこと、だよな？　髪とか、服とかの……
+EN: Kyousuke「Yeah. That means inking, right? For the hair and＿clothing...」
+HB: Kyousuke「Sim. Isso significa tinta, certo? Pelo cabelo e＿roupas...」
+ES: 「Sí. ¿Eso significa entintar, verdad?＿Para el cabello y la ropa...」
+PT: Conheço. É pintar de preto, né? Cabelo, roupa...
+ST: ok
+
+@104 fala id=4563 locutor=黒猫 alinh=id
+JP: その通り。あなたには基本的に、この作業をしてもらうことになるわ
+EN: Kuroneko「That's it. This is basically the work that you'll be＿doing.」
+HB: Kuroneko「É isso aí. Este é basicamente o trabalho que você＿estará fazendo.」
+ES: 「Eso es. Básicamente, ese es el trabajo que harás.」
+PT: Exatamente. Basicamente, é esse o trabalho que você vai fazer.
+ST: ok
+
+@105 fala id=11554 locutor=京介 alinh=id
+JP: つっても俺、ろくに筆なんて触ったこと無いんだけど……大丈夫なのか？
+EN: Kyousuke「However, I never used a pen to draw before... is that＿all right?」
+HB: Kyousuke「No entanto, nunca usei uma caneta para desenhar＿antes... tudo bem?」
+ES: 「Sin embargo, nunca usé un lápiz para dibujar antes... ¿está＿bien?」
+PT: Só que eu mal mexi num pincel na vida... vai dar certo?
+ST: ok
+
+@111 fala id=4564 locutor=黒猫 alinh=id
+JP: ふふ……一時代前までなら、大問題だったのだけれども、ね
+EN: Kuroneko「Hehe... If this were the past, that would certainly be＿a big problem.」
+HB: Kuroneko「Hehe... Se isso fosse passado, certamente seria＿um grande problema.」
+ES: 「Jeje... Si esto fuera el pasado, ciertamente sería un gran＿problema.」
+PT: Fufu... até uma época atrás, seria um grande problema, sabe.
+ST: ok
+
+@117 fala id=4565 locutor=黒猫 alinh=id
+JP: 今ではパソコンでマンガを描けるようになったから。あなたにやってもらう程度の作業なら、腕なんてなくても問題ないわ
+EN: Kuroneko「But nowadays, it's possible to use the computer to＿draw manga. Even with your lack of skill, completing＿this won't be a problem.」
+HB: Kuroneko「Mas hoje em dia é possível usar o computador para＿desenhar mangá. Mesmo com sua falta de habilidade,＿concluir isso não será um problema.」
+ES: 「Pero hoy en día, es posible usar la computadora＿para dibujar manga. Incluso con tu falta de habilidad, completar＿esto no será un problema.」
+PT: Mas hoje dá para desenhar mangá no computador. Para o trabalho que você vai fazer, não precisa ter talento.
+ST: ok
+
+@118 fala id=11555 locutor=京介 alinh=id
+JP: そ、そうなのか……すっげぇな……
+EN: Kyousuke「I-Is that so... Incredible...」
+HB: Kyousuke「É mesmo... Incrível...」
+ES: 「¿E-Es así... Increíble...」
+PT: É-é mesmo... que incrível...
+ST: ok
+
+@119 fala id=4566 locutor=黒猫 alinh=id
+JP: というよりも、あなたでもできることがあるから、頼んだのよ
+EN: Kuroneko「Speaking of which, I'll be counting on you for the＿things you can do.」
+HB: Kuroneko「Falando nisso, eu estarei contando com você para＿as coisas que você pode fazer.」
+ES: 「Hablando de eso, contaré contigo para las cosas＿que puedas hacer.」
+PT: Aliás, foi justamente por haver algo que até você pode fazer que eu pedi.
+ST: ok
+
+@121 fala id=4567 locutor=黒猫 alinh=id
+JP: まずは基本的な使い方を知ることね。予定としては、今日のところはそれだけで十分
+EN: Kuroneko「First you must understand the basics of using it.＿We should be able to complete that by today if it＿goes according to plan.」
+HB: Kuroneko「Primeiro você deve entender o básico do seu uso.＿Devemos ser capazes de completá-lo até hoje se tudo＿correr de acordo com o planejado.」
+ES: 「Primero debes entender lo básico de usarla. Deberíamos＿poder completar eso hoy si todo sale según lo planeado.」
+PT: Primeiro, aprenda o uso básico. Pelo planejado, por hoje, isso basta.
+ST: ok
+
+@122 fala id=11556 locutor=京介 alinh=id
+JP: は？　それだけでいいのか？
+EN: Kyousuke「Huh? Is it okay doing just that?」
+HB: Kyousuke「Hã? Tudo bem fazer apenas isso?」
+ES: 「¿Huh? ¿Está bien haciendo solo eso?」
+PT: Hã? Só isso?
+ST: ok
+
+@128 fala id=4568 locutor=黒猫 alinh=id
+JP: 無理に作業を始めて失敗をするよりは、基本を覚えてミスをするなと言っているの。わかるかしら？
+EN: Kuroneko「Compared to failing immediately by working on＿impossible tasks, it's better to grasp the basics and＿avoid errors. Understand?」
+HB: Kuroneko「Comparado ao fracasso imediato ao trabalhar em＿tarefas impossíveis, é melhor entender o básico e＿evitar erros. Entende?」
+ES: 「En comparación con fallar de inmediato al trabajar en tareas＿imposibles, es mejor dominar lo básico y evitar errores.＿¿Entiendes?」
+PT: Estou dizendo que, em vez de começar à força e errar, é melhor aprender o básico e não cometer erros. Entendeu?
+ST: ok
+
+@129 fala id=11557 locutor=京介 alinh=id
+JP: う、その通りだな……
+EN: Kyousuke「T-That's true...」
+HB: Kyousuke「É verdade...」
+ES: 「E-Es verdad...」
+PT: Urgh, é verdade...
+ST: ok
+
+@135 fala id=4569 locutor=黒猫 alinh=id
+JP: といっても、パソコン作業でのミスなんて、ほんの２種類しかないわ
+EN: Kuroneko「That said, there are two types of errors that one＿can make while working on the computer.」
+HB: Kuroneko「Dito isto, existem dois tipos de erros que podem＿ser cometidos enquanto se trabalha no computador.」
+ES: 「Dicho esto, hay dos tipos de errores que uno puede＿cometer al trabajar en la computadora.」
+PT: Se bem que, no trabalho no computador, só há dois tipos de erro.
+ST: ok
+
+@136 fala id=4570 locutor=黒猫 alinh=id
+JP: 間違ってデータを削除してしまうことと、失敗したデータを上書きしてしまうこと。この２つだけ
+EN: Kuroneko「Deleting the wrong files, as well as overwriting the＿original backup copy. These are the two.」
+HB: Kuroneko「Apagar os arquivos errados, bem como sobrescrever＿a cópia de segurança original. Estes são os dois.」
+ES: 「Borrar los archivos equivocados, así como sobrescribir＿la copia de respaldo original. Esos son los dos.」
+PT: Apagar dados por engano e sobrescrever com dados errados. Só esses dois.
+ST: ok
+
+@137 fala id=11558 locutor=京介 alinh=id
+JP: なるほど。シンプルなミスだけど、厄介っつーことか
+EN: Kyousuke「I get it. Although they are simple errors, it would be＿very troublesome if they occur.」
+HB: Kyousuke「Entendo. Embora sejam erros simples, seria muito＿problemático se ocorressem.」
+ES: 「Lo entiendo. Aunque son errores simples, sería muy＿problemático si ocurrieran.」
+PT: Entendi. São erros simples, mas dão trabalho.
+ST: ok
+
+@139 fala id=4571 locutor=黒猫 alinh=id
+JP: そうよ。その上、慣れないと起こしやすいミスなのよ
+EN: Kuroneko「That's right. Furthermore, all kinds of mistakes will＿appear if one isn't used to it.」
+HB: Kuroneko「Isso mesmo. Além disso, todos os tipos de erros＿aparecerão se a pessoa não estiver acostumada.」
+ES: 「Es verdad. Además, todo tipo de errores aparecerán si uno＿no está acostumbrado.」
+PT: Isso. E, sem prática, são erros fáceis de cometer.
+ST: ok
+
+@141 fala id=4572 locutor=黒猫 alinh=id
+JP: 回避するためには、こまめにデータを保存するしかないわ。だからその辺りの感覚を掴むまで、慣れなさい
+EN: Kuroneko「For the sake of avoiding that, one must have the＿habit of frequently making backups. That's why＿before you do anything else, please get used to it.」
+HB: Kuroneko「Para evitar isso, é preciso ter o hábito de fazer＿backups frequentemente. É por isso que, antes de＿fazer qualquer outra coisa, por favor, acostume-se.」
+ES: 「Para evitar eso, uno debe tener el hábito de hacer respaldos＿con frecuencia. Por eso, antes de que hagas cualquier otra＿cosa, por favor acostúmbrate a ello.」
+PT: Para evitar, o único jeito é salvar os dados com frequência. Por isso, acostume-se até pegar o jeito.
+ST: ok
+
+@142 fala id=11559 locutor=京介 alinh=id
+JP: ……了解
+EN: Kyousuke「...Understood.」
+HB: Kyousuke「...Entendido.」
+ES: 「...Entendido.」
+PT: ......Entendido.
+ST: ok
+
+@143 fala id=11560 locutor=京介 alinh=id
+JP: しっかし……これでも、手伝いのつもりできたんだけどよ……俺って、単におまえの足、引っ張ってるんじゃねえの？
+EN: Kyousuke「But... even though I said I was going to help you...＿Wouldn't I just drag you down?」
+HB: Kyousuke「Mas... apesar de eu ter dito que ia ajudá-la...＿Eu não iria apenas te arrastar para baixo?」
+ES: 「Pero... aunque dije que te iba＿a ayudar... ¿No te estorbaría?」
+PT: Mas... eu vim pra ajudar... será que eu não tô só te atrapalhando?
+ST: ok
+
+@149 fala id=4573 locutor=黒猫 alinh=id
+JP: 少しぐらい足を引っ張られるのは元から計算の内だから、安心していいわ
+EN: Kuroneko「It's within my calculations that there are bound to＿be some accidents, so rest assured.」
+HB: Kuroneko「Está dentro dos meus cálculos que é certo que＿haverá alguns acidentes, portanto, fique tranquilo.」
+ES: 「Está dentro de mis cálculos que habrá algunos accidentes,＿así que tranquilo.」
+PT: Um pouco de atraso já estava nos meus cálculos desde o início, pode ficar tranquilo.
+ST: ok
+
+@151 fala id=4574 locutor=黒猫 alinh=id
+JP: それに……一人と二人では、まったく違うのよ
+EN: Kuroneko「Working alone and working with someone are two＿completely different things...」
+HB: Kuroneko「Trabalhar sozinho e trabalhar com alguém são＿duas coisas completamente diferentes...」
+ES: 「Trabajar solo y trabajar con alguien son dos cosas＿completamente diferentes...」
+PT: Além disso... um e dois são coisas completamente diferentes.
+ST: ok
+
+@152 fala id=11561 locutor=京介 alinh=id
+JP: ……黒猫？
+EN: Kyousuke「...Kuroneko?」
+HB: Kyousuke「...Kuroneko?」
+ES: 「...¿Kuroneko?」
+PT: ......Kuroneko?
+ST: ok
+
+@154 fala id=4575 locutor=黒猫 alinh=id
+JP: 孤独というのは、簡単に人の心《を蝕ん：　むしば　》でしまうわ。だけど心を寄り添わせることができれば、二でしかない力は十にも百にも、千すらも超える
+EN: Kuroneko「Solitude eats at one's spirit... But if someone＿manage to draw someone close to them, then＿together, their power grows exponentially!」
+HB: Kuroneko「A solidão corrói o espírito... Mas se alguém＿consegue atrair alguém para perto deles, então,＿juntos, seu poder cresce exponencialmente!」
+ES: 「La soledad corroe el espíritu... Pero si alguien logra acercar＿a alguien, entonces juntos, ¡su poder crece＿exponencialmente!」
+PT: A solidão corrói o coração das pessoas com facilidade. Mas, se os corações conseguem se aproximar, uma força que seria apenas dois passa de dez, de cem, até de mil.
+ST: ok
+
+@155 fala id=4576 locutor=黒猫 alinh=id
+JP: その力は、この世の法則ですら乗り越えて神話となる。あなたも知っているはずよ、通わせる心が生み出した多くの伝説を……
+EN: Kuroneko「This power exceeds the boundaries of this world＿and becomes a legend! You should be aware of it＿too, the many legends born by connected hearts...」
+HB: Kuroneko「Este poder ultrapassa os limites deste mundo e se＿torna uma lenda! Você também deve estar ciente disso,＿das muitas lendas nascidas de corações conectados...」
+ES: 「¡Este poder excede los límites de este mundo y se convierte＿en una leyenda! Deberías ser consciente de ello también,＿las muchas leyendas nacidas de corazones conectados...」
+PT: Essa força supera até as leis do mundo e vira mito. Você deve conhecer as muitas lendas nascidas de corações que se comunicam...
+ST: ok
+
+@156 fala id=11562 locutor=京介 alinh=id
+JP: お、おーい、黒猫ー。戻ってこーい
+EN: Kyousuke「H-Hey～, Kuroneko～. Snap out of it～.」
+HB: Kyousuke「E-Ei～, Kuroneko～. Saia dessa～.」
+ES: 「O-Oye～, Kuroneko～. Vuelve en sí～.」
+PT: E-eei, Kuroneko. Volta pra Terra.
+ST: ok
+
+@162 fala id=4577 locutor=黒猫 alinh=id
+JP: 残念だわ。あなたには、理解できなかったようね
+EN: Kuroneko「What a pity, it seems like you couldn't comprehend＿that.」
+HB: Kuroneko「Que pena, parece que você não conseguiu＿compreender isso.」
+ES: 「Qué lástima, parece que no pudiste comprender eso.」
+PT: Lamentável. Parece que você não conseguiu compreender.
+ST: ok
+
+@163 fala id=11563 locutor=京介 alinh=id
+JP: ああ、悪いな……
+EN: Kyousuke「Y-Yeah, sorry about that.」
+HB: Kyousuke「S-Sim, desculpe por isso.」
+ES: 「S-Sí, lo siento por eso.」
+PT: É, foi mal...
+ST: ok
+
+@169 fala id=4578 locutor=黒猫 alinh=id
+JP: ふっ、まあいいわ。私もね、最近学んだのよ。部活に入って、色々とね……
+EN: Kuroneko「Heh, that's fine. I've been learning a lot lately too.＿All kinds of things after joining the club...」
+HB: Kuroneko「Heh, tudo bem. Eu tenho aprendido muito ultimamente＿também. Todos os tipos de coisas depois de ingressar＿no clube...」
+ES: 「Jeh, está bien. Últimamente también he estado aprendiendo＿mucho. Todo tipo de cosas después de unirme al club...」
+PT: Hmph, tudo bem. Eu também aprendi, ultimamente. Entrando no clube, muitas coisas...
+ST: ok
+
+@170 fala id=11564 locutor=京介 alinh=id
+JP: そうか……色々と、ね
+EN: Kyousuke「Oh really... all kinds of things, huh.」
+HB: Kyousuke「Ah realmente... todo tipo de coisas, huh.」
+ES: 「¿Ah en serio... todo tipo de cosas, eh.」
+PT: Ah, é... muitas coisas, é.
+ST: ok
+
+@176 fala id=4579 locutor=黒猫 alinh=id
+JP: ええ、色々と
+EN: Kuroneko「Yes, all kinds.」
+HB: Kuroneko「Sim, todos os tipos.」
+ES: 「Sí, todo tipo.」
+PT: Sim, muitas coisas.
+ST: ok
+
+@177 narracao id=7754 alinh=id
+JP: 今まで見てきた黒猫の高校生活。そして、創作活動に対して、黒猫が見せた意地……
+EN: I've been seeing Kuroneko at school, but now I can＿see her obstinacy when it comes to creation...
+HB: Tenho visto Kuroneko na escola, mas agora posso ver＿sua obstinação quando se trata de criação...
+ES: He estado viendo a Kuroneko en la escuela, pero ahora puedo＿ver su obstinación cuando se trata de la creación...
+PT: A vida colegial da Kuroneko que eu vi até agora. E a teimosia que ela mostrou na criação...
+ST: ok
+
+@178 narracao id=7755 alinh=id
+JP: それって、桐乃に見せ付けるための物だったのかもしれねーけどよ……ちゃんと、大きな収穫があったんだよな
+EN: Maybe it's something she plans on showing＿Kirino... I learned a lot today.
+HB: Talvez seja algo que ela planeja mostrar a Kirino...＿Aprendi muito hoje.
+ES: Quizás sea algo que planea mostrarle a Kirino... Aprendí＿mucho hoy.
+PT: talvez tudo isso fosse pra esfregar na cara da Kirino... mas ela colheu muita coisa, de verdade.
+NT: EN errou; JP: ela teve uma grande colheita (aprendizado).
+ST: ok
+
+@179 fala id=11565 locutor=京介 alinh=id
+JP: そういや、俺がパソコン借りている間、おまえはどうするんだ？
+EN: Kyousuke「By the way, what are you going to do if I were to＿borrow your computer?」
+HB: Kyousuke「A propósito, o que você faria se eu pegasse seu＿computador emprestado?」
+ES: 「Por cierto, ¿qué vas a hacer si yo usara tu computadora?」
+PT: Falando nisso, enquanto eu uso o computador, você vai fazer o quê?
+ST: ok
+
+@185 fala id=4580 locutor=黒猫 alinh=id
+JP: パソコンを使わない作業をするつもりだけれど？　プロットやネームなら、紙でやっても変わりはないもの
+EN: Kuroneko「Of course I'll be doing work that doesn't require a＿computer. Things like plot and storyboarding can＿be done on paper.」
+HB: Kuroneko「Claro que estarei fazendo um trabalho que não＿requer um computador. Coisas como enredo＿e storyboard podem ser feitas no papel.」
+ES: 「Por supuesto haré trabajo que no requiera computadora.＿Cosas como la trama y el storyboard se pueden hacer＿en papel.」
+PT: Pretendo fazer o trabalho que não usa computador. Enredo e name, dá no mesmo fazer no papel.
+ST: ok
+
+@186 fala id=11566 locutor=京介 alinh=id
+JP: でもよ、それが終わったら……
+EN: Kyousuke「But, when those are done...」
+HB: Kyousuke「Mas, quando isso acabar...」
+ES: 「Pero, cuando esas estén hechas...」
+PT: Mas, quando isso acabar...
+ST: ok
+
+@192 fala id=4581 locutor=黒猫 alinh=id
+JP: そうね……そこまでいったら、あなたはお払い箱かしら？
+EN: Kuroneko「Let's see... I guess I'll fire you when we get to that＿point?」
+HB: Kuroneko「Vejamos... Acho que vou demiti-lo quando＿chegarmos a esse ponto?」
+ES: 「Veamos... Supongo que te despediré cuando lleguemos＿a ese punto?」
+PT: Pois é... quando chegar lá, você será dispensado?
+ST: ok
+
+@193 fala id=11567 locutor=京介 alinh=id
+JP: おいおい、忙しいときに手伝えなきゃ、意味ねえじゃん
+EN: Kyousuke「Hey hey, it's meaningless if I'm not helping out when＿you're busy.」
+HB: Kyousuke「Ei, não faz sentido se eu não estiver ajudando＿quando você está ocupada.」
+ES: 「Oye oye, no tiene sentido si no estoy ayudando cuando＿estás ocupada.」
+PT: Ei, ei, se eu não puder ajudar na hora do aperto, não faz sentido.
+ST: ok
+
+@194 narracao id=7756 alinh=id
+JP: 俺だって、一度はおまえたちの修羅場を近くで見てるんだ。猫の手だって借りたいって、本当に思っちまう状況なんだろ？
+EN: I've seen this crunch time while you were working＿before once. Could it be that it's like this when＿you're really busy?
+HB: Eu já vi este tempo de crise enquanto você estava＿trabalhando uma vez. Pode ser que seja assim quando＿você está realmente ocupada?
+ES: He visto este momento de presión mientras trabajabas antes,＿una vez. ¿Podría ser que sea así cuando estás realmente＿ocupada?
+PT: Eu já vi o sufoco de vocês de perto uma vez. É aquela situação em que dá vontade de pedir ajuda até pro gato, né?
+NT: 猫の手も借りたい = tão ocupado que pediria ajuda até a um gato (trocadilho com Kuroneko).
+ST: ok
+
+@195 fala id=11568 locutor=京介 alinh=id
+JP: あー、しょうがねえ。こうなったら……
+EN: Kyousuke「Ah, guess there's no helping it. In that case...」
+HB: Kyousuke「Ah, acho que não há como evitar. Nesse caso...」
+ES: 「Ah, supongo que no hay remedio. En ese caso...」
+PT: Ah, fazer o quê. Então...
+ST: ok
+
+@201 fala id=4582 locutor=黒猫 alinh=id
+JP: あなたの妹に借りるつもり？
+EN: Kuroneko「You're thinking of borrowing from your sister?」
+HB: Kuroneko「Você está pensando em pedir emprestado à sua irmã?」
+ES: 「¿Estás pensando en pedirle prestada a tu hermana?」
+PT: Pretende pedir emprestado à sua irmã?
+ST: ok
+
+@202 fala id=11569 locutor=京介 alinh=id
+JP: ……なんでわかったんだ？
+EN: Kyousuke「...How did you know that?」
+HB: Kyousuke「...Como você sabia disso?」
+ES: 「...¿Cómo lo supiste?」
+PT: ......Como você sabia?
+ST: ok
+
+@208 fala id=4583 locutor=黒猫 alinh=id
+JP: あなたの考えることくらい、お見通し
+EN: Kuroneko「I can easily see through your train of thought.」
+HB: Kuroneko「Eu posso ver facilmente através de sua linha de＿pensamento.」
+ES: 「Puedo ver a través de tu línea de pensamiento fácilmente.」
+PT: O que você pensa, eu enxergo de longe.
+ST: ok
+
+@209 fala id=11570 locutor=京介 alinh=id
+JP: そっか
+EN: Kyousuke「Is that so.」
+HB: Kyousuke「É isso mesmo.」
+ES: 「¿En serio.」
+PT: Ah, é.
+ST: ok
+
+@215 fala id=4584 locutor=黒猫 alinh=id
+JP: 釘を刺しておくけれど、くれぐれもあの女に、余計なことを口走らないで頂戴
+EN: Kuroneko「I'll warn you first, you better not divulge too much＿information to that woman.」
+HB: Kuroneko「Vou avisá-lo primeiro, é melhor você não divulgar＿muita informação para aquela mulher.」
+ES: 「Te advertiré primero, será mejor que no reveles demasiada＿información a esa mujer.」
+PT: Vou avisar: de jeito nenhum solte algo desnecessário para aquela mulher.
+ST: ok
+
+@216 fala id=11571 locutor=京介 alinh=id
+JP: 何を口走るって？
+EN: Kyousuke「Divulge what information?」
+HB: Kyousuke「Divulgar quais informações?」
+ES: 「¿Revelar qué información?」
+PT: Soltar o quê?
+ST: ok
+
+@217 fala id=4585 locutor=黒猫 alinh=id
+JP: あなたが私の家に来ていることよ
+EN: Kuroneko「About you coming to my house.」
+HB: Kuroneko「Sobre você vir à minha casa.」
+ES: 「Sobre que vienes a mi casa.」
+PT: Que você está vindo à minha casa.
+ST: ok
+
+@218 fala id=11572 locutor=京介 alinh=id
+JP: 桐乃に言っちゃまずいの？
+EN: Kyousuke「Is there a problem telling that to Kirino?」
+HB: Kyousuke「Há algum problema em dizer isso a Kirino?」
+ES: 「¿Hay algún problema en contarle eso a Kirino?」
+PT: Não pode contar pra Kirino?
+ST: ok
+
+@224 fala id=4586 locutor=黒猫 alinh=id
+JP: ……先輩って、本当に《莫：ば》《迦：か》ね
+EN: Kuroneko「...You're really an idiot, senpai.」
+HB: Kuroneko「...Você é realmente um idiota, senpai.」
+ES: 「...Eres realmente un idiota, senpai.」
+PT: ......O senpai é mesmo idiota.
+NT: 《莫迦：ばか》 = 'idiota' (grafia arcaica).
+ST: ok
+
+@225 fala id=11573 locutor=京介 alinh=id
+JP: おい、どういう意味だ
+EN: Kyousuke「Hey, what do you mean by that?」
+HB: Kyousuke「Ei, o que você quer dizer com isso?」
+ES: 「Oye, ¿qué quieres decir con eso?」
+PT: Ei, como assim?
+ST: ok
+
+@231 fala id=4587 locutor=黒猫 alinh=id
+JP: とにかく、駄目なものは駄目よ。私たちの行っている“儀式”について……あなたの妹に話したら、黄泉路に逝かせてあげるわ
+EN: Kuroneko「Anyway, no means no. If you were to tell your sister＿about this ongoing "ceremony" that we're＿performing, I'll send you along the road to hell.」
+HB: Kuroneko「Enfim, não significa não. Se você contar a sua irmã＿sobre essa "cerimônia" contínua que estamos＿realizando, eu o enviaria para o caminho do inferno.」
+ES: 「De todos modos, no es no. Si le contaras a tu hermana＿sobre esta 'ceremonia' en curso que estamos realizando,＿te enviaré por el camino al infierno.」
+PT: Enfim, não é não. Se contar à sua irmã sobre o "ritual" que estamos realizando... eu o mando pelo caminho do submundo.
+NT: 黄泉路 = caminho para o submundo (Yomi).
+ST: ok
+
+@232 narracao id=7757 alinh=id
+JP: ああそうか。桐乃のやつ、大好きな黒猫を俺に取られると思って、嫉妬するもんな
+EN: Ah I see. That Kirino would surely be jealous when＿she sees that I took her beloved Kuroneko away.
+HB: Ah, entendo. Kirino certamente ficaria com ciúmes＿quando ela visse que eu levei sua amada Kuroneko＿embora.
+ES: Ah, ya veo. Kirino seguramente estaría celosa cuando vea＿que le quité a su querida Kuroneko.
+PT: Ah, entendi. A Kirino ia ficar com ciúme, achando que eu tô roubando a amada Kuroneko dela.
+NT: Kyousuke entende errado o motivo (é a Kuroneko quem tem ciúmes/receio).
+ST: ok
+
+@233 fala id=11574 locutor=京介 alinh=id
+JP: ……わかった。ノーパソは、うまいこと言って桐乃から借りておく
+EN: Kyousuke「...I get it. I'll think of a good reason to borrow a＿laptop from Kirino.」
+HB: Kyousuke「...Entendo. Vou pensar em um bom motivo para pegar＿emprestado o laptop da Kirino.」
+ES: 「...Lo entiendo. Pensaré en una buena razón para pedirle＿prestada una laptop a Kirino.」
+PT: ......Tá bom. Eu dou um jeito de pegar o notebook emprestado da Kirino com alguma desculpa.
+ST: ok
+
+@239 fala id=4588 locutor=黒猫 alinh=id
+JP: 勝算が？
+EN: Kuroneko「What's the chances of success?」
+HB: Kuroneko「Quais são as chances de sucesso?」
+ES: 「¿Cuáles son las posibilidades de éxito?」
+PT: Tem chance de dar certo?
+ST: ok
+
+@240 fala id=11575 locutor=京介 alinh=id
+JP: 任せろ。秘策がある
+EN: Kyousuke「Leave it to me. I have a secret plan.」
+HB: Kyousuke「Deixe isso comigo. Eu tenho um plano secreto.」
+ES: 「Déjamelo a mí. Tengo un plan secreto.」
+PT: Deixa comigo. Tenho um plano secreto.
+ST: ok

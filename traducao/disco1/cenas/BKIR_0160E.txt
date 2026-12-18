@@ -1,0 +1,864 @@
+# CENA BKIR_0160E
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹がこんなに可愛いわけがない
+EN: Kirino Route · My Little Sister Can't Be This Cute
+HB: Rota Kirino · Minha irmãzinha não pode ser tão fofa
+ES: Ruta de Kirino · Mi Hermanita No Puede Ser Tan Linda
+PT: Rota Kirino · Não tem como minha irmã ser tão fofa assim
+NT: 俺の妹がこんなに可愛いわけがない (título da série) → 'Não tem como minha irmã ser tão fofa assim' (padrão dos títulos de rota).
+ST: ok
+
+@12 narracao id=10713 alinh=id
+JP: コミケ当日
+EN: On the day of Comiket.
+HB: No dia do Comiket.
+ES: En el día del Comiket.
+PT: Dia da Comiket.
+ST: ok
+
+@13 narracao id=10714 alinh=id
+JP: 俺と桐乃は、黒猫と沙織と待ち合わせて、会場に向かった
+EN: Kirino and I met up with Kuroneko and Saori before＿going into the convention hall.
+HB: Kirino e eu nos encontramos com Kuroneko e Saori＿antes de entrarmos no salão de convenções.
+ES: Kirino y yo nos reunimos con Kuroneko y Saori antes＿de entrar al salón de convenciones.
+PT: Eu e a Kirino encontramos a Kuroneko e a Saori e fomos para o pavilhão.
+ST: ok
+
+@14 narracao id=10715 alinh=id
+JP: とりあえず午前中は、桐乃と黒猫の喧嘩をなだめたり、眼鏡メイドの同人本を発見して桐乃に殴られたりと、まぁなんだかんだ楽しくやった
+EN: I basically spent the whole morning trying to stop＿Kirino and Kuroneko from quarreling and being＿struck by Kirino after discovering a bespectacled
+EN: maid's doujinshi, but well, it was fun, I guess.
+HB: Eu basicamente passei a manhã inteira tentando＿impedir Kirino e Kuroneko de brigar e ser agredido＿por Kirino depois de descobrir o doujinshi
+HB: de uma empregada de óculos, mas bem, foi＿divertido, eu acho.
+ES: Básicamente pasé toda la mañana tratando de evitar＿que Kirino y Kuroneko pelearan y siendo golpeado por Kirino＿después de que descubriera el doujinshi de una
+ES: doncella con gafas, pero bueno, fue divertido, supongo.
+PT: De manhã, entre apaziguar as brigas da Kirino com a Kuroneko e levar soco da Kirino por achar um doujinshi de maid de óculos, a gente se divertiu, de um jeito ou de outro.
+ST: ok
+
+@15 narracao id=10716 alinh=id
+JP: そして午後、沙織推薦の特別イベントに参加するため、俺たちは売店前に集合する
+EN: And in the afternoon, we were supposed to meet in＿front of the stand to take part in the special event＿that Saori recommended.
+HB: E à tarde, deveríamos nos encontrar em frente ao＿estande para participar do evento especial que a＿Saori recomendou.
+ES: Y en la tarde, se supone que nos reuniríamos frente al puesto＿para participar en el evento especial que Saori recomendó.
+PT: E, à tarde, para participar de um evento especial recomendado pela Saori, a gente ia se reunir na frente das barracas...
+ST: ok
+
+@16 narracao id=7426 alinh=id
+JP: ……はずだったのだが
+EN: ...is how it should have been, but...
+HB: ...é como deveria ter sido, mas...
+ES: ...es como debería haber sido, pero...
+PT: ......ou pelo menos devia.
+ST: ok
+
+@17 fala id=10717 locutor=京介 alinh=id
+JP: たくっ、二人ともどこ行っちまったんだよ
+EN: Kyousuke「Geez, where did the two of them go?」
+HB: Kyousuke「Caramba, para onde foram as duas?」
+ES: 「Dios, ¿a dónde fueron las dos?」
+PT: Francamente, aonde as duas foram parar?
+ST: ok
+
+@22 fala id=16959 locutor=沙織 alinh=id
+JP: まぁまぁ、抑えてくだされ京介氏。お二人とも、午後はそれぞれ目的の品があったのでござろう
+EN: Saori「Now now, restrain thyself, Kyousuke-shi. The two of＿them probably had goods they each wanted to buy＿this afternoon.」
+HB: Saori「Agora, controle-se, Kyousuke-shi. As duas＿provavelmente tinham mercadorias que cada uma＿delas queria comprar esta tarde.」
+ES: 「Ya, ya, contrólate, Kyousuke-shi. Las dos probablemente＿tenían productos que cada una quería comprar esta tarde.」
+PT: Ora, ora, contenha-se, Kyousuke-shi. Imagino que cada uma tivesse um item que queria à tarde.
+ST: ok
+
+@23 fala id=10718 locutor=京介 alinh=id
+JP: でも、黒猫はともかく桐乃は記憶が戻ったばかりだし、こんなとこでまた頭打ったらどうなるか
+EN: Kyousuke「But, leaving Kuroneko aside, Kirino has just＿recovered her memories, so what should we do if＿she hits her head again in a place like this?」
+HB: Kyousuke「Mas, deixando Kuroneko de lado, Kirino acaba de＿recuperar suas memórias, então o que faremos se ela＿bater a cabeça novamente em um lugar como este?」
+ES: 「Pero, dejando de lado a Kuroneko, Kirino acaba＿de recuperar sus recuerdos, así que ¿qué haremos si vuelve＿a golpearse la cabeza en un lugar así?」
+PT: Mas, a Kuroneko tudo bem, a Kirino acabou de recuperar a memória; se ela bater a cabeça de novo num lugar desses...
+ST: ok
+
+@33 fala id=16960 locutor=沙織 alinh=id
+JP: はっはっは、京介氏は本当に妹思いですなぁ
+EN: Saori「Hahaha, Kyousuke-shi really does care for his little＿sister.」
+HB: Saori「Hahaha, Kyousuke-shi realmente se importa com sua＿irmãzinha.」
+ES: 「Jajaja, Kyousuke-shi realmente se preocupa por＿su hermanita.」
+PT: Hahaha, Kyousuke-shi se preocupa mesmo com a irmã.
+ST: ok
+
+@34 fala id=10719 locutor=京介 alinh=id
+JP: おまえなぁ、今回の件で俺がどんだけ苦労したと思ってんの？　もう一度やれって言われたら、きっと過労で倒れるぞ
+EN: Kyousuke「Hey, do you have any idea the trouble I went＿through during this whole incident? If I were to go＿through it again, I'd probably die of exhaustion.」
+HB: Kyousuke「Você tem alguma idéia do problema pelo qual passei＿durante todo este incidente? Se eu fosse passar por＿isso novamente, provavelmente morreria de exaustão.」
+ES: 「Oye, ¿tienes idea de los problemas que pasé durante todo＿este incidente? Si tuviera que vivirlo otra vez, probablemente＿moriría de agotamiento.」
+PT: Escuta, faz ideia do trabalho que eu tive com essa história toda? Se me mandarem fazer de novo, eu desmaio de exaustão.
+ST: ok
+
+@40 fala id=16961 locutor=沙織 alinh=id
+JP: 心配ご無用、頭を打ったくらいではそうそう記憶を失うものではござらぬ
+EN: Saori「There's no need to worry, getting hit on the head＿won't result in memory loss like that.」
+HB: Saori「Não precisa se preocupar, levar uma pancada na＿cabeça não resultará em perda de memória dessa＿forma.」
+ES: 「No hay necesidad de preocuparse, golpearse la cabeza＿no resulta en pérdida de memoria así.」
+PT: Não há com o que se preocupar: não é só bater a cabeça que se perde a memória assim.
+ST: ok
+
+@46 fala id=16962 locutor=沙織 alinh=id
+JP: 知り合いの病院に問い合わせてみたのでござるが、記憶喪失の原因は外傷性と心因性の二つが多いそうでござる
+EN: Saori「I asked an acquaintance in a hospital about it, and I＿learned that most causes of memory loss are either＿external or emotional injuries.」
+HB: Saori「Perguntei a um conhecido em um hospital sobre isso,＿e descobri que a maioria das causas de perda de＿memória são lesões externas ou emocionais.」
+ES: 「Le pregunté a un conocido en un hospital sobre eso, y supe＿que la mayoría de las causas de la pérdida de memoria son＿lesiones externas o emocionales.」
+PT: Esta humilde pessoa consultou um hospital conhecido: as causas mais comuns de amnésia são duas, traumática e psicológica.
+ST: ok
+
+@52 fala id=16963 locutor=沙織 alinh=id
+JP: きりりん氏の場合、実際はストレスが原因ではないかと言っておりました
+EN: Saori「For Kiririn-shi's case, the actual cause was＿probably due to stress.」
+HB: Saori「No caso de Kiririn-shi, a causa real provavelmente＿foi o estresse.」
+ES: 「En el caso de Kiririn-shi, la causa real probablemente fue＿el estrés.」
+PT: No caso de Kiririn-shi, disseram que a causa provavelmente foi o estresse.
+ST: ok
+
+@53 fala id=10720 locutor=京介 alinh=id
+JP: ストレス……ねぇ。あいつが一番縁遠そうな言葉だな
+EN: Kyousuke「Stress... Huh. That's a concept completely foreign＿to her.」
+HB: Kyousuke「Estresse... Hã. Esse é um conceito completamente＿estranho para ela.」
+ES: 「Estrés... Huh. Ese es un concepto completamente ajeno＿a ella.」
+PT: Estresse... é? A palavra que parece mais distante dela.
+ST: ok
+
+@59 fala id=16964 locutor=沙織 alinh=id
+JP: はばかりながら拙者、きりりん氏のストレスの原因なら覚えがありますぞ
+EN: Saori「With all due respect, I do have an idea of what the＿cause of Kiririn-shi's stress might be.」
+HB: Saori「Com todo o respeito, tenho uma ideia de qual pode＿ser a causa do estresse de Kiririn-shi.」
+ES: 「Con todo respeto, sí tengo una idea de cuál podría ser＿la causa del estrés de Kiririn-shi.」
+PT: Com o devido respeito, esta humilde pessoa tem uma ideia de qual foi a causa do estresse de Kiririn-shi.
+ST: ok
+
+@60 fala id=10721 locutor=京介 alinh=id
+JP: なんだよ、もったいぶらずに教えろよ
+EN: Kyousuke「What, tell me without giving off such an air of＿importance about it.」
+HB: Kyousuke「O quê, diga-me sem dar um ar tão importante sobre＿isso.」
+ES: 「Qué, dímelo sin darle tanto aire de importancia.」
+PT: Qual? Para de fazer suspense e fala logo.
+ST: ok
+
+@66 fala id=16965 locutor=沙織 alinh=id
+JP: ふっふ、恐らくきりりん氏は愛に飢えていたのでござるよ
+EN: Saori「Huhu, Kiririn-shi's probably starved for love.」
+HB: Saori「Huhu, Kiririn-shi provavelmente está faminta de＿amor.」
+ES: 「Huhu, Kiririn-shi probablemente＿está hambrienta de amor.」
+PT: Fufu, Kiririn-shi provavelmente estava com fome de amor.
+ST: ok
+
+@67 fala id=10722 locutor=京介 alinh=id
+JP: ……は？
+EN: Kyousuke「...Huh?」
+HB: Kyousuke「...Hã?」
+ES: 「...¿Huh?」
+PT: ......Hã?
+ST: ok
+
+@68 fala id=10723 locutor=京介 alinh=id
+JP: 何だ？　その桐乃に世界一似合ってない単語は？
+EN: Kyousuke「What was that? That word, which suits Kirino the＿least out of all the words in the entire world?」
+HB: Kyousuke「O que foi isso? Aquela palavra, que menos se adequa＿a Kirino de todas as palavras do mundo inteiro?」
+ES: 「¿Qué fue eso? ¿Esa palabra, que es la que menos le queda＿a Kirino de todas las palabras del mundo entero?」
+PT: Que é isso? A palavra que menos combina com a Kirino no mundo inteiro?
+ST: ok
+
+@69 narracao id=7427 alinh=id
+JP: 愛って、誰の誰に対する愛だよ？　二次元妹愛か？
+EN: Love, love for who? Love for 2D little sisters?
+HB: Amor, amor por quem? Amor por irmãzinhas 2D?
+ES: ¿Amor, amor por quién? ¿Amor por las hermanitas 2D?
+PT: Amor de quem por quem? Amor por irmãzinhas 2D?
+ST: ok
+
+@70 narracao id=7428 alinh=id
+JP: ああ……妙なこと考えたらなんだか頭が痛くなってきた……
+EN: Ahh... My head hurts just by thinking about these＿strange things...
+HB: Ahh... minha cabeça dói só de pensar nessas coisas＿estranhas...
+ES: Ahh... Me duele la cabeza solo de pensar en esas cosas＿extrañas...
+PT: Ah... pensar nessas coisas esquisitas tá me dando dor de cabeça...
+ST: ok
+
+@71 narracao id=7429 alinh=id
+JP: くそ、沙織の奴……また口元《をωに：　こんなふう　》して、笑いやがって……。絶対楽しんでやがるな！
+EN: Damn, that Saori... Making a :3 face again... She's＿definitely enjoying this!
+HB: Droga, aquela Saori... Fazendo cara de :3 de novo...＿Ela definitivamente está gostando disso!
+ES: Maldición, esa Saori... Haciendo esa cara de :3 otra vez...＿¡Definitivamente se está divirtiendo con esto!
+PT: Droga, essa Saori... rindo de novo com essa boquinha (ω)... Ela tá se divertindo, com certeza!
+NT: 《をωに：こんなふう》: boquinha em forma de ω.
+ST: ok
+
+@73 fala id=16966 locutor=沙織 alinh=id
+JP: さて、そろそろイベントが始まりますし、移動いたしましょうか
+EN: Saori「Well then, the event is about to start, so let's go.」
+HB: Saori「Pois bem, o evento já vai começar, então vamos lá.」
+ES: 「Bueno entonces, el evento está por empezar, así＿que vamos.」
+PT: Bem, o evento já vai começar; vamos indo?
+ST: ok
+
+@74 fala id=10724 locutor=京介 alinh=id
+JP: え、ちょ、ちょっと待てよ。桐乃たちは待たなくていいのかよ！？
+EN: Kyousuke「Eh? H-Hold on. Shouldn't we wait for Kirino and＿Kuroneko?!」
+HB: Kyousuke「Eh? E-Espere. Não deveríamos esperar por Kirino e＿Kuroneko?!」
+ES: 「¿Eh? E-Espera. ¡¿No deberíamos esperar a Kirino＿y Kuroneko?!」
+PT: Hã, p-peraí. Não vamos esperar a Kirino e a Kuroneko!?
+ST: ok
+
+@80 fala id=16967 locutor=沙織 alinh=id
+JP: お二人なら、もう先に行っておりますぞ。ささ、我々もコスプレ広場に行きましょう！
+EN: Saori「The two of them already went there ahead of us.＿Come, let's join them at the cosplay area!」
+HB: Saori「As duas já foram lá antes de nós. Venha, vamos nos＿juntar a eles na área de cosplay!」
+ES: 「Las dos ya fueron allí delante de nosotros. ¡Ven, vamos＿a reunirnos con ellas en el área de cosplay!」
+PT: As duas já foram na frente. Vamos, vamos nós também para a praça de cosplay!
+ST: ok
+
+@88 fala id=10725 locutor=京介 alinh=id
+JP: お、おい！　押すなって！
+EN: Kyousuke「H-Hey! Don't push me!」
+HB: Kyousuke「E-Ei! Não me empurre!」
+ES: 「¡O-Oye! ¡No me empujes!」
+PT: E-ei! Não empurra!
+ST: ok
+
+@103 fala id=10726 locutor=京介 alinh=id
+JP: うわ！　なんて熱気だよ！？
+EN: Kyousuke「Woah! What's with this enthusiasm?!」
+HB: Kyousuke「Woah! Que entusiasmo é esse?!」
+ES: 「¡Woah! ¡¿Qué es este entusiasmo?!」
+PT: Uau! Que animação é essa!?
+ST: ok
+
+@104 fala id=10727 locutor=京介 alinh=id
+JP: まるでコミケ中の連中が集まったみたいじゃねえか？　なぁ、沙織……
+EN: Kyousuke「Doesn't it look like everyone that attended Comiket＿today is gathered here? Say, Saori...」
+HB: Kyousuke「Não parece que todos que compareceram à Comiket＿hoje estão reunidos aqui? Veja, Saori...」
+ES: 「¿No parece que todos los que asistieron al Comiket hoy＿están reunidos aquí? Dime, Saori...」
+PT: Parece que o pessoal da Comiket inteira veio pra cá, não? Escuta, Saori...
+ST: ok
+
+@105 fala id=10728 locutor=京介 alinh=id
+JP: ……っていねえ！？
+EN: Kyousuke「...She's not here?!」
+HB: Kyousuke「...Ela não está aqui?!」
+ES: 「...¡¿No está aquí?!」
+PT: ......Ué, sumiu!?
+ST: ok
+
+@106 narracao id=7430 alinh=id
+JP: くっ……人ゴミの中ではぐれちまったか
+EN: Crap... Did we get separated in the crowd?
+HB: Droga... Nos separamos na multidão?
+ES: Mierda... ¿Nos separamos en la multitud?
+PT: Droga... a gente se perdeu na multidão?
+ST: ok
+
+@107 narracao id=7431 alinh=id
+JP: ……この混雑ぶりじゃ、とても見つかりそうもねえな
+EN: ... There's too many people, it seems that it will be＿very difficult to find her.
+HB: ...É muita gente, parece que vai ser muito difícil＿encontrá-la.
+ES: ... Hay demasiada gente, parece que será muy difícil encontrarla.
+PT: ......Com essa lotação, não vai dar pra achar.
+ST: ok
+
+@108 narracao id=7432 alinh=id
+JP: しゃーねぇ、この会場のどっかにはいるだろうし、虚しいけど、一人で見るとするか
+EN: Oh well, they're somewhere in this hall anyway. It＿feels lonely, but I'll just watch by myself.
+HB: Ah, bem, elas estão em algum lugar neste salão de＿qualquer maneira. É um pouco solitário, mas eu vou＿assistir sozinho.
+ES: Bueno, están en algún lugar de este salón de todos modos.＿Se siente solitario, pero solo miraré por mi cuenta.
+PT: Fazer o quê, elas devem estar em algum lugar do pavilhão; é triste, mas vou assistir sozinho.
+ST: ok
+
+@109 narracao id=7434 alinh=id
+JP: ……しかし、ずいぶん金かかったイベントだよな
+EN: ...But anyway, it's a really grand event.
+HB: ...Mas de qualquer maneira, é um evento realmente＿grandioso.
+ES: ...Pero en fin, es un evento realmente grandioso.
+PT: ......Mas que evento caro, hein.
+ST: ok
+
+@110 narracao id=7435 alinh=id
+JP: セットはやたらと豪華だし……特設ステージの上にはアイドルみてえな女の子たちまでいるし
+EN: The set is excessively extravagant... The＿specially-installed stage even has girls that looks＿like idols on it.
+HB: O cenário é excessivamente extravagante... O palco＿especialmente instalado tem até garotas que＿parecem ídolos.
+ES: El escenario es excesivamente extravagante... El escenario＿instalado especialmente hasta tiene chicas que parecen＿ídolos.
+PT: O cenário é luxuoso demais... e no palco especial tem até umas garotas com cara de idol.
+ST: ok
+
+@111 narracao id=7436 alinh=id
+JP: しかも、女の子たちのレベルも相当高いぞ。もしかして売り出し中のアイドルなのかな
+EN: Furthermore, those girls look really high level.＿Could they be really popular idols?
+HB: Além disso, essas garotas parecem realmente de alto＿nível. Elas poderiam ser ídolos realmente populares?
+ES: Además, esas chicas se ven de muy alto nivel. ¿Podrían ser＿ídolos realmente populares?
+PT: E o nível delas é altíssimo. Será que são idols em lançamento?
+ST: ok
+
+@112 fala id=10729 locutor=京介 alinh=id
+JP: そういえば、なんだか見覚えがあるような……
+EN: Kyousuke「Now that I think about it, I feel like I've seen them＿before...」
+HB: Kyousuke「Agora que penso nisso, sinto como se já as tivesse＿visto antes...」
+ES: 「Ahora que lo pienso, siento que las he visto antes...」
+PT: Pensando bem, elas me parecem familiares...
+ST: ok
+
+@113 fala id=10730 locutor=京介 alinh=id
+JP: え……
+EN: Kyousuke「Eh...」
+HB: Kyousuke「Eh...」
+ES: 「Eh...」
+PT: Hã...
+ST: ok
+
+@116 fala id=10731 locutor=京介 alinh=id
+JP: え……えぇぇぇぇぇっ！？
+EN: Kyousuke「Eh... Eeeeeeeeh!?」
+HB: Kyousuke「Eh... Eeeeeeeeh!?」
+ES: 「¡¿Eh... Eeeeeeeeh!?」
+PT: Hã... hããããããã!?
+ST: ok
+
+@117 narracao id=7437 alinh=id
+JP: なんでこんな気合の入ったステージに、桐乃と黒猫と、それにいつの間にか沙織まで！
+EN: Why are Kirino and Kuroneko both on this stage＿while surrounded by cheers, moreover when did＿Saori even get up there too!?
+HB: Por que Kirino e Kuroneko estão neste palco cercados＿por aplausos, além disso, quando Saori chegou lá＿também!?
+ES: ¡¿Por qué Kirino y Kuroneko están ambas en este escenario＿rodeadas de vítores, y además cuándo subió también Saori＿hasta allí?!
+PT: Por que a Kirino e a Kuroneko estão num palco caprichado desses, e, sem que eu percebesse, até a Saori!
+ST: ok
+
+@118 fala id=251 locutor=アナウンス alinh=id
+JP: 皆さん、お待たせしました。これよりテーマソングお披露目イベントをはじめます
+EN: Announcer「Everyone, thank you for waiting. The theme song＿unveiling event is about to start.」
+HB: Announcer「Pessoal, obrigado por esperar. O evento de＿apresentação da música tema está prestes a começar.」
+ES: 「Todos, gracias por esperar. El evento de presentación de＿la canción principal está por comenzar.」
+PT: Pessoal, obrigado pela espera. Vai começar agora o evento de lançamento da música-tema.
+ST: ok
+
+@119 fala id=252 locutor=アナウンス alinh=id
+JP: オープニングトークは、今回のコミックサークルマーケットのテーマソングを提供してくれたきりりんさんです！
+EN: Announcer「The opening speech will be by Kiririn-san, who＿provided the theme song for this summer's Comic＿Circle Market!」
+HB: Announcer「O discurso de abertura será de Kiririn-san, que＿forneceu a música tema para o Comic Circle Market＿deste verão!」
+ES: 「El discurso de apertura será de Kiririn-san, quien＿proporcionó la canción principal para el Comic Circle Market＿de este verano.」
+PT: A abertura fica por conta da Kiririn-san, que compôs a música-tema desta Comic Circle Market!
+ST: ok
+
+@120 fala id=2496 locutor=桐乃 alinh=id
+JP: ……はじめまして、きりりんです
+EN: Kirino「...Hello everyone, I'm Kiririn.」
+HB: Kirino「...Olá a todos, eu sou Kiririn.」
+ES: 「...Hola a todos, soy Kiririn.」
+PT: ......Muito prazer, eu sou a Kiririn.
+ST: ok
+
+@121 fala id=2497 locutor=桐乃 alinh=id
+JP: この度はお披露目イベントに来てくれてありがとうございます。その……こ、この……この……きょ
+EN: Kirino「Thank you for letting me attend the unveiling event＿for this year. Umm... T-This... This...song...」
+HB: Kirino「Obrigada por me deixar participar do evento de＿inauguração deste ano. Umm... E-Esta... Esta...＿canção...」
+ES: 「Gracias por permitirme asistir al evento de presentación＿de este año. Umm... E-Esta... Esta...canción...」
+PT: Obrigada por virem ao evento de lançamento. Então... e-esta... esta... mú...
+NT: Fala cortada: この……曲 (mú-sica).
+ST: ok
+
+@122 narracao id=7438 alinh=id
+JP: おいおい、大丈夫か。柄にもなく相当あがってんぞ
+EN: Hey, hey, is she all right? She looks like she's＿struggling quite a bit, which is unusual for her.
+HB: Ei, ei, ela está bem? Ela parece estar se＿esforçando um pouco, o que é incomum para ela.
+ES: Oye, oye, ¿está bien? Parece que le está costando bastante,＿lo cual es inusual en ella.
+PT: Ei, ei, ela tá bem? Tá nervosíssima, coisa que não combina com ela.
+ST: ok
+
+@123 narracao id=7439 alinh=id
+JP: ん？　スピーカーからなんかぼそぼそと声が……
+EN: Hmm? Seems like there are some whispers coming＿through the speakers...
+HB: Hmm? Parece que há alguns sussurros vindo dos＿alto-falantes...
+ES: ¿Hmm? Parece que hay algunos susurros saliendo de＿los altavoces...
+PT: Hm? Tem uma voz saindo baixinho pelas caixas de som...
+ST: ok
+
+@127 fala id=4038 locutor=黒猫 alinh=id
+JP: ふ、これしきのことで緊張して。これだから小市民は困るわ
+EN: Kuroneko「Hmph, getting all nervous over such a trivial thing.＿This is why commoners are nothing but headaches.」
+HB: Kuroneko「Hmph, ficando todo nervoso por causa de uma coisa＿tão trivial. É por isso que os plebeus não são mais＿do que dores de cabeça.」
+ES: 「Hmph, poniéndose nerviosa por una cosa tan trivial.＿Por eso los plebeyos no son más que dolores de cabeza.」
+PT: Hmph, ficar nervosa por tão pouco. É por isso que os pequenos cidadãos dão trabalho.
+NT: 小市民 = 'pequenos cidadãos' (desdém chuuni).
+ST: ok
+
+@128 fala id=2498 locutor=桐乃 alinh=id
+JP: う、うっさい！　あたしはあんたと違って羞恥心ってものがあるの
+EN: Kirino「S-Shut up! I have a sense of shame, unlike you.」
+HB: Kirino「Cale-se! Eu tenho um sentimento de vergonha, ao＿contrário de você.」
+ES: 「¡C-Cállate! Tengo sentido＿de la vergüenza, a diferencia de ti.」
+PT: C-cala a boca! Eu, diferente de você, tenho vergonha na cara.
+ST: ok
+
+@129 fala id=16968 locutor=沙織 alinh=id
+JP: そうですぞ黒猫氏。好きな男性に告白する時はみな、緊張するものでござる
+EN: Saori「That's right, Kuroneko-shi. Anyone would also be＿nervous confessing to the guy they like.」
+HB: Saori「É isso mesmo, Kuroneko-shi. Qualquer um também＿estaria nervoso se confessando para o cara de quem＿gosta.」
+ES: 「Tiene razón, Kuroneko-shi. Cualquiera también se pondría＿nervioso al confesarse con la persona que le gusta.」
+PT: É isso mesmo, Kuroneko-shi. Todo mundo fica nervoso na hora de se declarar ao homem de quem gosta.
+ST: ok
+
+@130 fala id=2499 locutor=桐乃 alinh=id
+JP: それとこれとは全然違うっての
+EN: Kirino「This and that are two completely different things.」
+HB: Kirino「Isso e aquilo são duas coisas completamente＿diferentes.」
+ES: 「Esto y eso son dos cosas completamente diferentes.」
+PT: Uma coisa não tem nada a ver com a outra.
+ST: ok
+
+@131 fala id=4039 locutor=黒猫 alinh=id
+JP: あら？　てっきり今日は、兄に告白しに来たと思っていたのに……
+EN: Kuroneko「Oh my? I was certain you were here for a＿confession to a big brother...」
+HB: Kuroneko「Oh meu? Eu tinha certeza de que você estava aqui＿para fazer uma confissão a um irmão mais velho...」
+ES: 「¿Oh? Estaba segura de que estabas aquí para una confesión＿a un hermano mayor...」
+PT: Ora? Eu tinha certeza de que hoje você veio se declarar a um irmão...
+ST: ok
+
+@132 fala id=2500 locutor=桐乃 alinh=id
+JP: は？　誰があんなやつに……！
+EN: Kirino「Huh? Who would confess to that guy...!」
+HB: Kirino「Hã? Quem se confessaria a esse cara...!」
+ES: 「¿Huh? ¿Quién se confesaría con ese tipo...!」
+PT: Hã? Quem é que ia se declarar pra aquele lá...!
+ST: ok
+
+@133 fala id=4040 locutor=黒猫 alinh=id
+JP: あんなやつ？　私は兄とは言ったけれど、あなたの兄とは一言も言ってないわ
+EN: Kuroneko「That guy? Although I said a big brother, I didn't say＿it was YOUR big brother.」
+HB: Kuroneko「Aquele cara? Embora eu tenha dito um irmão mais＿velho, não disse que era SEU irmão mais velho.」
+ES: 「¿Ese tipo? Aunque dije un hermano mayor, no dije＿que fuera TU hermano mayor.」
+PT: Aquele lá? Eu disse "um irmão", mas em momento algum disse "o seu irmão".
+NT: Armadilha da Kuroneko: 兄 ('um irmão') × あなたの兄 ('o seu irmão').
+ST: ok
+
+@134 fala id=2501 locutor=桐乃 alinh=id
+JP: なっ、なっ、な……！
+EN: Kirino「W-W-Wha...!」
+HB: Kirino「O que...!」
+ES: 「¡Q-Q-Q-Qué...!」
+PT: Q-q-quê...!
+ST: ok
+
+@135 fala id=16969 locutor=沙織 alinh=id
+JP: まぁまぁ……お二人ともこの辺で
+EN: Saori「Now, now... both of you, please stop here.」
+HB: Saori「Agora... vocês duas, por favor, parem aqui.」
+ES: 「Ya, ya... ambas, por favor deténganse aquí.」
+PT: Ora, ora... vamos parar por aqui, as duas.
+ST: ok
+
+@136 fala id=2502 locutor=桐乃 alinh=id
+JP: ……チッ
+EN: Kirino「...Tch.」
+HB: Kirino「...Tch.」
+ES: 「...Tch.」
+PT: ......Tsc.
+ST: ok
+
+@137 fala id=4041 locutor=黒猫 alinh=id
+JP: ふん……
+EN: Kuroneko「Hmph...」
+HB: Kuroneko「Hmph...」
+ES: 「Hmph...」
+PT: Hmph...
+ST: ok
+
+@138 narracao id=7440 alinh=id
+JP: おーい、おまえら、まる聞こえだぞ……
+EN: Hey, you guys, we can perfectly hear everything＿you're saying...
+HB: Ei, pessoal, podemos ouvir perfeitamente tudo＿o que vocês estão dizendo...
+ES: Oye, ustedes, podemos escuchar perfectamente todo lo＿que dicen...
+PT: Ei, vocês, dá pra ouvir tudo...
+ST: ok
+
+@139 narracao id=7441 alinh=id
+JP: それに黒猫。おまえ、俺を引き合いに出すのはやめろ……
+EN: And Kuroneko, stop dragging me out as an＿example...
+HB: E Kuroneko, pare de me arrastar como um exemplo...
+ES: Y Kuroneko, deja de ponerme como ejemplo...
+PT: E, Kuroneko, para de me usar de exemplo...
+ST: ok
+
+@140 narracao id=7442 alinh=id
+JP: お！　でも、今ので桐乃の緊張が解けたみてえだな
+EN: Oh! But it looks like Kirino's nervousness has＿calmed down now.
+HB: Mas parece que o nervosismo de Kirino diminuiu＿agora.
+ES: ¡Oh! Pero parece que los nervios de Kirino se han calmado＿ahora.
+PT: Opa! Mas parece que isso tirou o nervosismo da Kirino.
+ST: ok
+
+@144 fala id=2503 locutor=桐乃 alinh=id
+JP: こ、この曲は、ここにいるお兄ちゃんのために作りました
+EN: Kirino「T-This song was created for the sake of an＿Onii-chan present here.」
+HB: Kirino「E-Essa música foi criada para um Onii-chan＿presente aqui.」
+ES: 「E-Esta canción fue creada por el bien de un Onii-chan＿presente aquí.」
+PT: E-esta música eu fiz para um Onii-chan que está aqui.
+ST: ok
+
+@145 narracao id=7443 alinh=id
+JP: へぇ、さすが我が妹様……営業トークも上手いことこなすもんだな……
+EN: Heh, as expected from my little sister... Even that＿opening speech was well said...
+HB: Heh, como esperado da minha irmãzinha...＿Até aquele discurso de abertura foi bem dito...
+ES: Jeh, como se esperaba de mi hermanita... Hasta ese discurso＿de apertura lo dijo bien...
+PT: Olha só, é a minha irmã... mandando bem até no papo de divulgação...
+ST: ok
+
+@146 narracao id=7445 alinh=id
+JP: でも、心なしか視線が俺の方を向いているような……
+EN: However, it seems that she's glancing over in my＿direction a little...
+HB: No entanto, parece que ela está olhando um pouco＿na minha direção...
+ES: Sin embargo, parece que está echando un vistazo en＿mi dirección de vez en cuando...
+PT: Mas parece que o olhar dela tá vindo pro meu lado...
+ST: ok
+
+@147 narracao id=7446 alinh=id
+JP: ま、気のせいだろ
+EN: Well, it's probably my imagination.
+HB: Bem, provavelmente é minha imaginação.
+ES: Bueno, probablemente es mi imaginación.
+PT: Bom, deve ser impressão.
+ST: ok
+
+@148 fala id=2504 locutor=桐乃 alinh=id
+JP: たった一人のかけがえのないお兄ちゃんのために──
+EN: Kirino「For the one and only irreplaceable Onii-chan...」
+HB: Kirino「Para o primeiro e único Onii-chan＿insubstituível...」
+ES: 「Para el único e irreemplazable Onii-chan...」
+PT: Para o único e insubstituível Onii-chan—
+NT: たった一人のかけがえのないお兄ちゃん: sem possessivo no JP; mantido 'o único'.
+ST: ok
+
+@149 narracao id=7447 alinh=id
+JP: ……はい？
+EN: ...What?
+HB: ...O que?
+ES: ...¿Qué?
+PT: ......Hã?
+ST: ok
+
+@150 narracao id=7448 alinh=id
+JP: かけがえのないお兄ちゃんって、桐乃にもう一人兄貴が！？
+EN: An irreplaceable Onii-chan?  Kirino has another＿older brother?!
+HB: Um Onii-chan insubstituível? Kirino tem outro irmão＿mais velho?!
+ES: ¿Un Onii-chan irreemplazable? ¡¿Kirino tiene otro hermano＿mayor?!
+PT: Onii-chan insubstituível... a Kirino tem outro irmão!?
+ST: ok
+
+@151 narracao id=7449 alinh=id
+JP: って、さすがにそれはないか……
+EN: Wait, that's impossible...
+HB: Espere, isso é impossível...
+ES: Espera, eso es imposible...
+PT: Não, aí já não...
+ST: ok
+
+@152 narracao id=7450 alinh=id
+JP: ──それじゃ、今のって……まさか……
+EN: ...So then, those words just now... Could it be...
+HB: ...Então, essas palavras agora... Será que...
+ES: ...Entonces, esas palabras de hace un momento... ¿Podría ser...
+PT: —então, isso agora... não pode ser...
+ST: ok
+
+@157 fala id=2505 locutor=桐乃 alinh=id
+JP: ──それでは歌いたいと思います。＿聴いてね……兄貴①　
+EN: Kirino「...I shall now start singing. Please listen carefully...＿Aniki①」
+HB: Kirino「...Agora vou começar a cantar. Por favor,＿ouça com atenção... Aniki①」
+ES: 「...Ahora comenzaré a cantar. Por favor escuchen＿con atención... Aniki①」
+PT: —Então, vou cantar.＿Ouve, tá... Aniki①
+NT: ＿ manual do JP mantido (Aniki① na linha seguinte); ① é glifo especial da fonte (como no EN).
+ST: ok
+
+@167 narracao id=10732 alinh=id
+JP: 曲が始まり、会場のボルテージは一気に最高潮へと上り詰める
+EN: As soon as the song started, the atmosphere＿around the stage reached its peak.
+HB: Assim que a música começou, a atmosfera ao redor＿do palco atingiu seu auge.
+ES: Tan pronto como la canción comenzó, la atmósfera alrededor＿del escenario alcanzó su punto máximo.
+PT: A música começa, e a energia do pavilhão vai às alturas de uma vez.
+ST: ok
+
+@168 narracao id=10733 alinh=id
+JP: 異様な熱気と興奮渦巻く会場の中、オタクの人波の向こうに俺は見た
+EN: In the middle of the hall as a strange excitement＿and enthusiasm whirled around me, I managed to＿see it through the crowd of otaku.
+HB: No meio do salão, enquanto uma estranha excitação e＿entusiasmo girava ao meu redor, consegui vê-la＿através da multidão de otakus.
+ES: En medio del salón, mientras una extraña emoción＿y entusiasmo giraba a mi alrededor, logré verlo a través de＿la multitud de otakus.
+PT: No meio daquele calor e daquela empolgação fora do comum, eu vi, por cima da multidão de otakus,
+ST: ok
+
+@169 narracao id=10734 alinh=id
+JP: 一生分の──いや、前世と来世の分まで全部まとめたような極上の笑みを浮かべ、俺に向かってウインクする妹の笑顔を
+EN: The brilliant smile my sister gave as she winked at＿me, a smile that felt as if she was putting her entire＿being from this life... no, from even her previous life
+EN: and the next one into it.
+HB: O brilhante sorriso que minha irmã deu quando piscou＿o olho para mim, um sorriso que parecia que ela＿estava colocando todo o seu ser desta vida...
+HB: não, até mesmo de sua vida anterior e da próxima＿nela.
+ES: La brillante sonrisa que mi hermana me dio mientras＿me guiñaba el ojo, una sonrisa que sentía como si estuviera＿poniendo todo su ser de esta vida... no, incluso de su
+ES: vida anterior y de la próxima en ella.
+PT: o sorriso radiante da minha irmã piscando pra mim, como se juntasse o de uma vida inteira — não, até o da vida passada e o da próxima.
+ST: ok
+
+@201 fala id=10735 locutor=京介 alinh=id
+JP: お疲れさん。意外にサマになってたじゃねえか
+EN: Kyousuke「Good work. You did unexpectedly well there.」
+HB: Kyousuke「Bom trabalho. Você foi inesperadamente bem lá.」
+ES: 「Buen trabajo. Lo hiciste inesperadamente bien allí.」
+PT: Bom trabalho. Até que você mandou bem.
+ST: ok
+
+@203 fala id=2506 locutor=桐乃 alinh=id
+JP: あ、あたりまえでしょ。このあたしが歌ってあげたんだから
+EN: Kirino「T-That's obvious. I'm the one who was singing after＿all.」
+HB: Kirino「I-Isso é óbvio. Afinal, sou eu quem estava＿cantando.」
+ES: 「E-Eso es obvio. Después de todo, yo soy la que cantaba.」
+PT: É-é óbvio. Fui eu que cantei, afinal.
+ST: ok
+
+@204 fala id=10736 locutor=京介 alinh=id
+JP: へいへい。そうだったな。あ、そういや───
+EN: Kyousuke「Yeah, yeah. You're right. Ah, by the way...」
+HB: Kyousuke「Sim, sim. Você está certa. A propósito...」
+ES: 「Sí, sí. Tienes razón. Ah, por cierto...」
+PT: Tá, tá. Verdade. Ah, falando nisso—
+ST: ok
+
+@205 fala id=10737 locutor=京介 alinh=id
+JP: 結局、桐乃はなんで記憶喪失になっちまったんだ？
+EN: Kyousuke「In the end, Kirino, why did you lose your memories?」
+HB: Kyousuke「No fim, Kirino, por que você perdeu suas memórias?」
+ES: 「Al final, Kirino, ¿por qué perdiste tus recuerdos?」
+PT: No fim, Kirino, por que você perdeu a memória?
+ST: ok
+
+@211 fala id=2507 locutor=桐乃 alinh=id
+JP: え、なんでいまさら聞くのよ
+EN: Kirino「Eh? Why are you asking about that now?」
+HB: Kirino「Eh? Por que você está perguntando sobre isso＿agora?」
+ES: 「¿Eh? ¿Por qué preguntas eso ahora?」
+PT: Hã, por que perguntar isso agora?
+ST: ok
+
+@212 fala id=10738 locutor=京介 alinh=id
+JP: いや、ふと思っただけだ。なあ、なんでだよ？
+EN: Kyousuke「No reason really, I just suddenly thought of it. So,＿what was the reason?」
+HB: Kyousuke「Sem nenhuma razão realmente, pensei nisso de＿repente. Então, qual foi a razão?」
+ES: 「No hay una razón en especial, solo lo pensé de repente.＿Entonces, ¿cuál fue la razón?」
+PT: Nada, só me deu na telha. Me diz, por quê?
+ST: ok
+
+@218 fala id=2508 locutor=桐乃 alinh=id
+JP: た、たしかあん時は───２人とチャットしてたらテンションあがっちゃってさ！
+EN: Kirino「I-I remember at that time... I was chatting with the＿other two and then I suddenly got excited!」
+HB: Kirino「Eu me lembro daquela vez... Eu estava conversando＿com as outras duas e, de repente, fiquei empolgada!」
+ES: 「Y-Yo recuerdo que en ese momento... estaba charlando＿con las otras dos y luego de repente me emocioné!」
+PT: S-se não me engano, naquela hora... eu tava conversando com as duas no chat e fiquei toda empolgada!
+ST: ok
+
+@227 fala id=2509 locutor=桐乃 alinh=id
+JP: ん～何でだっけ？……────っ！！
+EN: Kirino「Hmm, what was it about? ......Ah!」
+HB: Kirino「Hmm, do que se tratava? ......Ah!」
+ES: 「Hmm, ¿de qué era? ......¡Ah!」
+PT: Hum~, por que mesmo? ......——!!
+ST: ok
+
+@233 fala id=2510 locutor=桐乃 alinh=id
+JP: ジュース取りに行く時、調子のってたら階段から落ちちゃったの、うん！
+EN: Kirino「I probably got too excited and slipped from the＿stairs while going to get some fruit juice, yeah!」
+HB: Kirino「Provavelmente fiquei muito empolgada e escorreguei＿da escada enquanto ia pegar um suco de fruta, sim!」
+ES: 「¡Probablemente me emocioné demasiado y me resbalé＿de las escaleras mientras iba a buscar un jugo de frutas, sí!」
+PT: Fui pegar suco e, toda animada, caí da escada, é!
+ST: ok
+
+@234 fala id=10739 locutor=京介 alinh=id
+JP: ……階段から落ちるほどのテンションっていったいどんなだよ
+EN: Kyousuke「...Just what got you so excited that you fell from the＿stairs?」
+HB: Kyousuke「...O que te deixou tão empolgada que você caiu das＿escadas?」
+ES: 「...¿Qué fue lo que te emocionó tanto como para＿que cayeras de las escaleras?」
+PT: ......Que empolgação é essa que faz alguém cair da escada?
+ST: ok
+
+@240 fala id=2511 locutor=桐乃 alinh=id
+JP: そ、それは……その、そうそう！　新作ゲームの話とかしてテンションあがっちゃってさ～！　あははははは！
+EN: Kirino「T-That was... umm, that's right! I got all excited＿discussing about a new game～! Ah-ahahaha!」
+HB: Kirino「I-Isso foi... umm, isso mesmo! Fiquei todo animada＿discutindo sobre um novo jogo～! Ah-ahahaha!」
+ES: 「E-Eso fue... umm, ¡eso es! ¡Me emocioné mucho discutiendo＿sobre un juego nuevo～! ¡Ah-ajajaja!」
+PT: I-isso... é que... isso, isso! A gente tava falando de um jogo novo e fiquei toda empolgada~! Ahahahaha!
+ST: ok
+
+@241 fala id=10740 locutor=京介 alinh=id
+JP: まったくしょうもねえというか……
+EN: Kyousuke「You really are hopeless...」
+HB: Kyousuke「Você realmente não tem esperança...」
+ES: 「Eres realmente un caso perdido...」
+PT: Francamente, que coisa mais boba...
+ST: ok
+
+@247 fala id=4042 locutor=黒猫 alinh=id
+JP: ──っふ。そんな話したかしら
+EN: Kuroneko「...Hmph. Were we really discussing that?」
+HB: Kuroneko「...Hmph. Estávamos realmente discutindo isso?」
+ES: 「...Hmph. ¿De verdad estábamos discutiendo eso?」
+PT: —Hmph. Será que falamos disso?
+ST: ok
+
+@256 fala id=16970 locutor=沙織 alinh=id
+JP: ああ、あの事でござるか！
+EN: Saori「Ahh, so it's about that!」
+HB: Saori「Ahh, então é sobre isso!」
+ES: 「Ahh, ¡así que era sobre eso!」
+PT: Ah, então é aquilo!
+ST: ok
+
+@259 fala id=10741 locutor=京介 alinh=id
+JP: え？　どういうことだ？
+EN: Kyousuke「Eh? What are you talking about?」
+HB: Kyousuke「Eh? O que você está falando?」
+ES: 「¿Eh? ¿De qué están hablando?」
+PT: Hã? Que história é essa?
+ST: ok
+
+@265 fala id=2512 locutor=桐乃 alinh=id
+JP: ────っ！！　ちょっとあんた！！　余計な事言わないっ！！
+EN: Kirino「...! You two, stop right now! Don't say anything＿unnecessary!!」
+HB: Kirino「...! Vocês duas, parem agora mesmo! Não digam nada＿desnecessário!!」
+ES: 「...! ¡Ustedes dos, deténganse ahora mismo! ¡No digan nada＿innecesario!!」
+PT: ——!! Ei, você!! Não fala besteira!!
+NT: Revisão: あんた singular no JP (dirigido a quem acabou de falar).
+ST: ok
+
+@271 fala id=4043 locutor=黒猫 alinh=id
+JP: あのとき……先輩が明日帰って来るとか嬉々としてほざいていたわね
+EN: Kuroneko「At that time... you were gleefully babbling about＿Senpai coming home the next day.」
+HB: Kuroneko「Naquela ocasião... você estava tagarelando＿alegremente sobre a volta do Senpai para casa no＿dia seguinte.」
+ES: 「En ese momento... estabas parloteando alegremente sobre＿que Senpai volviera a casa al día siguiente.」
+PT: Naquela hora... você tagarelava toda contente que o senpai voltava no dia seguinte.
+ST: ok
+
+@280 fala id=2513 locutor=桐乃 alinh=id
+JP: なっ！　そ、そんなこと言ってないってば！
+EN: Kirino「Wha-! I-I never said such things!」
+HB: Kirino「O que-! E-eu nunca disse essas coisas!」
+ES: 「¡¿Qué-! Y-Yo nunca dije esas cosas!」
+PT: Q-quê! E-eu não disse nada disso!
+ST: ok
+
+@286 fala id=4044 locutor=黒猫 alinh=id
+JP: そうかしら。修学旅行のお土産を楽しみって言ってて浮かれまくっていたのは、幻覚かしらね
+EN: Kuroneko「Oh really. Then was the way you merrily talked＿about looking forward to the souvenir from his trip＿a hallucination?」
+HB: Kuroneko「Ah, realmente. Então a maneira como você＿alegremente falou em esperar pelo souvenir de sua＿viagem foi uma alucinação?」
+ES: 「¿Oh, en serio? ¿Entonces la manera en que hablabas＿alegremente de esperar el recuerdo de su viaje fue＿una alucinación?」
+PT: Será? A pessoa toda eufórica dizendo que mal podia esperar pela lembrancinha da viagem escolar... foi alucinação, então?
+ST: ok
+
+@292 fala id=2514 locutor=桐乃 alinh=id
+JP: うぅぅぅ～～～っ！！　あんたらなに！？　だから、そんなこと言ってないっ！！
+EN: Kirino「Guhhhh!! What's with you?! I already said I never＿said such things!!」
+HB: Kirino「Guhhhh!! Qual é o seu problema?! Eu já falei que＿nunca disse tais coisas!!」
+ES: 「¡¡Guhhhh!! ¡¿Qué te pasa?! ¡Ya dije que nunca dije esas＿cosas!!」
+PT: Uuuuh~~!! O que deu em vocês!? Já falei que eu não disse isso!!
+ST: ok
+
+@307 fala id=10742 locutor=京介 alinh=id
+JP: ぬうぉ！？　なんで俺を蹴るんだよ！？
+EN: Kyousuke「Ouch?! Why did you kick me!?」
+HB: Kyousuke「Ai?! Por que você me chutou!?」
+ES: 「¡¿Auch?! ¡¿Por qué me pateaste?!」
+PT: Nuoh!? Por que você me chutou!?
+ST: ok
+
+@308 fala id=2515 locutor=桐乃 alinh=id
+JP: うっさい！！　そこの記憶はもどってないから知らない！
+EN: Kirino「Shut up!! I haven't gotten back that part of my＿memory, so I don't know anything!」
+HB: Kirino「Cale-se!! Não recuperei essa parte da minha＿memória, então não sei de nada!」
+ES: 「¡Cállate!! No he recuperado esa parte de mi memoria, ¡así＿que no sé nada!」
+PT: Cala a boca!! Essa parte da memória não voltou, então eu não sei!
+ST: ok
+
+@310 fala id=2516 locutor=桐乃 alinh=id
+JP: 全然！！！！
+EN: Kirino「I don't know-!!!!!」
+HB: Kirino「Eu não sei-!!!!!」
+ES: 「¡¡No sé-!!!!!」
+PT: Nada!!!!
+ST: ok
+
+@313 fala id=2517 locutor=桐乃 alinh=id
+JP: 知らないんだから～～～ッ！！！！！
+EN: Kirino「Anything at all, okay!!!!!」
+HB: Kirino「Qualquer coisa, tudo bem!!!!!」
+ES: 「¡¡Nada en absoluto, ¿de acuerdo?!!!!!」
+PT: Eu não sei de nadaaaaa~~!!!!!
+ST: ok
+
+@333 narracao id=10743 alinh=id
+JP: ……今ならわかる。桐乃の記憶喪失で、俺が一番恐れたことがなんなのか
+EN: ...I understand right now. What I feared most about＿Kirino losing her memories.
+HB: ...Eu entendo agora. O que eu mais temia sobre＿Kirino perder suas memórias.
+ES: ...Entiendo ahora. Lo que más temía de que Kirino perdiera＿sus recuerdos.
+PT: ......Agora eu entendo. O que eu mais temia com a amnésia da Kirino.
+ST: ok
+
+@334 narracao id=10744 alinh=id
+JP: それは、兄妹の関係がリセットされちまうって事だ
+EN: It was the fear that our sibling relationship would＿return to what it was before.
+HB: Era o medo de que nosso relacionamento entre irmãos＿voltasse ao que era antes.
+ES: Era el miedo de que nuestra relación de hermanos volviera＿a ser como era antes.
+PT: Era a relação de irmãos voltar à estaca zero.
+ST: ok
+
+@335 narracao id=10745 alinh=id
+JP: この1年でちーーーーっとは仲良くなったはずの桐乃との思い出だけは無くしたくなかった
+EN: I didn't want her to lose only the memories of this＿past year where our sibling relationship got＿sliiightly better.
+HB: Eu não queria que ela perdesse apenas as lembranças＿do ano passado, quando nosso relacionamento entre＿irmãos melhorou um pouco.
+ES: No quería que perdiera solo los recuerdos de este último año＿en el que nuestra relación de hermanos mejoró un poquito.
+PT: Só as lembranças deste ano com a Kirino, em que a gente se deu um pouquiiiiiinho melhor, eu não queria que se perdessem.
+NT: Revisão: 無くしたくなかった sem sujeito explícito; passiva preserva a ambiguidade.
+ST: ok
+
+@336 narracao id=10746 alinh=id
+JP: 記憶が戻って友達と笑い、なぜか顔を真っ赤に恥ずかしがる桐乃を見て……
+EN: Looking at Kirino smiling with her friends, her face＿flushed red for some reason, with her memories＿recovered...
+HB: Olhando para Kirino sorrindo com suas amigas, seu＿rosto ficou vermelho por alguma razão, com suas＿memórias recuperadas...
+ES: Viendo a Kirino sonriendo con sus amigas, con su cara＿sonrojada por alguna razón, con sus recuerdos recuperados...
+PT: Vendo a Kirino, com a memória de volta, rindo com as amigas e, por algum motivo, toda vermelha de vergonha...
+ST: ok
+
+@337 narracao id=10747 alinh=id
+JP: ……ふと、俺はこう想っちまったんだ
+EN: ...Suddenly, this came to mind:
+HB: ...De repente, isso me veio à mente:
+ES: ...De repente, esto vino a mi mente:
+PT: ......de repente, pensei uma coisa:
+ST: ok
+
+@338 narracao id=10748 alinh=id
+JP: 【俺の妹がこんなに可愛いわけがない】──ってな
+EN: 【My Little Sister Can't Be This Cute.】
+HB: 【Minha irmãzinha não pode ser tão fofa.】
+ES: 【Mi Hermanita No Puede Ser Tan Linda.】
+PT: 【Não tem como minha irmã ser tão fofa assim】—pois é.
+NT: 【俺の妹がこんなに可愛いわけがない】 [provisório]: palavra-chave O.R.E. = título da série no padrão dos títulos de rota.
+ST: ok
+
+@366 aviso alinh=seq
+JP: オプションに『ツーショット弾幕』が追加されました
+EN: "TwoShot Barrage" is now available in options
+HB: "TwoShot Barrage" is now available in options
+PT: "Comentários na Conversa a Dois" foi adicionado às Opções.
+ST: ok
+
+@368 aviso alinh=seq
+JP: オプションに『ツーショットヒント』が追加されました
+EN: "TwoShot Hint" is now available in options
+HB: "TwoShot Hint" is now available in options
+PT: "Dicas da Conversa a Dois" foi adicionado às Opções.
+ST: ok
+
+@371 aviso alinh=seq
+JP: O.R.E.『俺の妹がこんなに可愛いわけがない』は_『はじめから』を選択すると引き継いで使用できます
+EN: O.R.E "My Little Sister Can't Be This Cute"_can be used after you have started a New Game.
+HB: O.R.E "My Little Sister Can't Be This Cute"_can be used after you have started a New Game.
+PT: A O.R.E. "Não tem como minha irmã ser tão fofa assim"_pode ser usada ao escolher "Initial start".
+NT: 『はじめから』 = botão 'Initial start' da tela de título (imagem em JP/EN).
+ST: ok

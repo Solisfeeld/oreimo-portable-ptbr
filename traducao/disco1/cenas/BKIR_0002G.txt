@@ -1,0 +1,238 @@
+# CENA BKIR_0002G
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹が風呂に入っているわけがない
+EN: Kirino Route · There's No Way My Little Sister Is In The Bathroom
+HB: Rota Kirino · Não tem como minha irmãzinha estar no banheiro
+ES: Ruta de Kirino · Es Imposible Que Mi Hermanita Esté En El Baño
+PT: Rota Kirino · Não tem como minha irmã estar no banho
+ST: ok
+
+@12 fala id=5979 locutor=京介 alinh=id
+JP: 桐乃ー
+EN: Kyousuke「Kirino～」
+HB: Kyousuke「Kirino～」
+ES: 「Kirino～」
+PT: Kiriiino.
+ST: ok
+
+@14 narracao id=6792 alinh=id
+JP: 部屋の中の反応はなし、か。どうやら部屋にはいないみてーだな
+EN: No response, huh. She must not be in her room＿right now.
+HB: Sem resposta, hein. Ela não deve estar em seu＿quarto neste momento.
+ES: Sin respuesta, eh. No debe estar en su habitación ahora mismo.
+PT: Nenhuma resposta no quarto, é? Pelo jeito ela não tá aí.
+ST: ok
+
+@24 fala id=5980 locutor=京介 alinh=id
+JP: 桐乃ー
+EN: Kyousuke「Kirino～」
+HB: Kyousuke「Kirino～」
+ES: 「Kirino～」
+PT: Kiriiino.
+ST: ok
+
+@34 fala id=5981 locutor=京介 alinh=id
+JP: 桐乃さーん、どこにいるんスかー
+EN: Kyousuke「Kirino-san, where are you?」
+HB: Kyousuke「Kirino-san, onde está você?」
+ES: 「Kirino-san, ¿dónde estás?」
+PT: Dona Kirino, cadê a senhora?
+NT: 桐乃さーん…んスか: tratamento falsamente respeitoso, irônico.
+ST: ok
+
+@35 fala id=5982 locutor=京介 alinh=id
+JP: ん？　この鼻歌？　……風呂場の方か
+EN: Kyousuke「Hm? Do I hear humming? ...Sounds like it's coming＿from the bathroom.」
+HB: Kyousuke「Hm? Estou ouvindo um cantarolar? ...Soa como se＿estivesse vindo do banheiro.」
+ES: 「¿Hm? ¿Escucho un tarareo? ...Suena como si viniera＿del baño.」
+PT: Hm? Esse cantarolar? ......Vem do banheiro.
+ST: ok
+
+@36 fala id=5983 locutor=京介 alinh=id
+JP: そうっすか。俺が疲れきって修学旅行から帰ってきたってのに、妹様は優雅に風呂っすか
+EN: Kyousuke「Ah, I get it. I come back from my school trip,＿exhausted, and here's my sister, leisurely enjoying＿her bath.」
+HB: Kyousuke「Ah, entendi. Volto de minha viagem escolar,＿exausto, e aqui está minha irmã, aproveitando o＿banho dela.」
+ES: 「Ah, ya veo. Regreso de mi viaje escolar, agotado, y aquí＿está mi hermana, disfrutando tranquilamente de su baño.」
+PT: Ah, é assim? Eu volto exausto da viagem escolar, e a madame tá tomando seu banho com toda a elegância?
+ST: ok
+
+@37 narracao id=6793 alinh=id
+JP: 別にアイツの顔なんか見たくもないし、土産のご当地メルルは着替えの上にでも置いておきゃいいだろ
+EN: It's not like I plan on sneaking a peek, so it should＿be fine if I put the Regional Edition Meruru＿souvenir on top of her clean clothes, right?
+HB: Não é como se eu planejasse dar uma espiada, então＿tudo bem se eu colocar o souvenir da Edição Regional＿Meruru em cima de suas roupas limpas, certo?
+ES: No es que planees... planee espiar, así que debería estar bien＿si pongo el recuerdo de Meruru Edición Regional encima＿de su ropa limpia, ¿no?
+PT: Não que eu queira ver a cara dela, mesmo; é só deixar a lembrancinha, a Meruru regional, em cima da roupa limpa dela.
+NT: EN errou ('sneaking a peek'); JP: 別にアイツの顔なんか見たくもない = nem quero ver a cara dela.
+ST: ok
+
+@47 narracao id=6794 alinh=id
+JP: それにしても、桐乃の奴……服やら、スカートやらその他、なんやらかんやらまで脱ぎっぱなしじゃねえか
+EN: Nevertheless, that Kirino... does she really need to＿throw her clothes around the room after taking＿them off?
+HB: No entanto, a Kirino... ela realmente precisa jogar＿suas roupas pelo quarto depois de tirá-las?
+ES: No obstante, esa Kirino... ¿de verdad necesita tirar su ropa＿por la habitación después de quitársela?
+PT: Mas, sério, essa Kirino... largou roupa, saia e tudo quanto é coisa espalhado do jeito que tirou.
+ST: ok
+
+@48 narracao id=6796 alinh=id
+JP: …………あいつは恥じらいっちゅーもんを知らんのか
+EN: ...Does she have any shame at all?
+HB: ...Ela tem alguma vergonha?
+ES: ...¿Acaso tiene algo de vergüenza?
+PT: ............Será que ela não sabe o que é pudor?
+ST: ok
+
+@49 fala id=5984 locutor=京介 alinh=id
+JP: たく、しょうがねえ。せめて洗濯機に放りこんでやるか
+EN: Kyousuke「Oh well, I guess there's no helping it, I can at least＿put them in the washing machine for her.」
+HB: Kyousuke「Bem, acho que não há como evitar, pelo menos posso＿colocá-las na máquina de lavar para ela.」
+ES: 「Oh bueno, supongo que no hay remedio, al menos puedo＿ponerlas en la lavadora por ella.」
+PT: Francamente, fazer o quê. Pelo menos vou jogar na máquina de lavar.
+ST: ok
+
+@59 fala locutor=桐乃 alinh=seq
+JP: …………
+EN: Kirino「.........」
+HB: Kirino「.........」
+ES: 「.........」
+PT: ............
+ST: ok
+
+@60 fala id=5985 locutor=京介 alinh=id
+JP: …………た、ただいま
+EN: Kyousuke「......I-I'm home.」
+HB: Kyousuke「......E-Estou em casa.」
+ES: 「......Y-Ya llegué.」
+PT: ............C-cheguei.
+ST: ok
+
+@61 fala id=1838 locutor=桐乃 alinh=id
+JP: きゃ、きゃああああああああああああああああ──ッ！
+EN: Kirino「Ah-aah, Ahhhhhhhhhhhhhhhhhhhhhhhhhhhhh!」
+HB: Kirino「Ah-aah, Ahhhhhhhhhhhhhhhhhhhhhhhhhhhhh!」
+ES: 「¡Ah-aah, Ahhhhhhhhhhhhhhhhhhhhhhhhhhhhh!」
+PT: Kyaaa, kyaaaaaaaaaaaaaaaaaaaaaaaa—!
+ST: ok
+
+@71 fala id=5986 locutor=京介 alinh=id
+JP: のおおおおおおおおおおおおおっ！？
+EN: Kyousuke「Whaaaaaaaaaaaaaaaaaaaaaaaa!?」
+HB: Kyousuke「O queeeeeeeeeeeeeeeeeeee!?」
+ES: 「¡¿Quéééééééééééééééééééééééééé?!」
+PT: Nooooooooooooooooooo!?
+ST: ok
+
+@83 fala id=5987 locutor=京介 alinh=id
+JP: ってて……あ、あの野郎……思いっきり殴りやがって……
+EN: Kyousuke「O-Ouch...ah, that girl... coming out and hitting me＿without warning...」
+HB: Kyousuke「Ai... ah, aquela garota... saindo e me batendo sem＿avisar...」
+ES: 「O-Oh...ah, esa chica... saliendo＿y golpeándome sin avisar...」
+PT: Ai, ai... a-aquela peste... me socou com toda a força...
+ST: ok
+
+@84 fala id=5988 locutor=京介 alinh=id
+JP: いくらなんでも怒りすぎだっつーの
+EN: Kyousuke「She doesn't have to be THAT angry about it!」
+HB: Kyousuke「Ela não precisa ficar TÃO zangada com isso!」
+ES: 「¡No tiene que enojarse TANTO por eso!」
+PT: Também não precisava ficar tão brava assim.
+ST: ok
+
+@85 fala id=5989 locutor=京介 alinh=id
+JP: 兄妹なんだから、ちょっとくらい見たっていいだろ
+EN: Kyousuke「We ARE siblings, so a little peek shouldn't mean＿anything, right?」
+HB: Kyousuke「Nós SOMOS irmãos, então uma espiada não deveria＿significar nada, certo?」
+ES: 「Somos hermanos, así que un pequeño vistazo no debería＿significar nada, ¿verdad?」
+PT: Somos irmãos, ver um pouquinho não tem problema, né?
+NT: 兄妹 = somos irmãos (irmão e irmã).
+ST: ok
+
+@87 fala id=1839 locutor=桐乃 alinh=id
+JP: いいわけないでしょ！　死ね！
+EN: Kirino「What kind of excuse is that?! Die!」
+HB: Kirino「Que tipo de desculpa é essa?! Morra!」
+ES: 「¡¿Qué clase de excusa es esa?! ¡Muere!」
+PT: É claro que tem! Morre!
+NT: いいわけない = 'claro que não pode' (EN leu 言い訳 'desculpa').
+ST: ok
+
+@89 narracao id=6797 alinh=id
+JP: ……しまった。完全に怒らせてしまったらしい
+EN: ...Crap, looks like I've gotten her pretty mad.
+HB: ...Droga, parece que eu a deixei bem brava.
+ES: ...Rayos, parece que la he enojado bastante.
+PT: ......Droga. Pelo jeito deixei ela furiosa de vez.
+ST: ok
+
+@90 fala id=5990 locutor=京介 alinh=id
+JP: ……失敗したな。土産を渡して、ちゃんと謝ろう
+EN: Kyousuke「...I really screwed up. I'll just give her the souvenir＿and apologize later, in person.」
+HB: Kyousuke「...Eu realmente estraguei tudo. Vou dar a ela o＿souvenir e pedir desculpas mais tarde,＿pessoalmente.」
+ES: 「...Realmente la regué. Solo le daré el recuerdo y＿me disculparé luego, en persona.」
+PT: ......Pisei na bola. Vou entregar a lembrancinha e pedir desculpa direito.
+ST: ok
+
+@97 narracao id=6798 alinh=id
+JP: それから小一時間経った後、機を見計らってまた桐乃に会いに行ったのだが……
+EN: After about an hour, I tried to find a good chance to＿talk with Kirino, but...
+HB: Após cerca de uma hora, tentei encontrar uma boa＿chance de conversar com Kirino, mas...
+ES: Después de aproximadamente una hora, intenté encontrar＿una buena oportunidad para hablar con Kirino, pero...
+PT: Uma horinha depois, esperei o momento certo e fui falar com a Kirino de novo, mas...
+ST: ok
+
+@103 fala id=5991 locutor=京介 alinh=id
+JP: よう、さっきは悪かったな
+EN: Kyousuke「Yo, I'm really sorry about what happened back＿there.」
+HB: Kyousuke「Ei, sinto muito pelo que aconteceu lá atrás.」
+ES: 「Oye, de verdad lamento lo que pasó allá atrás.」
+PT: E aí, foi mal agora há pouco.
+ST: ok
+
+@108 fala locutor=桐乃 alinh=seq
+JP: ……
+EN: Kirino「......」
+HB: Kirino「......」
+ES: 「......」
+PT: ......
+ST: ok
+
+@109 fala id=5992 locutor=京介 alinh=id
+JP: ……土産、買ってきたぞ？　機嫌直せって
+EN: Kyousuke「...Look, I bought you the souvenir, okay? Come on,＿don't be angry.」
+HB: Kyousuke「...Olha, eu comprei o souvenir para você, ok?＿Vamos, Não fique zangada.」
+ES: 「...Mira, te compré el recuerdo,＿¿okay? Vamos, no te enojes.」
+PT: ......Eu trouxe a lembrancinha, viu? Para de emburrar.
+ST: ok
+
+@111 fala locutor=桐乃 alinh=seq
+JP: ……………………
+EN: Kirino「..............」
+HB: Kirino「..............」
+ES: 「..............」
+PT: ........................
+ST: ok
+
+@113 fala id=1840 locutor=桐乃 alinh=id
+JP: ウザいんだけど
+EN: Kirino「You're being annoying.」
+HB: Kirino「Você está sendo irritante.」
+ES: 「Estás siendo molesto.」
+PT: Que chato.
+ST: ok
+
+@114 narracao id=6799 alinh=id
+JP: やべえ……怒ってる……
+EN: Not good... she's still angry at me...
+HB: Nada bom... ela ainda está com raiva de mim...
+ES: Nada bien... todavía está enojada conmigo...
+PT: Ferrou... ela tá brava...
+ST: ok
+
+@115 fala id=5994 locutor=京介 alinh=id
+JP: そ、そう言うなって。ほら、これ、土産
+EN: Kyousuke「D-Don't be like that. Here, I got the souvenir for＿you.」
+HB: Kyousuke「N-Não fique assim. Aqui, eu tenho o souvenir＿para você.」
+ES: 「N-No seas así. Aquí, te conseguí el recuerdo.」
+PT: N-não fala assim. Olha aqui, a lembrancinha.
+ST: ok

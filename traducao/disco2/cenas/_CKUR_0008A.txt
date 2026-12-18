@@ -1,0 +1,643 @@
+# CENA _CKUR_0008A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 松戸ブラックキャットの飛翔
+EN: The Flight of the Matsudo Black Cat
+ES: El Vuelo Del Gato Negro De Matsudo
+PT: O voo da Matsudo Black Cat
+NT: 松戸ブラックキャット: apelido da Kuroneko nos fliperamas (Matsudo, Chiba); mantido em inglês como no JP. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@16 narracao alinh=seq
+JP: で、結局――＿俺と黒猫は、他に行く場所も思いつかないままゲーセンに足を踏み入れていた。
+EN: Finally, Kuroneko and I, having no other place we＿could think of going to, eventually made our way to＿the arcade.
+PT: E, no fim —＿sem pensar em outro lugar aonde ir, eu e a Kuroneko entramos num fliperama.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@17 fala id=4210 locutor=京介 alinh=id
+JP: ……まあ、こういうのが俺たちらしいのかもな
+EN: Kyousuke「Well, this place is more suited for us after all.」
+ES: 「Bueno, este lugar nos queda mejor a nosotros después＿de todo.」
+PT: ......Bom, talvez isso seja a nossa cara.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@23 fala id=3625 locutor=黒猫 alinh=id
+JP: どうかしたの？
+EN: Kuroneko「What's wrong?」
+ES: 「Qué pasa?」
+PT: O que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=4211 locutor=京介 alinh=id
+JP: いや、なんでもない
+EN: Kyousuke「No, it's nothing.」
+ES: 「No, no es nada.」
+PT: Não, nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 narracao alinh=seq
+JP: ここは独特な空気で落ち着かないんだよなあ。
+EN: This place's unique ambiance keeps you from＿calming down.
+PT: Esse lugar tem um clima próprio que me deixa inquieto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@26 fala id=4212 locutor=京介 alinh=id
+JP: なにかやりたいゲームでもあんの？
+EN: Kyousuke「Do you have any game you want to play?」
+ES: 「Tienes algún juego que quieras jugar?」
+PT: Tem algum jogo que você quer jogar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 fala id=3626 locutor=黒猫 alinh=id
+JP: そういうわけではないのだけれど……
+EN: Kuroneko「It's not like I do, although...」
+ES: 「No es como que tenga, aunque...」
+PT: Não exatamente......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 fala id=4213 locutor=京介 alinh=id
+JP: そう言えば最近、見てないよな
+EN: Kyousuke「Speaking of which, I haven't seen you play much＿lately.」
+PT: Pensando bem, faz tempo que eu não vejo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 fala id=3627 locutor=黒猫 alinh=id
+JP: なにかしら？　藪から棒に
+EN: Kuroneko「What do you mean? Bringing this up out of the＿blue...」
+PT: O quê? Assim, do nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 fala id=4214 locutor=京介 alinh=id
+JP: いや。久しぶりにさ、黒猫がゲームしてる所を見てみたい
+EN: Kyousuke「Nah, it's just been awhile. I just wanted to see you＿playing games.」
+PT: É que eu queria ver você jogando de novo, depois de tanto tempo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@42 fala id=3628 locutor=黒猫 alinh=id
+JP: 私の腕前は、あなたも知っているのではなくて？
+EN: Kuroneko「You already know of my skills, right?」
+ES: 「Ya conoces mis habilidades, no?」
+PT: Você já conhece a minha habilidade, não?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=4215 locutor=京介 alinh=id
+JP: そりゃそうだけどさ、前よりも腕上がってるんだろ？
+EN: Kyousuke「That's true, but did you get better since then?」
+ES: 「Cierto, pero has mejorado desde entonces?」
+PT: Conheço, mas você deve ter melhorado, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 fala id=3629 locutor=黒猫 alinh=id
+JP: ……でも、それではあなたが退屈でしょう
+EN: Kuroneko「...But, wouldn't that be boring for you?」
+ES: 「...Pero, no sería aburrido para ti?」
+PT: ......Mas aí você vai ficar entediado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 fala id=4216 locutor=京介 alinh=id
+JP: そんなことねえって
+EN: Kyousuke「Nah, not at all.」
+ES: 「Nah, para nada.」
+PT: Que nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 narracao alinh=seq
+JP: 格ゲーに限らず、上手い奴のゲームプレイを脇で見るのって、けっこう面白いし。＿それが自分の彼女だってんならなおのことだろ。
+EN: It's not just fighting games, but for any game, we＿spectators get a kick out of watching skilled＿players. Even more so if that player's my girlfriend.
+PT: Não só jogo de luta: ver alguém bom jogando do lado é bem divertido.＿Ainda mais sendo a minha namorada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@53 fala id=3630 locutor=黒猫 alinh=id
+JP: ……まあ、そこまで言われては仕方ないわね
+EN: Kuroneko「If you put it that way, I guess I might as well.」
+ES: 「Si lo pones así, supongo que podría.」
+PT: ......Bem, se você insiste tanto, não tem jeito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@55 fala id=3631 locutor=黒猫 alinh=id
+JP: じゃあ、そこで私の華麗な勝利を見ていてちょうだい
+EN: Kuroneko「Now then, I will have you witness my magnificent＿victories.」
+PT: Então, assista daí à minha vitória esplêndida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=3632 locutor=黒猫 alinh=id
+JP: さあ、始めましょう。夜の闇よりもなお暗い、魔の宴を……
+EN: Kuroneko「Let us begin. Darker than the still of midnight, the＿devil's banquet...」
+PT: Vamos começar. O banquete demoníaco, mais escuro que as trevas da noite......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@78 fala id=4576 locutor=実況 alinh=id
+JP: おおっと、挑戦者が壁際ギリギリまで追い込まれたー！？これはもう後がないぞ！
+EN: Commentary「Whoa! The challenger's been driven to the corner?!＿There's no way out now!」
+PT: Opa, o desafiante foi encurralado no cantinho da parede!? Agora não tem mais pra onde fugir!
+NT: 実況 = narrador improvisado das partidas (@89). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@79 fala id=4561 locutor=オタク１ alinh=id
+JP: おい、もうこれで２０人抜きだぞ……
+EN: Otaku 1「Hey, it's a 20-win streak now...」
+ES: 「Oye, ya van 20 victorias seguidas...」
+PT: Ei, já são vinte seguidas......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@80 fala id=4570 locutor=オタク２ alinh=id
+JP: だがヤツなら……『イナズマ』と呼ばれたあの男ならきっと……！
+EN: Otaku 2「But if it's him... that "Inazuma" guy will surely...!」
+ES: 「Pero si es él... Ese sujeto "Inazuma" seguramente...!」
+PT: Mas ele...... o cara que chamam de "Relâmpago" com certeza vai......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 fala id=4577 locutor=実況 alinh=id
+JP: ここで挑戦者、イチかバチかの賭けに出る！　超必殺技の炸裂ダーッ！！
+EN: Commentary「The challenger's putting it all on the line! He's using＿a super!」
+PT: E o desafiante parte para o tudo ou nada! Solta o super golpe especial!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@82 fala id=4578 locutor=実況 alinh=id
+JP: ……え？　なに？　あの猛攻を全部防いで……？　おおっと、状況がひっくり返ったーっ！
+EN: Commentary「...Huh? What? She blocked every hit of that＿fearsome attack...? Whoa! It's a total reversal!」
+PT: ......Hã? O quê? Defendeu aquela investida inteira......? Opa, o jogo virou!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@83 fala id=4562 locutor=オタク１ alinh=id
+JP: すげえ、壁ハメしにきた相手を逆に壁際まで追い込んだ！
+EN: Otaku 1「Amazing, she escaped the corner by putting her＿opponent in it!」
+PT: Incrível, quem tentou prender na parede é que foi encurralado na parede!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 fala id=4571 locutor=オタク２ alinh=id
+JP: おいおいマジかよ……目押し精度ハンパねぇよ！？
+EN: Otaku 2「Hey whoa, are you serious...? Her inputs are＿frame-perfect?!」
+PT: Ei, ei, é sério isso...... que precisão de timing absurda!?
+NT: 目押し = apertar no frame exato → 'precisão de timing'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 fala id=4579 locutor=実況 alinh=id
+JP: 画面端からの華麗な逆転！　これは決まったー！！
+EN: Commentary「An awesome comeback from the corner! Here＿comes the final blow!!」
+PT: Uma virada esplêndida do canto da tela! E acabou!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=4563 locutor=オタク１ alinh=id
+JP: いやいや、どんな神プレイだよ！　こんなの現実にありえるのか！？
+EN: Otaku 1「N-No way, what kind of godly play is this! Is this＿even for real?!」
+PT: Não, não, que jogada divina é essa! Isso existe na vida real!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@87 narracao alinh=seq
+JP: 黒猫が勝ち進むうち、気付けば格闘ゲームコーナーには人だかりができていた。
+EN: As Kuroneko's win advanced her to the next round,＿I noticed that the fighting games corner attracted＿a crowd.
+PT: Enquanto a Kuroneko ia vencendo uma atrás da outra, quando vi, tinha juntado uma multidão na área dos jogos de luta.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@88 fala id=4217 locutor=京介 alinh=id
+JP: ってか、こいつらはどこから湧いてきたんだ？
+EN: Kyousuke「I mean, just where did all these people come＿from?!」
+PT: Aliás, de onde saiu esse povo todo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@89 narracao alinh=seq
+JP: いつの間にか、黒猫の対戦内容を実況しだす奴まで出てきてるし。＿さっきまでは割と空いてただろ、ここ……。
+EN: I don't know when this happened, but there are＿people commentating over her matches. There＿weren't many people here earlier...
+PT: E, sem eu perceber, apareceu até alguém narrando as lutas da Kuroneko.＿Até agora há pouco isso aqui estava bem vazio......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@90 fala id=3633 locutor=黒猫 alinh=id
+JP: ふっ、甘いわ……その程度では私のコンボはしのげない……
+EN: Kuroneko「Hmph, too naive. You can't outlast my combo like＿that...」
+PT: Hmpf, ingênuo...... desse jeito não vai aguentar o meu combo......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 narracao alinh=seq
+JP: 黒猫は黒猫で、すっかり熱中してるし。
+EN: Kuroneko's being Kuroneko. She's totally into it.
+ES: Kuroneko está siendo Kuroneko. Está completamente metida＿en ello.
+PT: E a Kuroneko, do jeito dela, completamente absorta.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 fala id=4218 locutor=京介 alinh=id
+JP: ……ん？
+EN: Kyousuke「...Hmm?」
+ES: 「...Hmm?」
+PT: ......Hm?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@93 narracao alinh=seq
+JP: とそこで、俺はゲームの《筐体：きょうたい》に括られた一冊のノートを見つけた。
+EN: At this moment, I noticed a notebook tied to the＿side of the game cabinet.
+PT: Foi aí que eu encontrei um caderno amarrado ao gabinete do jogo.
+NT: 《筐体：きょうたい》 → 'gabinete' (do fliperama). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@94 fala id=4219 locutor=京介 alinh=id
+JP: 交流ノート？　中身は……このゲームの対戦記録か
+EN: Kyousuke「Record book? Inside is... a record of the matches of＿this game?」
+PT: Caderno de recados? O conteúdo é...... o registro de partidas deste jogo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 narracao alinh=seq
+JP: ノートに書かれていたのは、ここ１ヶ月の連勝記録。＿幾らかページをめくった俺は、思わず頭を抱えていた。そのノートには――
+EN: What's written here is a record of win streaks for＿the month. The more pages I turned, the more I＿grew perplexed. The contents:
+PT: O que estava escrito no caderno eram as sequências de vitórias do último mês.＿Folheei algumas páginas e levei as mãos à cabeça. No caderno estava—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@98 narracao alinh=seq
+JP: 『〇月〇日〇時頃、黒のコスプレ女が３２連勝』
+EN: 〇〇/〇〇 〇〇:〇〇, Girl in Black Cosplay 32-win＿streak.
+PT: "Dia X/X, por volta das X horas, a mulher de cosplay preto: 32 vitórias seguidas"
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@99 narracao alinh=seq
+JP: 『〇月×日△時頃、黒のコスプレ女がこの間の連勝記録を更新。３７連勝』
+EN: ××/〇〇 △△:△△, Girl in Black Cosplay record＿update. 37-win streak.
+PT: "Dia X/Y, por volta das Z horas, a mulher de cosplay preto bate o recorde anterior: 37 vitórias seguidas"
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 narracao alinh=seq
+JP: と、それぞれ違う筆跡で書かれていた。＿この黒のコスプレ女って、やっぱり黒猫のことだよな？
+EN: It continued like that in different handwriting. This＿"Girl in Black Cosplay", it's gotta be Kuroneko,＿right?
+PT: Cada um escrito com uma letra diferente.＿Essa tal mulher de cosplay preto...... só pode ser a Kuroneko, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@101 fala id=4220 locutor=京介 alinh=id
+JP: どれだけこのゲーセンに通ってるんだ黒猫……
+EN: Kyousuke「Just many times have you been to this arcade,＿Kuroneko...」
+PT: Quanto tempo a Kuroneko passa neste fliperama......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@127 fala id=3634 locutor=黒猫 alinh=id
+JP: まあ、こんなものよ。見ていてくれた？
+EN: Kuroneko「And that's that. Were you watching?」
+ES: 「Y eso fue todo. Estabas mirando?」
+PT: Bem, foi isso. Estava assistindo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@128 fala id=4221 locutor=京介 alinh=id
+JP: ああ、凄まじい戦いだったよ
+EN: Kyousuke「Yeah, it was an intense battle!」
+ES: 「Sí, fue una batalla intensa!」
+PT: Tava, foi uma luta absurda.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@129 narracao alinh=seq
+JP: 黒猫が強すぎて、むしろ挑戦者のヤツに同情したくなるくらいにな。＿まあ、俺が黒猫以外を応援することなんてないけど。
+EN: She was so strong, I started sympathizing with the＿challengers. Well, it's not like I would cheer for＿anyone other than Kuroneko, of course.
+PT: A Kuroneko era tão forte que dava até dó do desafiante. Bom, não que eu fosse torcer pra alguém que não fosse a Kuroneko.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@131 fala id=4222 locutor=京介 alinh=id
+JP: 本当にすごいな、お前
+EN: Kyousuke「You're truly amazing.」
+ES: 「Eres realmente increíble.」
+PT: Você é demais mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@133 fala id=3635 locutor=黒猫 alinh=id
+JP: そ、それほどでもないわ
+EN: Kuroneko「I-I'm not that amazing...」
+ES: 「N-No soy tan increíble...」
+PT: N-nem tanto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@134 narracao alinh=seq
+JP: 黒猫はなにやら、もじもじと指を絡めて俯いた。＿くーっ、こういうところが可愛いんだよなあ、もう！
+EN: For some reason, Kuroneko started fidgeting with＿her fingers, looking down bashfully. HNNGGHH! This＿is when she's the cutest, yeah!
+PT: A Kuroneko entrelaçou os dedos, toda encabulada, e baixou a cabeça.＿Ah, é desse jeitinho que ela é fofa, poxa!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@136 fala id=4223 locutor=京介 alinh=id
+JP: そういえばさ、黒猫
+EN: Kyousuke「By the way, Kuroneko.」
+ES: 「Por cierto, Kuroneko.」
+PT: Por falar nisso, Kuroneko,
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@142 fala id=3636 locutor=黒猫 alinh=id
+JP: なにかしら？
+EN: Kuroneko「What is it?」
+ES: 「Qué es?」
+PT: O que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@143 fala id=4224 locutor=京介 alinh=id
+JP: さっき、そこに掛けてあった交流ノートってやつ見たんだけど
+EN: Kyousuke「Earlier, I took a look at the attached record＿notebook.」
+PT: Vi agora há pouco o tal caderno de recados que estava ali pendurado,
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@145 fala id=3637 locutor=黒猫 alinh=id
+JP: ……ああ、あれ
+EN: Kuroneko「Ah, that...」
+ES: 「Ah, eso...」
+PT: ......Ah, aquilo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@146 fala id=4225 locutor=京介 alinh=id
+JP: どう考えてもお前のことだとしか思えない連勝記録が書き連ねてあるんだが、お前このゲーセンの常連なわけ？
+EN: Kyousuke「No matter how many times I considered it, those＿win streaks can only be from you, are you a＿regular here?」
+PT: tem uma lista de recordes de vitórias que só podem ser seus. Você é frequentadora deste fliperama?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@152 fala id=3638 locutor=黒猫 alinh=id
+JP: そういうわけじゃないわ。ただ、最近この辺には足を運ぶの
+EN: Kuroneko「It's not like that. It's just that I've been around this＿area lately.」
+PT: Não é bem isso. É que, ultimamente, tenho vindo para estes lados.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@153 fala id=4226 locutor=京介 alinh=id
+JP: そりゃまた、どうして？
+EN: Kyousuke「Yeah, but why?」
+ES: 「Sí, pero por qué?」
+PT: E por quê?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@155 fala id=3639 locutor=黒猫 alinh=id
+JP: 聞いた話なのだけれど、シスカリの世界大会で優勝した＿スゴ腕ゲーマーがこのあたりに出没するらしいの
+EN: Kuroneko「It's just a rumor I heard but, the legendary＿champion of the Siscaly World Tournament comes＿here often.」
+PT: Ouvi dizer que um jogador fenomenal, campeão do mundial de Siscaly,＿anda aparecendo por aqui.
+NT: シスカリ = "Siscaly" (GLOSSARIO §3). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@156 narracao alinh=seq
+JP: シスカリの世界大会ねえ。＿前に、黒猫が出場して負けちまったアレか。
+EN: The Siscaly World Tournament. The one Kuroneko＿participated in and lost.
+PT: Mundial de Siscaly, é.＿Aquele em que a Kuroneko participou e perdeu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@157 fala id=4227 locutor=京介 alinh=id
+JP: そいつを探して、この辺りをうろついてたと
+EN: Kyousuke「So you were looking for that person, hence＿spending time here.」
+PT: E você andava por aqui procurando esse cara.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@163 fala id=3640 locutor=黒猫 alinh=id
+JP: 結局、会うことはできなかったけれど……
+EN: Kuroneko「But in the end, we have yet to meet each other...」
+ES: 「Pero al final, aún no nos hemos conocido...」
+PT: No fim, não consegui encontrar......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@164 fala id=4228 locutor=京介 alinh=id
+JP: そっか。今のお前ならもしかしたら勝てるかもしれないな
+EN: Kyousuke「I see. But you could probably still win, as you are＿now.」
+PT: Entendi. Do jeito que você tá agora, talvez até conseguisse ganhar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@170 fala id=3641 locutor=黒猫 alinh=id
+JP: そう上手くはいかないわ。＿正直なところ、今日の勝利も完璧とは言い切れないものだったし……
+EN: Kuroneko「I'm not that good. Frankly speaking, the victory＿today can't be considered flawless...」
+PT: Não é tão simples assim.＿Para ser sincera, nem a vitória de hoje foi perfeita......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@171 fala id=4229 locutor=京介 alinh=id
+JP: そういうもんなのか……？
+EN: Kyousuke「Is that how things work...?」
+ES: 「Acaso así funcionan las cosas...?」
+PT: É assim, é......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@172 narracao alinh=seq
+JP: どうやら、俺が思っているよりも奥が深い世界のようだ。
+EN: It seems that this world goes deeper than I＿thought.
+PT: Pelo visto, é um mundo mais profundo do que eu imaginava.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@174 fala id=3642 locutor=黒猫 alinh=id
+JP: でも……
+EN: Kuroneko「But...」
+ES: 「Pero...」
+PT: Mas......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@180 fala id=3643 locutor=黒猫 alinh=id
+JP: あなたの応援があれば、もしかするかもしれないわ
+EN: Kuroneko「...With your support, perhaps I can do it after all.」
+ES: 「...Con tu apoyo, quizás pueda lograrlo después de todo.」
+PT: com a sua torcida, talvez eu consiga.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@181 fala id=4230 locutor=京介 alinh=id
+JP: お、おう……
+EN: Kyousuke「Y-Yeah...」
+ES: 「S-Sí...」
+PT: C-claro......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@183 fala id=4231 locutor=京介 alinh=id
+JP: それにしても、もうここまでくると敵なしだな
+EN: Kyousuke「All things considered, there's no one left to oppose＿you here.」
+PT: Mesmo assim, a essa altura, você já não tem rival.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@189 fala id=3644 locutor=黒猫 alinh=id
+JP: そうでもないわ
+EN: Kuroneko「That's not exactly true.」
+ES: 「Eso no es exactamente cierto.」
+PT: Não é bem assim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@190 fala id=4232 locutor=京介 alinh=id
+JP: この辺に、お前よりも強い奴がいるってのか？
+EN: Kyousuke「You mean there's someone else around here that's＿stronger than you?」
+PT: Tem alguém por aqui mais forte que você?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@196 fala id=3645 locutor=黒猫 alinh=id
+JP: 赤城さんの話では、そうらしいわ
+EN: Kuroneko「Going by Akagi-san's words, it does seem that way.」
+ES: 「Por las palabras de Akagi-san, parece que sí.」
+PT: Segundo o Akagi-san, parece que tem.
+NT: 赤城さん: a Kuroneko trata o Akagi com さん. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@198 fala id=3646 locutor=黒猫 alinh=id
+JP: 結局、会うことはできなかったけれど……
+EN: Kuroneko「I never got to meet that person in the end...」
+ES: 「Nunca llegué a conocer a esa persona al final...」
+PT: No fim, não consegui encontrar......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@199 fala id=4233 locutor=京介 alinh=id
+JP: そっか
+EN: Kyousuke「I see.」
+ES: 「Ya veo.」
+PT: Entendi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@201 fala id=3647 locutor=黒猫 alinh=id
+JP: まあ、このまま私がこの一帯を制圧してしまうのも悪くないわね
+EN: Kuroneko「Well, gaining supremacy of this region isn't a bad＿thing either.」
+PT: Bem, não seria nada mau eu acabar dominando toda esta área.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@202 fala id=4234 locutor=京介 alinh=id
+JP: おいおい……
+EN: Kyousuke「Hey now...」
+ES: 「Hombre, qué dices...」
+PT: Ei, ei......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@208 fala id=3648 locutor=黒猫 alinh=id
+JP: 冗談よ。今の私にはそんな時間はないもの
+EN: Kuroneko「I'm joking. I don't have much time for that these＿days.」
+PT: É brincadeira. Agora eu não tenho tempo para isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@209 fala id=4235 locutor=京介 alinh=id
+JP: そりゃよかった
+EN: Kyousuke「That's good then.」
+ES: 「Qué bueno entonces.」
+PT: Ainda bem.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@210 narracao alinh=seq
+JP: 黒猫の腕を考えると、ありえそうで怖いからな。
+EN: When I consider her skills, it'll be dreadful if she's＿able to achieve that.
+PT: Com a habilidade da Kuroneko, até que é bem capaz, e isso dá medo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@216 fala id=3649 locutor=黒猫 alinh=id
+JP: ｛75：どうして忙しいのか、とは聞いてくれないのね。いったい誰のための時間だと……｝
+EN: Kuroneko「｛75：So you're not going to ask "What are you busy with lately"? Who do＿you think I'm using up my time for...｝」
+PT: Nem pergunta por que estou ocupada. Para quem você acha que é esse tempo......
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@217 fala id=4236 locutor=京介 alinh=id
+JP: ん？　どうした、黒猫？
+EN: Kyousuke「Hmm? What is it, Kuroneko?」
+ES: 「Hmm? Qué pasa, Kuroneko?」
+PT: Hm? Que foi, Kuroneko?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@223 fala id=3650 locutor=黒猫 alinh=id
+JP: いいえ、なんでもないわ。ええ、なんでも……
+EN: Kuroneko「No, it's nothing. Yes, nothing at all...」
+ES: 「No, no es nada. Sí, nada en absoluto...」
+PT: Não, nada. Sim, nada......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@229 fala id=3651 locutor=黒猫 alinh=id
+JP: それじゃあ、そろそろ行きましょうか
+EN: Kuroneko「Shall we get going then?」
+ES: 「Nos vamos entonces?」
+PT: Então, vamos indo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@230 fala id=4237 locutor=京介 alinh=id
+JP: もういいのか？
+EN: Kyousuke「Are you satisfied?」
+ES: 「Estás satisfecha?」
+PT: Já tá bom?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@232 fala id=3652 locutor=黒猫 alinh=id
+JP: ええ。あなたに私の勇姿を見せる、という目的は果たしたもの
+EN: Kuroneko「Yes. I planned to show you my glory, that goal has＿now been achieved.」
+PT: Sim. Já cumpri o objetivo de mostrar a você a minha bravura.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@238 fala id=3653 locutor=黒猫 alinh=id
+JP: それに、ここのゲームにはあまり興味がないようだし？
+EN: Kuroneko「Besides, it seems like you don't have much interest＿in the games here?」
+PT: E, além disso, você não parece muito interessado nos jogos daqui, não é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@239 fala id=4238 locutor=京介 alinh=id
+JP: おいおい、そんなふうにすぐに決め付けることないだろ？俺だってゲームぐらい……
+EN: Kyousuke「Hey, you shouldn't be so quick to judge, alright?＿Even I have games I want to play...」
+PT: Ei, ei, não precisa tirar conclusão assim tão rápido. Eu também jogo uns jogos......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@241 fala id=3654 locutor=黒猫 alinh=id
+JP: あら、それならどれかしら？
+EN: Kuroneko「Oh my, which one then?」
+ES: 「Oh vaya, cuál entonces?」
+PT: Ora, então qual?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@242 fala id=4239 locutor=京介 alinh=id
+JP: ええと、ほら。あれなんか、すっげえ気になる！
+EN: Kyousuke「Umm... There. That one! I'm really interested in that＿one!」
+PT: É, olha só. Aquele ali me interessou demais!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

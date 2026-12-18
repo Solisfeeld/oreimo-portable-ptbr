@@ -1,0 +1,62 @@
+0 em revisão pendente (0 lotes), 309 para o revisor humano, 18 correções a confirmar, 2728 aguardando aprovação -> traducao/disco2/auditoria_pre_integracao/execucao_07nov/lotes_trabalho
+{
+ "texto_auditado": {
+  "arquivo": "traducao/disco2/humana/TRADUCOES_CONSOLIDADAS_DISCO2_2610_TRABALHO_07NOV.tsv",
+  "sha256": "4011e34b413549f6e3097aaa049f86411f4498dd42e24310e6bc655f86deb988",
+  "outra_versao": "traducao/disco2/humana/TRADUCOES_CONSOLIDADAS_DISCO2_2610_FINAL.tsv",
+  "sha256_outra": "1c8d9520803ea09a9e73cef38e3c1cbb675eb45534e3d5d8eac6599dea49a03b",
+  "unidades_que_diferem": 11,
+  "chaves_que_diferem": [
+   "_BKIR_0026A@156",
+   "_CKUR_0000A@139",
+   "_GSEN_0009T@184",
+   "_GSEN_0011A@279",
+   "_GSEN_0021G@40",
+   "_GSEN_0025A@70",
+   "_FAYA_0006G@38",
+   "_FAYA_0014A@32",
+   "_LTAM_0002A@383",
+   "_LTAM_0002A@395",
+   "_KIFK_0021A@70"
+  ],
+  "as_438": "PT dos arquivos de cena"
+ },
+ "leitura_consolidado": {
+  "literal": 2600,
+  "correção da revisão 1122": 8,
+  "correção registrada (CORRECOES_TRABALHO_07NOV)": 2
+ },
+ "origem": {
+  "Claude2": 2094,
+  "externa232": 232,
+  "Codex": 284
+ },
+ "ocorrencias_2610_por_gravidade": {
+  "INFO": 109,
+  "BAIXA": 49,
+  "MEDIA": 24
+ },
+ "revisao_linguistica_2610": {
+  "REVISADA_FIEL": 2290,
+  "CORRECAO_PENDENTE": 9,
+  "REVISADA_FIEL_NOTA": 6,
+  "NAO_ANALISADA": 303,
+  "DUVIDA_PENDENTE": 2
+ },
+ "revisao_linguistica_438": {
+  "REVISADA_FIEL": 427,
+  "REVISADA_FIEL_NOTA": 5,
+  "NAO_ANALISADA": 6
+ },
+ "aprovacoes": {
+  "arquivo": "APROVACOES.tsv ausente: nenhuma aprovação explícita registrada",
+  "aprovadas_2610": 0,
+  "aprovadas_438": 0
+ },
+ "layout_2610": {
+  "caixas_1": 2553,
+  "caixas_extras_total": 23,
+  "caixas_2+": 23
+ },
+ "arquivos_protegidos_alterados": []
+}

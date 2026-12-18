@@ -1,0 +1,604 @@
+# CENA CKUR_0053A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・電脳都市の喧噪
+EN: Kuroneko Route · The Noise of the Cyber City
+HB: Rota Kuroneko · O Barulho da Cidade Cibernética
+ES: Ruta de Kuroneko · El Ruido De La Ciudad Cibernética
+PT: Rota Kuroneko · O alvoroço da cidade eletrônica
+NT: 電脳都市 = cidade eletrônica (Akihabara).
+ST: ok
+
+@9 fala id=11042 locutor=京介 alinh=id
+JP: さーて、アキバについたが……二人はどこだ？
+EN: Kyousuke「Well, I've arrived in Akihabara, but... where are＿they?」
+HB: Kyousuke「Bem, eu cheguei em Akihabara, mas... onde elas＿estão?」
+ES: 「Bueno, llegué a Akihabara, pero... ¿dónde están?」
+PT: Bom, cheguei em Akiba, mas... cadê as duas?
+ST: ok
+
+@10 fala id=17006 locutor=沙織 alinh=id
+JP: おー、京介氏ではござらんか！
+EN: Saori「Oh! Isn't that Kyousuke-shi?」
+HB: Saori「Oh! Não é Kyousuke-shi?」
+ES: 「¡Oh! ¿No es ese Kyousuke-shi?」
+PT: Ooh, se não é Kyousuke-shi!
+ST: ok
+
+@14 fala id=11043 locutor=京介 alinh=id
+JP: お……おー！　ぐ、偶然だな。ははは！
+EN: Kyousuke「Oh... Ahh! W-What a coincidence, hahaha!」
+HB: Kyousuke「Oh... Ahh! Q-que coincidência, hahaha!」
+ES: 「Oh... ¡Ahh! ¡Q-Qué coincidencia, jajaja!」
+PT: O... oh! Q-que coincidência. Hahaha!
+ST: ok
+
+@25 fala id=4110 locutor=黒猫 alinh=id
+JP: ……えっ？
+EN: Kuroneko「...Huh?」
+HB: Kuroneko「...Hã?」
+ES: 「...¿Huh?」
+PT: ......Hã?
+ST: ok
+
+@26 fala id=11044 locutor=京介 alinh=id
+JP: よっ
+EN: Kyousuke「Yo.」
+HB: Kyousuke「Ei.」
+ES: 「Hola.」
+PT: E aí.
+ST: ok
+
+@28 fala id=4111 locutor=黒猫 alinh=id
+JP: ど、どうして……
+EN: Kuroneko「W-Why...」
+HB: Kuroneko「P-Por que...」
+ES: 「¿P-Por qué...」
+PT: P-por que...
+ST: ok
+
+@29 narracao id=7518 alinh=id
+JP: うわー……あからさまに俺がいて《狼狽：うろた》えてるわー……
+EN: Uwah... she's clearly getting flustered now that I'm＿here...
+HB: Uwah... ela está claramente ficando confusa agora＿que estou aqui...
+ES: Uwah... claramente se está poniendo nerviosa ahora＿que estoy aquí...
+PT: Nossa... ela tá visivelmente desconcertada por eu estar aqui...
+ST: ok
+
+@30 narracao id=7519 alinh=id
+JP: そりゃそうだよな、ついこの前『関わるな』ってきっぱり言った相手がいるんだもの
+EN: This is expected, since the one she told to "stay＿away" is now right in front of her.
+HB: Isso é esperado, já que aquele que ela disse para＿"ficar longe" agora está bem na frente dela.
+ES: Esto es de esperarse, ya que a la que le dijo «quédate lejos»＿está ahora justo frente a ella.
+PT: Também, né: tá ali a pessoa pra quem ela disse com todas as letras "não se envolva comigo" outro dia.
+ST: ok
+
+@36 fala id=4112 locutor=黒猫 alinh=id
+JP: ……どうして先輩がいるのかしら
+EN: Kuroneko「...Why is senpai here, I wonder?」
+HB: Kuroneko「...Por que o senpai está aqui, eu me pergunto?」
+ES: 「...¿Por qué está senpai aquí, me pregunto?」
+PT: ......Por que será que o senpai está aqui?
+ST: ok
+
+@37 fala id=11045 locutor=京介 alinh=id
+JP: ああ。実は──
+EN: Kyousuke「Ah, actually...」
+HB: Kyousuke「Ah, na verdade...」
+ES: 「Ah, en realidad...」
+PT: Ah. Na verdade—
+ST: ok
+
+@39 fala id=17007 locutor=沙織 alinh=id
+JP: なんたる偶然でござるか。これも奇妙な縁ですなあ！
+EN: Saori「What a coincidence! This must be a strange stroke＿of fate!」
+HB: Saori「Que coincidência! Isso deve ser um estranho golpe＿do destino!」
+ES: 「¡Qué coincidencia! ¡Esto debe ser un extraño golpe＿del destino!」
+PT: Que coincidência! Um estranho laço do destino, não?
+ST: ok
+
+@40 narracao id=7520 alinh=id
+JP: おいおい、ちょっと無理があるんじゃないか？
+EN: Hey hey, isn't this becoming a little too obvious?
+HB: Ei, ei, isso não está ficando um pouco óbvio demais?
+ES: Oye oye, ¿no está esto volviéndose un poco demasiado obvio?
+PT: Ei, ei, não tá meio forçado demais, não?
+ST: ok
+
+@46 fala id=17008 locutor=沙織 alinh=id
+JP: 京介氏、お暇でしたら拙者たちとお買い物でもいかがです？
+EN: Saori「Kyousuke-shi, if you have the time, would you care＿to join us both for some shopping?」
+HB: Saori「Kyousuke-shi, se você tiver tempo, você gostaria de＿se juntar a nós para fazer compras?」
+ES: 「Kyousuke-shi, si tienes tiempo, ¿te gustaría acompañarnos＿a ambas de compras?」
+PT: Kyousuke-shi, se estiver livre, que tal fazer compras conosco?
+ST: ok
+
+@47 fala id=11046 locutor=京介 alinh=id
+JP: ああ。俺はいいぜ。けど……
+EN: Kyousuke「Sure, that's fine with me, but...」
+HB: Kyousuke「Claro, por mim tudo bem, mas...」
+ES: 「Claro, me parece bien, pero...」
+PT: Ah. Por mim, tudo bem. Mas...
+ST: ok
+
+@48 fala id=17009 locutor=沙織 alinh=id
+JP: それはなにより。黒猫氏は？
+EN: Saori「That's great. How about you Kuroneko-shi?」
+HB: Saori「Isso é ótimo. E você, Kuroneko-shi?」
+ES: 「Eso es genial. ¿Qué tal tú, Kuroneko-shi?」
+PT: Que ótimo. E Kuroneko-shi?
+ST: ok
+
+@54 fala id=4113 locutor=黒猫 alinh=id
+JP: 偶然出会った……な、なら仕方がないわね
+EN: Kuroneko「We met by coincidence... T-Then it can't be helped.」
+HB: Kuroneko「Nos encontramos por coincidência... E-Então não há＿como evitar.」
+ES: 「Nos encontramos por coincidencia... E-Entonces no hay más＿remedio.」
+PT: Se foi um encontro por acaso... e-então não tem jeito.
+NT: Kuroneko aceita o pretexto da 'coincidência'.
+ST: ok
+
+@60 fala id=17010 locutor=沙織 alinh=id
+JP: そうこなくっちゃ、でござる！
+EN: Saori「That's how it should be!」
+HB: Saori「É assim que deve ser!」
+ES: 「¡Así es como debería ser!」
+PT: Assim é que se fala!
+ST: ok
+
+@66 fala id=4114 locutor=黒猫 alinh=id
+JP: ……行きましょう。時間を無駄に使っている暇はないわ
+EN: Kuroneko「...Let's go, we can't be wasting time here.」
+HB: Kuroneko「...Vamos, não podemos perder tempo aqui.」
+ES: 「...Vamos, no podemos estar perdiendo el tiempo aquí.」
+PT: ......Vamos. Não temos tempo a perder.
+ST: ok
+
+@68 fala id=17011 locutor=沙織 alinh=id
+JP: 了解でござる！
+EN: Saori「Understood!」
+HB: Saori「Entendido!」
+ES: 「¡Entendido!」
+PT: Entendido!
+ST: ok
+
+@77 fala id=17012 locutor=沙織 alinh=id
+JP: さあ、行きましょう
+EN: Saori「Well then, let's go!」
+HB: Saori「Bem, então vamos!」
+ES: 「¡Bueno entonces, vamos!」
+PT: Pois bem, vamos!
+ST: ok
+
+@87 fala id=11047 locutor=京介 alinh=id
+JP: しかし、素直に同行を許してくれるとは思わなかったぜ
+EN: Kyousuke「Still, I didn't think that she would agree to it that＿easily.」
+HB: Kyousuke「Ainda assim, não pensei que ela concordaria com＿isso tão facilmente.」
+ES: 「Aun así, no pensé que aceptaría tan fácilmente.」
+PT: Mas não achei que ela fosse me deixar ir junto tão fácil.
+ST: ok
+
+@94 fala id=17013 locutor=沙織 alinh=id
+JP: ふふふ。黒猫氏も内心では嬉しいのでござるよ
+EN: Saori「Huhuhu, I'm sure that Kuroneko-shi is also secretly＿delighted.」
+HB: Saori「Huhuhu, tenho certeza de que Kuroneko-shi também＿está secretamente feliz.」
+ES: 「Huhuhu, estoy segura de que Kuroneko-shi también está＿secretamente encantada.」
+PT: Fufufu. Lá no fundo, Kuroneko-shi também está contente.
+ST: ok
+
+@95 fala id=11048 locutor=京介 alinh=id
+JP: そうかあ？　さっきの態度を見た限りじゃ、そんなことないと思うけどな
+EN: Kyousuke「Really? I wouldn't think so, judging from her prior＿attitude.」
+HB: Kyousuke「Sério? Eu não pensaria assim, a julgar por sua＿atitude anterior.」
+ES: 「¿En serio? No lo creería, a juzgar por su actitud anterior.」
+PT: Será? Pela atitude de agora há pouco, acho que não.
+ST: ok
+
+@97 fala id=17014 locutor=沙織 alinh=id
+JP: 拙者には、嫌がっているようには見えなかったでござるよ
+EN: Saori「I didn't see anything that would indicate otherwise.」
+HB: Saori「Não vi nada que indicasse o contrário.」
+ES: 「No vi nada que indicara lo contrario.」
+PT: Para esta humilde pessoa, ela não parecia nada incomodada.
+ST: ok
+
+@98 fala id=11049 locutor=京介 alinh=id
+JP: 眼鏡のレンズを取り替えた方がいいぞ、沙織
+EN: Kyousuke「I think you should get a new pair of glasses, Saori.」
+HB: Kyousuke「Acho que você deveria comprar um novo par de＿óculos, Saori.」
+ES: 「Creo que deberías conseguir＿un par de gafas nuevas, Saori.」
+PT: Melhor trocar as lentes dos óculos, Saori.
+ST: ok
+
+@113 fala id=4115 locutor=黒猫 alinh=id
+JP: ……ここよ
+EN: Kuroneko「...Here we are.」
+HB: Kuroneko「...Aqui estamos.」
+ES: 「...Aquí estamos.」
+PT: ......É aqui.
+ST: ok
+
+@123 fala id=11050 locutor=京介 alinh=id
+JP: こんな所に画材なんて売ってるのか？
+EN: Kyousuke「Does this place sell things like art supplies?」
+HB: Kyousuke「Este lugar vende coisas como material de arte?」
+ES: 「¿Este lugar vende cosas como materiales de arte?」
+PT: Vende material de desenho num lugar desses?
+ST: ok
+
+@125 fala id=4116 locutor=黒猫 alinh=id
+JP: 無知ね。黙ってついてきて
+EN: Kuroneko「How ignorant, just keep quiet and follow us.」
+HB: Kuroneko「Que ignorante, apenas fique quieto e nos siga.」
+ES: 「Qué ignorante, solo cállate y síguenos.」
+PT: Que ignorância. Fique quieto e venha.
+ST: ok
+
+@126 fala id=11051 locutor=京介 alinh=id
+JP: ここって、電化製品とかゲーム関係の店じゃねえの？
+EN: Kyousuke「Isn't this a shop that deals with electronics and＿games?」
+HB: Kyousuke「Esta não é uma loja que lida com eletrônicos e＿jogos?」
+ES: 「¿No es esta una tienda que trata＿con electrónica y juegos?」
+PT: Aqui não é loja de eletrônicos e de jogos?
+ST: ok
+
+@132 fala id=17015 locutor=沙織 alinh=id
+JP: デジタル作画の道具一式が、アキバで一番充実しているのでござるよ
+EN: Saori「It's the best shop in Akiba for digital drawing tools!」
+HB: Saori「É a melhor loja em Akiba para ferramentas de＿desenho digital!」
+ES: 「¡Es la mejor tienda en Akiba para herramientas de dibujo＿digital!」
+PT: É a loja de Akiba mais completa em ferramentas de desenho digital!
+ST: ok
+
+@133 fala id=11052 locutor=京介 alinh=id
+JP: ああ、なるほどね……
+EN: Kyousuke「Ah, I see...」
+HB: Kyousuke「Ah, Entendo...」
+ES: 「Ah, ya veo...」
+PT: Ah, entendi...
+ST: ok
+
+@139 fala id=4117 locutor=黒猫 alinh=id
+JP: 行くわよ
+EN: Kuroneko「I'm heading in.」
+HB: Kuroneko「Estou indo.」
+ES: 「Voy a entrar.」
+PT: Vamos.
+ST: ok
+
+@140 fala id=17016 locutor=沙織 alinh=id
+JP: 承知！
+EN: Saori「Agreed!」
+HB: Saori「Combinado!」
+ES: 「¡De acuerdo!」
+PT: Entendido!
+ST: ok
+
+@157 fala id=11053 locutor=京介 alinh=id
+JP: あ、ちょっと待てって！
+EN: Kyousuke「Ah, wait for me!」
+HB: Kyousuke「Ah, Espere por mim!」
+ES: 「¡Ah, espérenme!」
+PT: Ah, espera aí!
+ST: ok
+
+@174 fala id=17017 locutor=沙織 alinh=id
+JP: ほう、このタブレットペンは形状が特殊でござるな
+EN: Saori「Oh, the shape of this tablet pen is quite unique.」
+HB: Saori「Oh, a forma desta caneta eletrônica é bastante＿única.」
+ES: 「Oh, la forma de este lápiz de tableta es bastante única.」
+PT: Oh, esta caneta de mesa digitalizadora tem um formato peculiar.
+ST: ok
+
+@175 fala id=4118 locutor=黒猫 alinh=id
+JP: エルゴノミクスを考慮してデザインされているの。長時間握り続けても疲れにくい
+EN: Kuroneko「It's designed with ergonomics in mind. Even if you＿use it for a while, your hands won't get tired.」
+HB: Kuroneko「É projetado com a ergonomia em mente. Mesmo se＿você usá-la por um tempo, suas mãos não ficarão＿cansadas.」
+ES: 「Está diseñado pensando en la ergonomía. Incluso si lo usas＿por un rato, tus manos no se cansarán.」
+PT: Foi desenhada pensando na ergonomia. Mesmo segurando por muito tempo, cansa pouco.
+ST: ok
+
+@176 fala id=17018 locutor=沙織 alinh=id
+JP: なるほど、修羅場の時に重宝しそうでござるな
+EN: Saori「I see, this looks like it would be most useful during＿crunch times.」
+HB: Saori「Entendo, isso parece ser mais útil em tempos de＿crise.」
+ES: 「Ya veo, esto se ve como que sería muy útil durante＿los momentos de trabajo intenso.」
+PT: Entendo, deve ser muito útil na hora do sufoco.
+ST: ok
+
+@177 fala id=4119 locutor=黒猫 alinh=id
+JP: ええ。でも気を付けなければならないのは、ペン先が滑りやすい事。だから替え芯も買った方がいいの
+EN: Kuroneko「Yes. However, you must pay attention to the wear＿and tear of the pen tip. That's why it's better to buy＿spare ones as well.」
+HB: Kuroneko「Sim. No entanto, você deve prestar atenção ao＿desgaste da ponta da caneta. É por isso que é＿melhor comprar as sobressalentes também.」
+ES: 「Sí. Sin embargo, debes prestar atención al desgaste de＿la punta del lápiz. Por eso es mejor comprar repuestos＿también.」
+PT: Sim. Mas é preciso tomar cuidado porque a ponta escorrega fácil. Por isso é melhor comprar pontas de reserva também.
+ST: ok
+
+@178 narracao id=7522 alinh=id
+JP: ……こいつらはどこの宇宙語を喋ってるんだ？
+EN: ...What kind of alien language are they talking in?
+HB: ...Que tipo de língua alienígena eles estão falando?
+ES: ...¿Qué tipo de lengua alienígena están hablando?
+PT: ......Que língua alienígena essas duas tão falando?
+ST: ok
+
+@179 narracao id=7523 alinh=id
+JP: 会話の内容にさっぱりついてけねーよ……
+EN: I can't follow along with their conversation at all...
+HB: Não consigo acompanhar a conversa delas...
+ES: No puedo seguir su conversación en absoluto...
+PT: Não consigo acompanhar a conversa de jeito nenhum...
+ST: ok
+
+@180 narracao id=7524 alinh=id
+JP: これじゃ、黒猫に話をする目的が達成できそうにねーな……どうしよう
+EN: If this goes on, it looks like I won't be able to fulfill＿my goal of talking to Kuroneko... What should I do?
+HB: Se isso continuar, parece que não vou conseguir＿cumprir meu objetivo de falar com Kuroneko...＿O que devo fazer?
+ES: Si esto continúa, parece que no podré cumplir mi objetivo＿de hablar con Kuroneko... ¿Qué debería hacer?
+PT: Desse jeito, não vou conseguir cumprir o objetivo de falar com a Kuroneko... o que eu faço?
+ST: ok
+
+@181 fala id=4120 locutor=黒猫 alinh=id
+JP: 予算に余裕があれば、透明オーバーレイシートにも気を遣った方がいい。そうすればペンの抜きが綺麗に出るわ
+EN: Kuroneko「If you have a spare budget, it's best to buy a＿transparent screen overlay too, so the pen strokes＿can come out prettier.」
+HB: Kuroneko「Se você tiver um orçamento sobrando, é melhor＿comprar uma sobreposição de tela transparente também,＿para que os traços da caneta fiquem mais bonitos.」
+ES: 「Si tienes un presupuesto extra, es mejor comprar también＿una lámina transparente de protección para la pantalla,＿para que los trazos del lápiz salgan más bonitos.」
+PT: Se o orçamento permitir, vale cuidar também da película transparente. Assim o traço da caneta sai mais bonito.
+ST: ok
+
+@182 fala id=17019 locutor=沙織 alinh=id
+JP: ほうほう。なるほど。さすがですな。拙者はデジタル作業よりも手描きを重視する派ゆえ、知らなかったことばかりでござる
+EN: Saori「Hoho, I see. That's pretty impressive. I focus on＿hand drawings more than digital drawings, so I＿didn't know much about it.」
+HB: Saori「Hoho, entendo. Isso é bastante impressionante.＿Eu me concentro mais em desenhos à mão do que em＿desenhos digitais, então não sabia muito disso.」
+ES: 「Hoho, ya veo. Eso es bastante impresionante. Me enfoco＿más en los dibujos a mano que en los digitales, así que＿no sabía mucho sobre eso.」
+PT: Ora, ora. Entendo. É mesmo admirável. Esta humilde pessoa prefere o desenho à mão ao digital, então tudo isso é novidade.
+ST: ok
+
+@183 fala id=17020 locutor=沙織 alinh=id
+JP: その深い知識、感服の極み、そう思いませぬか、京介氏？
+EN: Saori「I have a profound respect for your vast knowledge,＿wouldn't you agree Kyousuke-shi?」
+HB: Saori「Eu tenho um profundo respeito por seu vasto＿conhecimento, você não concorda Kyousuke-shi?」
+ES: 「Tengo un profundo respeto por tu vasto conocimiento, ¿no＿crees, Kyousuke-shi?」
+PT: Esse conhecimento profundo é digno da maior admiração, não acha, Kyousuke-shi?
+ST: ok
+
+@184 fala id=11054 locutor=京介 alinh=id
+JP: へっ！？　あ、ああ。そうだな。そこまで知ってるなんて凄いわ
+EN: Kyousuke「Eh!? Ah, yeah, that's right. It's amazing that you＿know that much.」
+HB: Kyousuke「Eh!? Ah, sim, isso mesmo. É incrível que você saiba＿tanto.」
+ES: 「¡¿Eh?! Ah, sí, eso es cierto. Es＿asombroso que sepas tanto.」
+PT: Hã!? Ah, é. É verdade. Saber tanto assim é incrível.
+ST: ok
+
+@185 fala id=4121 locutor=黒猫 alinh=id
+JP: ……こんなの、一般常識レベルよ
+EN: Kuroneko「...This is all merely common knowledge.」
+HB: Kuroneko「...Isso tudo é apenas conhecimento comum.」
+ES: 「...Esto es todo meramente conocimiento común.」
+PT: ......Isso é conhecimento básico.
+ST: ok
+
+@186 fala id=11055 locutor=京介 alinh=id
+JP: そんな事ねーよ。だって、専門道具の使い心地をそこまで知ってるってことはさ
+EN: Kyousuke「That's not the case. You're very knowledgeable＿about the usage of specific tools.」
+HB: Kyousuke「Não é esse o caso. Você conhece muito bem o uso＿dessas ferramentas específicas.」
+ES: 「Ese no es el caso. Eres muy conocedora del uso＿de herramientas específicas.」
+PT: Não é, não. Afinal, saber tão bem como é usar ferramentas profissionais...
+ST: ok
+
+@187 fala id=11056 locutor=京介 alinh=id
+JP: それだけ家で使い倒しているってことだろ？
+EN: Kyousuke「Which means you use them a lot at home, right?」
+HB: Kyousuke「O que significa que você os usa muito em casa,＿certo?」
+ES: 「Lo que significa que las usas mucho en casa, ¿no?」
+PT: quer dizer que você usa muito em casa, né?
+ST: ok
+
+@188 fala id=4122 locutor=黒猫 alinh=id
+JP: いいえ。こういう場所で納得するまで使い心地を試しているだけよ
+EN: Kuroneko「No, I try them in places like these until I get the＿hang of them.」
+HB: Kuroneko「Não, eu os experimento em lugares como estes até＿pegar o jeito.」
+ES: 「No, las pruebo en lugares como estos hasta dominarlas.」
+PT: Não. Eu só testo nesses lugares até ficar satisfeita.
+ST: ok
+
+@189 fala id=11057 locutor=京介 alinh=id
+JP: な、なるほど
+EN: Kyousuke「I-I see.」
+HB: Kyousuke「Entendo.」
+ES: 「Y-Ya veo.」
+PT: A-ah, entendi.
+ST: ok
+
+@190 fala id=4123 locutor=黒猫 alinh=id
+JP: いいものを作るためには、道具を吟味しないと駄目。当たり前のことよ
+EN: Kuroneko「To get the best results, it's natural to try them out＿thoroughly.」
+HB: Kuroneko「Para obter os melhores resultados, é natural＿experimentá-los minuciosamente.」
+ES: 「Para obtener los mejores resultados, es natural probarlas＿a fondo.」
+PT: Para fazer algo bom, é preciso escolher bem as ferramentas. É o óbvio.
+ST: ok
+
+@191 fala id=11058 locutor=京介 alinh=id
+JP: そ、そうだな……
+EN: Kyousuke「I-I guess so...」
+HB: Kyousuke「Eu acho que sim...」
+ES: 「S-Supongo que sí...」
+PT: É-é verdade...
+ST: ok
+
+@192 narracao id=7525 alinh=id
+JP: ……やはり黒猫は機嫌が悪い？
+EN: So is she in a bad mood after all...?
+HB: Então ela está de mau humor afinal...?
+ES: Entonces, ¿está de mal humor después de todo...?
+PT: ......Ela tá mesmo de mau humor?
+ST: ok
+
+@193 narracao id=7526 alinh=id
+JP: うーん、わからん……
+EN: Hmm, I can't figure her out...
+HB: Hmm, não consigo entendê-la...
+ES: Hmm, no puedo descifrarla...
+PT: Hum, não sei...
+ST: ok
+
+@194 fala id=17021 locutor=沙織 alinh=id
+JP: さて……ここは見尽くした感があるでござるな。そろそろ会計をしてくるでござる
+EN: Saori「Well then... I feel like we've seen enough of＿everything here. It's time to pay for the items.」
+HB: Saori「Bem, então... eu sinto que já vimos o suficiente de＿tudo aqui. É hora de pagar pelos itens.」
+ES: 「Bueno entonces... Siento que hemos visto suficiente＿de todo aquí. Es hora de pagar los artículos.」
+PT: Bem... parece que já vimos tudo aqui. Esta humilde pessoa vai pagar.
+ST: ok
+
+@195 fala id=17022 locutor=沙織 alinh=id
+JP: お二人とも、ちょっとレジが混んでいる故、外で待っててもらってもいいでござるか？
+EN: Saori「Say, since the register is a bit crowded, could the＿two of you wait outside for a while?」
+HB: Saori「Já que o caixa está um pouco lotado, vocês dois＿poderiam esperar um pouco lá fora?」
+ES: 「Dime, ya que la caja registradora está un poco concurrida,＿¿podrían ustedes dos esperar afuera por un momento?」
+PT: O caixa está um pouco cheio; os dois poderiam esperar lá fora?
+ST: ok
+
+@196 fala id=4124 locutor=黒猫 alinh=id
+JP: わかった、頼むわね
+EN: Kuroneko「I understand, I'll leave it to you.」
+HB: Kuroneko「Entendi, vou deixar isso para você.」
+ES: 「Entiendo, te lo dejo a ti.」
+PT: Certo. Conto com você.
+ST: ok
+
+@197 fala id=17023 locutor=沙織 alinh=id
+JP: かたじけない！　では！
+EN: Saori「Much appreciated! Well then!」
+HB: Saori「Agradeço muito! Pois bem!」
+ES: 「¡Muy agradecida! ¡Bueno entonces!」
+PT: Fico-lhe grata! Então!
+ST: ok
+
+@201 narracao id=7527 alinh=id
+JP: 沙織……おまえは本当にできたやつだ
+EN: Saori... you're as reliable as always.
+HB: Saori... você é confiável como sempre.
+ES: Saori... eres tan confiable como siempre.
+PT: Saori... você é demais mesmo.
+ST: ok
+
+@202 narracao id=7528 alinh=id
+JP: おまえが作ってくれたチャンス……無駄にはしないぜ
+EN: I won't waste this opportunity you gave me!
+HB: Não vou desperdiçar essa oportunidade que você me＿deu!
+ES: ¡No desperdiciaré esta oportunidad que me diste!
+PT: A chance que você me deu... não vou desperdiçar.
+ST: ok
+
+@203 narracao id=7529 alinh=id
+JP: さて、この隙に黒猫と話を……
+EN: Now it's time to try and talk to Kuroneko...
+HB: Agora é hora de tentar falar com Kuroneko...
+ES: Ahora es momento de intentar hablar con Kuroneko...
+PT: Bom, aproveitando, vou falar com a Kuroneko...
+ST: ok
+
+@204 fala id=4125 locutor=黒猫 alinh=id
+JP: 行きましょう
+EN: Kuroneko「Let's go.」
+HB: Kuroneko「Vamos.」
+ES: 「Vamos.」
+PT: Vamos.
+ST: ok
+
+@205 fala id=11059 locutor=京介 alinh=id
+JP: あ、ああ
+EN: Kyousuke「Ah, yeah.」
+HB: Kyousuke「Ah, sim.」
+ES: 「Ah, sí.」
+PT: A-ah, tá.
+ST: ok
+
+@223 fala id=11060 locutor=京介 alinh=id
+JP: しかし、今日もアキバは騒々しいな
+EN: Kyousuke「Akihabara sure is crowded today.」
+HB: Kyousuke「Akihabara com certeza está lotada hoje.」
+ES: 「Akihabara está bastante concurrida hoy.」
+PT: Mas Akiba tá barulhenta hoje também, hein.
+ST: ok
+
+@224 fala id=4126 locutor=黒猫 alinh=id
+JP: そうね
+EN: Kuroneko「That's right.」
+HB: Kuroneko「Isso mesmo.」
+ES: 「Así es.」
+PT: É.
+ST: ok
+
+@225 fala id=11061 locutor=京介 alinh=id
+JP: ただ沙織を待っているのも、疲れそうだよな？
+EN: Kyousuke「Feels a little tiring waiting for Saori, though.」
+HB: Kyousuke「Parece um pouco cansativo esperar por Saori, no＿entanto.」
+ES: 「Se siente un poco cansado＿esperar por Saori, sin embargo.」
+PT: Só ficar esperando a Saori cansa, né?
+ST: ok
+
+@226 fala id=4127 locutor=黒猫 alinh=id
+JP: そうね
+EN: Kuroneko「That's right.」
+HB: Kuroneko「Isso mesmo.」
+ES: 「Así es.」
+PT: É.
+ST: ok
+
+@227 fala id=11062 locutor=京介 alinh=id
+JP: それにしても、沙織まだかなー……
+EN: Kyousuke「Also, it seems like Saori isn't coming yet...」
+HB: Kyousuke「Além disso, parece que Saori ainda não voltou...」
+ES: 「Además, parece que Saori aún no viene...」
+PT: Falando nisso, a Saori tá demorando...
+ST: ok
+
+@228 fala id=4128 locutor=黒猫 alinh=id
+JP: そうね
+EN: Kuroneko「That's right.」
+HB: Kuroneko「Verdade.」
+ES: 「Así es.」
+PT: É.
+ST: ok
+
+@231 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「......」
+HB: Kyousuke「......」
+ES: 「......」
+PT: ............
+ST: ok
+
+@232 fala locutor=黒猫 alinh=seq
+JP: …………
+EN: Kuroneko「......」
+HB: Kuroneko「......」
+ES: 「......」
+PT: ............
+ST: ok
+
+@233 narracao id=7530 alinh=id
+JP: は、話が続かん！　まいった……どうしよ
+EN: I-I can't continue the conversation! Crap... what＿should I do?
+HB: E-eu não posso continuar a conversa! Droga... o que＿devo fazer?
+ES: N-No puedo continuar la conversación! Mierda... ¿qué debería＿hacer?
+PT: A-a conversa não engata! Droga... o que eu faço?
+ST: ok
+
+@240 fala id=4129 locutor=黒猫 alinh=id
+JP: ……嘘をついたのでしょう？
+EN: Kuroneko「...You lied, didn't you?」
+HB: Kuroneko「...Você mentiu, não foi?」
+ES: 「...Mentiste, ¿no?」
+PT: ......Você mentiu, não foi?
+ST: ok
+
+@241 fala id=11063 locutor=京介 alinh=id
+JP: ……え？
+EN: Kyousuke「...Eh?」
+HB: Kyousuke「...Eh?」
+ES: 「...¿Eh?」
+PT: ......Hã?
+ST: ok
