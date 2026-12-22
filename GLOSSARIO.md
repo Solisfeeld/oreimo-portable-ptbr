@@ -177,6 +177,7 @@ Coloquialismos de fala comum ("pô", "ferrou", "caramba") são aceitos quando o 
 | Akagi Kouhei | colega de classe de Kyousuke, galhofeiro, siscon (irmã Sena no 1º ano) | coloquial, provocador ("o casalzinho") |
 | Akagi Sena | irmã do Akagi, fujoshi, do clube de games | educada com "Kousaka-senpai"; chama o irmão de "Onii-chan" |
 | Irmãs da Kuroneko (姉 = Hinata, primário; 妹 = Tamaki, jardim) | Hinata: moleca, ルリ姉, 高坂くん; Tamaki: polida infantil (～ですよ), おねぇちゃん, おにぃちゃん | "Ruri-nee", "Kousaka-kun"; Tamaki: "Onee-chan" (para Hinata), "Onii-chan" (Kyousuke) — mesma convenção de honoríficos |
+| Outras irmãs mais velhas (aprovado pelo Mike, 22/12) | Saori → Kaori: 姉さん; Kanako → Kanata: 姉貴 | "Nee-san" e "Aneki" quando chamam a irmã; "a minha irmã" em 3ª pessoa. Nunca "mana" para elas (confunde com "Mana-chan", da Manami) |
 
 ## 4b. Títulos de rota e de capítulo
 

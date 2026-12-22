@@ -1,11 +1,10 @@
 # STATUS — Oreimo PT-BR
 
 > **22/12/2026 — PROJETO RETOMADO (modo nuvem, ramo `arquivo-completo`; pedido `traducao/AUDITORIA_GLOBAL_06DEZ/PROMPT_MIKE_22DEZ_RETOMADA_NUVEM_LOTES_1_2.md`).**
-> A suspensão de 17/12 está encerrada e a ordem de apagar arquivos locais não vale mais. **Etapa L1, lotes 1 e 2: 119 falas aprovadas em 17/12
-> aplicadas ao fonte** (50 propostas + 18 do T-6, agora ST ok + 51 de pontuação final; D1 16, D2 103):
-> `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/aplicacao/LEIA-ME.md`. Testes sem jogo OK; **pendente na etapa local**: OBJ em memória
-> (`teste_estado_d2_pos_A6.py` e `teste_dialogos_escala_100.py` completos). Nenhuma ISO; entrega do D1 intocada. **Lote 3 PREPARADO, aguardando aprovação do Mike**
-> (26 falas, 24 a alterar; `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/lote3_22dez/CONFERENCIA_LOTE3.md`) → L2 (1.901 falas do D2, 1.862 em BKIR) → L5 (travessão e reticências R-A).
+> A suspensão de 17/12 está encerrada e a ordem de apagar arquivos locais não vale mais. **Etapa L1 CONCLUÍDA NO FONTE: lotes 1, 2 e 3 = 143 falas aprovadas
+> e aplicadas** (119 + 24 do lote 3, aprovado em 22/12; D1 18, D2 125; ST ok só nas 18 do T-6): `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/aplicacao/LEIA-ME.md`.
+> Testes sem jogo OK; **pendente na etapa local**: OBJ em memória (`traducao/AUDITORIA_GLOBAL_06DEZ/ETAPA_LOCAL_22DEZ/PROMPT_LOCAL_OBJ_EM_MEMORIA.md`). Nenhuma ISO; entrega do D1
+> intocada. **Próximo: L2** (leitura JP × PT de 1.901 falas do D2, 1.862 em BKIR; autorizada em 17/12) → L5 (travessão e reticências R-A).
 
 > *Histórico:* **PROJETO SUSPENSO (17/12/2026, ≈ 23h, decisão do Mike) e ARQUIVADO no GitHub privado.** Comece por `RETOMADA_COMPLETA_OREIMO.md`
 > (raiz): restauração (ramo `arquivo-completo` + anexos da release `OREIMO_ARQUIVAMENTO_COMPLETO` do repositório privado

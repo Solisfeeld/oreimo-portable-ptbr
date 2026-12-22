@@ -74,3 +74,9 @@ Resposta do Mike: "Aplicar lotes 1 e 2"
 ## C. Resposta aos lotes 1 e 2 aplicados
 
 Pergunta feita ao Mike: "Preparo o lote 3?" Resposta do Mike: "Preparar lote 3"
+
+## D. Aprovação do lote 3
+
+Pergunta feita ao Mike: "Aprova o lote 3 e autoriza aplicar as 24 alterações às cenas, com commit e push em `arquivo-completo`?" (26 falas de `AUDITORIA_LINGUISTICA_17DEZ/lote3_22dez/CONFERENCIA_LOTE3.md`)
+
+Resposta do Mike: "Aprovar lote 3"

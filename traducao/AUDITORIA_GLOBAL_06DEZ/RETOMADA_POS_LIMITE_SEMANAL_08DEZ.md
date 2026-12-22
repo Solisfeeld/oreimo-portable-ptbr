@@ -1295,3 +1295,9 @@ pontuação a reavaliar, para aprovação do Mike) → L2 (1.901 falas do D2, 1.
 
 ### 22/12 — lote 3 preparado, aguardando aprovação
 26 falas (22 a reavaliar + 4 novas ligadas a elas): 24 a alterar, 2 a manter. Nada aplicado. `AUDITORIA_LINGUISTICA_17DEZ/lote3_22dez/CONFERENCIA_LOTE3.md`; entrada do aplicador pronta e simulada (0 recusadas).
+
+### 22/12 — lote 3 aprovado e aplicado; etapa L1 concluída no fonte
+A suspensão de 17/12 está encerrada e a ordem de apagar arquivos locais não vale mais. **Etapa L1 CONCLUÍDA NO FONTE: lotes 1, 2 e 3 = 143 falas aprovadas
+e aplicadas** (119 + 24 do lote 3, aprovado em 22/12; D1 18, D2 125; ST ok só nas 18 do T-6): `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/aplicacao/LEIA-ME.md`.
+Testes sem jogo OK; **pendente na etapa local**: OBJ em memória (`traducao/AUDITORIA_GLOBAL_06DEZ/ETAPA_LOCAL_22DEZ/PROMPT_LOCAL_OBJ_EM_MEMORIA.md`). Nenhuma ISO; entrega do D1
+intocada. **Próximo: L2** (leitura JP × PT de 1.901 falas do D2, 1.862 em BKIR; autorizada em 17/12) → L5 (travessão e reticências R-A).
