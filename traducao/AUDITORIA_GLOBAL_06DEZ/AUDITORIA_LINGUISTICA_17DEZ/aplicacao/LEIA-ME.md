@@ -46,3 +46,7 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 - L2-41 (`_BKIR_0014A`@214): mantido "o senhor", como manda a condição do Mike. Na mesma cena a Ayase usa "o senhor" em 9 falas onde o JP omite o sujeito
   (@85, @147, @154, @171, @221, @242, @253, @282, @293; na @221 ela diz o nome e segue com "o senhor") e "Onii-san" onde o JP diz お兄さん.
 - Total aplicado ao fonte: 143 (L1) + 50 (L2) = **193 falas**. Testes da nuvem OK (parciais, quebra 73.916/73.916, área segura 37.166/37.166, `verificar.py` D1/D2 com 0 problemas).
+
+## L2, bloco 3 (aprovado pelo Mike em 22/12; item `L2_B3`)
+- 18 falas em 7 cenas `_BKIR` do D2 (L2-51 a L2-68), ST sem mudança. Entrada: `entradas_22dez/L2_BLOCO_3.tsv`; backup: `PF/_HISTORICO/LING_L2_B3_22DEZ/`.
+- **L2 encerrado no fonte: 68 falas. Total L1 + L2 = 211 falas.** Testes da nuvem OK; falta a etapa local (OBJ em memória).

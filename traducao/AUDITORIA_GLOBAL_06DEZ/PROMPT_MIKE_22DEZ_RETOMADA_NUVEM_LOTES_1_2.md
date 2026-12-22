@@ -118,3 +118,11 @@ Pergunta feita ao Mike: "Aprova as 50 propostas dos blocos 1 e 2 do L2, incluind
 > - Inclua um resumo consolidado de todo o L2 (total de falas lidas, propostas por gravidade, falas separadas para revisão humana e tempo total) para eu decidir como vamos conduzir L3, L4 e L5.
 >
 > Lembrete: execuções Python síncronas com timeout curto e nenhum processo ativo no fim do turno.
+
+---
+
+## H. Pedido do Mike depois da entrega do bloco final do L2 (22/12/2026, texto integral)
+
+> Aprovar e iniciar L5
+
+(Resposta à pergunta: "Aprova as 18 propostas do bloco final do L2 e autoriza aplicá-las às cenas, com commit e push em `arquivo-completo`?")

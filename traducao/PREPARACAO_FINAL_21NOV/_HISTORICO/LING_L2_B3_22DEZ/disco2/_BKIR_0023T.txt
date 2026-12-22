@@ -1,0 +1,225 @@
+# CENA _BKIR_0023T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: シチュエーションアクトレス
+EN: Situation Actress
+ES: Actriz De Situación
+PT: Atriz de situação
+NT: シチュエーションアクトレス: 'atriz de situação' (Kirino encena o clichê de esposa de @41).
+ST: rev1
+
+@23 fala id=2509 locutor=京介 alinh=id
+JP: なっ……桐乃！？
+EN: Kyousuke「Wha... Kirino?!」
+ES: 「Qué... Kirino?!」
+PT: O quê... Kirino?!
+ST: rev1
+
+@24 fala id=2510 locutor=京介 alinh=id
+JP: おま……なんで俺の部屋にいんだよ
+EN: Kyousuke「You... why are you in my room?」
+ES: 「Tú... por qué estás en mi habitación?」
+PT: Você... por que tá no meu quarto?
+ST: rev1
+
+@26 fala id=949 locutor=桐乃 alinh=id
+JP: なんだっていいでしょ
+EN: Kirino「It doesn't matter.」
+ES: 「Eso no importa.」
+PT: Tanto faz, né.
+ST: rev1
+
+@28 fala id=950 locutor=桐乃 alinh=id
+JP: 起こしてあげたんだから、感謝すればいいじゃん
+EN: Kirino「You should be grateful to me for waking you up.」
+ES: 「Deberías estar agradecido conmigo por despertarte.」
+PT: Eu te acordei, então devia agradecer, ué.
+ST: rev1
+
+@29 fala id=2511 locutor=京介 alinh=id
+JP: おまえ……付き合っても態度変わんねーな
+EN: Kyousuke「Look... Even though we're dating now, your attitude＿hasn't changed a bit.」
+PT: Você... mesmo namorando, não muda o jeito.
+ST: rev1
+
+@31 fala id=951 locutor=桐乃 alinh=id
+JP: そんなことより――話があんの
+EN: Kirino「More importantly... There's something I have to say.」
+ES: 「Más importante... Hay algo que tengo que decirte.」
+PT: Mais importante—tenho um assunto pra tratar.
+ST: rev1
+
+@32 fala id=2512 locutor=京介 alinh=id
+JP: ……なんだよ
+EN: Kyousuke「...What is it?」
+ES: 「...De qué se trata?」
+PT: ......Qual?
+ST: rev1
+
+@33 narracao alinh=seq
+JP: 嫌な予感しかしねえ。
+EN: I have a bad feeling about this.
+ES: Tengo un mal presentimiento sobre esto.
+PT: Só tenho mau pressentimento.
+ST: rev1
+
+@35 fala id=952 locutor=桐乃 alinh=id
+JP: こ、こほん
+EN: Kirino「*ahem*」
+ES: 「ejem」
+PT: C-cof, cof.
+ST: rev1
+
+@38 fala id=953 locutor=桐乃 alinh=id
+JP: おかえりなさい、きょーすけっ
+EN: Kirino「Welcome back, Kyousuke.」
+ES: 「Bienvenido a casa, Kyousuke.」
+PT: Bem-vindo de volta, Kyousuke!
+ST: rev1
+
+@41 fala id=954 locutor=桐乃 alinh=id
+JP: ご飯にする？　お風呂にする？　それとも…あ・た・し？
+EN: Kirino「Do you want breakfast? Or a bath? Or... do you＿want M-E?」
+PT: Vai querer jantar? Tomar banho? Ou então... a... mim?
+NT: Mesmo clichê de _BKIR_0016A @129: mesma tradução, de propósito (ela copia a Akane do jogo).
+ST: rev1
+
+@44 fala id=2513 locutor=京介 alinh=id
+JP: おまえ、頭大丈夫か？
+EN: Kyousuke「Is your head okay?」
+ES: 「Está bien tu cabeza?」
+PT: Você tá bem da cabeça?
+ST: rev1
+
+@45 narracao alinh=seq
+JP: 喋っていることの何もかもがおかしい。
+EN: Just about everything she's saying is weird.
+ES: Prácticamente todo lo que dice es raro.
+PT: Tudo o que ela diz tá errado.
+ST: rev1
+
+@47 fala id=955 locutor=桐乃 alinh=id
+JP: ｛125：は、はあ！？　なにその反応！｝
+EN: Kirino「｛125：H-Huh!? What's with that reaction?!｝」
+ES: 「｛125：H-Eh?! Qué reacción es esa?!｝」
+PT: H-hã?! Que reação é essa?!
+NT: T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@48 fala id=2514 locutor=京介 alinh=id
+JP: 朝っぱらから意味不明な小芝居されたら、俺でなくとも混乱するわ
+EN: Kyousuke「Anyone would be confused, especially if you do＿some little cryptic play early in the morning.」
+PT: Se de manhã cedo vem um teatrinho sem sentido desses, qualquer um fica confuso.
+ST: rev1
+
+@52 fala id=2515 locutor=京介 alinh=id
+JP: ……いったい何が起こっているんだ
+EN: Kyousuke「...Just what on earth is happening?」
+ES: 「...Qué está pasando exactamente?」
+PT: ......O que está acontecendo, afinal?
+ST: rev1
+
+@54 fala id=956 locutor=桐乃 alinh=id
+JP: へへ……どう？　どう？
+EN: Kirino「Hehe... So? How about it?」
+ES: 「Jeje... Y? Qué tal?」
+PT: Hehe... e aí? E aí?
+ST: rev1
+
+@56 fala id=957 locutor=桐乃 alinh=id
+JP: 嬉しいでしょ
+EN: Kirino「You're happy, right?」
+ES: 「Estás feliz, no?」
+PT: Ficou feliz, né?
+ST: rev1
+
+@57 fala id=2516 locutor=京介 alinh=id
+JP: な、なにがでしょう
+EN: Kyousuke「A-About what?」
+ES: 「A-Acerca de qué?」
+PT: C-com o quê?
+ST: rev1
+
+@60 fala id=958 locutor=桐乃 alinh=id
+JP: だ、だーかーらー！　超カワイイ彼女にこんな台詞言われて、萌え死にしそうだったでしょ？
+EN: Kirino「Y-You know! You feel like you're about to die from＿the moe of being told that line from your＿super-cute girlfriend, right?」
+PT: J-já disse! Ouvir uma fala dessas da namorada superfofa quase te matou de moe, né?
+ST: rev1
+
+@61 fala id=2517 locutor=京介 alinh=id
+JP: いや、得体の知れない恐怖を感じた
+EN: Kyousuke「No, I feel an unfamiliar dread instead.」
+ES: 「No, siento un pavor desconocido en su lugar.」
+PT: Não, senti um medo indescritível.
+ST: rev1
+
+@64 fala id=959 locutor=桐乃 alinh=id
+JP: ｛125：はあ！？　なんで！？｝
+EN: Kirino「｛125：Huh?! Why?!｝」
+ES: 「｛125：Eh?! Por qué?!｝」
+PT: Hã?! Por quê?!
+NT: T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@65 fala id=2518 locutor=京介 alinh=id
+JP: なんでっておまえ、この前まで――というかいまもだけど
+EN: Kyousuke「Why? It's because previously, you... or more＿precisely, even now...」
+PT: Por quê? Porque você, até outro dia—aliás, até agora—
+ST: rev1
+
+@68 fala id=2519 locutor=京介 alinh=id
+JP: 俺に対してボロクソ言ってたやつが、いきなりブリッコ声で甘えてきたら何事かと思うだろ
+EN: Kyousuke「You're the kind of girl that called me worthless, so I＿can't help but wonder when you suddenly fawn on＿me with a cutesy voice.」
+PT: a garota que me xingava de tudo, de repente, vir toda dengosa com voz de boazinha, claro que dá medo.
+NT: @68/@70: dois ramos ('garota' × 'irmã').
+ST: rev1
+
+@70 fala id=2520 locutor=京介 alinh=id
+JP: 俺に対してボロクソ言ってた妹が、いきなりブリッコ声で甘えてきたら何事かと思うだろ
+EN: Kyousuke「You're the kind of sister that called me a worthless＿brother, so I can't help but wonder when you＿suddenly fawn on me with a cutesy voice.」
+PT: a irmã que me xingava de tudo, de repente, vir toda dengosa com voz de boazinha, claro que dá medo.
+ST: rev1
+
+@71 fala id=2521 locutor=京介 alinh=id
+JP: 言葉の裏を勘ぐっちゃうだろ
+EN: Kyousuke「Of course I'm going to be suspicious of the＿meaning behind your words.」
+PT: Eu fico desconfiando do que tem por trás.
+ST: rev1
+
+@73 fala id=960 locutor=桐乃 alinh=id
+JP: ふつーに彼女が彼氏に甘えてるだけでしょ！　かわいいじゃん！
+EN: Kirino「It's only normal for a girlfriend to fawn on her＿boyfriend, isn't it?! It's cute!」
+PT: É só uma namorada normal fazendo dengo pro namorado! É fofo, ué!
+ST: rev1
+
+@74 fala id=2522 locutor=京介 alinh=id
+JP: だとしてもあの台詞のチョイスはありえねーよ。『おかえりなさい』って俺はどこから帰ってきたの？　夢の世界っすか
+EN: Kyousuke「Even if that's the case, the choice of words is just＿strange. "Welcome back", but where have I＿returned from? The land of dreams?」
+PT: Mesmo assim, aquela escolha de fala não dá. "Bem-vindo de volta"? Eu voltei de onde? Do mundo dos sonhos?
+ST: rev1
+
+@77 fala id=961 locutor=桐乃 alinh=id
+JP: 仕事から帰ってきた設定に決まってるじゃん
+EN: Kirino「It's a setting where you're back home after work,＿obviously.」
+PT: Claro que é a situação de você voltando do trabalho, ué.
+ST: rev1
+
+@78 fala id=2523 locutor=京介 alinh=id
+JP: そんな設定を即座に理解して小芝居に乗ってやれるほど俺はアドリブきかねーっつーの！
+EN: Kyousuke「I can't ad-lib so well that I'm able to immediately＿put myself in that setting and hop onto your little＿drama!」
+PT: Eu não sou tão bom de improviso a ponto de entender uma situação dessas na hora e entrar no teatrinho!
+ST: rev1
+
+@81 fala id=962 locutor=桐乃 alinh=id
+JP: あっそ！　せっかくあたしがここまでしてあげてんのに……！
+EN: Kirino「Is that right?! Even though I went through all the＿trouble to do this...!」
+PT: Ah, é?! E eu fazendo tudo isso por você...!
+ST: rev1
+
+@83 fala id=963 locutor=桐乃 alinh=id
+JP: 超ムカツク！
+EN: Kirino「This is super-irritating!」
+ES: 「Esto es súper irritante!」
+PT: Que raiva!
+ST: rev1
