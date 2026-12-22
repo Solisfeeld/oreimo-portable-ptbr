@@ -1319,3 +1319,8 @@ intocada. **Próximo: L2** (leitura JP × PT de 1.901 falas do D2, 1.862 em BKIR
 - Bloco 3 (`_BKIR_0019A` a `_BKIR_0025A` + 39 soltas): 18 propostas, L2-51 a L2-68 (1 grave, 5 médias, 12 leves); 76 separadas. Simulação: 18 aceitas, 0 recusadas. **Nada aplicado.**
 - Consolidado: `AUDITORIA_LINGUISTICA_17DEZ/L2_22dez/LEIA-ME.md`.
 - Próximo: aprovação do bloco 3 e decisão do Mike sobre L3, L4 e L5. Etapa local (OBJ em memória) continua pendente e agora cobre também o L2.
+
+### 22/12 — L2 encerrado no fonte; L5 levantado, aguardando aprovação
+- Bloco 3 do L2 aprovado e aplicado (18 falas, item `L2_B3`, commit 9a25d42d); testes da nuvem OK.
+- L5: 3.480 falas propostas (A 2.911, B 135, C 434) em `AUDITORIA_LINGUISTICA_17DEZ/L5_22dez/`. Simulação: 0 recusadas. **Nada aplicado.**
+- Próximo: aprovação do Mike → aplicar os lotes C, B e A com `ling_aplicar_17dez.py --sem-obj`, criar a regressão, rodar os testes. Depois: títulos, D1 (176 falas), L3 e L4.

@@ -4,9 +4,9 @@
 > A suspensão de 17/12 está encerrada e a ordem de apagar arquivos locais não vale mais. **Etapa L1 CONCLUÍDA NO FONTE: lotes 1, 2 e 3 = 143 falas aprovadas
 > e aplicadas** (119 + 24 do lote 3, aprovado em 22/12; D1 18, D2 125; ST ok só nas 18 do T-6): `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/aplicacao/LEIA-ME.md`.
 > Testes sem jogo OK; **pendente na etapa local**: OBJ em memória (`traducao/AUDITORIA_GLOBAL_06DEZ/ETAPA_LOCAL_22DEZ/PROMPT_LOCAL_OBJ_EM_MEMORIA.md`). Nenhuma ISO; entrega do D1
-> intocada. **L2: leitura CONCLUÍDA em 22/12** (1.901 falas; 68 propostas: 1 grave, 29 médias, 38 leves; 269 separadas para revisão humana). **Blocos 1 e 2 aprovados e
-> aplicados ao fonte** (50 falas + envpsp 5137 do D2; total aplicado L1 + L2 = 193). **Bloco 3: 18 propostas aguardando aprovação do Mike, nada aplicado**
-> (`traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/L2_22dez/LEIA-ME.md`). Depois: decisão do Mike sobre L3, L4 e L5 (travessão e reticências R-A).
+> intocada. **L2 ENCERRADO NO FONTE em 22/12** (1.901 falas lidas; 68 propostas aprovadas e aplicadas + envpsp 5137 do D2; total L1 + L2 = 211 falas; 269 separadas para revisão humana).
+> **L5 (travessões D1/D2 e reticências R-A no D2): levantamento concluído, 3.480 falas em 3 lotes aguardando aprovação do Mike, nada aplicado**
+> (`traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/L5_22dez/LEIA-ME.md`). L3 e L4 continuam não autorizados.
 
 > *Histórico:* **PROJETO SUSPENSO (17/12/2026, ≈ 23h, decisão do Mike) e ARQUIVADO no GitHub privado.** Comece por `RETOMADA_COMPLETA_OREIMO.md`
 > (raiz): restauração (ramo `arquivo-completo` + anexos da release `OREIMO_ARQUIVAMENTO_COMPLETO` do repositório privado
