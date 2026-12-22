@@ -1292,3 +1292,6 @@ aplicadas ao fonte** (50 propostas + 18 do T-6, agora ST ok + 51 de pontuação 
 `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/aplicacao/LEIA-ME.md`. Testes sem jogo OK; **pendente na etapa local**: OBJ em memória
 (`teste_estado_d2_pos_A6.py` e `teste_dialogos_escala_100.py` completos). Nenhuma ISO; entrega do D1 intocada. **Próximo: lote 3** (17 propostas + 5 de
 pontuação a reavaliar, para aprovação do Mike) → L2 (1.901 falas do D2, 1.862 em BKIR) → L5 (travessão e reticências R-A).
+
+### 22/12 — lote 3 preparado, aguardando aprovação
+26 falas (22 a reavaliar + 4 novas ligadas a elas): 24 a alterar, 2 a manter. Nada aplicado. `AUDITORIA_LINGUISTICA_17DEZ/lote3_22dez/CONFERENCIA_LOTE3.md`; entrada do aplicador pronta e simulada (0 recusadas).

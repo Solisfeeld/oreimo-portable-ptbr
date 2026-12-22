@@ -70,3 +70,7 @@ Nesta primeira resposta, NÃO altere arquivos oficiais, NÃO faça commit/push a
 Pergunta feita ao Mike: "Posso aplicar os lotes 1 e 2 (120 falas já aprovadas) aos arquivos de cena, com commit e push em `arquivo-completo`?"
 
 Resposta do Mike: "Aplicar lotes 1 e 2"
+
+## C. Resposta aos lotes 1 e 2 aplicados
+
+Pergunta feita ao Mike: "Preparo o lote 3?" Resposta do Mike: "Preparar lote 3"

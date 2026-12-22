@@ -4,8 +4,8 @@
 > A suspensão de 17/12 está encerrada e a ordem de apagar arquivos locais não vale mais. **Etapa L1, lotes 1 e 2: 119 falas aprovadas em 17/12
 > aplicadas ao fonte** (50 propostas + 18 do T-6, agora ST ok + 51 de pontuação final; D1 16, D2 103):
 > `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/aplicacao/LEIA-ME.md`. Testes sem jogo OK; **pendente na etapa local**: OBJ em memória
-> (`teste_estado_d2_pos_A6.py` e `teste_dialogos_escala_100.py` completos). Nenhuma ISO; entrega do D1 intocada. **Próximo: lote 3** (17 propostas + 5 de
-> pontuação a reavaliar, para aprovação do Mike) → L2 (1.901 falas do D2, 1.862 em BKIR) → L5 (travessão e reticências R-A).
+> (`teste_estado_d2_pos_A6.py` e `teste_dialogos_escala_100.py` completos). Nenhuma ISO; entrega do D1 intocada. **Lote 3 PREPARADO, aguardando aprovação do Mike**
+> (26 falas, 24 a alterar; `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/lote3_22dez/CONFERENCIA_LOTE3.md`) → L2 (1.901 falas do D2, 1.862 em BKIR) → L5 (travessão e reticências R-A).
 
 > *Histórico:* **PROJETO SUSPENSO (17/12/2026, ≈ 23h, decisão do Mike) e ARQUIVADO no GitHub privado.** Comece por `RETOMADA_COMPLETA_OREIMO.md`
 > (raiz): restauração (ramo `arquivo-completo` + anexos da release `OREIMO_ARQUIVAMENTO_COMPLETO` do repositório privado
