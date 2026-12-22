@@ -80,3 +80,7 @@ Pergunta feita ao Mike: "Preparo o lote 3?" Resposta do Mike: "Preparar lote 3"
 Pergunta feita ao Mike: "Aprova o lote 3 e autoriza aplicar as 24 alterações às cenas, com commit e push em `arquivo-completo`?" (26 falas de `AUDITORIA_LINGUISTICA_17DEZ/lote3_22dez/CONFERENCIA_LOTE3.md`)
 
 Resposta do Mike: "Aprovar lote 3"
+
+## E. Resposta depois do lote 3 aplicado
+
+Pergunta feita ao Mike: "Começo o L2 pelo primeiro bloco?" (leitura JP × PT das 1.901 falas do D2 sem revisão documentada, em 4 blocos) Resposta do Mike: "Começar L2"
