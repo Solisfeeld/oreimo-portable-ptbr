@@ -1,0 +1,568 @@
+# CENA _GSEN_0003A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫×瀬菜
+EN: Kuroneko x Sena
+ES: Kuroneko x Sena
+PT: Kuroneko × Sena
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@11 narracao alinh=seq
+JP: というわけで後日。＿改めて俺たちは部室に集合し、会議を行うことになった。
+EN: A few days later. We have gathered in the＿clubroom once again, conducting a meeting.
+PT: E assim, outro dia, nos reunimos de novo na sala do clube para a reunião.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@14 fala id=13262 locutor=部長 alinh=id
+JP: よう高坂、この前は悪かったな
+EN: President「Yo Kousaka, sorry about before.」
+ES: 「Yo Kousaka, perdón por lo de antes.」
+PT: E aí, Kousaka, foi mal pela outra vez.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@15 fala id=13985 locutor=京介 alinh=id
+JP: 部長たちのせいで、瀬菜の妄想が止まんなくなって大変だったんすからね
+EN: Kyousuke「I blame the both of you, Sena's delusions just＿wouldn't stop, it was a disaster.」
+PT: Por causa de vocês, a imaginação da Sena não parava mais, foi um sufoco.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@16 fala id=14541 locutor=真壁 alinh=id
+JP: ごめんなさい高坂先輩。部長がどうしても行くって言いだして、聞かなかったもので
+EN: Makabe「Sorry, Kousaka-senpai. He said he really wanted to＿go and wouldn't take no for an answer.」
+PT: Desculpa, Kousaka-senpai. O presidente insistiu em ir e não quis saber.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@17 fala id=14542 locutor=真壁 alinh=id
+JP: 赤城さんも、ホントごめんね
+EN: Makabe「I'm truly sorry to you as well, Akagi-san.」
+ES: 「También lamento mucho lo ocurrido, Akagi-san.」
+PT: Akagi-san, desculpa mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@18 fala id=14650 locutor=瀬菜 alinh=id
+JP: あたしはいいですよ。あの後、家に帰って──
+EN: Sena「Oh I'm fine. I went home after that and-」
+ES: 「Ah, yo estoy bien. Me fui a casa después de eso y-」
+PT: Tudo bem comigo. Depois daquilo, eu fui pra casa e—
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@19 fala id=14651 locutor=瀬菜 alinh=id
+JP: 海辺で部長に羞恥プレイをかまされつつ泣きながらでも感じちゃってる真壁先輩の素敵イラスト描いて画像投稿サイトにアップして気を紛らわせましたから
+EN: Sena「I drew some art of Makabe-senpai at the beach,＿orgasming from the forced humiliation play by the club＿president. After I put it online, I was completely calm.」
+PT: Eu desenhei uma ilustração linda do Makabe-senpai na praia, chorando mas sentindo prazer enquanto o presidente fazia um jogo de humilhação com ele, e postei num site de imagens para distrair a cabeça.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@20 fala id=14543 locutor=真壁 alinh=id
+JP: とんでもない仕返しされてる！？
+EN: Makabe「You took out some crazy revenge on us!?」
+ES: 「Tomaste una venganza tremenda contra nosotros?!」
+PT: Ela se vingou de um jeito absurdo!?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@21 fala id=13861 locutor=黒猫 alinh=id
+JP: そのイラスト……一時的とはいえ、注目度ランキングの上位に入っているのを見たわ。まさかとは思ったけれど、やはりあなたの仕業だったのね……
+EN: Kuroneko「That artwork... Even though it was temporary, it＿caught everyone's attention and topped the＿rankings. And I was wondering if it might be you...」
+PT: Vi aquela ilustração no topo do ranking de destaques, ainda que por pouco tempo. Eu desconfiava, mas era mesmo obra sua...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@22 fala id=14652 locutor=瀬菜 alinh=id
+JP: ネタ画像として注目されちゃって、思いのほか拡散されちゃったんですよねー
+EN: Sena「For a joke, a lot of people are taking notice of it, I＿never imagined this going viral so quickly.」
+PT: Chamou atenção como imagem de zoeira e se espalhou mais do que eu imaginava, sabe?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@23 fala id=14544 locutor=真壁 alinh=id
+JP: 拡散！？
+EN: Makabe「It went viral!?」
+ES: 「Se viralizó!?」
+PT: Se espalhou!?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@24 fala id=13862 locutor=黒猫 alinh=id
+JP: 電子の海を渡って世界中の腐女子に広まったのね……。そして永遠に流れ続ける、と……
+EN: Kuroneko「Across the digital sea, it'll spread to fujoshis＿worldwide... and continue for all eternity...」
+PT: Atravessou o mar eletrônico e se espalhou pelas fujoshis do mundo inteiro... E vai continuar circulando para sempre...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@25 narracao alinh=seq
+JP: 怖ぇぇ…………。＿腐女子怒らせるととんでもねえ仕返しされるんだな……肝に銘じておこう。
+EN: Scary...... Hell hath no fury like a woman scorned, let＿alone a rotten one... I'll keep that in mind.
+PT: Que medooo...... Quem irrita uma fujoshi leva um troco absurdo... vou gravar isso.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@26 narracao alinh=seq
+JP: そんな和気あいあい（？）な話題で盛り上がっている、ゲーム研究部。
+EN: Excitement boiled over after such peaceful (?)＿topics. I present the Game Research Club.
+PT: E assim o clube de pesquisa de games se animava com esse assunto descontraído (?).
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 narracao alinh=seq
+JP: 主なメンバーは、三浦部長、二年の真壁くん、それに俺、瀬菜、黒猫。
+EN: The main members are the Club President Miura,＿second-year Makabe-kun, Sena, Kuroneko and me.
+PT: Os principais membros: o presidente Miura, o Makabe-kun do 2º ano, eu, a Sena e a Kuroneko.
+NT: 三浦部長 = o presidente Miura; 真壁くん = Makabe-kun. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 narracao alinh=seq
+JP: 他にも何人か部員はいるが、まあいたりいなかったりの幽霊部員ってやつだ。
+EN: Well, there are other members but they hardly＿ever turn up, the infamous "ghost members".
+PT: Tem mais alguns, mas são membros fantasmas, que aparecem ou não.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 narracao alinh=seq
+JP: 部長は俺と同じ三年だが、何年も留年してるらしい。＿クソゲーを作ることにかけては右に出るものがなく、なんというか、ダメなオタクだ。
+EN: The president and I are third-year students, but he's been＿failing to graduate for a while now. There's no one better at＿making kusoge (shitty games). Basically? A hopeless otaku.
+PT: O presidente é do 3º ano como eu, mas parece que repetiu vários anos. Ninguém o supera em fazer jogos ruins; como posso dizer, é um otaku sem jeito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 narracao alinh=seq
+JP: 真壁くんは誰に対しても丁寧かつフレンドリーに接してくれる良いヤツだ。
+EN: Makabe-kun is polite to anyone and is an all-around＿friendly guy.
+PT: O Makabe-kun é um cara legal, educado e simpático com todo mundo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 narracao alinh=seq
+JP: そして、俺と一緒に入部した黒猫、その黒猫と妙に張り合うフシがある瀬菜と……。
+EN: And then there's Kuroneko who joined the club＿alongside me, as well as the strange rival of＿Kuroneko, Sena...
+PT: E a Kuroneko, que entrou no clube comigo, e a Sena, que tem a mania de rivalizar com a Kuroneko......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@41 narracao alinh=seq
+JP: こんなメンバーが集まってゲームの制作会議をするわけで、そりゃコトが簡単に運ぶわけもないよな。
+EN: With members like these gathering for a game＿development meeting, of course things won't go as＿smoothly as one would think.
+PT: Com uma turma dessas reunida pra uma reunião de criação de jogo, é claro que as coisas não iam ser fáceis.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 fala id=14653 locutor=瀬菜 alinh=id
+JP: では改めまして皆さん、秋の文化祭に向けて制作する新作ゲームについて、会議を始めましょう
+EN: Sena「Okay everyone, we will now commence the＿meeting regarding the creation of a new game for＿the Autumn Cultural Festival.」
+PT: Então, mais uma vez, pessoal: vamos começar a reunião sobre o jogo novo que vamos fazer para o festival cultural de outono.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 fala id=13263 locutor=部長 alinh=id
+JP: えーっと、今回のゲームは……。＿瀬菜が前にアイデア出してポシャった、あのＲＰＧを作りたいんだっけ？
+EN: President「Hmmm, this time the game is... that one RPG idea＿Sena had that failed, you want to make that?」
+PT: Hã, o jogo desta vez...... queremos fazer aquele RPG que a Sena sugeriu antes e não deu certo, é isso?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 fala id=13863 locutor=黒猫 alinh=id
+JP: ガチガチのＢＬゲーじゃない。あんなものを世に送り出したが最後、世界に混沌と災厄が撒き散らされるわ
+EN: Kuroneko「Isn't that a hardcore BL game? If such a thing＿were ever made, chaos and calamities would reign＿throughout the world.」
+PT: Aquilo é um jogo BL da pesada. No instante em que algo assim vier ao mundo, caos e calamidade vão se espalhar pela terra.
+NT: ＢＬゲー = jogo BL (boys' love). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@48 fala id=14654 locutor=瀬菜 alinh=id
+JP: 真っ向から否定するのはやめてください、五更さん
+EN: Sena「Don't just dismiss it right off the bat, Gokou-san.」
+ES: 「No lo descartes de golpe, Gokou-san.」
+PT: Pare de rejeitar de cara, Gokou-san.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@49 fala id=14655 locutor=瀬菜 alinh=id
+JP: あたしだって以前の失敗をちゃんと考慮に入れて、今回はライト路線で行こうと思ってるんですから
+EN: Sena「Even I have thought about why it failed previously,＿so this time I thought we'd go with softcore.」
+PT: Eu também levei em conta o fracasso anterior e, desta vez, pensei em ir por uma linha leve.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@50 fala id=13986 locutor=京介 alinh=id
+JP: ヘ……ヘビーかライトかの問題じゃなくね？
+EN: Kyousuke「It... It's not a matter of it being hardcore or softcore,＿right?」
+PT: N...... não é questão de ser pesado ou leve, é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@51 fala id=14545 locutor=真壁 alinh=id
+JP: あのー、赤城さん。学校の文化祭に向けてＢＬゲーを作るっていうのは、少々問題があるような気がするんですが……
+EN: Makabe「Ummm, Akagi-san. I feel there is a bit of a problem＿with making a BL game for the school's cultural＿festival...」
+PT: Hã, Akagi-san. Fazer um jogo BL para o festival cultural da escola me parece meio problemático......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@52 fala id=14656 locutor=瀬菜 alinh=id
+JP: ｛125：でも絶対需要はあると思うんですよ！｝＿真壁先輩を描いた画像が、あれだけ世界中の人に受け入れられたんですよ？
+EN: Sena「｛125：But, I know there has to be demand for＿one!｝ People all over the world accepted＿my artwork of Makabe-senpai, right?」
+PT: Mas eu tenho certeza de que tem público! A imagem que eu desenhei do Makabe-senpai foi aceita por gente do mundo inteiro, sabia?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@53 fala id=14657 locutor=瀬菜 alinh=id
+JP: 今回のメインキャラも真壁先輩をモデルにして、先輩にインストールされるモノに関しても、もう少しソフトなモノに抑えて行けば……
+EN: Sena「This time, if we base the main character off＿Makabe-senpai, make the stuff installed in him more＿softcore...」
+PT: Desta vez, se usarmos o Makabe-senpai como modelo para o personagem principal, e se as coisas que serão instaladas nele forem um pouco mais soft...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@54 fala id=13264 locutor=部長 alinh=id
+JP: イ、インストール？
+EN: President「I-Installed?」
+ES: 「I-Instalado?」
+PT: "I-instalar"?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@55 fala id=14658 locutor=瀬菜 alinh=id
+JP: やだなあ、いつも部長が真壁先輩にしているような、あれのことですよ
+EN: Sena「Come on now, that thing you and the president are＿always doing, you know that.」
+PT: Ah, para com isso... Sabe, aquela coisa que o Presidente está sempre fazendo com o Makabe-senpai.
+NT: V4 integrada em 08/11 (autorização de integração do Mike; parecer editorial da IA: APROVAR_V4); grupo das 303 reservadas — revisão humana pendente; ST ausente por omissão do script da integração V4, regularizado como rev1 em 07/12 por decisão do Mike (NÃO é aprovação editorial)
+ST: rev1
+
+@56 fala id=13265 locutor=部長 alinh=id
+JP: ｛140：それはお前の妄想世界でのことだろーがよ！＿いつもしてねーよ！｝
+EN: President「｛140：That's only in your delusional world!＿We don't always do stuff like that!｝」
+PT: Isso é no seu mundo de delírio! A gente não faz isso sempre!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@57 fala id=14659 locutor=瀬菜 alinh=id
+JP: ということは、《た：・》《ま：・》《に：・》……？
+EN: Sena「So that means... sometimes...?」
+ES: 「Entonces eso significa... a veces...?」
+PT: Quer dizer que...... às vezes......?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Codex; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@58 fala id=13266 locutor=部長 alinh=id
+JP: たまもなにも未だかつて一度もないし、今後もないぞ！
+EN: President「Not sometimes, not ever! We have never done, nor＿will ever do that!」
+PT: Nem "às vezes" nem nada; nunca aconteceu nenhuma vez e nunca vai acontecer!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@59 fala id=14660 locutor=瀬菜 alinh=id
+JP: そんなぁ、あんなに尽くしてるのにご褒美がもらえないなんて、真壁先輩がかわいそうじゃないですかぁ！
+EN: Sena「How could you?! He can't even get a reward after＿devoting his entire self to you, don't you pity＿Makabe-senpai?!」
+PT: Não acredito! Ele se dedica tanto e nem sequer ganha uma recompensa, não acha que é muita maldade com o Makabe-senpai?!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@60 fala id=14661 locutor=瀬菜 alinh=id
+JP: あたしのカンではきっと真壁先輩って大声出るタイプだと思うんで、軽くタオルとかで猿ぐつわ噛んでもらうのがオススメです。配慮してこその攻めですよ部長！
+EN: Sena「My gut feeling is that he's the type to scream, so＿I'd recommend lightly gagging him with a towel.＿The considerate top you are, my president!」
+PT: Meu instinto diz que o Makabe-senpai é do tipo que grita, então eu recomendo amordaçá-lo levemente com uma toalha. Um ativo atencioso é assim que faz, Presidente!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@61 fala id=14546 locutor=真壁 alinh=id
+JP: あの……僕……。｛80：＿ちょっとだけ泣いてきてもいいですか……｝
+EN: Makabe「Um... C...  ｛80：Can I cry just a little...｝」
+ES: 「Um... P... ｛80：Puedo llorar un poquito...｝」
+PT: Hã... eu... posso ir chorar só um pouquinho...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@63 narracao alinh=seq
+JP: ダメだこりゃ。瀬菜が完全に暴走モードに入って真壁くんへの精神汚染がハンパねえ。
+EN: This isn't good. Sena has gone completely wild＿polluting Makabe's mind.
+PT: Não tem jeito. A Sena entrou de vez no modo descontrolado, e a poluição mental no Makabe-kun tá absurda.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@64 narracao alinh=seq
+JP: こいつ一回タガが外れると見境なく腐女子妄想を垂れ流すからな。
+EN: Once she loses self-control, her fujoshi delusions＿comes pouring out.
+PT: Quando ela se solta, despeja delírio de fujoshi sem freio.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@66 fala id=13987 locutor=京介 alinh=id
+JP: おい瀬菜、おまえ妄想はほどほどにして、会議に──
+EN: Kyousuke「Hey Sena, keep your delusions down during the＿meet-」
+PT: Ei, Sena, segura um pouco esse delírio e vamos pra reunião—
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@67 fala id=14662 locutor=瀬菜 alinh=id
+JP: そういえば、高坂先輩は普段お兄ちゃんとしてるときにどうしてるんですか？　ウチけっこう壁薄いですよね？
+EN: Sena「Come to think of it, how do you usually do it when＿you're role-playing with Onii-chan? The walls at my＿home are pretty thin, after all?」
+PT: Falando nisso, Kousaka-senpai, o que você costuma fazer com meu irmão? As paredes lá de casa são bem finas, sabia?
+NT: V4 integrada em 08/11 (autorização de integração do Mike; parecer editorial da IA: RETRADUZIR); grupo das 303 reservadas — revisão humana pendente; ST ausente por omissão do script da integração V4, regularizado como rev1 em 07/12 por decisão do Mike (NÃO é aprovação editorial)
+ST: rev1
+
+@68 fala id=13988 locutor=京介 alinh=id
+JP: だから勉強以外は何もしてねえ！
+EN: Kyousuke「I said we didn't do anything besides studying!」
+ES: 「Dije que no hicimos nada además de estudiar!」
+PT: Eu já falei que a gente não faz nada além de estudar!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@69 fala id=14663 locutor=瀬菜 alinh=id
+JP: またまたぁ、あたしたまに壁に耳当てて聞いてるんですけど、見事に消音してますよね！？　真壁先輩にコツを教えてあげたらどうですか？　受けの先輩として！！
+EN: Sena「Oh you, I eavesdrop using the wall sometimes, but＿there's only complete silence?! You should teach＿your secrets to Makabe-senpai as a fellow bottom!!」
+PT: Ah, para com isso! Às vezes eu encosto o ouvido na parede para ouvir, mas você consegue abafar o som perfeitamente, né?! Por que não ensina seus truques para o Makabe-senpai? Como um senpai especialista em ser o passivo!!
+NT: V4 integrada em 08/11 (autorização de integração do Mike; parecer editorial da IA: APROVAR_V4); restaurada completa pelo patch 7 da A6 em 06/12 (AG12); grupo das 303 reservadas — revisão humana pendente; ST ausente por omissão do script da integração V4, regularizado como rev1 em 07/12 por decisão do Mike (NÃO é aprovação editorial)
+ST: rev1
+
+@70 narracao alinh=seq
+JP: っていうか、真壁くんを飛び越して、俺への精神汚染がはじまってるんですけど！？
+EN: Wait, she stopped harassing Makabe-kun, but she's＿now bothering me?!
+PT: Aliás, ela pulou o Makabe-kun e a poluição mental começou a vir pra cima de mim!?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@71 narracao alinh=seq
+JP: くうっ、この手を使うのはちょっと抵抗があるが、仕方ない。
+EN: Ugh, I didn't want to resort to this, but there's no＿other choice.
+PT: Ugh, eu reluto um pouco em usar este recurso, mas não tem jeito.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@72 fala id=13989 locutor=京介 alinh=id
+JP: おい、いいかげんにしろよ瀬菜。＿｛150：黙んねえとおっぱい揉むぞ？｝
+EN: Kyousuke「Hey, cut it out Sena.  ｛150：If you don't,＿I'm gonna rub your breasts.｝」
+PT: Ei, já chega, Sena. Se não calar a boca, eu vou apertar seus peitos, viu?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@73 fala id=14664 locutor=瀬菜 alinh=id
+JP: ひいっ！？＿｛150：またあたしの胸に顔を突っ込む気ですか？｝
+EN: Sena「Hiii!? ｛140：You plan on plunging your face＿into my breasts again?｝」
+PT: Hiii!? Você pretende enfiar o rosto nos meus peitos de novo?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@75 fala id=13318 locutor=三人 alinh=id
+JP: …………は？
+EN: Trio「......Huh?」
+ES: 「......Eh?」
+PT: ............Hã?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@76 narracao alinh=seq
+JP: …………。＿その時、部室の時間が一瞬止まった。
+EN: ...For a moment, time completely stopped in the＿clubroom.
+PT: ............Naquele instante, o tempo parou por um momento na sala do clube.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@77 fala id=13865 locutor=黒猫 alinh=id
+JP: じょ、冗談よね？＿赤城さん
+EN: Kuroneko「Y-You're joking, right? Akagi-san...」
+ES: 「E-Estás bromeando, verdad? Akagi-san...」
+PT: É-é brincadeira, não é? Akagi-san.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@78 fala id=13053 locutor=赤城 alinh=id
+JP: 冗談なんかじゃないですよ、この前二人きりだった時に、高坂先輩があたしの胸に……
+EN: Akagi「It's no joke, some time ago when it was just the＿two of us, Kousaka-senpai jumped at my...」
+PT: Não é brincadeira, daquela vez que estávamos a sós, o Kousaka-senpai... no meu peito...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@81 fala id=13990 locutor=京介 alinh=id
+JP: ｛125：お、おま、なに言ってんだ！＿変な誤解を招くだろ！？｝
+EN: Kyousuke「｛125：Y-You! What are you even saying!? You'll＿cause some weird misunderstandings!｝」
+PT: V-você, o que tá dizendo! Vai causar um mal-entendido esquisito!?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@82 fala id=13866 locutor=黒猫 alinh=id
+JP: …………へえ…………
+EN: Kuroneko「...Oh...」
+ES: 「...Oh...」
+PT: ............Hum............
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@83 fala id=13991 locutor=京介 alinh=id
+JP: そ、そんな目で見るなよ黒猫？
+EN: Kyousuke「D-Don't look at me like that, Kuroneko.」
+ES: 「N-No me mires así, Kuroneko.」
+PT: N-não me olha assim, Kuroneko?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@84 fala id=13867 locutor=黒猫 alinh=id
+JP: 赤城さんとだいぶ仲がよろしいのね、“桐乃さんのお兄さん”
+EN: Kuroneko「Well aren't you two getting along just fine? "Older＿brother of Kirino".」
+PT: Você se dá muito bem com a Akagi-san, hein, "irmão da Kirino-san".
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@85 narracao alinh=seq
+JP: なんか急に距離を置かれてる！？
+EN: She's putting distance between us all of a sudden?!
+ES: Me está poniendo distancia de repente?!
+PT: De repente ela tomou distância!?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@86 fala id=13992 locutor=京介 alinh=id
+JP: いやその、話を聞いてくれって
+EN: Kyousuke「No wait, let me explain.」
+ES: 「No espera, déjame explicar.」
+PT: Não, escuta o que eu tenho pra falar.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@87 fala id=14548 locutor=真壁 alinh=id
+JP: ……先輩……？＿今の話どういうことなのか、詳しく教えてもらえませんか……？
+EN: Makabe「...Senpai...? Won't you tell me in detail what's going＿on...?」
+PT: ......Senpai...? Pode me explicar em detalhes o que foi essa história...?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@88 fala id=13993 locutor=京介 alinh=id
+JP: お、おい！＿おまえ死にそうな顔してんぞ？
+EN: Kyousuke「H-Hey! What's with that "I'm about to die"＿expression?」
+PT: E-ei! Você tá com uma cara de quem vai morrer!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@89 fala id=14549 locutor=真壁 alinh=id
+JP: 今日の僕、ストレスＭＡＸなんですけど……。＿そんなに悪いことしましたかねえ？　｛150：ねえ？｝
+EN: Makabe「Today, my stress is at max... Did I＿really do something that bad? ＿｛150：Huh?｝」
+PT: Hoje o meu estresse tá no MÁXIMO... Será que eu fiz algo tão errado assim? Hein?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@90 fala id=13994 locutor=京介 alinh=id
+JP: とにかくおまえら、話を聞いてくれって。あれは事故でだな……
+EN: Kyousuke「Anyway you guys, just listen to me! That was an＿accident...」
+PT: Enfim, vocês, escutem o que eu tenho pra falar. Aquilo foi um acidente...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@92 fala id=13268 locutor=部長 alinh=id
+JP: おいおいそう一人で突っ走るなよ、瀬菜っち。ゲームはみんなで作るもんだろ？
+EN: President「Hey now, give others a chance to talk, Sena-chi.＿Everyone's involved in making a game together,＿right?」
+PT: Ei, ei, não sai correndo sozinha assim, Senacchi. Jogo se faz em equipe, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@93 narracao alinh=seq
+JP: えっ。＿おいおいビックリしたぜ、まさか部長が瀬菜の暴走を止めに入ってくれるとは。
+EN: Huh. Well well, what a surprise, I never thought the＿president would actively stop her delusions.
+PT: Hã? Ei, que susto, nunca imaginei que o presidente fosse frear a Sena.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@94 fala id=13269 locutor=部長 alinh=id
+JP: ここでひとつ、オレから提案があるんだが……。おまえらが協力してひとつの作品を作るっていうのはどうだ？
+EN: President「On that note, I have a suggestion... How about you＿two work together and make a game?」
+PT: Aqui vai uma sugestão minha...... que tal vocês colaborarem e fazerem uma obra só?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 fala id=13270 locutor=部長 alinh=id
+JP: 五更の描き出す耽美な世界観と、瀬菜っちの好きなＢＬゲーって、もともと相性がいいんだろ？＿マスケラとかいうのもそういう人気があるって……
+EN: President「Aren't Gokou's aesthetics and lore compatible with＿Sena's favorite BL games? That sort of thing is＿popular even in Maschera...」
+PT: O mundo estético da Gokou e os jogos BL de que a Senacchi gosta combinam, não? Dizem que tal de Maschera também tem esse público......
+NT: マスケラ = 'Maschera' (grafia do Disco 1). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@98 fala id=13324 locutor=ふたり alinh=id
+JP: ｛200：だから嫌なのよ｝
+EN: Both「｛200：No way.｝」
+ES: 「｛200：Imposible.｝」
+PT: É por isso que não quero
+NT: ふたり = a Kuroneko e a Sena juntas. | Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@99 fala id=13869 locutor=黒猫 alinh=id
+JP: 私の愛でる崇高で美しい世界観が、こんな腐敗した思想に浸食されて行くだなんて……耐えられないわ
+EN: Kuroneko「My beloved, noble, and beautiful world, being＿eroded by her depraved thoughts... I can't bear to＿witness it.」
+PT: Ver o mundo sublime e belo que eu tanto amo ser invadido por essa ideologia putrefata...... eu não suportaria.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 fala id=13870 locutor=黒猫 alinh=id
+JP: 隙を見せればマスケラに群れ集ってくる、まさしく腐った死体のような連中よ
+EN: Kuroneko「Given the chance, Maschera would be swarmed＿with a bunch of rotting corpses.」
+PT: Basta dar uma brecha e eles se juntam em volta de Maschera, igualzinho a cadáveres podres.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@101 fala id=14666 locutor=瀬菜 alinh=id
+JP: あたしだって嫌です！
+EN: Sena「I'm also against it!」
+ES: 「Yo también estoy en contra!」
+PT: Eu também não quero!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@102 fala id=14667 locutor=瀬菜 alinh=id
+JP: 何かって言うとこっちの世界に、どこかの誰かさんみたいな邪気眼厨二女が迷い込んで来て、すごく迷惑してるんですからね！
+EN: Sena「It's really annoying to have a certain evil-eyed＿chuuni girl enter my world!」
+PT: Toda hora vem se meter no meu mundo uma chuuni com olho do mal igual a certa pessoa, e isso me incomoda muito!
+NT: 邪気眼厨二女 = 'chuuni com olho do mal' (GLOSSARIO: 邪気眼厨二病女). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@103 fala id=13871 locutor=黒猫 alinh=id
+JP: へえ……。その、私の最も忌むべき言葉で彩られた誰かとは、誰のことかしら？
+EN: Kuroneko「Oh... Describing such a person with the phrase I＿detest the most... Dare I ask who she is?」
+PT: Ora...... E quem seria essa pessoa adornada com as palavras que eu mais abomino?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@104 fala id=14668 locutor=瀬菜 alinh=id
+JP: すっごく近くにいると思いますよ？＿例えばあたしの目・の・ま・え・に！＿邪気眼厨二女が！
+EN: Sena「I'm think she's really close... Perhaps＿right-in-front-of-me! This evil-eyed chuuni girl!」
+PT: Acho que está bem pertinho, viu? Por exemplo, bem na mi-nha-fren-te! Uma chuuni com olho do mal!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@105 fala id=13872 locutor=黒猫 alinh=id
+JP: 一度ならず二度までも……あくまでその言葉で私を貶めようというのね。いいでしょう、あなたには最上級の呪いを授けてあげるわ
+EN: Kuroneko「Not just once, but twice... You really do plan on＿using those words 'til the very end to insult me.＿Very well, I will cast upon you my strongest curse.」
+PT: Não uma, mas duas vezes...... insiste em me rebaixar com essas palavras. Pois bem, vou lhe conceder a maldição suprema.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@106 fala id=13995 locutor=京介 alinh=id
+JP: おまえら、ケンカすんなって、もう……
+EN: Kyousuke「Guys, don't fight, come on...」
+ES: 「Chicos, no peleen, vamos...」
+PT: Vocês duas, não briguem, poxa......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@107 narracao alinh=seq
+JP: なんか……部長の言葉で余計に面倒なことになっちまったな……。
+EN: It looks like... the president's suggestion just made＿things worse...
+PT: Sei lá...... com o que o presidente disse, a coisa ficou ainda mais complicada......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@112 narracao alinh=seq
+JP: 結局会議はそのままグダグダに終わり、肝心の話は一向に進まなかった。
+EN: And so, the meeting ended, not with a bang but＿with a whimper, absolutely zero progress.
+PT: No fim, a reunião terminou naquela enrolação, e o assunto principal não andou nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@113 narracao alinh=seq
+JP: 『次の会議までに各自アイデアを練って来ること』という形でお開きになり、解散の流れになった。
+EN: The closing speech? "Everyone think of some ideas＿for the next meeting."
+PT: Encerramos com "cada um traz ideias até a próxima reunião", e todo mundo foi embora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

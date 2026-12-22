@@ -1,0 +1,813 @@
+# CENA AKYO_0066A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 大会打ち上げ
+EN: The End Of The Tournament
+HB: O fim do torneio
+ES: El Fin Del Torneo
+PT: A comemoração do torneio
+ST: ok
+
+@12 narracao id=6416 alinh=id
+JP: 大会の翌日──
+EN: The day after the tournament.
+HB: No dia seguinte ao torneio.
+ES: El día después del torneo.
+PT: No dia seguinte ao torneio—
+ST: ok
+
+@13 fala id=5541 locutor=京介 alinh=id
+JP: 相変わらずアキバはにぎわってんなー
+EN: Kyousuke「Akihabara is bustling as ever.」
+HB: Kyousuke「Akihabara está movimentada como sempre.」
+ES: 「Akihabara está tan bulliciosa como siempre.」
+PT: Akihabara continua movimentada como sempre.
+ST: ok
+
+@14 narracao id=6417 alinh=id
+JP: 『オタクの巣窟』みたいなイメージのあるこの街だが、実はけっこう洗練されてたりもする
+EN: This area is often seen as an "Otaku's Den", but＿really, it's quite sophisticated.
+HB: Esta área é frequentemente vista como um＿"Covil dos Otaku", mas, na verdade, é bastante＿sofisticada.
+ES: Esta zona suele ser vista como una «Guarida＿de Otakus», pero en realidad, es bastante＿sofisticada.
+PT: Esta cidade tem fama de "covil de otakus", mas, na verdade, até que é bem sofisticada.
+ST: ok
+
+@15 narracao id=6418 alinh=id
+JP: 駅前の広場はこぎれいに整備され、広々とした快適な空間が広がっている
+EN: The public square in front of the station is pretty＿clean; it makes the place spacious and relaxing.
+HB: A praça pública em frente à estação é bastante＿limpa; torna o local espaçoso e relaxante.
+ES: La plaza pública frente a la estación está bastante＿limpia; hace que el lugar sea espacioso＿y relajante.
+PT: A praça em frente à estação é bem cuidada, um espaço amplo e agradável.
+ST: ok
+
+@16 narracao id=6419 alinh=id
+JP: 沙織と黒猫は一足先に来ていたらしく、広場のベンチに腰を下ろしていた
+EN: Saori and Kuroneko have already arrived and are＿sitting on a bench in the public square.
+HB: Saori e Kuroneko já chegaram e estão sentadas em＿um banco da praça.
+ES: Saori y Kuroneko ya han llegado y están sentadas＿en un banco de la plaza pública.
+PT: Saori e Kuroneko pelo jeito chegaram antes e estavam sentadas num banco da praça.
+ST: ok
+
+@17 narracao id=6420 alinh=id
+JP: そういやこの沙織や黒猫とはじめて出会ったのも、このアキバだったな……
+EN: Oh right, the first time that I met Saori and＿Kuroneko was in Akihabara as well...
+HB: Ah certo, a primeira vez que encontrei Saori e＿Kuroneko foi em Akihabara também...
+ES: Ah, cierto, la primera vez que conocí a Saori＿y Kuroneko fue también en Akihabara...
+PT: Aliás, a primeira vez que encontrei a Saori e a Kuroneko também foi aqui em Akihabara...
+ST: ok
+
+@23 fala id=16866 locutor=沙織 alinh=id
+JP: さ、今日は大会の打ち上げのために、《聖地・秋葉原：サンクチュアリ》に来たのでござるよ
+EN: Saori「Well then, to celebrate the end of the tournament,＿to the holy land we came!」
+HB: Saori「Pois bem, para comemorar o fim do torneio, para a＿terra sagrada viemos!」
+ES: 「Entonces, ¡para celebrar el fin del torneo,＿vinimos a la tierra sagrada!」
+PT: Pois bem, hoje viemos ao "Santuário" — a Terra Sagrada de Akihabara — para comemorar o torneio!
+NT: Rubi 《聖地・秋葉原：サンクチュアリ》 -> "Santuário" — a Terra Sagrada de Akihabara.
+ST: ok
+
+@29 fala id=16867 locutor=沙織 alinh=id
+JP: せっかくだし、ショップ巡りでもしようではありませぬか？
+EN: Saori「Let's go shop around since we're here, alright?」
+HB: Saori「Vamos às compras, já que estamos aqui, certo?」
+ES: 「Vamos de compras ya que estamos aquí, ¿de＿acuerdo?」
+PT: Já que estamos aqui, que tal darmos uma volta pelas lojas?
+ST: ok
+
+@30 fala id=5542 locutor=京介 alinh=id
+JP: ショップ巡りか……
+EN: Kyousuke「Shopping...」
+HB: Kyousuke「Compras...」
+ES: 「¿Compras...」
+PT: Uma volta pelas lojas...
+ST: ok
+
+@31 narracao id=6421 alinh=id
+JP: 来ていきなり打ち上げって雰囲気でもねーし、テンション上げるにはいいかもしんねえな
+EN: There wouldn't be any atmosphere to it if we were＿to celebrate immediately. This might be good to＿raise the tension.
+HB: Não haveria nenhuma atmosfera se festejássemos＿imediatamente. Isto poderia ser bom para aumentar a＿tensão.
+ES: No habría ambiente si celebráramos de inmediato.＿Esto podría ser bueno para aumentar＿la emoción.
+PT: Chegar e já ir comemorar não ia ter clima; uma volta talvez ajude a animar.
+NT: Revisão: テンション上げる sem sujeito; retirado 'o pessoal'.
+ST: ok
+
+@32 fala id=5543 locutor=京介 alinh=id
+JP: おう、いいぜ。おまえらもそれでいいよな？
+EN: Kyousuke「Yeah, alright. Do you guys agree?」
+HB: Kyousuke「Sim, está bem. Vocês concordam?」
+ES: 「Sí, de acuerdo. ¿Están de acuerdo ustedes?」
+PT: Beleza, pode ser. Vocês também topam, né?
+ST: ok
+
+@43 fala id=1646 locutor=桐乃 alinh=id
+JP: あたしはいいけど？
+EN: Kirino「It's fine with me.」
+HB: Kirino「Por mim está tudo bem.」
+ES: 「Por mí está bien.」
+PT: Por mim, tudo bem.
+ST: ok
+
+@44 fala id=3972 locutor=黒猫 alinh=id
+JP: 構わないわ。好きにして頂戴
+EN: Kuroneko「I don't mind; do what you want.」
+HB: Kuroneko「Eu não me importo; faça o que você quiser.」
+ES: 「No me importa; hagan lo que quieran.」
+PT: Não me importo. Façam como quiserem.
+ST: ok
+
+@53 fala id=5544 locutor=京介 alinh=id
+JP: つーことだ、沙織
+EN: Kyousuke「You heard them, Saori.」
+HB: Kyousuke「Você as ouviu, Saori.」
+ES: 「Las escuchaste, Saori.」
+PT: Então tá, Saori.
+ST: ok
+
+@55 fala id=16868 locutor=沙織 alinh=id
+JP: 了解。では、まずはどこに行くでござる？
+EN: Saori「I got it! Well then, where should we go first?」
+HB: Saori「Entendi! Bem, então, onde devemos ir primeiro?」
+ES: 「¡Entendido! Entonces, ¿a dónde deberíamos ir＿primero?」
+PT: Entendido. Então, aonde vamos primeiro?
+ST: ok
+
+@56 fala id=5545 locutor=京介 alinh=id
+JP: オススメの場所とか、あるのか？
+EN: Kyousuke「Is there any place that you'd recommend?」
+HB: Kyousuke「Há algum lugar que você recomendaria?」
+ES: 「¿Hay algún lugar que recomiendes?」
+PT: Tem algum lugar que você recomenda?
+ST: ok
+
+@62 fala id=16869 locutor=沙織 alinh=id
+JP: アキバはどこもオススメでござるが……う～～～～～～む
+EN: Saori「Every place in Akihabara is recommended... Hmm...」
+HB: Saori「Todos os lugares em Akihabara são＿recomendados... Hmm...」
+ES: 「Cada lugar en Akihabara es recomendable...＿Hmm...」
+PT: Em Akihabara, todo lugar é recomendável... Hmmmmmmm.
+ST: ok
+
+@63 narracao id=6423 alinh=id
+JP: そう言って沙織はしばらく沈思
+EN: And so Saori pondered for a while.
+HB: E assim Saori ponderou por um tempo.
+ES: Y así Saori reflexionó por un rato.
+PT: Dito isso, Saori ficou pensativa por um tempo.
+ST: ok
+
+@64 narracao id=6424 alinh=id
+JP: おそらく頭に詰った無限のアキバデータに検索をかけているのだろう
+EN: She's probably searching through the endless＿"Akiba-data" inside her head.
+HB: Ela provavelmente está procurando através dos＿intermináveis "Akiba-dados" dentro de sua cabeça.
+ES: Probablemente está buscando en el interminable＿«Akiba-data» dentro de su cabeza.
+PT: Deve estar fazendo uma busca no banco de dados infinito de Akihabara que tem na cabeça.
+ST: ok
+
+@70 fala id=16870 locutor=沙織 alinh=id
+JP: さすれば【ラジ館】か【メイト】などいかがでござろう？
+EN: Saori「How about we go to 【Radio Kaikan】 or 【AniMate】?」
+HB: Saori「Que tal irmos para o 【Rádio Kaikan】 ou 【AniMate】?」
+ES: 「¿Qué tal si vamos a 【Radio Kaikan】＿o 【AniMate】?」
+PT: Sendo assim, que tal o 【Radio Kaikan】 ou a 【Animate】?
+NT: 【ラジ館】【メイト】 = palavras-chave O.R.E.
+ST: ok
+
+@88 fala id=16871 locutor=沙織 alinh=id
+JP: 京介氏。どこか行きたい場所はござるか？
+EN: Saori「Kyousuke-shi, do you have any places that you＿would like to visit?」
+HB: Saori「Kyousuke-shi, você tem algum lugar que gostaria＿de visitar?」
+ES: 「Kyousuke-shi, ¿tienes algún lugar que quieras＿visitar?」
+PT: Kyousuke-shi. Há algum lugar aonde gostaria de ir?
+ST: ok
+
+@91 narracao id=6425 alinh=id
+JP: ……ゴクリ
+EN: ...*gulp*
+HB: ...*gulp*
+ES: ...*tragar*
+PT: ......Glup.
+ST: ok
+
+@92 narracao id=6426 alinh=id
+JP: これは単純そうで、実は重要な選択かもしれねえぞ
+EN: It seems simple enough, but in reality, the answer＿may be of crucial importance.
+HB: Parece bastante simples, mas, na realidade, a＿resposta pode ser de importância crucial.
+ES: Parece bastante simple, pero en realidad,＿la respuesta puede ser de crucial importancia.
+PT: Parece simples, mas talvez seja uma escolha importante.
+ST: ok
+
+@94 narracao id=6427 alinh=id
+JP: こいつらの興味のない場所を選んじまったら、＿また《喧々諤々：けんけんがくがく》の口論になりかねないし
+EN: If I were to choose a place they don't care about, I'm＿sure that it would turn into some quarrel again.
+HB: Se eu escolhesse um lugar que elas não se＿importassem, estou certo de que isso se＿transformaria em alguma briga novamente.
+ES: Si eligiera un lugar que no les importa, estoy＿seguro de que se convertiría en otra pelea.
+PT: Se eu escolher um lugar que não interessa a elas, pode virar outro bate-boca daqueles.
+ST: ok
+
+@95 narracao id=6428 alinh=id
+JP: えーと……どこがいいんだ……？
+EN: Hmm... Where should we go?
+HB: Hmm... Para onde devemos ir?
+ES: Hmm... ¿A dónde deberíamos ir?
+PT: Hmm... qual será o melhor...?
+ST: ok
+
+@96 narracao id=6429 alinh=id
+JP: かといって、あんまりしんどいのも考えもんだしよ……
+EN: Also, I shouldn't choose a tiring place...
+HB: Além disso, eu não deveria escolher um lugar＿cansativo...
+ES: Además, no debería elegir un lugar agotador...
+PT: Por outro lado, escolher algo cansativo demais também não é uma boa...
+ST: ok
+
+@99 fala id=5546 locutor=京介 alinh=id
+JP: ラジ館はなにやってんだ？
+EN: Kyousuke「What do we actually do at Radio Kaikan?」
+HB: Kyousuke「O que realmente fazemos na Rádio Kaikan?」
+ES: 「¿Qué hacemos en realidad en Radio Kaikan?」
+PT: O que tem no Radio Kaikan?
+ST: ok
+
+@100 fala id=1647 locutor=桐乃 alinh=id
+JP: あ～～～～～～～～～ッ！！
+EN: Kirino「Ah～～～～～～～～～!!!」
+HB: Kirino「Ah～～～～～～～～～!!!」
+ES: 「¡¡¡Ah～～～～～～～～～!!!」
+PT: Aaaaaaaaaaah!!
+ST: ok
+
+@103 fala id=5547 locutor=京介 alinh=id
+JP: な、なんだ？　どどどどうした？
+EN: Kyousuke「W-What's wrong? W-W-W-What is it?」
+HB: Kyousuke「O-O que há de errado? O-O-O-O que é isso?」
+ES: 「¿Q-Qué pasa? ¿Q-Q-Q-Qué es?」
+PT: O-o que foi? O-o-o-o que aconteceu?
+ST: ok
+
+@108 fala id=1648 locutor=桐乃 alinh=id
+JP: ラジ館！　ラジ館行く！
+EN: Kirino「Radio Kaikan! I want to go to Radio Kaikan!」
+HB: Kirino「Rádio Kaikan! Eu quero ir para a Rádio Kaikan!」
+ES: 「¡Radio Kaikan! ¡Quiero ir a Radio Kaikan!」
+PT: Radio Kaikan! Eu vou no Radio Kaikan!
+ST: ok
+
+@109 fala id=5548 locutor=京介 alinh=id
+JP: ラジ館がどうした？
+EN: Kyousuke「What's with Radio Kaikan?」
+HB: Kyousuke「O que tem a Rádio Kaikan?」
+ES: 「¿Qué tiene Radio Kaikan?」
+PT: O que tem o Radio Kaikan?
+ST: ok
+
+@111 fala id=1649 locutor=桐乃 alinh=id
+JP: ラジ館のプラモ屋で、今日【しすしす】限定グッズの特集コーナーが始まるの！
+EN: Kirino「Because Radio Kaikan has a figurine shop and＿there's a special 【Sis×Sis】 booth that started＿selling limited edition goodies!」
+HB: Kirino「Porque a Rádio Kaikan tem uma loja de figuras de＿ação e há um estande especial 【Sis×Sis】 que começou＿a vender artigos de edição limitada!」
+ES: 「¡Porque Radio Kaikan tiene una tienda de figuras y hay un＿puesto especial de 【Sis×Sis】 que empezó a vender＿artículos de edición limitada!」
+PT: Na loja de plastimodelismo do Radio Kaikan, começa hoje um cantinho especial de produtos limitados de 【SisSis】!
+NT: 【しすしす】 = palavra-chave O.R.E. -> "SisSis" (GLOSSARIO).
+ST: ok
+
+@120 fala id=5549 locutor=京介 alinh=id
+JP: しすしす──《『妹×妹～：　しすたーしすたー　》しすこんラブすとーりぃ～』か……
+EN: Kyousuke「Sis×Sis - Sister Sister: Siscon Love Story?」
+HB: Kyousuke「Sis×Sis - Irmã Irmã: Uma história de amor Siscon?」
+ES: 「¿Sis×Sis - Sister Sister: Historia de Amor Siscon?」
+PT: SisSis— "Sister×Sister ~Siscon Love Story~", é...
+NT: Rubi 《『妹×妹～：しすたーしすたー》 -> "Sister×Sister".
+ST: ok
+
+@121 narracao id=6430 alinh=id
+JP: ……はあ
+EN: ...*sigh*.
+HB: ...*suspiro*.
+ES: ...*suspiro*.
+PT: ......Haaa.
+ST: ok
+
+@122 narracao id=6431 alinh=id
+JP: 俺もずいぶんとこの手の話題に明るくなっちまったもんだ
+EN: I'm getting quite familiar with such topics.
+HB: Estou ficando bastante familiarizado com esses＿tópicos.
+ES: Me estoy volviendo bastante familiarizado＿con esos temas.
+PT: Até eu já tô entendendo bastante desses assuntos.
+ST: ok
+
+@123 narracao id=6432 alinh=id
+JP: 内容はもちろん……そっち系の美少女ゲームだ
+EN: The contents are... that of a bishoujo game.
+HB: O conteúdo é... o de um jogo bishoujo.
+ES: El contenido es... el de un juego bishoujo.
+PT: O conteúdo, claro... é um jogo de garotas bonitas daquele tipo.
+ST: ok
+
+@124 narracao id=6434 alinh=id
+JP: 実の妹『りんこ』と『みやび』を巡る三角関係を描いた作品だって言うから頭が痛い
+EN: Because the story is about having a love triangle＿relationship with your little sisters "Rinko" and＿"Miyabi", my head hurts.
+HB: Porque a história é sobre ter um relacionamento de＿triângulo amoroso com suas irmãzinhas "Rinko" e＿"Miyabi", minha cabeça dói.
+ES: Porque la historia trata de tener una relación＿de triángulo amoroso con tus hermanitas «Rinko»＿y «Miyabi», me duele la cabeza.
+PT: Dizem que é uma obra sobre um triângulo amoroso envolvendo as irmãs de sangue "Rinko" e "Miyabi", o que me dá dor de cabeça.
+ST: ok
+
+@125 narracao id=6435 alinh=id
+JP: 桐乃に言わせれば『マジ神ゲー』『マジ泣ける』作品らしいが、俺にはさっぱりわからん
+EN: According to Kirino, it's a "tear-jerking" "godly＿game". But I frankly don't get it.
+HB: De acordo com Kirino, é um "jogo divino"＿"emocionante". Mas eu francamente não entendo.
+ES: Según Kirino, es un «juego divino» que «arranca＿lágrimas». Pero francamente no lo entiendo.
+PT: Segundo a Kirino, é uma obra "divina de verdade", que "faz chorar de verdade", mas eu não entendo nada.
+ST: ok
+
+@126 narracao id=6436 alinh=id
+JP: 実の妹に泣かされるなら話はわかるけどな……
+EN: However, I do know how to make my own little sister＿cry...
+HB: No entanto, eu sei como fazer minha própria＿irmãzinha chorar...
+ES: Sin embargo, sí sé cómo hacer llorar a mi propia＿hermanita...
+PT: Ser levado às lágrimas pela própria irmã, isso eu entendo...
+NT: EN inverte o sentido ('I know how to make my sister cry'). JP: ser levado às lágrimas PELA irmã.
+ST: ok
+
+@132 fala id=1650 locutor=桐乃 alinh=id
+JP: ちょっともたもたしないで！　早くしないと売り切れちゃうでしょ！
+EN: Kirino「Stop dilly-dallying! They'll be sold out if we don't＿hurry up!」
+HB: Kirino「Pare de enrolar! Eles estarão esgotados se＿não nos apressarmos!」
+ES: 「¡Deja de dar vueltas! ¡Se agotarán si no nos＿apuramos!」
+PT: Para de enrolar! Se a gente não se apressar, vai esgotar!
+ST: ok
+
+@133 fala id=5550 locutor=京介 alinh=id
+JP: そんなすぐには売り切れねーよ。ちょっとは落ち着け、慌てっとケガすんぞ
+EN: Kyousuke「They won't be sold out that quickly. Calm down a＿bit. You'll hurt yourself if you panic.」
+HB: Kyousuke「Eles não serão vendidos tão rapidamente.＿Acalme-se um pouco. Você vai se machucar se entrar＿em pânico.」
+ES: 「No se agotarán tan rápido. Cálmate un poco.＿Te lastimarás si entras en pánico.」
+PT: Não vai esgotar tão rápido assim. Calma um pouco, se afobar você se machuca.
+ST: ok
+
+@139 fala id=1651 locutor=桐乃 alinh=id
+JP: しすしすはマジ『神ゲー』なの！
+EN: Kirino「Sis×Sis is a "godly game"!」
+HB: Kirino「Sis×Sis é um "jogo divino"!」
+ES: 「¡Sis×Sis es un «juego divino»!」
+PT: SisSis é um jogo "divino" de verdade!
+ST: ok
+
+@144 fala id=5551 locutor=京介 alinh=id
+JP: あ、おい！　走るなって！
+EN: Kyousuke「Ah, hey! Don't run!」
+HB: Kyousuke「Ei! Não corra!」
+ES: 「¡Ah, oye! ¡No corras!」
+PT: Ah, ei! Não corre!
+ST: ok
+
+@167 fala id=1652 locutor=桐乃 alinh=id
+JP: やばい！　欲しい！　こっちも！　あっちも！
+EN: Kirino「Damn! I want this! This too! And that too!」
+HB: Kirino「Droga! Eu quero isso! Isto também! E isso também!」
+ES: 「¡Maldición! ¡Quiero esto! ¡Esto también! ¡Y eso＿también!」
+PT: Que demais! Quero! Esse também! Aquele também!
+ST: ok
+
+@168 fala id=5552 locutor=京介 alinh=id
+JP: ちょ、ちょっと買いすぎじゃねーか？
+EN: Kyousuke「A-Aren't you buying too much?」
+HB: Kyousuke「V-Você não está comprando demais?」
+ES: 「¿N-No estás comprando demasiado?」
+PT: V-você não tá comprando demais?
+ST: ok
+
+@169 fala id=1653 locutor=桐乃 alinh=id
+JP: うっさい！　自分のお金をどう使おうと勝手でしょ！
+EN: Kirino「Shut it! How I spend my own money is up to me!」
+HB: Kirino「Cale a boca! Como eu gasto meu próprio dinheiro＿cabe a mim!」
+ES: 「¡Cállate! ¡Cómo gasto mi propio dinero es cosa＿mía!」
+PT: Cala a boca! Eu gasto o meu dinheiro como eu quiser!
+ST: ok
+
+@170 narracao id=6437 alinh=id
+JP: こいつ、読者モデルのバイトで稼いだギャラをほとんど＿『しすしす』につぎ込んじまいやがった……
+EN: This girl, she practically spent all her wages earned＿as a model, on "Sis×Sis"...
+HB: Essa menina, ela praticamente gastou todo o salário＿que ganha como modelo, no "Sis×Sis"...
+ES: Esta chica, prácticamente gastó todo su salario＿ganado como modelo, en «Sis×Sis»...
+PT: Essa aí torrou quase todo o cachê do bico de modelo de revista em "SisSis"...
+ST: ok
+
+@192 fala id=1654 locutor=桐乃 alinh=id
+JP: 大漁大漁！　まじ幸せ～！
+EN: Kirino「What a big haul! I'm so happy!」
+HB: Kirino「Que grande lance! Eu estou tão feliz!」
+ES: 「¡Qué gran botín! ¡Estoy tan feliz!」
+PT: Que pescaria! Tô felizona~!
+ST: ok
+
+@194 fala id=16872 locutor=沙織 alinh=id
+JP: よかったですなぁ、きりりん氏
+EN: Saori「Isn't that great, Kiririn-shi.」
+HB: Saori「Isso não é ótimo, Kiririn-shi.」
+ES: 「Qué bueno, Kiririn-shi.」
+PT: Que bom, Kiririn-shi.
+ST: ok
+
+@200 fala id=3973 locutor=黒猫 alinh=id
+JP: たまにはこうして、人間観察をするというのも、悪くないわね
+EN: Kuroneko「It isn't that bad to observe humans acting like that＿every once in a while.」
+HB: Kuroneko「Não é tão ruim observar humanos agindo assim de＿vez em quando.」
+ES: 「No está tan mal observar a los humanos＿comportándose así de vez en cuando.」
+PT: De vez em quando, observar os humanos assim não é nada mau.
+ST: ok
+
+@206 fala id=1655 locutor=桐乃 alinh=id
+JP: そんなこと言っちゃって～。興味あるなら貸してあげてもいいけど？
+EN: Kirino「You're still speaking like that～ I can lend them to＿you if you're interested.」
+HB: Kirino「Você ainda está falando assim～ Posso emprestá-los＿a você se estiver interessada.」
+ES: 「Sigues hablando así～ Puedo prestartelos si＿te interesa.」
+PT: Olha só você falando assim~. Se tiver interesse, eu até te empresto, viu?
+NT: Kirino responde à Kuroneko (2ª pessoa) — corrigido na revisão de pronomes.
+ST: ok
+
+@212 fala id=3974 locutor=黒猫 alinh=id
+JP: なっ……？　誰がそんなこと……
+EN: Kuroneko「Wha...? Who said such a thing...」
+HB: Kuroneko「O que...? Quem disse uma coisa dessas...」
+ES: 「¿Qu-...? ¿Quién dijo algo así...」
+PT: Q-quê...? Quem disse uma coisa dessas...
+ST: ok
+
+@218 fala id=1656 locutor=桐乃 alinh=id
+JP: ほれほれ、やってみたいんでしょ～？
+EN: Kirino「Look, look. You want to try them out too, don't you?」
+HB: Kirino「Olhe olhe. Você quer experimentá-los também,＿não é?」
+ES: 「Mira, mira. Tú también quieres probarlos, ¿no?」
+PT: Vai, vai, você quer jogar, né~?
+ST: ok
+
+@224 fala id=16873 locutor=沙織 alinh=id
+JP: はっはっは！　ゲームで深まるお互いの絆！　いやぁ、素晴らしいですな！
+EN: Saori「Hahaha! Deepening mutual bonds through games!＿Ah, how wonderful!」
+HB: Saori「Hahaha! Aprofundando os laços mútuos através de＿jogos! Ah, que maravilha!」
+ES: 「¡Jajaja! ¡Profundizando lazos mutuos a través＿de los juegos! ¡Ah, qué maravilloso!」
+PT: Ha ha ha! Os laços se fortalecendo através dos jogos! Ah, que maravilha!
+ST: ok
+
+@225 narracao id=6438 alinh=id
+JP: ──まあ、喜んでるみたいだし……別にいっか
+EN: Well, she's looking all happy and everything... Oh＿well.
+HB: Bem, ela parece toda feliz e tudo... Oh bem.
+ES: Bueno, se ve toda feliz y todo... Oh bueno.
+PT: —Bom, a alegria tá estampada... então tudo bem.
+NT: Revisão: 喜んでるみたい sem sujeito explícito (Kirino? todas?); forma neutra.
+ST: ok
+
+@240 fala id=5553 locutor=京介 alinh=id
+JP: メイトって、なにやってんだ？
+EN: Kyousuke「What do you do in AniMate?」
+HB: Kyousuke「O que você faz no Animate?」
+ES: 「¿Qué se hace en AniMate?」
+PT: O que tem na Animate?
+ST: ok
+
+@245 fala id=16874 locutor=沙織 alinh=id
+JP: ほぉぉぉ！　さすが京介氏お目が高い
+EN: Saori「Ohh! As expected of Kyousuke-shi, good choice!」
+HB: Saori「Ohh! Como esperado de Kyousuke-shi, boa escolha!」
+ES: 「¡Ohh! ¡Como era de esperar de Kyousuke-shi,＿buena elección!」
+PT: Ohhh! Como esperado de Kyousuke-shi, que bom gosto!
+ST: ok
+
+@246 narracao id=6439 alinh=id
+JP: 沙織は口元《をωに：　こんなふう　》して大きくのけぞった
+EN: Saori shaped her mouth like that of a cat, and＿threw her head back.
+HB: Saori moldou sua boca como a de um gato, e jogou＿sua cabeça para trás.
+ES: Saori formó su boca como la de un gato y echó＿la cabeza hacia atrás.
+PT: Saori fez a boca assim — ω — e se jogou pra trás.
+ST: ok
+
+@248 fala id=16875 locutor=沙織 alinh=id
+JP: な、なんと！　本日、メイトでは森村カエデ殿のサイン会があるでござるよ！
+EN: Saori「It seems that today, there's Morimura Kaede-dono＿doing an autograph session at AniMate!」
+HB: Saori「Parece que hoje tem Morimura Kaede dando autógrafos＿no AniMate!」
+ES: 「¡Parece que hoy, Morimura Kaede-dono está＿haciendo una sesión de autógrafos＿en AniMate!」
+PT: N-nada menos que isso! Hoje, na Animate, vai ter sessão de autógrafos de Morimura Kaede-dono!
+ST: ok
+
+@254 fala id=1657 locutor=桐乃 alinh=id
+JP: まじでっっ！？
+EN: Kirino「Seriously?!」
+HB: Kirino「Sério?!」
+ES: 「¡¿En serio?!」
+PT: Sériooo?!
+ST: ok
+
+@260 fala id=3975 locutor=黒猫 alinh=id
+JP: それ、本当でしょうね？
+EN: Kuroneko「This is true, is it?」
+HB: Kuroneko「Isso é verdade, é?」
+ES: 「¿Esto es verdad?」
+PT: Isso é verdade mesmo?
+ST: ok
+
+@261 fala id=5554 locutor=京介 alinh=id
+JP: 誰それ？
+EN: Kyousuke「Who's that?」
+HB: Kyousuke「Quem é aquela?」
+ES: 「¿Quién es esa?」
+PT: Quem é essa?
+ST: ok
+
+@262 narracao id=6440 alinh=id
+JP: 桐乃はともかく、普段は無表情の黒猫が反応するくらいだから相当な人なんだろうが……
+EN: Not just Kirino, but even the usually expressionless＿Kuroneko had a reaction... This person must really＿be something.
+HB: Não só Kirino, mas até a Kuroneko, geralmente sem＿expressão, teve uma reação. Esta pessoa deve ser＿realmente incrível.
+ES: No solo Kirino, sino incluso la normalmente＿inexpresiva Kuroneko reaccionó... Esta persona＿debe ser realmente algo.
+PT: Se até a Kuroneko, sempre inexpressiva, reagiu — e não só a Kirino —, deve ser alguém importante, mas...
+ST: ok
+
+@263 narracao id=6441 alinh=id
+JP: 最近『その手の話題』に明るくなった俺ではあるが、いかんせん素人に毛が生えた程度
+EN: Recently, I've been getting more and more familiar＿with "that genre of topics", but I'm still an amateur＿after all.
+HB: Recentemente, tenho me familiarizado cada vez mais＿com "aquele gênero de tópicos", mas ainda sou um＿amador.
+ES: Recientemente, me he vuelto cada vez más＿familiarizado con «ese género de temas», pero＿sigo siendo un aficionado después de todo.
+PT: Eu até ando entendendo mais "desses assuntos" ultimamente, mas não passo de um amador com um pouquinho de experiência.
+ST: ok
+
+@264 narracao id=6442 alinh=id
+JP: 名前を聞いただけではさすがにピンとは来ない
+EN: Just hearing the name isn't enough for me to＿recognize it.
+HB: Apenas ouvir o nome não é suficiente para que eu o＿reconheça.
+ES: Solo escuchar el nombre no es suficiente para＿que lo reconozca.
+PT: Só de ouvir o nome, não me diz nada.
+ST: ok
+
+@266 fala id=1658 locutor=桐乃 alinh=id
+JP: それやばいよ！　早く行かなきゃ！　ダッシュ！
+EN: Kirino「Holy crap! We have to hurry! DASH!」
+HB: Kirino「Puta merda! Temos que nos apressar! APRESSE-SE!」
+ES: 「¡Dios santo! ¡Tenemos que apurarnos! ¡DASH!」
+PT: Isso é demais! Temos que ir logo! Corre!
+ST: ok
+
+@271 fala id=5555 locutor=京介 alinh=id
+JP: あ、おい！　走るなって！
+EN: Kyousuke「Ah, hey! Don't run!」
+HB: Kyousuke「Ei! Não corra!」
+ES: 「¡Ah, oye! ¡No corras!」
+PT: Ah, ei! Não corre!
+ST: ok
+
+@299 fala id=1659 locutor=桐乃 alinh=id
+JP: やばいよ……まだ震えが止まんないっっ
+EN: Kirino「Oh man... I can't stop shaking.」
+HB: Kirino「Cara... não consigo parar de tremer.」
+ES: 「Oh vaya... No puedo dejar de temblar.」
+PT: Que demais... ainda não parei de tremer!
+ST: ok
+
+@300 fala id=1660 locutor=桐乃 alinh=id
+JP: まさか森村カエデさんと握手できるなんて。……夢じゃないよね？
+EN: Kirino「I can't believe I got to shake hands with Morimura＿Kaede-san... This isn't a dream, right?」
+HB: Kirino「Não acredito que apertei a mão de Morimura＿Kaede-san... Isso não é um sonho, certo?」
+ES: 「No puedo creer que pude darle la mano＿a Morimura Kaede-san... Esto no es un sueño,＿¿cierto?」
+PT: Nem acredito que apertei a mão da Morimura Kaede... Não é sonho, né?
+ST: ok
+
+@301 fala id=16876 locutor=沙織 alinh=id
+JP: アキバ歴の長い拙者でござるが、この興奮は久々でござる……
+EN: Saori「Even for an Akihabara veteran like me, it's been a＿long time since I got so excited...」
+HB: Saori「Mesmo para uma veterana de Akihabara como eu,＿faz muito tempo que não fico tão animado...」
+ES: 「Incluso para una veterana de Akihabara como＿yo, ha pasado mucho tiempo desde que＿me emocioné tanto...」
+PT: Esta humilde pessoa já é veterana de Akihabara, mas fazia tempo que não sentia tanta emoção...
+ST: ok
+
+@302 fala id=3976 locutor=黒猫 alinh=id
+JP: ……けっこう感動したわね
+EN: Kuroneko「It was quite impressive...」
+HB: Kuroneko「Foi bastante impressionante...」
+ES: 「Fue bastante impresionante...」
+PT: ......Foi bem emocionante.
+ST: ok
+
+@303 fala id=1661 locutor=桐乃 alinh=id
+JP: 見た？　カエデさんってば、あたしの手を優しく握ってウィンクしてくれたんだけどぉ！
+EN: Kirino「Did you see? Kaede-san held my hand gently and＿winked at me!」
+HB: Kirino「Você viu? Kaede-san segurou minha mão gentilmente＿e piscou para mim!」
+ES: 「¿Viste? ¡Kaede-san sostuvo mi mano＿suavemente y me guiñó el ojo!」
+PT: Viram? A Kaede segurou a minha mão com carinho e piscou pra mim!
+ST: ok
+
+@304 fala id=3977 locutor=黒猫 alinh=id
+JP: あなたのはまばたきでしょ？　私にしてくれたあれをウィンクと言うのよ
+EN: Kuroneko「Wasn't yours just a normal blink? The one she gave＿me was a wink.」
+HB: Kuroneko「A sua não foi apenas uma piscada normal? O que ela＿me deu foi uma piscadela.」
+ES: 「¿La tuya no fue solo un parpadeo normal?＿La que me dio a mí fue un guiño.」
+PT: A sua foi só uma piscada normal, não? O que ela fez pra mim é que se chama piscadinha.
+NT: まばたき (piscar) x ウィンク (piscadinha).
+ST: ok
+
+@305 fala id=1662 locutor=桐乃 alinh=id
+JP: 絶対、手洗わない！　決めた
+EN: Kirino「I've decided! I will never wash my hands!」
+HB: Kirino「Já decidi! Eu nunca lavarei minhas mãos!」
+ES: 「¡Lo he decidido! ¡Nunca me lavaré las manos!」
+PT: Nunca mais lavo a mão! Decidido.
+ST: ok
+
+@306 narracao id=6443 alinh=id
+JP: うわー……古典的な反応だな、おい……
+EN: Uwah... That's such a classic reaction...
+HB: Uwah... Essa é uma reação tão clássica...
+ES: Uwah... Esa es una reacción tan clásica...
+PT: Uau... Que reação clássica, hein...
+ST: ok
+
+@321 fala id=16877 locutor=沙織 alinh=id
+JP: 京介氏、感謝するでござる。拙者の気持ちを汲んでくれたのでござるな
+EN: Saori「Kyousuke-shi, thank you very much for considering＿my feelings.」
+HB: Saori「Kyousuke-shi, muito obrigada por considerar meus＿sentimentos.」
+ES: 「Kyousuke-shi, muchas gracias por considerar＿mis sentimientos.」
+PT: Kyousuke-shi, sou grata. Você levou em conta os sentimentos desta humilde pessoa.
+ST: ok
+
+@322 narracao id=6445 alinh=id
+JP: そう言って沙織は俺に手を差し出す。そして──
+EN: Saying that, Saori held out her hands to me. Then...
+HB: Dizendo isso, Saori estendeu as mãos para mim.＿Então...
+ES: Diciendo eso, Saori me extendió sus manos.＿Entonces...
+PT: Dito isso, Saori me estendeu a mão. E então—
+ST: ok
+
+@323 fala id=5556 locutor=京介 alinh=id
+JP: ……あ、いや。別にそういうわけじゃねーけど……
+EN: Kyousuke「...Ah, well. It's not like that...」
+HB: Kyousuke「...Ah bem. Não é desse jeito...」
+ES: 「...Ah, bueno. No es como crees...」
+PT: ......Ah, não. Não foi bem por isso, mas...
+ST: ok
+
+@324 narracao id=6446 alinh=id
+JP: 俺は、右手を出そうとして──
+EN: I held out my right hand...
+HB: Eu estendi minha mão direita...
+ES: Extendí mi mano derecha...
+PT: Eu ia estender a mão direita—
+ST: ok
+
+@325 narracao id=6447 alinh=id
+JP: あぶねっ！！
+EN: Careful now!!
+HB: Cuidado agora!!
+ES: ¡¡Cuidado ahora!!
+PT: Por pouco!!
+ST: ok
+
+@327 narracao id=6448 alinh=id
+JP: 左手を差し出し沙織と握手っと……
+EN: I held out my left hand and shook hands with Saori...
+HB: Estendi minha mão esquerda e apertei a mão de＿Saori...
+ES: Extendí mi mano izquierda y estreché la mano＿de Saori...
+PT: Estendi a mão esquerda e apertei a da Saori...
+ST: ok
+
+@330 fala id=5557 locutor=京介 alinh=id
+JP: ……ちなみにその森村カエデって、どんな人なんだ？
+EN: Kyousuke「...By the way, what kind of person is Morimura＿Kaede?」
+HB: Kyousuke「...A propósito, que tipo de pessoa é Morimura＿Kaede?」
+ES: 「...Por cierto, ¿qué tipo de persona es Morimura＿Kaede?」
+PT: ......Aliás, quem é essa Morimura Kaede?
+ST: ok
+
+@343 fala id=16878 locutor=沙織 alinh=id
+JP: カエデ氏は作家活動に留まらず、歌手、モデル、タレントとして、マルチに活躍する方ですぞ！
+EN: Saori「Kaede-shi is not only a writer, but also a singer,＿model and star; truly a multi-talented person!」
+HB: Saori「Kaede-shi não é apenas uma escritora, mas＿também uma cantora, modelo e estrela;＿verdadeiramente uma pessoa multi-talentosa!」
+ES: 「¡Kaede-shi no solo es escritora, sino también＿cantante, modelo y estrella; realmente＿una persona multi-talentosa!」
+PT: Kaede-shi não se limita à carreira de escritora: é cantora, modelo e celebridade, uma artista multifacetada!
+ST: ok
+
+@345 fala id=16879 locutor=沙織 alinh=id
+JP: 噂では今度、ブロードウェイのミュージカルにも参加するとか……
+EN: Saori「Rumor has it she's participating in a Broadway＿musical next...」
+HB: Saori「Há rumores de que ela está participando de＿um musical da Broadway a seguir...」
+ES: 「Se rumorea que participará en un musical＿de Broadway después...」
+PT: Dizem que em breve ela vai até participar de um musical da Broadway...
+ST: ok
+
+@347 fala id=1663 locutor=桐乃 alinh=id
+JP: すっごいよねー！　マジ尊敬してる！
+EN: Kirino「That's amazing, isn't it! I totally admire her!」
+HB: Kirino「Isso é incrível, não é! Eu a admiro totalmente!」
+ES: 「¡Eso es increíble, ¿no?! ¡La admiro por completo!」
+PT: Ela é incrível, né! Admiro demais!
+ST: ok
+
+@348 fala id=5558 locutor=京介 alinh=id
+JP: ふーん、なるほどねぇ
+EN: Kyousuke「Oh, I see.」
+HB: Kyousuke「Oh, Entendo.」
+ES: 「Oh, ya veo.」
+PT: Hmm, entendi.
+ST: ok
+
+@349 narracao id=6449 alinh=id
+JP: ……全然わからん
+EN: ...I don't.
+HB: ...Eu não.
+ES: ...Yo no.
+PT: ......Não entendi nada.
+ST: ok
+
+@363 fala id=5559 locutor=京介 alinh=id
+JP: 別に俺はどこも……
+EN: Kyousuke「I don't mind where we go....」
+HB: Kyousuke「Eu não me importo para onde vamos...」
+ES: 「No me importa a dónde vayamos....」
+PT: Pra mim, tanto faz o lugar...
+ST: ok
+
+@368 fala id=16880 locutor=沙織 alinh=id
+JP: そうでござるか……それは残念
+EN: Saori「I see... That's a shame.」
+HB: Saori「Entendo... Isso é uma pena.」
+ES: 「Ya veo... Qué lástima.」
+PT: É mesmo...? Que pena.
+ST: ok
+
+@374 fala id=1664 locutor=桐乃 alinh=id
+JP: え～～～～～～せっかくアキバに来たんだからどっか行きたい！
+EN: Kirino「Eeeh? We've already come to Akiba, so I wanna go＿somewhere at least!」
+HB: Kirino「Eeh? Já viemos para Akiba, então quero ir a＿algum lugar pelo menos!」
+ES: 「¿Eeeh? Ya vinimos a Akiba, ¡así que quiero ir＿a algún lugar al menos!」
+PT: Ahhhhhh~ Já que a gente veio até Akiba, eu quero ir em algum lugar!
+ST: ok
+
+@380 fala id=3978 locutor=黒猫 alinh=id
+JP: そうよ。こうして四人で集まったのだから、時間を無駄に浪費することは我が魂の規律に反するわ
+EN: Kuroneko「That's right, the four of us are together now. Vainly＿wasting our time goes against the rules of my soul.」
+HB: Kuroneko「Isso mesmo, nós quatro estamos juntos agora.＿Perder nosso tempo em vão vai contra as regras da＿minha alma.」
+ES: 「Es cierto, ahora los cuatro estamos juntos.＿Perder nuestro tiempo en vano va contra＿las reglas de mi alma.」
+PT: Isso mesmo. Já que nós quatro estamos reunidos, desperdiçar o tempo em vão vai contra as leis da minha alma.
+ST: ok
+
+@386 fala id=1665 locutor=桐乃 alinh=id
+JP: 遊びたいってことでしょ。いちいちまわりくどい
+EN: Kirino「You mean you want to have fun, right? You're being＿way too cryptic.」
+HB: Kirino「Você quer dizer que quer se divertir, certo?＿Você está sendo muito enigmática.」
+ES: 「Quieres decir que quieres divertirte, ¿cierto?＿Eres demasiado críptica.」
+PT: Quer dizer que quer se divertir, né. Sempre enrolando.
+ST: ok
+
+@392 fala id=3979 locutor=黒猫 alinh=id
+JP: 人の話を勝手に要約しないでくれる……？
+EN: Kuroneko「Would you stop summarizing other people's＿speeches...?」
+HB: Kuroneko「Você poderia parar de resumir as falas de＿outras pessoas...?」
+ES: 「¿Podrías dejar de resumir los discursos de otras＿personas...?」
+PT: Dá pra não resumir o que os outros dizem por conta própria...?
+ST: ok
+
+@398 fala id=16881 locutor=沙織 alinh=id
+JP: はっはっは、二人ともツーカーの仲ですなぁ
+EN: Saori「Hahaha, you two sure get along with each other.」
+HB: Saori「Hahaha, vocês duas com certeza se dão bem.」
+ES: 「Jajaja, ustedes dos ciertamente se llevan bien.」
+PT: Ha ha ha, vocês duas se entendem sem precisar de palavras.
+NT: ツーカーの仲 = se entendem sem palavras (ironia de Saori).
+ST: ok
+
+@399 narracao id=6450 alinh=id
+JP: こいつらとアキバを回ると毎回へとへとになるんだよな……
+EN: I get exhausted every time I go around Akiba with＿these girls.
+HB: Fico exausta toda vez que passo por Akiba com＿essas garotas.
+ES: Me agoto cada vez que recorro Akiba con estas＿chicas.
+PT: Toda vez que eu passeio por Akiba com essas aí, saio acabado...
+ST: ok
+
+@405 fala id=16882 locutor=沙織 alinh=id
+JP: ならばメイド喫茶でくつろぐのはいかがか？
+EN: Saori「Then what about relaxing in a Maid Cafe?」
+HB: Saori「Então, que tal relaxar em um Maid Cafe?」
+ES: 「¿Entonces qué tal relajarnos en un Maid Cafe?」
+PT: Então, que tal relaxarmos num maid café?
+ST: ok
+
+@406 fala id=5560 locutor=京介 alinh=id
+JP: おぉ！　それがいい！
+EN: Kyousuke「Oh! That's a good idea!」
+HB: Kyousuke「Oh! Essa é uma boa ideia!」
+ES: 「¡Oh! ¡Esa es una buena idea!」
+PT: Oh! Boa ideia!
+ST: ok
+
+@412 fala id=1666 locutor=桐乃 alinh=id
+JP: はぁ……？
+EN: Kirino「Huh...?」
+HB: Kirino「Hã...?」
+ES: 「¿Huh...?」
+PT: Hã...?
+ST: ok
+
+@413 narracao id=6451 alinh=id
+JP: ジト目で睨みつける桐乃を引きずるようにして、俺たちが向かったのはメイド喫茶だ
+EN: Ignoring Kirino's lingering glare, we headed for a＿Maid Cafe.
+HB: Ignorando o olhar persistente de Kirino, fomos＿para um Maid Cafe.
+ES: Ignorando la mirada persistente de Kirino, nos＿dirigimos a un Maid Cafe.
+PT: Arrastando a Kirino, com aquele olhar torto, fomos para o maid café.
+NT: Revisão: ジト目で睨みつける — o JP não diz a quem; retirado 'me'.
+ST: ok

@@ -1,0 +1,731 @@
+# CENA _BKIR_0018A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 充電ちゅー
+EN: Recharge Kiss
+ES: Beso De Recarga
+PT: Recarga de beijinho
+NT: 充電ちゅー: 'recarga' + ちゅー (beijinho, linguagem infantil) → 'Recarga de beijinho'.
+ST: rev1
+
+@16 fala id=2406 locutor=京介 alinh=id
+JP: ――駅前についたけど、どこに向かってるんだ？
+EN: Kyousuke「...We just exited the train station, so where are we＿headed now?」
+PT: —Chegamos na frente da estação, mas pra onde a gente tá indo?
+ST: rev1
+
+@22 fala id=859 locutor=桐乃 alinh=id
+JP: ん～、どーしよっかな
+EN: Kirino「Hmm, I wonder?」
+ES: 「Hmm, quién sabe?」
+PT: Hmm～, o que eu faço?
+ST: rev1
+
+@28 fala id=860 locutor=桐乃 alinh=id
+JP: ……アレは、あとで行けばいっか
+EN: Kirino「...I guess we can go to that place later.」
+ES: 「...Supongo que podemos ir a ese lugar después.」
+PT: ......Aquilo dá pra ir depois.
+ST: rev1
+
+@34 fala id=861 locutor=桐乃 alinh=id
+JP: よし、まずはあっちね
+EN: Kirino「Okay, we'll go over there first.」
+ES: 「Vale, primero iremos para allá.」
+PT: Beleza, primeiro ali.
+ST: rev1
+
+@35 narracao alinh=seq
+JP: 桐乃が指差したのは、駅前の商店街だ。
+EN: Kirino was pointing at the shopping district outside＿the station.
+PT: Kirino apontava para a rua comercial na frente da estação.
+ST: rev1
+
+@38 narracao alinh=seq
+JP: 人通りは多い。
+EN: There were a lot of people on the streets.
+ES: Había mucha gente en las calles.
+PT: Tem muita gente passando.
+ST: rev1
+
+@39 narracao alinh=seq
+JP: 千葉って駅前から離れると、店がさっぱりなくなるからなー。
+EN: In Chiba, the further you go from the train station,＿the less stores there are.
+PT: Em Chiba, é só se afastar da estação que as lojas somem, né.
+ST: rev1
+
+@40 narracao alinh=seq
+JP: この辺だけは、未来都市みてーでカッコいいんだが。
+EN: It's only this area that looks cool though, just like a＿futuristic city.
+PT: Só aqui parece uma cidade do futuro, bem bacana.
+ST: rev1
+
+@41 fala id=2407 locutor=京介 alinh=id
+JP: あっちか……
+EN: Kyousuke「There, huh...」
+ES: 「Allá, eh...」
+PT: Ali, é...
+ST: rev1
+
+@47 fala id=862 locutor=桐乃 alinh=id
+JP: なに？
+EN: Kirino「What is it?」
+ES: 「Qué pasa?」
+PT: Que foi?
+ST: rev1
+
+@48 fala id=2408 locutor=京介 alinh=id
+JP: いや、誰かに会いそうだなってさ
+EN: Kyousuke「No, I just feel like we'll run into someone.」
+ES: 「No, solo siento que nos toparemos con alguien.」
+PT: Nada, só acho que a gente vai dar de cara com alguém conhecido.
+ST: rev1
+
+@49 narracao alinh=seq
+JP: この前のデートでは、アキバで沙織と出くわしたけど――
+EN: We happened to come across Saori during our last＿date in Akiba, but...
+PT: No último encontro, a gente topou com a Saori em Akiba, mas—
+ST: rev1
+
+@50 narracao alinh=seq
+JP: このあたりをウロついてたら、アキバどころじゃない確率で知り合いと出くわすぞ。
+EN: If we wandered around here, there's a much＿higher chance that we'll run into someone we know＿than in a place like Akiba.
+PT: andando por aqui, a chance de encontrar conhecidos é muito maior do que em Akiba.
+ST: rev1
+
+@52 fala id=863 locutor=桐乃 alinh=id
+JP: 別にいーじゃん。なんか問題あんの？
+EN: Kirino「Who cares? Is there a problem with that?」
+ES: 「Quién importa? Hay algún problema con eso?」
+PT: E daí? Tem algum problema?
+ST: rev1
+
+@53 fala id=2409 locutor=京介 alinh=id
+JP: …………
+EN: Kyousuke「......」
+ES: 「......」
+PT: ............
+ST: rev1
+
+@54 fala id=2410 locutor=京介 alinh=id
+JP: そう言われると……ない、のか？
+EN: Kyousuke「If you put it that way... I guess not?」
+ES: 「Si lo pones así... Supongo que no?」
+PT: Falando assim... não tem, né?
+ST: rev1
+
+@76 fala id=292 locutor=あやせ alinh=id
+JP: お兄さん！！　桐乃に手を出したんですね！！
+EN: Ayase「Onii-san!! You finally laid your hands on Kirino, didn't＿you?!!」
+PT: Onii-san!! O senhor pôs as mãos na Kirino, não é?!
+NT: @76–@111 e @178–@207: duas versões do delírio do Kyousuke (o que aconteceria antes); a 2ª com ｛110｝/｛120｝ crescentes.
+ST: rev1
+
+@82 fala id=293 locutor=あやせ alinh=id
+JP: この変態っ！！　ブチ殺し確定です！！
+EN: Ayase「You pervert!! I'll definitely kill you!!」
+ES: 「Pervertido! Definitivamente te mataré!!」
+PT: Seu pervertido!! Morte certa!!
+ST: rev1
+
+@89 fala id=2411 locutor=京介 alinh=id
+JP: ……ぐえっ
+EN: Kyousuke「...Gueh.」
+ES: 「...Gueh.」
+PT: ......Guéh
+ST: rev1
+
+@91 fala id=294 locutor=あやせ alinh=id
+JP: 死ねっ！！　死ねっ！！　死ねっ！！
+EN: Ayase「Die!! Die!! Die!!」
+ES: 「Muere!! Muere!! Muere!!」
+PT: Morra!! Morra!! Morra!!
+ST: rev1
+
+@111 fala id=295 locutor=あやせ alinh=id
+JP: しねしねしねしねしねしねしねしねェ――！！！！
+EN: Ayase「Diediediediediediediediiiiiie!!!!」
+ES: 「muereemuereemuereemuereemuereemuuuuuere!!!!」
+PT: Morramorramorramorra＿morramorramorramorraaa——!!!!
+ST: rev1
+
+@178 fala id=296 locutor=あやせ alinh=id
+JP: お兄さん！！　桐乃に手を出したんですね！！
+EN: Ayase「Onii-san!! You laid your hands on Kirino, didn't you?!!」
+ES: 「Onii-san! Pusiste tus manos sobre Kirino, no es así?!!」
+PT: Onii-san!! O senhor pôs as mãos na Kirino, não é?!
+ST: rev1
+
+@184 fala id=297 locutor=あやせ alinh=id
+JP: この変態っ！！　ブチ殺し確定です！！
+EN: Ayase「You pervert!! I'll definitely kill you!!」
+ES: 「Pervertido! Definitivamente te mataré!!」
+PT: Seu pervertido!! Morte certa!!
+ST: rev1
+
+@188 fala id=2412 locutor=京介 alinh=id
+JP: ……ぐえっ
+EN: Kyousuke「...Gueh.」
+ES: 「...Gueh.」
+PT: ......Guéh
+ST: rev1
+
+@190 fala id=298 locutor=あやせ alinh=id
+JP: このっ！！　｛110：このっ！！｝　｛120：このっ！！｝
+EN: Ayase「Take that!! ｛110：And that!!｝ ｛120：And that!!｝」
+ES: 「Toma!! ｛110：Y esto!!｝ ｛120：Y esto!!｝」
+PT: Toma!! Toma!! Toma!!
+NT: T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@207 fala id=299 locutor=あやせ alinh=id
+JP: このこのこのこのこのこのこのこんの――！！！！
+EN: Ayase「Andthatandthatandthatandthatandthatandthatandthatandthat--!!」
+ES: 「yestoyyestoyyestoyyestoyyestoyyestoyyestoyyesto--!!」
+PT: Tomatomatomatomatomatomatomaaa——!!!!
+ST: rev1
+
+@243 narracao alinh=seq
+JP: …………こうなる恐れは、なくなったわけだしね。
+EN: ......The chances of that happening no longer existed.
+ES: ......La posibilidad de que eso pasara ya no existía.
+PT: ............Esse perigo, pelo menos, não existe mais.
+ST: rev1
+
+@245 fala id=864 locutor=桐乃 alinh=id
+JP: あのさ。あんたまさか……あたしと一緒に歩くのが、恥ずかしいとか言わないよね？
+EN: Kirino「Hey. It couldn't be that you're saying... that you're＿embarrassed to be walking around with me?」
+PT: Ei. Não vai me dizer que... você tem vergonha de andar comigo?
+ST: rev1
+
+@246 fala id=2413 locutor=京介 alinh=id
+JP: なわけねーだろ
+EN: Kyousuke「No way.」
+ES: 「Para nada.」
+PT: Claro que não.
+ST: rev1
+
+@247 fala id=2414 locutor=京介 alinh=id
+JP: むしろ自慢したいくらいだ
+EN: Kyousuke「In fact, I want to boast about it.」
+ES: 「De hecho, quiero presumirlo.」
+PT: Pelo contrário, eu quero é me exibir.
+ST: rev1
+
+@248 fala id=2415 locutor=京介 alinh=id
+JP: 俺はこんなにかわいい高嶺の花と付き合ってる、超勝ち組なんだぜってな
+EN: Kyousuke「I'm a super-winner for being able to go out with＿such an unattainable flower.」
+PT: "Eu namoro essa flor inalcançável e fofa desse jeito, sou um supervencedor", sabe?
+NT: 高嶺の花 → 'flor inalcançável'.
+ST: rev1
+
+@250 fala id=865 locutor=桐乃 alinh=id
+JP: な……
+EN: Kirino「Wha...」
+ES: 「Qué...」
+PT: O quê...
+ST: rev1
+
+@252 fala id=866 locutor=桐乃 alinh=id
+JP: なに言ってんの……ばかじゃん
+EN: Kirino「What are you saying... Are you stupid?」
+ES: 「Qué estás diciendo... Eres estúpido?」
+PT: O que você tá dizendo... seu idiota.
+ST: rev1
+
+@258 fala id=867 locutor=桐乃 alinh=id
+JP: クサいんだっつーの
+EN: Kirino「That's super lame.」
+ES: 「Eso es súper patético.」
+PT: Isso é brega demais, tô falando.
+ST: rev1
+
+@259 fala id=2416 locutor=京介 alinh=id
+JP: ははは、照れんな照れんな
+EN: Kyousuke「Hahaha, don't be so embarrassed.」
+ES: 「Jajaja, no te avergüences tanto.」
+PT: Hahaha, não fica sem graça, não fica.
+ST: rev1
+
+@260 narracao alinh=seq
+JP: 俺はあえて子ども扱いして、桐乃の頭を撫でてやった。
+EN: I purposely treated Kirino like a child and patted＿her head.
+PT: Tratei Kirino como criança de propósito e fiz carinho na cabeça dela.
+ST: rev1
+
+@262 fala id=868 locutor=桐乃 alinh=id
+JP: ……っ！
+EN: Kirino「...!」
+ES: 「...!」
+PT: ......!
+ST: rev1
+
+@268 fala id=869 locutor=桐乃 alinh=id
+JP: あ、あんたぁ！　わざとやってんでしょ！
+EN: Kirino「Y-You! You're doing it on purpose, aren't you?!」
+ES: 「T-Tú! Lo estás haciendo adrede, no?!」
+PT: V-você! Tá fazendo de propósito, né?!
+ST: rev1
+
+@269 narracao alinh=seq
+JP: うん。
+EN: Yeah.
+ES: Sí.
+PT: Tô.
+ST: rev1
+
+@270 fala id=2417 locutor=京介 alinh=id
+JP: んなことねーって
+EN: Kyousuke「No, I'm not.」
+ES: 「No, no lo hago.」
+PT: Que nada.
+ST: rev1
+
+@271 narracao alinh=seq
+JP: やべえ、彼女を恥ずかしがらせるの楽しすぎる。
+EN: Amazing, I'm having too much fun with making my＿girlfriend all embarrassed.
+PT: Caramba, deixar a namorada com vergonha é divertido demais.
+ST: rev1
+
+@273 fala id=870 locutor=桐乃 alinh=id
+JP: ……嘘だぁ。絶対わざとだって
+EN: Kirino「...Liar. You definitely did it on purpose.」
+ES: 「...Mentiroso. Definitivamente lo hiciste adrede.」
+PT: ......Mentira. É de propósito, com certeza.
+ST: rev1
+
+@274 fala id=2418 locutor=京介 alinh=id
+JP: 本音を言っただけだぞ
+EN: Kyousuke「I just said how I really felt.」
+ES: 「Solo dije lo que realmente sentía.」
+PT: Eu só disse o que sinto de verdade.
+ST: rev1
+
+@275 narracao alinh=seq
+JP: これはマジ。
+EN: This was the truth.
+ES: Esta era la verdad.
+PT: Isso é sério.
+ST: rev1
+
+@277 fala id=871 locutor=桐乃 alinh=id
+JP: ――――
+EN: Kirino「......」
+ES: 「......」
+PT: ————
+ST: rev1
+
+@283 fala id=872 locutor=桐乃 alinh=id
+JP: だ、だからそゆこと言うなって――
+EN: Kirino「I-I'm telling you, don't say things like that...」
+ES: 「T-Te digo que no digas esas cosas...」
+PT: J-já disse pra não falar essas coisas—
+ST: rev1
+
+@284 fala id=873 locutor=桐乃 alinh=id
+JP: ………………
+EN: Kirino「.........」
+ES: 「.........」
+PT: ..................
+ST: rev1
+
+@285 fala id=874 locutor=桐乃 alinh=id
+JP: ………………
+EN: Kirino「.........」
+ES: 「.........」
+PT: ..................
+ST: rev1
+
+@286 narracao alinh=seq
+JP: ……ちょっとやりすぎたかな？
+EN: ...Did I go a bit too far?
+ES: ...Me pasé un poco de la raya?
+PT: ......Será que eu exagerei?
+ST: rev1
+
+@287 narracao alinh=seq
+JP: 桐乃はふらりと俺の前に躍り出て
+EN: Kirino sprang up to me listlessly.
+ES: Kirino vino hacia mí sin ánimo alguno.
+PT: Kirino, cambaleando, se pôs na minha frente,
+ST: rev1
+
+@293 fala id=875 locutor=桐乃 alinh=id
+JP: ……はぁ
+EN: Kirino「...*sigh*」
+ES: 「...suspiro」
+PT: ......Haah
+ST: rev1
+
+@297 narracao alinh=seq
+JP: こてん、と、頭を俺の胸に預けてくる。
+EN: With a light tap, she leaned her head against my＿chest.
+PT: e, de leve, encostou a cabeça no meu peito.
+ST: rev1
+
+@298 fala id=2419 locutor=京介 alinh=id
+JP: お、おい、どうした？　目眩か？
+EN: Kyousuke「H-Hey, what's wrong? Feeling dizzy?」
+ES: 「O-Oye, qué pasa? Te sientes mareada?」
+PT: E-ei, que foi? Tontura?
+ST: rev1
+
+@299 fala id=876 locutor=桐乃 alinh=id
+JP: あんたのせーで、充電切れた
+EN: Kirino「Thanks to you, my energy is all depleted.」
+ES: 「Gracias a ti, mi energía está toda agotada.」
+PT: Por sua culpa, a minha bateria acabou.
+ST: rev1
+
+@300 fala id=877 locutor=桐乃 alinh=id
+JP: なんとかして
+EN: Kirino「Do something about it.」
+ES: 「Haz algo al respecto.」
+PT: Dá um jeito.
+ST: rev1
+
+@301 fala id=2420 locutor=京介 alinh=id
+JP: どうしろってんだ
+EN: Kyousuke「What am I supposed to do?」
+ES: 「Y qué se supone que haga?」
+PT: E faço o quê?
+ST: rev1
+
+@307 fala id=878 locutor=桐乃 alinh=id
+JP: じゅーでん
+EN: Kirino「Recharge me.」
+ES: 「Recárgame.」
+PT: Recarga.
+ST: rev1
+
+@308 fala id=2421 locutor=京介 alinh=id
+JP: はあ？
+EN: Kyousuke「Huh?」
+ES: 「Eh?」
+PT: Hã?
+ST: rev1
+
+@310 fala id=879 locutor=桐乃 alinh=id
+JP: じゅーでんして
+EN: Kirino「Recharge me already.」
+ES: 「Recárgame ya.」
+PT: Me recarrega.
+ST: rev1
+
+@311 fala id=2422 locutor=京介 alinh=id
+JP: だから、どうやってだよ
+EN: Kyousuke「Like I said, what do I do?」
+ES: 「Como dije, qué hago?」
+PT: Tá, mas como?
+ST: rev1
+
+@313 fala id=880 locutor=桐乃 alinh=id
+JP: ……わかるでしょ？
+EN: Kirino「...Don't you get it?」
+ES: 「...No lo entiendes?」
+PT: ......Você sabe, né?
+ST: rev1
+
+@314 narracao alinh=seq
+JP: わかりません。
+EN: I don't.
+ES: No.
+PT: Não sei.
+ST: rev1
+
+@315 fala id=2423 locutor=京介 alinh=id
+JP: うーん
+EN: Kyousuke「Hmm.」
+ES: 「Hmm.」
+PT: Hmm.
+ST: rev1
+
+@316 fala id=2424 locutor=京介 alinh=id
+JP: 胸をさわればいいのか？
+EN: Kyousuke「Should I touch your breasts?」
+ES: 「Debería tocar tus senos?」
+PT: É pra pegar no seu peito?
+ST: rev1
+
+@318 fala id=881 locutor=桐乃 alinh=id
+JP: なんでそうなんの！？
+EN: Kirino「How did you even end up thinking that?!」
+ES: 「Cómo llegaste a pensar eso?!」
+PT: Como você chegou nisso?!
+ST: rev1
+
+@324 fala id=2425 locutor=京介 alinh=id
+JP: づっ……！
+EN: Kyousuke「Guh...!」
+ES: 「Guh...!」
+PT: Ai...!
+ST: rev1
+
+@325 narracao alinh=seq
+JP: 足踏み潰しやがったこのアマ。
+EN: This brat just crushed my foot.
+ES: Esta mocosa acaba de aplastar mi pie.
+PT: Essa peste pisou no meu pé com tudo.
+ST: rev1
+
+@326 narracao alinh=seq
+JP: 試しに怒らせてみたら、やっぱり仮病じゃねーか。
+EN: If she gets this mad with me testing her, then she＿really is faking being tired.
+PT: Fiz ela ficar brava de teste e, pronto, era fingimento mesmo.
+ST: rev1
+
+@332 fala id=882 locutor=桐乃 alinh=id
+JP: サイッアク！　充電つったらフツーわかるでしょ？
+EN: Kirino「You're the worst! Wouldn't you normally get it if＿the word "recharge" is used in this context?」
+PT: Você é o pior! Quando eu falo recarga, qualquer um entende, né?
+ST: rev1
+
+@333 fala id=2426 locutor=京介 alinh=id
+JP: わかんねーよ！
+EN: Kyousuke「Well I don't get it!」
+ES: 「Pues yo no lo entiendo!」
+PT: Eu não entendo!
+ST: rev1
+
+@334 narracao alinh=seq
+JP: 女子中学生の間だけに伝わる暗号かなんかっすか？
+EN: Is it some code that is circulated only among＿female middle school students?
+PT: É algum código que só as meninas do fundamental conhecem?
+ST: rev1
+
+@335 narracao alinh=seq
+JP: 桐乃は恨みがましく俺を睨み付けたあと
+EN: Kirino glared at me reproachfully.
+ES: Kirino me fulminó con la mirada, reprobatoria.
+PT: Kirino me encarou com rancor e então
+ST: rev1
+
+@336 narracao alinh=seq
+JP: 耳に口を寄せてこう囁いた。
+EN: She then got closer and whispered into my ear.
+ES: Entonces se acercó más y susurró en mi oreja.
+PT: chegou a boca perto do meu ouvido e sussurrou:
+ST: rev1
+
+@343 fala id=883 locutor=桐乃 alinh=id
+JP: ……のこと
+EN: Kirino「...ss.」
+ES: 「...be.」
+PT: ......de beijinho.
+NT: ……のこと → '...de beijinho' (fim de 'recarga de beijinho', @347).
+ST: rev1
+
+@344 fala id=2427 locutor=京介 alinh=id
+JP: え？　なんだって？
+EN: Kyousuke「Eh? Repeat that?」
+ES: 「Eh? Repites eso?」
+PT: Hã? O quê?
+ST: rev1
+
+@347 fala id=884 locutor=桐乃 alinh=id
+JP: ……ちゅーのこと
+EN: Kirino「...A kiss.」
+ES: 「...Un beso.」
+PT: ......Recarga de beijinho.
+ST: rev1
+
+@348 fala id=2428 locutor=京介 alinh=id
+JP: ……なっ
+EN: Kyousuke「...Wha-」
+ES: 「...Qué-」
+PT: ......O quê
+ST: rev1
+
+@349 narracao alinh=seq
+JP: ちゅーってオマ……！
+EN: You said kiss...!
+ES: Dijiste beso...!
+PT: Beijinho, você...!
+ST: rev1
+
+@350 narracao alinh=seq
+JP: 俺は慌てて周囲を見回した。
+EN: I frantically looked around me.
+ES: Miré frenéticamente alrededor mío.
+PT: Olhei em volta, afobado.
+ST: rev1
+
+@353 narracao alinh=seq
+JP: めっちゃ人いるじゃん！
+EN: There's a ton of people here!
+ES: Hay un montón de gente aquí!
+PT: Tá cheio de gente!
+ST: rev1
+
+@354 narracao alinh=seq
+JP: ……まさか。
+EN: ...No way.
+ES: ...No puede ser.
+PT: ......Não pode ser.
+ST: rev1
+
+@355 narracao alinh=seq
+JP: まさか……。
+EN: Does she mean...
+ES: Quiere decir...
+PT: Não pode ser...
+ST: rev1
+
+@356 narracao alinh=seq
+JP: ここでやれと……。
+EN: She wants to do it here...?
+ES: Quiere hacerlo aquí...?
+PT: ela quer que eu faça aqui...
+ST: rev1
+
+@357 fala id=2429 locutor=京介 alinh=id
+JP: す、すまん。俺はそこまで吹っ切れたバカップルにはなれん
+EN: Kyousuke「S-Sorry. I'm not going to end up like some idiot＿couple.」
+PT: D-desculpa. Eu não consigo virar um casal de bobos tão sem-vergonha assim.
+NT: バカップル → 'casal de bobos'.
+ST: rev1
+
+@359 fala id=885 locutor=桐乃 alinh=id
+JP: あんたまた変な想像したでしょ！
+EN: Kirino「You imagined something weird again, didn't you?!」
+ES: 「Imaginaste algo raro otra vez, no?!」
+PT: Você imaginou besteira de novo, né?!
+ST: rev1
+
+@360 fala id=2430 locutor=京介 alinh=id
+JP: え……だっていま
+EN: Kyousuke「Eh... But just now, you...」
+ES: 「Eh... Pero hace un momento, tú...」
+PT: Hã... mas agora há pouco...
+ST: rev1
+
+@366 fala id=886 locutor=桐乃 alinh=id
+JP: ここでするわけあるかーっ！　へ、変態カップルじゃん！
+EN: Kirino「As if I meant doing it here! W-We're aren't some＿perverted couple!」
+PT: Como se eu fosse fazer aqui!! A-ia ser casal pervertido!
+ST: rev1
+
+@367 narracao alinh=seq
+JP: 違うのかよ。
+EN: My mistake.
+ES: Error mío.
+PT: Não era isso, então.
+ST: rev1
+
+@373 fala id=887 locutor=桐乃 alinh=id
+JP: だ、だから……その
+EN: Kirino「S-So... what I mean is.」
+ES: 「E-Entonces... lo que quiero decir es.」
+PT: É-é que... assim...
+ST: rev1
+
+@374 fala id=888 locutor=桐乃 alinh=id
+JP: 人のいないとこ行こうってこと
+EN: Kirino「Let's go to a place where there isn't any other＿people.」
+PT: eu quis dizer pra ir a um lugar sem ninguém.
+ST: rev1
+
+@375 fala id=2431 locutor=京介 alinh=id
+JP: ………………
+EN: Kyousuke「.........」
+ES: 「.........」
+PT: ..................
+ST: rev1
+
+@376 fala id=2432 locutor=京介 alinh=id
+JP: ………………
+EN: Kyousuke「.........」
+ES: 「.........」
+PT: ..................
+ST: rev1
+
+@382 fala id=889 locutor=桐乃 alinh=id
+JP: な、なに黙ってんの？
+EN: Kirino「W-Why are you being so quiet?」
+ES: 「P-Por qué te quedaste tan callado?」
+PT: P-por que você ficou quieto?
+ST: rev1
+
+@383 fala id=2433 locutor=京介 alinh=id
+JP: いや……
+EN: Kyousuke「Nah...」
+ES: 「No, nada...」
+PT: Nada...
+ST: rev1
+
+@384 narracao alinh=seq
+JP: なんでいちいち言い回しがえろいんだよ、こいつ。
+EN: Why does everything she says sound so erotic?
+ES: Por qué todo lo que ella dice suena tan erótico?
+PT: Por que tudo o que essa garota fala soa safado?
+ST: rev1
+
+@385 narracao alinh=seq
+JP: 自覚ねーんだろうけどさ。
+EN: She's not doing it on purpose, though.
+ES: Aunque no lo hace adrede.
+PT: Ela nem deve perceber.
+ST: rev1
+
+@386 narracao alinh=seq
+JP: よく、黒猫が桐乃のことをビッチって言ってたけど、ある意味当たってんな。
+EN: Kuroneko usually calls Kirino a bitch, but it does hit＿home in a certain sense.
+PT: A Kuroneko vivia chamando a Kirino de vadia, e, de certa forma, ela acerta.
+NT: ビッチ → 'vadia', como no Disco 1.
+ST: rev1
+
+@387 fala id=2434 locutor=京介 alinh=id
+JP: なんでもない。じゃあ……移動するか
+EN: Kyousuke「It's nothing. Well, let's go then?」
+ES: 「No es nada. Bueno, vamos entonces?」
+PT: Não é nada. Então... vamos indo?
+ST: rev1
+
+@389 fala id=890 locutor=桐乃 alinh=id
+JP: う、うん
+EN: Kirino「Y-Yeah.」
+ES: 「S-Sí.」
+PT: T-tá.
+ST: rev1
+
+@403 narracao alinh=seq
+JP: というわけで、お手々つないで粛々と移動である。
+EN: And so, we silently walk, holding hands.
+ES: Y así, caminamos en silencio, tomados de la mano.
+PT: E assim, de mãos dadas, seguimos em silêncio.
+ST: rev1
+
+@404 narracao alinh=seq
+JP: ……キスをする場所を求めて。
+EN: ...Seeking a place where we could kiss.
+ES: ...Buscando un lugar donde pudiéramos besarnos.
+PT: ......Em busca de um lugar pra nos beijarmos.
+ST: rev1
+
+@405 narracao alinh=seq
+JP: よく考えなくても、すげえシチュエーションだよな。
+EN: Even without thinking hard about it, I'm aware this＿was an incredible situation.
+PT: Nem precisa pensar muito pra ver que é uma situação e tanto.
+ST: rev1
+
+@406 narracao alinh=seq
+JP: 完全にバカップル。
+EN: We're completely an idiot couple.
+ES: Somos completamente una pareja de idiotas.
+PT: Um casal de bobos completo.
+ST: rev1
+
+@407 narracao alinh=seq
+JP: 繰り返す。
+EN: I repeat.
+ES: Lo repito.
+PT: Repito.
+ST: rev1
+
+@408 narracao alinh=seq
+JP: 完全にバカップル。
+EN: We're completely an idiot couple.
+ES: Somos completamente una pareja de idiotas.
+PT: Um casal de bobos completo.
+ST: rev1

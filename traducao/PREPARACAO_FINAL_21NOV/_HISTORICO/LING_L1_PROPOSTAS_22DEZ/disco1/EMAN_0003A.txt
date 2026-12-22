@@ -1,0 +1,851 @@
+# CENA EMAN_0003A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 麻奈実編・公園でのお話
+EN: Manami Route · Talking in the Park
+HB: Rota Manami · Conversando no Parque
+ES: Ruta de Manami · Hablando En El Parque
+PT: Rota Manami · A conversa no parque
+ST: ok
+
+@12 narracao id=8588 alinh=id
+JP: 昨日、麻奈実に『聞いて欲しい話がある』なんてことを言われた俺は、麻奈実と一緒に帰宅途中の公園までやって来た
+EN: Yesterday, Manami told me, "There's something I＿want to tell you." So we headed to the park along＿the way home.
+HB: Ontem, Manami me disse: "Há algo que quero lhe＿dizer." Então fomos para o parque no caminho de＿casa.
+ES: Ayer, Manami me dijo, «Hay algo que quiero decirte.» Así＿que nos dirigimos al parque en el camino de regreso.
+PT: Ontem, a Manami me disse que "tinha uma coisa que queria que eu ouvisse", e eu vim com ela até o parque, no caminho de volta.
+ST: ok
+
+@13 narracao id=8589 alinh=id
+JP: しかし、『聞いて欲しい話』って、なんという曖昧な表現なんだ。おまけに麻奈実は神妙な顔をして、何かをずっと考えている様子だった
+EN: Though, "something I want to tell you"... what's with＿that vague statement? On top of that, she's been＿wearing a serious expression, like she's been deep
+EN: in thought for a while.
+HB: Porém, "algo que eu quero te dizer"... o que há com＿essa declaração vaga? Além disso, ela está com uma＿expressão séria, como se estivesse
+HB: pensando profundamente por um tempo.
+ES: Aunque, «algo que quiero decirte»... ¿qué es con esa＿declaración vaga? Además, ha estado usando una expresión＿seria, como si hubiera estado en profundo
+ES: pensamiento por un tiempo.
+PT: Mas "uma coisa que queria que eu ouvisse" é vago demais. E, ainda por cima, a Manami tava com cara séria, pensando em algo o tempo todo.
+ST: ok
+
+@14 narracao id=8590 alinh=id
+JP: ……珍しいこともあるもんだな
+EN: ...I guess even unusual things do happen, huh.
+HB: ...Acho que até coisas incomuns acontecem, hein.
+ES: ...Supongo que incluso las cosas inusuales pasan, ¿huh.
+PT: ......Cada coisa rara que acontece.
+ST: ok
+
+@19 fala id=15842 locutor=麻奈実 alinh=id
+JP: きょうちゃん。聞いて欲しいことがあるんだけど、いい？
+EN: Manami「Kyou-chan, there's something I want to talk about.＿May I?」
+HB: Manami「Kyou-chan, tem algo que eu quero falar. Posso?」
+ES: 「Kyou-chan, hay algo de lo que quiero hablar. ¿Puedo?」
+PT: Kyou-chan, tem uma coisa que eu queria que você ouvisse. Pode ser?
+ST: ok
+
+@20 fala id=11863 locutor=京介 alinh=id
+JP: なんだよかしこまって。つかそのためにここに来たんだろ？　なんなりと言ってくれ
+EN: Kyousuke「What's with the formality? Besides, that's why we're＿here right? Just go ahead.」
+HB: Kyousuke「Que formalidades é essa? Além disso, é por isso＿que estamos aqui, certo? Vá em frente.」
+ES: 「¿Qué es con la formalidad? Además, es por eso＿que estamos aquí, ¿verdad? Solo adelante.」
+PT: Que formalidade é essa? Aliás, viemos aqui pra isso, né? Pode falar.
+ST: ok
+
+@22 fala id=15843 locutor=麻奈実 alinh=id
+JP: うん。ありがと。あのね、実は──
+EN: Manami「Yes, thank you. You see, actually--」
+HB: Manami「Sim, obrigada. Veja, na verdade--」
+ES: 「Sí, gracias. Verás, en realidad--」
+PT: Uhum. Obrigada. É que, na verdade—
+ST: ok
+
+@24 fala id=11864 locutor=京介 alinh=id
+JP: ん。電話か？　わり、麻奈実。ちょっと待ってくれ
+EN: Kyousuke「Hm? A phone call? Sorry Manami, wait a minute.」
+HB: Kyousuke「Hm? Um telefonema? Desculpe Manami, espere um＿minuto.」
+ES: 「¿Hm? ¿Una llamada telefónica? Lo siento Manami, espera＿un minuto.」
+PT: Hm. Telefone? Foi mal, Manami. Espera um pouco.
+ST: ok
+
+@26 fala id=15844 locutor=麻奈実 alinh=id
+JP: う、うん
+EN: Manami「S-Sure.」
+HB: Manami「C-Claro.」
+ES: 「S-Claro.」
+PT: T-tá.
+ST: ok
+
+@33 fala id=11865 locutor=京介 alinh=id
+JP: もしもし
+EN: Kyousuke「Hello?」
+HB: Kyousuke「Olá?」
+ES: 「¿Hola?」
+PT: Alô.
+ST: ok
+
+@34 fala id=2724 locutor=桐乃 alinh=id
+JP: コールしたら直ぐ出て
+EN: Kirino「Answer immediately when I call you!」
+HB: Kirino「Responda imediatamente quando eu ligar para＿você!」
+ES: 「¡Responde inmediatamente cuando te llame!」
+PT: Quando eu ligar, atende na hora.
+ST: ok
+
+@35 fala id=11866 locutor=京介 alinh=id
+JP: なんだ桐乃か。おまえが電話掛けてくるとか珍しいな
+EN: Kyousuke「Oh Kirino, is it? It's rare to get calls from you.」
+HB: Kyousuke「Oh Kirino, não é? É raro receber telefonemas＿de você.」
+ES: 「Oh, ¿eres Kirino? Es raro recibir llamadas tuyas.」
+PT: Ah, é a Kirino. Que raro você me ligar.
+ST: ok
+
+@36 fala id=2725 locutor=桐乃 alinh=id
+JP: 緊急事態だから、仕方ないでしょ
+EN: Kirino「It's an emergency, so I have no other choice.」
+HB: Kirino「É uma emergência, então não tenho outra escolha.」
+ES: 「Es una emergencia, así que no tengo otra opción.」
+PT: É uma emergência, fazer o quê.
+ST: ok
+
+@37 fala id=11867 locutor=京介 alinh=id
+JP: 緊急事態……？　なにかあったのか？
+EN: Kyousuke「Emergency...? Did something happen?」
+HB: Kyousuke「Emergência...? Aconteceu alguma coisa?」
+ES: 「¿Emergencia...? ¿Pasó algo?」
+PT: Emergência...? Aconteceu alguma coisa?
+ST: ok
+
+@38 fala id=2726 locutor=桐乃 alinh=id
+JP: え、えっとね！　さっき、いきなりブログ上で発表があったの！
+EN: Kirino「W-Well! Moments ago, there was a sudden＿announcement on the blog!」
+HB: Kirino「B-Bem! Momentos atrás, houve um anúncio repentino＿no blog!」
+ES: 「¡B-Bueno! Hace un momento, ¡hubo un anuncio repentino＿en el blog!」
+PT: É, é que! Agora há pouco, do nada, saiu um anúncio no blog!
+ST: ok
+
+@39 fala id=11868 locutor=京介 alinh=id
+JP: あ？　なんのことだ？　ブログ上？
+EN: Kyousuke「Huh? What's that? Blog announcement?」
+HB: Kyousuke「Hã? Como? Anúncio no blog?」
+ES: 「¿Huh? ¿Qué es eso? ¿Anuncio en el blog?」
+PT: Hã? Do que você tá falando? No blog?
+ST: ok
+
+@40 fala id=2727 locutor=桐乃 alinh=id
+JP: だからぁ～！　その内容ってのが今から秋葉でメルルのイベントが──
+EN: Kirino「Like I said～! It says they're holding a Meruru event＿right now in Akihabara--」
+HB: Kirino「Como eu disse～! Diz que eles estão realizando um＿evento Meruru agora mesmo em Akihabara--」
+ES: 「¡Como dije～! ¡Dice que están haciendo un evento＿de Meruru ahora mismo en Akihabara--」
+PT: Já disse～! O anúncio diz que agora, em Akiba, vai ter um evento da Meruru—
+ST: ok
+
+@41 fala id=11869 locutor=京介 alinh=id
+JP: あーなるほど……そういう緊急？
+EN: Kyousuke「Ah, I get it now... "That" kind of emergency.」
+HB: Kyousuke「Ah, entendi agora... "Aquele" tipo de emergência.」
+ES: 「Ah, ya lo entiendo... «Ese» tipo de emergencia.」
+PT: Ah, entendi... esse tipo de emergência?
+ST: ok
+
+@42 fala id=2728 locutor=桐乃 alinh=id
+JP: そういう……って、なに？
+EN: Kirino「What's wrong with..."that"?」
+HB: Kirino「O que há de errado com... "aquilo"?」
+ES: 「¿Qué tiene de malo...«eso»?」
+PT: "Esse tipo"... como assim?
+ST: ok
+
+@43 fala id=11870 locutor=京介 alinh=id
+JP: 今さ、俺にも先約があって、色々と手が離せねーんだわ
+EN: Kyousuke「At the moment, I already have plans that I can't just＿drop.」
+HB: Kyousuke「No momento, eu já tenho planos que não posso＿simplesmente abandonar.」
+ES: 「En este momento, ya tengo planes que no puedo dejar.」
+PT: É que agora eu tenho um compromisso marcado e não dá pra largar.
+ST: ok
+
+@44 fala id=2729 locutor=桐乃 alinh=id
+JP: は？　あんたのそんな予定、聞いてない
+EN: Kirino「Huh? Why didn't I hear anything about this?」
+HB: Kirino「Hã? Por que eu não ouvi nada sobre isso?」
+ES: 「¿Huh? ¿Por qué no escuché nada sobre esto?」
+PT: Hã? Ninguém me falou desse seu compromisso.
+ST: ok
+
+@45 fala id=11871 locutor=京介 alinh=id
+JP: 言ってねーし。わざわざおまえに報告することでもないだろ？
+EN: Kyousuke「That's because I didn't tell you. Do I have to report＿to you now?」
+HB: Kyousuke「Isso é porque eu não te contei. Tenho que me＿reportar a você agora?」
+ES: 「Eso es porque no te lo dije. ¿Tengo que reportarte ahora?」
+PT: Porque eu não falei. Não é coisa que eu precise te reportar, né?
+ST: ok
+
+@46 fala id=2730 locutor=桐乃 alinh=id
+JP: ばっ！　なにあんた偉そうに──
+EN: Kirino「Wha, why are you so cocky--」
+HB: Kirino「O que, por que você é tão arrogante--」
+ES: 「Qué, ¿por qué eres tan engreído--」
+PT: Su...! Que pose é essa—
+ST: ok
+
+@47 fala id=11872 locutor=京介 alinh=id
+JP: とりあえず、今はたてこんでんだよ。アキバ行くなら黒猫とか、他当たってくれ
+EN: Kyousuke「Anyways, I can't come right now. If you want to go to＿Akiba, ask Kuroneko or someone else.」
+HB: Kyousuke「De qualquer forma, não posso vir agora. Se você＿quiser ir para Akiba, pergunte a Kuroneko ou a＿outra pessoa.」
+ES: 「De todos modos, no puedo ir ahora mismo. Si quieres ir＿a Akiba, pregúntale a Kuroneko o a alguien más.」
+PT: Seja como for, agora eu tô enrolado. Se for pra Akiba, chama a Kuroneko ou outra pessoa.
+ST: ok
+
+@48 fala id=2731 locutor=桐乃 alinh=id
+JP: ちょ、待ちなさいよ。そもそも、別にあんたとアキバ行きたいなんて、一言も言ってないんですけど！？
+EN: Kirino「Hey! Hold it right there! First of all, I didn't even say＿one word about wanting to go to Akiba with you!」
+HB: Kirino「Ei! Parado aí! Antes de mais nada, eu nem disse＿uma palavra sobre querer ir a Akiba com você!」
+ES: 「¡Oye! ¡Alto ahí! Primero que nada, ¡ni siquiera dije＿una palabra sobre querer ir a Akiba contigo!」
+PT: E-espera aí. Pra começo de conversa, eu não disse uma palavra sobre querer ir a Akiba com você, tá!?
+ST: ok
+
+@49 fala id=11873 locutor=京介 alinh=id
+JP: はいはい。じゃあ、電話切るからなー
+EN: Kyousuke「Yeah, yeah. I'm hanging up--」
+HB: Kyousuke「Sim, sim. Vou desligar--」
+ES: 「Sí, sí. Cuelgo--」
+PT: Tá, tá. Então vou desligar.
+ST: ok
+
+@52 fala id=11874 locutor=京介 alinh=id
+JP: ふぅ……
+EN: Kyousuke「*sigh*...」
+HB: Kyousuke「*suspiro*...」
+ES: 「*suspiro*...」
+PT: Ufa...
+ST: ok
+
+@53 narracao id=8591 alinh=id
+JP: ったく、桐乃のやつ……。緊急事態っつーからなにかと思えば……
+EN: Geez, that Kirino... Only she would think of that as＿an emergency...
+HB: Caramba, aquela Kirino... Só ela pensaria isso como＿uma emergência...
+ES: Dios, esa Kirino... Solo ella pensaría que eso es＿una emergencia...
+PT: Francamente, a Kirino... Falou em emergência e eu pensando o quê...
+ST: ok
+
+@54 narracao id=8592 alinh=id
+JP: どうせ俺のこと、コキ使おうとしてたんだろうよ
+EN: I bet she just sees me as a servant to order around.
+HB: Aposto que ela só me vê como um servo para dar＿ordens.
+ES: Apuesto a que solo me ve como un sirviente al que ordenar.
+PT: Com certeza queria me fazer de empregado.
+ST: ok
+
+@59 fala id=15845 locutor=麻奈実 alinh=id
+JP: ねえねえ、今のってもしかして桐乃ちゃん？
+EN: Manami「Hey, was that Kirino-chan just now?」
+HB: Manami「Ei, era a Kirino-chan agora mesmo?」
+ES: 「Oye, ¿era Kirino-chan hace un momento?」
+PT: Ei, ei, aquela era a Kirino-chan?
+ST: ok
+
+@65 fala id=15846 locutor=麻奈実 alinh=id
+JP: ひょっとして、なにか用事があったんじゃ……？
+EN: Manami「Perhaps... that was an important matter...?」
+HB: Manami「Talvez... esse tenha sido um assunto＿importante...?」
+ES: 「Quizás... ¿eso era un asunto importante...?」
+PT: Será que ela não precisava de alguma coisa...?
+ST: ok
+
+@66 fala id=11875 locutor=京介 alinh=id
+JP: いや、大丈夫。大したことねーから
+EN: Kyousuke「Nah, it's okay. It wasn't anything important.」
+HB: Kyousuke「Não, está tudo bem. Não era nada importante.」
+ES: 「Nah, está bien. No era nada importante.」
+PT: Não, tudo bem. Não era nada de mais.
+ST: ok
+
+@68 fala id=15847 locutor=麻奈実 alinh=id
+JP: そう……なのかな。だったらいいんだけど……
+EN: Manami「Is... that so? That's fine then...」
+HB: Manami「É... isso mesmo? Tudo bem, então...」
+ES: 「¿E-Es así? Entonces está bien...」
+PT: É... será? Então tá, mas...
+ST: ok
+
+@69 fala id=11876 locutor=京介 alinh=id
+JP: それより、話の続きだ。で、なんだって？
+EN: Kyousuke「More importantly, let's continue. So, what was it?」
+HB: Kyousuke「Mais importante, vamos continuar.＿Então, o que foi?」
+ES: 「Más importante, continuemos. Entonces, ¿qué era?」
+PT: Mais importante, continua a conversa. E aí, o que era?
+ST: ok
+
+@75 fala id=15848 locutor=麻奈実 alinh=id
+JP: う、うん……実は──
+EN: Manami「Oh, well. Actually--」
+HB: Manami「Ah, bem. Na verdade--」
+ES: 「Oh, bueno. En realidad--」
+PT: T-tá... é que, na verdade—
+ST: ok
+
+@82 fala id=15849 locutor=麻奈実 alinh=id
+JP: 人生相談があるんだけど
+EN: Manami「I need some life counseling.」
+HB: Manami「Eu preciso de algum aconselhamento de vida.」
+ES: 「Necesito algo de vida counseling.」
+PT: eu preciso de um conselho de vida.
+NT: 人生相談 = 'conselho de vida' (bordão da série); Kyousuke reage no @84.
+ST: ok
+
+@84 fala id=11877 locutor=京介 alinh=id
+JP: ですよね！　絶対そう言うよね！！　さすが麻奈実、展開を裏切るなんてするわけないよな！　逆にむしろ新鮮！！
+EN: Kyousuke「I know, right?! I totally knew you'd say that! There's＿no way you'd betray the development! On the＿contrary, how refreshing!!!」
+HB: Kyousuke「Já sei, certo?! Eu sabia perfeitamente que você＿diria isso! Não há como você trair o＿desenvolvimento! Pelo contrário, que refrescante!!!」
+ES: 「¡¿Sabía yo?! ¡Sabía totalmente que dirías eso! ¡No hay＿manera de que traiciones el desarrollo! Al contrario, ¡¡qué＿refrescante!!!」
+PT: Claro! Com certeza ia dizer isso!! Como esperado da Manami, não ia trair o roteiro! Aliás, chega a ser revigorante!!
+ST: ok
+
+@90 fala id=15850 locutor=麻奈実 alinh=id
+JP: きょ、きょうちゃんどうしたの！？　すごくてんしょん高いけど……？
+EN: Manami「Kyou-chan, what's wrong?! You suddenly seem very＿excited!」
+HB: Manami「Kyou-chan, o que foi?! De repente você parece＿muito entusiasmado!」
+ES: 「¡Kyou-chan, ¿qué pasa?! ¡De repente pareces muy＿emocionado!」
+PT: K-Kyou-chan, o que foi!? Você tá muito empolgado...?
+ST: ok
+
+@91 fala id=11878 locutor=京介 alinh=id
+JP: いや、独り言だから聞き流してくれ
+EN: Kyousuke「Nah, just talking to myself, just ignore it.」
+HB: Kyousuke「Nah, apenas falando comigo mesmo, apenas ignore.」
+ES: 「Nah, solo hablando conmigo mismo, ignóralo.」
+PT: Nada, é que eu tô falando sozinho; deixa pra lá.
+ST: ok
+
+@92 fala id=11879 locutor=京介 alinh=id
+JP: えーと、それで……おまえ、俺に人生相談があるって
+EN: Kyousuke「Hmm, so... you want some life counseling from me?」
+HB: Kyousuke「Hmm, então... você quer algum conselho de vida＿meu?」
+ES: 「Hmm, entonces... ¿quieres algo de vida counseling de mí?」
+PT: Hã, então... você quer um conselho de vida meu.
+ST: ok
+
+@98 fala id=15851 locutor=麻奈実 alinh=id
+JP: うん
+EN: Manami「Yes.」
+HB: Manami「Sim.」
+ES: 「Sí.」
+PT: Uhum.
+ST: ok
+
+@99 fala id=11880 locutor=京介 alinh=id
+JP: また髪の毛短く切りすぎたとかじゃないよな
+EN: Kyousuke「It's not about you cutting your hair too short again,＿is it?」
+HB: Kyousuke「Não é sobre você cortar o cabelo muito curto de＿novo, não é?」
+ES: 「No es sobre que te cortaras el cabello demasiado corto＿otra vez, ¿verdad?」
+PT: Não é que você cortou o cabelo curto demais de novo, né?
+ST: ok
+
+@101 fala id=15852 locutor=麻奈実 alinh=id
+JP: そ、そうじゃないもん。もっと、大事なこと
+EN: Manami「It's not about that! It's something more important!」
+HB: Manami「Não é sobre isso! É algo mais importante!」
+ES: 「¡No es sobre eso! ¡Es algo más importante!」
+PT: N-não é isso, viu? É uma coisa mais importante.
+ST: ok
+
+@102 fala id=11881 locutor=京介 alinh=id
+JP: ふーん、そうか。わかった
+EN: Kyousuke「Hmm... Okay, I understand.」
+HB: Kyousuke「Hmm... Ok, eu entendo.」
+ES: 「Hmm... Está bien, entiendo.」
+PT: Hmm, é? Tá bom.
+ST: ok
+
+@108 fala id=15853 locutor=麻奈実 alinh=id
+JP: ？　なんかいきなり素直になってくれたみたいだけど
+EN: Manami「Hm? Somehow, you suddenly look very serious＿about this.」
+HB: Manami「Hm? De alguma forma, você de repente parece muito＿sério sobre isso.」
+ES: 「¿Hm? De alguna manera, de repente te ves muy serio sobre＿esto.」
+PT: ? Parece que você ficou dócil de repente...
+ST: ok
+
+@109 fala id=11882 locutor=京介 alinh=id
+JP: まあな。どんな人間も、俺が思いがけないようなことで悩んでる──ってのは、なんかわかるからよ
+EN: Kyousuke「I guess so. I kinda realized that everyone worries＿about the most unexpected things.」
+HB: Kyousuke「Eu acho que sim. Eu meio que percebi que todo mundo＿se preocupa com as coisas mais inesperadas.」
+ES: 「Supongo que sí. Me di cuenta de que todos se preocupan＿por las cosas más inesperadas.」
+PT: Bom, é. É que eu meio que entendi que todo mundo se preocupa com coisas que eu nem imagino.
+ST: ok
+
+@115 fala id=15854 locutor=麻奈実 alinh=id
+JP: へえー、そうなんだ
+EN: Manami「Oh～? I see.」
+HB: Manami「Oh～? Entendo.」
+ES: 「¿Oh～? Ya veo.」
+PT: Ah, é mesmo?
+ST: ok
+
+@116 fala id=15472 locutor=京介 alinh=id
+JP: で？　おまえの人生相談とやらはなんだ
+EN: Kyousuke「So? What's the life counseling about?」
+HB: Kyousuke「Então? Sobre o que é o aconselhamento de vida?」
+ES: 「¿Entonces? ¿Sobre qué es la vida counseling?」
+PT: E aí? O que é esse tal conselho de vida?
+ST: ok
+
+@122 fala id=15855 locutor=麻奈実 alinh=id
+JP: ……えいっ
+EN: Manami「...There!」
+HB: Manami「...Ali!」
+ES: 「...¡Ahí!」
+PT: ......Isto.
+ST: ok
+
+@123 fala id=11883 locutor=京介 alinh=id
+JP: あ？　おめー俺のこと指さしてなにやってんの？
+EN: Kyousuke「Huh? What are you doing, pointing your finger at＿me?」
+HB: Kyousuke「Hã? O que você está fazendo, apontando o dedo para＿mim?」
+ES: 「¿Huh? ¿Qué haces, señalándome con el dedo?」
+PT: Hã? Que é isso, apontando pra mim?
+ST: ok
+
+@124 fala id=15856 locutor=麻奈実 alinh=id
+JP: ……えいっ
+EN: Manami「...This!」
+HB: Manami「...Isto!」
+ES: 「...¡Esto!」
+PT: ......Isto.
+ST: ok
+
+@125 fala id=11884 locutor=京介 alinh=id
+JP: 俺の……？
+EN: Kyousuke「My...?」
+HB: Kyousuke「Eu...?」
+ES: 「¿Mi...?」
+PT: O meu...?
+ST: ok
+
+@127 fala id=15857 locutor=麻奈実 alinh=id
+JP: こくこく
+EN: Manami「*nodnod*」
+HB: Manami「*assentir*」
+ES: 「*asentimiento asentimiento*」
+PT: *faz que sim, faz que sim*
+ST: ok
+
+@128 fala id=11885 locutor=京介 alinh=id
+JP: めんどくせえな！　まあいい、俺の……なに？
+EN: Kyousuke「How troublesome! Ah well.  My... what?」
+HB: Kyousuke「Que problema! Ah, bem. Eu... o quê?」
+ES: 「¡Qué problemático! Ah bueno. Mi... ¿qué?」
+PT: Que trabalheira! Tá, o meu... o quê?
+ST: ok
+
+@134 fala id=15858 locutor=麻奈実 alinh=id
+JP: こ、交流関係…………に、ついて
+EN: Manami「It's about... relationships.」
+HB: Manami「É sobre... relacionamentos.」
+ES: 「Es sobre... las relaciones.」
+PT: o seu c-círculo de amizades......... é sobre isso.
+NT: 交流関係 = círculo de amizades/relações.
+ST: ok
+
+@135 fala id=11886 locutor=京介 alinh=id
+JP: 交流関係？　それが人生相談なの？
+EN: Kyousuke「Relationships? So that's what this life counseling is＿about?」
+HB: Kyousuke「Relacionamentos? Então é disso que se trata este＿aconselhamento de vida?」
+ES: 「¿Relaciones? ¿Así que de eso＿se trata esta vida counseling?」
+PT: Círculo de amizades? Esse é o conselho de vida?
+ST: ok
+
+@137 fala id=15859 locutor=麻奈実 alinh=id
+JP: そ、そう
+EN: Manami「Y-Yes.」
+HB: Manami「S-Sim.」
+ES: 「S-Sí.」
+PT: É-é.
+ST: ok
+
+@138 fala id=11887 locutor=京介 alinh=id
+JP: まったく意味がわからん
+EN: Kyousuke「I don't understand this at all.」
+HB: Kyousuke「Eu não entendo nada disso.」
+ES: 「No entiendo esto en absoluto.」
+PT: Não tô entendendo nada.
+ST: ok
+
+@140 fala id=15860 locutor=麻奈実 alinh=id
+JP: えっとね…………最近、きょうちゃんが……会ってたり、仲良くなっている人たちって……みんなかわいい女の子ばかりだから
+EN: Manami「Well... lately, you seem to have been meeting and＿getting along with a lot of people, and they are all＿very cute girls...」
+HB: Manami「Bem... ultimamente, parece que você tem conhecido＿e se dado bem com muitas pessoas, e todas elas são＿garotas muito bonitas...」
+ES: 「Bueno... últimamente, pareces haberte estado reuniendo＿y llevándote bien con mucha gente, y todas son chicas muy＿lindas...」
+PT: É que............ ultimamente, as pessoas que o Kyou-chan anda encontrando, de quem anda ficando amigo... são todas garotas fofas.
+ST: ok
+
+@141 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「......」
+HB: Kyousuke「......」
+ES: 「......」
+PT: ............
+NT: reaproveitado de AKYO_0036T@83
+ST: ok
+
+@142 narracao id=8594 alinh=id
+JP: むう……言われてみれば確かにそうか
+EN: Hmm... Now that she mentions it, that's certainly＿true.
+HB: Hmm... Agora que ela mencionou isso, certamente é＿verdade.
+ES: Hmm... Ahora que lo menciona, eso es ciertamente verdad.
+PT: Hmm... pensando bem, é verdade.
+ST: ok
+
+@143 narracao id=8595 alinh=id
+JP: 桐乃の『人生相談』をしてからと言うもの、黒猫に沙織、更にはあやせなどなど……
+EN: Ever since Kirino's life counseling. I met Kuroneko,＿Saori, as well as Ayase, etc...
+HB: Desde o aconselhamento de vida de Kirino. Eu conheci＿Kuroneko, Saori, assim como Ayase, etc...
+ES: Desde la vida counseling de Kirino. Conocí a Kuroneko, Saori,＿y también a Ayase, etc...
+PT: Desde o "conselho de vida" da Kirino, foi a Kuroneko, a Saori, e até a Ayase...
+ST: ok
+
+@144 narracao id=8596 alinh=id
+JP: よくよく考えると、確かに女の子ばかりだ
+EN: If I think carefully, it's all girls.
+HB: Se eu pensar bem, são todas garotas.
+ES: Si lo pienso con cuidado, todas son chicas.
+PT: Pensando bem, são mesmo só garotas.
+ST: ok
+
+@145 narracao id=8597 alinh=id
+JP: ……実は今って、人生最大のモテ期なんじゃ？
+EN: ...In fact, isn't this the most popular I've ever been in＿my life?
+HB: ...Na verdade, não é isso o mais popular que eu＿já fui na minha vida?
+ES: ...De hecho, ¿no es esto lo más popular que he sido en mi vida?
+PT: ......Será que agora é a fase mais popular da minha vida?
+ST: ok
+
+@146 narracao id=8598 alinh=id
+JP: ……………………それはねーか
+EN: ...As if.
+HB: ...Até parece.
+ES: ...Como si.
+PT: ........................Não, né.
+ST: ok
+
+@147 narracao id=8599 alinh=id
+JP: 桐乃は妹だし、黒猫は……ご、ごほん！　桐乃のオタク友達だ。それ以上でもそれ以下でもない
+EN: Kirino is my little sister, while Kuroneko is...＿*c-cough*! Kirino's otaku friend. Nothing more,＿nothing less.
+HB: Kirino é minha irmãzinha, enquanto Kuroneko é...＿*t-tosse*! É a amiga otaku de Kirino. Nada mais,＿nada menos.
+ES: Kirino es mi hermanita, mientras que Kuroneko es...＿*c-cough*! La amiga otaku de Kirino. Nada más, nada menos.
+PT: A Kirino é minha irmã, e a Kuroneko é... c-cof, cof! A amiga otaku da Kirino. Nada mais, nada menos.
+ST: ok
+
+@148 narracao id=8600 alinh=id
+JP: 同じく沙織は友達なうえにぐるぐる眼鏡だし、あやせに至っては完全に俺を社会的に抹殺しようとする勢いだ
+EN: The same holds true for Saori with her swirly＿glasses, and Ayase has reached the point where＿she strongly wants to erase me from society.
+HB: O mesmo vale para Saori com seus óculos redemoinho,＿e Ayase chegou ao ponto em que ela quer me apagar＿da sociedade.
+ES: Lo mismo es cierto para Saori con sus lentes giratorios,＿y Ayase ha llegado al punto en que quiere fuertemente＿borrarme de la sociedad.
+PT: Do mesmo jeito, a Saori é amiga e ainda usa óculos espiral, e a Ayase, então, tá a todo vapor tentando me aniquilar socialmente.
+ST: ok
+
+@149 fala id=15861 locutor=麻奈実 alinh=id
+JP: その、最近、図書館にもあんまり行けてないから、やっぱり……ちょっと、ちょっとだけ気になっちゃって……
+EN: Manami「Also, recently, you haven't been going to the library＿as much anymore. That's why... it got me a little bit＿worried...」
+HB: Manami「Além disso, recentemente, você não tem mais ido à＿biblioteca. Por isso... me deixou um pouco＿preocupada...」
+ES: 「También, recientemente, ya no has estado yendo tanto a＿la biblioteca. Por eso... me hizo preocuparme un poco...」
+PT: É que, ultimamente, você também não tem ido muito à biblioteca, então... fiquei um pouco, só um pouquinho preocupada...
+ST: ok
+
+@151 narracao id=8601 alinh=id
+JP: 麻奈実は『ちょっとだけ』とは言っている
+EN: Manami is saying "a little bit"...
+HB: Manami está dizendo "um pouco"...
+ES: Manami está diciendo «un poco»...
+PT: A Manami diz "só um pouquinho".
+ST: ok
+
+@152 narracao id=8602 alinh=id
+JP: だが、つきあいの長い俺にはわかる。ここまで麻奈実が能動的に自分の意志を出してきたときは、かなり気にしてるってな
+EN: But because we've been together for a long time, I＿know that she's pretty worried when she actually＿voices her thoughts.
+HB: Mas como estamos juntos há muito tempo, sei que ela＿fica muito preocupada quando expressa seus＿pensamentos.
+ES: Pero como hemos estado juntos por mucho tiempo, sé＿que está bastante preocupada cuando realmente expresa sus＿pensamientos.
+PT: Mas, conhecendo ela há tanto tempo, eu sei. Quando a Manami chega a expressar a vontade dela assim, ativamente, é porque tá bem preocupada.
+ST: ok
+
+@153 narracao id=8603 alinh=id
+JP: やっぱ、俺が最近受験勉強に身が入ってないことを心配してくれてんだな
+EN: Indeed, she's worried about how I haven't been＿putting much effort in studying for the exams＿lately.
+HB: Na verdade, ela está preocupada com o fato de eu não＿ter me esforçado muito para estudar para as provas＿ultimamente.
+ES: De hecho, está preocupada por cómo no he estado poniendo＿mucho esfuerzo en estudiar para los exámenes últimamente.
+PT: Como eu pensava, ela tá preocupada porque ultimamente não ando me dedicando aos estudos pro vestibular.
+ST: ok
+
+@155 fala id=11888 locutor=京介 alinh=id
+JP: 麻奈実、おまえはものすごく勘違いしている。俺はモテモテなわけじゃないぞ
+EN: Kyousuke「Manami, you really got the wrong idea. There's no＿way I can be popular!」
+HB: Kyousuke「Manami, você realmente teve a ideia errada.＿Não tem como eu ser popular!」
+ES: 「Manami, tienes la idea equivocada. ¡No hay manera de＿que yo pueda ser popular!」
+PT: Manami, você entendeu tudo errado. Eu não sou nenhum popularzão.
+ST: ok
+
+@161 fala id=15862 locutor=麻奈実 alinh=id
+JP: そうなの？
+EN: Manami「Is that so?」
+HB: Manami「É mesmo?」
+ES: 「¿Es así?」
+PT: Não é?
+ST: ok
+
+@163 fala id=15863 locutor=麻奈実 alinh=id
+JP: きょうちゃんは優しいし面倒見もいいから、女の子も頼りたくなっちゃうんだと思うけど……
+EN: Manami「You have a kind, gentle and caring attitude. And I＿believe that girls want to rely on you for that＿reason.」
+HB: Manami「Você tem uma atitude amável, gentil e atenciosa.＿E acredito que as garotas querem confiar em você＿por esse motivo.」
+ES: 「Tienes una actitud amable, gentil y cariñosa. Y creo que＿las chicas quieren depender de ti por esa razón.」
+PT: O Kyou-chan é gentil e cuida dos outros, então acho que as garotas sentem vontade de contar com você...
+ST: ok
+
+@164 fala id=11889 locutor=京介 alinh=id
+JP: なんだ？　今日はやけに俺をヨイショすんな、おまえ
+EN: Kyousuke「What's that? You're awfully generous with the＿praises today.」
+HB: Kyousuke「O que é isso? Você está muito generosa com os＿elogios de hoje.」
+ES: 「¿Qué es eso? Estás muy generosa con los elogios hoy.」
+PT: Que é isso? Hoje você tá me bajulando demais.
+ST: ok
+
+@170 fala id=15864 locutor=麻奈実 alinh=id
+JP: いつも、そう思ってるよ。だから、ちょっとだけ心配なの
+EN: Manami「I've always thought that about you! So... it's making＿me a little worried.」
+HB: Manami「Eu sempre pensei isso de você! Então... isso＿está me deixando um pouco preocupada.」
+ES: 「¡Siempre he pensado eso de ti! Así que... me está haciendo＿preocuparme un poco.」
+PT: Eu sempre penso assim. Por isso fico um pouquinho preocupada.
+ST: ok
+
+@171 narracao id=8605 alinh=id
+JP: ……心配？　ああ、もしかして受験じゃなくて、俺女の子をとっかえひっかえするように、見られてるとか？　しかも、桐乃の友達を……
+EN: ...Worried? Ahh, so it's not about studying for the＿exams, but about being seen with one girl after＿another? And that they're Kirino's friends too...
+HB: ...Preocupada? Ahh, então não é sobre estudar para＿as provas, mas sobre ser visto com uma garota atrás＿da outra? E que elas são amigas de Kirino também...
+ES: ...¿Preocupada? Ahh, así que no es por estudiar para＿los exámenes, sino por que me vean con una chica tras otra? ¿Y＿que son amigas de Kirino también...
+PT: ......Preocupada? Ah, será que não é o vestibular, e sim que eu tô parecendo alguém que troca de garota toda hora? E, ainda por cima, com as amigas da Kirino...
+ST: ok
+
+@172 fala id=11890 locutor=京介 alinh=id
+JP: 待った！　それは間違いだ麻奈実！
+EN: Kyousuke「Wait! You're mistaken, Manami!」
+HB: Kyousuke「Espere! Você está enganada, Manami!」
+ES: 「¡Espera! ¡Estás equivocada, Manami!」
+PT: Espera! Isso tá errado, Manami!
+ST: ok
+
+@178 fala id=15865 locutor=麻奈実 alinh=id
+JP: 間違い？
+EN: Manami「Mistaken?」
+HB: Manami「Enganada?」
+ES: 「¿Equivocada?」
+PT: Errado?
+ST: ok
+
+@179 fala id=11891 locutor=京介 alinh=id
+JP: おまえは今、俺が仲良くしている女の子と、どうにかなるんじゃないか、と疑っているな？
+EN: Kyousuke「Right now, you're suspecting I somehow might be＿getting along too well with girls, right?」
+HB: Kyousuke「Neste momento, você está suspeitando que eu possa＿estar me dando muito bem com as garotas, certo?」
+ES: 「Justo ahora, estás sospechando que de alguna manera＿podría estar llevándome demasiado bien con las chicas,＿¿verdad?」
+PT: Você tá desconfiando que eu possa acabar me envolvendo com alguma dessas garotas de quem eu fiquei amigo, né?
+ST: ok
+
+@181 fala id=15866 locutor=麻奈実 alinh=id
+JP: う、ううん、疑ってるわけじゃないよ？　ただ、ちょっと心配してるだけ……
+EN: Manami「N-No, it's not like I'm suspicious... I'm just a little＿worried, that's all...」
+HB: Manami「N-Não, não é que eu esteja desconfiada... só estou＿um pouco preocupada, só isso...」
+ES: 「N-No, no es que esté sospechosa... solo estoy un poco＿preocupada, eso es todo...」
+PT: N-não, não é que eu esteja desconfiando, viu? Só tô um pouquinho preocupada...
+ST: ok
+
+@182 narracao id=8606 alinh=id
+JP: ……ちょっと待て、俺
+EN: ...Hold it, Kyousuke...
+HB: ...Espere, Kyousuke...
+ES: ...Alto ahí, Kyousuke...
+PT: ......Peraí, Kyousuke.
+ST: ok
+
+@183 narracao id=8607 alinh=id
+JP: お、幼馴染みに、『妹の友達に手を出す鬼畜兄貴』なんて変な誤解されるなんて、シャレになんねーぞ！
+EN: T-The fact that your childhood friend is worrying＿about how you 'might do something to your little＿sister's friends' is no joke!
+HB: O fato de sua amiga de infância estar preocupada＿sobre como você 'pode fazer algo com as amigas de＿sua irmãzinha' não é brincadeira!
+ES: ¡E-El hecho de que tu amiga de la infancia esté preocupada＿por cómo tú 'podrías hacerle algo a las amigas de＿tu hermanita' no es una broma!
+PT: A m-minha amiga de infância achar que eu sou "o irmão monstruoso que dá em cima das amigas da irmã"? Isso não tem graça nenhuma!
+NT: 鬼畜兄貴 = irmão monstruoso/canalha.
+ST: ok
+
+@184 fala id=11892 locutor=京介 alinh=id
+JP: いやいや、俺はそんなやつじゃない！　むしろありえない！
+EN: Kyousuke「No way! I'm not that kind of guy! There's no way!」
+HB: Kyousuke「Sem chance! Eu não sou esse tipo de cara!＿De modo algum!」
+ES: 「¡No! ¡No soy ese tipo de chico! ¡No hay manera!」
+PT: Não, não, eu não sou desse tipo! Isso é impossível!
+ST: ok
+
+@186 fala id=15867 locutor=麻奈実 alinh=id
+JP: ……ほんとに？
+EN: Manami「...Really?」
+HB: Manami「...Sério?」
+ES: 「...¿En serio?」
+PT: ......Sério?
+ST: ok
+
+@187 fala id=11893 locutor=京介 alinh=id
+JP: もちろんだね！　それを証明するならなんだってしてやるよ！
+EN: Kyousuke「Of course! If you want proof, I'll do whatever it＿takes!」
+HB: Kyousuke「Claro! Se você quer uma prova, eu farei＿o que for preciso!」
+ES: 「¡Por supuesto! ¡Si quieres una prueba, haré lo que sea＿necesario!」
+PT: Claro! Pra provar isso, eu faço qualquer coisa!
+ST: ok
+
+@189 fala id=15868 locutor=麻奈実 alinh=id
+JP: えっ。じゃあ……じゃあね……
+EN: Manami「Um, then... Then...」
+HB: Manami「Hum, então... Então...」
+ES: 「Um, entonces... Entonces...」
+PT: Hã? Então... então...
+ST: ok
+
+@190 fala id=11894 locutor=京介 alinh=id
+JP: ああ、なんだって言うがよい！
+EN: Kyousuke「Yeah! Ask me for anything!」
+HB: Kyousuke「Sim! Pergunte-me qualquer coisa!」
+ES: 「¡Sí! ¡Pídeme lo que sea!」
+PT: É, pode pedir o que quiser!
+ST: ok
+
+@197 fala id=15869 locutor=麻奈実 alinh=id
+JP: わたしの彼氏さんになる……っていうのは？
+EN: Manami「How about... becoming my boyfriend?」
+HB: Manami「Que tal... virar meu namorado?」
+ES: 「¿Qué tal... convertirte en mi novio?」
+PT: e se você... virasse o meu namorado?
+NT: 彼氏さん = 'namorado' (com さん carinhoso).
+ST: ok
+
+@198 fala id=11895 locutor=京介 alinh=id
+JP: ……………………え？
+EN: Kyousuke「.........Eh?」
+HB: Kyousuke「.........Eh?」
+ES: 「.........¿Eh?」
+PT: ........................Hã?
+ST: ok
+
+@199 fala id=15870 locutor=麻奈実 alinh=id
+JP: …………これが、わたしが本当にしたかった『人生相談』なの。きょうちゃん
+EN: Manami「This is the real purpose of my 'life counseling',＿Kyou-chan.」
+HB: Manami「Este é o verdadeiro propósito do meu＿'aconselhamento de vida', Kyou-chan.」
+ES: 「Este es el propósito real＿de mi 'vida counseling', Kyou-chan.」
+PT: ............Esse é o "conselho de vida" que eu queria de verdade, Kyou-chan.
+ST: ok
+
+@209 fala id=11896 locutor=京介 alinh=id
+JP: いや、そのだな……ええと、麻奈実
+EN: Kyousuke「Well, about that... umm, Manami.」
+HB: Kyousuke「Bem, sobre isso... umm, Manami.」
+ES: 「Bueno, sobre eso... umm, Manami.」
+PT: Bom, é que... hã, Manami.
+ST: ok
+
+@215 fala id=15871 locutor=麻奈実 alinh=id
+JP: なーに？
+EN: Manami「Yes?」
+HB: Manami「Sim?」
+ES: 「¿Sí?」
+PT: Que foi?
+ST: ok
+
+@216 fala id=11897 locutor=京介 alinh=id
+JP: おまえは今、俺が仲良くしている女の子と、どうにかなるんじゃないか、と疑っているな？
+EN: Kyousuke「Right now, you're suspecting I somehow might be＿getting along too well with girls, right?」
+HB: Kyousuke「Neste momento, você está suspeitando que eu possa＿estar me dando muito bem com as garotas, certo?」
+ES: 「Justo ahora, estás sospechando que de alguna manera＿podría estar llevándome demasiado bien con las chicas,＿¿verdad?」
+PT: Você tá desconfiando que eu possa acabar me envolvendo com alguma dessas garotas de quem eu fiquei amigo, né?
+NT: @216–@236 repetem @179–@199 (ramo).
+ST: ok
+
+@218 fala id=15872 locutor=麻奈実 alinh=id
+JP: う、ううん、疑ってるわけじゃないよ？　ただ、ちょっと心配してるだけ……
+EN: Manami「N-No, it's not like I'm suspicious... I'm just a little＿worried, that's all...」
+HB: Manami「N-Não, não é que eu esteja desconfiada... só estou＿um pouco preocupada, só isso...」
+ES: 「N-No, no es que esté sospechosa... solo estoy un poco＿preocupada, eso es todo...」
+PT: N-não, não é que eu esteja desconfiando, viu? Só tô um pouquinho preocupada...
+ST: ok
+
+@219 narracao id=8608 alinh=id
+JP: ……ちょっと待て、俺
+EN: ...Hold it, Kyousuke.
+HB: ...Espere, Kyousuke...
+ES: ...Alto ahí, Kyousuke.
+PT: ......Peraí, Kyousuke.
+ST: ok
+
+@220 narracao id=8609 alinh=id
+JP: お、幼馴染みに、『妹の友達に手を出す鬼畜兄貴』なんて変な誤解されるなんて、シャレになんねーぞ！
+EN: T-The fact that your childhood friend is worrying＿about how you 'might do something to your little＿sister's friends', is no joke!
+HB: O fato de sua amiga de infância estar preocupada＿sobre como você 'pode fazer algo com as amigas de＿sua irmãzinha' não é brincadeira!
+ES: ¡E-El hecho de que tu amiga de la infancia esté preocupada＿por cómo tú 'podrías hacerle algo a las amigas de＿tu hermanita', no es una broma!
+PT: A m-minha amiga de infância achar que eu sou "o irmão monstruoso que dá em cima das amigas da irmã"? Isso não tem graça nenhuma!
+ST: ok
+
+@221 fala id=11898 locutor=京介 alinh=id
+JP: いやいや、俺はそんなやつじゃない！　むしろありえない！
+EN: Kyousuke「No way! I'm not that kind of guy! There's no way!」
+HB: Kyousuke「Sem chance! Eu não sou esse tipo de cara!＿De modo algum!」
+ES: 「¡No! ¡No soy ese tipo de chico! ¡No hay manera!」
+PT: Não, não, eu não sou desse tipo! Isso é impossível!
+ST: ok
+
+@223 fala id=15873 locutor=麻奈実 alinh=id
+JP: ……ほんとに？
+EN: Manami「...Really?」
+HB: Manami「...Sério?」
+ES: 「...¿En serio?」
+PT: ......Sério?
+ST: ok
+
+@224 fala id=11899 locutor=京介 alinh=id
+JP: もちろんだね！　それを証明するならなんだってしてやるよ！
+EN: Kyousuke「Of course! If you want proof, I'll do whatever it＿takes!」
+HB: Kyousuke「Claro! Se você quer uma prova, eu farei＿o que for preciso!」
+ES: 「¡Por supuesto! ¡Si quieres una prueba, haré lo que sea＿necesario!」
+PT: Claro! Pra provar isso, eu faço qualquer coisa!
+ST: ok
+
+@226 fala id=15874 locutor=麻奈実 alinh=id
+JP: えっ。じゃあ……じゃあね……
+EN: Manami「Um, then... Then...」
+HB: Manami「Hum, então... Então...」
+ES: 「Um, entonces... Entonces...」
+PT: Hã? Então... então...
+ST: ok
+
+@227 fala id=11900 locutor=京介 alinh=id
+JP: ああ、なんだって言うがよい！
+EN: Kyousuke「Yeah! Ask me anything!」
+HB: Kyousuke「Sim! Pergunte-me qualquer coisa!」
+ES: 「¡Sí! ¡Pídeme lo que sea!」
+PT: É, pode pedir o que quiser!
+ST: ok
+
+@234 fala id=15875 locutor=麻奈実 alinh=id
+JP: わたしの彼氏さんになる……っていうのは？
+EN: Manami「How about... becoming my boyfriend?」
+HB: Manami「Que tal... virar meu namorado?」
+ES: 「¿Qué tal... convertirte en mi novio?」
+PT: e se você... virasse o meu namorado?
+ST: ok
+
+@235 fala id=11901 locutor=京介 alinh=id
+JP: ……………………え？
+EN: Kyousuke「.........Eh?」
+HB: Kyousuke「.........Eh?」
+ES: 「.........¿Eh?」
+PT: ........................Hã?
+ST: ok
+
+@236 fala id=15876 locutor=麻奈実 alinh=id
+JP: …………これが、わたしが本当にしたかった『人生相談』なの。きょうちゃん
+EN: Manami「This is the real purpose of my 'life counseling',＿Kyou-chan.」
+HB: Manami「Este é o verdadeiro propósito do meu＿'aconselhamento de vida', Kyou-chan.」
+ES: 「Este es el propósito real＿de mi 'vida counseling', Kyou-chan.」
+PT: ............Esse é o "conselho de vida" que eu queria de verdade, Kyou-chan.
+ST: ok

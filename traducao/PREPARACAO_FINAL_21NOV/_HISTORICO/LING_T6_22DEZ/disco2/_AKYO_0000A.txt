@@ -1,0 +1,1408 @@
+# CENA _AKYO_0000A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 運命の記述
+EN: Destiny Record
+ES: Registro Del Destino
+PT: Registro do Destino
+NT: 運命の記述 (rubi: デスティニー・レコード) → "Registro do Destino" (sentido, sem o rubi; GLOSSARIO §1).
+ST: rev1
+
+@11 narracao id=90 alinh=id
+JP: ―――ようこそ《稀人：まれびと》よ。我が“《運命の記述：デスティニー・レコード》”の世界へ。
+EN: --Welcome, visitor from afar, to our world known as＿the Destiny Record.
+PT: —Seja bem-vindo, visitante de outro mundo, ao mundo do meu "Registro do Destino".
+NT: 《稀人：まれびと》 = marebito, visitante de outro mundo. 'bem-vindo' no masculino: o JP chama o jogador de 彼 e 雄 (@165, @325).
+ST: rev1
+
+@12 narracao id=91 alinh=id
+JP: ……ここは終幕と新生の狭間……数多の運命が集う場所……
+EN: ......This is the valley of endings and rebirths, the＿place where many destinies assemble.
+PT: ......Aqui é o limiar entre o desfecho e o renascimento... o lugar onde se reúnem inúmeros destinos...
+ST: rev1
+
+@13 narracao id=92 alinh=id
+JP: ――さぁ、貴方の過去を教えて頂戴――
+EN: --Well then, tell me about your past...
+ES: --Bueno entonces, cuéntame sobre tu pasado...
+PT: —Vamos, conte-me o seu passado—
+ST: rev1
+
+@39 fala id=1 locutor=きりりん alinh=id
+JP: はいはいはいは～い！　回りくどいの終了～♪
+EN: Kiririn「Okayokayokay~! That's enough beating around the＿bush~♪」
+PT: Tá, tá, tá, tááá～! Chega de rodeio～♪
+ST: rev1
+
+@45 fala id=2 locutor=きりりん alinh=id
+JP: さ～て、気を取り直してっと
+EN: Kiririn「Now, let's start from the top.」
+ES: 「Ahora, empecemos desde el principio.」
+PT: Bom～, vamos recomeçar direito.
+ST: rev1
+
+@47 fala id=3 locutor=きりりん alinh=id
+JP: 『俺の妹がこんなに可愛いわけがない ポータブルが続くわけがない』お買い上げありがとうございました～♪
+EN: Kiririn「Thank you for buying "Ore no Imouto ga Konna ni＿Kawaii Wake ga Nai Portable ga Tsuzuku Wake ga＿Nai"!」
+PT: Muito obrigada por comprar "Ore no Imouto ga Konna ni Kawaii Wake ga Nai Portable ga Tsuzuku Wake ga Nai"～♪
+ST: rev1
+
+@50 fala id=4 locutor=きりりん alinh=id
+JP: 初めまして！　あなたの運命を司る、ちょーかわいい《妖精：フェアリー》の、きりりんでーっす
+EN: Kiririn「How do you do? I'm the one that governs your＿destiny, the super adorable fairy Kiririn~」
+PT: Muito prazer! Eu sou a Kiririn, a fada superfofa que rege o seu destino!
+ST: rev1
+
+@56 fala id=5 locutor=きりりん alinh=id
+JP: でもって、こっちはくろにゃん
+EN: Kiririn「And this is Kuronyan.」
+ES: 「Y esta es Kuronyan.」
+PT: E esta aqui é a Kuronyan.
+NT: L06 aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@62 fala id=93 locutor=くろにゃん alinh=id
+JP: よろしくお願いするわ
+EN: Kuronyan「Nice to meet you.」
+ES: 「Un gusto conocerte.」
+PT: É um prazer.
+ST: rev1
+
+@73 fala id=6 locutor=きりりん alinh=id
+JP: ん？　あたしたちが誰かに似てるって？
+EN: Kiririn「Hm? Do we resemble someone?」
+ES: 「Hm? Nos parecemos a alguien?」
+PT: Hm? A gente parece com alguém, é isso?
+ST: rev1
+
+@75 fala id=7 locutor=きりりん alinh=id
+JP: 気のせい気のせい。細かいこと気にすんなっつーの♪
+EN: Kiririn「That's just your imagination, no need to worry＿about such minor details♪」
+PT: Impressão sua, impressão sua. Não liga pra detalhe, tá?♪
+ST: rev1
+
+@81 fala id=8 locutor=きりりん alinh=id
+JP: つーかこーんな可愛い娘が、他にいるわけないでしょ？
+EN: Kiririn「I mean, where else could you find girls this cute?」
+ES: 「Digo, dónde más podrías encontrar chicas tan lindas?」
+PT: Tipo, garotas fofas desse jeito não existem em nenhum outro lugar, né?
+ST: rev1
+
+@87 fala id=94 locutor=くろにゃん alinh=id
+JP: よく言うわね。ほら、さっさと本題に入りなさい
+EN: Kuronyan「How unabashed of you. Alright, let's get to the real＿issue at hand.」
+PT: Quanta cara de pau. Vamos, vá logo ao que interessa.
+ST: rev1
+
+@98 fala id=9 locutor=きりりん alinh=id
+JP: おっけー、えーっとここでは、ゲームの簡単な説明と、遊ぶ“《運命：シナリオ》”を決めてもらっちゃうかんね
+EN: Kiririn「OK, um~ We will now give a brief explanation of＿the game and decide on your destined scenario to＿play.」
+PT: Beleza. Então, aqui a gente faz uma explicação rapidinha do jogo e você decide qual "destino" vai jogar, tá?
+ST: rev1
+
+@100 fala id=10 locutor=きりりん alinh=id
+JP: このゲームは、前作『俺の妹がこんなに可愛いわけがない ポータブル』の続編なんだけど――
+EN: Kiririn「This game is a sequel to the previous title, "Ore no＿Imouto ga Konna ni Kawaii Wake ga Nai Portable",＿but...」
+PT: Este jogo é a continuação do anterior, "Ore no Imouto ga Konna ni Kawaii Wake ga Nai Portable", só que—
+ST: rev1
+
+@102 fala id=11 locutor=きりりん alinh=id
+JP: なんつーの？　立ち位置がけっこー複雑なんだよね
+EN: Kiririn「How should I put it? It seems pretty complicated＿from where I'm standing.」
+PT: Como é que eu digo? A posição dele é meio complicada, sabe?
+ST: rev1
+
+@108 fala id=12 locutor=きりりん alinh=id
+JP: ふつーに前作の続きから始まるシナリオもあれば、あんまり前作と繋がってないシナリオもあったりして
+EN: Kiririn「This game contains the usual format of stories＿continuing after the previous game's endings, while＿having stories that aren't linked at all.」
+PT: Tem cenário que começa normalzinho, continuando o anterior, e tem cenário que quase não tem ligação com ele.
+ST: rev1
+
+@114 fala id=95 locutor=くろにゃん alinh=id
+JP: そんな説明では、余計わかりにくくなってしまうわよ
+EN: Kuronyan「You're making it harder to understand with that＿kind of explanation.」
+PT: Com uma explicação dessas, fica ainda mais difícil de entender.
+ST: rev1
+
+@116 fala id=96 locutor=くろにゃん alinh=id
+JP: このゲームは一部の例外を除いて、あなたに恋人――もしくは気になる人ができたところからスタートするわ
+EN: Kuronyan「Other than a few exceptions, this game starts at＿the point of you starting a relationship with your＿lover- or someone you care for.」
+PT: Com algumas exceções, este jogo começa a partir do momento em que você arranjou uma namorada—ou alguém por quem se interessa.
+ST: rev1
+
+@118 fala id=97 locutor=くろにゃん alinh=id
+JP: 愛する彼女と結ばれ……楽しい夏の一時を過ごす――それがこのゲームのコンセプトというわけ
+EN: Kuronyan「Being with your beloved girlfriend... Spending a fun＿summertime together - that's basically the idea of＿this game.」
+PT: Ficar junto da namorada que você ama... e passar um tempo divertido no verão—essa é a proposta deste jogo.
+ST: rev1
+
+@120 fala id=98 locutor=くろにゃん alinh=id
+JP: おわかりかしら？
+EN: Kuronyan「Do you understand now?」
+ES: 「Entiendes ahora?」
+PT: Compreendeu?
+ST: rev1
+
+@126 fala id=13 locutor=きりりん alinh=id
+JP: これから『あんたの可愛い恋人』について質問していくから、ちゃんと答えてよね
+EN: Kiririn「We will now start asking questions about "Your＿Cute Lover", so do answer this seriously!」
+PT: Agora a gente vai fazer umas perguntas sobre "a sua namorada fofa", então responde direitinho, tá?
+ST: rev1
+
+@132 fala id=99 locutor=くろにゃん alinh=id
+JP: あなたの、愛する彼女への想いが本物なら……正しい答えを選択していくことができるはずよ
+EN: Kuronyan「If your feelings for your beloved girlfriend are＿genuine, you'll definitely be able to choose the＿correct choices.」
+PT: Se os seus sentimentos pela namorada que você ama forem verdadeiros... você conseguirá escolher as respostas certas.
+ST: rev1
+
+@134 fala id=100 locutor=くろにゃん alinh=id
+JP: さあ、まずはこれを受け取りなさい
+EN: Kuronyan「Now then, take these first.」
+ES: 「Ahora bien, toma estos primero.」
+PT: Agora, antes de tudo, receba isto.
+ST: rev1
+
+@154 fala id=102 locutor=くろにゃん alinh=id
+JP: 《O.R.E.システム：オーダー・レコード・エフェクト》――我が問いに答えるため《の神器よ：キーアイテム》
+EN: Kuronyan「Order Record Effect (O.R.E System), the key items＿to answer our questions.」
+PT: O "Sistema O.R.E." (Order Record Effect)—os itens-chave sagrados com que você responderá às minhas perguntas.
+ST: rev1
+
+@156 fala id=14 locutor=きりりん alinh=id
+JP: 略してレコードともいうかんね
+EN: Kiririn「O.R.E for short.」
+ES: 「O.R.E para abreviar.」
+PT: Também dá pra chamar só de "Record", tá?
+NT: レコード = os itens do Sistema O.R.E. (Order Record Effect, como no Disco 1); a interface do Disco 2 grafa 【レコード】. Termo: "Record" [provisório]. O EN trocou por "O.R.E.".
+ST: rev1
+
+@159 fala id=103 locutor=くろにゃん alinh=id
+JP: ……使い方はわかるかしら？
+EN: Kuronyan「...Do you know how to use these?」
+ES: 「...Sabes cómo usarlos?」
+PT: ......Sabe como usar?
+ST: rev1
+
+@162 fala id=15 locutor=きりりん alinh=id
+JP: そうそう、そんな感じに使ってね
+EN: Kiririn「Yes yes, just like that.」
+ES: 「Sí, sí, justo así.」
+PT: Isso, isso, é desse jeito que se usa.
+ST: rev1
+
+@165 fala id=104 locutor=くろにゃん alinh=id
+JP: ……仕方のない雄ね。解説してあげるわ
+EN: Kuronyan「...What a helpless being. I'll explain it then.」
+ES: 「...Qué ser tan desvalido. Entonces lo explicaré yo.」
+PT: ......Que macho sem remédio. Vou explicar para você.
+NT: 雄 = macho (de animal): Kuronyan trata o jogador com desdém.
+ST: rev1
+
+@173 fala id=105 locutor=くろにゃん alinh=id
+JP: ……………………
+EN: Kuronyan「......」
+ES: 「......」
+PT: ........................
+ST: rev1
+
+@174 fala id=106 locutor=くろにゃん alinh=id
+JP: ……いま、画面の左右にレコードが表示されているでしょう
+EN: Kuronyan「...Do you see the O.R.Es displayed on the top corners＿of the screen right now?」
+PT: ......Agora mesmo há Records aparecendo à esquerda e à direita da tela, não há?
+ST: rev1
+
+@175 fala id=107 locutor=くろにゃん alinh=id
+JP: 方向キー左右で選択、□ボタンでセットするのよ
+EN: Kuronyan「Select them by pressing Left or Right on the D-Pad,＿then press the Square button to confirm your＿choice.」
+PT: Escolha com o direcional para a esquerda e para a direita, e confirme com o botão □.
+ST: rev1
+
+@181 fala id=108 locutor=くろにゃん alinh=id
+JP: わかったかしら？
+EN: Kuronyan「Do you understand?」
+ES: 「Entiendes?」
+PT: Entendeu?
+ST: rev1
+
+@183 fala id=16 locutor=きりりん alinh=id
+JP: ちなみに、何も選択しなかった場合は『いいえ』を選んだとみなーす
+EN: Kiririn「By the way, not selecting anything in this example is＿the same as selecting No.」
+PT: Só pra constar: se não escolher nada, conta como se tivesse escolhido "Não"～.
+ST: rev1
+
+@186 fala id=17 locutor=きりりん alinh=id
+JP: そうそう、そんな感じに使ってね
+EN: Kiririn「Yes yes, just like that.」
+ES: 「Sí, sí, justo así.」
+PT: Isso, isso, é desse jeito que se usa.
+ST: rev1
+
+@190 fala id=109 locutor=くろにゃん alinh=id
+JP: ……仕方のない雄ね。もう一度、解説してあげるわ
+EN: Kuronyan「...You really are helpless. I'll explain it again, once＿more.」
+PT: ......Que macho sem remédio. Vou explicar mais uma vez.
+ST: rev1
+
+@197 fala id=18 locutor=きりりん alinh=id
+JP: おっけー、んじゃさっそく始めるよ！
+EN: Kiririn「OK, let's kick this off!」
+ES: 「Muy bien, empecemos!」
+PT: Beleza, então vamos começar logo!
+ST: rev1
+
+@203 fala id=110 locutor=くろにゃん alinh=id
+JP: ええ……あなたの過去を知る旅へと出発しましょう
+EN: Kuronyan「Yes... Let's embark on a journey to discover your＿past.」
+PT: Sim... Vamos partir na jornada para conhecer o seu passado.
+ST: rev1
+
+@214 fala id=19 locutor=きりりん alinh=id
+JP: まずは、超基本的なとこから
+EN: Kiririn「Let's start with the super fundamental stuff.」
+ES: 「Empecemos con lo súper fundamental.」
+PT: Primeiro, o básico do básico.
+ST: rev1
+
+@217 fala id=20 locutor=きりりん alinh=id
+JP: あんたさー、前作『俺の妹がこんなに可愛いわけがないポータブル』もうプレイした？
+EN: Kiririn「Have you played the previous game, "Ore no＿Imouto ga Konna ni Kawaii Wake ga Nai Portable"＿before?」
+PT: Me diz uma coisa: você já jogou o anterior, "Ore no Imouto ga Konna ni Kawaii Wake ga Nai Portable"?
+ST: rev1
+
+@218 fala id=21 locutor=きりりん alinh=id
+JP: ていうか、コンプした？
+EN: Kiririn「And also, fully completed?」
+ES: 「Y además, lo completaste al 100%?」
+PT: Aliás, já completou tudo?
+ST: rev1
+
+@221 fala id=22 locutor=きりりん alinh=id
+JP: うんうん、当然だよねー
+EN: Kiririn「Uh huh, of course you did-」
+ES: 「Ah-ja, claro que sí-」
+PT: Aham, aham, claro que sim, né～.
+ST: rev1
+
+@223 fala id=23 locutor=きりりん alinh=id
+JP: んじゃ、そーゆうことで
+EN: Kiririn「Well, let's see here...」
+ES: 「Bueno, veamos aquí...」
+PT: Então tá, é isso aí.
+ST: rev1
+
+@240 fala104 id=24 locutor=きりりん alinh=id
+JP: ちょっとー、いま調べてみたけど、前作のセーブデータ見あたんないよ？
+EN: Kiririn「Hey, so I just checked, but there's no save data of＿the previous game though?」
+PT: Ei～, acabei de dar uma olhada, mas não achei os dados salvos do anterior, hein?
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@242 fala104 id=25 locutor=きりりん alinh=id
+JP: あんた……マジでやったんでしょうね
+EN: Kiririn「You... Have you really played it?」
+PT: Você... jogou mesmo, né?
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@248 fala104 id=111 locutor=くろにゃん alinh=id
+JP: セーブデータが見つからないくらいで、プレイしていないと決めつけるのは早計よ
+EN: Kuronyan「Claiming someone hasn't played it because you＿can't find the save data is a rash decision.」
+PT: Concluir que ele não jogou só porque os dados salvos não foram encontrados é precipitado.
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@249 fala104 id=112 locutor=くろにゃん alinh=id
+JP: 彼がプレイ済みだと言っているのだから、信じなさい
+EN: Kuronyan「Since he's saying he played it, please believe him.」
+PT: Se ele diz que já jogou, acredite nele.
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@251 fala104 id=26 locutor=きりりん alinh=id
+JP: はーい
+EN: Kiririn「Kay.」
+PT: Tá bom～.
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@258 fala104 id=27 locutor=きりりん alinh=id
+JP: んじゃ、そーゆうことで
+EN: Kiririn「Well then, that's the gist of it.」
+PT: Então tá, é isso aí.
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@261 fala104 id=29 locutor=きりりん alinh=id
+JP: ……おお、マジだ。前作のセーブデータあるじゃーん
+EN: Kiririn「...Whoa, it's true. There's the previous game's save＿data.」
+PT: ......Opa, é verdade. Os dados salvos do anterior tão aqui, ó～.
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@263 fala104 id=113 locutor=くろにゃん alinh=id
+JP: ちゃんと前作もプレイしてくれたのね。有り難う
+EN: Kuronyan「Thank you for properly playing it.」
+PT: Então você também jogou o anterior direitinho. Obrigada.
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@266 fala104 id=30 locutor=きりりん alinh=id
+JP: んじゃ、そーゆうことで
+EN: Kiririn「Well then, that's the gist of it.」
+PT: Então tá, é isso aí.
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@271 fala104 id=32 locutor=きりりん alinh=id
+JP: すごー！？　コンプしてんじゃん！！
+EN: Kiririn「Wow-!? It's fully completed!!」
+PT: Caramba!? Você completou tudo!!
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@277 fala104 id=114 locutor=くろにゃん alinh=id
+JP: ……あら、本当に？
+EN: Kuronyan「...Oh my. Really?」
+PT: ......Ora, é mesmo?
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@279 fala104 id=33 locutor=きりりん alinh=id
+JP: マジマジ。見てみー、ほら
+EN: Kiririn「Really really. Check it out. Here.」
+PT: Sério, sério. Olha só, ó.
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@281 fala104 id=115 locutor=くろにゃん alinh=id
+JP: ……凄いわ
+EN: Kuronyan「...Amazing.」
+PT: ......Impressionante.
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@287 fala104 id=116 locutor=くろにゃん alinh=id
+JP: よく頑張ったわね。あなたこそ真の妹マスターよ
+EN: Kuronyan「You've worked hard. You're a true little sister＿master.」
+PT: Você se esforçou muito. Você, sim, é um verdadeiro mestre das irmãzinhas.
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@289 fala104 id=34 locutor=きりりん alinh=id
+JP: えーっと……一回しか言わないから、よく聞いときなさいよ
+EN: Kiririn「Um... I'll say this only once, so listen carefully.」
+PT: Hum... Só vou falar uma vez, então escuta bem, viu?
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@295 fala104 id=35 locutor=きりりん alinh=id
+JP: ありがとね、兄貴
+EN: Kiririn「Thanks, Aniki.」
+PT: Valeu, Aniki.
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@302 fala104 id=117 locutor=くろにゃん alinh=id
+JP: ぜひとも今作もコンプリートを目指して頂戴
+EN: Kuronyan「Please try to fully complete this game too.」
+PT: Não deixe de tentar completar este aqui também.
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@304 fala104 id=36 locutor=きりりん alinh=id
+JP: んじゃ、そーゆうことで
+EN: Kiririn「Well then, that's the gist of it.」
+PT: Então tá, é isso aí.
+NT: P07/E2b 06/12 — fala tipo 104 (nunca extraída até 06/12); tradução nova revisada pelo Claude (PROPOSTA_P07_..._REVISADA_06dez), integrada ao arquivo de cena por autorização do Mike; NÃO é aprovação editorial: revisão do Mike pendente
+ST: rev1
+
+@309 fala id=37 locutor=きりりん alinh=id
+JP: ちょ、あんたね！　なんで前作やってないのに続編からプレイしてるわけ！？
+EN: Kiririn「Hey, you! Why are you playing the sequel without＿playing the previous game!?」
+PT: Ei, peraí, você! Por que tá jogando a continuação sem ter jogado o primeiro?!
+ST: rev1
+
+@315 fala id=38 locutor=きりりん alinh=id
+JP: 同じパッケージに前作が同梱されてるから、さっさとやってきなよ
+EN: Kiririn「It's bundled in the same package with this game,＿so get to it quickly!」
+PT: O anterior vem junto nesta mesma caixa, então vai lá jogar logo!
+ST: rev1
+
+@317 fala id=39 locutor=きりりん alinh=id
+JP: まー、いきなりこっちをやっても大丈夫っちゃ大丈夫だケド
+EN: Kiririn「Well, suddenly playing this isn't really a problem＿though...」
+PT: Bom, até dá pra jogar este direto, mas...
+ST: rev1
+
+@323 fala id=118 locutor=くろにゃん alinh=id
+JP: そのあたりは抜かりないわ。だからこその私たちよ
+EN: Kuronyan「Ending up in this situation isn't an oversight. That's＿why we are here.」
+PT: Quanto a isso, está tudo previsto. É para isso que nós estamos aqui.
+ST: rev1
+
+@325 fala id=119 locutor=くろにゃん alinh=id
+JP: 彼が前作をプレイしていないというのなら、前作との繋がりが薄いルートに導いてあげればいいだけのこと
+EN: Kuronyan「He hasn't played the previous game, so we'll guide＿him to the routes that contain little connections to＿the past.」
+PT: Se ele não jogou o anterior, basta guiá-lo para as rotas com pouca ligação com ele.
+ST: rev1
+
+@331 fala id=40 locutor=きりりん alinh=id
+JP: そーだねー。んじゃ、そーゆうことで
+EN: Kiririn「That's true. Well then, that's the gist of it.」
+ES: 「Es verdad. Bueno, ese sería el resumen.」
+PT: É verdade～. Então tá, é isso aí.
+ST: rev1
+
+@360 fala id=42 locutor=きりりん alinh=id
+JP: 今回あんたに渡すレコードは、この三つかな
+EN: Kiririn「This time I'll give you these 3 O.R.Es.」
+ES: 「Esta vez te daré estos 3 O.R.E.」
+PT: Os Records que eu vou te dar desta vez são estes três, acho.
+ST: rev1
+
+@362 fala id=43 locutor=きりりん alinh=id
+JP: ほい、せーぜーがんばってね
+EN: Kiririn「Right, good luck!」
+ES: 「Correcto, buena suerte!」
+PT: Toma. Vê se se esforça, viu?
+ST: rev1
+
+@368 fala id=120 locutor=くろにゃん alinh=id
+JP: 数奇な運命を持つものよ……あなたがどんな物語を紡いでいくのか、楽しみにしているわ
+EN: Kuronyan「Your destiny contains misfortune... I'm looking＿forward to what kind of tale you will spin...」
+PT: Ó você, de destino tão singular... estou ansiosa para ver que história você vai tecer.
+NT: 数奇な運命 = destino singular/agitado (EN: 'misfortune' é impreciso).
+ST: rev1
+
+@370 fala id=44 locutor=きりりん alinh=id
+JP: いってらっしゃーい♪
+EN: Kiririn「Have a safe journey♪」
+ES: 「Ten un buen viaje♪」
+PT: Boa viagem～♪
+ST: rev1
+
+@382 fala id=45 locutor=きりりん alinh=id
+JP: おっ、ここって
+EN: Kiririn「Oh, this is...」
+ES: 「Oh, este es...」
+PT: Opa, aqui é...
+ST: rev1
+
+@388 fala id=121 locutor=くろにゃん alinh=id
+JP: ええ――そうよ。前作のクライマックスシーンでよく使われた公園ね
+EN: Kuronyan「Yes, that's right. The public park commonly used＿for climactic scenes in the previous game.」
+PT: Sim—é isso mesmo. O parque muito usado nas cenas de clímax do jogo anterior.
+ST: rev1
+
+@390 fala id=122 locutor=くろにゃん alinh=id
+JP: 次の質問には、相応しい場所でしょう
+EN: Kuronyan「Isn't it an appropriate location for the next＿question?」
+PT: Um lugar à altura da próxima pergunta, não acha?
+ST: rev1
+
+@396 fala id=46 locutor=きりりん alinh=id
+JP: なーるほどー
+EN: Kiririn「I see.」
+ES: 「Ya veo.」
+PT: Saquei～.
+ST: rev1
+
+@398 fala id=47 locutor=きりりん alinh=id
+JP: よっし、んじゃ次の質問いくよー
+EN: Kiririn「Alright, onto the next question.」
+ES: 「Muy bien, pasemos a la siguiente pregunta.」
+PT: Beleza, então vamos pra próxima pergunta～.
+ST: rev1
+
+@401 fala id=48 locutor=きりりん alinh=id
+JP: あんたってさ――彼女いるの？
+EN: Kiririn「Do you have a girlfriend?」
+ES: 「Tienes novia?」
+PT: Me diz uma coisa—você tem namorada?
+ST: rev1
+
+@408 fala id=123 locutor=くろにゃん alinh=id
+JP: ……そう、あなたには、もうすでに恋人がいるのね
+EN: Kuronyan「...I see, so you already have a girlfriend.」
+ES: 「...Ya veo, así que ya tienes novia.」
+PT: ......Entendo. Então você já tem uma namorada.
+ST: rev1
+
+@415 fala id=124 locutor=くろにゃん alinh=id
+JP: ……そう、あなたには、まだ恋人がいないのね
+EN: Kuronyan「...I see, so you still don't have a girlfriend.」
+ES: 「...Ya veo, así que todavía no tienes novia.」
+PT: ......Entendo. Então você ainda não tem namorada.
+ST: rev1
+
+@417 fala id=126 locutor=くろにゃん alinh=id
+JP: なら、あなたにはこのレコードを渡しておくわ
+EN: Kuronyan「If that is the case, I will hand you these O.R.Es.」
+ES: 「En ese caso, yo te entregaré estos O.R.E.」
+PT: Então vou deixar estes Records com você.
+ST: rev1
+
+@437 fala id=50 locutor=きりりん alinh=id
+JP: ちゃんと彼女ができるといいね～。いちおー応援しておいてあげる①
+EN: Kiririn「It would be nice if you could get a girlfriend~ I'll＿be rooting for you①」
+PT: Tomara que você consiga arranjar uma namorada～. Vou torcer por você, pelo menos um pouquinho①
+NT: L09 aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@443 fala id=127 locutor=くろにゃん alinh=id
+JP: 数奇な運命を持つものよ……あなたがどんな物語を紡いでいくのか、楽しみにしているわ
+EN: Kuronyan「Your destiny contains misfortune... I'm looking＿forward to what kind of tale you will spin...」
+PT: Ó você, de destino tão singular... estou ansiosa para ver que história você vai tecer.
+ST: rev1
+
+@449 fala id=51 locutor=きりりん alinh=id
+JP: いってらっしゃーい♪
+EN: Kiririn「Have a safe journey♪」
+ES: 「Ten un buen viaje♪」
+PT: Boa viagem～♪
+ST: rev1
+
+@461 fala id=128 locutor=くろにゃん alinh=id
+JP: なら……次の質問は、この場所で行いましょう
+EN: Kuronyan「Now then... let's use this location for the next＿question.」
+PT: Então... vamos fazer a próxima pergunta neste lugar.
+ST: rev1
+
+@467 fala id=52 locutor=きりりん alinh=id
+JP: じゃ、聞くよ
+EN: Kiririn「Okay, listen up.」
+ES: 「Bien, escucha con atención.」
+PT: Então, lá vai.
+ST: rev1
+
+@473 fala id=53 locutor=きりりん alinh=id
+JP: ねぇ……あんたの彼女って、どんな人？
+EN: Kiririn「So... What kind of person is your girlfriend like?」
+ES: 「Entonces... Cómo es tu novia?」
+PT: Ei... como é a sua namorada?
+ST: rev1
+
+@479 fala id=129 locutor=くろにゃん alinh=id
+JP: 具体的に聞いてみましょうか
+EN: Kuronyan「We should ask for specifics.」
+ES: 「Deberíamos pedir detalles específicos.」
+PT: Vamos perguntar de um jeito mais concreto.
+ST: rev1
+
+@481 fala id=130 locutor=くろにゃん alinh=id
+JP: あなたの恋人って、もしかして――
+EN: Kuronyan「Perhaps your sweetheart is...」
+ES: 「Quizás tu amada sea...」
+PT: Por acaso a sua namorada é—
+ST: rev1
+
+@491 fala id=131 locutor=くろにゃん alinh=id
+JP: こんな人かしら？
+EN: Kuronyan「like this person?」
+ES: 「como esta persona?」
+PT: alguém assim?
+ST: rev1
+
+@493 fala id=54 locutor=きりりん alinh=id
+JP: なわけないでしょ！
+EN: Kiririn「There's no way!」
+ES: 「Imposible!」
+PT: Até parece!
+ST: rev1
+
+@494 fala id=132 locutor=くろにゃん alinh=id
+JP: じゃあ
+EN: Kuronyan「Well then,」
+ES: 「Bueno entonces,」
+PT: Então,
+ST: rev1
+
+@498 fala id=133 locutor=くろにゃん alinh=id
+JP: これ？
+EN: Kuronyan「like this?」
+ES: 「como esta?」
+PT: esta?
+ST: rev1
+
+@500 fala id=55 locutor=きりりん alinh=id
+JP: キモイ画像見せんなァ！
+EN: Kiririn「Don't show such disgusting pictures!」
+ES: 「No muestres imágenes tan repulsivas!」
+PT: Não me mostra imagem nojentaaa!
+ST: rev1
+
+@501 fala id=134 locutor=くろにゃん alinh=id
+JP: ちなみにこれは、あなたの携帯に入っていた画像データよ
+EN: Kuronyan「By the way, I got these images from your mobile＿phone.」
+PT: A propósito, esta imagem estava guardada no seu celular.
+ST: rev1
+
+@502 fala id=56 locutor=きりりん alinh=id
+JP: ウソつけっ！　ち、違うかんね！
+EN: Kiririn「Liar! Y-You're wrong!」
+ES: 「Mentiroso! E-Eso no es cierto!」
+PT: Mentira! N-não é nada disso, tá?!
+NT: ウソつけ = 'mentira!' (responde à Kuronyan, @501); sem gênero (EN: Liar; ES: Mentiroso).
+ST: rev1
+
+@524 fala id=57 locutor=きりりん alinh=id
+JP: たくもー、真面目にやってよね
+EN: Kiririn「Sheesh... Take this seriously!」
+ES: 「Uf... Tómalo en serio!」
+PT: Puxa vida, leva isso a sério, tá?
+ST: rev1
+
+@530 fala id=135 locutor=くろにゃん alinh=id
+JP: はいはい
+EN: Kuronyan「Fine, fine.」
+ES: 「Bien, bien.」
+PT: Tá, tá.
+ST: rev1
+
+@533 fala id=137 locutor=くろにゃん alinh=id
+JP: じゃあ――また今回の質問の回答となるレコードを渡しておくわ
+EN: Kuronyan「Now, I'll hand you the O.R.Es to respond to a＿question again.」
+PT: Então—mais uma vez, vou te entregar os Records que servem de resposta a esta pergunta.
+ST: rev1
+
+@557 fala id=138 locutor=くろにゃん alinh=id
+JP: ……質問よ。あなたの恋人は――
+EN: Kuronyan「Here's the question. Is your girlfriend:」
+ES: 「He aquí la pregunta. Tu novia es:」
+PT: ......A pergunta é esta. A sua namorada é—
+ST: rev1
+
+@568 fala id=139 locutor=くろにゃん alinh=id
+JP: こんな――妖しい色香を纏う、高校生の女性かしら？
+EN: Kuronyan「This kind of high-school girl that has a mysterious＿charm?」
+PT: assim—uma garota do ensino médio envolta num charme misterioso e sedutor?
+ST: rev1
+
+@569 fala id=58 locutor=きりりん alinh=id
+JP: おい
+EN: Kiririn「Hey.」
+ES: 「Oye.」
+PT: Ei.
+ST: rev1
+
+@570 fala id=59 locutor=きりりん alinh=id
+JP: ずるくない？　ねぇ、あんた、ずるくない？
+EN: Kiririn「Isn't that cunning? Hey, isn't that cunning of you?」
+ES: 「No eso es ventaja? Oye, no crees＿que eso es sacar ventaja?」
+PT: Isso não é trapaça? Ei, você, isso não é trapaça?
+ST: rev1
+
+@571 fala id=140 locutor=くろにゃん alinh=id
+JP: ……なんのことやら、わからないわ
+EN: Kuronyan「What do you mean? I don't quite understand.」
+ES: 「A qué te refieres? No entiendo muy bien.」
+PT: ......Não faço ideia do que você está falando.
+ST: rev1
+
+@572 fala id=60 locutor=きりりん alinh=id
+JP: 違うっしょ。この場合
+EN: Kiririn「You got it all wrong. In this situation...」
+ES: 「Te equivocas por completo. En esta situación...」
+PT: Não é assim, né. Nesse caso,
+ST: rev1
+
+@573 fala id=61 locutor=きりりん alinh=id
+JP: こっちの画像を使うべき
+EN: Kiririn「You're supposed to use this image here.」
+ES: 「Se supone que debes usar esta imagen de aquí.」
+PT: o certo é usar esta imagem aqui.
+ST: rev1
+
+@577 fala id=62 locutor=きりりん alinh=id
+JP: こんなふうに寄せて上げてる、高校生？
+EN: Kiririn「This type of "gathering and lifting" high school＿student?」
+PT: uma colegial que precisa juntar e levantar tudo desse jeito?
+NT: 寄せて上げる = juntar e levantar o busto (efeito de sutiã); Kiririn zomba do peito da Kuronyan.
+ST: rev1
+
+@578 fala id=63 locutor=きりりん alinh=id
+JP: それとも――
+EN: Kiririn「Or...」
+ES: 「O...」
+PT: Ou então—
+ST: rev1
+
+@582 fala id=64 locutor=きりりん alinh=id
+JP: こーんなに色気たっぷりの、中学生？
+EN: Kiririn「This type of middle school student with ample sex＿appeal?」
+PT: uma aluna do fundamental com tooodo esse charme?
+ST: rev1
+
+@583 fala id=141 locutor=くろにゃん alinh=id
+JP: ……悪意たっぷりのやり口ね
+EN: Kuronyan「...That's full of bad intentions.」
+ES: 「...Eso está lleno de malas intenciones.」
+PT: ......Que jeito mais maldoso de fazer as coisas.
+ST: rev1
+
+@584 fala id=65 locutor=きりりん alinh=id
+JP: うっさいな。――さ、どーなの？
+EN: Kiririn「Shut up. Well, how about it?」
+ES: 「Cállate. Bueno, qué dices?」
+PT: Cala a boca. —E aí, como é?
+ST: rev1
+
+@585 fala id=66 locutor=きりりん alinh=id
+JP: あんたの彼女は――中学生？　それとも、高校生？
+EN: Kiririn「Is your girlfriend a middle school student? Or is she＿a high school student?」
+PT: A sua namorada é... do fundamental? Ou do ensino médio?
+NT: L02 aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@603 fala id=67 locutor=きりりん alinh=id
+JP: へー、なるほどねー
+EN: Kiririn「Huh... I see.」
+ES: 「Huh... Ya veo.」
+PT: Hum, entendi～.
+ST: rev1
+
+@604 fala id=142 locutor=くろにゃん alinh=id
+JP: よくわかったわ
+EN: Kuronyan「I understood that well.」
+ES: 「Lo entendí perfectamente.」
+PT: Ficou bem claro.
+ST: rev1
+
+@606 fala id=68 locutor=きりりん alinh=id
+JP: じゃ、最後の質問
+EN: Kiririn「Then, onto the last question.」
+ES: 「Entonces, pasemos a la última pregunta.」
+PT: Então, a última pergunta.
+ST: rev1
+
+@613 fala id=69 locutor=きりりん alinh=id
+JP: あんたの彼女って――
+EN: Kiririn「Is your girlfriend...」
+ES: 「Es tu novia...」
+PT: A sua namorada é—
+ST: rev1
+
+@624 fala id=70 locutor=きりりん alinh=id
+JP: 妹？
+EN: Kiririn「a little sister?」
+ES: 「una hermanita menor?」
+PT: irmãzinha?
+NT: Kuronyan explica em @626 que '妹？' significa 'ela é irmã mais nova de alguém?'.
+ST: rev1
+
+@625 fala id=143 locutor=くろにゃん alinh=id
+JP: ……その聞き方だと危険な誤解をされてしまうわよ
+EN: Kuronyan「...That way of asking can lead to a dangerous＿misunderstanding.」
+PT: ......Perguntando desse jeito, vai dar margem a um mal-entendido perigoso.
+NT: L03 aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@626 fala id=144 locutor=くろにゃん alinh=id
+JP: 補足すると、いまの質問は『あなたの彼女には、兄か姉がいる？』という意味ね
+EN: Kuronyan「To clarify, she meant to ask "Does your girlfriend＿have an older brother or sister?"」
+PT: Explicando melhor, a pergunta quer dizer: "A sua namorada tem um irmão ou uma irmã mais velhos?"
+ST: rev1
+
+@643 fala id=145 locutor=くろにゃん alinh=id
+JP: さあ……どうかしら？
+EN: Kuronyan「Go on... How about it?」
+ES: 「Continúa... Qué me dices?」
+PT: Então... como é?
+ST: rev1
+
+@645 fala id=71 locutor=きりりん alinh=id
+JP: ……うん、わかった
+EN: Kiririn「...Yup, I got it.」
+ES: 「...Sip, entendido.」
+PT: ......Tá, entendi.
+ST: rev1
+
+@647 fala id=72 locutor=きりりん alinh=id
+JP: 最後の質問の答え――確かに受け取ったよ
+EN: Kiririn「The last question's answer... I have noted that down.」
+ES: 「La respuesta de la última pregunta... La he anotado.」
+PT: A resposta da última pergunta—tá anotadinha.
+ST: rev1
+
+@649 fala id=146 locutor=くろにゃん alinh=id
+JP: おめでとう……あなたにはこのレコードを授けましょう
+EN: Kuronyan「Congratulations... To you, I grant you these O.R.Es.」
+ES: 「Felicidades... A ti, te otorgo estos O.R.E.」
+PT: Parabéns... a você eu concedo estes Records.
+ST: rev1
+
+@670 fala id=147 locutor=くろにゃん alinh=id
+JP: 長々と付き合ってくれてありがとう
+EN: Kuronyan「Thank you for keeping us company.」
+ES: 「Gracias por acompañarnos.」
+PT: Obrigada por nos acompanhar por tanto tempo.
+ST: rev1
+
+@672 fala id=73 locutor=きりりん alinh=id
+JP: いってらっしゃい。超カワイイ彼女によろしくね
+EN: Kiririn「Take care. Send our regards to that super cute＿girlfriend!」
+PT: Boa viagem. Manda um oi pra sua namorada superfofa!
+ST: rev1
+
+@684 fala id=148 locutor=くろにゃん alinh=id
+JP: 長々と付き合ってくれてありがとう
+EN: Kuronyan「Thank you for keeping us company.」
+ES: 「Gracias por acompañarnos.」
+PT: Obrigada por nos acompanhar por tanto tempo.
+ST: rev1
+
+@686 fala id=74 locutor=きりりん alinh=id
+JP: いってらっしゃい。超カワイイ彼女によろしくね
+EN: Kiririn「Take care. Send our regards to that super cute＿girlfriend!」
+PT: Boa viagem. Manda um oi pra sua namorada superfofa!
+ST: rev1
+
+@705 fala id=75 locutor=きりりん alinh=id
+JP: え？　あんたの彼女って高校生なの？
+EN: Kiririn「Eh? Your girlfriend is a high school student?」
+ES: 「Eh? Tu novia es estudiante de preparatoria?」
+PT: Hã? A sua namorada é do ensino médio?
+ST: rev1
+
+@707 fala id=76 locutor=きりりん alinh=id
+JP: まっじでぇ～？　ありえないんですケドぉ
+EN: Kiririn「For real~? Unbelievable.」
+ES: 「En serio~? Increíble.」
+PT: Sériooo～? Não dá pra acreditar～.
+ST: rev1
+
+@713 fala id=77 locutor=きりりん alinh=id
+JP: つか、高校生とかもうババァじゃん
+EN: Kiririn「I mean, isn't a high school student already an old＿hag?」
+PT: Tipo, aluna do ensino médio já é praticamente uma velha, né?
+ST: rev1
+
+@719 fala id=149 locutor=くろにゃん alinh=id
+JP: ……言いたい放題言ってくれるわね。お子様の分際で
+EN: Kuronyan「Say as much as you like. You're just like a kid.」
+ES: 「Di cuanto quieras. Eres como una niña.」
+PT: ......Diz o que bem entende, não é? Justo uma criancinha.
+ST: rev1
+
+@725 fala id=78 locutor=きりりん alinh=id
+JP: 胸では勝ってる！
+EN: Kiririn「I win when it comes to breasts though!」
+ES: 「Aunque gano cuando se trata de pechos!」
+PT: Nos peitos eu ganho!
+ST: rev1
+
+@727 fala id=150 locutor=くろにゃん alinh=id
+JP: ……くっ……ああ言えばこう言う
+EN: Kuronyan「Kuh... You have a comeback for everything...」
+ES: 「Kuh... Tienes respuesta para todo...」
+PT: ......Ngh... Sempre tem uma resposta na ponta da língua.
+ST: rev1
+
+@729 fala id=79 locutor=きりりん alinh=id
+JP: まーとにかく、今回あんたに渡すレコードはコレね
+EN: Kiririn「Well... anyways, this time I'm giving you these O.R.Es.」
+ES: 「Bueno... en fin, esta vez soy yo quien te da estos O.R.E.」
+PT: Bom, enfim, os Records que eu vou te dar desta vez são estes.
+ST: rev1
+
+@758 fala id=80 locutor=きりりん alinh=id
+JP: 中学生の良さがわかんないなんて……あんたマジ人生損してるよ？
+EN: Kiririn「Not appreciating the good points of middle school＿students... You're really losing out on life, you know?」
+PT: Não entender o que as do fundamental têm de bom... você tá perdendo muito na vida, sério.
+ST: rev1
+
+@760 fala id=151 locutor=くろにゃん alinh=id
+JP: はいはい。負け惜しみはそのくらいにして、彼を送り出してあげましょう
+EN: Kuronyan「Yes, yes. Stop being a sore loser and let's send him＿out on his way.」
+PT: Tá, tá. Chega de choradeira de perdedora e vamos mandá-lo de volta.
+ST: rev1
+
+@768 fala id=81 locutor=きりりん alinh=id
+JP: さっさといっちゃえ！　このばかっ！
+EN: Kiririn「Just leave already! You idiot!」
+ES: 「Lárgate ya de una vez! Idiota!」
+PT: Vai logo de uma vez! Seu idiota!
+ST: rev1
+
+@774 fala id=152 locutor=くろにゃん alinh=id
+JP: 行ってらっしゃい。ほら……先輩？　そろそろ起きる時間よ？
+EN: Kuronyan「Take care. Hey... senpai? Isn't it about time to wake＿up?」
+PT: Boa viagem. Vamos... senpai? Já está na hora de acordar, sabia?
+ST: rev1
+
+@792 fala id=82 locutor=きりりん alinh=id
+JP: ん？　んんっ？
+EN: Kiririn「Hm? Huh?」
+ES: 「Hm? Eh?」
+PT: Hm? Hmmm?
+ST: rev1
+
+@795 fala id=83 locutor=きりりん alinh=id
+JP: あんたの彼女――中学生でも高校生でもないって……
+EN: Kiririn「Your girlfriend is neither a middle nor high school＿student...」
+PT: Quer dizer que a sua namorada... não é do fundamental nem do ensino médio...?
+NT: L01 aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@801 fala id=84 locutor=きりりん alinh=id
+JP: ちょ、ど、どどど、どういうこと！？
+EN: Kiririn「Wait, w-w-w-what do you mean?」
+ES: 「Espera, q-q-q-qué quieres decir?」
+PT: Pe-peraí, c-c-c-como assim?!
+ST: rev1
+
+@804 fala id=153 locutor=くろにゃん alinh=id
+JP: ……しょ
+EN: Kuronyan「Ele...」
+ES: 「Ele...」
+PT: ......Pri...
+NT: Gagueira em 小学生 (shou-gakusei): recriada em 'pri-' de 'primário'.
+ST: rev1
+
+@810 fala id=154 locutor=くろにゃん alinh=id
+JP: しょしょしょ……小学生、ですって……？
+EN: Kuronyan「Y-Y-You mean... an elementary school student...?」
+ES: 「Y-Y-Y-Quieres decir... una estudiante de primaria...?」
+PT: Pr-pr-pri... do primário, foi isso...?
+ST: rev1
+
+@812 fala id=85 locutor=きりりん alinh=id
+JP: あんた小学生と付き合ってんの！？
+EN: Kiririn「You're actually dating an elementary school＿student?!」
+PT: Você tá namorando uma menina do primário?!
+ST: rev1
+
+@814 fala id=155 locutor=くろにゃん alinh=id
+JP: ……あなたって最低のクズね……
+EN: Kuronyan「You're the worst kind of scum...」
+ES: 「Eres la peor clase de escoria...」
+PT: ......Você é o pior tipo de lixo...
+ST: rev1
+
+@816 fala id=86 locutor=きりりん alinh=id
+JP: 変態変態変態！　さっさとどこへでもいけ――っ！
+EN: Kiririn「Pervert pervert pervert! Just get out of here＿already----!」
+PT: Pervertido, pervertido, pervertido! Some daqui, vai pra onde quiser—!
+ST: rev1
+
+@831 fala id=156 locutor=くろにゃん alinh=id
+JP: …………少し考えてみたのだけど
+EN: Kuronyan「...I've given it some thought.」
+ES: 「...Lo he pensado bien.」
+PT: ......Pensei um pouco no assunto.
+ST: rev1
+
+@833 fala id=157 locutor=くろにゃん alinh=id
+JP: その条件に一致するレコードが一つだけあるわ
+EN: Kuronyan「There's only one O.R.E that matches these criteria.」
+ES: 「Solo hay un O.R.E que cumple con estos criterios.」
+PT: Existe um único Record que bate com essas condições.
+ST: rev1
+
+@839 fala id=87 locutor=きりりん alinh=id
+JP: マジで？　あったっけ？　そんなの？
+EN: Kiririn「Seriously? Does it exist? Something like that?」
+ES: 「En serio? Existe? Algo así?」
+PT: Sério? Tinha isso? Uma coisa dessas?
+ST: rev1
+
+@841 fala id=159 locutor=くろにゃん alinh=id
+JP: ええ……
+EN: Kuronyan「Yes...」
+ES: 「Sí...」
+PT: Sim...
+ST: rev1
+
+@847 fala id=160 locutor=くろにゃん alinh=id
+JP: というわけで。今回あなたに渡すレコードは……これよ
+EN: Kuronyan「In this case, the O.R.E I'm handing to you is... this.」
+ES: 「En ese caso, el O.R.E que te entrego es... este.」
+PT: Sendo assim, o Record que vou te dar desta vez é... este.
+ST: rev1
+
+@862 fala id=88 locutor=きりりん alinh=id
+JP: え？　意味わかんないんだけど？　なんでコレで条件を満たすわけ？
+EN: Kiririn「Eh? I don't get it? How does this match the＿criteria?」
+PT: Hã? Não entendi nada. Por que isso aí cumpre as condições?
+ST: rev1
+
+@864 fala id=161 locutor=くろにゃん alinh=id
+JP: それはもちろん――この後のお楽しみ
+EN: Kuronyan「That is of course... something to be found out＿afterward.」
+PT: Isso, é claro—fica de surpresa para depois.
+ST: rev1
+
+@866 fala id=162 locutor=くろにゃん alinh=id
+JP: さ……そろそろ時間よ。あなたの世界へお帰りなさい？
+EN: Kuronyan「Well... it's almost time. Please return to your world.」
+ES: 「Bueno... ya casi es hora. Por favor regresa a tu mundo.」
+PT: Bem... já está na hora. Volte para o seu mundo, sim?
+ST: rev1
+
+@868 fala id=89 locutor=きりりん alinh=id
+JP: えー？　マジわかんないんだけど――――
+EN: Kiririn「Eh-? I really don't understand thou-」
+ES: 「Eh-? Es que de verdad no entend-」
+PT: Hããã? Sério, eu não tô entendendo nad—
+ST: rev1
+
+@906 fala id=163 locutor=京介 alinh=id
+JP: ……ふあ
+EN: Kyousuke「...*yawn*」
+ES: 「...*bostezo*」
+PT: ......Uaaah
+ST: rev1
+
+@907 fala id=164 locutor=京介 alinh=id
+JP: なんか、とんでもねー夢を見た気がする
+EN: Kyousuke「It feels like I just had an outrageous dream.」
+ES: 「Se siente como si acabara＿de tener un sueño extravagante.」
+PT: Sei lá, acho que tive um sonho absurdo.
+ST: rev1
+
+@908 narracao alinh=seq
+JP: 俺の名前は高坂京介。ごく平凡な学生である。
+EN: My name is Kousaka Kyousuke. An ordinary student.
+ES: Mi nombre es Kousaka Kyousuke. Un estudiante ordinario.
+PT: Meu nome é Kousaka Kyousuke. Um estudante comum e corriqueiro.
+ST: rev1
+
+@909 narracao alinh=seq
+JP: ――なんて、こんな自己紹介は要らないかもな。
+EN: ...Just kidding, there's probably no need for this＿self-introduction.
+PT: —Bom, talvez esse tipo de apresentação nem seja necessário.
+ST: rev1
+
+@910 narracao alinh=seq
+JP: 外はクソ暑い真夏日だ。
+EN: It's way too hot outside.
+ES: Hace muchísimo calor afuera.
+PT: Lá fora, um dia de pleno verão, quente pra caramba.
+ST: rev1
+
+@911 narracao alinh=seq
+JP: 今日も俺は、いつもどーりの夏休みを満喫していた。
+EN: Today, I will be fully enjoying my summer vacation,＿like usual.
+PT: Hoje, como sempre, eu aproveitava as férias de verão.
+NT: L05 aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@913 narracao alinh=seq
+JP: さーて、夏コミも終わったことだし……
+EN: Well then, Summer Comiket ended already, so...
+ES: Bueno, ya terminó el Comiket de verano, así que...
+PT: Bom, já que o Comiket de Verão acabou...
+ST: rev1
+
+@914 fala id=170 locutor=京介 alinh=id
+JP: 今日はどーすっかな
+EN: Kyousuke「What should I do today?」
+ES: 「Qué debería hacer hoy?」
+PT: O que eu faço hoje?
+ST: rev1
+
+@916 narracao alinh=seq
+JP: 桐乃を誘うか？
+EN: Ask Kirino out?
+ES: Invitar a salir a Kirino?
+PT: Chamo a Kirino?
+NT: L07a aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@917 fala locutor=京介 alinh=seq
+JP: ………………
+EN: Kyousuke「..................」
+ES: 「..................」
+PT: ..................
+ST: rev1
+
+@918 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「............」
+ES: 「............」
+PT: ............
+ST: rev1
+
+@919 fala locutor=京介 alinh=seq
+JP: ……
+EN: Kyousuke「......」
+ES: 「......」
+PT: ......
+ST: rev1
+
+@921 narracao alinh=seq
+JP: 黒猫を誘うか？
+EN: Ask Kuroneko out?
+ES: Invitar a salir a Kuroneko?
+PT: Chamo a Kuroneko?
+NT: L07b aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@922 fala locutor=京介 alinh=seq
+JP: ………………
+EN: Kyousuke「..................」
+ES: 「..................」
+PT: ..................
+ST: rev1
+
+@923 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「............」
+ES: 「............」
+PT: ............
+ST: rev1
+
+@924 fala locutor=京介 alinh=seq
+JP: ……
+EN: Kyousuke「......」
+ES: 「......」
+PT: ......
+ST: rev1
+
+@926 narracao alinh=seq
+JP: 沙織を誘うか？
+EN: Ask Saori out?
+ES: Invitar a salir a Saori?
+PT: Chamo a Saori?
+NT: L07c aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@927 fala locutor=京介 alinh=seq
+JP: ………………
+EN: Kyousuke「..................」
+ES: 「..................」
+PT: ..................
+ST: rev1
+
+@928 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「............」
+ES: 「............」
+PT: ............
+ST: rev1
+
+@929 fala locutor=京介 alinh=seq
+JP: ……
+EN: Kyousuke「......」
+ES: 「......」
+PT: ......
+ST: rev1
+
+@931 narracao alinh=seq
+JP: 麻奈実を誘うか？
+EN: Ask Manami out?
+ES: Invitar a salir a Manami?
+PT: Chamo a Manami?
+NT: L07d aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@932 fala locutor=京介 alinh=seq
+JP: ………………
+EN: Kyousuke「..................」
+ES: 「..................」
+PT: ..................
+ST: rev1
+
+@933 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「............」
+ES: 「............」
+PT: ............
+ST: rev1
+
+@934 fala locutor=京介 alinh=seq
+JP: ……
+EN: Kyousuke「......」
+ES: 「......」
+PT: ......
+ST: rev1
+
+@936 narracao alinh=seq
+JP: あやせを誘うか？
+EN: Ask Ayase out?
+ES: Invitar a salir a Ayase?
+PT: Chamo a Ayase?
+NT: L07e aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@937 fala locutor=京介 alinh=seq
+JP: ………………
+EN: Kyousuke「..................」
+ES: 「..................」
+PT: ..................
+ST: rev1
+
+@938 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「............」
+ES: 「............」
+PT: ............
+ST: rev1
+
+@939 fala locutor=京介 alinh=seq
+JP: ……
+EN: Kyousuke「......」
+ES: 「......」
+PT: ......
+ST: rev1
+
+@941 narracao alinh=seq
+JP: 加奈子を誘うか？
+EN: Ask Kanako out?
+ES: Invitar a salir a Kanako?
+PT: Chamo a Kanako?
+NT: L07f aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@942 fala locutor=京介 alinh=seq
+JP: ………………
+EN: Kyousuke「..................」
+ES: 「..................」
+PT: ..................
+ST: rev1
+
+@943 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「............」
+ES: 「............」
+PT: ............
+ST: rev1
+
+@944 fala locutor=京介 alinh=seq
+JP: ……
+EN: Kyousuke「......」
+ES: 「......」
+PT: ......
+ST: rev1
+
+@946 narracao alinh=seq
+JP: ゲー研にでも行くか？
+EN: Go to the Games Research Club?
+ES: Ir al Club de Investigación de Videojuegos?
+PT: Ou dou uma passada no clube de games?
+ST: rev1
+
+@947 fala locutor=京介 alinh=seq
+JP: ………………
+EN: Kyousuke「..................」
+ES: 「..................」
+PT: ..................
+ST: rev1
+
+@948 fala locutor=京介 alinh=seq
+JP: …………
+EN: Kyousuke「............」
+ES: 「............」
+PT: ............
+ST: rev1
+
+@949 fala locutor=京介 alinh=seq
+JP: ……
+EN: Kyousuke「......」
+ES: 「......」
+PT: ......
+ST: rev1
+
+@950 narracao alinh=seq
+JP: いや、やっぱり……。
+EN: Hmm, I guess...
+ES: Hmm, supongo que...
+PT: Não, pensando bem...
+ST: rev1
+
+@952 fala id=179 locutor=京介 alinh=id
+JP: ……桐乃を誘ってみるか
+EN: Kyousuke「......Let's ask Kirino out.」
+ES: 「......Voy a invitar a Kirino a salir.」
+PT: ......Acho que vou chamar a Kirino.
+NT: L08a aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@972 fala id=180 locutor=京介 alinh=id
+JP: ……黒猫を誘ってみるか
+EN: Kyousuke「......Let's ask Kuroneko out.」
+ES: 「......Voy a invitar a Kuroneko a salir.」
+PT: ......Acho que vou chamar a Kuroneko.
+NT: L08b aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@992 fala id=181 locutor=京介 alinh=id
+JP: ……沙織を誘ってみるか
+EN: Kyousuke「......Let's ask Saori out.」
+ES: 「......Voy a invitar a Saori a salir.」
+PT: ......Acho que vou chamar a Saori.
+NT: L08c aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@1012 fala id=182 locutor=京介 alinh=id
+JP: ……麻奈実を誘ってみるか
+EN: Kyousuke「......Let's ask Manami out.」
+ES: 「......Voy a invitar a Manami a salir.」
+PT: ......Acho que vou chamar a Manami.
+NT: L08d aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@1032 fala id=183 locutor=京介 alinh=id
+JP: ……あやせを誘ってみるか
+EN: Kyousuke「......Let's ask Ayase out.」
+ES: 「......Voy a invitar a Ayase a salir.」
+PT: ......Acho que vou chamar a Ayase.
+NT: L08e aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@1052 fala id=184 locutor=京介 alinh=id
+JP: ……加奈子を誘ってみるか
+EN: Kyousuke「......Let's ask Kanako out.」
+ES: 「......Voy a invitar a Kanako a salir.」
+PT: ......Acho que vou chamar a Kanako.
+NT: L08f aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@1072 fala id=185 locutor=京介 alinh=id
+JP: ……たまにはゲー研に顔でも出すか
+EN: Kyousuke「......I should visit the Games Research Club every＿now and then.」
+PT: ......Acho que vou dar as caras no clube de games, pra variar.
+ST: rev1
+
+@1092 fala id=186 locutor=京介 alinh=id
+JP: まぁ、誰も誘わなくていいか……
+EN: Kyousuke「Well, let's not ask anyone out...」
+ES: 「Bueno, mejor no invito a nadie a salir...」
+PT: Bom, não preciso chamar ninguém...
+ST: rev1
+
+@1093 narracao alinh=seq
+JP: 暇だから本屋にでも行ってみよう。
+EN: I got some spare time, let's go to the bookstore.
+ES: Tengo algo de tiempo libre, vayamos a la librería.
+PT: Como não tenho nada pra fazer, vou dar uma passada na livraria.
+ST: rev1
+
+@1105 narracao alinh=seq
+JP: 本屋に来てみたが、特にめぼしい本はなかった。＿ま、気分転換にはなったし、そろそろ帰って勉強でもするか。
+EN: Although I've arrived at the bookstore, I wasn't＿looking for anything in particular. Well, it's a change＿of pace, back to studying now.
+PT: Fui à livraria, mas não achei nenhum livro interessante. Bom, pelo menos deu pra espairecer. Acho que já vou pra casa estudar um pouco.
+NT: O ＿ do JP saiu: a quebra fica com o construtor.
+ST: rev1
+
+@1106 narracao alinh=seq
+JP: しかし。
+EN: However.
+ES: Sin embargo.
+PT: Porém.
+ST: rev1
+
+@1108 fala id=0 locutor=？？？ alinh=id
+JP: 高坂くん！
+EN: ???「Kousaka-kun!」
+ES: 「Kousaka-kun!」
+PT: Kousaka-kun!
+ST: rev1
+
+@1109 narracao alinh=seq
+JP: そこで俺は、思わぬ相手と出くわしたのであった――。
+EN: That's when I came across unexpected company...
+ES: Fue entonces cuando me topé con una compañía inesperada...
+PT: E foi aí que eu dei de cara com alguém que não esperava—.
+ST: rev1

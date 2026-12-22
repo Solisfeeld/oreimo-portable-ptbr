@@ -1,0 +1,1105 @@
+# CENA DSAO_0058T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・作戦実行の成否報告でござる
+EN: Saori Route ・ Plan Execution Report
+HB: Rota Saori ・ Relatório de Execução do Plano
+ES: Ruta de Saori · Informe De Ejecución Del Plan
+PT: Rota Saori · Do relatório sobre o resultado da operação
+NT: reaproveitado de DSAO_0045A@1
+ST: ok
+
+@31 fala id=13296 locutor=京介 alinh=id
+JP: だったら、沙織が真性オタであることをわからせてやりゃいい
+EN: Kyousuke「If that's the case, you should tell him that being an＿otaku is just who you are.」
+HB: Kyousuke「Se for esse o caso, você deve dizer a ele que ser＿um otaku é exatamente quem você é.」
+ES: 「Si ese es el caso, deberías decirle que ser otaku es justo＿quien eres.」
+PT: Então é só fazer ele entender que a Saori é otaku de raiz.
+ST: ok
+
+@32 fala id=13297 locutor=京介 alinh=id
+JP: そうすりゃ、向こうから婚約を撤回してくるはずだ
+EN: Kyousuke「If he has a problem, then he will pull out of the＿engagement.」
+HB: Kyousuke「Se ele tiver um problema, ele desistirá do＿noivado.」
+ES: 「Si él tiene un problema, entonces se retirará＿del compromiso.」
+PT: Assim, ele mesmo vai desistir do noivado.
+ST: ok
+
+@35 fala id=17579 locutor=沙織 alinh=id
+JP: 拙者を真性オタだと……？
+EN: Saori「Being an otaku is just who I am...?」
+HB: Saori「Ser um otaku é apenas quem eu sou...?」
+ES: 「¿Ser otaku es justo quien soy...?」
+PT: Que esta humilde pessoa é otaku de raiz...?
+ST: ok
+
+@38 fala id=17580 locutor=沙織 alinh=id
+JP: 確かに拙者は真性オタクですし、向こうにはまだ『ただのアニメ好き』程度にしか、思われていない節はありますが……
+EN: Saori「There's no doubt this is who I am, and there are＿people who think we "just like anime."」
+HB: Saori「Não há dúvida de que sou assim, e há pessoas que＿pensam que "só gostamos de anime".」
+ES: 「No hay duda de que esto es quien soy, y hay personas＿que piensan que «solo nos gusta el anime».」
+PT: De fato, esta humilde pessoa é otaku de raiz, e há indícios de que ele ainda a vê apenas como "alguém que gosta de anime", mas...
+NT: EN errou o sentido ('there are people who think we just like anime'); JP: o noivo ainda a vê como 'alguém que só gosta de anime'.
+ST: ok
+
+@42 fala id=17581 locutor=沙織 alinh=id
+JP: しかし、それがはたして上手くいくかは……
+EN: Saori「However, I don't know if it'll be that easy...」
+HB: Saori「Mas não sei se será tão fácil...」
+ES: 「Sin embargo, no sé si será tan fácil...」
+PT: Porém, se isso vai mesmo dar certo...
+ST: ok
+
+@43 fala id=13298 locutor=京介 alinh=id
+JP: おまえのためにも、婚約者のためにも、二人が一緒になることは間違いだってはっきりさせるべきだ
+EN: Kyousuke「For both you and your fiance's sake, you have to＿make sure he knows that you two getting together＿is a mistake.」
+HB: Kyousuke「Para você e para o bem de seu noivo, você deve＿garantir que ele saiba que vocês dois ficarem＿juntos é um erro.」
+ES: 「Por el bien de ti y de tu prometido, tienes que asegurarte＿de que él sepa que el que ustedes dos se junten es un error.」
+PT: Pelo seu bem e pelo bem do noivo, você tem que deixar claro que é um erro vocês dois ficarem juntos.
+ST: ok
+
+@47 fala id=17582 locutor=沙織 alinh=id
+JP: 婚約者のため……
+EN: Saori「For my fiance's sake...」
+HB: Saori「Pelo bem do meu noivo...」
+ES: 「Por el bien de mi prometido...」
+PT: Pelo bem do noivo...
+ST: ok
+
+@48 fala id=13299 locutor=京介 alinh=id
+JP: そうだ。嘘で固めた自分を婚約者に見せて、それでお互い幸せになれるとでも思ってんのかよ
+EN: Kyousuke「Yes. You think you both can truly be happy if you＿base your marriage on a lie?」
+HB: Kyousuke「Sim. Você acha que ambos podem ser realmente＿felizes se basearem seu casamento em uma mentira?」
+ES: 「Sí. ¿Crees que ambos pueden ser realmente felices si basan＿su matrimonio en una mentira?」
+PT: Isso. Você acha que, mostrando ao noivo uma versão de si mesma feita de mentiras, os dois vão ser felizes?
+ST: ok
+
+@52 fala id=17583 locutor=沙織 alinh=id
+JP: それは……そのとおりなのでござるが……
+EN: Saori「That is... certainly correct.」
+HB: Saori「Isso é... certamente correto.」
+ES: 「Eso es... ciertamente correcto.」
+PT: Isso... é exatamente assim, mas...
+ST: ok
+
+@56 fala id=17584 locutor=沙織 alinh=id
+JP: でも、それでは両親を裏切るようで……
+EN: Saori「But, that would mean betraying my parents.」
+HB: Saori「Mas, isso significaria trair meus pais.」
+ES: 「Pero, eso significaría traicionar a mis padres.」
+PT: mas assim parece que estou traindo os meus pais...
+ST: ok
+
+@59 fala id=13300 locutor=京介 alinh=id
+JP: 両親がどうした！？　これはおまえ自身の問題だろ？　両親の問題じゃねー！！
+EN: Kyousuke「Your parents!? This is your problem, right? Not＿your parent's problem!」
+HB: Kyousuke「Seus pais!? Este é o seu problema, certo?＿Não é problema dos seus pais!」
+ES: 「¡¿Tus padres?! ¡Este es tu problema, no el problema de tus＿padres!」
+PT: E daí os seus pais!? Isso é problema seu, não é? Não é problema dos seus pais!!
+ST: ok
+
+@63 fala id=17585 locutor=沙織 alinh=id
+JP: …………！
+EN: Saori「...!」
+HB: Saori「...!」
+ES: 「...!」
+PT: ............!
+ST: ok
+
+@64 fala id=13301 locutor=京介 alinh=id
+JP: おまえはどうしたいんだ？　なにを考えてるんだ？
+EN: Kyousuke「What do you want to do? What are you thinking?」
+HB: Kyousuke「O que você quer fazer? O que você está pensando?」
+ES: 「¿Qué quieres hacer? ¿Qué estás pensando?」
+PT: O que você quer fazer? O que você tá pensando?
+ST: ok
+
+@65 fala id=13302 locutor=京介 alinh=id
+JP: 両親じゃ無くて、おまえがどうしたいのか決めろ。親が大切なら、親の意見に委ねるな！　自分で考えろよ！
+EN: Kyousuke「What do '''you''' want to do? Not your parents... Don't＿just blindly follow what your parents say! Think for＿yourself!」
+HB: Kyousuke「O que você quer fazer? Não seus pais... Não siga＿cegamente o que seus pais dizem! Pense por você＿mesmo!」
+ES: 「¿Qué quieres hacer tú? No tus padres... ¡No sigas a ciegas＿lo que tus padres dicen! ¡Piensa por ti misma!」
+PT: Não os seus pais: decide você o que quer fazer. Se os seus pais são importantes, não joga a decisão na mão deles! Pensa por conta própria!
+ST: ok
+
+@72 fala id=17586 locutor=沙織 alinh=id
+JP: 拙者は、両親に養ってもらっている子どもでござる
+EN: Saori「I am being supported by my parents.」
+HB: Saori「Estou sendo sustentada pelos meus pais.」
+ES: 「Estoy siendo apoyada por mis padres.」
+PT: Esta humilde pessoa é uma filha sustentada pelos pais.
+ST: ok
+
+@76 fala id=17587 locutor=沙織 alinh=id
+JP: それなのに、両親に逆らうなんて……。ただ、ワガママを言っているだけの気がしますぞ
+EN: Saori「Despite that, to disobey them... I feel that is just＿being selfish.」
+HB: Saori「Apesar disso, desobedecê-los... Acho que isso é＿apenas ser egoísta.」
+ES: 「A pesar de eso, desobedecerles... Siento que eso es solo ser＿egoísta.」
+PT: E, mesmo assim, desobedecer aos pais... Sinto que estaria só fazendo um capricho.
+ST: ok
+
+@77 fala id=13303 locutor=京介 alinh=id
+JP: ……沙織は親のこと、大事に思ってるんだな
+EN: Kyousuke「...You really care about your parents.」
+HB: Kyousuke「...Você realmente se preocupa com seus pais.」
+ES: 「...Realmente te importan tus padres.」
+PT: ......A Saori se importa mesmo com os pais, né.
+ST: ok
+
+@81 fala id=17588 locutor=沙織 alinh=id
+JP: ええ。かけがえのない、家族でござるから
+EN: Saori「I do. My family is irreplaceable.」
+HB: Saori「Eu me preocupo. Minha família é insubstituível.」
+ES: 「Sí. Mi familia es irremplazable.」
+PT: Sim. São a minha família, insubstituível.
+ST: ok
+
+@82 fala id=13304 locutor=京介 alinh=id
+JP: でも、本当にそれでいいと思ってるのか？
+EN: Kyousuke「But are you really okay like this?」
+HB: Kyousuke「Mas você está realmente bem assim?」
+ES: 「Pero, ¿estás realmente bien así?」
+PT: Mas você acha mesmo que tá bom assim?
+ST: ok
+
+@85 fala id=13305 locutor=京介 alinh=id
+JP: それじゃ前に進まないだろ？
+EN: Kyousuke「You can't move forward like this.」
+HB: Kyousuke「Você não pode seguir em frente assim.」
+ES: 「No puedes avanzar así.」
+PT: Assim você não sai do lugar, né?
+ST: ok
+
+@86 fala id=13306 locutor=京介 alinh=id
+JP: 本音ぶち撒けるつもりでさ、少し楽になろうぜ？
+EN: Kyousuke「Won't saying what you really think make things a lot＿easier for you?」
+HB: Kyousuke「Dizer o que você realmente pensa não vai tornar as＿coisas muito mais fáceis para você?」
+ES: 「¿No hará que las cosas sean mucho más fáciles para ti＿si dices lo que realmente piensas?」
+PT: Pensa em botar pra fora o que sente de verdade e fica um pouco mais leve, vai?
+ST: ok
+
+@87 fala id=13307 locutor=京介 alinh=id
+JP: じゃないと、おまえの方が先にまいっちまう
+EN: Kyousuke「If you don't, you'll never get anywhere.」
+HB: Kyousuke「Se não você nunca chegará a lugar algum.」
+ES: 「Si no lo haces, nunca llegarás a ninguna parte.」
+PT: Senão, você é que vai acabar desmoronando primeiro.
+ST: ok
+
+@91 fala id=17589 locutor=沙織 alinh=id
+JP: 京介氏のおっしゃることも、もっともでありますな
+EN: Saori「It is exactly as you say.」
+HB: Saori「É exatamente como você diz.」
+ES: 「Es exactamente como dices.」
+PT: O que Kyousuke-shi diz também faz todo o sentido.
+ST: ok
+
+@96 fala id=17590 locutor=沙織 alinh=id
+JP: しかし……拙者はこの先、どんな顔をすればいいやら……
+EN: Saori「However, how should I face them...?」
+HB: Saori「No entanto, como devo enfrentá-los...?」
+ES: 「Sin embargo, ¿cómo debería enfrentarlos...?」
+PT: Porém... com que cara esta humilde pessoa vai encará-los daqui pra frente...
+ST: ok
+
+@99 fala id=13308 locutor=京介 alinh=id
+JP: そのときはそのときだ！
+EN: Kyousuke「You can figure that out then and there!」
+HB: Kyousuke「Você pode descobrir isso então e aí!」
+ES: 「¡Puedes resolverlo ahí mismo!」
+PT: Aí a gente vê na hora!
+ST: ok
+
+@100 fala id=13309 locutor=京介 alinh=id
+JP: もしおまえが勘当されるようなことがありゃ、俺ん家の家族になりゃいい
+EN: Kyousuke「If your parents disown you, then you can join my＿family.」
+HB: Kyousuke「Se seus pais recusarem, então você pode se juntar à＿minha família.」
+ES: 「Si tus padres te desheredan, entonces puedes unirte a＿mi familia.」
+PT: Se você acabar sendo deserdada, é só virar da minha família.
+ST: ok
+
+@105 fala id=17591 locutor=沙織 alinh=id
+JP: きょ、京介氏……！？
+EN: Saori「Ky-Kyousuke-shi!?」
+HB: Saori「Ky-Kyousuke-shi!?」
+ES: 「¡¿Ky-Kyousuke-shi?!」
+PT: Kyo-Kyousuke-shi...!?
+ST: ok
+
+@107 fala id=13310 locutor=京介 alinh=id
+JP: 親父は頑固だけど、話せばわかるし……
+EN: Kyousuke「My father is a bit stubborn but, if I talk to him, I'm＿sure he'll understand...」
+HB: Kyousuke「Meu pai é meio teimoso mas, se eu falar com ele,＿tenho certeza que ele vai entender...」
+ES: 「Mi padre es un poco terco pero, si hablo con él, estoy＿seguro de que entenderá...」
+PT: O meu pai é cabeça-dura, mas, conversando, ele entende...
+ST: ok
+
+@108 fala id=13311 locutor=京介 alinh=id
+JP: 桐乃だって、お袋だって、喜ぶに決まってる！
+EN: Kyousuke「Kirino and my mother will gladly take you in!」
+HB: Kyousuke「Kirino e minha mãe ficarão felizes em recebê-la!」
+ES: 「¡Kirino y mi madre te recibirán con gusto!」
+PT: e a Kirino e a minha mãe, com certeza, vão adorar!
+ST: ok
+
+@109 fala id=13312 locutor=京介 alinh=id
+JP: おまえ一人我が家で養うことぐらい、屁でもねえぜ
+EN: Kyousuke「Supporting you is no problem.」
+HB: Kyousuke「Apoiar você não é problema.」
+ES: 「Apoyarte no es ningún problema.」
+PT: Sustentar você lá em casa não é nada de mais.
+ST: ok
+
+@115 fala id=17592 locutor=沙織 alinh=id
+JP: ああ、なんだ……そういうことでござるか……
+EN: Saori「Ah... That's what you meant...」
+HB: Saori「Ah... Foi isso que você quis dizer...」
+ES: 「Ah... Eso es lo que querías decir...」
+PT: Ah, então... era nesse sentido...
+ST: ok
+
+@119 fala id=17593 locutor=沙織 alinh=id
+JP: 拙者はてっきり、京介氏が拙者を《娶：めと》ろうと企てているのかと──
+EN: Saori「I was certain that you were thinking of marrying＿me.」
+HB: Saori「Eu tinha certeza de que você estava pensando em se＿casar comigo.」
+ES: 「Estaba segura de que estabas pensando en casarte＿conmigo.」
+PT: Esta humilde pessoa pensou, com toda a certeza, que Kyousuke-shi estava tramando tomá-la como esposa—
+NT: 娶る = tomar como esposa.
+ST: ok
+
+@120 fala id=13313 locutor=京介 alinh=id
+JP: へ？
+EN: Kyousuke「Eh?」
+HB: Kyousuke「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@126 fala id=17594 locutor=沙織 alinh=id
+JP: いやいや、なんでもないでござるよ！
+EN: Saori「Ah, nothing!」
+HB: Saori「Ah, nada!」
+ES: 「¡Ah, nada!」
+PT: Não, não, não é nada!
+ST: ok
+
+@130 fala id=17595 locutor=沙織 alinh=id
+JP: それにしても……京介氏の言葉には、魔法の付属効果でもあるのでござろうか？
+EN: Saori「Even so... do your words have some sort of magic＿effect attached?」
+HB: Saori「Mesmo assim... suas palavras têm algum tipo de＿efeito mágico?」
+ES: 「Aun así... ¿tus palabras tienen algún tipo de efecto mágico＿adjunto?」
+PT: Mesmo assim... será que as palavras de Kyousuke-shi têm algum efeito mágico adicional?
+ST: ok
+
+@135 fala id=17596 locutor=沙織 alinh=id
+JP: 励まされているうちに、少しだけ元気を取り戻せた気がしますぞ
+EN: Saori「Just your encouragement has made me feel much＿better.」
+HB: Saori「Apenas o seu encorajamento me fez sentir muito＿melhor.」
+ES: 「Solo tu ánimo me ha hecho sentir mucho mejor.」
+PT: Enquanto me encorajava, sinto que recuperei um pouco o ânimo.
+ST: ok
+
+@140 fala id=13314 locutor=京介 alinh=id
+JP: 沙織……
+EN: Kyousuke「Saori...」
+HB: Kyousuke「Saori...」
+ES: 「Saori...」
+PT: Saori...
+NT: reaproveitado de DSAO_0045A@294
+ST: ok
+
+@144 fala id=17597 locutor=沙織 alinh=id
+JP: 『笑えばいいと思うよ』でござるか？
+EN: Saori「"You should smile" is what you mean, right?」
+HB: Saori「"Você deveria sorrir" é o que você quer dizer,＿certo?」
+ES: 「«Deberías sonreír» es lo que quieres decir, ¿verdad?」
+PT: "Acho que você deveria sorrir", é isso?
+NT: 笑えばいいと思うよ = fala de Evangelion.
+ST: ok
+
+@145 fala id=13315 locutor=京介 alinh=id
+JP: くうっ！？　さすが鉄板なネタじゃ通用しねーか……！
+EN: Kyousuke「Huh!?  As expected, that joke isn't used often...」
+HB: Kyousuke「Huh!? Como era de se esperar, essa piada não é＿usada com frequência...」
+ES: 「¡¿Huh?! Como era de esperarse, esa broma no se usa＿a menudo...」
+PT: Ngh!? Como esperado, com uma piada clássica dessas não cola...!
+ST: ok
+
+@149 fala id=17598 locutor=沙織 alinh=id
+JP: フフ……京介氏もまだまだ、だね？
+EN: Saori「Fufu... You still have a ways to go.」
+HB: Saori「Fufu... Você ainda tem um caminho a percorrer.」
+ES: 「Fufu... Aún te queda camino por recorrer.」
+PT: Fufu... Kyousuke-shi ainda tem muito a aprender, né?
+NT: まだまだ、だね = bordão de Echizen Ryoma (Prince of Tennis).
+ST: ok
+
+@154 fala id=17599 locutor=沙織 alinh=id
+JP: ですが、その心意気はよしですぞ！
+EN: Saori「But you do have spirit!」
+HB: Saori「Mas você tem espírito!」
+ES: 「¡Pero sí tienes espíritu!」
+PT: Porém, o espírito é louvável!
+ST: ok
+
+@155 fala id=13316 locutor=京介 alinh=id
+JP: あ、ありがとよ……
+EN: Kyousuke「T-Thanks...」
+HB: Kyousuke「O-Obrigada...」
+ES: 「G-Gracias...」
+PT: V-valeu...
+ST: ok
+
+@156 fala id=13317 locutor=京介 alinh=id
+JP: でも、俺の心意気が評価されたように、おまえの勇気も評価されるときなんじゃねーの？
+EN: Kyousuke「But, as you valued my spirit, don't you have to value＿your own courage?」
+HB: Kyousuke「Mas, como você valorizou meu espírito, você não＿tem que valorizar sua própria coragem?」
+ES: 「Pero, ya que valoraste mi espíritu, ¿no tienes que valorar＿tu propio coraje?」
+PT: Mas, assim como o meu espírito foi reconhecido, não tá na hora de a sua coragem ser reconhecida também?
+ST: ok
+
+@163 fala id=17600 locutor=沙織 alinh=id
+JP: しかし、それでも……拙者には踏ん切りがつきません
+EN: Saori「But, even then... I still cannot make a decision.」
+HB: Saori「Mas, mesmo assim... ainda não consigo tomar uma＿decisão.」
+ES: 「Pero, incluso entonces... todavía no puedo tomar＿una decisión.」
+PT: Porém, mesmo assim... esta humilde pessoa não consegue se decidir.
+ST: ok
+
+@167 fala id=17601 locutor=沙織 alinh=id
+JP: 両親の期待を裏切って、嫌われてしまったら……？
+EN: Saori「What if my parents hate me for betraying their＿expectations...?」
+HB: Saori「E se meus pais me odiarem por trair suas＿expectativas...?」
+ES: 「¿Qué pasa si mis padres me odian por traicionar sus＿expectativas...?」
+PT: E se eu trair as expectativas dos meus pais e eles passarem a me odiar...?
+ST: ok
+
+@171 fala id=17602 locutor=沙織 alinh=id
+JP: 趣味は、また新しく見つけることができます。しかし、拙者にとっての両親は、両親だけでござる
+EN: Saori「One can get a new hobby, but one cannot get new＿parents.」
+HB: Saori「Pode-se conseguir um novo hobby, mas não se pode＿conseguir novos pais.」
+ES: 「Uno puede conseguir un nuevo hobby, pero uno no puede＿conseguir nuevos padres.」
+PT: Um hobby, dá para encontrar outro. Porém, para esta humilde pessoa, os pais são só aqueles.
+ST: ok
+
+@177 fala id=17603 locutor=沙織 alinh=id
+JP: 嫌われて、『おまえみたいな子どもはいらない』と言われたら……？　……そう考えると、踏ん切りがつかないのでござる……
+EN: Saori「When thinking about them hating me, saying, "We＿don't need a child like you"... I lose my resolve...」
+HB: Saori「Ao pensar neles me odiando, dizendo: "Não＿precisamos de uma criança como você"... Eu perco＿minha determinação...」
+ES: 「Cuando pienso en que me odien, diciendo, «No＿necesitamos una hija como tú»... pierdo la resolución...」
+PT: E se eles me odiarem e disserem "não queremos uma filha como você"...? ......Pensando nisso, não consigo me decidir...
+NT: EN cortou; PT segue o JP.
+ST: ok
+
+@180 fala id=13318 locutor=京介 alinh=id
+JP: ならおまえはこの先一生、後悔して生きるのか？
+EN: Kyousuke「So, you'll just go on the rest of your life regretting＿your actions?」
+HB: Kyousuke「Então, você vai continuar o resto de sua vida se＿arrependendo de suas ações?」
+ES: 「¿Entonces, pasarás el resto de tu vida lamentando tus＿acciones?」
+PT: Então você vai passar o resto da vida se arrependendo?
+ST: ok
+
+@184 fala id=17604 locutor=沙織 alinh=id
+JP: それは……
+EN: Saori「That is...」
+HB: Saori「Ou seja...」
+ES: 「Eso es...」
+PT: Isso...
+NT: reaproveitado de DSAO_0029A@181
+ST: ok
+
+@185 fala id=13319 locutor=京介 alinh=id
+JP: 言ってくれ、沙織。ここには婚約者も、おまえの両親もいねえ
+EN: Kyousuke「Say it, Saori. Your fiance isn't here, or your＿parents...」
+HB: Kyousuke「Diga, Saori. Seu noivo não está aqui, ou seus＿pais...」
+ES: 「Dilo, Saori. Tu prometido no está aquí, ni tus padres...」
+PT: Fala, Saori. Aqui não tem nem noivo, nem os seus pais.
+ST: ok
+
+@188 fala id=17605 locutor=沙織 alinh=id
+JP: きょ、京介氏……
+EN: Saori「Ky-Kyousuke-shi...」
+HB: Saori「Ky-Kyousuke-shi...」
+ES: 「Ky-Kyousuke-shi...」
+PT: Kyo-Kyousuke-shi...
+ST: ok
+
+@193 fala id=17606 locutor=沙織 alinh=id
+JP: 拙者……ほ、本当はこの結婚……
+EN: Saori「I-I... really do not want...」
+HB: Saori「E-eu... realmente não quero...」
+ES: 「Y-Yo... realmente no quiero...」
+PT: Esta humilde pessoa... n-na verdade, este casamento...
+ST: ok
+
+@199 fala id=17607 locutor=沙織 alinh=id
+JP: い、イヤでござる……
+EN: Saori「t-this marriage...」
+HB: Saori「e-este casamento...」
+ES: 「e-este matrimonio...」
+PT: eu n-não quero...
+ST: ok
+
+@207 fala id=17608 locutor=沙織 alinh=id
+JP: ……わからない……
+EN: Saori「...I don't understand...」
+HB: Saori「...Eu não entendo...」
+ES: 「...No entiendo...」
+PT: ......Não sei...
+ST: ok
+
+@211 fala id=17609 locutor=沙織 alinh=id
+JP: 拙者、もうどうしたらいいか、わからないでござるよ……
+EN: Saori「I just don't know what I should be doing...」
+HB: Saori「Só não sei o que devo fazer...」
+ES: 「Simplemente no sé qué debería estar haciendo...」
+PT: Esta humilde pessoa já não sabe mais o que fazer...
+ST: ok
+
+@212 fala id=13320 locutor=京介 alinh=id
+JP: 落ち着け、沙織！　おまえがパニクったら、解決する問題も解決できねえ
+EN: Kyousuke「Calm down, Saori! Nothing good will happen if you＿panic.」
+HB: Kyousuke「Calma Saori! Nada de bom acontecerá se você＿entrar em pânico.」
+ES: 「¡Cálmate, Saori! Nada bueno pasará si entras en pánico.」
+PT: Calma, Saori! Se você entrar em pânico, nem o que tem solução vai se resolver.
+ST: ok
+
+@216 fala id=17610 locutor=沙織 alinh=id
+JP: でも……拙者は……拙者は……！
+EN: Saori「But...I...I...!」
+HB: Saori「Mas... eu... eu...!」
+ES: 「Pero...yo...yo...!」
+PT: Mas... esta humilde pessoa... esta humilde pessoa...!
+ST: ok
+
+@219 fala id=13321 locutor=京介 alinh=id
+JP: それがおまえの本音なんだな……？
+EN: Kyousuke「Is this how you really feel...?」
+HB: Kyousuke「É assim que você realmente se sente...?」
+ES: 「¿Es así como realmente te sientes...?」
+PT: Esse é o seu sentimento verdadeiro, né...?
+ST: ok
+
+@222 fala locutor=沙織 alinh=seq
+JP: …………
+EN: Saori「...」
+HB: Saori「...」
+ES: 「...」
+PT: ............
+NT: reaproveitado de DSAO_0000A@117
+ST: ok
+
+@227 fala id=17611 locutor=沙織 alinh=id
+JP: 拙者は、もっとみなさんとお友達でいたい……。叶うならば、それこそ永遠に……
+EN: Saori「I want to be with my friends... forever, if possible...」
+HB: Saori「Eu quero estar com meus amigos... para sempre,＿se possível...」
+ES: 「Quiero estar con mis amigos...＿para siempre, si es posible...」
+PT: Esta humilde pessoa quer continuar sendo amiga de todos... Se possível, para sempre...
+ST: ok
+
+@229 fala id=17612 locutor=沙織 alinh=id
+JP: ですが、両親を裏切ることも怖いのでござる……
+EN: Saori「But, I'm afraid of betraying my parents...」
+HB: Saori「Mas, tenho medo de trair meus pais...」
+ES: 「Pero, tengo miedo de traicionar a mis padres...」
+PT: Porém, trair os meus pais também me dá medo...
+ST: ok
+
+@230 fala id=13322 locutor=京介 alinh=id
+JP: 沙織……
+EN: Kyousuke「Saori...」
+HB: Kyousuke「Saori...」
+ES: 「Saori...」
+PT: Saori...
+NT: reaproveitado de DSAO_0045A@294
+ST: ok
+
+@234 fala id=17613 locutor=沙織 alinh=id
+JP: ……京介氏
+EN: Saori「Kyousuke-shi...」
+HB: Saori「Kyousuke-shi...」
+ES: 「Kyousuke-shi...」
+PT: ......Kyousuke-shi.
+NT: reaproveitado de DSAO_0010A@154
+ST: ok
+
+@238 fala id=17614 locutor=沙織 alinh=id
+JP: いっそのこと、拙者をさらってはくださらぬか？
+EN: Saori「Well then, how about spiriting me away?」
+HB: Saori「Bem, então, que tal me levar embora?」
+ES: 「Bueno entonces, ¿qué tal si me secuestras?」
+PT: Por que não me rapta de uma vez?
+ST: ok
+
+@241 fala id=13323 locutor=京介 alinh=id
+JP: またそうやって逃げるつもりか？
+EN: Kyousuke「You're trying to run away again?」
+HB: Kyousuke「Você está tentando fugir de novo?」
+ES: 「¿Estás tratando de huir otra vez?」
+PT: Vai fugir de novo desse jeito?
+ST: ok
+
+@242 fala id=13324 locutor=京介 alinh=id
+JP: おまえが辛いのはすげえわかる！　友達と家族……大切なもんを二つ目の前にしたら、どっちも選べないっつーのもわかるよ？
+EN: Kyousuke「I totally understand that you're suffering! With＿friends and family... I can understand not knowing＿which to put first.」
+HB: Kyousuke「Eu entendo perfeitamente que você está sofrendo!＿Com amigos e família... Posso entender não saber＿qual colocar primeiro.」
+ES: 「¡Entiendo totalmente que estás sufriendo! Con amigos＿y familia... Puedo entender no saber cuál poner primero.」
+PT: Eu entendo muito bem que tá difícil pra você! Amigos e família... com duas coisas importantes na frente, entendo não conseguir escolher, sabe?
+ST: ok
+
+@243 fala id=13325 locutor=京介 alinh=id
+JP: でも、選ばなきゃ駄目なんだ。選ばなきゃ、沙織はどっちか一つだけじゃ無くて、おまえ自身を失くしちまうんだぞ？
+EN: Kyousuke「Still, you have to choose. If you don't, you will lose a＿part of yourself.」
+HB: Kyousuke「Mesmo assim, você tem que escolher. Se não fizer＿isso, você perderá uma parte de si mesmo.」
+ES: 「Aun así, tienes que elegir. Si no lo haces, perderás una parte＿de ti misma.」
+PT: Mas você tem que escolher. Se não escolher, a Saori não vai perder só uma das duas: vai perder a si mesma, sabia?
+ST: ok
+
+@244 fala id=13326 locutor=京介 alinh=id
+JP: いいのか、それで。今までの人生否定して、ただ流されるだけで本当にいいのかよ？
+EN: Kyousuke「Are you okay with that? Are you okay with denying＿yourself, and letting yourself drift away?」
+HB: Kyousuke「Você está bem com isso? Você está bem em negar a＿si mesmo e se deixar levar?」
+ES: 「¿Estás bien con eso? ¿Estás bien negándote a ti misma,＿y dejándote a la deriva?」
+PT: Tá bom pra você assim? Negar a vida que você teve até hoje e só se deixar levar, tá bom mesmo?
+ST: ok
+
+@247 fala id=17615 locutor=沙織 alinh=id
+JP: 京介氏…………
+EN: Saori「Kyousuke-shi...」
+HB: Saori「Kyousuke-shi...」
+ES: 「Kyousuke-shi...」
+PT: Kyousuke-shi............
+ST: ok
+
+@252 fala id=17616 locutor=沙織 alinh=id
+JP: 拙者は……拙者でも、自分で選んでいいのでござろうか？
+EN: Saori「I-I... Can I really choose for myself?」
+HB: Saori「E-Eu... Posso realmente escolher por mim mesma?」
+ES: 「Y-Yo... ¿Puedo realmente elegir por mí misma?」
+PT: Esta humilde pessoa... até mesmo eu posso escolher por conta própria?
+ST: ok
+
+@257 fala id=17617 locutor=沙織 alinh=id
+JP: 拙者も、物語の主役になって、自分で考えて、自分で行動していいのでござろうか？
+EN: Saori「Can I become a main character? Could I think, and＿act for myself?」
+HB: Saori「Posso me tornar uma personagem principal? Posso＿pensar, e agir por mim mesma?」
+ES: 「¿Puedo convertirme en una protagonista? ¿Podría pensar＿y actuar por mí misma?」
+PT: Também posso ser a protagonista da história, pensar por mim mesma e agir por mim mesma?
+ST: ok
+
+@258 fala id=13327 locutor=京介 alinh=id
+JP: いいに決まってんだろ。これは他の誰かの話じゃねえ、おまえの物語なんだから
+EN: Kyousuke「Of course you can. This isn't about anyone else.＿This is your story.」
+HB: Kyousuke「Claro que você pode. Isso não é sobre mais ninguém.＿Esta é a sua história.」
+ES: 「Por supuesto que puedes. Esto no es sobre nadie más. Esta＿es tu historia.」
+PT: É claro que pode. Isso não é a história de mais ninguém: é a sua história.
+ST: ok
+
+@263 fala id=17618 locutor=沙織 alinh=id
+JP: …………そう、ですよね
+EN: Saori「...Hm, that is true.」
+HB: Saori「...Hm, isso é verdade.」
+ES: 「...Hm, eso es verdad.」
+PT: ............É, tem razão.
+ST: ok
+
+@265 fala id=17619 locutor=沙織 alinh=id
+JP: 拙者にだって、自分で選ぶ権利はあるはず……
+EN: Saori「I should have the right to choose for myself...」
+HB: Saori「Eu deveria ter o direito de escolher por mim＿mesma...」
+ES: 「Debería tener el derecho de elegir por mí misma...」
+PT: Até esta humilde pessoa deve ter o direito de escolher por conta própria...
+ST: ok
+
+@270 fala id=17620 locutor=沙織 alinh=id
+JP: 拙者は拙者。……それでいいんですな？
+EN: Saori「I am myself... And that is fine, right?」
+HB: Saori「Eu sou eu mesma... E tudo bem, né?」
+ES: 「Soy yo misma... Y eso está bien, ¿verdad?」
+PT: Eu sou eu. ......Tudo bem assim, não é?
+ST: ok
+
+@271 fala id=13328 locutor=京介 alinh=id
+JP: ああ、おまえは沙織だ
+EN: Kyousuke「Yeah, you are yourself.」
+HB: Kyousuke「Sim, você é você mesmo.」
+ES: 「Sí, eres tú misma.」
+PT: É, você é a Saori.
+ST: ok
+
+@272 fala id=13329 locutor=京介 alinh=id
+JP: オタクで、お嬢様で、すげー変なやつだけど、俺のかけがえのない友達だ！
+EN: Kyousuke「As an otaku, and as a lady, you're extremely weird＿but, you're also an irreplaceable friend.」
+HB: Kyousuke「Como otaku e como dama, você é extremamente＿estranha, mas também é uma amiga insubstituível.」
+ES: 「Como otaku, y como dama, eres extremadamente rara pero,＿también eres una amiga irremplazable.」
+PT: Otaku, dama da sociedade, uma figura muito esquisita, mas a minha amiga insubstituível!
+ST: ok
+
+@275 fala id=17621 locutor=沙織 alinh=id
+JP: ……わかりました
+EN: Saori「...I understand.」
+HB: Saori「...Eu entendo.」
+ES: 「...Entiendo.」
+PT: ......Entendido.
+ST: ok
+
+@277 fala id=17622 locutor=沙織 alinh=id
+JP: 拙者は、失くしかけた自分を取り戻すため──
+EN: Saori「I will retrieve the part of me that I have lost.」
+HB: Saori「Vou recuperar a parte de mim que perdi.」
+ES: 「Recuperaré la parte de mí que he perdido.」
+PT: Para recuperar a mim mesma, que quase perdi—
+ST: ok
+
+@281 fala id=17623 locutor=沙織 alinh=id
+JP: やってみるでござるよ。オタクアピール
+EN: Saori「I will try, through otaku appeal.」
+HB: Saori「Vou tentar, através do apelo otaku.」
+ES: 「Lo intentaré, mediante el atractivo otaku.」
+PT: vou tentar. O apelo otaku.
+ST: ok
+
+@282 fala id=13330 locutor=京介 alinh=id
+JP: おう。がんばって行ってこい
+EN: Kyousuke「Yes, go for it.」
+HB: Kyousuke「Sim, vá em frente.」
+ES: 「Sí, adelante.」
+PT: Isso. Vai lá e capricha.
+ST: ok
+
+@286 fala id=17624 locutor=沙織 alinh=id
+JP: はい！
+EN: Saori「I will!」
+HB: Saori「Eu vou!」
+ES: 「¡Lo haré!」
+PT: Sim!
+ST: ok
+
+@290 fala id=17625 locutor=沙織 alinh=id
+JP: あ……京介氏、ひとつお願いがあるのでござるが
+EN: Saori「Ah...Kyousuke-shi, can I ask you something?」
+HB: Saori「Ah...Kyousuke-shi, posso te perguntar uma coisa?」
+ES: 「Ah...Kyousuke-shi, ¿puedo preguntarte algo?」
+PT: Ah... Kyousuke-shi, tenho um pedido a fazer.
+ST: ok
+
+@291 fala id=13331 locutor=京介 alinh=id
+JP: ん、なんだ？
+EN: Kyousuke「Huh, what?」
+HB: Kyousuke「Huh, O quê?」
+ES: 「Huh, ¿qué?」
+PT: Hm, o quê?
+ST: ok
+
+@294 fala id=17626 locutor=沙織 alinh=id
+JP: 今回の作戦が成功したら、拙者と一緒に──
+EN: Saori「If the next plan goes well, can we... together...」
+HB: Saori「Se o próximo plano correr bem, podemos...＿juntos...」
+ES: 「Si el próximo plan sale bien, ¿podemos... juntos...」
+PT: Se esta operação der certo, junto com esta humilde pessoa—
+ST: ok
+
+@299 fala locutor=沙織 alinh=seq
+JP: ……………………
+EN: Saori「......」
+HB: Saori「......」
+ES: 「......」
+PT: ........................
+NT: reaproveitado de DSAO_0029A@89
+ST: ok
+
+@300 fala id=13332 locutor=京介 alinh=id
+JP: 『拙者と一緒に』……なんだよ？
+EN: Kyousuke「Do what together?」
+HB: Kyousuke「Fazer o que juntos?」
+ES: 「¿Hacer qué juntos?」
+PT: "Junto com esta humilde pessoa"... o quê?
+ST: ok
+
+@305 fala id=17627 locutor=沙織 alinh=id
+JP: ──いや、やっぱやめておくでござる
+EN: Saori「Uh, actually never mind.」
+HB: Saori「Uh, na verdade, não importa.」
+ES: 「Uh, en realidad, no importa.」
+PT: —Não, deixa para lá.
+ST: ok
+
+@306 fala id=13333 locutor=京介 alinh=id
+JP: ちょ、なんだよ！？　寸止め禁止！！
+EN: Kyousuke「Huh, what!? Don't leave me hanging!!」
+HB: Kyousuke「Huh, O que!? Não me deixe na mão!!」
+ES: 「¡¿Huh, qué!? ¡No me dejes con la incógnita!!」
+PT: Ei, o quê!? Proibido parar no meio!!
+ST: ok
+
+@309 fala id=17628 locutor=沙織 alinh=id
+JP: いやぁ……なんだか縁起が悪いなぁと思いまして
+EN: Saori「Oh... It just might be a bad omen.」
+HB: Saori「Oh... Só pode ser um mau presságio.」
+ES: 「Oh... Podría ser solo un mal presagio.」
+PT: Ah... é que pensei que dá azar.
+ST: ok
+
+@313 fala id=17629 locutor=沙織 alinh=id
+JP: ほら、よく映画とかであるでござろう？
+EN: Saori「You know, you see it frequently in movies.」
+HB: Saori「Você sabe, você vê isso com frequência em filmes.」
+ES: 「Sabes, lo ves con frecuencia en las películas.」
+PT: Veja, não é comum nos filmes?
+ST: ok
+
+@316 fala id=17630 locutor=沙織 alinh=id
+JP: 『この戦いが終わったら、結婚してくれ』と言った兵士は、戦場で戦死する……みたいな
+EN: Saori「When people say, "When the battle ends, marry me"＿before they die in battle.」
+HB: Saori「Quando as pessoas dizem: "Quando a batalha＿terminar, case-se comigo" antes de morrerem em＿batalha.」
+ES: 「Cuando la gente dice, «Cuando la batalla termine, cásate＿conmigo» antes de morir en batalla.」
+PT: O soldado que diz "quando esta batalha acabar, case-se comigo" morre em combate... algo assim.
+NT: Clichê da 'death flag'.
+ST: ok
+
+@317 fala id=13334 locutor=京介 alinh=id
+JP: あー……あるある
+EN: Kyousuke「Ah... That does happen.」
+HB: Kyousuke「Ah... Isso acontece.」
+ES: 「Ah... Eso sí pasa.」
+PT: Ah... é verdade, sempre acontece.
+ST: ok
+
+@320 fala id=17631 locutor=沙織 alinh=id
+JP: だからこれは、帰って来たときに言うでござるよ
+EN: Saori「That is why I will tell you when I return.」
+HB: Saori「É por isso que te direi quando voltar.」
+ES: 「Por eso te lo diré cuando regrese.」
+PT: Por isso, isto eu digo quando voltar.
+ST: ok
+
+@321 fala id=13335 locutor=京介 alinh=id
+JP: そうか。まあ、おまえがそう言うんじゃ仕方ねえわな
+EN: Kyousuke「Okay. If that's what you want.」
+HB: Kyousuke「Ok. Se é o que você quer.」
+ES: 「Está bien. Si eso es lo que quieres.」
+PT: Entendi. Bom, se você diz, fazer o quê.
+ST: ok
+
+@322 fala id=13336 locutor=京介 alinh=id
+JP: 楽しみにしてっから、とっとと行ってけりつけてこい
+EN: Kyousuke「I'm looking forward to it, so go get 'em.」
+HB: Kyousuke「Estou ansioso por isso, então se apresse e me＿avise.」
+ES: 「Lo espero con ansias, así que ve a por ellos.」
+PT: Tô esperando ansioso, então vai logo resolver isso.
+ST: ok
+
+@326 fala id=17632 locutor=沙織 alinh=id
+JP: …………はい！
+EN: Saori「...I will!」
+HB: Saori「...Eu vou!」
+ES: 「...¡Lo haré!」
+PT: ............Sim!
+ST: ok
+
+@331 fala id=13337 locutor=京介 alinh=id
+JP: ……な！？
+EN: Kyousuke「...Huh!?」
+HB: Kyousuke「...Hã!?」
+ES: 「...¡¿Huh?!」
+PT: ......Quê!?
+ST: ok
+
+@332 fala id=13338 locutor=京介 alinh=id
+JP: さ、さらえって……あ、あれか？　駆け落ちってことか？
+EN: Kyousuke「S-Spiriting you away? You mean eloping?」
+HB: Kyousuke「S-Spiriting you away? You mean eloping?」
+ES: 「¿S-Secuestrarte? ¿Quieres decir fugarnos?」
+PT: R-raptar... é aquilo? Fugir pra casar, é isso?
+ST: ok
+
+@333 fala id=13339 locutor=京介 alinh=id
+JP: いや、おまえの気持ちはわからなくもねーけど、でも俺にだって色々とあって──
+EN: Kyousuke「No way, I understand your feelings but, I have my＿own stuff going on...」
+HB: Kyousuke「De jeito nenhum, eu entendo seus sentimentos,＿mas eu tenho minhas próprias coisas acontecendo...」
+ES: 「De ninguna manera, entiendo tus sentimientos pero, tengo＿mis propios asuntos en curso...」
+PT: Não, até entendo o que você sente, mas eu também tenho as minhas coisas—
+ST: ok
+
+@334 fala id=13340 locutor=京介 alinh=id
+JP: ──だからその、答えはちょっと待ってくれないか……？
+EN: Kyousuke「...So, could you wait a while for the answer?」
+HB: Kyousuke「...Então, você poderia esperar um pouco pela＿resposta?」
+ES: 「...Entonces, ¿podrías esperar un rato por la respuesta?」
+PT: —então, é... dá pra esperar um pouco pela resposta...?
+ST: ok
+
+@338 fala id=17633 locutor=沙織 alinh=id
+JP: ぷふっ！
+EN: Saori「Hehe!」
+HB: Saori「Hehe!」
+ES: 「¡Jeje!」
+PT: Pff!
+ST: ok
+
+@340 fala id=13341 locutor=京介 alinh=id
+JP: ぷふっ……？
+EN: Kyousuke「Hehe?」
+HB: Kyousuke「Hehe?」
+ES: 「¿Jeje?」
+PT: Pff...?
+ST: ok
+
+@344 fala id=17634 locutor=沙織 alinh=id
+JP: はっはっは！　いやー、冗談でござるよ、冗談！
+EN: Saori「Hahaha! I was just joking!」
+HB: Saori「Hahaha! Eu só estava brincando!」
+ES: 「¡Jajaja! ¡Solo estaba bromeando!」
+PT: Hahaha! Ah, é brincadeira, brincadeira!
+ST: ok
+
+@345 fala id=13342 locutor=京介 alinh=id
+JP: てめ……騙しやがったな？
+EN: Kyousuke「You... tricked me?」
+HB: Kyousuke「Você me enganou?」
+ES: 「¿Tú... me engañaste?」
+PT: Sua... me enganou, é?
+ST: ok
+
+@348 fala id=17635 locutor=沙織 alinh=id
+JP: そう頭ごなしに怒らないでくだされ！　ほんの可愛い茶目っ気でござるよ
+EN: Saori「Please do not become angry with me! It was just＿some cute playfulness.」
+HB: Saori「Por favor, não fique com raiva de mim! Foi apenas＿uma brincadeira fofa.」
+ES: 「¡Por favor no te enojes conmigo! Fue solo una travesura＿linda.」
+PT: Não fique bravo assim de cara! É só uma travessura fofinha.
+ST: ok
+
+@349 fala id=13343 locutor=京介 alinh=id
+JP: 俺は本気で考えたんだぞ？
+EN: Kyousuke「I thought you were serious?!」
+HB: Kyousuke「Eu pensava que você estava falando sério?!」
+ES: 「¡¿Pensé que lo decías en serio?!」
+PT: Eu pensei nisso a sério, sabia?
+ST: ok
+
+@354 fala id=17636 locutor=沙織 alinh=id
+JP: え……？
+EN: Saori「Eh...?」
+HB: Saori「Eh...?」
+ES: 「¿Eh...?」
+PT: Hã...?
+ST: ok
+
+@355 fala id=13344 locutor=京介 alinh=id
+JP: おまえが本当にその気なら、俺にできることをしてやろうって思ったのに……
+EN: Kyousuke「If you seriously thought that, I thought I would do＿what I can...」
+HB: Kyousuke「Se você pensou seriamente nisso, pensei em fazer＿o que posso...」
+ES: 「Si realmente lo pensabas, pensé＿que haría lo que pudiera...」
+PT: Se você quisesse mesmo, eu ia fazer o que pudesse por você...
+ST: ok
+
+@360 fala id=17637 locutor=沙織 alinh=id
+JP: 京介氏……そこまで拙者のことを……
+EN: Saori「Kyousuke-shi... You would go that far for me?」
+HB: Saori「Kyousuke-shi... Você iria tão longe por mim?」
+ES: 「Kyousuke-shi... ¿Irías tan lejos por mí?」
+PT: Kyousuke-shi... pensa tanto assim em esta humilde pessoa...
+ST: ok
+
+@364 fala id=17638 locutor=沙織 alinh=id
+JP: ……悪かったでござる。京介氏の考えを踏みにじるようなことを申しました
+EN: Saori「...Sorry. I was stepping all over your feelings.」
+HB: Saori「...Desculpe. Eu estava pisando em todos os seus＿sentimentos.」
+ES: 「...Lo siento. Estaba pisoteando tus sentimientos.」
+PT: ......Perdão. Disse algo que pisoteou os sentimentos de Kyousuke-shi.
+ST: ok
+
+@368 fala id=17639 locutor=沙織 alinh=id
+JP: でも拙者とて、『せんちめんたる』になることはあるのですぞ？
+EN: Saori「But, have I ever been sentimental?」
+HB: Saori「Mas, eu já fui sentimental?」
+ES: 「Pero, ¿alguna vez he sido sentimental?」
+PT: Mas até esta humilde pessoa às vezes fica "sentimental", sabia?
+ST: ok
+
+@369 fala id=13345 locutor=京介 alinh=id
+JP: ……それって……
+EN: Kyousuke「...You mean...」
+HB: Kyousuke「...Você quer dizer...」
+ES: 「...Quieres decir...」
+PT: ......Isso quer dizer...
+ST: ok
+
+@370 narracao id=8295 alinh=id
+JP: おまえも本気だったってことか？　とは、なんとなく聞けなかった
+EN: I somehow couldn't say, "You were serious?"
+HB: De alguma forma, não consegui dizer, "Você estava＿falando sério?"
+ES: De algún modo no pude decir, «¿Lo decías en serio?»
+PT: "Então você também tava falando sério?" — isso, sei lá por quê, eu não consegui perguntar.
+ST: ok
+
+@373 fala id=17640 locutor=沙織 alinh=id
+JP: しかし、京介氏のお陰で吹っ切れた思いです
+EN: Saori「Though, because of you, I believe my burden has＿been lightened.」
+HB: Saori「Embora, por sua causa, eu acredite que meu fardo＿foi aliviado.」
+ES: 「Aunque, gracias a ti, creo que mi carga se ha aligerado.」
+PT: Porém, graças a Kyousuke-shi, sinto que me libertei.
+ST: ok
+
+@376 fala id=17641 locutor=沙織 alinh=id
+JP: どうなるかはわかりませんが……。拙者にできること、精一杯やってみようかと思います
+EN: Saori「I do not know what will happen but... With what I can＿do, I will give my all.」
+HB: Saori「Não sei o que vai acontecer mas... Com o que eu＿puder fazer, darei tudo de mim.」
+ES: 「No sé qué pasará pero... Con lo que pueda hacer, daré todo＿de mí.」
+PT: Não sei como vai terminar... Mas acho que vou tentar fazer, com todas as forças, o que estiver ao meu alcance.
+ST: ok
+
+@377 fala id=13346 locutor=京介 alinh=id
+JP: ……おう。がんばれよ、沙織
+EN: Kyousuke「...Yeah. Go for it, Saori.」
+HB: Kyousuke「...Sim. Vá em frente, Saori.」
+ES: 「...Sí. Ve a por ello, Saori.」
+PT: ......Tá. Força, Saori.
+ST: ok
+
+@382 fala id=17642 locutor=沙織 alinh=id
+JP: うう、かくなる上はしばらく自分探しの旅にでも……！
+EN: Saori「Uhg, there is nothing to do but go on a journey to＿find myself...!」
+HB: Saori「Uhg, não há nada a fazer a não ser partir em uma＿jornada para me encontrar...!」
+ES: 「Uhg, ¡no hay nada más que hacer que ir en un viaje＿para encontrarme a mí misma...!」
+PT: Uuu, sendo assim, talvez seja hora de partir numa jornada de autodescoberta...!
+ST: ok
+
+@390 fala id=17643 locutor=沙織 alinh=id
+JP: 京介氏のツッコミもなし、か……
+EN: Saori「No reaction from Kyousuke-shi, huh...?」
+HB: Saori「Nenhuma reação de Kyousuke-shi, hein...?」
+ES: 「Sin reacción de Kyousuke-shi, huh...?」
+PT: Nem uma réplica de Kyousuke-shi, é...
+ST: ok
+
+@393 fala id=17644 locutor=沙織 alinh=id
+JP: いっそこのまま、蒸発でもしてしまえば……
+EN: Saori「All the more reason to disappear without a trace...」
+HB: Saori「Mais uma razão para desaparecer sem deixar＿vestígios...」
+ES: 「Con más razón para desaparecer sin dejar rastro...」
+PT: Talvez seja melhor eu evaporar de uma vez...
+ST: ok
+
+@394 fala id=13347 locutor=京介 alinh=id
+JP: 待て待て待て！　おまえがいなくなったら、それこそ両親は悲しむんじゃねーか？
+EN: Kyousuke「Wait, wait, wait! If you go that far, won't your＿parents be sad?」
+HB: Kyousuke「Espere, espere, espere! Se você for tão longe,＿seus pais não ficarão tristes?」
+ES: 「¡Espera, espera, espera! Si vas tan lejos, ¿no se pondrán＿tristes tus padres?」
+PT: Peraí, peraí, peraí! Se você sumir, aí é que os seus pais vão ficar tristes, né?
+ST: ok
+
+@400 fala id=17645 locutor=沙織 alinh=id
+JP: それはそれ、これはこれ
+EN: Saori「That is that, and this is this.」
+HB: Saori「Isso é isso, e isso é isso.」
+ES: 「Eso es eso, y esto es esto.」
+PT: Uma coisa é uma coisa, outra coisa é outra coisa.
+NT: それはそれ、これはこれ (como em CKUR_0178A @30, dita por Kyousuke).
+ST: ok
+
+@401 fala id=13348 locutor=京介 alinh=id
+JP: 簡単に片付けようとすんな！　つーか──
+EN: Kyousuke「Don't make it out to be so simple!」
+HB: Kyousuke「Não faça parecer tão simples!」
+ES: 「¡No lo hagas parecer tan simple!」
+PT: Não tenta resolver assim tão fácil! Aliás—
+ST: ok
+
+@402 fala id=13349 locutor=京介 alinh=id
+JP: 蒸発の覚悟があるなら、その覚悟でぶつかってこい！
+EN: Kyousuke「If you have the resolve to disappear then use it to＿strike!」
+HB: Kyousuke「Se você tiver a determinação de desaparecer,＿use-a para atacar!」
+ES: 「¡Si tienes la resolución de desaparecer, entonces úsala＿para atacar!」
+PT: se você tem coragem pra sumir, usa essa coragem pra encarar de frente!
+ST: ok
+
+@405 fala id=17646 locutor=沙織 alinh=id
+JP: 京介氏……
+EN: Saori「Kyousuke-shi...」
+HB: Saori「Kyousuke-shi...」
+ES: 「Kyousuke-shi...」
+PT: Kyousuke-shi...
+NT: reaproveitado de DSAO_0010A@54
+ST: ok
+
+@409 fala id=17647 locutor=沙織 alinh=id
+JP: たしかに、言われてみればそうでござるな
+EN: Saori「Certainly, now that you say it.」
+HB: Saori「Certamente, agora que você disse isso.」
+ES: 「Ciertamente, ahora que lo dices.」
+PT: De fato, pensando bem, é verdade.
+ST: ok
+
+@410 fala id=13350 locutor=京介 alinh=id
+JP: だろ？
+EN: Kyousuke「Right?」
+HB: Kyousuke「Certo?」
+ES: 「¿Verdad?」
+PT: Né?
+ST: ok
+
+@413 fala id=17648 locutor=沙織 alinh=id
+JP: ええ、なんだか少し……やってやれそうな気がしてきました
+EN: Saori「Huh, I feel as though I can do it.」
+HB: Saori「Huh, eu sinto como se eu pudesse fazer isso.」
+ES: 「Huh, siento como si pudiera hacerlo.」
+PT: Sim; de algum modo, começo a sentir que... consigo.
+ST: ok
+
+@414 fala id=13351 locutor=京介 alinh=id
+JP: そうだ、そうだ、その意気だ！
+EN: Kyousuke「Yeah, that's the spirit!」
+HB: Kyousuke「Sim, esse é o espírito!」
+ES: 「¡Sí, ese es el espíritu!」
+PT: Isso, isso, esse é o espírito!
+ST: ok
+
+@415 fala id=13352 locutor=京介 alinh=id
+JP: おまえの強い思い、見せつけて来い
+EN: Kyousuke「Go out and find yourself!」
+HB: Kyousuke「Saia e encontre-se!」
+ES: 「¡Ve y encuéntrate a ti misma!」
+PT: Vai lá e mostra esse sentimento forte.
+ST: ok
+
+@418 fala id=17649 locutor=沙織 alinh=id
+JP: ……わかりました。京介氏がそこまでおっしゃるなら
+EN: Saori「All right. If you're saying it like that.」
+HB: Saori「Tudo bem. Se você está dizendo assim.」
+ES: 「Muy bien. Si lo dices así.」
+PT: ......Entendido. Se Kyousuke-shi diz tanto...
+ST: ok
+
+@420 fala id=17650 locutor=沙織 alinh=id
+JP: 拙者、自分を取り戻すために華開きましょうぞ
+EN: Saori「I will bloom for my own sake!」
+HB: Saori「Eu vou florescer para o meu próprio bem!」
+ES: 「¡Floreceré por mi propio bien!」
+PT: esta humilde pessoa vai florescer para recuperar a si mesma.
+ST: ok
+
+@424 fala id=17651 locutor=沙織 alinh=id
+JP: たとえそれが、散る運命だろうと……
+EN: Saori「Even if I end up with a horrible fate...」
+HB: Saori「Mesmo se eu acabar com um destino horrível...」
+ES: 「¡Incluso si termino con un destino horrible...」
+PT: Mesmo que o destino seja murchar...
+ST: ok
+
+@425 fala id=13353 locutor=京介 alinh=id
+JP: だから、今から弱気になってんじゃねえ！　強気で行って、俺たちのところに戻ってこいよ
+EN: Kyousuke「Don't go weak-minded on me now! Set forth with＿resolution and return!」
+HB: Kyousuke「Não fique com a mente fraca agora! Estabeleça＿com resolução e retorne!」
+ES: 「¡No te vuelvas débil de mente ahora! ¡Ponte en marcha＿con resolución y regresa!」
+PT: Já disse, não fica desanimada desde já! Vai com tudo e volta pra gente, tá?
+ST: ok
+
+@430 fala id=17652 locutor=沙織 alinh=id
+JP: イエッサー！！
+EN: Saori「Yes, sir!!」
+HB: Saori「Sim senhor!!」
+ES: 「¡Sí, señor!!」
+PT: Yes, sir!!
+ST: ok

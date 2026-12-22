@@ -1,0 +1,914 @@
+# CENA _DSAO_0014A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: プリティガーデン
+EN: Pretty Garden
+ES: Pretty Garden
+PT: Pretty Garden
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@13 narracao alinh=seq
+JP: 沙織に連れられて、やってきた場所は……
+EN: Pulled along by Saori, we ended up in...
+ES: Llevado de la mano por Saori, terminamos en...
+PT: O lugar aonde a Saori me levou foi......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@14 narracao alinh=seq
+JP: メイド喫茶『プリティガーデン』。
+EN: Maid café "Pretty Garden".
+ES: El maid café “Pretty Garden”.
+PT: o maid café "Pretty Garden".
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@15 narracao alinh=seq
+JP: いつもの俺たちの溜まり場であり――
+EN: The usual place that we often hang out at...
+ES: El lugar de siempre donde solemos pasar el rato...
+PT: O nosso ponto de encontro de sempre—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@16 narracao alinh=seq
+JP: そして、俺と沙織が、初めて出逢った場所でもある。
+EN: As well as the place that Saori and I first met.
+ES: Así como el lugar donde Saori y yo nos conocimos.
+PT: e também o lugar onde eu e a Saori nos conhecemos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@17 fala id=5972 locutor=京介 alinh=id
+JP: ここに――沙織の恩人が？
+EN: Kyousuke「We're meeting your benefactor here?」
+ES: 「Vamos a conocer a tu benefactora aquí?」
+PT: Aqui—tá a pessoa a quem a Saori deve tanto?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@23 fala id=6624 locutor=沙織 alinh=id
+JP: はい。約束してあります
+EN: Saori「Yes. I made a reservation.」
+ES: 「Sí. Hice una reservación.」
+PT: Sim. Está marcado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=5973 locutor=京介 alinh=id
+JP: ふうん
+EN: Kyousuke「Hmm.」
+ES: 「Hmm.」
+PT: Hmm.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 narracao alinh=seq
+JP: 沙織・バジーナみたいな人、らしいが……。
+EN: Someone that resembles Saori Bajeena, huh...
+ES: Alguien que se parezca a Saori Bajeena, eh...
+PT: Parece que é alguém como a Saori Bajeena, mas......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@26 narracao alinh=seq
+JP: いったいどんな人なんだろう。
+EN: I wonder what kind of person would show up.
+ES: Me pregunto qué tipo de persona aparecerá.
+PT: que tipo de pessoa será?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 fala id=5485 locutor=メイドさん alinh=id
+JP: いらっしゃいませ～♪
+EN: Maid「Welcome~♪」
+ES: 「Bienvenidos~♪」
+PT: Bem-vindos~♪
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 fala id=5486 locutor=メイドさん alinh=id
+JP: 本日は二名様でいらっしゃいますね？
+EN: Maid「Is it just the two of you for today?」
+ES: 「Son solo ustedes dos para hoy?」
+PT: Hoje são duas pessoas, certo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 narracao alinh=seq
+JP: この人は、星野きららさん。
+EN: This person is Hoshino Kirara.
+ES: Esta persona es Hoshino Kirara.
+PT: Esta é a Hoshino Kirara-san.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 narracao alinh=seq
+JP: このお店で働くメイドさんである。
+EN: A maid who works at this cafe.
+ES: Una maid que trabaja en este café.
+PT: Uma maid que trabalha neste café.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 narracao alinh=seq
+JP: まさかこの人が、沙織の恩人――？
+EN: Don't tell me, she is Saori's benefactor...?
+ES: No me digas, acaso ella es la benefactora de Saori...?
+PT: Não me diga que é ela a pessoa a quem a Saori deve tanto—?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 fala id=6625 locutor=沙織 alinh=id
+JP: 予約しておりました、沙織・バジーナでござる
+EN: Saori「I have a reservation under Saori Bajeena.」
+ES: 「Tengo una reservación bajo el nombre de Saori Bajeena.」
+PT: Esta humilde pessoa, Saori Bajeena, fez reserva, deveras.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 narracao alinh=seq
+JP: ではなかったみたいだ。
+EN: Doesn't look like that's the case.
+ES: No parece ser ese el caso.
+PT: Pelo jeito, não era.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@39 fala id=5487 locutor=きらら alinh=id
+JP: かしこまりました、バジーナ大尉♪
+EN: Kirara「Certainly, Lieutenant Bajeena♪」
+ES: 「Ciertamente, Teniente Bajeena♪」
+PT: Entendido, Capitã Bajeena♪
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 fala id=5488 locutor=きらら alinh=id
+JP: お席にご案内しまぁす。お連れ様がお待ちですよーう
+EN: Kirara「Please follow me to your seats. Your companion is＿waiting for you.」
+PT: Vou levar vocês à mesa. A sua acompanhante já está esperandooo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@41 fala id=5974 locutor=京介 alinh=id
+JP: おい沙織、連れって……
+EN: Kyousuke「Hey Saori, does she mean...」
+ES: 「Oye Saori, se refiere a...」
+PT: Ei, Saori, acompanhante......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@42 fala id=6626 locutor=沙織 alinh=id
+JP: ふふふ……どうやら先方を待たせてしまったようでござるな
+EN: Saori「Fufufu... Looks like we've kept someone waiting.」
+ES: 「Fufufu... Parece que hemos hecho esperar a alguien.」
+PT: Hehehe...... parece que deixamos a outra parte esperando, deveras.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=5489 locutor=きらら alinh=id
+JP: さ、こちらでぇす
+EN: Kirara「Now then, this way please.」
+ES: 「Ahora entonces, por aquí por favor.」
+PT: Por aqui, por favooor.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@50 narracao alinh=seq
+JP: きららさんの案内に従い、席まで行くと――
+EN: Following Kirara's lead, when we arrived at our＿seats...
+PT: Seguindo a Kirara-san até a mesa—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@51 narracao alinh=seq
+JP: 小柄な女の子が、俺たちを待っていた。
+EN: There was a little girl waiting for us.
+ES: Había una niña pequeña esperándonos.
+PT: uma garota baixinha estava esperando por nós.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=5519 locutor=？？ alinh=id
+JP: やほー
+EN: ??「Yaho~!」
+ES: 「Yaho~!」
+PT: Oiê.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 narracao alinh=seq
+JP: この可愛い娘が、沙織の恩人……？
+EN: This cute little girl... is Saori's benefactor?
+ES: Esta linda niña pequeña... es la benefactora de Saori?
+PT: Esta fofa é a pessoa a quem a Saori deve tanto......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@63 narracao alinh=seq
+JP: ぱっとみ、小学生にしか見えないんだが……？
+EN: At first glance, all I can see is an elementary school＿girl...?
+PT: À primeira vista, parece no máximo uma aluna do primário......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=6627 locutor=沙織 alinh=id
+JP: 大変お待たせいたしました。ご無沙汰しております
+EN: Saori「I am repentant for the wait. It has been a while.」
+ES: 「Estoy arrepentida por la espera. Ha pasado un tiempo.」
+PT: Desculpe a longa espera. Há quanto tempo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@79 fala id=5520 locutor=？？ alinh=id
+JP: そだねー。前々回の夏コミぶり――かな？
+EN: ??「It sure has! We last met around... two Summer＿Comikets ago?」
+PT: Né? Desde a penúltima Comiket de Verão—acho?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 fala id=6628 locutor=沙織 alinh=id
+JP: はい。お元気でしたか？
+EN: Saori「Yes. Have you been well?」
+ES: 「Sí. Has estado bien?」
+PT: Sim. Tem passado bem?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@87 fala id=5521 locutor=？？ alinh=id
+JP: あったりまえじゃーん♪　元気元気！
+EN: ??「Naturally~♪ I've been super!」
+ES: 「Naturalmente~♪ He estado súper!」
+PT: Claro que siiim♪ Bem, bem!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@89 fala id=5522 locutor=？？ alinh=id
+JP: それだけが取り柄だからねーん
+EN: ??「That's my only redeeming trait, after all.」
+ES: 「Esa es mi única cualidad redentora, después de todo.」
+PT: É a minha única qualidade, nééé.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 fala id=6629 locutor=沙織 alinh=id
+JP: またまた、ご冗談を
+EN: Saori「Again with your jokes.」
+ES: 「Otra vez con tus bromas.」
+PT: Ora, ora, está brincando.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 fala id=6630 locutor=沙織 alinh=id
+JP: あなたほど取り柄の多い方も、そういらっしゃらないでしょうに
+EN: Saori「There aren't many who possess the amount of＿great traits you have.」
+PT: Difícil encontrar alguém com tantas qualidades quanto você.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@99 fala id=5523 locutor=？？ alinh=id
+JP: もー、買い被りすぎー
+EN: ??「Geez, you think too much of me.」
+ES: 「Hombre, piensas demasiado bien de mí.」
+PT: Ah, para, tá me superestimando.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@105 fala id=5524 locutor=？？ alinh=id
+JP: フッ……あたしなど所詮《小さな庭園：プリティガーデン》の中では、一番の小物
+EN: ??「Heh... I am, after all, the smallest here at Pretty＿Garden.」
+PT: Heh...... no fim, eu sou só a mais insignificante deste pequeno jardim, o Pretty Garden.
+NT: 《小さな庭園：プリティガーデン》 → 'deste pequeno jardim, o Pretty Garden'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@111 fala id=5525 locutor=？？ alinh=id
+JP: なぁんてね♪
+EN: ??「Just kidding♪」
+ES: 「Solo bromeaba♪」
+PT: Brincadeirinha♪
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@112 narracao alinh=seq
+JP: このちゃらーい性格にも
+EN: This frivolous personality...
+ES: Esta personalidad frívola...
+PT: Esse jeito todo descolado,
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@113 narracao alinh=seq
+JP: 小学生みたいな見た目にも……
+EN: and that appearance of an elementary school girl...
+ES: y esa apariencia de chica de primaria...
+PT: essa aparência de aluna do primário......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@114 narracao alinh=seq
+JP: 確かに、覚えがある。
+EN: I remember seeing her before.
+ES: Recuerdo haberla visto antes.
+PT: eu conheço, com certeza.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@115 narracao alinh=seq
+JP: けど……前々回の夏コミ……？
+EN: But... two Summer Comikets ago...?
+ES: Pero... dos Summer Comikets atrás...?
+PT: Mas...... da penúltima Comiket de Verão......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@116 narracao alinh=seq
+JP: だったっけ？
+EN: Was that what she said?
+ES: Fue eso lo que dijo?
+PT: Será?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@117 narracao alinh=seq
+JP: なんかもっと、違うところで――
+EN: I feel that it was somewhere else instead...
+ES: Siento que fue en algún otro lugar...
+PT: Sei lá, parece que foi em outro lugar—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@118 narracao alinh=seq
+JP: あーくそ。喉まで出かかってんのに。
+EN: Ah crap. I had it on the tip of my tongue.
+ES: Ah caray. Lo tenía en la punta de mi lengua.
+PT: Ah, droga. Tá na ponta da língua.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@119 narracao alinh=seq
+JP: 少なくとも――『沙織・バジーナ』には似ていないと思うんだが。
+EN: Well, at least she doesn't resemble "Saori Bajeena".
+ES: Bueno, al menos ella no se parece a“Saori Bajeena”.
+PT: Pelo menos—acho que ela não se parece com a "Saori Bajeena".
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@120 narracao alinh=seq
+JP: 喋り方も、性格も、服装も。
+EN: Not in her speech, personality, or outfit.
+ES: Ni en su habla, personalidad o atuendo.
+PT: Nem no jeito de falar, nem na personalidade, nem na roupa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@122 fala id=5526 locutor=？？ alinh=id
+JP: それよりさー、さおりん氏ぃ
+EN: ??「That aside~, Saori-shi~」
+ES: 「Dejando eso de lado~, Saori-shi~」
+PT: Enfim, Saorin-shiii,
+NT: Claude: revisada e integrada 2026-11-04 | L22g aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@128 fala id=5527 locutor=？？ alinh=id
+JP: そっちの彼、紹介してちょーだい？
+EN: ??「Is that the guy you wanted to introduce me to?」
+ES: 「Es él el chico que querías presentarme?」
+PT: me apresenta esse rapaz aí?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@130 fala id=6631 locutor=沙織 alinh=id
+JP: そうでした。今日はお二人を引き合わせるのが、目的でござったな
+EN: Saori「Yes indeed. The whole purpose of today was to get＿you two to meet.」
+PT: É mesmo. O objetivo de hoje era apresentar vocês dois, deveras.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@136 fala id=6632 locutor=沙織 alinh=id
+JP: こほん、それでは――
+EN: Saori「*cough* Now then.」
+ES: 「*tos* Ahora entonces.」
+PT: Ahem, então—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@137 fala id=6633 locutor=沙織 alinh=id
+JP: こちらは、高坂京介氏
+EN: Saori「This is Kousaka Kyousuke-shi.」
+ES: 「Este es Kousaka Kyousuke-shi.」
+PT: este é Kousaka Kyousuke-shi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@139 fala id=6634 locutor=沙織 alinh=id
+JP: ふふん――拙者の彼氏でござる
+EN: Saori「Fufun~, my boyfriend.」
+ES: 「Fufun~, mi novio.」
+PT: Hehe—o namorado desta humilde pessoa, deveras.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@145 fala id=5528 locutor=？？ alinh=id
+JP: えっ？
+EN: ??「Eh?」
+ES: 「Eh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@146 fala id=5975 locutor=京介 alinh=id
+JP: ど、ども
+EN: Kyousuke「H-Hey there.」
+ES: 「H-Hola.」
+PT: P-prazer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@152 fala id=5529 locutor=？？ alinh=id
+JP: ｛120：え｝｛110：え｝――ッ！　｛150：マジで！？｝　マジで｛125：マジで！？｝
+EN: ??「｛120：E｝｛110：h｝--!　｛150：Really!?｝ Really ｛125：really!?｝」
+ES: 「｛120：E｝｛110：h｝--!　｛150：En serio!?｝ En serio ｛125：en serio!?｝」
+PT: Hãã——! Sério!? Sério sério!?
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@153 fala id=5530 locutor=？？ alinh=id
+JP: 沙織ちゃんの彼氏！？
+EN: ??「Saori-chan's boyfriend!?」
+ES: 「El novio de Saori-chan!?」
+PT: Namorado da Saori-chan!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@154 fala id=5531 locutor=？？ alinh=id
+JP: ｛120：ウソウソ！　すっごー！！｝
+EN: ??「｛120：No way, no way! Wow-!!｝」
+ES: 「｛120：No puede ser, no puede ser! Wow-!!｝」
+PT: Mentira, mentira! Que demais!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@160 fala id=5532 locutor=？？ alinh=id
+JP: へぇ～～～～～～～～～～～～っ
+EN: ??「Whaaaaaaaaa~~」
+ES: 「Whaaaaaaaaa~~」
+PT: Nossaaaaaaaaaaaaa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@161 narracao alinh=seq
+JP: テンション高けーガキだな。
+EN: This is one high-spirited kid.
+ES: Este es un niño con muchos ánimos.
+PT: Que pirralha mais agitada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@162 narracao alinh=seq
+JP: 沙織の恩人ってことは、高校生くらい……か？
+EN: Isn't Saori's benefactor, around the level of a high＿schooler...?
+PT: Se é a pessoa a quem a Saori deve tanto, deve ser do ensino médio, por aí......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@163 narracao alinh=seq
+JP: 小学生……いいとこ中学生にしか見えないけど。
+EN: Elementary... I was expecting at least a middle＿schooler.
+PT: Mas parece aluna do primário...... no máximo do fundamental.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@165 fala id=5533 locutor=？？ alinh=id
+JP: いーじゃんいーじゃん。あたしけっこー好みかも
+EN: ??「Not bad, not bad. He's definitely my type.」
+ES: 「Nada mal, nada mal. Definitivamente es mi tipo.」
+PT: Gostei, gostei. Acho que ele faz bem o meu tipo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@171 fala id=6635 locutor=沙織 alinh=id
+JP: あげませんぞ？
+EN: Saori「I won't give him to you, y'know?」
+ES: 「No te lo voy a dar, sabes?」
+PT: Não vou dar, deveras.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@173 fala id=5534 locutor=？？ alinh=id
+JP: はぁ～い
+EN: ??「Kay~.」
+ES: 「Kay~.」
+PT: Táaa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@174 narracao alinh=seq
+JP: 俺の好みとは違うタイプだが、かなりの美少女ではある。
+EN: She's not exactly my type, but she's still pretty＿gorgeous.
+PT: Não é o meu tipo, mas é uma garota bem bonita.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@175 narracao alinh=seq
+JP: 可愛い女の子に『好み』って言われて、若干テンション上がってきたぜ。
+EN: When a cute girl calls me her "type", I can't help＿but get excited.
+PT: Ouvir uma garota fofa dizer que eu sou o tipo dela me deixou meio animado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@181 fala id=6636 locutor=沙織 alinh=id
+JP: それでは京介氏。紹介いたします
+EN: Saori「Now then Kyousuke-shi. I'll introduce her to you.」
+ES: 「Ahora entonces Kyousuke-shi. Te la presentaré.」
+PT: Então, Kyousuke-shi. Deixe-me apresentar:
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@183 fala id=6637 locutor=沙織 alinh=id
+JP: こちらは、来栖彼方さん。拙者の古い知り合いで――大切な恩人でござる
+EN: Saori「This is Kurusu Kanata-san. She is an old＿acquaintance as well as my precious benefactor.」
+PT: esta é a Kurusu Kanata-san. Uma velha conhecida desta humilde pessoa—e alguém a quem devo muito, deveras.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@184 narracao alinh=seq
+JP: 沙織はいつもの『氏』ではなく、『さん』付けで彼女を呼んだ。
+EN: Saori used "-san." instead of her usual "-shi" suffix.
+ES: Saori usó “-san” en lugar de su usual sufijo“-shi”.
+PT: A Saori a chamou com "-san", não com o "-shi" de sempre.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@185 narracao alinh=seq
+JP: 恩人で――特別だから。
+EN: Since it's her benefactor, she's special.
+ES: Ya que es su benefactora, es especial.
+PT: Porque é alguém a quem deve muito—e especial.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@191 fala id=5535 locutor=彼方 alinh=id
+JP: よろしくねん、きょーすけくん♪
+EN: Kanata「Good to meet-cha, Kyousuke-kun♪」
+ES: 「Mucho gusto-conocerte, Kyousuke-kun♪」
+PT: Prazer, Kyousuke-kun♪
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@192 fala id=5976 locutor=京介 alinh=id
+JP: こちらこそ、よろしく
+EN: Kyousuke「Same here, nice to meet you.」
+ES: 「Igualmente, encantado de conocerte.」
+PT: O prazer é meu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@193 narracao alinh=seq
+JP: 来栖彼方ちゃんか。
+EN: Kurusu Kanata-chan, huh.
+ES: Kurusu Kanata-chan, eh.
+PT: Kurusu Kanata-chan, é.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@194 narracao alinh=seq
+JP: うーん、なんだか名前まで聞き覚えがあるよーな。
+EN: Hmm, somehow that name sounds familiar.
+ES: Hmm, de alguna forma ese nombre suena familiar.
+PT: Hmm, até o nome me soa familiar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@195 fala id=5977 locutor=京介 alinh=id
+JP: えーと、来栖ちゃんって呼べばいいかな
+EN: Kyousuke「Um, is it fine if I call you Kurusu-chan?」
+ES: 「Um, está bien si te llamo Kurusu-chan?」
+PT: Hã, posso te chamar de Kurusu-chan?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@197 fala id=5536 locutor=彼方 alinh=id
+JP: もっと気軽に呼んでいいよー
+EN: Kanata「It's okay to be more casual~」
+ES: 「Está bien ser más casual~」
+PT: Pode me chamar de um jeito mais à vontade.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@198 fala id=5978 locutor=京介 alinh=id
+JP: じゃあ……彼方ちゃん？
+EN: Kyousuke「Then... Kanata-chan?」
+ES: 「Entonces... Kanata-chan?」
+PT: Então...... Kanata-chan?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@204 fala id=5537 locutor=彼方 alinh=id
+JP: それでもいーけどぉ
+EN: Kanata「That's fine, sure... but...」
+ES: 「Eso está bien, claro... pero...」
+PT: Pode ser, mas
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@206 fala id=5538 locutor=彼方 alinh=id
+JP: あたしのことはぁ――かなかなちゃんって呼んでちょーだい？
+EN: Kanata「Could you call me, Kanakana-chan?」
+ES: 「Podrías llamarme, Kanakana-chan?」
+PT: me chama de—Kana-Kana-chan?
+NT: かなかなちゃん: mesmo apelido da Kanako no Disco 1 ('Kana-Kana-chan'); daí o déjà-vu. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@207 narracao alinh=seq
+JP: ……なんだこの既視感は。
+EN: ...What's with this deja vu.
+ES: ...Qué es con este déjà vu.
+PT: ......Que déjà-vu é esse?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@208 narracao alinh=seq
+JP: この台詞、以前にも、他の誰かから聞いた気がすんぞ。
+EN: I know I've heard this line from someone before.
+ES: Sé que he escuchado esta línea de alguien antes.
+PT: Essa fala, sinto que já ouvi de outra pessoa antes.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@214 fala id=6638 locutor=沙織 alinh=id
+JP: 京介氏、京介氏
+EN: Saori「Kyousuke-shi, Kyousuke-shi.」
+ES: 「Kyousuke-shi, Kyousuke-shi.」
+PT: Kyousuke-shi, Kyousuke-shi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@215 fala id=5979 locutor=京介 alinh=id
+JP: ……ん？　どーした？
+EN: Kyousuke「...Huh? What's up?」
+ES: 「...Huh? Qué ocurre?」
+PT: ......Hm? O que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@216 fala id=6639 locutor=沙織 alinh=id
+JP: 年上、年上
+EN: Saori「She's our senior, older even.」
+ES: 「Ella es nuestra senpai, mayor incluso.」
+PT: Mais velha, mais velha.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@217 fala id=5980 locutor=京介 alinh=id
+JP: は？　誰が？
+EN: Kyousuke「Huh? Who is?」
+ES: 「Huh? Quién es?」
+PT: Hã? Quem?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@223 fala id=6640 locutor=沙織 alinh=id
+JP: 彼方さんは、京介氏よりも年上ですぞ？
+EN: Saori「Kanata-san is older than you, you know?」
+ES: 「Kanata-san es mayor que tú, sabes?」
+PT: Kanata-san é mais velha que Kyousuke-shi, sabia?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@224 fala id=5981 locutor=京介 alinh=id
+JP: ……な、なんだと？
+EN: Kyousuke「...W-What did you say?」
+ES: 「...Q-Qué dijiste?」
+PT: ......O-o quê?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@230 narracao alinh=seq
+JP: 慌てて彼方ちゃん――もとい彼方さんに向き直ると
+EN: In a panic, I look again at Kanata-chan, I mean＿Kanata-san.
+PT: Me virei às pressas pra Kanata-chan—ou melhor, Kanata-san—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@236 fala id=5539 locutor=彼方 alinh=id
+JP: ひひ、ばれちった
+EN: Kanata「Hihi, I got exposed.」
+ES: 「Hihi, fui descubierta.」
+PT: Hihi, fui descoberta.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@237 fala id=5982 locutor=京介 alinh=id
+JP: ……マジに、年上？
+EN: Kyousuke「...For real? You're older?」
+ES: 「...En serio? Eres mayor?」
+PT: ......Mais velha, sério?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@239 fala id=5540 locutor=彼方 alinh=id
+JP: ちす。これでも社会人でっす
+EN: Kanata「Yo. I'm a working adult, despite my appearance.」
+ES: 「Yo. Soy una adulta trabajadora, a pesar de mi apariencia.」
+PT: Isso. Por incrível que pareça, já trabalho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@240 fala id=5983 locutor=京介 alinh=id
+JP: ……全然見えない
+EN: Kyousuke「...I can't picture that at all.」
+ES: 「...No puedo imaginármelo en absoluto.」
+PT: ......Nem parece.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@242 fala id=5541 locutor=彼方 alinh=id
+JP: うひひひー、あたしちょー若く見られるんだよねー
+EN: Kanata「Uhihihi-, I look way younger than I actually am.」
+ES: 「Uhihihi-, me veo mucho más＿joven de lo querealmente soy.」
+PT: Uhihihi, todo mundo me acha supernova.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@248 fala id=5542 locutor=彼方 alinh=id
+JP: 《まだＪＫでも：　じょしこーせー　》通用するかなぁ？
+EN: Kanata「I wonder if I could pass for a high schooler?」
+ES: 「Me pregunto si podría pasar＿por una chica depreparatoria?」
+PT: Será que ainda passo por colegial?
+NT: 《まだＪＫでも：じょしこーせー》 → 'colegial'; @249 《ＪＳ：じょししょーがくせー》 → 'aluna do primário'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@249 narracao alinh=seq
+JP: 《ＪＳでも十分：じょししょーがくせー》に通用します。
+EN: You mean an elementary schooler.
+ES: Querrás decir de primaria.
+PT: Passa até por aluna do primário.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@250 fala id=5984 locutor=京介 alinh=id
+JP: えーと、彼方さん
+EN: Kyousuke「Um, Kanata-san.」
+ES: 「Um, Kanata-san.」
+PT: Hã, Kanata-san.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@256 fala id=5543 locutor=彼方 alinh=id
+JP: なにかな？　きょーすけくん
+EN: Kanata「What is it, Kyousuke-kun?」
+ES: 「Qué ocurre, Kyousuke-kun?」
+PT: O quê, Kyousuke-kun?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@257 fala id=5985 locutor=京介 alinh=id
+JP: 彼方さんは、沙織の恩人で、あの眼鏡をくれた人なんだって聞いているんですけど
+EN: Kyousuke「You're Saori's benefactor, the person who gave her＿those glasses, is what I've heard but...」
+PT: Me disseram que a Kanata-san é a pessoa a quem a Saori deve muito, que deu aqueles óculos pra ela.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@259 fala id=5544 locutor=彼方 alinh=id
+JP: 恩人って……あはは、あたしなんにもしてないよ？
+EN: Kanata「Benefactor...? Ahaha, I haven't done anything of that＿sort though.」
+PT: Deve muito...... ahaha, eu não fiz nada, não.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@261 fala id=5545 locutor=彼方 alinh=id
+JP: フツーにさおりん氏と、楽しく遊んでただけ
+EN: Kanata「I just hang out with her, like I normally do.」
+ES: 「Solo salgo con ella, como normalmente hago.」
+PT: Só me divertia normal com a Saorin-shi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@267 fala id=6641 locutor=沙織 alinh=id
+JP: 拙者にとっては、一生返しきれないほどの恩でござるよ
+EN: Saori「Which to me, was worth more than I can payback＿in a lifetime.」
+PT: Para esta humilde pessoa, é uma dívida que não se paga numa vida inteira, deveras.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@273 fala id=5546 locutor=彼方 alinh=id
+JP: 相変わらずおーげさだよね
+EN: Kanata「Just as always, you exaggerate too much.」
+ES: 「Justo como siempre, exageras demasiado.」
+PT: Exagerada como sempre, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@275 fala id=6642 locutor=沙織 alinh=id
+JP: 大げさではありません
+EN: Saori「Not at all.」
+ES: 「Para nada.」
+PT: Não é exagero.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@281 fala id=6643 locutor=沙織 alinh=id
+JP: 拙者がオタクっ娘あつまれーというサークルを作って、いままでなんとかやって来られたのも
+EN: Saori「Since the beginning when I formed the "Otaku Girls＿Unite" circle, till now.」
+PT: Se esta humilde pessoa criou o círculo "Garotas Otaku, Juntem-se!" e conseguiu levá-lo até hoje,
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@287 fala id=6644 locutor=沙織 alinh=id
+JP: 彼方さんが背中を押してくれたからではありませんか
+EN: Saori「Kanata-san, you were the one who gave me the＿push to start it all.」
+PT: foi porque você me deu um empurrão, não foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@289 fala id=5547 locutor=彼方 alinh=id
+JP: ……な、なんかしたっけな
+EN: Kanata「...S-So I did do something, huh.」
+ES: 「...A-Así que sí hice algo, eh.」
+PT: ......Eu fiz alguma coisa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@290 narracao alinh=seq
+JP: 謙遜ではなく、本気で焦っている様子の彼方さん。
+EN: It wasn't out of modesty, but Kanata-san really＿became flustered.
+PT: Não é modéstia: a Kanata-san parece realmente aflita.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@294 fala id=6645 locutor=沙織 alinh=id
+JP: はい、それはもう、力強く厳しい激励をいただきましたぞ
+EN: Saori「Yeah, it gave me a great amount of strong and＿stern encouragement.」
+PT: Sim, e como; recebi um incentivo forte e severo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@295 narracao alinh=seq
+JP: 沙織にとっては、それこそ人生を左右するほどのことだったみたいだが。
+EN: But to Saori, it was definitely a life-changing event.
+ES: Pero para Saori, definitivamente fue un evento que cambió＿su vida.
+PT: Para a Saori, pelo jeito, foi algo que mudou a vida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@297 fala id=5548 locutor=彼方 alinh=id
+JP: へー、そうなんだぁー、あっははは♪　いや～、すごいね、当時のあたし！
+EN: Kanata「Heh~, really~, ahahaha♪ Oh my~, I must have＿been amazing back then!」
+PT: Ah, é mesmooo, ahahaha♪ Nossa, que incrível, a eu daquela época!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@298 narracao alinh=seq
+JP: 『ヤッベ全然覚えてねーよ』と顔に書いてある。
+EN: "Crap! I don't remember at all!" is written all over＿her face.
+PT: Tá escrito na cara dela: "Ferrou, não lembro de nada".
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@299 narracao alinh=seq
+JP: そういう人らしい。
+EN: She certainly seems like that kind of person.
+ES: Ciertamente parece ser ese tipo de persona.
+PT: Parece que ela é assim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@305 fala id=5549 locutor=彼方 alinh=id
+JP: さて
+EN: Kanata「Now then.」
+ES: 「Ahora entonces.」
+PT: Bom,
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@307 fala id=5550 locutor=彼方 alinh=id
+JP: 積もる話もあることだし――きょーすけくんもいることだし
+EN: Kanata「We have plenty to talk about, and Kyousuke-kun is＿here too.」
+PT: como tem muita história pra contar—e o Kyousuke-kun tá aqui
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@309 fala id=5551 locutor=彼方 alinh=id
+JP: あたしも当時のこと、けっこー忘れてるっぽいし
+EN: Kanata「And besides, I pretty much forgotten all about＿what happened.」
+PT: e eu também pareço ter esquecido boa parte daquela época
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@311 fala id=6646 locutor=沙織 alinh=id
+JP: そうでござるな
+EN: Saori「Yeah.」
+ES: 「Sí.」
+PT: Verdade, deveras.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@317 fala id=6647 locutor=沙織 alinh=id
+JP: 少しだけ……昔話をするとしましょうか
+EN: Saori「Let's bring the past back up then.」
+ES: 「Saquemos el pasado a relucir entonces.」
+PT: Vamos...... contar um pouco do passado, então.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
