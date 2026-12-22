@@ -1313,3 +1313,9 @@ intocada. **Próximo: L2** (leitura JP × PT de 1.901 falas do D2, 1.862 em BKIR
 - Mike pré-aprovou as médias 01–04, 08–12 e 14–17 do bloco 1, para aplicar só no lote conjunto.
 - Ao aplicar a L2-44 (título de `_BKIR_0016A`), mudar também o envpsp 5137 do D2 e o registro de interface.
 - Restam 512 falas: `_BKIR_0019A` a `_BKIR_0025A` (473) + 39 soltas.
+
+### 22/12 — L2: blocos 1 e 2 aplicados; bloco 3 lido, aguardando aprovação
+- Aplicadas 50 falas (item `L2_B12`) + envpsp 5137 do D2; commit 965d3b40. L2-41 mantida com "o senhor" (a Ayase usa em 9 falas da cena). Testes da nuvem OK.
+- Bloco 3 (`_BKIR_0019A` a `_BKIR_0025A` + 39 soltas): 18 propostas, L2-51 a L2-68 (1 grave, 5 médias, 12 leves); 76 separadas. Simulação: 18 aceitas, 0 recusadas. **Nada aplicado.**
+- Consolidado: `AUDITORIA_LINGUISTICA_17DEZ/L2_22dez/LEIA-ME.md`.
+- Próximo: aprovação do bloco 3 e decisão do Mike sobre L3, L4 e L5. Etapa local (OBJ em memória) continua pendente e agora cobre também o L2.
