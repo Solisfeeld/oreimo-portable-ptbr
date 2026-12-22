@@ -1,0 +1,702 @@
+# CENA _EMAN_0009A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 修学旅行→家族旅行……
+EN: School Trip→Family Trip
+ES: Viaje De Estudios→Viaje Familiar
+PT: Excursão da escola → viagem em família......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@20 fala id=7665 locutor=京介 alinh=id
+JP: で、次はどこに行く？＿正直、俺はどこが名所なのかすら、ほとんどわかんねえんだけど
+EN: Kyousuke「So, where are we going next? Frankly, I don't know＿where the famous spots are around here.」
+PT: E aí, aonde a gente vai agora? Sinceramente, eu mal sei quais são os lugares famosos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@26 fala id=8343 locutor=麻奈実 alinh=id
+JP: ちょっと待ってね。調べるから……
+EN: Manami「Hold on, let me check...」
+ES: 「Espera, déjame revisar...」
+PT: Espera um pouquinho. Vou procurar...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@29 narracao alinh=seq
+JP: 麻奈実は一冊の観光本を取り出し、付箋の貼ってあるページを真面目な顔で見ている。
+EN: Manami pulls out a sightseeing guidebook, diligently＿looking through the page she marked with some＿post-it notes.
+PT: A Manami tira um guia de turismo e olha, séria, as páginas marcadas com post-it.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@30 fala id=7666 locutor=京介 alinh=id
+JP: そんなの持ってきてたのか
+EN: Kyousuke「You even brought that along, huh...」
+ES: 「Trajiste hasta eso, eh...」
+PT: Você trouxe isso?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 fala id=8344 locutor=麻奈実 alinh=id
+JP: あ、ごめんね。隠すつもりはなかったんだけど……
+EN: Manami「Oh, sorry. I wasn't trying to hide it or anything...」
+ES: 「Oh, perdón. No intentaba ocultarlo ni nada...」
+PT: Ah, desculpa. Não era pra esconder...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@40 fala id=7667 locutor=京介 alinh=id
+JP: しかしそのガイドブック、かなり読み込んでいる感じがするんだが
+EN: Kyousuke「Judging from the state of that book, it sure seems＿like you've been reading it pretty thoroughly.」
+PT: Mas esse guia parece que já foi lido e relido.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@42 fala id=8345 locutor=麻奈実 alinh=id
+JP: 二人きりの旅行だし、面白いところがあればいいなぁって思って……
+EN: Manami「It's just the two of us, so I thought it would be＿nice to find some interesting places to visit.」
+PT: É uma viagem só nós dois, então eu queria achar lugares legais...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@43 fala id=7668 locutor=京介 alinh=id
+JP: 修学旅行のしおりの時もそうだったよな
+EN: Kyousuke「Just like what happened during the school trip.」
+ES: 「Tal como pasó en el viaje escolar.」
+PT: Foi assim também com o guia da excursão da escola, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@49 fala id=8346 locutor=麻奈実 alinh=id
+JP: ええっ、あの時とは違うよぉ
+EN: Manami「Oh, it's totally different compared to that.」
+ES: 「Oh, es totalmente diferente comparado con eso.」
+PT: Hã, não é igual àquela vez~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@50 fala id=7669 locutor=京介 alinh=id
+JP: まあ確かに、他の奴に気を遣う必要はないけど
+EN: Kyousuke「I guess that's true. We don't have to worry about＿other people now.」
+PT: Bom, é verdade que não precisa se preocupar com os outros.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@51 narracao alinh=seq
+JP: 修学旅行とは違って、気ままな二人旅なんだから、焦る必要はどこにもない。
+EN: Unlike the school trip, it's free and easy with just＿the two of us, so there's no need to rush.
+PT: Diferente da excursão, é uma viagem livre a dois; não precisa ter pressa nenhuma.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@57 fala id=8347 locutor=麻奈実 alinh=id
+JP: うん。だから、きょうちゃんも気になるところがあったら言ってね？
+EN: Manami「Yup. So, Kyou-chan, just let me know if there are＿any places you want to check out.」
+PT: É. Por isso, se tiver algum lugar que te interessa, fala, tá, Kyou-chan?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@58 fala id=7670 locutor=京介 alinh=id
+JP: おう
+EN: Kyousuke「'Kay.」
+ES: 「Vale.」
+PT: Pode deixar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@64 fala id=8348 locutor=麻奈実 alinh=id
+JP: えへへっ、それじゃあ、どこにしようか……
+EN: Manami「Ehehe, now then... where should we go...?」
+ES: 「Jejeje, ahora entonces... a dónde deberíamos ir...?」
+PT: Hehe, então, aonde vamos...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@66 fala id=7671 locutor=京介 alinh=id
+JP: なぁ、地主神社とかどうだ？
+EN: Kyousuke「Hey, how about the Jishu Shrine?」
+ES: 「Oye, qué tal el santuario Jishu?」
+PT: Escuta, que tal o santuário Jishu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@72 fala id=8349 locutor=麻奈実 alinh=id
+JP: きょうちゃん、行きたいの？
+EN: Manami「Do you want to go, Kyou-chan?」
+ES: 「Tú quieres ir, Kyou-chan?」
+PT: Você quer ir, Kyou-chan?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=7672 locutor=京介 alinh=id
+JP: 俺がってより……お前はたしか縁結びの滝とか、見たかったんじゃなかったっけ？
+EN: Kyousuke「Don't worry about me, but didn't you say you'd like＿to visit the waterfall famed for marriages?」
+PT: Não sou eu... você não queria ver a tal cachoeira casamenteira?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@79 fala id=8350 locutor=麻奈実 alinh=id
+JP: そうなんだけど……今は別にいいかなって
+EN: Manami「Well yeah, but... I think I'm fine now.」
+ES: 「Bueno sí, pero... Creo que ya estoy bien.」
+PT: Queria, mas... agora acho que não precisa.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@80 fala id=7673 locutor=京介 alinh=id
+JP: ？　それってどういうことだ？
+EN: Kyousuke「? What do you mean by that?」
+ES: 「? A qué te refieres?」
+PT: ? Como assim?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 fala id=8351 locutor=麻奈実 alinh=id
+JP: ……だってもう、叶っちゃったから
+EN: Manami「Well, my wish has come true.」
+ES: 「Bueno, mi deseo se hizo realidad.」
+PT: ......Porque já se realizou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@82 fala id=7674 locutor=京介 alinh=id
+JP: ま、まぁ、確かにもう必要ねえよな
+EN: Kyousuke「Y-Yeah, I guess there's no need to go then.」
+ES: 「S-Sí, supongo que entonces no hace falta ir.」
+PT: B-bom, de fato, já não precisa mais, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@83 narracao alinh=seq
+JP: すでに恋人がいるのに、わざわざ縁結びに行くってのもおかしな話だ。
+EN: If you're already with someone, it would be kind of＿strange to go get blessed to find a lover...
+PT: Ir a um lugar casamenteiro quando já se tem namorado é meio estranho mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 fala id=8352 locutor=麻奈実 alinh=id
+JP: わたしは、きょうちゃんでよかったけど……きょうちゃんは、わたしでよかった？
+EN: Manami「I'm happy to be with you, Kyou-chan. But... I＿wonder if you feel the same?」
+PT: Eu fiquei feliz que foi o Kyou-chan... e o Kyou-chan, ficou feliz que fui eu?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@86 fala id=7675 locutor=京介 alinh=id
+JP: そんなの、一々聞かなくてもいいだろ？
+EN: Kyousuke「You don't even need to ask me that, do you?」
+ES: 「Ni siquiera necesitas preguntarme eso, no?」
+PT: Isso não precisa ficar perguntando, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 fala id=8353 locutor=麻奈実 alinh=id
+JP: えへへ……うん、そうみたい
+EN: Manami「Hehe... Yup, I thought so.」
+ES: 「Jeje... Sip, lo pensaba.」
+PT: Hehe... é, parece que sim.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@94 fala id=7676 locutor=京介 alinh=id
+JP: 考えてるけど、なかなか思いつかねえんだよなあ
+EN: Kyousuke「I've thought about it, but nothing comes to mind.」
+ES: 「Lo he pensado, pero nada se me ocurre.」
+PT: Tô pensando, mas não me vem nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 fala id=8354 locutor=麻奈実 alinh=id
+JP: 一緒にガイドブック見る？
+EN: Manami「Want to read this sightseeing guide with me??」
+ES: 「Quieres leer esta guía turística conmigo??」
+PT: Quer ver o guia comigo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@101 fala id=7677 locutor=京介 alinh=id
+JP: 決まってからでいいよ。＿その一冊しかねえんだろ？
+EN: Kyousuke「I'll read it after you've finished. You only have that＿one guidebook after all.」
+PT: Depois que você decidir. Você só tem esse, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@107 fala id=8355 locutor=麻奈実 alinh=id
+JP: あ、うん……ちょっと待っててね。すぐに決めるから
+EN: Manami「Ah, yeah... okay, hold on. I'll make a decision soon.」
+ES: 「Ah, sí... ok, espera. Tomaré una decisión pronto.」
+PT: Ah, é... espera um pouquinho. Já vou decidir.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@108 fala id=7678 locutor=京介 alinh=id
+JP: そんなに慌てなくてもいいって
+EN: Kyousuke「There's no need to rush.」
+ES: 「No hay necesidad de apurarse.」
+PT: Não precisa ter pressa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@114 fala id=8356 locutor=麻奈実 alinh=id
+JP: この『あだし野念仏寺』ってところから、嵐山にある＿『渡月橋』までお散歩とか、どうかな？
+EN: Manami「How about we go for a stroll from Adashino＿Nenbutsu Temple to the Togetsu-kyo Bridge in＿Arashiyama?」
+PT: Que tal um passeio a pé desse tal "Adashino Nenbutsu-ji" até a "Togetsukyo", em Arashiyama?
+NT: あだし野念仏寺 = Adashino Nenbutsu-ji; 渡月橋 = Togetsukyo (ponte de Arashiyama). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@115 fala id=7679 locutor=京介 alinh=id
+JP: 『渡月橋』？
+EN: Kyousuke「Togetsu-kyo?」
+ES: 「Togetsu-kyo?」
+PT: "Togetsukyo"?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@121 fala id=8357 locutor=麻奈実 alinh=id
+JP: 嵐山の麓のあたりにある橋なんだって。欄干は木で出来てるって書いてあるよ～
+EN: Manami「Literally "Moon Crossing Bridge", it's at the foot of＿Arashiyama. Says here it's made of wood~」
+PT: Diz que é uma ponte perto do pé da montanha de Arashiyama. Aqui fala que o parapeito é de madeira~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@123 fala id=8358 locutor=麻奈実 alinh=id
+JP: 緑もいっぱいあって綺麗で、たくさんお寺もあるみたいだし
+EN: Manami「There's lots of greenery around there, along with＿many temples as well.」
+PT: Também tem bastante verde, é bonito, e parece que tem um monte de templos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@124 narracao alinh=seq
+JP: なんつーか、感性がお年を召してるっていうか……渋いチョイスだよな。まあいいけど。
+EN: You know, she's definitely living up to her title as an＿old lady... What a plain and simple choice. I don't＿dislike that side of her though.
+PT: Como é que eu posso dizer, é uma sensibilidade de gente mais velha... uma escolha bem tradicional. Bom, tudo bem.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@125 fala id=7680 locutor=京介 alinh=id
+JP: 構わないけど、見た感じ結構歩くみたいだぞ？　大丈夫か？
+EN: Kyousuke「Fine by me, but looks like it's a long way to go. Can＿you handle it?」
+PT: Por mim tudo bem, mas parece que é bastante caminhada. Vai aguentar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@127 fala id=8359 locutor=麻奈実 alinh=id
+JP: 大丈夫だよ。氷砂糖はまだあるし、汗をかいたときの飲み物と塩飴もちゃんと用意してあるよ
+EN: Manami「Don't worry. There's still some rock candy left,＿there's also drinks and hydration salts if we get＿sweaty.」
+PT: Vou. Ainda tenho pedrinhas de açúcar, e trouxe bebida pra quando suar e bala de sal também.
+NT: 塩飴 = bala de sal (contra calor). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@128 fala id=7681 locutor=京介 alinh=id
+JP: 準備良すぎだろ！
+EN: Kyousuke「Aren't you a little crazy prepared for everything?!」
+ES: 「Acaso no estás preparada para todo como una loca?!」
+PT: Preparada demais!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@129 narracao alinh=seq
+JP: っていうか、その準備とか発想とかが古臭いよ！
+EN: I mean, that way of thinking and prepping for the＿worst is way too old-fashioned!
+PT: Aliás, esses preparativos e essas ideias são coisa de antigamente!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@130 narracao alinh=seq
+JP: こいつ、本当に俺と同い年なんだよな？　時々、本気で疑わしくなるんだが……
+EN: Is she really the same age as me? Sometimes I＿really wonder...
+PT: Ela tem mesmo a mesma idade que eu? Às vezes eu duvido de verdade...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@136 fala id=8360 locutor=麻奈実 alinh=id
+JP: ちゃ～んときょうちゃんの分もあるからね？
+EN: Manami「I even have enough for you too, Kyou-chan.」
+ES: 「Incluso tengo suficiente para ti también, Kyou-chan.」
+PT: Tem a parte do Kyou-chan também, tá~?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@137 fala id=7682 locutor=京介 alinh=id
+JP: いや、ありがたいけどさ……
+EN: Kyousuke「Well, I definitely appreciate that, but...」
+ES: 「Bueno, ciertamente lo agradezco, pero...」
+PT: Não, eu agradeço, mas...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@138 narracao alinh=seq
+JP: もうなんというか、恋人と旅行っていうよりは家族旅行って感じだよなぁ、これだと……
+EN: What is this? It's turning out to be a family trip than＿a trip for lovers...
+PT: Sei lá, desse jeito parece mais uma viagem em família do que uma viagem com a namorada...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@140 fala id=8361 locutor=麻奈実 alinh=id
+JP: お天気もいいし、きっとお散歩したら気持ちいいよぉ～
+EN: Manami「The weather's pretty good too, so a stroll would＿feel really nice~」
+PT: O tempo tá bom, com certeza vai ser gostoso passear~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@141 fala id=7683 locutor=京介 alinh=id
+JP: だな。せっかくの京都だ、目一杯満喫しようぜ
+EN: Kyousuke「For sure. I mean, we're already here, so let's enjoy＿Kyoto to the fullest.」
+PT: É. Já que estamos em Kyoto, vamos aproveitar ao máximo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@147 fala id=8362 locutor=麻奈実 alinh=id
+JP: うんっ
+EN: Manami「Yup!」
+ES: 「Sip!」
+PT: Vamos!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@171 fala id=7665 locutor=京介 alinh=seq
+JP: で、次はどこに行く？＿正直、俺はどこが名所なのかすら、ほとんどわかんねえんだけど
+EN: Kyousuke「So, where are we going next? Frankly, I don't know＿where the famous spots are around here.」
+PT: E aí, aonde a gente vai agora? Sinceramente, eu mal sei quais são os lugares famosos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@177 fala id=8343 locutor=麻奈実 alinh=seq
+JP: ちょっと待ってね。調べるから……
+EN: Manami「Hold on, let me check...」
+ES: 「Espera, déjame revisar...」
+PT: Espera um pouquinho. Vou procurar...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@180 narracao alinh=seq
+JP: 麻奈実は一冊の観光本を取り出し、付箋の貼ってあるページを真面目な顔で見ている。
+EN: Manami pulls out a sightseeing guidebook, diligently＿looking through the page she marked with some＿post-it notes.
+PT: A Manami tira um guia de turismo e olha, séria, as páginas marcadas com post-it.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@181 fala id=7666 locutor=京介 alinh=seq
+JP: そんなの持ってきてたのか
+EN: Kyousuke「You even brought that along, huh...」
+ES: 「Trajiste hasta eso, eh...」
+PT: Você trouxe isso?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@186 fala id=8344 locutor=麻奈実 alinh=seq
+JP: あ、ごめんね。隠すつもりはなかったんだけど……
+EN: Manami「Oh, sorry. I wasn't trying to hide it or anything...」
+ES: 「Oh, perdón. No intentaba ocultarlo ni nada...」
+PT: Ah, desculpa. Não era pra esconder...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@191 fala id=7667 locutor=京介 alinh=seq
+JP: しかしそのガイドブック、かなり読み込んでいる感じがするんだが
+EN: Kyousuke「Judging from the state of that book, it sure seems＿like you've been reading it pretty thoroughly.」
+PT: Mas esse guia parece que já foi lido e relido.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@193 fala id=8345 locutor=麻奈実 alinh=seq
+JP: 二人きりの旅行だし、面白いところがあればいいなぁって思って……
+EN: Manami「It's just the two of us, so I thought it would be＿nice if we went to interesting places.」
+PT: É uma viagem só nós dois, então eu queria achar lugares legais...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@194 fala id=7668 locutor=京介 alinh=seq
+JP: 修学旅行のしおりの時もそうだったよな
+EN: Kyousuke「Just like what happened during the school trip.」
+ES: 「Tal como pasó en el viaje escolar.」
+PT: Foi assim também com o guia da excursão da escola, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@200 fala id=8346 locutor=麻奈実 alinh=seq
+JP: ええっ、あの時とは違うよぉ
+EN: Manami「Oh, it's totally different compared to that.」
+ES: 「Oh, es totalmente diferente comparado con eso.」
+PT: Hã, não é igual àquela vez~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@201 fala id=7669 locutor=京介 alinh=seq
+JP: まあ確かに、他の奴に気を遣う必要はないけど
+EN: Kyousuke「I guess that's true. We don't have to worry about＿other people now.」
+PT: Bom, é verdade que não precisa se preocupar com os outros.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@202 narracao alinh=seq
+JP: 修学旅行とは違って、気ままな二人旅なんだから、焦る必要はどこにもない。
+EN: Unlike the school trip, it's free and easy with just＿the two of us, so there's no need to rush.
+PT: Diferente da excursão, é uma viagem livre a dois; não precisa ter pressa nenhuma.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@208 fala id=8347 locutor=麻奈実 alinh=seq
+JP: うん。だから、きょうちゃんも気になるところがあったら言ってね？
+EN: Manami「Yup. So, Kyou-chan, just let me know if there are＿any places you want to check out.」
+PT: É. Por isso, se tiver algum lugar que te interessa, fala, tá, Kyou-chan?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@209 fala id=7670 locutor=京介 alinh=seq
+JP: おう
+EN: Kyousuke「'Kay.」
+ES: 「Vale.」
+PT: Pode deixar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@215 fala id=8348 locutor=麻奈実 alinh=seq
+JP: えへへっ、それじゃあ、どこにしようか……
+EN: Manami「Ehehe, now then... where should we go...?」
+ES: 「Jejeje, ahora entonces... a dónde deberíamos ir...?」
+PT: Hehe, então, aonde vamos...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@217 fala id=7671 locutor=京介 alinh=seq
+JP: なぁ、地主神社とかどうだ？
+EN: Kyousuke「Hey, how about the Jishu Shrine?」
+ES: 「Oye, qué tal el santuario Jishu?」
+PT: Escuta, que tal o santuário Jishu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@223 fala id=8349 locutor=麻奈実 alinh=seq
+JP: きょうちゃん、行きたいの？
+EN: Manami「Do you want to go, Kyou-chan?」
+ES: 「Tú quieres ir, Kyou-chan?」
+PT: Você quer ir, Kyou-chan?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@224 fala id=7672 locutor=京介 alinh=seq
+JP: 俺がってより……お前はたしか縁結びの滝とか、見たかったんじゃなかったっけ？
+EN: Kyousuke「Don't worry about me, but didn't you say you'd like＿to visit the waterfall famed for marriages?」
+PT: Não sou eu... você não queria ver a tal cachoeira casamenteira?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@230 fala id=8350 locutor=麻奈実 alinh=seq
+JP: そうなんだけど……今は別にいいかなって
+EN: Manami「Well yeah, but... I think I'm fine now.」
+ES: 「Bueno sí, pero... Creo que ya estoy bien.」
+PT: Queria, mas... agora acho que não precisa.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@231 fala id=7673 locutor=京介 alinh=seq
+JP: ？　それってどういうことだ？
+EN: Kyousuke「? What do you mean by that?」
+ES: 「? A qué te refieres?」
+PT: ? Como assim?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@232 fala id=8351 locutor=麻奈実 alinh=seq
+JP: ……だってもう、叶っちゃったから
+EN: Manami「Well, my wish has come true.」
+ES: 「Bueno, mi deseo se hizo realidad.」
+PT: ......Porque já se realizou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@233 fala id=7674 locutor=京介 alinh=seq
+JP: ま、まぁ、確かにもう必要ねえよな
+EN: Kyousuke「Y-Yeah, I guess there's no need to go then.」
+ES: 「S-Sí, supongo que entonces no hace falta ir.」
+PT: B-bom, de fato, já não precisa mais, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@234 narracao alinh=seq
+JP: すでに恋人がいるのに、わざわざ縁結びに行くってのもおかしな話だ。
+EN: If you're already with someone, it would be kind of＿strange to go get blessed to find a lover...
+PT: Ir a um lugar casamenteiro quando já se tem namorado é meio estranho mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@236 fala id=8352 locutor=麻奈実 alinh=seq
+JP: わたしは、きょうちゃんでよかったけど……きょうちゃんは、わたしでよかった？
+EN: Manami「I'm happy to be with you, Kyou-chan. But... I＿wonder if you feel the same?」
+PT: Eu fiquei feliz que foi o Kyou-chan... e o Kyou-chan, ficou feliz que fui eu?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@237 fala id=7675 locutor=京介 alinh=seq
+JP: そんなの、一々聞かなくてもいいだろ？
+EN: Kyousuke「You don't even need to ask me that, do you?」
+ES: 「Ni siquiera necesitas preguntarme eso, no?」
+PT: Isso não precisa ficar perguntando, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@243 fala id=8353 locutor=麻奈実 alinh=seq
+JP: えへへ……うん、そうみたい
+EN: Manami「Hehe... Yup, I thought so.」
+ES: 「Jeje... Sip, lo pensaba.」
+PT: Hehe... é, parece que sim.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@245 fala id=7676 locutor=京介 alinh=seq
+JP: 考えてるけど、なかなか思いつかねえんだよなあ
+EN: Kyousuke「I've thought about it, but nothing comes to mind.」
+ES: 「Lo he pensado, pero nada se me ocurre.」
+PT: Tô pensando, mas não me vem nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@251 fala id=8354 locutor=麻奈実 alinh=seq
+JP: 一緒にガイドブック見る？
+EN: Manami「Want to read this sightseeing guide with me??」
+ES: 「Quieres leer esta guía turística conmigo??」
+PT: Quer ver o guia comigo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@252 fala id=7677 locutor=京介 alinh=seq
+JP: 決まってからでいいよ。＿その一冊しかねえんだろ？
+EN: Kyousuke「I'll read it after you've finished. You only have that＿one guidebook after all.」
+PT: Depois que você decidir. Você só tem esse, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@258 fala id=8355 locutor=麻奈実 alinh=seq
+JP: あ、うん……ちょっと待っててね。すぐに決めるから
+EN: Manami「Ah, yeah... okay, hold on. I'll make a decision soon.」
+ES: 「Ah, sí... ok, espera. Tomaré una decisión pronto.」
+PT: Ah, é... espera um pouquinho. Já vou decidir.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@259 fala id=7678 locutor=京介 alinh=seq
+JP: そんなに慌てなくてもいいって
+EN: Kyousuke「There's no need to rush.」
+ES: 「No hay necesidad de apurarse.」
+PT: Não precisa ter pressa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@265 fala id=8356 locutor=麻奈実 alinh=seq
+JP: この『あだし野念仏寺』ってところから、嵐山にある＿『渡月橋』までお散歩とか、どうかな？
+EN: Manami「How about we go for a stroll from Adashino＿Nenbutsu Temple to the Togetsu-kyo Bridge in＿Arashiyama?」
+PT: Que tal um passeio a pé desse tal "Adashino Nenbutsu-ji" até a "Togetsukyo", em Arashiyama?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@266 fala id=7679 locutor=京介 alinh=seq
+JP: 『渡月橋』？
+EN: Kyousuke「Togetsu-kyo Bridge?」
+ES: 「El puente Togetsu-kyo?」
+PT: "Togetsukyo"?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@272 fala id=8357 locutor=麻奈実 alinh=seq
+JP: 嵐山の麓のあたりにある橋なんだって。欄干は木で出来てるって書いてあるよ～
+EN: Manami「Literally "Moon Crossing Bridge", it's at the foot of＿Arashiyama. Says here it's made of wood~」
+PT: Diz que é uma ponte perto do pé da montanha de Arashiyama. Aqui fala que o parapeito é de madeira~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@274 fala id=8358 locutor=麻奈実 alinh=seq
+JP: 緑もいっぱいあって綺麗で、たくさんお寺もあるみたいだし
+EN: Manami「There's lots of greenery around there, along with＿many temples as well.」
+PT: Também tem bastante verde, é bonito, e parece que tem um monte de templos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@275 narracao alinh=seq
+JP: なんつーか、感性がお年を召してるっていうか……渋いチョイスだよな。まあいいけど。
+EN: You know, she's definitely living up to her title as an＿old lady... What a plain and simple choice. I don't＿dislike that side of her though.
+PT: Como é que eu posso dizer, é uma sensibilidade de gente mais velha... uma escolha bem tradicional. Bom, tudo bem.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@276 fala id=7680 locutor=京介 alinh=seq
+JP: 構わないけど、見た感じ結構歩くみたいだぞ？　大丈夫か？
+EN: Kyousuke「Fine by me, but looks like it's a long way to go. Can＿you handle it?」
+PT: Por mim tudo bem, mas parece que é bastante caminhada. Vai aguentar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@278 fala id=8359 locutor=麻奈実 alinh=seq
+JP: 大丈夫だよ。氷砂糖はまだあるし、汗をかいたときの飲み物と塩飴もちゃんと用意してあるよ
+EN: Manami「Don't worry. There's still some rock candy left,＿there's also drinks and hydration salts if we get＿sweaty.」
+PT: Vou. Ainda tenho pedrinhas de açúcar, e trouxe bebida pra quando suar e bala de sal também.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@279 fala id=7681 locutor=京介 alinh=seq
+JP: 準備良すぎだろ！
+EN: Kyousuke「Aren't you a little crazy prepared for everything?!」
+ES: 「Acaso no estás preparada para todo como una loca?!」
+PT: Preparada demais!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@280 narracao alinh=seq
+JP: っていうか、その準備とか発想とかが古臭いよ！
+EN: I mean, that way of thinking and prepping for the＿worst is way too old-fashioned!
+PT: Aliás, esses preparativos e essas ideias são coisa de antigamente!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@281 narracao alinh=seq
+JP: こいつ、本当に俺と同い年なんだよな？　時々、本気で疑わしくなるんだが……
+EN: Is she really the same age as me? Sometimes I＿really wonder...
+PT: Ela tem mesmo a mesma idade que eu? Às vezes eu duvido de verdade...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@287 fala id=8360 locutor=麻奈実 alinh=seq
+JP: ちゃ～んときょうちゃんの分もあるからね？
+EN: Manami「I even have enough for you too, Kyou-chan.」
+ES: 「Incluso tengo suficiente para ti también, Kyou-chan.」
+PT: Tem a parte do Kyou-chan também, tá~?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@288 fala id=7682 locutor=京介 alinh=seq
+JP: いや、ありがたいけどさ……
+EN: Kyousuke「Well, I definitely appreciate that, but...」
+ES: 「Bueno, ciertamente lo agradezco, pero...」
+PT: Não, eu agradeço, mas...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@289 narracao alinh=seq
+JP: もうなんというか、恋人と旅行っていうよりは家族旅行って感じだよなぁ、これだと……
+EN: What is this? It's turning out to be a family trip than＿a trip for lovers...
+PT: Sei lá, desse jeito parece mais uma viagem em família do que uma viagem com a namorada...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@291 fala id=8361 locutor=麻奈実 alinh=seq
+JP: お天気もいいし、きっとお散歩したら気持ちいいよぉ～
+EN: Manami「The weather's pretty good too, so a stroll would＿feel really nice~」
+PT: O tempo tá bom, com certeza vai ser gostoso passear~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@292 fala id=7683 locutor=京介 alinh=seq
+JP: だな。せっかくの京都だ、目一杯満喫しようぜ
+EN: Kyousuke「For sure. I mean, we're already here, so let's enjoy＿Kyoto to the fullest.」
+PT: É. Já que estamos em Kyoto, vamos aproveitar ao máximo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@298 fala id=8362 locutor=麻奈実 alinh=seq
+JP: うんっ
+EN: Manami「Yup!」
+ES: 「Sip!」
+PT: Vamos!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

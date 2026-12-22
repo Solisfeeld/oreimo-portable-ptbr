@@ -134,3 +134,13 @@ Pergunta feita ao Mike: "Aprova as 50 propostas dos blocos 1 e 2 do L2, incluind
 > Aplicar os três lotes
 
 (Resposta à pergunta: "Autoriza aplicar os lotes A, B e C do L5 às cenas (3.421 falas do Disco 2 e 59 do Disco 1), com commit e push em `arquivo-completo`?")
+
+## J. "Lote D, 4 títulos e levantamento das 176 falas do D1" (22/12/2026, texto integral)
+
+Pode aprovar e aplicar o lote D (11 falas) e os 4 títulos do Disco 2 (nas cenas e no envpsp.tsv), com commit e push em arquivo-completo:
+
+1. No lote D, confira apenas se o travessão duplo ("——") em _GSEN_0024A@53 e _KIFK_0009A@12 corresponde ao JP/norma ou se deve virar um único "—"; aplique a forma correta junto com o resto do lote D e atualize o teste permanente.
+2. Pode deixar _GSEN_0022A@52 pré-aprovada para entrar na etapa local (voltar de 2 caixas para 1, como no JP).
+3. Ainda neste mesmo turno, levante as 176 falas do Disco 1 com "......" fora do glossário (sem aplicar nada ainda): traga a contagem por tipo (inequívocas com 「……」 curto vs. revisão uma a uma vs. reservadas) e uma amostra aqui no chat para eu aprovar e fechar o L5 completo nos dois discos antes da etapa local e do L3.
+
+Lembrete: execuções Python síncronas com timeout curto e nenhum processo ativo no fim do turno.

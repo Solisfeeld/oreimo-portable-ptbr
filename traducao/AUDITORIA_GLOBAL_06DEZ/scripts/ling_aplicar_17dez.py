@@ -16,8 +16,11 @@ Para cada aplicação (um ITEM por execução):
      D1 → traducao/disco1/APROVACOES_EDITORIAIS_D1_CENAS.tsv (mesmas colunas).
 --sem-obj (22/12/2026, modo nuvem): sem RES.DAT, pula SÓ o passo 3 e grava "obj_em_memoria": "PENDENTE" no RESULTADO.json; a edição
 unidade a unidade e as linhas não editáveis (@, JP, EN, HB, ES) continuam conferidas. O passo 3 fica para a etapa local.
+--caixas CENA@IDX=ANTES>DEPOIS (22/12/2026): única forma de aceitar mudança no nº de caixas, fala a fala e com aprovação do Mike; exige o
+passo 3 (não roda com --sem-obj). No OBJ, só o nº de blocos 100 muda, pela diferença autorizada; nos blocos com índice (702, 1301, 1400) os
+valores mudam de posição e são conferidos pelo teste_estado_d2_indice_22dez.py e pelo teste_roundtrip.
 Saída: AG/AUDITORIA_LINGUISTICA_17DEZ/aplicacao/<ITEM>/{RESULTADO.json, APLICADAS.tsv, RECUSADAS.tsv}."""
-import csv, hashlib, json, shutil, subprocess, sys
+import csv, hashlib, json, re, shutil, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -100,6 +103,12 @@ def caixas(pt, fala):
 def main():
     entrada, item = Path(sys.argv[1]), sys.argv[2]
     simular = "--simular" in sys.argv; sem_obj = "--sem-obj" in sys.argv
+    aut = {}
+    if "--caixas" in sys.argv:
+        for x in sys.argv[sys.argv.index("--caixas") + 1].split(","):
+            c_, i_, a_, b_ = re.fullmatch(r"(\w+)@(\d+)=(\d+)>(\d+)", x).groups(); aut[(c_, int(i_))] = (int(a_), int(b_))
+        if sem_obj and not simular:
+            raise SystemExit("--caixas exige a conferência dos OBJ (sem --sem-obj)")
     rows = list(csv.DictReader(open(entrada, encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE))
     out = AG / "AUDITORIA_LINGUISTICA_17DEZ/aplicacao" / item
     out.mkdir(parents=True, exist_ok=True)
@@ -120,7 +129,7 @@ def main():
                 recus.append([d, c, i, "sem mudança", e.pt, r["PT_depois"]]); continue
             fala = e.kind != "narracao"
             L0, _, _ = caixas(e.pt, fala); L1, ok3, w = caixas(r["PT_depois"], fala)
-            if len(L1) != len(L0) or not ok3 or w > construir.MAX_WIDTH:
+            if (len(L1) != len(L0) and aut.get((c, i)) != (len(L0), len(L1))) or not ok3 or w > construir.MAX_WIDTH:
                 recus.append([d, c, i, f"layout: caixas {len(L0)}→{len(L1)}, 3 linhas {ok3}, largura {w}", e.pt, r["PT_depois"]]); continue
             alvos.setdefault((d, c), {})[i] = (e.pt, r["PT_depois"], r["ST_depois"], r["NT_marca"])
             aplic.append([d, c, i, r["rotulo"], e.pt, r["PT_depois"], f"caixas {len(L1)}; larg. máx. {w}"])
@@ -150,11 +159,18 @@ def main():
             for c in cenas:
                 if not sem_obj:
                     a, b = A[c], D[c]
-                    if [x[0] for x in a["blocos"]] != [y[0] for y in b["blocos"]]:
+                    dif = sum(y - x for (cc, i), (x, y) in aut.items() if cc == c and i in alvos[(d, c)])
+                    if dif:
+                        fora = [[x[0] for x in q["blocos"] if x[0] != 100] for q in (a, b)]
+                        fixos = [[x[1] for x in q["blocos"] if x[2] is None and x[0] not in (702, 1301, 1400)] for q in (a, b)]
+                        if fora[0] != fora[1] or fixos[0] != fixos[1] or len(b["blocos"]) - len(a["blocos"]) != dif \
+                                or b["caixas_extras"] - a["caixas_extras"] != dif or a["fallback"] != b["fallback"]:
+                            prob.append(f"D{d} {c}: diferença além das caixas autorizadas ({dif:+d})")
+                    elif [x[0] for x in a["blocos"]] != [y[0] for y in b["blocos"]]:
                         prob.append(f"D{d} {c}: blocos/tipos mudaram"); continue
-                    if (a["caixas_extras"], a["fallback"]) != (b["caixas_extras"], b["fallback"]):
+                    if not dif and (a["caixas_extras"], a["fallback"]) != (b["caixas_extras"], b["fallback"]):
                         prob.append(f"D{d} {c}: caixas extras/reserva mudaram")
-                    for x, y in zip(a["blocos"], b["blocos"]):
+                    for x, y in zip(a["blocos"], b["blocos"]) if not dif else ():
                         if x[1] != y[1] and (x[2] is None or y[2] is None):
                             prob.append(f"D{d} {c}: bloco não textual mudou")
                 fixas = [[l for l in q.read_text(encoding="utf-8").split("\n") if not l.startswith(("PT: ", "NT: ", "ST: "))]

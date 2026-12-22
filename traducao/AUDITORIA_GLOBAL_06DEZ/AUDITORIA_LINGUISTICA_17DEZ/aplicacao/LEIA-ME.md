@@ -54,3 +54,8 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 ## L5, lotes A, B e C (aprovados pelo Mike em 22/12; itens `L5_A`, `L5_B`, `L5_C`)
 - 3.480 falas, só pontuação, ST sem mudança: D2 3.421 (A 2.911, B 135, C 375) e D1 59 (C). Entradas: `entradas_22dez/L5_*.tsv`; backups: `PF/_HISTORICO/LING_L5_*_22DEZ/`.
 - Regras, exceções e pendências: `../L5_22dez/LEIA-ME.md`. Testes da nuvem OK, com a regressão nova; falta a etapa local (OBJ em memória).
+
+## L5, lote D e 4 títulos (aprovados pelo Mike em 22/12; item `L5_D`)
+- 15 unidades do D2 (11 falas sem o ponto depois do travessão; 4 títulos com "..."), ST sem mudança. Os 4 títulos também no `envpsp.tsv` do D2 (tokens 5161, 5317, 5517,
+  5721; registro `APROVACOES_EDITORIAIS_D2_INTERFACE.tsv`; backup `PF/_HISTORICO/L5_D_TITULOS_ENVPSP_D2_22DEZ/`).
+- `_GSEN_0022A`@52: só pré-aprovada; aplicar na etapa local.

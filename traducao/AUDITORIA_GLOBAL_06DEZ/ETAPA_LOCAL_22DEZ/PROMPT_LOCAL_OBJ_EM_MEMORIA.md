@@ -1,6 +1,6 @@
-# Etapa local: OBJ em memória depois dos lotes 1, 2 e 3 do L1 e dos blocos 1, 2 e 3 do L2 e lotes A, B e C do L5 (22/12/2026)
+# Etapa local: OBJ em memória depois dos lotes 1, 2 e 3 do L1 e dos blocos 1, 2 e 3 do L2 e lotes A a D do L5 (22/12/2026)
 
-Rodar no computador do Mike, em `/home/mike/Documentos/Oreimo`, no ramo `arquivo-completo`. Não gera ISO, não abre o PPSSPP, não altera cenas.
+Rodar no computador do Mike, em `/home/mike/Documentos/Oreimo`, no ramo `arquivo-completo`. Não gera ISO e não abre o PPSSPP; a única cena alterada é a do item 3.
 
 1. **Conferir as entradas** (`sha256sum`):
 
@@ -14,9 +14,28 @@ Rodar no computador do Mike, em `/home/mike/Documentos/Oreimo`, no ramo `arquivo
    Se faltar algum dos três primeiros: extrair `/PSP_GAME/INSDIR/RES.DAT` da ISO original com `ferramentas/isofs.py extrair` (CLAUDE.md, "Fluxo de
    trabalho"). Se faltar o quarto: extrair o mesmo caminho de `build/iso_teste/Oreimo_D2_teste_ORN149_22NOV_ap.iso` (md5 0bd94f1dc7af0ccd9188523ae30e639b).
    Se a ISO necessária também faltar ou um hash não bater: parar e relatar, sem improvisar.
-2. **Rodar os dois testes, um de cada vez, em primeiro plano, com `timeout 900`**, gravando a saída em `resultados/`:
-   `testes/teste_estado_d2_pos_A6.py` (esperado: `RESUMO: TUDO OK`) e `testes/teste_dialogos_escala_100.py` (nenhuma linha `FALHA`). Anotar o código de saída.
-3. **Se houver falha:** não alterar teste, cena nem registro. Gravar a saída completa e devolver.
-4. Conferir que nenhum Python ficou ativo; commit só de `resultados/` e push em `arquivo-completo`. Nunca versionar `RES.DAT` ou ISO.
+2. **Rodar os dois testes, um de cada vez, em primeiro plano, com `timeout 900`**, gravando a saída e o código de saída em `resultados/`:
+   - `traducao/AUDITORIA_GLOBAL_06DEZ/scripts/teste_estado_d2_indice_22dez.py` (esperado: `RESUMO: TUDO OK`);
+   - `testes/teste_dialogos_escala_100.py` (esperado: `RESUMO: TUDO OK`).
 
-Devolver: `resultados/hashes_entradas.txt`, `resultados/teste_estado_d2_pos_A6.txt`, `resultados/teste_dialogos_escala_100.txt` (com o código de saída no fim).
+   O primeiro é o `testes/teste_estado_d2_pos_A6.py` inteiro, com uma só função trocada. O original compara os OBJ pela posição do bloco montado e
+   acusaria falas editadas que vêm depois de uma caixa de continuação (cerca de 300 acusações falsas no ensaio sintético). O original não foi alterado; não é preciso rodá-lo.
+3. **Só se os dois passarem: aplicar `_GSEN_0022A`@52** (pré-aprovada pelo Mike em 22/12; 2 caixas viram 1, como no JP):
+
+```bash
+build/venv/bin/python traducao/AUDITORIA_GLOBAL_06DEZ/scripts/ling_aplicar_17dez.py traducao/AUDITORIA_GLOBAL_06DEZ/ETAPA_LOCAL_22DEZ/ENTRADA_L5_GSEN52.tsv L5_GSEN52 --caixas "_GSEN_0022A@52=2>1"
+```
+
+   Esperado: `1 a aplicar, 0 recusadas` e `1 falas aplicadas`; se os OBJ não conferirem, o próprio script restaura a cena. Depois, tirar a exceção que deixa de valer:
+
+```bash
+sed -i '/^2\t_GSEN_0022A\t52\t/d' testes/pontuacao_l5_excecoes.tsv
+```
+
+   Rodar de novo o primeiro teste do item 2 e também `testes/teste_pontuacao_travessao_reticencias.py` (esperado: `RESUMO: OK`) e `testes/teste_roundtrip_disco1.py`.
+4. **Se houver falha:** não alterar teste, cena nem registro à mão. Gravar a saída completa e devolver.
+5. Conferir que nenhum Python ficou ativo; commit de `resultados/` e, se o item 3 foi feito, da cena, do registro, do backup, de `aplicacao/L5_GSEN52/` e da lista
+   de exceções; push em `arquivo-completo`. Nunca versionar `RES.DAT` ou ISO.
+
+Devolver: `resultados/hashes_entradas.txt`, `resultados/teste_estado_d2_antes.txt`, `resultados/teste_dialogos_escala_100.txt`, `resultados/aplicacao_gsen52.txt`,
+`resultados/teste_estado_d2_depois.txt`, `resultados/teste_pontuacao.txt` e `resultados/teste_roundtrip_disco1.txt` (cada um com o código de saída no fim).

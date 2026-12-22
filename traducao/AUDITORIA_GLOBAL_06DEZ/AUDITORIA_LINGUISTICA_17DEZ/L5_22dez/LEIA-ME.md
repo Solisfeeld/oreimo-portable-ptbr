@@ -1,6 +1,6 @@
 # L5: travessões (D1 e D2) e reticências R-A (D2) — 22/12/2026
 
-**Estado: lotes A, B e C APROVADOS pelo Mike e APLICADOS ao fonte em 22/12 (itens `L5_A`, `L5_B`, `L5_C`; 3.480 falas).** O lote D abaixo aguarda aprovação. Normas aprovadas em 17/12. Só muda pontuação: as letras de cada fala são idênticas antes e depois.
+**Estado: lotes A, B e C APROVADOS pelo Mike e APLICADOS ao fonte em 22/12 (itens `L5_A`, `L5_B`, `L5_C`; 3.480 falas).** Lote D (11 falas) e os 4 títulos: aprovados e aplicados em 22/12 (item `L5_D`). Normas aprovadas em 17/12. Só muda pontuação: as letras de cada fala são idênticas antes e depois.
 
 | Lote | Conteúdo | Falas D2 | Falas D1 | Como foi conferido |
 |---|---|---|---|---|
@@ -26,7 +26,19 @@ Arquivos: `PROPOSTAS_L5.tsv` (tudo, com JP), `ENTRADA_L5_A/B/C.tsv` (para o apli
 
 Simulação com o aplicador: 3.480 aceitas, 0 recusadas (mesmo número de caixas, até 3 linhas, até 480 unidades).
 ## Depois da aplicação
-- Regressão permanente: `testes/teste_pontuacao_travessao_reticencias.py`, com as 207 exceções uma a uma em `testes/pontuacao_l5_excecoes.tsv` (texto exato e motivo).
+- Regressão permanente: `testes/teste_pontuacao_travessao_reticencias.py`, com as 196 exceções uma a uma em `testes/pontuacao_l5_excecoes.tsv` (texto exato e motivo).
 - **Lacuna do levantamento, achada pela regressão:** 11 falas do D2 terminam em "—." (a norma diz que não vem ponto depois do travessão). Proposta: só tirar o ponto
-  (`ENTRADA_L5_D_COMPLEMENTAR.tsv`). Não estavam nos lotes aprovados; **nada aplicado**.
+  (`ENTRADA_L5_D_COMPLEMENTAR.tsv`). **Aprovado e aplicado em 22/12 (item `L5_D`).** Em `_GSEN_0024A`@53 e `_KIFK_0009A`@12 o "——" virou "—": o JP tem 「──」/「――」 comum, sem prolongamento.
 - As reservadas são 134, e não 122: outras 12 falas reservadas do D2 têm só travessão fora da norma e não tinham entrado na contagem.
+
+## Reticências do D1 (levantamento de 22/12; NADA aplicado) — `D1_RETICENCIAS/`
+176 falas com "......" no meio ou no fim: 113 inequívocas (lote E; JP só com 「……」 curto, mesmo nº de pausas), 8 de revisão uma a uma (6 propostas no lote F, 2 mantidas),
+55 reservadas (fora do escopo do D1, 06/11). Achado inverso, lote G: 19 falas do D1 com "..." onde o silêncio abre a fala, a frase ou ocupa a caixa inteira
+(o glossário pede "......"). Simulação com o aplicador: E 113, F 6 e G 19 aceitas, 0 recusadas.
+
+## Travessão duplo (levantamento de 22/12; NADA aplicado) — `TRAVESSAO_DUPLO_PARA_DECISAO.tsv`
+A norma reserva "——" para o prolongamento. 236 falas têm "——" onde o JP tem o travessão comum de dois traços: 198 fora da norma (D2 184, D1 14), 15 com
+prolongamento provável (ficam) e 23 reservadas (D2 16, D1 7). A separação é automática; falta a leitura uma a uma. O teste permanente ainda não cobra essa regra.
+
+## `_GSEN_0022A`@52
+Pré-aprovada pelo Mike em 22/12 (2 caixas viram 1, como no JP); entra na etapa local: `AG/ETAPA_LOCAL_22DEZ/PROMPT_LOCAL_OBJ_EM_MEMORIA.md` §3.

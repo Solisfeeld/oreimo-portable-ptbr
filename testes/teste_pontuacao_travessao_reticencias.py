@@ -8,9 +8,10 @@ Diálogos (tipos 100 e 104):
   V2 (D1 e D2) "palavra— continuação" só nas falas conferidas (palavra cortada ou correção);
   V3 (D1 e D2) retomada com espaço ("— Hã?") ou com "——" depois de frase;
   V4 (D1 e D2) "—." e o caractere "─" (U+2500);
+  T1 (D2) títulos: "......" só quando o JP tem pausa longa; e o título da cena = a linha dele no envpsp.tsv (lote de 22/12);
   P1 (D1 e D2) cada fala dos registros editoriais de cena tem hoje o último PT aprovado.
 As falas fora da regra estão uma a uma em testes/pontuacao_l5_excecoes.tsv, com o PT exato: se o texto mudar, a exceção deixa de valer.
-Fora do alcance: títulos, interface e as reticências do D1 (a R-A de 17/12 tratou só do D2).
+Fora do alcance: o resto da interface e as reticências do D1 (a R-A de 17/12 tratou só do D2).
 Uso: python3 testes/teste_pontuacao_travessao_reticencias.py [--listar]"""
 import csv, re, sys
 from pathlib import Path
@@ -93,13 +94,28 @@ def main():
         ult = {(d, x["cena"], int(x["idx"])): x["PT_depois"] for x in ler(REG[d])}
         dif = [k for k, pt in ult.items() if todas.get(k, ("", None))[1] != pt]
         ok(bool(ult) and not dif, f"D{d}: {len(ult)} falas dos registros editoriais com o último PT aprovado {dif[:5] or ''}")
+    env = {}
+    # o envpsp.tsv é gravado com aspas de CSV (ferramentas/sincronizar_envpsp.py)
+    for x in csv.DictReader(open(ROOT / "traducao/disco2/sistema/envpsp.tsv", encoding="utf-8", newline=""), delimiter="\t"):
+        if x["nt"].strip() == "título (= bloco da cena)":
+            env.setdefault(x["jp"], set()).add(x["pt"])
+    tit = {k: v for k, v in todas.items() if k[0] == "2" and k not in falas}
+
+    def ruim_t(jp, pt):
+        return ("......" in pt and not re.search(r"…{3,}", jp)) or (jp in env and pt not in env[jp])
+    ruins_t = [(k, v[1]) for k, v in tit.items() if ruim_t(*v)]
+    ok(bool(tit) and not ruins_t, f"D2: {len(tit)} títulos e avisos com a pontuação da norma e iguais ao envpsp {ruins_t[:4] or ''}")
+    ok(ruim_t("デート……？", "Encontro......?") and ruim_t("デート……？", "Encontro?") and not ruim_t("デート……？", "Encontro...?"),
+       "negativos: título com \"......\" ou diferente do envpsp acusado")
     # negativos: a regra tem de acusar cada forma errada e aceitar cada forma certa
     neg = [("2", "そう……だ", "É...... isso.", "R1"), ("2", "……うん", "...É.", "R2"), ("1", "で──見たの？", "E aí—você viu?", "V1"),
            ("2", "だが――今日は", "Só que— hoje, não.", "V2"), ("2", "――え？", "— Hã?", "V3"), ("2", "お待たせ。――上がれよ", "Desculpa. ——Entra.", "V3"),
-           ("2", "さて──。", "Pronto—. Acabou.", "V4"), ("1", "────", "────", "V4")]
+           ("2", "さて──。", "Pronto—. Acabou.", "V4"), ("1", "────", "────", "V4"),
+           ("2", "翌日――。", "No dia seguinte——.", "V4")]
     ok(all(r in violacoes(d, j, p) for d, j, p, r in neg), f"negativos: {len(neg)} formas erradas acusadas")
     pos = [("2", "……うん……", "......É..."), ("2", "彼は…………だ", "Ele...... foi."), ("1", "で──見たの？", "E aí — você viu?"),
-           ("2", "――え？", "—Hã?"), ("2", "きゃ――っ！", "Kyaaa—!"), ("2", "そうか。……じゃあ", "Entendi. ......Então vamos."), ("2", "お待たせ。――上がれよ", "Desculpa. —Entra.")]
+           ("2", "――え？", "—Hã?"), ("2", "きゃ――っ！", "Kyaaa—!"), ("2", "そうか。……じゃあ", "Entendi. ......Então vamos."), ("2", "お待たせ。――上がれよ", "Desculpa. —Entra."),
+           ("2", "翌日――。", "No dia seguinte—")]
     ok(not any(violacoes(d, j, p) for d, j, p in pos), f"positivos: {len(pos)} formas certas aceitas")
     k = next(iter(exc)); jp, pt = falas[k[:3]]
     ok(bool(conferir({k[:3]: (jp, pt + " x")}, exc)), "negativo: exceção não vale para outro texto")

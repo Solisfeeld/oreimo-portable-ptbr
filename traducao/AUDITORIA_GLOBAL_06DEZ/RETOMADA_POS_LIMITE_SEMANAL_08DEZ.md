@@ -1329,3 +1329,10 @@ intocada. **Próximo: L2** (leitura JP × PT de 1.901 falas do D2, 1.862 em BKIR
 - 3.480 falas, 0 recusadas (itens `L5_A`, `L5_B`, `L5_C`). Testes da nuvem OK; regressão nova `testes/teste_pontuacao_travessao_reticencias.py`.
 - Pendente do Mike: lote D (11 falas), 4 títulos, `_GSEN_0022A`@52, 176 falas do D1 com "......", e a decisão sobre L3 e L4.
 - Pendente na etapa local: OBJ em memória (L1, L2 e L5) com `AG/ETAPA_LOCAL_22DEZ/PROMPT_LOCAL_OBJ_EM_MEMORIA.md`.
+
+### 22/12 — L5: lote D e 4 títulos aplicados; levantamento do D1
+- Item `L5_D`: 11 falas e 4 títulos do D2 (cena + envpsp). Testes da nuvem OK; teste permanente com regra nova para os títulos e 196 exceções.
+- `_GSEN_0022A`@52 pré-aprovada: aplicar na etapa local com `--caixas` (opção nova do aplicador, ensaiada com OBJ sintético).
+- **Correção antes da etapa local:** o `v_obj` do `teste_estado_d2_pos_A6.py` usa a posição no OBJ montado; com as caixas extras, acusaria falas sem erro. Usar
+  `AG/scripts/teste_estado_d2_indice_22dez.py` (importa o teste sem alterá-lo; ensaio sintético OK; com o RES.DAT ainda não rodou).
+- Aguardam o Mike: D1 lotes E (113), F (6), G (19); 198 falas com "——"; L3 e L4 sem autorização.
