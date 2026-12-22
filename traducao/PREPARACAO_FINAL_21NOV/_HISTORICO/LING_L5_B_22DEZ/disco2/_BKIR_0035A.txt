@@ -1,0 +1,744 @@
+# CENA _BKIR_0035A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 俺の妹がこんなに可愛いわけがない
+EN: My Little Sister Can't Be This Cute
+ES: Mi Hermanita No Puede Ser Tan Linda
+PT: Não tem como minha irmã ser tão fofa assim
+NT: título igual ao termo aprovado (envpsp do Disco 2 / Disco 1) | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@11 fala id=2808 locutor=？？ alinh=id
+JP: おと～さん！
+EN: ??「Dad!」
+ES: 「Papá!」
+PT: Paaai!
+NT: ？？ = a Yuuno (identificada em @13). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@12 fala id=2809 locutor=？？ alinh=id
+JP: おと～さんってば！！
+EN: ??「Hey Dad!!」
+ES: 「Oye Papá!!」
+PT: Paaai, tô falando com você!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@13 fala id=2681 locutor=京介 alinh=id
+JP: ん～？　どうした、優乃
+EN: Kyousuke「Hmm~? What's wrong, Yuuno?」
+ES: 「Hmm~? Qué pasa, Yuuno?」
+PT: Hmm~? Que foi, Yuuno?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@19 fala id=2810 locutor=優乃 alinh=id
+JP: ワイシャツ、あたしの服と一緒に洗わないでよ！
+EN: Yuuno「Don't wash your shirts together with my clothes!」
+ES: 「No laves tus camisas junto con mi ropa!」
+PT: Não lava a sua camisa junto com as minhas roupas!
+NT: Clichê da filha adolescente que não quer a roupa do pai lavada junto com a dela. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@20 fala id=2682 locutor=京介 alinh=id
+JP: ………なっ
+EN: Kyousuke「......Wha?」
+ES: 「......Qué?」
+PT: .........Quê—
+NT: Claude: revisada e integrada 2026-11-04 | Pontuação final aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@21 fala id=2683 locutor=京介 alinh=id
+JP: へっ……ついに俺も、娘にその台詞を言われるときが来たのか……
+EN: Kyousuke「Heh... So the time has come when I'm told those＿words by my daughter as well...」
+PT: Heh... finalmente chegou a hora de eu também ouvir essa frase da minha filha...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@22 narracao alinh=seq
+JP: この、見た目だけは抜群に可愛い娘は高坂優乃。
+EN: This daughter, who is exceptionally cute in looks＿alone, is Kousaka Yuuno.
+PT: Esta filha, absurdamente fofa só na aparência, é a Kousaka Yuuno.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@23 narracao alinh=seq
+JP: 俺と桐乃の娘である。
+EN: She is Kirino's and my daughter.
+ES: Es hija de Kirino y mía.
+PT: A filha minha e da Kirino.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=2811 locutor=優乃 alinh=id
+JP: なにぶつぶつ言ってんの？　キモいんですけどぉ
+EN: Yuuno「What are you muttering about? It's gross.」
+ES: 「Qué estás murmurando? Es asqueroso.」
+PT: Que tanto você tá resmungando? Que nojo, viu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 narracao alinh=seq
+JP: ……これが反抗期というやつか。
+EN: ...So this is the so-called rebellious age, huh?
+ES: ...Así que esto es la edad difícil, eh?
+PT: ......Então isso é a tal da fase rebelde.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@26 narracao alinh=seq
+JP: おかしいな……せっかく優って字を付けてやったのに、全然優しく育ってないぞ。
+EN: How strange... Even though we put the character＿for "gentle" in her name, she didn't grow up to be＿gentle at all.
+PT: Que estranho... eu dei a ela o kanji de "gentileza" no nome, e ela não cresceu nada gentil.
+NT: 優乃: o kanji 優 = gentileza/bondade (a piada do nome). | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@27 narracao alinh=seq
+JP: 名前どおりの性格だったのは、７歳くらいまでで、それからはずっとこんなんである。
+EN: Her personality was just like her name until she＿was seven-years-old, and since then she's been like＿this.
+PT: O temperamento combinou com o nome só até uns sete anos; desde então, é sempre assim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 narracao alinh=seq
+JP: ちなみに娘の名前を付けるときは、マジで大変だったんだぜ。
+EN: By the way, when we were picking our daughter's＿name, it was serious business.
+PT: Aliás, na hora de escolher o nome da nossa filha, foi um sufoco, viu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@29 narracao alinh=seq
+JP: 桐乃が娘にエッチなゲームのヒロインの名前を付けるんじゃないかと、冷や冷やしていたからな。
+EN: I was really scared that Kirino would give our＿daughter the name of a heroine from a H-game.
+PT: Eu morria de medo de a Kirino dar a ela o nome de alguma heroína de jogo erótico.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@30 narracao alinh=seq
+JP: いちいちネットで調べて確認したのも、いまは懐かしい想い出である。
+EN: The way I searched through names one by one on＿the internet to decide on one, now that's a nostalgic＿memory for me.
+PT: Pesquisar e conferir cada nome na internet hoje é uma lembrança que dá saudade.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 fala id=2684 locutor=京介 alinh=id
+JP: ……ったく、誰かさんそっくりに成長しやがって
+EN: Kyousuke「...Geez, you've grown up to be just like a certain＿someone.」
+PT: ......Francamente, cresceu igualzinha a uma certa pessoa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 fala id=2685 locutor=京介 alinh=id
+JP: 可愛いじゃねえか、くそ
+EN: Kyousuke「You're so cute, damn it.」
+ES: 「Eres tan linda, maldición.」
+PT: Que coisa mais fofa, droga.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 narracao alinh=seq
+JP: 言いつつ、頭を撫でてやる。
+EN: I pat her head as I say that.
+ES: Le acaricio la cabeza mientras digo eso.
+PT: E, dizendo isso, faço carinho na cabeça dela.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 fala id=2812 locutor=優乃 alinh=id
+JP: な、なんで頭撫でんの！　意味わかんない！
+EN: Yuuno「W-Why are you patting my head?! I don't get what＿you mean!」
+PT: P-por que você tá fazendo carinho na minha cabeça! Não faz sentido!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 fala id=2686 locutor=京介 alinh=id
+JP: はっはっは、そうかそうか
+EN: Kyousuke「Hahaha, I see, I see.」
+ES: 「Jajaja, ya veo, ya veo.」
+PT: Hahaha, sei, sei.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 narracao alinh=seq
+JP: こんなところ嫁に見られたら、ちゃんと怒れって叱られちまうだろうけど。
+EN: If my wife saw this scene, she'd probably get really＿angry and scold me, but...
+PT: Se a minha esposa visse isto, ia me dar bronca por não brigar com ela direito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 narracao alinh=seq
+JP: こればかりはしょうがないのである。
+EN: I really can't help myself.
+ES: Realmente no puedo evitarlo.
+PT: Mas isso não tem jeito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 narracao alinh=seq
+JP: クソ生意気でツンツンしているところが、あの頃の桐乃そっくりで――色々思い出しちまって。
+EN: This tsun-tsun response with such a damn cheeky＿attitude is just like Kirino from back then... It brings＿back a lot of memories.
+PT: Esse jeito atrevido e espinhoso é a cara da Kirino daquela época — e me faz lembrar de muita coisa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@39 narracao alinh=seq
+JP: むちゃくちゃ可愛いんだから。
+EN: Since it's unbelievably cute.
+ES: Ya que es increíblemente linda.
+PT: Ela é fofa demais.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 fala id=2813 locutor=優乃 alinh=id
+JP: や、やめてってばあ
+EN: Yuuno「S-Stop it.」
+ES: 「D-Detente.」
+PT: P-para com isso, já disse!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 fala id=2830 locutor=？？ alinh=id
+JP: 優乃、うるさい
+EN: ??「Yuuno, shut up.」
+ES: 「Yuuno, cállate.」
+PT: Yuuno, que barulho.
+NT: ？？ (@46, @49, @53) = o Ryousuke (identificado em @54). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 fala id=2814 locutor=優乃 alinh=id
+JP: お、お兄ちゃん
+EN: Yuuno「O-Onii-chan.」
+ES: 「O-Onii-chan.」
+PT: M-mano.
+NT: お兄ちゃん (a Yuuno para o irmão mais velho) → 'mano'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@48 narracao alinh=seq
+JP: お、優乃の天敵が現われやがった。
+EN: Oh, Yuuno's natural enemy has appeared.
+ES: Oh, el enemigo natural de Yuuno ha aparecido.
+PT: Opa, apareceu o inimigo natural da Yuuno.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@49 fala id=2831 locutor=？？ alinh=id
+JP: 親になんて口利いてんだよ
+EN: ??「Watch how you speak to your parents.」
+ES: 「Vigila cómo le hablas a tus papás.」
+PT: Isso é jeito de falar com o seu pai?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@50 fala id=2815 locutor=優乃 alinh=id
+JP: だ、だってさ
+EN: Yuuno「B-But.」
+ES: 「P-Pero.」
+PT: M-mas é que...
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@51 fala id=2816 locutor=優乃 alinh=id
+JP: も、もう！　お父さんのせいで怒られたじゃん
+EN: Yuuno「G-Geez! It's Dad's fault that I got angry.」
+ES: 「M-Maldición! La culpa es de Papá de que yo me enojara.」
+PT: P-pronto! Por culpa sua eu levei bronca, pai!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@52 fala id=2687 locutor=京介 alinh=id
+JP: おお、立場弱いな俺
+EN: Kyousuke「Ooh, my position sure is weak.」
+ES: 「Ooh, mi posición seguro es débil.」
+PT: Nossa, como eu tô por baixo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@53 fala id=2832 locutor=？？ alinh=id
+JP: 怒られるのは自分のせいだろバカ
+EN: ??「It's your own fault you got angry, stupid.」
+ES: 「La culpa de enojarte es tuya, tonta.」
+PT: Se levou bronca, a culpa é sua, sua boba.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@54 narracao alinh=seq
+JP: と――俺の娘をやりこめているのは、高坂涼介。
+EN: And... the one talking down to my daughter is＿Kousaka Ryousuke.
+PT: E quem está colocando a minha filha no lugar é o Kousaka Ryousuke.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@55 narracao alinh=seq
+JP: 俺の自慢の息子である。
+EN: He's the son I take pride in.
+ES: Él es el hijo del que estoy orgulloso.
+PT: O meu filho, de quem me orgulho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@56 narracao alinh=seq
+JP: 桐乃は『あんたとそっくり』なんて言うのだが、俺は絶対嫁に似てるんじゃねぇかと思うね。
+EN: Kirino said that "He's just like you", but I think he's＿definitely similar to her.
+PT: A Kirino diz que ele é "igualzinho a você", mas eu acho que, com certeza, ele puxou à minha esposa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@57 fala id=2833 locutor=涼介 alinh=id
+JP: 親父に謝って、それから自分の着る服くらい自分で洗濯してこい
+EN: Ryousuke「Apologize to Dad, then wash the clothes you wear＿yourself from now on.」
+PT: Pede desculpa pro pai e depois vai lavar você mesma pelo menos as roupas que usa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@58 fala id=2817 locutor=優乃 alinh=id
+JP: え～？　なんであたしが
+EN: Yuuno「Eh~? Why should I do that?」
+ES: 「Eh~? Por qué debería hacer eso?」
+PT: Hã~? Por que eu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@59 fala id=2834 locutor=涼介 alinh=id
+JP: うっぜえな、黙ってやれよ
+EN: Ryousuke「You're so noisy, just be quiet and do it.」
+ES: 「Qué ruidosa eres, mejor cállate y hazlo.」
+PT: Que saco, cala a boca e vai fazer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@60 narracao alinh=seq
+JP: この偉そうな態度とか、見た目とか、間違いなく桐乃の血を受け継いでるよ。
+EN: Whether in terms of his important-acting attitude or＿his appearance, he has without a doubt inherited＿Kirino's blood.
+PT: Essa pose de superior, a aparência...... sem dúvida, herdou o sangue da Kirino.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=2818 locutor=優乃 alinh=id
+JP: は？　なにその言い方。ちょーむかつくんですケド
+EN: Yuuno「Hah? What's with that way of talking? It's super＿annoying.」
+PT: Hã? Que jeito é esse de falar? Que raiva, viu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 fala id=2819 locutor=優乃 alinh=id
+JP: ちょっと先に生まれたからって、上から目線で喋んのやめてくんない？
+EN: Yuuno「Could you stop talking to me while being all＿condescending just because you were born before＿me?」
+PT: Só porque nasceu um pouco antes, dá pra parar de falar comigo de cima pra baixo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@63 fala id=2835 locutor=涼介 alinh=id
+JP: 妹だろうと姉だろうと、俺は態度を変えたりしない
+EN: Ryousuke「Regardless of whether you're my younger or older＿sister, I won't change my attitude.」
+PT: Seja irmã mais nova ou mais velha, eu não mudo o meu jeito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@64 fala id=2820 locutor=優乃 alinh=id
+JP: はっ、どーだか
+EN: Yuuno「Heh, I wonder about that.」
+ES: 「Ji, yo dudo eso.」
+PT: Hah, sei.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@65 fala id=2688 locutor=京介 alinh=id
+JP: はいはい、そこまでそこまで。俺を挟んで喧嘩すんな
+EN: Kyousuke「Yes, yes, that's far enough. Don't fight with me＿caught between you two.」
+PT: Tá, tá, chega, chega. Não briguem comigo no meio.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@66 fala id=2836 locutor=涼介 alinh=id
+JP: はーい
+EN: Ryousuke「Yes.」
+ES: 「Sí.」
+PT: Táaa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@67 fala id=2821 locutor=優乃 alinh=id
+JP: お父さんには関係ないでしょ
+EN: Yuuno「It has nothing to do with you, Dad.」
+ES: 「Esto no tiene nada que ver contigo, Papá.」
+PT: Não é da sua conta, pai.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@68 fala id=2837 locutor=涼介 alinh=id
+JP: おい、叱られたら反省しろよバカ
+EN: Ryousuke「Hey, reflect on yourself when you're scolded,＿stupid.」
+PT: Ei, levou bronca, se arrepende, sua boba.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 fala id=2822 locutor=優乃 alinh=id
+JP: はあ？　バカって言うヤツがバカなんでしょ！
+EN: Yuuno「Hah? The one that calls others stupid is the stupid＿one!」
+PT: Hã? Quem chama os outros de bobo é que é bobo!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 fala id=2689 locutor=京介 alinh=id
+JP: あーったく、どーしておまえらは仲良くできんのだ。たった二人の兄妹だろうが
+EN: Kyousuke「Ah geez, why can't you two get along? Even＿though you're each other's only sibling.」
+PT: Aaah, francamente, por que vocês não conseguem se dar bem? Vocês só têm um ao outro de irmão.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@71 narracao alinh=seq
+JP: 俺も人のこと言えないけどな。
+EN: I don't have the right to say that, though.
+ES: Aunque no tengo derecho a decir eso.
+PT: Bem que eu também não posso falar nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@72 narracao alinh=seq
+JP: 人の親になってみてわかったのだが、自分のことを棚に上げないと、子どもに説教なんてできやしねーのである。
+EN: Although I understand now that I've become a＿parent and look at them, if I don't close my eyes to＿my own shortcomings, I can't lecture my children.
+PT: Virando pai é que eu descobri: sem fingir que você mesmo nunca fez igual, não dá pra dar sermão em filho nenhum.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=2838 locutor=涼介 alinh=id
+JP: 優乃がうざいから、外で勉強するわ
+EN: Ryousuke「Yuuno is being noisy, so I'm going out to study.」
+ES: 「Yuuno está haciendo ruido, así que salgo a estudiar.」
+PT: A Yuuno é um saco, vou estudar fora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@74 fala id=2690 locutor=京介 alinh=id
+JP: 今日図書館休みだぞ
+EN: Kyousuke「The library is closed today.」
+ES: 「La biblioteca está cerrada hoy.」
+PT: A biblioteca está fechada hoje.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 fala id=2839 locutor=涼介 alinh=id
+JP: 先生んとこ行くよ
+EN: Ryousuke「I'm going over to Sensei's place.」
+ES: 「Iré a casa de Sensei.」
+PT: Vou na casa da professora.
+NT: 先生 = professora (feminino pela réplica de @81–@82; quem é: não identificado no JP). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 fala id=2691 locutor=京介 alinh=id
+JP: そっか、じゃあよろしく伝えといてくれ
+EN: Kyousuke「I see, then please give her my best regards.」
+ES: 「Ya veo, entonces mándale mis saludos.」
+PT: Ah, é? Então manda um abraço pra ela.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=2840 locutor=涼介 alinh=id
+JP: はい
+EN: Ryousuke「Yes.」
+ES: 「Sí.」
+PT: Tá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@78 fala id=2823 locutor=優乃 alinh=id
+JP: チッ、いい子ぶんなっつーの
+EN: Yuuno「Tch, what a good little child you are.」
+ES: 「Tch, qué buena niñita eres.」
+PT: Tsc, para de bancar o bom moço.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@79 fala id=2841 locutor=涼介 alinh=id
+JP: なんか言ったか？
+EN: Ryousuke「Did you say something?」
+ES: 「Dijiste algo?」
+PT: Falou alguma coisa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@80 fala id=2824 locutor=優乃 alinh=id
+JP: なんでもない。ババアによろしくねー
+EN: Yuuno「Nothing. Give my best regards to the old hag.」
+ES: 「Nada. Mándale mis saludos a la vieja.」
+PT: Nada, não. Manda um abraço pra velhota.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 fala id=2842 locutor=涼介 alinh=id
+JP: 先生はまだ二十代だよ！
+EN: Ryousuke「Sensei is still in her twenties!」
+ES: 「Sensei todavía tiene sus veintes!」
+PT: A professora ainda tem vinte e poucos anos!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@82 fala id=2825 locutor=優乃 alinh=id
+JP: そのわりにいつも大正時代みたいな服着てんじゃん
+EN: Yuuno「And yet, she always dresses in clothes from the＿Taisho era.」
+PT: Mesmo assim, vive usando roupa de cem anos atrás.
+NT: 大正時代みたいな服 (roupa da era Taishō, 1912–1926) → 'roupa de cem anos atrás'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@83 fala id=2843 locutor=涼介 alinh=id
+JP: ほっとけ！　別にいいだろ！
+EN: Ryousuke「Leave her alone! There's nothing wrong with that!」
+ES: 「Déjala en paz! No hay nada malo con eso!」
+PT: Não é da sua conta! Qual o problema!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 narracao alinh=seq
+JP: 出かけるギリギリまでガミガミやり合っていやがる。
+EN: They're recklessly arguing right until the last minute＿before he leaves.
+PT: Ficam se bicando até a hora de ele sair.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 narracao alinh=seq
+JP: これが毎日だからたまらんよな。
+EN: This is an everyday thing, so it can't be helped.
+ES: Esto es algo cotidiano, así que no se puede evitar.
+PT: E isso é todo dia, não tem quem aguente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=1284 locutor=桐乃 alinh=id
+JP: たっだいまー
+EN: Kirino「I'm home!」
+ES: 「Ya llegué!」
+PT: Chegueeei~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@90 fala id=1285 locutor=桐乃 alinh=id
+JP: なに、あんたらまーた喧嘩してんの？　よく飽きないねー
+EN: Kirino「What, are you two fighting again? You two really＿never get tired of it.」
+PT: Que foi, vocês estão brigando de novo? Não cansam, hein~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 fala id=2826 locutor=優乃 alinh=id
+JP: お母さん、だってお兄ちゃんがー
+EN: Yuuno「Mom, it's because Onii-chan...」
+ES: 「Mamá, es porque Onii-chan...」
+PT: Mãe, é que o mano~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 fala id=1286 locutor=桐乃 alinh=id
+JP: ふひひ、かっわいーなーもー
+EN: Kirino「Fuhihi, you're so cute, geez.」
+ES: 「Fuhihi, eres tan linda, hombre.」
+PT: Fuhihi, que fofa, ai, ai.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@93 fala id=1287 locutor=桐乃 alinh=id
+JP: わかってるってー。ゆうちゃんは、大好きなお兄ちゃんに構って欲しくて、そんな態度取っちゃうんでしょ？
+EN: Kirino「I understand. Yuu-chan is acting like that because＿she wants her beloved Onii-chan to care about her,＿right?」
+PT: Eu sei, eu sei~. A Yuu-chan faz essa cara toda porque quer atenção do mano que ela tanto ama, né?
+NT: ゆうちゃん = apelido carinhoso da Yuuno → 'Yuu-chan'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@94 fala id=2827 locutor=優乃 alinh=id
+JP: なっ、ち、違うってば
+EN: Yuuno「Wha-, t-that's not it.」
+ES: 「Qu-, e-eso no es cierto.」
+PT: O quê, n-não é nada disso!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 fala id=1288 locutor=桐乃 alinh=id
+JP: はいはい、ママには何でもわかっちゃうんだから
+EN: Kirino「Yes, yes, Mama understands everything.」
+ES: 「Sí, sí, Mamá lo entiende todo.」
+PT: Tá, tá, a mamãe sabe de tudo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 fala id=2828 locutor=優乃 alinh=id
+JP: 違うってぇ～
+EN: Yuuno「I said that's not it~」
+ES: 「Dije que no es así~」
+PT: Não é nada dissooo~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 fala id=2844 locutor=涼介 alinh=id
+JP: ……キモ
+EN: Ryousuke「...Gross.」
+ES: 「...Asqueroso.」
+PT: ......Que nojo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@98 fala id=2829 locutor=優乃 alinh=id
+JP: ！？　～～～～ッ！
+EN: Yuuno「?!　~~~~!」
+ES: 「?!　~~~~!」
+PT: !? ～～～～Ngh!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@99 narracao alinh=seq
+JP: 仲がいいんだか悪いんだかわからねえやつらである。
+EN: I can't tell whether these two get along or not.
+ES: No puedo distinguir si estos dos se llevan bien o no.
+PT: Não dá pra saber se esses dois se dão bem ou mal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 fala id=2692 locutor=京介 alinh=id
+JP: ……やれやれ
+EN: Kyousuke「...Really now.」
+ES: 「...De verdad ya.」
+PT: ......Ai, ai.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@101 narracao alinh=seq
+JP: そんな騒がしい我が家を、俺は中々気に入っている。
+EN: I'm very much pleased with this noisy home of＿mine.
+PT: E eu até que gosto bastante desta nossa casa barulhenta.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@102 narracao alinh=seq
+JP: 俺は会社勤めで、桐乃はプロのモデルで。
+EN: I work in a company, Kirino's a professional model.
+ES: Yo trabajo en una compañía, Kirino es modelo profesional.
+PT: Eu trabalho numa empresa, e a Kirino é modelo profissional.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@103 narracao alinh=seq
+JP: 両親共働きなものだから、子どもたちには面倒を掛けちまっていると思う。
+EN: Since both parents work, I think it causes some＿trouble for our children.
+PT: Como os dois trabalham, acho que a gente acaba dando trabalho para os filhos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@104 narracao alinh=seq
+JP: それでも――まぁ、元気に育ってくれているようで、そこは素直に嬉しい。
+EN: Even so... Well, they seem to be growing up healthily,＿and I'm honestly happy about that.
+PT: Mesmo assim — bom, parece que estão crescendo cheios de saúde, e com isso eu fico feliz de verdade.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@105 fala id=2693 locutor=京介 alinh=id
+JP: 桐乃
+EN: Kyousuke「Kirino.」
+ES: 「Kirino.」
+PT: Kirino.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@106 fala id=1289 locutor=桐乃 alinh=id
+JP: ん？　なに？　京介
+EN: Kirino「Hmm? What is it, Kyousuke?」
+ES: 「Hmm? Qué pasa, Kyousuke?」
+PT: Hm? Que foi, Kyousuke?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@107 fala id=2694 locutor=京介 alinh=id
+JP: ……いま、幸せか？
+EN: Kyousuke「...Are you happy right now?」
+ES: 「...Eres feliz ahora mismo?」
+PT: ......Você está feliz agora?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@108 fala id=1290 locutor=桐乃 alinh=id
+JP: 決まってんでしょ
+EN: Kirino「Of course I am.」
+ES: 「Por supuesto que lo soy.」
+PT: Claro, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@109 fala id=1291 locutor=桐乃 alinh=id
+JP: あんたと同じ
+EN: Kirino「Just like you.」
+ES: 「Igual que tú.」
+PT: Igual a você.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@110 narracao alinh=seq
+JP: 人生ってのは、本当にわからないものだ。
+EN: Life is truly incomprehensible.
+ES: La vida es verdaderamente incomprensible.
+PT: A vida é mesmo imprevisível.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@111 narracao alinh=seq
+JP: かつてあんなにいがみあっていた俺たちが
+EN: We, who once quarreled with each other like that,
+ES: Nosotros, que una vez discutíamos tanto el uno con el otro,
+PT: Nós, que um dia vivíamos às turras,
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@112 narracao alinh=seq
+JP: 夫婦になって、子どももいて……
+EN: became husband and wife, and had children...
+ES: nos convertimos en esposo y esposa, y tuvimos hijos...
+PT: viramos marido e mulher, temos filhos...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@113 narracao alinh=seq
+JP: いま、こうして幸せな家庭を築いている。
+EN: And have built a happy family like this now.
+ES: Y ahora hemos construido una familia feliz así.
+PT: e agora construímos assim uma família feliz.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@114 narracao alinh=seq
+JP: あの頃の俺が、この奇跡のような光景を見たら――なんて言うだろう。
+EN: If my past self saw this miraculous scene... I wonder＿what he would say.
+PT: Se o eu daquela época visse esta cena, que parece um milagre — o que será que ia dizer?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@115 narracao alinh=seq
+JP: いや、そんなの、決まってるか。
+EN: No, that's already obvious.
+ES: No, eso ya es obvio.
+PT: Não, isso já está decidido.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@116 narracao alinh=seq
+JP: ――――俺の妹がこんなに可愛いわけがない――――
+EN: ----My little sister can't be this cute----
+ES: ----Mi hermanita no puede ser tan linda----
+PT: ———— Não tem como minha irmã ser tão fofa assim ————
+NT: Título da série (GLOSSARIO: BKIR_0160E @338 do Disco 1). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@149 aviso alinh=seq
+JP: オプションに『ツーショット弾幕』が追加されました
+EN: "TwoShot Barrage" has been added in the Options Menu.
+PT: "Comentários na Conversa a Dois" foi adicionado às Opções.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@151 aviso alinh=seq
+JP: オプションに『ツーショットヒント』が追加されました
+EN: "TwoShot Hint" has been added in the Options Menu.
+PT: "Dicas da Conversa a Dois" foi adicionado às Opções.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@155 aviso alinh=seq
+JP: おまけに『おまけシナリオ・桐乃編』が追加されました
+EN: "Omake Scenario・Kirino Chapter" has been added in the Omake Menu
+PT: "Cenários extras · Rota Kirino" foi adicionado aos Extras.
+NT: おまけシナリオ = 'Cenários extras' (envpsp 6191); 桐乃編 = 'Rota Kirino' (GLOSSARIO §4b). | Claude: revisada e integrada 2026-11-04
+ST: rev1

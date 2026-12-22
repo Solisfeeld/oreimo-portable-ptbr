@@ -1,0 +1,360 @@
+# CENA _DSAO_0005A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: お宅訪問
+EN: Visiting Home
+ES: Visita A La Casa
+PT: Visita à casa
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@11 narracao alinh=seq
+JP: ……沙織をベンチで休ませ、落ち着かせた後――
+EN: ...After letting Saori calm down and rest on a bench...
+ES: ...Después de dejar que Saori se calmara y descansara en＿una banca...
+PT: ......Depois de deixar a Saori descansar num banco e se acalmar—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@17 narracao alinh=seq
+JP: 俺たちは、高坂家の前までやってきていた。
+EN: We made it back to the front of the Kousaka＿residence.
+PT: nós chegamos à frente da casa dos Kousaka.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@23 fala id=6418 locutor=沙織 alinh=id
+JP: あの……ここって
+EN: Saori「Um... this is...」
+ES: 「Um... Esto es...」
+PT: É... aqui é...
+NT: Claude: revisada e integrada 2026-11-04 | Pontuação final aprovada pelo Mike em 17/12, aplicada em 22/12 (com a norma R-A/travessão)
+ST: rev1
+
+@24 fala id=5764 locutor=京介 alinh=id
+JP: 見てのとおり、俺の家だ
+EN: Kyousuke「It is as you see, it's my house.」
+ES: 「Es como ves; es mi casa.」
+PT: Como você pode ver, a minha casa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@30 fala id=6419 locutor=沙織 alinh=id
+JP: で、でも……
+EN: Saori「B-But...」
+ES: 「P-Pero...」
+PT: M-mas...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@31 fala id=5765 locutor=京介 alinh=id
+JP: おまえの言いたいことはわかる
+EN: Kyousuke「I know what you want to say.」
+ES: 「Sé lo que quieres decir.」
+PT: Eu sei o que você quer dizer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 fala id=5766 locutor=京介 alinh=id
+JP: 誰もいない彼氏の家に入るのが、恥ずかしいってんだろ？
+EN: Kyousuke「It's really embarrassing to visit your boyfriend's＿house when no one else is there, right?」
+PT: Que dá vergonha entrar na casa do namorado sem ninguém lá, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 fala id=6420 locutor=沙織 alinh=id
+JP: そ、そんな。はっきり言わないでください……
+EN: Saori「N-No way. Please don't put it so bluntly...」
+ES: 「N-Ni modo. Por favor no lo digas tan directamente...」
+PT: N-nada disso. Não fale assim, com todas as letras...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@39 fala id=5767 locutor=京介 alinh=id
+JP: こう考えるんだ
+EN: Kyousuke「It's fine to think this way.」
+ES: 「Está bien pensar así.」
+PT: Pensa assim:
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 fala id=5768 locutor=京介 alinh=id
+JP: だからこそ練習になると
+EN: Kyousuke「But that's exactly why you need to practice.」
+ES: 「Pero es exactamente por eso que necesitas practicar.」
+PT: é justamente por isso que serve de treino.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 fala id=6421 locutor=沙織 alinh=id
+JP: ……はあ
+EN: Saori「...Huh?」
+ES: 「...Eh?」
+PT: ......Hã.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 fala id=5769 locutor=京介 alinh=id
+JP: 恥ずかしがり屋を克服するため、まずは俺の家に入ろうじゃないか
+EN: Kyousuke「For the sake of overcoming your shyness, why not＿try entering my house?」
+PT: Pra vencer a timidez, primeiro vamos entrar na minha casa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@53 fala id=6422 locutor=沙織 alinh=id
+JP: ……あの
+EN: Saori「...Um.」
+ES: 「...Um.」
+PT: ......É......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@54 fala id=5770 locutor=京介 alinh=id
+JP: なにかね？
+EN: Kyousuke「What's wrong?」
+ES: 「Qué ocurre?」
+PT: Pois não?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@56 fala id=6423 locutor=沙織 alinh=id
+JP: ……間違っていたら、ごめんなさい……
+EN: Saori「...If I'm mistaken, I apologize...」
+ES: 「...Si me equivoco, me disculpo...」
+PT: ......Se eu estiver errada, me desculpe...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@63 fala id=6424 locutor=沙織 alinh=id
+JP: 京介さん……もしかして……
+EN: Saori「Kyosuke-san... could it be...」
+ES: 「Kyosuke-san... Acaso podría ser que...」
+PT: Kyousuke-san... por acaso...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@65 fala id=6425 locutor=沙織 alinh=id
+JP: 恥ずかしがり屋を克服させるという名目で……わたしを家に連れ込もうとしているのでは……
+EN: Saori「You're using the pretense of overcoming my＿shyness as an excuse... to bring me into your house...」
+PT: você não está querendo me levar pra dentro da sua casa com a desculpa de me fazer vencer a timidez...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@66 fala id=5771 locutor=京介 alinh=id
+JP: ち、｛110：違｝｛90：う｝よ｛110：？｝
+EN: Kyousuke「N-｛110：No｝ ｛90：wa｝｛110：y.｝」
+ES: 「N-｛110：No｝ ｛90：pue｝｛110：de ser.」
+PT: N-não é nada disso, tá?
+NT: 違うよ？ com 3 comandos de escala distribuídos (não / é / ?). | Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md) | L29 aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@73 fala id=6426 locutor=沙織 alinh=id
+JP: 本当ですの？
+EN: Saori「Really?」
+ES: 「En serio?」
+PT: É verdade?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@74 narracao alinh=seq
+JP: 目に涙をため、ちょっと距離を取った上で、俺を見詰めてくる沙織。
+EN: Saori stared at me with tears in her eyes after＿distancing herself a little.
+PT: Com lágrimas nos olhos, a Saori se afasta um pouco e me encara.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 fala id=5772 locutor=京介 alinh=id
+JP: ごめん半分当たり
+EN: Kyousuke「Sorry, you're half-right.」
+ES: 「Perdón, tienes medio razón.」
+PT: Desculpa, metade acertou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@83 fala id=6427 locutor=沙織 alinh=id
+JP: や、やっぱり！
+EN: Saori「I-I knew it!」
+ES: 「Y-Ya lo sabía!」
+PT: E-eu sabia!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 fala id=5773 locutor=京介 alinh=id
+JP: いや！　でも！　違うんだって！
+EN: Kyousuke「No! Listen! You got it all wrong!」
+ES: 「No! Escucha! Lo entendiste todo mal!」
+PT: Não! Mas! Não é isso!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 fala id=5774 locutor=京介 alinh=id
+JP: 彼女を家に呼びたかったのは、まあそうなんだけど！
+EN: Kyousuke「It's true that I wanted to bring my girlfriend over＿to my house, but, well!」
+PT: Que eu queria chamar a namorada pra minha casa, bom, é verdade!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=5775 locutor=京介 alinh=id
+JP: 別に変なことをするつもりはないから！
+EN: Kyousuke「It's not like I was planning on doing anything weird!」
+ES: 「No es como si estuviera planeando hacer nada raro!」
+PT: Mas eu não pretendo fazer nada estranho!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@88 fala id=6428 locutor=沙織 alinh=id
+JP: あ、当たり前ですっ！
+EN: Saori「O-Of course not!」
+ES: 「O-Claro que no!」
+PT: É-é claro que não!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@90 fala id=6429 locutor=沙織 alinh=id
+JP: ……も、もう……京介さんたら……
+EN: Saori「...G-Geez... It's just, Kyosuke-san...」
+ES: 「...H-Hombre... Es solo que, Kyosuke-san...」
+PT: ......P-poxa... Kyousuke-san...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@96 fala id=6430 locutor=沙織 alinh=id
+JP: ……エッチなんですから
+EN: Saori「...You're such a perv.」
+ES: 「...Eres todo un pervertido.」
+PT: ......Que safado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 fala id=5776 locutor=京介 alinh=id
+JP: すまん
+EN: Kyousuke「Sorry.」
+ES: 「Perdón.」
+PT: Desculpa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@98 narracao alinh=seq
+JP: しかし、あれだな。
+EN: But, you know.
+ES: Pero, ya sabes.
+PT: Mas, pois é.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@99 narracao alinh=seq
+JP: やっぱり沙織――このカッコだと、女の子っぽい。
+EN: When Saori's dressed like this, she really is feminine.
+ES: Cuando Saori está vestida así, realmente es femenina.
+PT: Desse jeito, a Saori tem mesmo cara de garota.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 narracao alinh=seq
+JP: バジーナのときの雰囲気は、もはやどこにもありゃしねーな。
+EN: Nothing about her gives off the same aura as＿Bajeena.
+PT: Aquele clima da Bajeena não existe mais em lugar nenhum.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@101 fala id=5777 locutor=京介 alinh=id
+JP: えーと
+EN: Kyousuke「Um, well.」
+ES: 「Um, bueno.」
+PT: Hã......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@102 fala id=5778 locutor=京介 alinh=id
+JP: 今日はこのあと、おまえの悩みを解決する算段も含め、今後の予定を立てるわけだが
+EN: Kyousuke「Later today, we'll draw up some plans on our＿future, including how to go about overcoming this＿issue of yours.」
+PT: Hoje, a seguir, a gente vai fazer os planos daqui pra frente, incluindo um jeito de resolver o seu problema
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@103 fala id=5779 locutor=京介 alinh=id
+JP: そのためにはやっぱり
+EN: Kyousuke「But, in order to do that, we really need to...」
+ES: 「Pero, para poder hacer eso, realmente necesitamos...」
+PT: e, pra isso, o melhor é mesmo...
+NT: Claude: revisada e integrada 2026-11-04 | Pontuação final aprovada pelo Mike em 17/12, aplicada em 22/12 (com a norma R-A/travessão)
+ST: rev1
+
+@109 fala id=6431 locutor=沙織 alinh=id
+JP: わ、わかりましたわ
+EN: Saori「I-I understand.」
+ES: 「E-Entiendo.」
+PT: E-entendi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@112 fala id=6432 locutor=沙織 alinh=id
+JP: ……入りましょう
+EN: Saori「...Let's go inside.」
+ES: 「...Entremos.」
+PT: ......Vamos entrar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@113 fala id=5780 locutor=京介 alinh=id
+JP: ……俺んちに入るだけで、戦場に向かうような気合を入れるなよ
+EN: Kyousuke「...We're just going inside my house, don't get fired＿up like you're entering a battlefield.」
+PT: ......Não precisa se concentrar como quem vai pra guerra só pra entrar na minha casa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@119 fala id=6433 locutor=沙織 alinh=id
+JP: だ、だって……
+EN: Saori「B-But...」
+ES: 「P-Pero...」
+PT: M-mas é que...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@120 fala id=5781 locutor=京介 alinh=id
+JP: まあいいさ。よし、入れよ
+EN: Kyousuke「Ah, never mind. Alright, let's go in.」
+ES: 「Ah, da igual. Está bien, entremos.」
+PT: Bom, tudo bem. Certo, pode entrar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@122 fala id=6434 locutor=沙織 alinh=id
+JP: ……エッチなことは、なしですわよ？
+EN: Saori「...No dirty business, okay?」
+ES: 「...Sin negocios sucios, okay?」
+PT: ......Nada de safadeza, ouviu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@123 fala id=5782 locutor=京介 alinh=id
+JP: わかってるって
+EN: Kyousuke「I got it already.」
+ES: 「Ya lo entendí.」
+PT: Eu sei.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@129 fala id=6435 locutor=沙織 alinh=id
+JP: ……もししたら、きっとわたし、死にますわよ？
+EN: Saori「...And if you did do something dirty, I'll definitely die,＿okay?」
+PT: ......Se você fizer, com certeza eu morro, ouviu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@130 fala id=5783 locutor=京介 alinh=id
+JP: わかったから。涙目になるなよ
+EN: Kyousuke「Look, I got it. Don't get so teary-eyed.」
+ES: 「Mira, lo entendí. No pongas esos ojitos llorosos.」
+PT: Já entendi. Não fica com os olhos cheios de lágrimas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@131 narracao alinh=seq
+JP: 大変だな、こりゃ。
+EN: It's going to be tiring from here on out.
+ES: Va a ser agotador de aquí en adelante.
+PT: Que trabalheira, isso aqui.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

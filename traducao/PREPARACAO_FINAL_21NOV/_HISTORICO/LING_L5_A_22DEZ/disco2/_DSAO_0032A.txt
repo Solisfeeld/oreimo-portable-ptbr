@@ -1,0 +1,650 @@
+# CENA _DSAO_0032A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 槇島香織の秘密
+EN: Makishima Kaori's Secret
+ES: El Secreto De Makishima Kaori
+PT: O segredo de Makishima Kaori
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@13 narracao alinh=seq
+JP: 俺がつかまっていたのは、とある港の倉庫だった。
+EN: I found out that I was in a storehouse at a certain＿port.
+PT: O lugar onde eu estava preso era um armazém de um porto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@14 narracao alinh=seq
+JP: 見覚えのある海岸線。
+EN: On a familiar coastline.
+ES: En una costa familiar.
+PT: Uma orla conhecida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@15 narracao alinh=seq
+JP: 月を掴まんばかりに高くそびえる塔。
+EN: With a tower so high it could almost reach the＿moon.
+PT: Uma torre que se ergue tão alta que parece agarrar a lua.
+NT: A torre = Marine Tower de Yokohama (sem nomear, como no JP). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@16 narracao alinh=seq
+JP: わかってしまえば、なるほどお手軽な拉致監禁現場である。
+EN: Now that I know where I am, it was a fitting＿confinement site for kidnappings.
+PT: Pensando bem, é um cativeiro bem prático, de fato.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@17 narracao alinh=seq
+JP: 戒めを解いてもらった俺は、香織さんと並んで、月明かりの下、夜の海を眺めていた。
+EN: After Kaori had freed me, she sat next to me＿under the moonlight, and we stared out into the＿ocean.
+PT: Depois que me desamarrou, fiquei ao lado da Kaori-san, olhando o mar à noite, sob o luar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@21 fala id=4759 locutor=香織 alinh=id
+JP: ――わたしはね、京介くん。本当ならとうに死んでいるはずの人間なんだ
+EN: Kaori「The thing about me, Kyousuke-kun... I am a person＿that should've been dead a long time ago.」
+PT: —Sabe, Kyousuke-kun, eu sou alguém que já devia ter morrido há muito tempo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@22 fala id=6296 locutor=京介 alinh=id
+JP: そりゃまた――《大事：おおごと》ですね
+EN: Kyousuke「That... does sound rather serious.」
+ES: 「Eso... suena bastante serio.」
+PT: Isso é—coisa séria.
+NT: 《大事：おおごと》 → 'coisa séria'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@23 fala id=4760 locutor=香織 alinh=id
+JP: そう、大事だった。当時は、治らないはずの病気だったからな
+EN: Kaori「Yes, indeed. At the time, it was an incurable illness.」
+ES: 「Así es. En aquel entonces, era una enfermedad incurable.」
+PT: Sim, era sério. Na época, era uma doença sem cura.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=4761 locutor=香織 alinh=id
+JP: 二十歳までは生きられないだろうと言われた。六歳のときだ
+EN: Kaori「I was told I wouldn't live past 20, when I was 6.」
+ES: 「Cuando tenía 6 años, me dijeron que no viviríamás allá＿de los 20.」
+PT: Disseram que eu não viveria até os vinte. Eu tinha seis anos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 fala id=4762 locutor=香織 alinh=id
+JP: そういうものかと思ったよ。子どもだったからかな。正直、十四年後くらいに死ぬぞと言われても、ぴんとこなかった
+EN: Kaori「And that was all I thought of it. Because I was a＿child. In all seriousness, it never really hit me that I＿would die in 14 years.」
+PT: Pensei: ah, é assim. Talvez por ser criança. Sinceramente, me dizerem que eu ia morrer dali a uns catorze anos não me dizia nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@26 fala id=4763 locutor=香織 alinh=id
+JP: まあ、親はずいぶん泣いていたが
+EN: Kaori「Well, my parents cried a lot though.」
+ES: 「Bueno, aunque mis padres lloraron mucho.」
+PT: Bem, os meus pais choraram muito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=4764 locutor=香織 alinh=id
+JP: あんまり泣くものだから、見かねて、つい言ってしまったんだ
+EN: Kaori「They cried so much that I couldn't bear it, so I just＿told them something.」
+PT: Choraram tanto que eu não aguentei ver e acabei dizendo:
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 fala id=6297 locutor=京介 alinh=id
+JP: ――なんて？
+EN: Kyousuke「What was it?」
+ES: 「Qué fue lo que les dijiste?」
+PT: —O quê?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 fala id=4765 locutor=香織 alinh=id
+JP: ……ご安心ください、お父様。わたくし……誰よりも幸せに生きていきますから
+EN: Kaori「...Please be at ease, Father. I'll... live my life more＿happily than anyone else.」
+PT: ......Fique tranquilo, papai. Eu...... vou viver mais feliz do que qualquer pessoa.
+NT: A Kaori criança falava como dama (わたくし, お父様) — o mesmo registro da Saori sem óculos. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@42 fala id=4766 locutor=香織 alinh=id
+JP: ――だったかな
+EN: Kaori「-Or something like that.」
+ES: 「-O algo por el estilo.」
+PT: —acho que foi isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=6298 locutor=京介 alinh=id
+JP: 口調がぜんぜん違いますね
+EN: Kyousuke「That doesn't sound like you at all.」
+ES: 「Eso no suena nada a ti.」
+PT: O jeito de falar é completamente diferente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@44 fala id=4767 locutor=香織 alinh=id
+JP: 当たり前だ。何年前の話だと思ってる
+EN: Kaori「Of course not, how long ago do you think this is?」
+ES: 「Claro que no, hace cuánto crees que pasó esto?」
+PT: Claro. De quantos anos atrás você acha que é isso?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 fala id=4768 locutor=香織 alinh=id
+JP: ともあれ、約束もしてしまったことだし。――以来わたしは、最大限人生を楽しむべく、全力で遊びまくった
+EN: Kaori「Anyway, I made a promise. From then on, I gave it＿my all to enjoy life to the fullest and played with all＿my might.」
+PT: Enfim, já que eu tinha prometido—desde então, para aproveitar a vida ao máximo, me diverti com todas as forças.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 fala id=4769 locutor=香織 alinh=id
+JP: 遊んで遊んで遊びまくった
+EN: Kaori「I played and played and played...」
+ES: 「Jugué y jugué y jugué...」
+PT: Me diverti, me diverti e me diverti.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 fala id=4770 locutor=香織 alinh=id
+JP: 幸い、発病するまでは健康でいられるようだったしな
+EN: Kaori「Fortunately, this illness still allowed for a healthy＿lifestyle.」
+PT: Por sorte, parecia que eu ficaria saudável até a doença se manifestar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@48 fala id=4771 locutor=香織 alinh=id
+JP: 死ぬまでにやりたいことを片っ端からリストアップして、効率よくこなしていった
+EN: Kaori「I made a checklist of everything I wanted to do＿before my death and started clearing them＿efficiently.」
+PT: Listei tudo o que queria fazer antes de morrer e fui cumprindo com eficiência.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@49 fala id=4772 locutor=香織 alinh=id
+JP: 勉強もしたし、旅行もしたし、スポーツもしたし、恋もした
+EN: Kaori「I studied, went on journeys, did sports, and fell in＿love.」
+PT: Estudei, viajei, pratiquei esportes, me apaixonei.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@50 fala id=4773 locutor=香織 alinh=id
+JP: オタク趣味に触れたのは、ずいぶんあとになってからだがね
+EN: Kaori「I got into otaku stuff way after this.」
+ES: 「Lo del tema otaku vino mucho después de esto.」
+PT: Os hobbies otaku só vieram bem mais tarde.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@51 fala id=4774 locutor=香織 alinh=id
+JP: ずっと長い間、自分のことに精一杯で――妹に構ってやる余裕なんてなかったよ
+EN: Kaori「During that time, I had my hands so full with my＿own life, that I couldn't care for my sister.」
+PT: Por muito tempo, eu dei o máximo só por mim mesma—e não tinha folga para dar atenção à minha irmã.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@52 fala id=4775 locutor=香織 alinh=id
+JP: あいつのことをようやく気にするようになったのは、本当に、タイムアップが目前になってから
+EN: Kaori「Just when I finally paid attention to her, my time＿was almost up.」
+PT: Só fui realmente me importar com ela quando o tempo estava prestes a acabar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@56 fala id=4776 locutor=香織 alinh=id
+JP: あの頃の沙織は、いつもつまらなそうにしているガキでな
+EN: Kaori「At the time, Saori was just a kid who always＿looked bored.」
+PT: A Saori daquela época era uma pirralha sempre entediada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@57 fala id=4777 locutor=香織 alinh=id
+JP: この世界にはなにも楽しいことなんてないんだと、そんな辛気くさいツラをしていた
+EN: Kaori「Her face had "There is nothing fun in this world"＿written all over it, all depressed.」
+PT: Tinha uma cara de enterro, como se não houvesse nada de divertido neste mundo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@58 fala id=4778 locutor=香織 alinh=id
+JP: ――なんとかしてやりたいと思ったんだ
+EN: Kaori「-I wanted to do something for her.」
+ES: 「-Quería hacer algo por ella.」
+PT: —Eu quis fazer alguma coisa por ela.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@59 fala id=4779 locutor=香織 alinh=id
+JP: 傲慢な姉貴だろう？　――さんざんほったらかしにしてきたくせに
+EN: Kaori「I'm such an arrogant older sister, aren't I?＿Neglecting her for so long and then doing that.」
+PT: Que irmã mais arrogante, não é? —Depois de deixá-la tanto tempo de lado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@60 fala id=6299 locutor=京介 alinh=id
+JP: まったくです。沙織が怒るのも無理ありませんね
+EN: Kyousuke「You really are. There's nothing wrong with Saori＿getting mad about that.」
+PT: Nem me fala. Não admira a Saori ficar brava.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 narracao alinh=seq
+JP: 耳が痛くてしょうがない。
+EN: It hit close to home, but there's no helping it.
+ES: Me tocó de cerca, pero no hay nada que hacer.
+PT: Isso dói nos meus ouvidos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 narracao alinh=seq
+JP: やはり俺がこの人に抱いていたのは、同族嫌悪だ。
+EN: I knew I couldn't stand her because of how much＿we resembled each other.
+PT: Como eu pensava: o que eu sentia por essa mulher era antipatia por alguém do mesmo tipo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@66 fala id=4780 locutor=香織 alinh=id
+JP: ああ、そうだな。本当に、そうだ
+EN: Kaori「Yeah, that's right. I really am.」
+ES: 「Sí, así es. Realmente lo soy.」
+PT: Sim, é verdade. É verdade mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@67 fala id=6300 locutor=京介 alinh=id
+JP: いまさら沙織のことが心配になって――なんとかしてやりたくて。それで……沙織を外に連れだしたんですね
+EN: Kyousuke「Only worrying about Saori at that moment, wanting＿to do something for her. So... you took her out of＿the house.」
+PT: Você ficou preocupada com a Saori tarde demais—quis fazer alguma coisa por ela. E por isso...... levou a Saori pra sair, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@68 fala id=4781 locutor=香織 alinh=id
+JP: 応。当時のわたしは、医者からスポーツを禁止されてしまって、それならということで、ゲームやら漫画やら、インドア系の趣味をこなす方向にシフトしていたから
+EN: Kaori「Yeah. At the time the doctor had prohibited me＿from sports. So I thought I might try some indoor＿activities, like manga and games.」
+PT: Isso. Na época, o médico tinha me proibido de praticar esportes, então eu tinha mudado pra hobbies de dentro de casa, games, mangás.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 fala id=4782 locutor=香織 alinh=id
+JP: 閃いたんだ
+EN: Kaori「And it occurred to me.」
+ES: 「Y entonces se me ocurrió.」
+PT: Aí me veio a ideia.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 fala id=4783 locutor=香織 alinh=id
+JP: これなら、妹と一緒に遊んでやれる
+EN: Kaori「If it's these activities, then I can hang out with her.」
+ES: 「Si eran esas actividades, entonces podía pasar el rato＿con ella.」
+PT: Assim, eu poderia brincar com a minha irmã.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@71 fala id=4784 locutor=香織 alinh=id
+JP: 沙織に、面白いものがたくさんあるってことを教えてやれる。妹と仲良く遊んだ想い出も作れる
+EN: Kaori「I can teach Saori that there are fun things＿everywhere. Even create some precious memories＿with my little sister.」
+PT: Poderia ensinar à Saori que existem muitas coisas interessantes. E criar lembranças de brincar com a minha irmã.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@72 fala id=4785 locutor=香織 alinh=id
+JP: こいつは名案だと思った
+EN: Kaori「I thought it was a great idea.」
+ES: 「Pensé que era una idea genial.」
+PT: Achei que era uma ótima ideia.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=4786 locutor=香織 alinh=id
+JP: ――失敗したがね
+EN: Kaori「...But I failed.」
+ES: 「...Pero fracasé.」
+PT: —Fracassei, porém.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@74 fala id=6301 locutor=京介 alinh=id
+JP: サークルに無理矢理連れてきて、そのまま姉に放置されたって、本人は恨みごとを言ってましたけど
+EN: Kyousuke「She said you forced her into your circle and left＿her there, even though she complained.」
+PT: Ela se queixou de ter sido levada à força pro círculo e largada lá pela irmã.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 fala id=4787 locutor=香織 alinh=id
+JP: そんなつもりじゃなかったんだ！　わたしは子どもの扱いがヘタクソなんだよ！
+EN: Kaori「I didn't mean to! I just suck at dealing with kids!」
+ES: 「No era mi intención! Simplemente soy pésima lidiando＿con niños!」
+PT: Não era essa a intenção! Eu sou péssima com crianças!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 fala id=4788 locutor=香織 alinh=id
+JP: 妹がいて、そういうのが上手い彼方に色々任せきりにしていたら――すっかりあっちに懐いてしまって
+EN: Kaori「I entrusted my little sister to Kanata, who had a＿little sister herself, and Saori got completely＿attached to her.」
+PT: Deixei tudo nas mãos da Kanata, que tinha irmã e levava jeito com isso—e ela se apegou totalmente à Kanata.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=4789 locutor=香織 alinh=id
+JP: わたしは要らない子になっていたんだ
+EN: Kaori「I then became unwanted.」
+ES: 「Y yo pasé a sobrar.」
+PT: Eu virei a que sobrava.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@78 narracao alinh=seq
+JP: あるよね、そういうこと。
+EN: That does happen sometimes.
+ES: Eso sí pasa a veces.
+PT: Acontece, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@79 fala id=4790 locutor=香織 alinh=id
+JP: 寂しかったよ
+EN: Kaori「I was really lonely.」
+ES: 「Me sentía muy sola.」
+PT: Me senti sozinha.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@80 fala id=4791 locutor=香織 alinh=id
+JP: 仕方ないので、ふて腐れてゲームやってた
+EN: Kaori「I couldn't do anything else, so I played games while＿sulking alone.」
+PT: Sem jeito, fiquei emburrada jogando videogame.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 narracao alinh=seq
+JP: それでさらに嫌われると。
+EN: And that's how she started hating you.
+ES: Y así fue como ella empezó a odiarte.
+PT: E aí ela passa a gostar ainda menos de você.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@82 narracao alinh=seq
+JP: 悪循環じゃねーか。
+EN: A vicious cycle.
+ES: Un círculo vicioso.
+PT: Que círculo vicioso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@83 narracao alinh=seq
+JP: どうしようもねーな、この姉貴。
+EN: This older sister was at the end of her rope.
+ES: Esta hermana mayor ya no sabía qué hacer.
+PT: Que caso perdido, essa irmã.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 narracao alinh=seq
+JP: この空回りしてる感じ――まったく他人事とは思えねえ。
+EN: This feeling of helplessness... I can't think of it as＿someone else's problem.
+PT: Esse jeito de girar em falso—não consigo achar que é problema dos outros.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 narracao alinh=seq
+JP: なるほどなあ。
+EN: I see now.
+ES: Ahora lo entiendo.
+PT: Entendi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 narracao alinh=seq
+JP: 姉と妹で、お互いに――擦れ違っていたってわけか。
+EN: Both of these sisters passed by each other just like＿that.
+PT: A irmã mais velha e a mais nova—se desencontrando uma da outra.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@87 fala id=6302 locutor=京介 alinh=id
+JP: サークルを解散したのも、病気のせいだったんですね
+EN: Kyousuke「So you broke up the circle because of your illness,＿right?」
+PT: O círculo acabou por causa da doença também, não foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@88 fala id=4792 locutor=香織 alinh=id
+JP: みんなには悪いがね。……そろそろ潮時だと思った
+EN: Kaori「Even though it was rude to everyone, I thought it＿was the right time.」
+PT: Sinto muito por todos. ......Achei que já era hora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@89 fala id=4793 locutor=香織 alinh=id
+JP: わたしは……結婚して、子どもを作って、すべてを旦那に押しつけて死ぬという計画を遂行せねばならなかったからな
+EN: Kaori「I still had to... get married, bear a child, push＿everything onto my husband and then die, or at＿least that was the plan.」
+PT: Eu...... precisava executar o plano de me casar, ter um filho, deixar tudo nas costas do marido e morrer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@90 fala id=6303 locutor=京介 alinh=id
+JP: 万が一冗談じゃなかったとしたら、最悪の台詞ですね
+EN: Kyousuke「Even in the slightest chance that wasn't a joke,＿that's a horrible thing to say.」
+PT: Se não for brincadeira, é a pior fala possível.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 fala id=4794 locutor=香織 alinh=id
+JP: 旦那とそんなバカ話をするくらいには、時間が残っていなかったのさ
+EN: Kaori「I didn't even have much time left to have such silly＿conversations with my husband.」
+PT: Não me restava tempo nem para conversar bobagens assim com o meu marido.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 fala id=6304 locutor=京介 alinh=id
+JP: …………
+EN: Kyousuke「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@93 fala id=4795 locutor=香織 alinh=id
+JP: やりたかったことはすべてやり終えた。未練はあるが、ベストを尽くした
+EN: Kaori「I had done everything I had wanted to. I still had＿some regrets, but I gave it my best.」
+PT: Fiz tudo o que queria. Tenho arrependimentos, mas dei o meu melhor.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@94 fala id=4796 locutor=香織 alinh=id
+JP: ――いい人生だった
+EN: Kaori「...It was a good life.」
+ES: 「...Fue una buena vida.」
+PT: —Foi uma boa vida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 fala id=4797 locutor=香織 alinh=id
+JP: そう納得していた
+EN: Kaori「I had accepted that.」
+ES: 「Lo había aceptado.」
+PT: Eu estava conformada com isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 fala id=6305 locutor=京介 alinh=id
+JP: でも、いまここにいるってことは――治ったんでしょう？
+EN: Kyousuke「But, the fact that you're here now means you're＿healed?」
+PT: Mas, se você tá aqui agora—quer dizer que se curou, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 fala id=4798 locutor=香織 alinh=id
+JP: すっかり完治してしまった。医学の進歩って凄いな
+EN: Kaori「I was completely cured. Medical advances truly are＿amazing.」
+PT: Fiquei completamente curada. A medicina avançou demais.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@98 fala id=6306 locutor=京介 alinh=id
+JP: ダセえｗｗ台無しじゃないですかｗｗ
+EN: Kyousuke「Lame lol. It all turned out so messy lolol.」
+ES: 「Qué flojera lol. Todo quedó hecho un desastre lolol.」
+PT: Que mico kkk Estragou tudo kk
+NT: ｗｗ → 'kkk'/'kk'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@102 fala id=4799 locutor=香織 alinh=id
+JP: やかましい！　感動的といえ感動的と！！
+EN: Kaori「Shut up! This was supposed to be a moving scene!!」
+ES: 「Cállate! Se suponía que esta iba a ser una escena＿conmovedora!!」
+PT: Cale a boca! Diga comovente, comovente!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@103 fala id=4800 locutor=香織 alinh=id
+JP: 初恋の男の子が、わたしを治すために医者になって――なんとそいつが、いまではわたしの旦那なんだぞ
+EN: Kaori「My first love became a doctor to cure me, and he＿is now my husband.」
+PT: O garoto que foi o meu primeiro amor virou médico para me curar—e é ele, acredite, o meu marido agora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@104 fala id=6307 locutor=京介 alinh=id
+JP: そいつに治してもらったんですか？
+EN: Kyousuke「So he's the one who cured you?」
+ES: 「Así que él fue quien te curó?」
+PT: Foi ele que te curou?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@108 fala id=4801 locutor=香織 alinh=id
+JP: いや、違うけど
+EN: Kaori「No, he didn't.」
+ES: 「No, él no.」
+PT: Não, não foi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@109 fala id=6308 locutor=京介 alinh=id
+JP: しまらねえ話っすね
+EN: Kyousuke「This story has a couple of loose ends.」
+ES: 「Esta historia tiene un par de cabos sueltos.」
+PT: Que história sem desfecho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@110 fala id=4802 locutor=香織 alinh=id
+JP: ドラマみたいにはいかないということだな
+EN: Kaori「Things don't work out like they do in dramas.」
+ES: 「Las cosas no salen como en los dramas.」
+PT: É que não é como nas novelas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@111 fala id=4803 locutor=香織 alinh=id
+JP: 現実はいつだって、しまらないものなのだ
+EN: Kaori「In reality, things don't always work out.」
+ES: 「En la realidad, las cosas no siempre salen bien.」
+PT: A realidade é sempre sem desfecho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@112 fala id=4804 locutor=香織 alinh=id
+JP: しまらなくて――ままならない
+EN: Kaori「They don't work out, leaving much to be desired.」
+ES: 「No salen, y dejan mucho que desear.」
+PT: Sem desfecho—e sem controle.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@113 fala id=4805 locutor=香織 alinh=id
+JP: やりたいことを全部やり終えて、人生の目標をすべて達成して――
+EN: Kaori「I did everything I wanted to, completed all my＿goals in life-」
+PT: Fiz tudo o que queria, cumpri todos os objetivos da vida—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@114 fala id=4806 locutor=香織 alinh=id
+JP: 死に損ねてしまった
+EN: Kaori「And yet I escaped the clutches of death.」
+ES: 「Y aun así escapé de las garras de la muerte.」
+PT: e acabei não morrendo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@115 fala id=4807 locutor=香織 alinh=id
+JP: どうしたものかな。困ってしまったよ
+EN: Kaori「What should I do from now on? I didn't have any＿idea.」
+PT: E agora? Fiquei sem saber o que fazer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@116 fala id=4808 locutor=香織 alinh=id
+JP: もうやることのなくなったロールプレイングゲームのようだ
+EN: Kaori「It's like completely finishing an RPG.」
+ES: 「Es como terminarse un RPG por completo.」
+PT: Parece um RPG sem mais nada para fazer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@117 fala id=4809 locutor=香織 alinh=id
+JP: 隠しボスを倒して、レベルをＭＡＸまで上げて、アイテムをコンプして……あとは何をすればいいんだろう？
+EN: Kaori「I defeated the secret boss, got to the max level,＿obtained all items... what else is there?」
+PT: Derrotei o chefe secreto, subi ao nível máximo, completei os itens...... e agora, faço o quê?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@118 fala id=6309 locutor=京介 alinh=id
+JP: まだやり残してる要素がありますよ
+EN: Kyousuke「There are still some things you have left to do.」
+ES: 「Todavía te quedan algunas cosas por hacer.」
+PT: Ainda tem coisa que você deixou por fazer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@119 fala id=6310 locutor=京介 alinh=id
+JP: だから、日本に帰ってきたんでしょう
+EN: Kyousuke「Isn't that why you came back to Japan?」
+ES: 「No es por eso que volviste a Japón?」
+PT: Foi por isso que voltou pro Japão, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@120 fala id=4810 locutor=香織 alinh=id
+JP: ああ
+EN: Kaori「Yeah.」
+ES: 「Sí.」
+PT: Sim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@121 fala id=4811 locutor=香織 alinh=id
+JP: 不思議な男だな、きみは
+EN: Kaori「You really are a strange man.」
+ES: 「Realmente eres un hombre extraño.」
+PT: Você é um rapaz estranho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@122 fala id=4812 locutor=香織 alinh=id
+JP: こんなにショボイのに、何故か他人という気がしない
+EN: Kaori「You're so dull, and yet I don't feel like you're a＿stranger.」
+PT: Tão sem graça, e mesmo assim, sei lá por quê, não parece um estranho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@123 fala id=6311 locutor=京介 alinh=id
+JP: シスコン同盟の、仲間ですからね
+EN: Kyousuke「It's because we're both in the siscon alliance.」
+ES: 「Es porque ambos estamos en la alianza siscon.」
+PT: Somos companheiros da Aliança dos Siscons, afinal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@124 narracao alinh=seq
+JP: 香織さんは、夜空を仰ぎ見て、少し笑ったようだった。
+EN: Kaori looked up into the night sky, and she smiled.
+ES: Kaori levantó la vista hacia el cielo nocturno, y sonrió.
+PT: A Kaori-san olhou para o céu noturno e pareceu sorrir um pouco.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

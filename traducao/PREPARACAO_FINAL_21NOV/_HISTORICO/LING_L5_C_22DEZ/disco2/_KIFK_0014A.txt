@@ -1,0 +1,409 @@
+# CENA _KIFK_0014A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 闇の同盟成立
+EN: Formation of the Alliance of Darkness
+ES: Formación de la Alianza de la Oscuridad
+PT: Firmada a aliança das trevas
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@20 fala id=10807 locutor=あやせ alinh=id
+JP: ……見てましたけど、ばっちり
+EN: Ayase「...But I saw it though, clearly.」
+ES: 「...Pero lo vi, claramente.」
+PT: ......Eu vi, viu? Tudinho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@21 fala id=10936 locutor=ふたり alinh=id
+JP: え！？
+EN: Both「HUH!?」
+ES: 「EH!?」
+PT: Hã!?
+NT: Fala conjunta (ふたり: Kyousuke e Kanako). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@22 fala id=11204 locutor=加奈子 alinh=id
+JP: ギャーッ！！
+EN: Kanako「AHH!!」
+ES: 「AH!!」
+PT: Gyaaah!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=12444 locutor=京介 alinh=id
+JP: あ、あやせ！？
+EN: Kyousuke「A-Ayase!?」
+ES: 「A-Ayase!?」
+PT: A-Ayase!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 fala id=11930 locutor=黒猫 alinh=id
+JP: ……私もいるわよ
+EN: Kuroneko「...I'm here as well, you know.」
+ES: 「...Yo también estoy aquí, sabes.」
+PT: ......Eu também estou aqui.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 fala id=12445 locutor=京介 alinh=id
+JP: はああ！？　な、なんでおまえまで！
+EN: Kyousuke「WHAT!? W-Why are you here!?」
+ES: 「QUÉ!? P-Por qué estás aquí!?」
+PT: Hããã!? P-por que você também tá aqui!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@39 fala id=12446 locutor=京介 alinh=id
+JP: つーかなんであやせと一緒にいんだよ！！
+EN: Kyousuke「Or rather, why are you together with Ayase!?」
+ES: 「O mejor dicho, por qué estás junto a Ayase!?」
+PT: Aliás, por que você tá junto com a Ayase!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 fala id=12447 locutor=京介 alinh=id
+JP: おまえら仲悪かったんじゃなかったの！？
+EN: Kyousuke「Aren't you two bitter enemies!?」
+ES: 「Acaso no son amargas enemigas!?」
+PT: Vocês não se davam mal!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 fala id=10808 locutor=あやせ alinh=id
+JP: ……っふ……
+EN: Ayase「...Heh...」
+ES: 「...Heh...」
+PT: ......Hmph...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@49 fala id=11931 locutor=黒猫 alinh=id
+JP: ……ククク
+EN: Kuroneko「...Ku ku ku.」
+ES: 「...Ku ku ku.」
+PT: ......Hehehe.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@50 narracao alinh=seq
+JP: なんだ……この……邪悪なオーラは……。
+EN: What's with this... evil... aura...
+ES: Qué es esta... malvada... aura...
+PT: O que é... essa... aura maligna...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@57 fala id=10809 locutor=あやせ alinh=id
+JP: ……沙織さんのおかげで誤解が解けまして。休戦したんですよ、お兄さん
+EN: Ayase「...We've clarified some misunderstandings, thanks to＿Saori-san. We have a truce now, Onii-san.」
+PT: ......Graças à Saori-san, o mal-entendido se desfez. Fizemos uma trégua, Onii-san.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@63 fala id=11932 locutor=黒猫 alinh=id
+JP: 彼女と私は、暗黒の同盟を締結したのよ
+EN: Kuroneko「We have entered into an Alliance of Darkness.」
+ES: 「Hemos entrado en una Alianza de la Oscuridad.」
+PT: Ela e eu firmamos uma aliança das trevas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@66 fala id=11933 locutor=黒猫 alinh=id
+JP: そう……“浸食”を受け容れ、黒き天使へと転生した彼女は、もはやスーパービッチなどではない
+EN: Kuroneko「Yes... she's accepted the "corrosion" and was＿reincarnated as a dark angel. She's no longer a＿super bitch.」
+PT: Isso... tendo aceitado a "corrosão" e renascido como anjo negro, ela já não é nenhuma superbitch.
+NT: auditoria 04/11: スーパービッチ (antes 'supermodelo', erro de sentido). | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@68 fala id=11934 locutor=黒猫 alinh=id
+JP: ……殺戮の《闇天使：ダークエンジェル》『タナトス』と呼んであげて頂戴
+EN: Kuroneko「...She's now known as the Dark Angel of Massacre,＿"Thanatos".」
+PT: ......Chame-a de "Thanatos", o anjo sombrio da carnificina.
+NT: 《闇天使：ダークエンジェル》 → 'anjo sombrio'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 fala id=10810 locutor=あやせ alinh=id
+JP: 勝手に変な名前を付けないでくださいっ！
+EN: Ayase「Please don't give me weird nicknames at your own＿whim!」
+PT: Não me dê nomes estranhos por conta própria!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@71 narracao alinh=seq
+JP: わりとぴったりな二つ名かもしれなかった。
+EN: Sadly, that's quite an accurate nickname.
+ES: Tristemente, ese es un apodo bastante preciso.
+PT: Talvez fosse um título que até combinava.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=11935 locutor=黒猫 alinh=id
+JP: そして……我が名は復讐の天使“闇猫”
+EN: Kuroneko「And thus... my name is The Angel of Vengeance,＿"Yamineko".」
+PT: E... o meu nome é o anjo da vingança, "Yamineko".
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@79 fala id=10811 locutor=あやせ alinh=id
+JP: 話聞いてます？
+EN: Ayase「Are you listening to me?」
+ES: 「Me estás escuchando?」
+PT: Está me ouvindo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 fala id=11936 locutor=黒猫 alinh=id
+JP: 同盟者タナトスよ……あなたも同じ思いのはず
+EN: Kuroneko「Alliance member Thanatos... You should have the＿same thoughts as I.」
+PT: Aliada Thanatos... você deve sentir o mesmo.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@82 fala id=11937 locutor=黒猫 alinh=id
+JP: 呪わしい……呪わしい……このセカイの何もかもが呪わしいわ
+EN: Kuroneko「Curse you... Curse you... everything in this world＿should be cursed.」
+PT: Maldito... maldito... tudo neste mundo é maldito.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@88 fala id=11938 locutor=黒猫 alinh=id
+JP: ……恋愛などという幻想にうつつを抜かすすべてのリア充どもに災いあれ
+EN: Kuroneko「...All the normals who are infatuated with their＿illusions of love and passion should get into a＿catastrophe.」
+PT: ......Que a desgraça caia sobre todos esses de vida resolvida que se perdem nessa ilusão chamada amor.
+NT: リア充 → 'de vida resolvida' (padrão do Disco 1). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@89 narracao alinh=seq
+JP: グレすぎだろこいつ。
+EN: She's off in her own world.
+ES: Está en su propio mundo.
+PT: Ela se rebelou demais.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@90 narracao alinh=seq
+JP: 夏コミで遭遇したときよりも、さらに悪化してんじゃねーか。
+EN: It seems she's gotten worse ever since we ran into＿her at Summer Comiket.
+PT: Piorou ainda mais desde que eu a encontrei na Comiket de Verão.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 fala id=11939 locutor=黒猫 alinh=id
+JP: さぁ、《闇天使：ダークエンジェル》……私が許可するわ。リア充どもを八つ裂きにしてしまいなさい
+EN: Kuroneko「Well then, "Dark Angel..." I grant you permission.＿Tear the normals apart completely, limb from limb.」
+PT: Vamos, anjo sombrio... eu permito. Despedace em oito pedaços esses de vida resolvida.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@102 fala id=10812 locutor=あやせ alinh=id
+JP: もぉ……何が八つ裂きですか。はぁ、まったくこの人は……
+EN: Ayase「Geez... who am I supposed to tear limb from limb?＿*sigh* This girl...」
+PT: Poxa... que história é essa de despedaçar? Haa, francamente, essa pessoa...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@108 fala id=10813 locutor=あやせ alinh=id
+JP: でも……ふふ、一理ありますね。――加奈子？
+EN: Ayase「But... hehe... she has a point. Kanako?」
+ES: 「Pero... jeje... tiene razón. Kanako?」
+PT: Mas...... hihi, tem uma certa razão. ——Kanako?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@109 fala id=11205 locutor=加奈子 alinh=id
+JP: ひっ
+EN: Kanako「Ack!」
+ES: 「Ack!」
+PT: Hii.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@115 fala id=10814 locutor=あやせ alinh=id
+JP: ――お兄さん？
+EN: Ayase「...Onii-san?」
+ES: 「...Onii-san?」
+PT: ——Onii-san?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@116 fala id=12452 locutor=京介 alinh=id
+JP: お、おう
+EN: Kyousuke「Y-Yeah?」
+ES: 「S-Sí?」
+PT: C-certo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@118 fala id=10815 locutor=あやせ alinh=id
+JP: わたしや黒猫さんはともかく――
+EN: Ayase「At any rate, Kuroneko and I...」
+ES: 「En cualquier caso, Kuroneko y yo...」
+PT: Eu e a Kuroneko-san, tudo bem, mas——
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@120 fala id=10816 locutor=あやせ alinh=id
+JP: 桐乃の気持ちを踏みにじったあなたたちを、わたしは許さない
+EN: Ayase「I won't forgive you guys for trampling on Kirino's＿feelings.」
+PT: Eu não perdoo vocês por terem pisado nos sentimentos da Kirino.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@121 fala id=12453 locutor=京介 alinh=id
+JP: ……ふーっ
+EN: Kyousuke「...Haah.」
+ES: 「...Haah.」
+PT: ......Ufa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@122 fala id=12454 locutor=京介 alinh=id
+JP: よく分からんが、おまえらは俺と加奈子が付き合ってんのが気に入らないのか
+EN: Kyousuke「I don't really get it, but are you two opposed to＿the fact that Kanako and I are dating?」
+PT: Não entendi direito, mas vocês não gostam de eu e a Kanako estarmos namorando?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@123 fala id=12455 locutor=京介 alinh=id
+JP: それで文句言ってんだな？
+EN: Kyousuke「And you came here to object?」
+ES: 「Y vinieron aquí a objetar?」
+PT: É por isso que vieram reclamar?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@126 fala id=10817 locutor=あやせ alinh=id
+JP: …………
+EN: Ayase「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@127 fala id=11940 locutor=黒猫 alinh=id
+JP: ……そ、そうよ
+EN: Kuroneko「...Y-Yes, that's right.」
+ES: 「...S-Sí, eso es correcto.」
+PT: ......S-sim, é isso.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@128 fala id=12456 locutor=京介 alinh=id
+JP: まず始めに言っておくぜ
+EN: Kyousuke「Let me be clear.」
+ES: 「Déjenme ser claro.」
+PT: Pra começar, deixa eu dizer uma coisa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@129 fala id=12457 locutor=京介 alinh=id
+JP: 加奈子は俺の彼女だ。俺が決めた俺の彼女だ
+EN: Kyousuke「Kanako is my girlfriend. She's the one I decided on.」
+ES: 「Kanako es mi novia. Ella es con quien decidí salir.」
+PT: A Kanako é a minha namorada. A namorada que eu escolhi.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@130 fala id=12458 locutor=京介 alinh=id
+JP: 文句は全部俺が聞く。――加奈子のいないところでな
+EN: Kyousuke「I'll listen to all of your complaints... after Kanako has＿left.」
+PT: Todas as reclamações, eu escuto. —Onde a Kanako não estiver.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@131 fala id=11206 locutor=加奈子 alinh=id
+JP: ――――きょうすけ
+EN: Kanako「...Kyousuke.」
+ES: 「...Kyousuke.」
+PT: ————Kyousuke.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@137 fala id=11941 locutor=黒猫 alinh=id
+JP: ……っ
+EN: Kuroneko「...Urgh.」
+ES: 「...Ugh.」
+PT: ......Ngh.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@139 fala id=10818 locutor=あやせ alinh=id
+JP: ……成程、一途なんですね、お兄さんは
+EN: Ayase「...I see, so you're completely devoted to her, Onii-san.」
+ES: 「...Ya veo, así que estás completamente devoto a ella,＿Onii-san.」
+PT: ......Entendo. Você é de uma pessoa só, Onii-san.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@145 fala id=10819 locutor=あやせ alinh=id
+JP: ――行きましょう、黒猫さん
+EN: Ayase「Let's go, Kuroneko-san.」
+ES: 「Vámonos, Kuroneko-san.」
+PT: ——Vamos, Kuroneko-san.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@147 fala id=11942 locutor=黒猫 alinh=id
+JP: ……いいえ、彼等に与えるべき苦痛はまだ――
+EN: Kuroneko「...No, I haven't yet bestowed upon them the pain＿they deserv-」
+PT: ......Não, a dor que devemos lhes infligir ainda——
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@149 fala id=10820 locutor=あやせ alinh=id
+JP: 出直しです。……人も集まってきちゃいましたし
+EN: Ayase「We'll be back... people are starting to gather.」
+ES: 「Volveremos... la gente está empezando a juntarse.」
+PT: Voltamos outra hora. ......Já está juntando gente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@151 fala id=11943 locutor=黒猫 alinh=id
+JP: くっ……
+EN: Kuroneko「Keh...」
+ES: 「Keh...」
+PT: Ugh...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@152 narracao alinh=seq
+JP: 黒猫は俺たちに向かって指を突き付けて、高らかに声を張り上げる。
+EN: Kuroneko turned, thrust her finger at us, and＿shouted in a blaring voice.
+PT: A Kuroneko apontou o dedo pra nós e ergueu a voz bem alto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@158 fala id=11944 locutor=黒猫 alinh=id
+JP: 覚えていなさい愚昧なる人間ども……我が呪いは決して貴様等の魂を逃しはしない
+EN: Kuroneko「Commit this to memory, foolish humans... Your＿damned souls will never escape my curse.」
+PT: Lembrem-se disto, humanos tolos... a minha maldição jamais deixará as suas almas escaparem!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@165 narracao alinh=seq
+JP: 悪役すぎる捨て台詞だった。
+EN: Way too villainous of a parting line.
+ES: Una línea de despedida demasiado villana.
+PT: Que fala de despedida mais de vilã.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@166 narracao alinh=seq
+JP: ――そうして。
+EN: And with that...
+ES: Y con eso...
+PT: ——E assim,
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@167 narracao alinh=seq
+JP: 黒猫とあやせは、俺たちの前から去って行った。
+EN: Kuroneko and Ayase walked away from us.
+ES: Kuroneko y Ayase se alejaron de nosotros.
+PT: a Kuroneko e a Ayase foram embora da nossa frente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

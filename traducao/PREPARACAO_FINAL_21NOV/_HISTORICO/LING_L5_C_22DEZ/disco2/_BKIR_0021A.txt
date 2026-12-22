@@ -1,0 +1,537 @@
+# CENA _BKIR_0021A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 兄妹それぞれ
+EN: Different Siblings
+ES: Hermanos Diferentes
+PT: Cada par de irmãos
+ST: rev1
+
+@20 fala id=2903 locutor=瀬菜 alinh=id
+JP: はぁ……ふぅ……
+EN: Sena「Hah... Fuu...」
+ES: 「Hah... Fuu...」
+PT: Haah... fuu...
+ST: rev1
+
+@21 narracao alinh=seq
+JP: 瀬菜は深呼吸をしてから、切り出した。
+EN: After taking some deep breaths, Sena began to＿speak.
+PT: Depois de respirar fundo, Sena começou.
+ST: rev1
+
+@23 fala id=2904 locutor=瀬菜 alinh=id
+JP: で……結局、どういうわけなんです？
+EN: Sena「So... just what is the meaning of this?」
+ES: 「Así que... qué significa exactamente todo esto?」
+PT: E então... afinal, o que significa isso?
+ST: rev1
+
+@29 fala id=2905 locutor=瀬菜 alinh=id
+JP: 聞かせてもらいましょうか。……兄妹でチューしてた理由とやらを
+EN: Sena「I'll have you tell me... the reason why you two＿siblings were kissing.」
+PT: Vou querer ouvir... o tal motivo de dois irmãos estarem se beijando.
+ST: rev1
+
+@30 fala id=2482 locutor=京介 alinh=id
+JP: お、おう、分かった。実はな――――
+EN: Kyousuke「Y-Yeah, all right. The truth is......」
+ES: 「S-Sí, está bien. La verdad es......」
+PT: T-tá, entendi. A verdade é que————
+ST: rev1
+
+@38 narracao alinh=seq
+JP: 俺と桐乃は、瀬菜に事情を説明してやった。
+EN: Kirino and I explained everything to Sena.
+ES: Kirino y yo le explicamos todo a Sena.
+PT: Eu e Kirino explicamos a situação pra Sena.
+ST: rev1
+
+@46 fala id=2906 locutor=瀬菜 alinh=id
+JP: そ、そんなことって……
+EN: Sena「S-So that's how it happened...」
+ES: 「S-Así que así fue como sucedió...」
+PT: U-uma coisa dessas...
+ST: rev1
+
+@48 fala id=2907 locutor=瀬菜 alinh=id
+JP: 本当なんですか？　二人の血が繋がってなくて――いま、付き合ってる……って
+EN: Sena「Is it really true? That you're not related by blood...＿and are now dating...」
+PT: É verdade? Vocês dois não têm laço de sangue e—agora estão namorando...?
+ST: rev1
+
+@49 fala id=929 locutor=桐乃 alinh=id
+JP: うん……ほんと
+EN: Kirino「Yes... it's true.」
+ES: 「Sí... es verdad.」
+PT: É... é verdade.
+ST: rev1
+
+@50 fala id=2483 locutor=京介 alinh=id
+JP: 嘘みたいな話だけどな……本当なんだ
+EN: Kyousuke「It sounds like some absurd lie, but... it's really true.」
+ES: 「Suena como alguna mentira absurda, pero... es realmente＿verdad.」
+PT: Parece mentira, mas... é verdade.
+ST: rev1
+
+@52 fala id=2908 locutor=瀬菜 alinh=id
+JP: ……信じられない。でも……でも……
+EN: Sena「...I can't believe it. But... but...」
+ES: 「...No puedo creerlo. Pero... pero...」
+PT: ......Não dá pra acreditar. Mas... mas...
+ST: rev1
+
+@58 fala id=2909 locutor=瀬菜 alinh=id
+JP: 本当のこと……なんですよね？　嘘じゃないん、ですよね？
+EN: Sena「It's true... isn't it? It isn't a lie, is it?」
+ES: 「Es verdad... no? No es mentira, verdad?」
+PT: É verdade... não é? Não é mentira, né?
+ST: rev1
+
+@59 narracao alinh=seq
+JP: 瀬菜の反応は、いままで秘密を打ち明けた奴らの中で――誰よりも強い戸惑いを孕んでいた。
+EN: Among all the people we had revealed our secret＿to, Sena's reaction... was filled with the most＿confusion.
+PT: A Sena ficou mais perplexa do que qualquer outra pessoa a quem contamos o segredo até agora.
+NT: L2-63 (L2 bloco 3) aprovada pelo Mike
+ST: rev1
+
+@60 narracao alinh=seq
+JP: 沙織も、あやせも、事情を把握してからは、さほど狼狽えてなかったのにな。
+EN: Saori and Ayase hadn't been very flustered after＿they understood the situation.
+PT: Nem a Saori nem a Ayase ficaram tão abaladas depois de entender a situação.
+ST: rev1
+
+@61 fala id=2484 locutor=京介 alinh=id
+JP: ああ、本当だ
+EN: Kyousuke「Yeah, it's true.」
+ES: 「Sí, es verdad.」
+PT: É, é verdade.
+ST: rev1
+
+@63 fala id=2910 locutor=瀬菜 alinh=id
+JP: そう……ですか
+EN: Sena「I... see.」
+ES: 「...Ya veo.」
+PT: É... mesmo?
+ST: rev1
+
+@65 fala id=2911 locutor=瀬菜 alinh=id
+JP: おめでとうございます……って言うべきなんでしょうね
+EN: Sena「Congratulations... is what I should be saying.」
+ES: 「Felicidades... es lo que debería estar diciendo.」
+PT: Parabéns... é o que eu devia dizer, né.
+ST: rev1
+
+@66 fala id=2485 locutor=京介 alinh=id
+JP: 釈然としないって感じだな
+EN: Kyousuke「You don't sound satisfied.」
+ES: 「No suenas satisfecha.」
+PT: Parece que você não tá muito convencida.
+ST: rev1
+
+@72 fala id=2912 locutor=瀬菜 alinh=id
+JP: ええ、まあ
+EN: Sena「Yeah, kinda.」
+ES: 「Sí, más o menos.」
+PT: É, mais ou menos.
+ST: rev1
+
+@73 fala id=2486 locutor=京介 alinh=id
+JP: それって……もしかして……
+EN: Kyousuke「Is that... perhaps...」
+ES: 「Eso es... quizás...」
+PT: Isso... por acaso...
+ST: rev1
+
+@75 fala id=2913 locutor=瀬菜 alinh=id
+JP: あ。あたしが高坂せんぱいに気があったとか、そーゆーことじゃないですから
+EN: Sena「Ah. It's nothing like "I was interested in＿Kousaka-senpai" or anything like that.」
+PT: Ah. Não é nada disso de eu ter uma queda pelo Kousaka-senpai, tá?
+NT: 気がある → 'ter uma queda'.
+ST: rev1
+
+@77 fala id=2914 locutor=瀬菜 alinh=id
+JP: ｛150：ありえませんから｝
+EN: Sena「｛150：That's impossible, after all.｝」
+ES: 「｛150：Eso es imposible, después de todo.｝」
+PT: Isso é impossível.
+NT: T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@78 fala id=2487 locutor=京介 alinh=id
+JP: 何度も念を押さんでいい
+EN: Kyousuke「You don't have to emphasize it.」
+ES: 「No tienes que enfatizarlo.」
+PT: Não precisa insistir tanto.
+ST: rev1
+
+@79 narracao alinh=seq
+JP: 失礼なやつだ。
+EN: What a rude girl.
+ES: Qué chica grosera.
+PT: Que garota mal-educada.
+ST: rev1
+
+@85 fala id=2915 locutor=瀬菜 alinh=id
+JP: お兄ちゃんは高坂せんぱいに気がありましたけどね！
+EN: Sena「Onii-chan was interested in Kousaka-senpai, though!」
+ES: 「Onii-chan sí estaba interesado en Kousaka-senpai, sin＿embargo!」
+PT: O meu irmão é que tinha uma queda pelo Kousaka-senpai, viu!
+ST: rev1
+
+@86 fala id=2488 locutor=京介 alinh=id
+JP: うるせえよ
+EN: Kyousuke「Shut up.」
+ES: 「Cállate.」
+PT: Cala a boca.
+ST: rev1
+
+@87 narracao alinh=seq
+JP: 話題をそらすな。
+EN: Don't change the subject.
+ES: No cambies de tema.
+PT: Não muda de assunto.
+ST: rev1
+
+@93 fala id=2916 locutor=瀬菜 alinh=id
+JP: ただ、なんていうか……複雑で
+EN: Sena「But, how do I put it... It's complicated.」
+ES: 「Pero, cómo lo digo... Es complicado.」
+PT: Só que, como é que eu digo... é complicado.
+ST: rev1
+
+@94 fala id=930 locutor=桐乃 alinh=id
+JP: 複雑？
+EN: Kirino「Complicated?」
+ES: 「Complicado?」
+PT: Complicado?
+ST: rev1
+
+@96 fala id=2917 locutor=瀬菜 alinh=id
+JP: うん
+EN: Sena「Yeah.」
+ES: 「Sí.」
+PT: É.
+ST: rev1
+
+@102 fala id=2918 locutor=瀬菜 alinh=id
+JP: ……あたしが、お兄ちゃんと血が繋がってなかったら……どうしてたかな、とか
+EN: Sena「...Like, if I wasn't related to Onii-chan by blood... what＿would happen between us?」
+PT: ......Tipo, se eu não tivesse laço de sangue com o meu irmão... o que será que eu faria?
+ST: rev1
+
+@103 fala id=2919 locutor=瀬菜 alinh=id
+JP: 考えちゃって
+EN: Sena「I thought about that.」
+ES: 「Pensé en eso.」
+PT: Fiquei pensando nisso.
+ST: rev1
+
+@104 fala id=2489 locutor=京介 alinh=id
+JP: そ、そっか
+EN: Kyousuke「I-I see.」
+ES: 「Y-Ya veo.」
+PT: E-entendi.
+ST: rev1
+
+@105 narracao alinh=seq
+JP: こいつらって、ブラコンシスコン兄妹だもんな。
+EN: These two are a pair of brocon and siscon siblings,＿after all.
+PT: Esses dois são irmãos brocon e siscon, afinal.
+ST: rev1
+
+@106 narracao alinh=seq
+JP: 仲が悪かった俺らとは違って。
+EN: They're different from the two of us, who didn't get＿along.
+PT: Diferentes da gente, que se dava mal.
+ST: rev1
+
+@107 narracao alinh=seq
+JP: 特殊な事情があって、くっついちゃった兄妹が目の前にいたら――
+EN: If a pair of intimate siblings with a special situation＿appeared right in front of her...
+PT: Se aparece na sua frente um par de irmãos que, por um motivo especial, ficou junto—
+ST: rev1
+
+@108 narracao alinh=seq
+JP: そりゃ、色々思うところがあるわな。
+EN: It's guaranteed to make her think about various＿things.
+PT: claro que dá muito o que pensar.
+ST: rev1
+
+@114 fala id=2920 locutor=瀬菜 alinh=id
+JP: たぶんあたし……桐乃ちゃんと同じ立場になったら……お兄ちゃんと血が繋がってないって知ったとしても……
+EN: Sena「Maybe... if I were in the same situation as＿Kirino-chan... even if I knew that I wasn't related to＿Onii-chan by blood...」
+PT: Acho que eu... se estivesse no lugar da Kirino-chan... mesmo descobrindo que não tenho laço de sangue com o meu irmão...
+ST: rev1
+
+@116 fala id=2921 locutor=瀬菜 alinh=id
+JP: お兄ちゃんと付き合ったりしないと思うんですよ
+EN: Sena「I don't think I would go out with Onii-chan.」
+ES: 「No creo que saldría con Onii-chan.」
+PT: acho que não namoraria ele.
+ST: rev1
+
+@117 narracao alinh=seq
+JP: 意外な台詞だった。
+EN: That was a unexpected statement.
+ES: Esa fue una declaración inesperada.
+PT: Foi uma fala inesperada.
+ST: rev1
+
+@118 narracao alinh=seq
+JP: こいつなら、俺たちよりよっぽど喜んで――兄貴と付き合うかと思ってたのに。
+EN: I had thought that, if it were her, she'd be even＿happier than us... and end up dating her brother.
+PT: Eu achava que, se fosse ela, ia namorar o irmão—muito mais feliz do que a gente.
+ST: rev1
+
+@120 fala id=2922 locutor=瀬菜 alinh=id
+JP: そりゃ……お兄ちゃんはかっこいいですし？　お兄ちゃんみたいな人が彼氏だったら、いいなって思いますけど
+EN: Sena「Well... Onii-chan is cool, right? I do think that it'd be＿nice if my boyfriend was someone like him.」
+PT: Bom... o meu irmão é bonito, né? Eu acho que seria bom ter um namorado como ele, mas...
+NT: かっこいい → 'bonito' (sobre o irmão; elogio que ela pede segredo).
+ST: rev1
+
+@126 fala id=2923 locutor=瀬菜 alinh=id
+JP: あ、いまのナイショですよ？　調子に乗るから
+EN: Sena「Ah, please keep that a secret, okay? He'd get too＿excited and carried away if he heard that, after all.」
+PT: Ah, isso que eu disse agora é segredo, tá? Senão ele se acha.
+ST: rev1
+
+@132 fala id=2924 locutor=瀬菜 alinh=id
+JP: こほん。でも……それでお兄ちゃんと付き合いたいかっていうと、やっぱり違うんです
+EN: Sena「*cough*. But... that's completely different from＿wanting to date Onii-chan.」
+PT: Cof. Mas... daí a querer namorar o meu irmão, aí já é outra coisa.
+ST: rev1
+
+@134 fala id=2925 locutor=瀬菜 alinh=id
+JP: 結局――あたしが欲しいのは、お兄ちゃんみたいな彼氏であって、お兄ちゃんじゃないんですよね
+EN: Sena「In the end... What I want is a boyfriend like Onii-chan,＿not Onii-chan himself.」
+PT: No fim—o que eu quero é um namorado como o meu irmão, e não o meu irmão.
+ST: rev1
+
+@135 fala id=931 locutor=桐乃 alinh=id
+JP: そっか
+EN: Kirino「I see.」
+ES: 「Ya veo.」
+PT: Entendi.
+ST: rev1
+
+@136 fala id=932 locutor=桐乃 alinh=id
+JP: せなちーは、そうなんだ
+EN: Kirino「So that's how it is for you, Senachi.」
+ES: 「Así que así es para ti, Senachi.」
+PT: Pra você é assim, Senachi.
+ST: rev1
+
+@138 fala id=2926 locutor=瀬菜 alinh=id
+JP: ……うん
+EN: Sena「...Yeah.」
+ES: 「...Sí.」
+PT: ......É.
+ST: rev1
+
+@144 fala id=2927 locutor=瀬菜 alinh=id
+JP: だから――桐乃ちゃんのことは、羨ましいって気持ちもあるけど
+EN: Sena「That's why... although I do feel envious of＿Kirino-chan.」
+PT: Por isso—eu até sinto um pouco de inveja da Kirino-chan, mas...
+ST: rev1
+
+@146 fala id=2928 locutor=瀬菜 alinh=id
+JP: なんでそんなに割り切って、お兄さんと付き合えちゃうのか……分かんないかな
+EN: Sena「I can't understand... why you would come to that＿kind of decision and start dating your brother.」
+PT: não sei se entendo como você consegue namorar o seu irmão sem pensar duas vezes...
+ST: rev1
+
+@152 fala id=2929 locutor=瀬菜 alinh=id
+JP: だって、ちょっと前までは――本当の兄妹だったんでしょう？
+EN: Sena「I mean, not long ago... you were real siblings, right?」
+ES: 「Digo, no hace mucho... ustedes eran hermanos de verdad,＿verdad?」
+PT: Afinal, até pouco tempo atrás—vocês eram irmãos de verdade, não eram?
+ST: rev1
+
+@153 fala id=933 locutor=桐乃 alinh=id
+JP: ……違うよ
+EN: Kirino「...No, we weren't.」
+ES: 「...No, no lo éramos.」
+PT: ......Não é bem assim.
+NT: @153/@156: 'estranhos' = 他人 (sem relação), não 'desconhecidos'.
+ST: rev1
+
+@155 fala id=2930 locutor=瀬菜 alinh=id
+JP: えっ？
+EN: Sena「Eh?」
+ES: 「Eh?」
+PT: Hã?
+ST: rev1
+
+@156 fala id=934 locutor=桐乃 alinh=id
+JP: ちょっと前までは、本当の兄妹だったけど。その前は、他人だったから
+EN: Kirino「Not long ago, it's true we were real siblings, but＿before that, we were complete strangers to each＿other.」
+PT: Até pouco tempo atrás a gente era irmão de verdade. Mas, antes disso, a gente era estranho um pro outro.
+ST: rev1
+
+@158 fala id=2931 locutor=瀬菜 alinh=id
+JP: ……それって
+EN: Sena「...And that means?」
+ES: 「...Y eso qué significa?」
+PT: ......Isso quer dizer...
+ST: rev1
+
+@159 fala id=2490 locutor=京介 alinh=id
+JP: 俺たち、ずっと仲、悪くてさ
+EN: Kyousuke「We never really got along.」
+ES: 「Nunca nos llevamos bien de verdad.」
+PT: A gente sempre se deu mal, sabe.
+ST: rev1
+
+@160 fala id=2491 locutor=京介 alinh=id
+JP: お互い無視し合って、ほとんど喋らない時期が、何年も続いてたんだ
+EN: Kyousuke「For several years, we ignored each other and never＿spoke to each other.」
+PT: Passamos anos nos ignorando, quase sem nos falar.
+ST: rev1
+
+@161 fala id=2492 locutor=京介 alinh=id
+JP: 他人ってのはそういうこと
+EN: Kyousuke「That's what we mean by strangers.」
+ES: 「Eso es lo que queremos decir con desconocidos.」
+PT: Estranhos, nesse sentido.
+ST: rev1
+
+@162 fala id=2493 locutor=京介 alinh=id
+JP: だからじゃねーかな。兄妹から恋人になって、そんなに違和感ないのはさ
+EN: Kyousuke「That's why going from siblings to lovers doesn't feel＿all that out of place for us.」
+PT: Deve ser por isso. Passar de irmãos a namorados não parece tão esquisito.
+ST: rev1
+
+@168 fala id=2932 locutor=瀬菜 alinh=id
+JP: ……そういうもの、ですかねえ？
+EN: Sena「...Is that how it is?」
+ES: 「...Es así cómo es?」
+PT: ......Será que é assim?
+ST: rev1
+
+@169 fala id=2494 locutor=京介 alinh=id
+JP: ああ。なんつーか、久しぶりに再会した、幼馴染みみてーなもんだよ
+EN: Kyousuke「Yeah. Somehow, it's kinda like reuniting with a＿childhood friend after a long time.」
+PT: É. Como dizer, é tipo reencontrar um amigo de infância depois de muito tempo.
+ST: rev1
+
+@170 fala id=2495 locutor=京介 alinh=id
+JP: ――と、俺は解釈してるんだが。おまえはどうだ？
+EN: Kyousuke「...Well, that's how I'd explain it. How about you?」
+ES: 「...Bueno, así es como yo lo explicaría. Y tú?」
+PT: —É assim que eu interpreto. E você?
+ST: rev1
+
+@171 fala id=935 locutor=桐乃 alinh=id
+JP: ……ちょっと違う
+EN: Kirino「...It's a little different.」
+ES: 「...Es un poco diferente.」
+PT: ......É um pouco diferente.
+ST: rev1
+
+@172 narracao alinh=seq
+JP: 桐乃の解釈は、俺とはまた違うらしい。
+EN: Once again, her explanation is different from mine.
+ES: Una vez más, su explicación es diferente de la mía.
+PT: Pelo visto, a interpretação de Kirino é outra.
+ST: rev1
+
+@173 fala id=936 locutor=桐乃 alinh=id
+JP: うまく言えないし、あんたには言いたくないから、言わないけど
+EN: Kirino「I can't explain it well, and I don't want to tell you,＿so I won't say it.」
+PT: Eu não sei explicar direito, e não quero falar pra você, então não vou falar.
+ST: rev1
+
+@174 fala id=2496 locutor=京介 alinh=id
+JP: そうかい。じゃあ聞かねーよ
+EN: Kyousuke「Oh yeah? Then, I won't ask.」
+ES: 「Oh, sí? Entonces no preguntaré.」
+PT: Ah, é? Então não pergunto.
+ST: rev1
+
+@175 fala id=937 locutor=桐乃 alinh=id
+JP: ん。そーして
+EN: Kirino「Hmm. Do that.」
+ES: 「Mm. Hazlo así.」
+PT: Hm. Faz isso.
+ST: rev1
+
+@181 fala id=2933 locutor=瀬菜 alinh=id
+JP: ふふっ――なんか、いいですね
+EN: Sena「Hehe... Somehow, it's nice, isn't it?」
+ES: 「Jeje... De alguna manera, es lindo, no?」
+PT: Fufu—sabe, isso é legal.
+ST: rev1
+
+@183 fala id=2934 locutor=瀬菜 alinh=id
+JP: やっぱり、羨ましいです
+EN: Sena「All the same, I'm envious.」
+ES: 「Aun así, tengo envidia.」
+PT: Mesmo assim, eu sinto inveja.
+ST: rev1
+
+@184 fala id=938 locutor=桐乃 alinh=id
+JP: そ、そう？
+EN: Kirino「I-Is that so?」
+ES: 「E-En serio?」
+PT: S-será?
+ST: rev1
+
+@186 fala id=2935 locutor=瀬菜 alinh=id
+JP: うん
+EN: Sena「Yeah.」
+ES: 「Sí.」
+PT: É.
+ST: rev1
+
+@188 fala id=2936 locutor=瀬菜 alinh=id
+JP: 二人の関係――あたしには理解してあげられないですけど
+EN: Sena「Your relationship... I can't understand it, but.」
+ES: 「La relación de ustedes... No puedo entenderla, pero.」
+PT: A relação de vocês—eu não consigo entender, mas...
+ST: rev1
+
+@194 fala id=2937 locutor=瀬菜 alinh=id
+JP: 憧れます
+EN: Sena「I yearn to have something like it.」
+ES: 「Anhelo tener algo así.」
+PT: me encanta.
+NT: 憧れます → 'me encanta' (admiração/desejo de ter algo assim).
+ST: rev1
+
+@196 fala id=2938 locutor=瀬菜 alinh=id
+JP: せんぱい、桐乃ちゃん
+EN: Sena「Senpai, Kirino-chan.」
+ES: 「Senpai, Kirino-chan.」
+PT: Senpai, Kirino-chan.
+ST: rev1
+
+@198 fala id=2939 locutor=瀬菜 alinh=id
+JP: あたし……二人のこと、応援してますから！
+EN: Sena「I... will be rooting for you two!」
+ES: 「Yo... voy a apoyarlos a los dos!」
+PT: Eu... vou torcer por vocês!
+ST: rev1
+
+@204 fala id=2940 locutor=瀬菜 alinh=id
+JP: ずっとずっと、応援してますから！！
+EN: Sena「I'll always, always be rooting for you!!」
+ES: 「Siempre, siempre voy a apoyarlos!!」
+PT: Pra sempre, pra sempre, vou torcer por vocês!!
+ST: rev1
+
+@205 narracao alinh=seq
+JP: その言葉は、ずっとずっと――
+EN: Those words, will always, always-
+ES: Esas palabras, siempre, siempre-
+PT: Essas palavras vão, pra sempre, pra sempre—
+ST: rev1
+
+@206 narracao alinh=seq
+JP: 俺たちの力になり続けるだろうよ。
+EN: ...go on to be a source of strength for us.
+ES: ...seguirán siendo una fuente de fortaleza para nosotros.
+PT: continuar nos dando força.
+ST: rev1

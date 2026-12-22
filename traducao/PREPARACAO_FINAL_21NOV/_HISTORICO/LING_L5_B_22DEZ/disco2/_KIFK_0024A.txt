@@ -1,0 +1,437 @@
+# CENA _KIFK_0024A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 果報者、我知らず
+EN: Lucky Without Realizing It
+ES: Con Suerte Sin Darse Cuenta
+PT: Feliz sem saber
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@35 narracao alinh=seq
+JP: 朝食。
+EN: Breakfast.
+ES: Desayuno.
+PT: Café da manhã.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@36 narracao alinh=seq
+JP: 食卓には、俺の他に、桐乃、親父、お袋――
+EN: At the table was me, Kirino, Dad, Mom...
+ES: En la mesa estábamos yo, Kirino, Papá, Mamá...
+PT: À mesa, além de mim, estavam a Kirino, o meu pai, a minha mãe——
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@37 narracao alinh=seq
+JP: そして加奈子の姿があった。
+EN: And finally, Kanako too.
+ES: Y finalmente, Kanako también.
+PT: e a Kanako.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@38 fala id=12600 locutor=京介 alinh=id
+JP: そっか、今日は朝食、加奈子も一緒なんだな
+EN: Kyousuke「I see, so Kanako's joining us for breakfast today.」
+ES: 「Ya veo, así que Kanako se une a desayunar hoy.」
+PT: Ah, então hoje a Kanako também toma café com a gente.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@44 fala id=11421 locutor=加奈子 alinh=id
+JP: おう！　っと――じゃなくって、うん！
+EN: Kanako「Yup! Ah, I mean, yes!」
+ES: 「Sip! Ah, digo, sí!」
+PT: Isso! Opa——quer dizer, sim!
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@45 narracao alinh=seq
+JP: 猫被ってないと、やっぱり丁寧には喋れんのだな。
+EN: If she doesn't keep up the act, there's no way she＿can stay polite.
+PT: Sem fingimento, ela não consegue mesmo falar com educação.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@51 fala id=11422 locutor=加奈子 alinh=id
+JP: えと
+EN: Kanako「Umm.」
+ES: 「Este...」
+PT: É......
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@53 fala id=13035 locutor=佳乃 alinh=id
+JP: あたしが誘ったの。一緒に食べてって――ってね
+EN: Yoshino「I invited her. I thought it'd be good to eat together.」
+ES: 「Yo la invité. Pensé que sería bueno comer juntas.」
+PT: Fui eu que chamei. Disse pra ela tomar café com a gente.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@55 fala id=13036 locutor=佳乃 alinh=id
+JP: いいでしょ、お父さん
+EN: Yoshino「That's fine with you, Dad?」
+ES: 「Está bien contigo, Papá?」
+PT: Pode, né, querido?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@57 fala id=10917 locutor=大介 alinh=id
+JP: ああ
+EN: Daisuke「Yeah.」
+ES: 「Sí.」
+PT: Pode.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@63 fala id=11737 locutor=桐乃 alinh=id
+JP: ………………
+EN: Kirino「......」
+ES: 「......」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@64 narracao alinh=seq
+JP: 桐乃のやつ、まーだ機嫌悪そうだな。
+EN: Kirino's still in a foul mood.
+ES: Kirino sigue de mal humor.
+PT: A Kirino ainda parece mal-humorada.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@65 narracao alinh=seq
+JP: 加奈子と目を合わせようともしねー。
+EN: She won't make eye contact with Kanako.
+ES: No hace contacto visual con Kanako.
+PT: Nem olha nos olhos da Kanako.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@81 fala id=10933 locutor=全員 alinh=id
+JP: いただきまーす
+EN: Everybody「Thank you for the food!」
+ES: 「Gracias por la comida!」
+PT: Itadakimaaasu!
+NT: Fala conjunta (全員); いただきます mantido como 'Itadakimaaasu'. | Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@82 narracao alinh=seq
+JP: 今日の朝食のメニューは、肉じゃがに、ほうれんそうの胡麻和え、味噌汁。
+EN: Today's breakfast menu consists of meat and＿potato stew, spinach with sesame seed dressing,＿ending with miso soup.
+PT: O cardápio do café de hoje: nikujaga, espinafre com gergelim e sopa de missô.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@83 narracao alinh=seq
+JP: いつもより和食って感じだ。
+EN: It felt more like a Japanese meal than usual.
+ES: Se sentía más como una comida japonesa de lo usual.
+PT: Mais com cara de comida japonesa que de costume.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@84 narracao alinh=seq
+JP: 黙々と箸を動かし、肉と白米を口に運ぶ。
+EN: I silently scooped rice and meat into my mouth＿with my chopsticks.
+PT: Em silêncio, movo os hashis e levo carne e arroz à boca.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@91 fala id=11424 locutor=加奈子 alinh=id
+JP: ………………じぃ
+EN: Kanako「*stare*」
+ES: 「*mirada fija*」
+PT: ..................*olhar fixo*
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@92 fala id=12608 locutor=京介 alinh=id
+JP: どうした、こっち見て
+EN: Kyousuke「What's wrong, staring at me like that?」
+ES: 「Qué pasa, mirándome así?」
+PT: Que foi? Tá olhando pra cá.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@94 fala id=11425 locutor=加奈子 alinh=id
+JP: べ、別に
+EN: Kanako「N-Nothing.」
+ES: 「N-Nada.」
+PT: N-nada.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@95 fala id=12609 locutor=京介 alinh=id
+JP: ？
+EN: Kyousuke「?」
+ES: 「?」
+PT: ?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@108 fala id=13038 locutor=佳乃 alinh=id
+JP: 京介、どう？　今日のおかず
+EN: Yoshino「How does the food taste today, Kyousuke?」
+ES: 「Cómo sabe la comida hoy, Kyousuke?」
+PT: Kyousuke, e aí? Os pratos de hoje?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@109 fala id=13039 locutor=佳乃 alinh=id
+JP: いつもと味付け変えてみたんだけど
+EN: Yoshino「I decided to change up the usual spices.」
+ES: 「Decidí cambiar las especias de siempre.」
+PT: Mudei um pouco o tempero.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@110 fala id=12610 locutor=京介 alinh=id
+JP: ああ、そういえば……いつもと味違うな
+EN: Kyousuke「Ah, now that you mention it... It doesn't quite taste＿like the usual.」
+PT: Ah, pensando bem... o gosto tá diferente do normal.
+NT: Claude: revisada e integrada 2026-11-06 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@112 fala id=13040 locutor=佳乃 alinh=id
+JP: 美味しいでしょ
+EN: Yoshino「Delicious, isn't it?」
+ES: 「Está delicioso, verdad?」
+PT: Tá gostoso, né?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@113 fala id=12611 locutor=京介 alinh=id
+JP: 美味しいってほどでもないかな。普通だ
+EN: Kyousuke「I wouldn't go as far as to say it's delicious. It's＿average.」
+PT: Gostoso, não sei. Normal.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@119 fala id=11426 locutor=加奈子 alinh=id
+JP: ！
+EN: Kanako「!」
+ES: 「!」
+PT: !
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@124 fala id=13041 locutor=佳乃 alinh=id
+JP: あんた何様のつもり！？
+EN: Yoshino「Who do you think you are!?」
+ES: 「Quién te crees que eres?!」
+PT: Quem você pensa que é!?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@126 fala id=12612 locutor=京介 alinh=id
+JP: うおっ……いやだって、飯の感想は正直に言わなきゃ意味ないだろ
+EN: Kyousuke「Whoa... I mean, there's no point if I wasn't honest＿about my impressions of the food!」
+PT: Uou... mas é que, se não falar a verdade sobre a comida, não adianta, né?
+NT: Claude: revisada e integrada 2026-11-06 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@128 fala id=12613 locutor=京介 alinh=id
+JP: な、なぁ、親父
+EN: Kyousuke「R-Right, Dad?」
+ES: 「V-Verdad, Papá?」
+PT: N-né, pai?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@141 fala id=10919 locutor=大介 alinh=id
+JP: そうだな
+EN: Daisuke「Yeah.」
+ES: 「Sí.」
+PT: É verdade.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@142 fala id=13042 locutor=佳乃 alinh=id
+JP: お父さんは？　どう？
+EN: Yoshino「How about you, Dad? How is it?」
+ES: 「Y tú, Papá? Cómo está?」
+PT: E você, querido? O que achou?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@144 fala id=10920 locutor=大介 alinh=id
+JP: 朝食の味か？　まあ、普通だ
+EN: Daisuke「The taste of the food? Well, average.」
+ES: 「El sabor de la comida? Bueno, normal.」
+PT: O gosto do café? Bem, normal.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@158 fala id=11427 locutor=加奈子 alinh=id
+JP: …………
+EN: Kanako「......」
+ES: 「......」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@160 fala id=13043 locutor=佳乃 alinh=id
+JP: 桐乃は？
+EN: Yoshino「Kirino?」
+ES: 「Kirino?」
+PT: E a Kirino?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@171 fala id=11739 locutor=桐乃 alinh=id
+JP: じゃがいも煮崩れすぎ
+EN: Kirino「The potatoes are way too mushy.」
+ES: 「Las papas están demasiado blandas.」
+PT: A batata desmanchou demais.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@181 narracao alinh=seq
+JP: ……お袋のヤツ、なに必死になってんだ？
+EN: ...Geez Mom, why are you so desperate for a＿compliment?
+PT: ......O que a minha mãe tá tão aflita?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@187 fala id=11428 locutor=加奈子 alinh=id
+JP: ………………
+EN: Kanako「.........」
+ES: 「.........」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@200 fala id=10921 locutor=大介 alinh=id
+JP: ……だがな、京介。おまえは運がいい
+EN: Daisuke「...But you know, Kyousuke, you're lucky.」
+ES: 「...Pero sabes, Kyousuke, tienes suerte.」
+PT: ......Mas sabe, Kyousuke. Você tem sorte.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@201 fala id=12616 locutor=京介 alinh=id
+JP: え？
+EN: Kyousuke「Eh?」
+ES: 「Eh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@203 fala id=10922 locutor=大介 alinh=id
+JP: 結婚した当時――母さんの作る料理は、凄まじくマズかった
+EN: Daisuke「Back when we first got married, your mom's＿cooking was absolutely terrible.」
+PT: Quando nos casamos——a comida da sua mãe era terrivelmente ruim.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@205 fala id=10923 locutor=大介 alinh=id
+JP: この肉じゃがとは比べものにならんほどにな
+EN: Daisuke「This meat and potato stew can't even compare to＿it.」
+PT: Nem se comparava a este nikujaga.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@206 fala id=12617 locutor=京介 alinh=id
+JP: そ、そうだったんだ
+EN: Kyousuke「I-I see...」
+ES: 「Y-Ya veo...」
+PT: É-é mesmo?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@208 fala id=10924 locutor=大介 alinh=id
+JP: ああ、食えたもんじゃなかった
+EN: Daisuke「Yeah, it wasn't something edible.」
+ES: 「Sí, no era algo comestible.」
+PT: Sim, era intragável.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@214 fala id=13044 locutor=佳乃 alinh=id
+JP: あら～、そう
+EN: Yoshino「Oh my, is that sooo~?」
+ES: 「Ay, en serio~?」
+PT: Oraaa~, é mesmo?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@217 fala id=13045 locutor=佳乃 alinh=id
+JP: お父さんたら、朝からそんなに夫婦喧嘩がしたいのねえ
+EN: Yoshino「Oh Dad, do you really want to have a couple's＿quarrel this early in the morning?」
+PT: Querido, quer tanto assim uma briga de casal logo de manhã?
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@222 fala id=10925 locutor=大介 alinh=id
+JP: そうじゃない
+EN: Daisuke「I don't mean it like that.」
+ES: 「No me refiero a eso.」
+PT: Não é isso.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@224 fala id=10926 locutor=大介 alinh=id
+JP: 母さんはそれから料理を練習して、いまでは普通に食べられるものを作れるようになった
+EN: Daisuke「From then on, Mom practiced cooking until she＿could cook normal tasting food.」
+PT: Depois disso, a sua mãe treinou e hoje consegue fazer comida que se pode comer normalmente.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@226 fala id=10927 locutor=大介 alinh=id
+JP: 家族のためにだ
+EN: Daisuke「All for the sake of our family.」
+ES: 「Todo por el bien de nuestra familia.」
+PT: Pela família.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@227 fala id=12618 locutor=京介 alinh=id
+JP: そっか。じゃあ、感謝して食べなくちゃな
+EN: Kyousuke「I see. Well then, I'll have to be grateful for the food.」
+ES: 「Ya veo. Bueno entonces, tendré que estar agradecido＿por la comida.」
+PT: Entendi. Então tenho que comer agradecendo.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@228 fala id=10928 locutor=大介 alinh=id
+JP: ああ
+EN: Daisuke「Yeah.」
+ES: 「Sí.」
+PT: Pode.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@230 fala id=10929 locutor=大介 alinh=id
+JP: 最初から『これ』が食べられるおまえは、とても運がいい
+EN: Daisuke「You're very lucky that "this" has been edible from＿the start for you.」
+PT: Você, que pode comer "isto" desde o começo, tem muita sorte.
+NT: 『これ』 = o nikujaga feito pela Kanako (revelado depois); 'isto' entre aspas como no JP. | Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@232 fala id=10930 locutor=大介 alinh=id
+JP: 感謝して食え
+EN: Daisuke「Be grateful while you eat.」
+ES: 「Sé agradecido mientras comes.」
+PT: Coma agradecendo.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@249 fala id=11429 locutor=加奈子 alinh=id
+JP: ――――――
+EN: Kanako「......」
+ES: 「......」
+PT: ——————
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@250 narracao alinh=seq
+JP: 俺たちは、煮崩れた肉じゃがを、作ってくれた人に感謝しながらいただいた。
+EN: We all gratefully ate the food of the person who＿made the mushy potatoes.
+PT: Comemos o nikujaga desmanchado, agradecendo a quem o preparou.
+NT: Claude: revisada e integrada 2026-11-06
+ST: rev1

@@ -1,0 +1,427 @@
+# CENA _DSAO_0000A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 彼女の名は
+EN: Her name is
+ES: Su Nombre Es
+PT: O nome dela é
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@12 narracao alinh=seq
+JP: ここで一つ、驚きの事実を明かしておこう。
+EN: Let me reveal one surprising fact here.
+ES: Déjenme revelar un dato sorprendente aquí.
+PT: Deixa eu revelar aqui um fato surpreendente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@13 narracao alinh=seq
+JP: この夏、俺には彼女ができた。
+EN: This summer, I got a girlfriend.
+ES: Este verano, conseguí una novia.
+PT: Neste verão, eu arranjei uma namorada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@14 narracao alinh=seq
+JP: 彼女の名は――
+EN: Her name is...
+ES: Su nombre es...
+PT: O nome dela é—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@26 fala id=6338 locutor=沙織 alinh=id
+JP: この姿では……はじめまして、ですわね
+EN: Saori「This appearance... has to be new for you, isn't it?」
+ES: 「Esta apariencia... Debe de ser nueva para ti, no?」
+PT: Com esta aparência... é um prazer conhecê-lo, não é mesmo?
+NT: Saori sem óculos (modo dama, わたし/ですわ): tom refinado (GLOSSARIO §4). | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@27 fala id=6339 locutor=沙織 alinh=id
+JP: ふつつか者ですが、どうぞこれからよろしくお願い致します
+EN: Saori「I may be inexperienced, but from here on, I will be＿placing myself in your care.」
+PT: Sou inexperiente, mas conto com você daqui em diante.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 narracao alinh=seq
+JP: 槇島沙織。
+EN: Makishima Saori.
+ES: Makishima Saori.
+PT: Makishima Saori.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 narracao alinh=seq
+JP: なんと驚け。
+EN: It's pretty surprising.
+ES: Es bastante sorprendente.
+PT: Pode se surpreender.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@39 narracao alinh=seq
+JP: いま俺は――あの『沙織』と付き合っているのだ。
+EN: Right now... I'm dating that "Saori."
+ES: Ahora mismo... Estoy saliendo con esa “Saori”.
+PT: Agora eu—estou namorando aquela "Saori".
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 narracao alinh=seq
+JP: いやー……人生ってのは不思議なもんだぜ。
+EN: Man... life is a strange thing.
+ES: Hombre... La vida es una cosa extraña.
+PT: Puxa... a vida é mesmo uma coisa misteriosa.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@41 narracao alinh=seq
+JP: はじめて沙織を見たときは、あまりの衝撃に、水を吹き出しちまったんだよな。
+EN: When I first saw Saori, it was such a shock that I＿choked on a glass of water.
+PT: A primeira vez que vi a Saori, o choque foi tanto que eu cuspi a água, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@42 narracao alinh=seq
+JP: いま考えると、ほんと失礼な話だ。
+EN: Looking back, that was really rude of me.
+ES: Mirándolo en retrospectiva, eso fue muy grosero de mi parte.
+PT: Pensando agora, foi falta de educação mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=5699 locutor=京介 alinh=id
+JP: ……よし、そうだよな
+EN: Kyousuke「...Alright, let's do this.」
+ES: 「...Bien, hagámoslo.」
+PT: ......Certo, é isso aí.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@44 narracao alinh=seq
+JP: 残り少ない夏、できたばかりの彼女と過ごそう。
+EN: Summer's almost over, so I'd like to spend some＿time with her, if possible.
+PT: Vou passar o pouco que resta do verão com a minha namorada recém-arranjada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 narracao alinh=seq
+JP: そう決意し、携帯を取り出したときだ。
+EN: With that in mind, it's time I grabbed my cell phone.
+ES: Con eso en mente, es hora de agarrar mi celular.
+PT: Foi quando, decidido, eu peguei o celular.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@53 narracao alinh=seq
+JP: その途端、設定したばかりの着信音が響いた。――沙織からだった。
+EN: Just then, right as I was about to call, my phone＿rang... It was Saori.
+PT: Nesse instante, tocou o toque que eu tinha acabado de configurar. —Era a Saori.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@57 fala id=5700 locutor=京介 alinh=id
+JP: もしもし……？
+EN: Kyousuke「Hello...?」
+ES: 「Hola...?」
+PT: Alô...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@58 fala id=6340 locutor=沙織 alinh=id
+JP: あの……京介さん。わたし、沙織ですわ
+EN: Saori「Um... Kyousuke-san. This is Saori.」
+ES: 「Um... Kyousuke-san. Soy Saori.」
+PT: É... Kyousuke-san. Sou eu, a Saori.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@59 fala id=5701 locutor=京介 alinh=id
+JP: お、おう
+EN: Kyousuke「H-Hey.」
+ES: 「H-Hola.」
+PT: A-ah, oi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 narracao alinh=seq
+JP: 彼女からの初電話――
+EN: It's my first phone call from my girlfriend...
+ES: Es mi primera llamada de mi novia...
+PT: A primeira ligação da namorada—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 narracao alinh=seq
+JP: つい、声がこわばってしまった。
+EN: My voice stiffened.
+ES: Mi voz se puso rígida.
+PT: sem querer, a minha voz saiu travada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@63 narracao alinh=seq
+JP: 電話越しの沙織の声も、緊張しているようだ。
+EN: Judging from her voice, she's got to be feeling＿nervous too.
+PT: A voz da Saori do outro lado da linha também parecia nervosa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@64 fala id=5702 locutor=京介 alinh=id
+JP: どうした？
+EN: Kyousuke「What's up?」
+ES: 「Qué ocurre?」
+PT: O que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@65 fala id=6341 locutor=沙織 alinh=id
+JP: えっと……その……実は京介さんのお宅の近くまで来ておりまして
+EN: Saori「Well... um... I am actually nearby your house now.」
+ES: 「Bueno... Um... En realidad estoy cerca de tu casa ahora.」
+PT: É que... bem... na verdade, estou perto da sua casa
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@66 fala id=6342 locutor=沙織 alinh=id
+JP: よろしければ、少しお時間をいただけたらと……
+EN: Saori「If you don't mind, I was hoping you could spare＿some time...」
+PT: e, se não for incômodo, gostaria que me desse um pouco do seu tempo...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@67 narracao alinh=seq
+JP: ――なんてこった。
+EN: ...Damn.
+ES: ...Demonios.
+PT: —Não acredito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@68 narracao alinh=seq
+JP: 絶妙のタイミングで、これだよ。
+EN: What impeccable timing.
+ES: Qué timing tan impecable.
+PT: Isso, num momento perfeito desses.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 narracao alinh=seq
+JP: フフ……運命を感じるぜ。
+EN: Haha... This has to be fate.
+ES: Jaja... Esto tiene que ser el destino.
+PT: Heh... sinto o destino.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@70 fala id=5703 locutor=京介 alinh=id
+JP: ……実は俺も、ちょうどいま、おまえに電話しようとしてたんだ
+EN: Kyousuke「...Actually, I was just about to call you as well.」
+ES: 「...En realidad, yo también estaba＿justo a punto de llamarte.」
+PT: ......Na verdade, eu também tava pra te ligar agora mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@71 fala id=6343 locutor=沙織 alinh=id
+JP: そうなのですか？　……ふふっ、一緒ですわね
+EN: Saori「Is that so? ...Hehe, great minds think alike.」
+ES: 「Es así? ...Jeje, las mentes grandes piensan igual.」
+PT: É mesmo? ......Hihi, pensamos igual, não é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@72 narracao alinh=seq
+JP: すぐそばで囁かれているような錯覚に陥り、どきりとする。
+EN: I unknowingly imagined that she's next to me,＿whispering right into my ear, that thought startled＿me.
+PT: Tenho a ilusão de que ela está sussurrando bem do meu lado, e o meu coração dá um pulo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=6344 locutor=沙織 alinh=id
+JP: あの……あの……
+EN: Saori「Um... um...」
+ES: 「Um... Um...」
+PT: É... é...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@74 fala id=5704 locutor=京介 alinh=id
+JP: ん？
+EN: Kyousuke「Hm?」
+ES: 「Eh?」
+PT: Hm?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 fala id=6345 locutor=沙織 alinh=id
+JP: 『あれ』から……お会いするのは初めてですわね
+EN: Saori「It will be our first time seeing each other since...＿"that."」
+PT: Desde "aquilo"... é a primeira vez que nos vemos, não é?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@76 narracao alinh=seq
+JP: 『あれ』というのは、沙織から告白された、あのときのことだろう。
+EN: "That" probably refers to when Saori confessed to＿me.
+PT: "Aquilo" deve ser aquela hora em que a Saori se declarou pra mim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=5705 locutor=京介 alinh=id
+JP: そうだな
+EN: Kyousuke「That's right.」
+ES: 「Así es.」
+PT: É mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@78 fala id=6346 locutor=沙織 alinh=id
+JP: ……これからのこと、とか、色々……お話ししたいですわ
+EN: Saori「... I would like to talk about... various, uh, topics＿regarding the future.」
+PT: ......Eu gostaria de conversar sobre o que vem daqui pra frente, e outras coisas...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@79 narracao alinh=seq
+JP: これからのこと――ね。
+EN: Stuff about the future... Huh.
+ES: Cosas sobre el futuro... Huh.
+PT: O que vem daqui pra frente—hein.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@80 narracao alinh=seq
+JP: 確かにそうだ。
+EN: No doubt about it.
+ES: No hay duda al respecto.
+PT: É verdade.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 narracao alinh=seq
+JP: 気が回らなかった自分を呪いつつ、しかしこれが初めてのデートと思えば、胸が高鳴りもする。
+EN: I berated myself for not getting around to thinking＿about it, but when I thought about how this would＿be our first date, my heart started racing.
+PT: Amaldiçoando a mim mesmo por não ter pensado nisso, mas pensando que este é o primeiro encontro, o meu coração também dispara.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@82 fala id=5706 locutor=京介 alinh=id
+JP: じゃ、うちに来いよ
+EN: Kyousuke「Alright, come over to my place then.」
+ES: 「Bien, ven a mi casa entonces.」
+PT: Então vem aqui em casa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@83 fala id=5707 locutor=京介 alinh=id
+JP: いまちょーどうるさいのもいねーし、ゆっくり話せるぜ
+EN: Kyousuke「It just so happens that the really annoying one isn't＿here, so we can talk at our own pace.」
+PT: Agora mesmo a chata não tá, dá pra conversar com calma.
+NT: うるさいの = a Kirino (sem nomear, como no JP) → 'a chata'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 fala id=6347 locutor=沙織 alinh=id
+JP: え……い、いえ、それは……
+EN: Saori「Eh... n-no, that's a bit...」
+ES: 「Eh... N-No, eso es un poco...」
+PT: Hã... n-não, isso...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@85 fala id=6348 locutor=沙織 alinh=id
+JP: さすがに急にお家にお邪魔するのは……覚悟が……
+EN: Saori「To pay a visit to your house so suddenly... would＿require me to be very... prepared...」
+PT: Ir assim, de repente, à sua casa... eu não estou preparada...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@86 fala id=5708 locutor=京介 alinh=id
+JP: 覚悟？
+EN: Kyousuke「Prepared?」
+ES: 「Preparada?」
+PT: Preparada?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@87 narracao alinh=seq
+JP: なにそれ。
+EN: What's that all about?
+ES: De qué se trata todo eso?
+PT: Como assim?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@88 narracao alinh=seq
+JP: これまで何度もウチに遊びに来てたじゃん。
+EN: She's been here plenty of times already.
+ES: Ella ya ha estado aquí un montón de veces.
+PT: Você já veio aqui em casa um monte de vezes.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@89 narracao alinh=seq
+JP: ……しかし、よく考えてみれば、沙織の言う通りかもしれない。なんせいまは立場が違う。
+EN: ...Although now that I think about it, Saori might be＿right. Things are different now.
+PT: ......Mas, pensando bem, talvez a Saori tenha razão. Afinal, agora a situação é outra.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@90 fala id=5709 locutor=京介 alinh=id
+JP: おー、なるほど
+EN: Kyousuke「Oh, I get it.」
+ES: 「Oh, lo entiendo.」
+PT: Ah, entendi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 fala id=6349 locutor=沙織 alinh=id
+JP: え？
+EN: Saori「Eh?」
+ES: 「Eh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 fala id=5710 locutor=京介 alinh=id
+JP: 初めてのデートで、部屋に呼ぶのはまずいよな。家に誰もいないのに
+EN: Kyousuke「It'd be pretty bad to call you over to my place for＿a first date. Especially when no one's home.」
+PT: No primeiro encontro, chamar pro quarto é meio complicado, né. Com a casa vazia.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@93 fala id=6350 locutor=沙織 alinh=id
+JP: は、はっきり言わないでくださいっ
+EN: Saori「P-Please don't say it so bluntly.」
+ES: 「P-Por favor no lo digas tan directamente.」
+PT: N-não fale assim, com todas as letras!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@94 fala id=5711 locutor=京介 alinh=id
+JP: ははは、悪い
+EN: Kyousuke「Hahaha, sorry.」
+ES: 「Jajaja, perdón.」
+PT: Hahaha, foi mal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 fala id=6351 locutor=沙織 alinh=id
+JP: 今、近くの公園にいるのですが……こちらでいかがでしょう？
+EN: Saori「I am at the nearby park now... Can you come here?」
+ES: 「Estoy en el parque cercano ahora... Puedes venir aquí?」
+PT: Agora estou num parque aqui perto... pode ser aqui?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@96 fala id=5712 locutor=京介 alinh=id
+JP: わかった、じゃあそこに向かうよ
+EN: Kyousuke「Sure, I'll head there right now.」
+ES: 「Claro, voy para allá ahora mismo.」
+PT: Tá, então eu vou pra lá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

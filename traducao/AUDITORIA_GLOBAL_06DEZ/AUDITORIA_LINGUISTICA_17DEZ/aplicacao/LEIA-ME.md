@@ -50,3 +50,7 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 ## L2, bloco 3 (aprovado pelo Mike em 22/12; item `L2_B3`)
 - 18 falas em 7 cenas `_BKIR` do D2 (L2-51 a L2-68), ST sem mudança. Entrada: `entradas_22dez/L2_BLOCO_3.tsv`; backup: `PF/_HISTORICO/LING_L2_B3_22DEZ/`.
 - **L2 encerrado no fonte: 68 falas. Total L1 + L2 = 211 falas.** Testes da nuvem OK; falta a etapa local (OBJ em memória).
+
+## L5, lotes A, B e C (aprovados pelo Mike em 22/12; itens `L5_A`, `L5_B`, `L5_C`)
+- 3.480 falas, só pontuação, ST sem mudança: D2 3.421 (A 2.911, B 135, C 375) e D1 59 (C). Entradas: `entradas_22dez/L5_*.tsv`; backups: `PF/_HISTORICO/LING_L5_*_22DEZ/`.
+- Regras, exceções e pendências: `../L5_22dez/LEIA-ME.md`. Testes da nuvem OK, com a regressão nova; falta a etapa local (OBJ em memória).

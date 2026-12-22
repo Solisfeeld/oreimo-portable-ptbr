@@ -1,6 +1,6 @@
 # L5: travessões (D1 e D2) e reticências R-A (D2) — 22/12/2026
 
-**Estado: PROPOSTAS, aguardando aprovação do Mike. Nada aplicado às cenas.** Normas aprovadas em 17/12. Só muda pontuação: as letras de cada fala são idênticas antes e depois.
+**Estado: lotes A, B e C APROVADOS pelo Mike e APLICADOS ao fonte em 22/12 (itens `L5_A`, `L5_B`, `L5_C`; 3.480 falas).** O lote D abaixo aguarda aprovação. Normas aprovadas em 17/12. Só muda pontuação: as letras de cada fala são idênticas antes e depois.
 
 | Lote | Conteúdo | Falas D2 | Falas D1 | Como foi conferido |
 |---|---|---|---|---|
@@ -25,4 +25,8 @@ Arquivos: `PROPOSTAS_L5.tsv` (tudo, com JP), `ENTRADA_L5_A/B/C.tsv` (para o apli
 - **Achado no D1:** 176 falas têm "......" no meio ou no fim fora do glossário (113 em `MGIM_0000`, 29 em `LAKA_0000`). A R-A mandava uniformizar só o D2; nada proposto.
 
 Simulação com o aplicador: 3.480 aceitas, 0 recusadas (mesmo número de caixas, até 3 linhas, até 480 unidades).
-A regressão permanente da R-A e dos travessões será criada junto com a aplicação.
+## Depois da aplicação
+- Regressão permanente: `testes/teste_pontuacao_travessao_reticencias.py`, com as 207 exceções uma a uma em `testes/pontuacao_l5_excecoes.tsv` (texto exato e motivo).
+- **Lacuna do levantamento, achada pela regressão:** 11 falas do D2 terminam em "—." (a norma diz que não vem ponto depois do travessão). Proposta: só tirar o ponto
+  (`ENTRADA_L5_D_COMPLEMENTAR.tsv`). Não estavam nos lotes aprovados; **nada aplicado**.
+- As reservadas são 134, e não 122: outras 12 falas reservadas do D2 têm só travessão fora da norma e não tinham entrado na contagem.

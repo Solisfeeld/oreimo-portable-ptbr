@@ -1,0 +1,988 @@
+# CENA _EMAN_0028A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 帰路・麻奈実を送る
+EN: Walking Manami Home
+ES: Acompañando A Manami A Casa
+PT: A volta · Levando a Manami para casa
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@21 fala id=8023 locutor=京介 alinh=id
+JP: ほんの少しの間、離れてただけなのに、ちょっと懐かしい気がするな
+EN: Kyousuke「We've only been away for a short time, but this＿place already feels nostalgic.」
+PT: Ficamos fora só um pouquinho, mas já dá uma saudade.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@23 fala id=8754 locutor=麻奈実 alinh=id
+JP: 不思議な感じだね
+EN: Manami「It's certainly a strange feeling.」
+ES: 「Es una sensación bastante extraña, sin duda.」
+PT: É uma sensação estranha, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=8024 locutor=京介 alinh=id
+JP: んじゃ、お前ん家行くか
+EN: Kyousuke「So, let's head on over to your place.」
+ES: 「Bueno, vamos hacia tu casa entonces.」
+PT: Então, vamos pra sua casa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@26 fala id=8755 locutor=麻奈実 alinh=id
+JP: え、ここでばいばいじゃないの？
+EN: Manami「Eh, aren't we parting ways here?」
+ES: 「Eh, no nos separamos aquí?」
+PT: Hã, a gente não se despede aqui?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=8025 locutor=京介 alinh=id
+JP: なに言ってんだ。彼氏が彼女を家まで送るのは当たり前だろ？
+EN: Kyousuke「What do you mean? A boyfriend's gotta escort his＿girlfriend home, right?」
+PT: Que conversa é essa? É óbvio que o namorado leva a namorada até em casa, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 fala id=8756 locutor=麻奈実 alinh=id
+JP: ふえぇっ？　か、彼氏……彼女……えへへ……
+EN: Manami「Eeh? B-Boyfriend... girlfriend... ehehe...」
+ES: 「Eeh? N-Novio... novia... ehehe...」
+PT: Quê? N-namorado...... namorada...... hehe......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 fala id=8026 locutor=京介 alinh=id
+JP: 今更照れるなよ。俺まで恥ずかしくなってくるだろ？
+EN: Kyousuke「What are you getting so flustered about? You're＿making me embarrassed...」
+PT: Não fica com vergonha a essa altura. Eu também fico com vergonha, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 fala id=8757 locutor=麻奈実 alinh=id
+JP: えへへ、そうだね
+EN: Manami「Ehehe... Yeah, you're right.」
+ES: 「Ehehe... sí, tienes razón.」
+PT: Hehe, é mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 fala id=8027 locutor=京介 alinh=id
+JP: このままだと日が暮れちまう。早く帰ろうぜ
+EN: Kyousuke「Come on, it's getting late. Let's go.」
+ES: 「Vamos, se está haciendo tarde. Andando.」
+PT: Desse jeito vai anoitecer. Vamos logo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@50 fala id=8758 locutor=麻奈実 alinh=id
+JP: ただいまぁ～
+EN: Manami「We're home~」
+ES: 「Ya llegamos~!」
+PT: Cheguei~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@51 fala id=8028 locutor=京介 alinh=id
+JP: ただいま
+EN: Kyousuke「We're back.」
+ES: 「Volvimos.」
+PT: Cheguei.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 narracao alinh=seq
+JP: 家の奥から爺ちゃんとロックがもの凄い勢いで迎えに出てきて、そして少し遅れて婆ちゃんが出てきた。
+EN: Gramps and Rock energetically rushed out of the＿house to greet us, with Grandma coming soon after.
+PT: Do fundo da casa, o vovô e o Rock vieram nos receber com uma energia absurda, e, um pouco depois, apareceu a vovó.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@71 fala id=6983 locutor=爺ちゃん alinh=id
+JP: おーよく帰ってきたのぅ。まだかまだかと待ちくたびれたわ
+EN: Grandpa「Ooh, you're finally back. We've all been twiddling＿our thumbs wondering, "Are they back yet?"」
+PT: Opa, que bom que voltaram! Cansei de esperar, toda hora pensando "e aí, e aí?".
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@72 fala id=8029 locutor=京介 alinh=id
+JP: そんな大げさな
+EN: Kyousuke「You're exaggerating...」
+ES: 「Estás exagerando...」
+PT: Que exagero.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=6984 locutor=爺ちゃん alinh=id
+JP: いやぁーー、これで近い未来曾孫が見れるぞ、婆さんや
+EN: Grandpa「Oh my, looks like we'll be seeing our great＿grandchild soon, Grandma.」
+PT: Iupiii, assim eu vou ver um bisneto num futuro próximo, minha velha!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@74 fala id=6933 locutor=婆ちゃん alinh=id
+JP: そんなすぐには見られませんよ。二人はまだ始まったばかりなんですからね
+EN: Granny「Oh, I'm sure we still have a while to wait. They're＿just getting started.」
+PT: Não vai ver assim tão rápido. Os dois mal começaram.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 fala id=6985 locutor=爺ちゃん alinh=id
+JP: おーそうじゃったな。メンゴメンゴ、爺ちゃんちょっと先走っちゃった
+EN: Grandpa「Ooh, that's right. Sowwy sowwy, I got a little ahead＿of myself.」
+PT: Ah, é mesmo. Foi mal, foi mal, o vovô aqui se adiantou um pouquinho.
+NT: メンゴメンゴ (gíria antiga) → 'foi mal, foi mal'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 fala id=8759 locutor=麻奈実 alinh=id
+JP: な、なんか、話が見えないよ？
+EN: Manami「I-I have no idea what you're talking about.」
+ES: 「N-No tengo idea de qué están hablando.」
+PT: N-não tô entendendo nada da conversa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=8030 locutor=京介 alinh=id
+JP: つーか、なんでこんなに熱烈大歓迎状態で出迎えられているのかが分からねえ……
+EN: Kyousuke「Seriously, what's with this grand welcoming?」
+ES: 「En serio, qué es esta gran bienvenida?」
+PT: Aliás, eu não entendo por que estão recebendo a gente com essa festa toda......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@78 fala id=6986 locutor=爺ちゃん alinh=id
+JP: とぼけんでもいいぞきょうちゃん。旅行の途中まではなかなかポイントを貯められずぎくしゃくして心配してたんじゃが
+EN: Grandpa「Don't play dumb, Kyou-chan. I was so worried that＿you won't be able to score points during your＿vacation.」
+PT: Não precisa se fazer de bobo, Kyou-chan. No começo da viagem, vocês não conseguiam juntar ponto, todo travados, e eu fiquei preocupado, mas
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@79 fala id=6987 locutor=爺ちゃん alinh=id
+JP: 二日目からいい雰囲気になっておったし……いくとこまでいったんじゃろ？　ん？
+EN: Grandpa「But, you guys seemed to be hitting it off really well＿on the second day... how far did you guys go?」
+PT: do segundo dia em diante o clima ficou bom...... foram até o fim, né? Hein?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@80 fala id=8760 locutor=麻奈実 alinh=id
+JP: お、おじいちゃん……っ！？
+EN: Manami「G-Grandpa?!」
+ES: 「A-Abuelo!」
+PT: V-vovô......!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 fala id=6988 locutor=爺ちゃん alinh=id
+JP: 良かったなあ麻奈実、今日は赤飯だからな！
+EN: Grandpa「Good for you, Manami. Looks like we're having red＿rice tonight!」
+PT: Que bom, Manami, hoje tem arroz com feijão vermelho!
+NT: 赤飯 = arroz com feijão azuki (sekihan), servido em comemorações. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 fala id=8813 locutor=ロック alinh=id
+JP: すげーよあんちゃん！　おれっちもあんちゃんみたいに攻める男になりてぇ！！
+EN: Rock「That's so friggin' awesome, Anchan! I hope I can be＿an aggressive guy like you one day!!」
+PT: Que demais, mano! Eu também quero ser um cara atirado que nem você!!
+NT: あんちゃん (Rock → Kyousuke) → 'mano' (GLOSSARIO §1b). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=8814 locutor=ロック alinh=id
+JP: それにずっとあんちゃんみたいなアニキが欲しかったんだ！！＿うおぉぉっ！　やったぜぇ！！
+EN: Rock「In fact, I've always totally wanted a big brother like＿you! Yeah! Sweet!」
+PT: E eu sempre quis um irmão mais velho que nem você!! Uooooh! Uhuuu!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@87 fala id=8031 locutor=京介 alinh=id
+JP: なんか盛り上がってんなぁ……
+EN: Kyousuke「They sure are excited...」
+ES: 「Sí que están emocionados...」
+PT: Que animação é essa......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@88 fala id=8032 locutor=京介 alinh=id
+JP: ――って、おいジジイ……なんでそんなこと知ってんだよ？
+EN: Kyousuke「...Hey, wait a second Gramps! How do you know all＿that?」
+PT: — Peraí, ô velho...... como é que você sabe disso?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 fala id=6989 locutor=爺ちゃん alinh=id
+JP: なぁに、天の国からきょうちゃん達を見守っておっただけじゃよ
+EN: Grandpa「Nothing to it, I've been watching over you from the＿heavens above.」
+PT: Ora, eu só estava cuidando de vocês lá do céu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@93 fala id=8033 locutor=京介 alinh=id
+JP: まさか……、俺達をわざわざ京都まで尾けてたのかよ！？
+EN: Kyousuke「You don't mean... you actually followed us all the＿way to Kyoto?!」
+PT: Não me diga...... que você seguiu a gente até Kyoto!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@94 narracao alinh=seq
+JP: とんでもない事するなこの爺……。
+EN: This old geezer's done something outrageous...
+ES: Este viejo hizo algo escandaloso...
+PT: Que coisa absurda esse velho faz......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 fala id=6990 locutor=爺ちゃん alinh=id
+JP: 気付かんきょうちゃんが悪いんじゃよ
+EN: Grandpa「Well, it's your fault for not noticing, Kyou-chan.」
+ES: 「Bueno, es tu culpa por no notarlo, Kyou-chan.」
+PT: A culpa é do Kyou-chan, que não percebeu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 narracao alinh=seq
+JP: 京都旅行プレゼントしてくれたのは、最初からこのつもりだったのか……。
+EN: So, this was his plan all along, offering us this Kyoto＿vacation...
+PT: Então ele deu a viagem a Kyoto pensando nisso desde o começo......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 fala id=8761 locutor=麻奈実 alinh=id
+JP: おじーちゃん、心配になってついてきたの？
+EN: Manami「Grandpa, you followed us because you were＿worried?」
+PT: Vovô, você ficou preocupado e foi atrás?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@98 fala id=6991 locutor=爺ちゃん alinh=id
+JP: 二人のことが心配でのぅ。心を鬼にして二人を見守っとったんじゃ
+EN: Grandpa「Of course I was worried about you two. I steeled＿myself with a resolve to watch over you.」
+PT: Fiquei preocupado com vocês dois. Endureci o coração e fiquei de olho em vocês.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@99 fala id=8034 locutor=京介 alinh=id
+JP: 嘘くせー
+EN: Kyousuke「What a load of bull...」
+ES: 「Qué montón de tonterías...」
+PT: Que mentira.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 narracao alinh=seq
+JP: 心を鬼にして？　鬼じゃなくて狐か狸の間違いじゃねえの？　もしくはデバガメ。
+EN: Steeled yourself? You're acting more like a＿mischievous fox. Maybe a Kappa...
+PT: Endureceu o coração? Não seria uma raposa ou um texugo, isso sim? Ou um bisbilhoteiro.
+NT: 狐か狸 = raposa ou texugo (enganadores, no folclore); デバガメ = bisbilhoteiro. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@101 fala id=6934 locutor=婆ちゃん alinh=id
+JP: この人はただ、面白そうだから跡を尾けただけですよ
+EN: Granny「This old man thought it would be interesting to＿stalk the two of you. That's all.」
+PT: Ele só foi atrás porque achou que ia ser divertido.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@102 fala id=6992 locutor=爺ちゃん alinh=id
+JP: ばあさん、それをいったら身も蓋もないじゃろ
+EN: Grandpa「Grandma, you're too blunt.」
+ES: 「Abuela, eres demasiado directa.」
+PT: Minha velha, falando assim acaba com a graça.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@103 fala id=8035 locutor=京介 alinh=id
+JP: はぁ。……まあ、爺ちゃんのおかげで旅行が出来たし、もういいよ。それよりもこれ、お土産な
+EN: Kyousuke「*sigh*... Well Gramps, thanks to you we were able to＿have a nice vacation, so... whatever, it's fine. Anyway,＿we bought some souvenirs.」
+PT: Aff. ......Bom, foi graças ao vovô que deu pra viajar, então deixa pra lá. Enfim, toma, a lembrancinha.
+NT: Claude: revisada e integrada 2026-11-04 | L22l aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@104 fala id=6935 locutor=婆ちゃん alinh=id
+JP: わざわざありがとうねぇ、きょうちゃん
+EN: Granny「Oh, you really shouldn't have.」
+ES: 「Ay, no debieron haberse molestado.」
+PT: Obrigada por se dar ao trabalho, Kyou-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@105 fala id=8036 locutor=京介 alinh=id
+JP: んじゃ、俺はそろそろ帰るとするよ
+EN: Kyousuke「Well, I guess I better be on my way.」
+ES: 「Bueno, supongo que ya me voy.」
+PT: Bom, eu já vou indo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@106 fala id=8815 locutor=ロック alinh=id
+JP: あんちゃん、泊まってかないの？
+EN: Rock「Hey, Anchan, you wanna stay over?」
+ES: 「Oye, Anchan, quieres quedarte a dormir?」
+PT: Mano, não vai dormir aqui?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@107 fala id=8037 locutor=京介 alinh=id
+JP: 家の分のお土産もあるからな。やっぱ帰らねえと
+EN: Kyousuke「No, I've got some souvenirs for my family, so I＿gotta get home.」
+PT: Tenho lembrancinha pra levar pra casa também. Tenho que voltar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@108 fala id=6993 locutor=爺ちゃん alinh=id
+JP: なんじゃ、色々話を聞こうと思っておったのに。冷たいのう、きょうちゃんは……
+EN: Grandpa「Oh, I was hoping to hear all about your adventures.＿You sure are cold, Kyou-chan.」
+PT: Ora, eu queria ouvir um monte de histórias. Como você é frio, Kyou-chan......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@109 fala id=8038 locutor=京介 alinh=id
+JP: てか、じいちゃんに旅行の話をする必要はないと思うんスけどねぇ……
+EN: Kyousuke「You know, I doubt there's a need to tell Gramps＿about the vacation, all things considered.」
+PT: Aliás, eu acho que não tenho que contar da viagem pro vovô, né......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@110 fala id=8039 locutor=京介 alinh=id
+JP: じゃあ、失礼します
+EN: Kyousuke「Well then, excuse me.」
+ES: 「Bueno entonces, con permiso.」
+PT: Então, com licença.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@127 fala id=8762 locutor=麻奈実 alinh=id
+JP: きょうちゃん、そこまで送るよ？
+EN: Manami「Kyou-chan, let me walk you home.」
+ES: 「Kyou-chan, déjame acompañarte a casa.」
+PT: Kyou-chan, eu te levo até ali?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@128 narracao alinh=seq
+JP: 俺の後を追って麻奈実が家から出てきた。
+EN: Manami follows me out the door.
+ES: Manami me sigue hasta la puerta.
+PT: A Manami saiu de casa atrás de mim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@129 fala id=8040 locutor=京介 alinh=id
+JP: おいおい、麻奈実を送ったのに俺が麻奈実に送られたら意味ねえじゃねえか
+EN: Kyousuke「Hey now, I just finished escorting you back home＿and now you want to do the reverse?」
+PT: Ei, ei, eu trouxe a Manami pra casa, se a Manami me levar não tem sentido, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@135 fala id=8763 locutor=麻奈実 alinh=id
+JP: くすくす、本当だね。でもね？　なんかそうしたい気分なんだ
+EN: Manami「Hehe, that did happen, huh? But you know, I just＿feel like doing that.」
+PT: Hihi, é mesmo. Mas, sabe? Deu vontade de fazer isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@141 fala id=8764 locutor=麻奈実 alinh=id
+JP: そこまでだから……ね？
+EN: Manami「It's just up to that point... okay?.」
+ES: 「Solo hasta ahí... okay?」
+PT: Só até ali...... tá?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@142 fala id=8041 locutor=京介 alinh=id
+JP: 仕方のない奴だな。すぐそこまで、な
+EN: Kyousuke「Geez, you're so pushy. Just up to that point then.」
+ES: 「Vaya, eres tan insistente. Solo hasta ahí, entonces.」
+PT: Que garota. Só até ali, tá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@157 fala id=8765 locutor=麻奈実 alinh=id
+JP: ……ねぇ、きょうちゃんはずっとわたしと一緒にいてくれる？
+EN: Manami「...Hey, Kyou-chan. You'll be with me forever, right?」
+ES: 「...Oye, Kyou-chan. Vas a estar conmigo para siempre,＿verdad?」
+PT: ......Escuta, o Kyou-chan vai ficar comigo pra sempre?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@158 fala id=8042 locutor=京介 alinh=id
+JP: 当たり前だろ。俺は……麻奈実のこと好きだって良く分かったし、お前以外はあり得ないよ
+EN: Kyousuke「Of course. I... I realize how much I care for you,＿and... I can't imagine myself with anyone else.」
+PT: É claro. Eu...... entendi muito bem que eu amo a Manami; ninguém além de você.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@160 narracao alinh=seq
+JP: 麻奈実の方からそんなことを聞いてくるなんて珍しいな。
+EN: It's rare for her to ask things like that.
+ES: Es raro que pregunte cosas así.
+PT: É raro a Manami perguntar uma coisa dessas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@161 narracao alinh=seq
+JP: 二人きりで旅行に行ったことで、麻奈実も俺も少し大胆になれたのかもしれない。
+EN: Looks like Manami got a little bolder thanks to our＿little trip.
+PT: Talvez, com a viagem a sós, tanto a Manami quanto eu tenhamos ficado um pouco mais ousados.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@162 fala id=8043 locutor=京介 alinh=id
+JP: 俺は、麻奈実が好きだ
+EN: Kyousuke「I love you, Manami.」
+ES: 「Te amo, Manami.」
+PT: Eu amo a Manami.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@168 fala id=8766 locutor=麻奈実 alinh=id
+JP: わたしも、きょうちゃんが好き
+EN: Manami「Me too, Kyou-chan. I love you, too.」
+ES: 「Yo también, Kyou-chan. Yo también te amo.」
+PT: Eu também amo o Kyou-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@184 fala id=8044 locutor=京介 alinh=id
+JP: 麻奈実……
+EN: Kyousuke「Manami...」
+ES: 「Manami...」
+PT: Manami......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@185 narracao alinh=seq
+JP: お互いの気持ちを確かめ合うように唇を重ね合わせた。
+EN: We confirm our feelings with our lips.
+ES: Confirmamos nuestros sentimientos con nuestros labios.
+PT: Como quem confirma o que sente um pelo outro, juntamos os lábios.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@189 fala id=8767 locutor=麻奈実 alinh=id
+JP: んっ……ちゅっ……
+EN: Manami「Nn... chu...」
+ES: 「Nn... chu...」
+PT: Hm...... *smack*......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@190 fala id=8045 locutor=京介 alinh=id
+JP: これからも、ずっと一緒だからな……麻奈実
+EN: Kyousuke「We'll always be together, Manami.」
+ES: 「Siempre estaremos juntos, Manami.」
+PT: De agora em diante, a gente vai ficar sempre junto...... Manami.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@194 fala id=8768 locutor=麻奈実 alinh=id
+JP: うん、ずっと一緒だよ……きょうちゃん
+EN: Manami「Yeah, together... Kyou-chan.」
+ES: 「Sí, juntos... Kyou-chan.」
+PT: Uhum, sempre juntos...... Kyou-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@195 narracao alinh=seq
+JP: 今度は誓い合うように長くキスをした。
+EN: After this, we kiss for a long while, as if renewing＿our vows.
+PT: Desta vez, demos um beijo longo, como um juramento.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@196 narracao alinh=seq
+JP: この変わらぬ日常を、大好きな人と過ごすことを――
+EN: Spending these ordinary days... with the person I＿love-
+PT: De passar este dia a dia de sempre ao lado de quem eu amo—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@239 fala id=8023 locutor=京介 alinh=seq
+JP: ほんの少しの間、離れてただけなのに、ちょっと懐かしい気がするな
+EN: Kyousuke「We've only been away for a short time, but this＿place already feels nostalgic.」
+PT: Ficamos fora só um pouquinho, mas já dá uma saudade.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@241 fala id=8754 locutor=麻奈実 alinh=seq
+JP: 不思議な感じだね
+EN: Manami「It's certainly a strange feeling.」
+ES: 「Es una sensación bastante extraña, sin duda.」
+PT: É uma sensação estranha, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@242 fala id=8024 locutor=京介 alinh=seq
+JP: んじゃ、お前ん家行くか
+EN: Kyousuke「So, let's head on over to your place.」
+ES: 「Bueno, vamos hacia tu casa entonces.」
+PT: Então, vamos pra sua casa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@244 fala id=8755 locutor=麻奈実 alinh=seq
+JP: え、ここでばいばいじゃないの？
+EN: Manami「Eh, aren't we parting ways here?」
+ES: 「Eh, no nos separamos aquí?」
+PT: Hã, a gente não se despede aqui?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@245 fala id=8025 locutor=京介 alinh=seq
+JP: なに言ってんだ。彼氏が彼女を家まで送るのは当たり前だろ？
+EN: Kyousuke「What do you mean? A boyfriend's gotta escort his＿girlfriend home, right?」
+PT: Que conversa é essa? É óbvio que o namorado leva a namorada até em casa, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@251 fala id=8756 locutor=麻奈実 alinh=seq
+JP: ふえぇっ？　か、彼氏……彼女……えへへ……
+EN: Manami「Eeh? B-Boyfriend... girlfriend... ehehe...」
+ES: 「Eeh? N-Novio... novia... ehehe...」
+PT: Quê? N-namorado...... namorada...... hehe......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@252 fala id=8026 locutor=京介 alinh=seq
+JP: 今更照れるなよ。俺まで恥ずかしくなってくるだろ？
+EN: Kyousuke「What are you getting so flustered about? You're＿making me embarrassed...」
+PT: Não fica com vergonha a essa altura. Eu também fico com vergonha, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@253 fala id=8757 locutor=麻奈実 alinh=seq
+JP: えへへ、そうだね
+EN: Manami「Ehehe... Yeah, you're right.」
+ES: 「Ehehe... sí, tienes razón.」
+PT: Hehe, é mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@254 fala id=8027 locutor=京介 alinh=seq
+JP: このままだと日が暮れちまう。早く帰ろうぜ
+EN: Kyousuke「Come on, it's getting late. Let's go.」
+ES: 「Vamos, se está haciendo tarde. Andando.」
+PT: Desse jeito vai anoitecer. Vamos logo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@268 fala id=8758 locutor=麻奈実 alinh=seq
+JP: ただいまぁ～
+EN: Manami「We're home~」
+ES: 「Ya llegamos~!」
+PT: Cheguei~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@269 fala id=8028 locutor=京介 alinh=seq
+JP: ただいま
+EN: Kyousuke「We're back.」
+ES: 「Volvimos.」
+PT: Cheguei.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@288 narracao alinh=seq
+JP: 家の奥から爺ちゃんとロックがもの凄い勢いで迎えに出てきて、そして少し遅れて婆ちゃんが出てきた。
+EN: Gramps and Rock energetically rushed out of the＿house to greet us, with Grandma coming soon after.
+PT: Do fundo da casa, o vovô e o Rock vieram nos receber com uma energia absurda, e, um pouco depois, apareceu a vovó.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@289 fala id=6983 locutor=爺ちゃん alinh=seq
+JP: おーよく帰ってきたのぅ。まだかまだかと待ちくたびれたわ
+EN: Grandpa「Ooh, you're finally back. We've all been twiddling＿our thumbs wondering, "Are they back yet?"」
+PT: Opa, que bom que voltaram! Cansei de esperar, toda hora pensando "e aí, e aí?".
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@290 fala id=8029 locutor=京介 alinh=seq
+JP: そんな大げさな
+EN: Kyousuke「You're exaggerating...」
+ES: 「Estás exagerando...」
+PT: Que exagero.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@291 fala id=6984 locutor=爺ちゃん alinh=seq
+JP: いやぁーー、これで近い未来曾孫が見れるぞ、婆さんや
+EN: Grandpa「Oh my, looks like we'll be seeing our great＿grandchild soon, Grandma.」
+PT: Iupiii, assim eu vou ver um bisneto num futuro próximo, minha velha!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@292 fala id=6933 locutor=婆ちゃん alinh=seq
+JP: そんなすぐには見られませんよ。二人はまだ始まったばかりなんですからね
+EN: Granny「Oh, I'm sure we still have a while to wait. They're＿just getting started.」
+PT: Não vai ver assim tão rápido. Os dois mal começaram.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@293 fala id=6985 locutor=爺ちゃん alinh=seq
+JP: おーそうじゃったな。メンゴメンゴ、爺ちゃんちょっと先走っちゃった
+EN: Grandpa「Ooh, that's right. Sowwy sowwy, I got a little ahead＿of myself.」
+PT: Ah, é mesmo. Foi mal, foi mal, o vovô aqui se adiantou um pouquinho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@294 fala id=8759 locutor=麻奈実 alinh=seq
+JP: な、なんか、話が見えないよ？
+EN: Manami「I-I have no idea what you're talking about.」
+ES: 「N-No tengo idea de qué están hablando.」
+PT: N-não tô entendendo nada da conversa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@295 fala id=8030 locutor=京介 alinh=seq
+JP: つーか、なんでこんなに熱烈大歓迎状態で出迎えられているのかが分からねえ……
+EN: Kyousuke「Seriously, what's with this grand welcoming?」
+ES: 「En serio, qué es esta gran bienvenida?」
+PT: Aliás, eu não entendo por que estão recebendo a gente com essa festa toda......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@296 fala id=6986 locutor=爺ちゃん alinh=seq
+JP: とぼけんでもいいぞきょうちゃん。旅行の途中まではなかなかポイントを貯められずぎくしゃくして心配してたんじゃが
+EN: Grandpa「Don't play dumb, Kyou-chan. I was so worried that＿you won't be able to score points during your＿vacation.」
+PT: Não precisa se fazer de bobo, Kyou-chan. No começo da viagem, vocês não conseguiam juntar ponto, todo travados, e eu fiquei preocupado, mas
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@297 fala id=6987 locutor=爺ちゃん alinh=seq
+JP: 二日目からいい雰囲気になっておったし……いくとこまでいったんじゃろ？　ん？
+EN: Grandpa「But, you guys seemed to be hitting it off really well＿on the second day... how far did you guys go?」
+PT: do segundo dia em diante o clima ficou bom...... foram até o fim, né? Hein?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@298 fala id=8760 locutor=麻奈実 alinh=seq
+JP: お、おじいちゃん……っ！？
+EN: Manami「G-Grandpa?!」
+ES: 「A-Abuelo!」
+PT: V-vovô......!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@302 fala id=6988 locutor=爺ちゃん alinh=seq
+JP: 良かったなあ麻奈実、今日は赤飯だからな！
+EN: Grandpa「Good for you, Manami. Looks like we're having red＿rice tonight!」
+PT: Que bom, Manami, hoje tem arroz com feijão vermelho!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@303 fala id=8813 locutor=ロック alinh=seq
+JP: すげーよあんちゃん！　おれっちもあんちゃんみたいに攻める男になりてぇ！！
+EN: Rock「That's so friggin' awesome, Anchan! I hope I can be＿an aggressive guy like you one day!!」
+PT: Que demais, mano! Eu também quero ser um cara atirado que nem você!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@304 fala id=8814 locutor=ロック alinh=seq
+JP: それにずっとあんちゃんみたいなアニキが欲しかったんだ！！＿うおぉぉっ！　やったぜぇ！！
+EN: Rock「In fact, I've always totally wanted a big brother like＿you! Yeah! Sweet!」
+PT: E eu sempre quis um irmão mais velho que nem você!! Uooooh! Uhuuu!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@305 fala id=8031 locutor=京介 alinh=seq
+JP: なんか盛り上がってんなぁ……
+EN: Kyousuke「They sure are excited...」
+ES: 「Sí que están emocionados...」
+PT: Que animação é essa......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@306 fala id=8032 locutor=京介 alinh=seq
+JP: ――って、おいジジイ……なんでそんなこと知ってんだよ？
+EN: Kyousuke「...Hey, wait a second Gramps! How did you know all＿that?」
+PT: — Peraí, ô velho...... como é que você sabe disso?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@310 fala id=6989 locutor=爺ちゃん alinh=seq
+JP: なぁに、天の国からきょうちゃん達を見守っておっただけじゃよ
+EN: Grandpa「Nothing to it, I've been watching over you from the＿heavens above.」
+PT: Ora, eu só estava cuidando de vocês lá do céu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@311 fala id=8033 locutor=京介 alinh=seq
+JP: まさか……、俺達をわざわざ京都まで尾けてたのかよ！？
+EN: Kyousuke「You don't mean... you actually followed us all the＿way to Kyoto?!」
+PT: Não me diga...... que você seguiu a gente até Kyoto!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@312 narracao alinh=seq
+JP: とんでもない事するなこの爺……。
+EN: This old geezer's done something outrageous...
+ES: Este viejo hizo algo escandaloso...
+PT: Que coisa absurda esse velho faz......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@313 fala id=6990 locutor=爺ちゃん alinh=seq
+JP: 気付かんきょうちゃんが悪いんじゃよ
+EN: Grandpa「Well, it's your fault for not noticing, Kyou-chan.」
+ES: 「Bueno, es tu culpa por no notarlo, Kyou-chan.」
+PT: A culpa é do Kyou-chan, que não percebeu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@314 narracao alinh=seq
+JP: 京都旅行プレゼントしてくれたのは、最初からこのつもりだったのか……。
+EN: So, this was his plan all along, offering us this Kyoto＿vacation...
+PT: Então ele deu a viagem a Kyoto pensando nisso desde o começo......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@315 fala id=8761 locutor=麻奈実 alinh=seq
+JP: おじーちゃん、心配になってついてきたの？
+EN: Manami「Grandpa, you followed us because you were＿worried?」
+PT: Vovô, você ficou preocupado e foi atrás?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@316 fala id=6991 locutor=爺ちゃん alinh=seq
+JP: 二人のことが心配でのぅ。心を鬼にして二人を見守っとったんじゃ
+EN: Grandpa「Of course I was worried about you two. I steeled＿myself with a resolve to watch over you.」
+PT: Fiquei preocupado com vocês dois. Endureci o coração e fiquei de olho em vocês.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@317 fala id=8034 locutor=京介 alinh=seq
+JP: 嘘くせー
+EN: Kyousuke「What a load of bull...」
+ES: 「Qué montón de tonterías...」
+PT: Que mentira.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@318 narracao alinh=seq
+JP: 心を鬼にして？　鬼じゃなくて狐か狸の間違いじゃねえの？　もしくはデバガメ。
+EN: Steeled yourself? You're acting more like a＿mischievous fox. Maybe a Kappa...
+PT: Endureceu o coração? Não seria uma raposa ou um texugo, isso sim? Ou um bisbilhoteiro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@319 fala id=6934 locutor=婆ちゃん alinh=seq
+JP: この人はただ、面白そうだから跡を尾けただけですよ
+EN: Granny「This old man thought it would be interesting to＿stalk the two of you. That's all.」
+PT: Ele só foi atrás porque achou que ia ser divertido.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@320 fala id=6992 locutor=爺ちゃん alinh=seq
+JP: ばあさん、それをいったら身も蓋もないじゃろ
+EN: Grandpa「Grandma, you're too blunt.」
+ES: 「Abuela, eres demasiado directa.」
+PT: Minha velha, falando assim acaba com a graça.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@321 fala id=8035 locutor=京介 alinh=seq
+JP: はぁ。……まあ、爺ちゃんのおかげで旅行が出来たし、もういいよ。それよりもこれ、お土産な
+EN: Kyousuke「*sigh*... Well Gramps, thanks to you we were able to＿have a nice vacation, so... whatever, it's fine. Anyway,＿we brought some souvenirs.」
+PT: Aff. ......Bom, foi graças ao vovô que deu pra viajar, então deixa pra lá. Enfim, toma, a lembrancinha.
+NT: Claude: revisada e integrada 2026-11-04 | L22m aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@322 fala id=6935 locutor=婆ちゃん alinh=seq
+JP: わざわざありがとうねぇ、きょうちゃん
+EN: Granny「Oh, you really shouldn't have.」
+ES: 「Ay, no debieron haberse molestado.」
+PT: Obrigada por se dar ao trabalho, Kyou-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@323 fala id=8036 locutor=京介 alinh=seq
+JP: んじゃ、俺はそろそろ帰るとするよ
+EN: Kyousuke「Well, I guess I better be on my way.」
+ES: 「Bueno, supongo que ya me voy.」
+PT: Bom, eu já vou indo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@324 fala id=8815 locutor=ロック alinh=seq
+JP: あんちゃん、泊まってかないの？
+EN: Rock「Hey, Anchan, you wanna stay over?」
+ES: 「Oye, Anchan, quieres quedarte a dormir?」
+PT: Mano, não vai dormir aqui?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@325 fala id=8037 locutor=京介 alinh=seq
+JP: 家の分のお土産もあるからな。やっぱ帰らねえと
+EN: Kyousuke「No, I've got some souvenirs for my family, so I＿gotta get home.」
+PT: Tenho lembrancinha pra levar pra casa também. Tenho que voltar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@326 fala id=6993 locutor=爺ちゃん alinh=seq
+JP: なんじゃ、色々話を聞こうと思っておったのに。冷たいのう、きょうちゃんは……
+EN: Grandpa「Oh, I was hoping to hear all about your adventures.＿You sure are cold, Kyou-chan.」
+PT: Ora, eu queria ouvir um monte de histórias. Como você é frio, Kyou-chan......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@327 fala id=8038 locutor=京介 alinh=seq
+JP: てか、じいちゃんに旅行の話をする必要はないと思うんスけどねぇ……
+EN: Kyousuke「You know, I doubt there's a need to tell Gramps＿about the vacation, all things considered.」
+PT: Aliás, eu acho que não tenho que contar da viagem pro vovô, né......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@328 fala id=8039 locutor=京介 alinh=seq
+JP: じゃあ、失礼します
+EN: Kyousuke「Well then, excuse me.」
+ES: 「Bueno entonces, con permiso.」
+PT: Então, com licença.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@345 fala id=8762 locutor=麻奈実 alinh=seq
+JP: きょうちゃん、そこまで送るよ？
+EN: Manami「Kyou-chan, let me walk you home.」
+ES: 「Kyou-chan, déjame acompañarte a casa.」
+PT: Kyou-chan, eu te levo até ali?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@346 narracao alinh=seq
+JP: 俺の後を追って麻奈実が家から出てきた。
+EN: Manami follows me out the door.
+ES: Manami me sigue hasta la puerta.
+PT: A Manami saiu de casa atrás de mim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@347 fala id=8040 locutor=京介 alinh=seq
+JP: おいおい、麻奈実を送ったのに俺が麻奈実に送られたら意味ねえじゃねえか
+EN: Kyousuke「Hey now, I just finished escorting you back home＿and now you want to do the reverse?」
+PT: Ei, ei, eu trouxe a Manami pra casa, se a Manami me levar não tem sentido, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@353 fala id=8763 locutor=麻奈実 alinh=seq
+JP: くすくす、本当だね。でもね？　なんかそうしたい気分なんだ
+EN: Manami「Hehe, that did happen, huh? But you know, I just＿feel like doing that.」
+PT: Hihi, é mesmo. Mas, sabe? Deu vontade de fazer isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@359 fala id=8764 locutor=麻奈実 alinh=seq
+JP: そこまでだから……ね？
+EN: Manami「It's just up to that point... okay?.」
+ES: 「Solo hasta ahí... okay?」
+PT: Só até ali...... tá?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@360 fala id=8041 locutor=京介 alinh=seq
+JP: 仕方のない奴だな。すぐそこまで、な
+EN: Kyousuke「Geez, you're so pushy. Just up to that point then.」
+ES: 「Vaya, eres tan insistente. Solo hasta ahí, entonces.」
+PT: Que garota. Só até ali, tá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@375 fala id=8765 locutor=麻奈実 alinh=seq
+JP: ……ねぇ、きょうちゃんはずっとわたしと一緒にいてくれる？
+EN: Manami「...Hey, Kyou-chan. You'll be with me forever, right?」
+ES: 「...Oye, Kyou-chan. Vas a estar conmigo para siempre,＿verdad?」
+PT: ......Escuta, o Kyou-chan vai ficar comigo pra sempre?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@376 fala id=8042 locutor=京介 alinh=seq
+JP: 当たり前だろ。俺は……麻奈実のこと好きだって良く分かったし、お前以外はあり得ないよ
+EN: Kyousuke「Of course. I... I realize how much I care for you,＿and... I can't imagine myself with anyone else.」
+PT: É claro. Eu...... entendi muito bem que eu amo a Manami; ninguém além de você.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@378 narracao alinh=seq
+JP: 麻奈実の方からそんなことを聞いてくるなんて珍しいな。
+EN: It's rare for her to ask things like that.
+ES: Es raro que pregunte cosas así.
+PT: É raro a Manami perguntar uma coisa dessas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@379 narracao alinh=seq
+JP: 二人きりで旅行に行ったことで、麻奈実も俺も少し大胆になれたのかもしれない。
+EN: Looks like Manami got a little bolder thanks to our＿little trip.
+PT: Talvez, com a viagem a sós, tanto a Manami quanto eu tenhamos ficado um pouco mais ousados.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@380 fala id=8043 locutor=京介 alinh=seq
+JP: 俺は、麻奈実が好きだ
+EN: Kyousuke「I love you, Manami.」
+ES: 「Te amo, Manami.」
+PT: Eu amo a Manami.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@386 fala id=8766 locutor=麻奈実 alinh=seq
+JP: わたしも、きょうちゃんが好き
+EN: Manami「Me too, Kyou-chan. I love you, too.」
+ES: 「Yo también, Kyou-chan. Yo también te amo.」
+PT: Eu também amo o Kyou-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@402 fala id=8044 locutor=京介 alinh=seq
+JP: 麻奈実……
+EN: Kyousuke「Manami...」
+ES: 「Manami...」
+PT: Manami......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@403 narracao alinh=seq
+JP: お互いの気持ちを確かめ合うように唇を重ね合わせた。
+EN: We confirm our feelings with our lips.
+ES: Confirmamos nuestros sentimientos con nuestros labios.
+PT: Como quem confirma o que sente um pelo outro, juntamos os lábios.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@407 fala id=8767 locutor=麻奈実 alinh=seq
+JP: んっ……ちゅっ……
+EN: Manami「Nn... chu...」
+ES: 「Nn... chu...」
+PT: Hm...... *smack*......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@408 fala id=8045 locutor=京介 alinh=seq
+JP: これからも、ずっと一緒だからな……麻奈実
+EN: Kyousuke「We'll always be together, Manami.」
+ES: 「Siempre estaremos juntos, Manami.」
+PT: De agora em diante, a gente vai ficar sempre junto...... Manami.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@412 fala id=8768 locutor=麻奈実 alinh=seq
+JP: うん、ずっと一緒だよ……きょうちゃん
+EN: Manami「Yeah, together... Kyou-chan.」
+ES: 「Sí, juntos... Kyou-chan.」
+PT: Uhum, sempre juntos...... Kyou-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@413 narracao alinh=seq
+JP: 今度は誓い合うように長くキスをした。
+EN: After this, we kiss for a long while, as if renewing＿our vows.
+PT: Desta vez, demos um beijo longo, como um juramento.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@414 narracao alinh=seq
+JP: この変わらぬ日常を、大好きな人と過ごすことを――
+EN: Spending these ordinary days... with the person I＿love-
+PT: De passar este dia a dia de sempre ao lado de quem eu amo—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

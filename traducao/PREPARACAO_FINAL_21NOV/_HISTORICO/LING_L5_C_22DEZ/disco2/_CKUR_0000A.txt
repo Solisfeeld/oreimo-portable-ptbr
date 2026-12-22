@@ -1,0 +1,1190 @@
+# CENA _CKUR_0000A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫三姉妹＋α海へ行く
+EN: The Three Kuroneko Sisters + Going to the Beach
+ES: Las Tres Hermanas Kuroneko + Yendo A La Playa
+PT: As três irmãs Kuroneko + α vão à praia
+NT: 黒猫三姉妹＋α: 'as três irmãs Kuroneko' (Kuroneko, Hinata, Tamaki) + o Kyousuke. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@13 fala id=4008 locutor=京介 alinh=id
+JP: 折角だし、黒猫を誘ってどこか行くか
+EN: Kyousuke「This is a good opportunity, I should invite Kuroneko＿out somewhere.」
+PT: Já que é assim, vou chamar a Kuroneko pra sair pra algum lugar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@14 narracao alinh=seq
+JP: 俺は、この夏付き合い始めたばかりの彼女の姿を思い浮かべた。
+EN: I thought about my girlfriend, who I'd just started＿dating this summer.
+PT: Pensei na namorada com quem eu tinha começado a sair neste verão.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@15 narracao alinh=seq
+JP: 学校の後輩で、俺と桐乃の共通の友人で、不器用で厨二病な──
+EN: She's my junior at school, close friends with Kirino＿and me, and an awkward chuunibyou at that...
+PT: Minha kouhai da escola, amiga em comum minha e da Kirino, desajeitada e chuuni—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@16 narracao alinh=seq
+JP: と、とにかくっ！
+EN: A-Anyways!
+ES: E-En fin!
+PT: E-enfim!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@17 fala id=4009 locutor=京介 alinh=id
+JP: そう言えば、まだちゃんとデートしたこともなかったもんな
+EN: Kyousuke「Come to think of it, I haven't had a proper date＿with her yet.」
+PT: Pensando bem, a gente ainda nem teve um encontro de verdade, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@18 narracao alinh=seq
+JP: これを期に、黒猫と夏の思い出を作るっていうのも悪くない。そうと決まったら……
+EN: It wouldn't be a bad idea to seize the moment to＿create fond summer memories with Kuroneko. With＿that in mind...
+PT: Aproveitar pra criar lembranças de verão com a Kuroneko não seria nada mau. Já que está decidido...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@19 fala id=4010 locutor=京介 alinh=id
+JP: 電話で約束すんのも味気ないし、いっそ直接会いに行くか！
+EN: Kyousuke「Since arranging a date by phone is kinda boring, I＿should go meet her in person!」
+PT: Combinar por telefone não tem graça. Vou logo encontrar com ela pessoalmente!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@29 fala id=4011 locutor=京介 alinh=id
+JP: ……やばい、めちゃくちゃ恥ずかしい……
+EN: Kyousuke「...Crap, this is really embarrassing...」
+ES: 「...Maldición, esto es realmente vergonzoso...」
+PT: ......Droga, que vergonha absurda...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@30 narracao alinh=seq
+JP: よく考えたら、会う約束すらしてねえし！　い、いきなり押しかけたら迷惑かな……？
+EN: Right, I haven't even made arrangements to meet!＿I-If I suddenly barged in on her, wouldn't I just be＿a bother...?
+PT: Pensando bem, eu nem combinei de encontrar com ela! S-se eu aparecer assim de repente, será que vou incomodar...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@31 fala id=3413 locutor=？？？ alinh=id
+JP: ……何をしているの、先輩
+EN: ???「...What are you doing, Senpai?」
+ES: 「...Qué está haciendo, Senpai?」
+PT: ......O que está fazendo, senpai?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 fala id=4012 locutor=京介 alinh=id
+JP: うぉっ！？　く、黒猫？　なんで……
+EN: Kyousuke「Whoa!? K-Kuroneko? Why are you here...」
+ES: 「Whoa!? K-Kuroneko? Por qué estás aquí...」
+PT: Uooh!? K-Kuroneko? Por que...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@40 fala id=3414 locutor=黒猫 alinh=id
+JP: ここは私の家なのだから、当たり前でしょう？
+EN: Kuroneko「This is my house after all. Why wouldn't I be here?」
+ES: 「Esta es mi casa, después de todo. Por qué no iba a estar＿aquí?」
+PT: Esta é a minha casa, não é óbvio?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 fala id=3415 locutor=黒猫 alinh=id
+JP: ……日向が、家の前で高坂くんが頭を抱えて唸ってる、なんて言うから飛んできたのだけれど……
+EN: Kuroneko「...Hinata was saying, Kousaka-kun was holding his＿head groaning about something in front of the＿house, so I came flying out...」
+PT: ......A Hinata veio dizer que o Kousaka-kun estava na frente de casa, com as mãos na cabeça, gemendo; por isso vim correndo...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@47 narracao alinh=seq
+JP: そういう黒猫の手には、なぜか救急箱が握られていた。……もしかして、俺病人扱い？
+EN: Kuroneko's hand was gripping onto a first aid kit＿for some reason... Did she think I was injured?
+PT: Por algum motivo, a Kuroneko estava com uma caixa de primeiros socorros na mão. ......Será que ela acha que eu tô doente?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@48 narracao alinh=seq
+JP: つーか、どんだけ唸ってたんだよ、俺……
+EN: I mean, just how loud was I groaning...?
+ES: Digo, qué tan fuerte estaba gimiendo...?
+PT: Aliás, quanto tempo eu fiquei gemendo, hein...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@54 fala id=3416 locutor=黒猫 alinh=id
+JP: それで、何か用？　私は今、魔女の窯にて錬金の真髄を極めようとしていたのだけれど
+EN: Kuroneko「So, what can I do for you? I was in the midst of＿mastering alchemy to retrieve some essence from＿my witch's cauldron.」
+PT: E então, o que deseja? Eu estava prestes a dominar a essência da alquimia no caldeirão da bruxa.
+NT: 魔女の窯にて錬金の真髄 = cozinhando (fala chuuni). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@55 fala id=4013 locutor=京介 alinh=id
+JP: あ、料理中だったか？　悪い
+EN: Kyousuke「Ah, were you in the middle of cooking? My bad.」
+ES: 「Ah, estabas en medio de cocinar? Mi culpa.」
+PT: Ah, você tava cozinhando? Foi mal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@57 fala id=3417 locutor=黒猫 alinh=id
+JP: ……
+EN: Kuroneko「...」
+ES: 「...」
+PT: ......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@58 fala id=4014 locutor=京介 alinh=id
+JP: ？　どうした？
+EN: Kyousuke「? What's the matter?」
+ES: 「? Qué pasa?」
+PT: ? Que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@64 fala id=3418 locutor=黒猫 alinh=id
+JP: な、なんでもないわ。それより、要件を聞きましょうか
+EN: Kuroneko「N-Nothing at all. Anyway, is there an important＿matter I should know about?」
+PT: N-nada. Mais importante, vamos ouvir o que você quer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@65 fala id=4015 locutor=京介 alinh=id
+JP: いや、実はさ――折角の夏なんだし、一緒にどこか行かないか？
+EN: Kyousuke「Well, actually, since it is summer, why don't we go＿somewhere together?」
+PT: É que, sabe — já que é verão, não quer sair comigo pra algum lugar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@67 fala id=3419 locutor=黒猫 alinh=id
+JP: ……え？
+EN: Kuroneko「...Eh?」
+ES: 「...Eh?」
+PT: ......Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@68 fala id=4016 locutor=京介 alinh=id
+JP: もう夏休みも残り少ないしさ。……その、俺たち付き合ってるんだし……
+EN: Kyousuke「Summer vacation's almost over, you know... I mean,＿we are dating, after all...」
+PT: As férias já estão acabando. ......E, bom, a gente tá namorando...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@70 fala id=3420 locutor=黒猫 alinh=id
+JP: そ、そうね。考えてあげても――いいわ
+EN: Kuroneko「I-Indeed. I can... consider it.」
+ES: 「I-Indudablemente. Puedo... considerarlo.」
+PT: C-certo. Posso — pensar no assunto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@71 fala id=4017 locutor=京介 alinh=id
+JP: ほ、本当か！？　んじゃ行きたいところとかある？
+EN: Kyousuke「R-Really? So is there somewhere you'd like to go?」
+ES: 「D-De verdad? Entonces hay algún lugar donde te gustaría＿ir?」
+PT: S-sério!? Então, tem algum lugar aonde você queira ir?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=3421 locutor=黒猫 alinh=id
+JP: そうね……丁度いいわ。私の予定、付き合ってもらえる？
+EN: Kuroneko「Yes... I had something in mind. Would you like to＿accompany me?」
+PT: Vejamos... vem a calhar. Você me acompanha num compromisso meu?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@78 fala id=4018 locutor=京介 alinh=id
+JP: 勿論！
+EN: Kyousuke「Of course!」
+ES: 「Por supuesto!」
+PT: Claro!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 fala id=3422 locutor=黒猫 alinh=id
+JP: それじゃあ、明後日。待ち合わせは私の家でいいかしら？
+EN: Kuroneko「Okay, the day after tomorrow then. Is it okay if we＿meet at my house?」
+PT: Então, depois de amanhã. Podemos nos encontrar na minha casa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 fala id=4019 locutor=京介 alinh=id
+JP: わかった
+EN: Kyousuke「Got it.」
+ES: 「Entendido.」
+PT: Fechado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 narracao alinh=seq
+JP: ――こうして、俺は黒猫と出掛けることになった。
+EN: --Thus, our date has been arranged.
+ES: --Y así, nuestra cita quedó arreglada.
+PT: — E assim, ficou combinado que eu ia sair com a Kuroneko.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 narracao alinh=seq
+JP: ふっ、見てろ？　俺はきっと、この夏を最高の思い出に変えてみせるぜ！！
+EN: Heh, just you wait and see. I will definitely create＿the best memories this summer!
+PT: Heh, podem esperar! Eu vou transformar este verão na melhor lembrança de todas!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@107 fala id=4020 locutor=京介 alinh=id
+JP: 暑い……
+EN: Kyousuke「It's hot...」
+ES: 「Hace calor...」
+PT: Que calor...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@108 narracao alinh=seq
+JP: 青い空に白い雲。そして目の前には広い海。＿――俺は黒猫と一緒に、近郊の海までやってきていた。
+EN: Above me, blue sky and white clouds. Before me,＿the wide ocean. Kuroneko and I came to the beach＿nearby.
+PT: Céu azul, nuvens brancas. E, à minha frente, o mar imenso. — Eu tinha vindo com a Kuroneko até uma praia aqui perto.
+NT: A quebra ＿ do JP não foi mantida (a frase cabe numa caixa). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@109 fala id=4021 locutor=京介 alinh=id
+JP: ……とはいえ、さすがに暑すぎんだろ
+EN: Kyousuke「...Seriously though, it's way too hot, isn't it?」
+ES: 「...En serio, hace demasiado calor, no?」
+PT: ......Mesmo assim, que calor exagerado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@110 fala id=3423 locutor=？？？ alinh=id
+JP: そうやって暑い暑いと言っていたら、余計に暑くなってしまうわよ？
+EN: ???「If you keep saying it's hot, don't you know it's going＿to get even hotter?」
+PT: Se ficar repetindo "que calor, que calor", vai sentir ainda mais calor, sabia?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@114 fala id=3424 locutor=黒猫 alinh=id
+JP: そ、そんなに見つめないで頂戴
+EN: Kuroneko「D-Don't stare at me like that.」
+ES: 「N-No me mires fijamente así.」
+PT: N-não fique me encarando tanto assim.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@115 fala id=4022 locutor=京介 alinh=id
+JP: あ、悪い
+EN: Kyousuke「Ah, sorry.」
+ES: 「Ah, perdón.」
+PT: Ah, foi mal.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@116 narracao alinh=seq
+JP: ここは海で、今は夏で――＿当然、黒猫は水着姿だった。
+EN: Since we're at the beach, and it's summer...＿naturally, Kuroneko was in a swimsuit.
+PT: Estamos na praia, é verão—então, claro, a Kuroneko estava de roupa de banho.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@126 fala id=3425 locutor=黒猫 alinh=id
+JP: まったく、そんなことではあなたの内に眠る『黒き獣』が目覚めるのはまだまだ先のことのようね
+EN: Kuroneko「Good grief, it looks like it'll be a long wait before＿you awaken the dormant black beast within you.」
+PT: Francamente, desse jeito, a "fera negra" adormecida dentro de você ainda vai demorar muito para despertar.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@127 fala id=4023 locutor=京介 alinh=id
+JP: 目覚めんでいい、そんなもの
+EN: Kyousuke「No need for something like that to wake up.」
+ES: 「No hay necesidad de que algo así despierte.」
+PT: Nem precisa despertar, isso aí.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@128 fala id=4024 locutor=京介 alinh=id
+JP: にしても……
+EN: Kyousuke「Still...」
+ES: 「Aun así...」
+PT: Mas, falando nisso...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@129 narracao alinh=seq
+JP: 黒猫は俺の視線を避けるように体育座りをしている。
+EN: In order to avoid my gaze, Kuroneko was sitting on＿the ground grasping her knees.
+PT: A Kuroneko está sentada abraçando os joelhos, como se fugisse do meu olhar.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@130 fala id=3426 locutor=黒猫 alinh=id
+JP: ……なにが言いたいのかしら？
+EN: Kuroneko「...Do you have something to say?」
+ES: 「...Tienes algo que decir?」
+PT: ......O que você quer dizer?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@131 fala id=4025 locutor=京介 alinh=id
+JP: いや、いつになったら、ちゃんと水着を見せてくれるのかなって
+EN: Kyousuke「Well, I'm just wondering when you're going to＿show me your swimsuit properly.」
+PT: Nada, só queria saber quando você vai me mostrar a roupa de banho direito.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@132 fala id=3427 locutor=黒猫 alinh=id
+JP: あ、え……
+EN: Kuroneko「Ah, erm...」
+ES: 「Ah, este...」
+PT: Ah, hã...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@133 fala id=3428 locutor=黒猫 alinh=id
+JP: ……いやらしい目で見ないで頂戴
+EN: Kuroneko「...Don't look at me with such dirty eyes.」
+ES: 「...No me mires con ojos tan sucios.」
+PT: ......Não me olhe com esses olhos maliciosos.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@134 fala id=4026 locutor=京介 alinh=id
+JP: いやほら！　海に来たら水着になるって、別に普通のことだろ？
+EN: Kyousuke「Well, hey! Isn't it normal to be in a swimsuit while at＿the beach?」
+PT: Ué, olha! Vir à praia e ficar de roupa de banho é normal, né?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@135 fala id=3429 locutor=黒猫 alinh=id
+JP: まったく。今日は潮干狩りに来ているのよ？
+EN: Kuroneko「Honestly... I came here to collect shellfish, you know.」
+ES: 「Honestamente... Vine aquí a recolectar mariscos, sabes.」
+PT: Francamente. Hoje viemos catar mariscos, sabia?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@136 fala id=3430 locutor=黒猫 alinh=id
+JP: わざわざ、水着になる必要はないでしょう
+EN: Kuroneko「There was no need for me to wear a swimsuit.」
+ES: 「No había necesidad de que usara traje de baño.」
+PT: Não há necessidade de ficar de roupa de banho.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@137 fala id=4027 locutor=京介 alinh=id
+JP: へいへい……
+EN: Kyousuke「Yeah, yeah...」
+ES: 「Sí, sí...」
+PT: Tá, tá...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@139 fala id=3431 locutor=黒猫 alinh=id
+JP: ……そんなに見たいの？
+EN: Kuroneko「...Do you wish to see it that badly?」
+ES: 「...Deseas verlo tanto así?」
+PT: ......Você quer ver tanto assim?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G4 — decisão de 07/11 (resolvida pela F13, IA; falta a confirmação do Mike); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@140 fala id=4028 locutor=京介 alinh=id
+JP: え……？
+EN: Kyousuke「Eh...?」
+ES: 「Eh...?」
+PT: Hã...?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@142 fala id=3432 locutor=黒猫 alinh=id
+JP: そんなに私の水着姿がみたいの、と聞いているのよ
+EN: Kuroneko「I'm asking you if you really wish to see me in a＿swimsuit.」
+PT: Estou perguntando se você quer tanto assim me ver de roupa de banho.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@143 fala id=4029 locutor=京介 alinh=id
+JP: そりゃ、まあ……
+EN: Kyousuke「Well, yeah...」
+ES: 「Bueno, sí...」
+PT: Bom, quero, né...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@144 fala id=3433 locutor=黒猫 alinh=id
+JP: し、仕方ないわね……
+EN: Kuroneko「I-I guess there's no helping it...」
+ES: 「S-Supongo que no hay remedio...」
+PT: E-então não tem jeito...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@148 fala id=3434 locutor=黒猫 alinh=id
+JP: ……変じゃ、ないかしら？
+EN: Kuroneko「...It's not weird, is it?」
+ES: 「...No es raro, cierto?」
+PT: ......Não está estranho?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@149 fala id=4030 locutor=京介 alinh=id
+JP: いや、すごく可愛い
+EN: Kyousuke「No, you look really cute.」
+ES: 「No, te ves realmente linda.」
+PT: Não, ficou muito fofa.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@150 fala id=3435 locutor=黒猫 alinh=id
+JP: ……そ、そう……？
+EN: Kuroneko「...R-Really...?」
+ES: 「...D-De verdad...?」
+PT: ......É-é mesmo...?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@151 narracao alinh=seq
+JP: あれ、今なんかいい雰囲気なんじゃね？
+EN: Oh, don't we have a pretty good atmosphere going＿on right now?
+PT: Ué, será que agora o clima tá bom?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@155 fala id=2974 locutor=日向 alinh=id
+JP: おーい、ルリ姉！　高坂くん！
+EN: Hinata「Hey~ Ruri-nee! Kousaka-kun!」
+ES: 「Hey~ Ruri-nee! Kousaka-kun!」
+PT: Ei, Ruri-nee! Kousaka-kun!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@156 fala id=4537 locutor=珠希 alinh=id
+JP: おーいっ
+EN: Tamaki「Hey~」
+ES: 「Hey~」
+PT: Eeei!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@157 narracao alinh=seq
+JP: とそこで、甘い雰囲気は即終了。
+EN: And with that, the sweet atmosphere ended＿instantly.
+PT: E aí, o clima romântico acabou na hora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@158 fala id=3436 locutor=黒猫 alinh=id
+JP: どうしたの？
+EN: Kuroneko「What's wrong?」
+ES: 「Qué pasa?」
+PT: O que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@159 narracao alinh=seq
+JP: 黒猫は恥じらう恋人から頼れるお姉ちゃんへと、軽やかにギアチェンジした。
+EN: Kuroneko easily shifted gears from an embarrassed＿girlfriend to a dependent elder sister.
+PT: A Kuroneko trocou de marcha com leveza: de namorada envergonhada para irmã mais velha confiável.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@160 fala id=4538 locutor=珠希 alinh=id
+JP: 姉さま、いっぱい採れました
+EN: Tamaki「Nee-sama, I've gathered a lot!」
+ES: 「Nee-sama, junté mucho!」
+PT: Nee-sama, peguei um monte.
+NT: 姉さま (Tamaki → Kuroneko) → 'Nee-sama'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@161 fala id=3437 locutor=黒猫 alinh=id
+JP: あら、よく頑張ったわね
+EN: Kuroneko「Oh my, you've done well, haven't you.」
+ES: 「Oh vaya, lo has hecho bien, no?」
+PT: Ora, você se esforçou muito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@162 fala id=2975 locutor=日向 alinh=id
+JP: にひひ、この調子だと、この海岸の貝を採り尽くすのも時間の問題かな
+EN: Hinata「Nihihi, at this rate, it's simply a matter of time＿before we collect all the shellfish on this beach.」
+PT: Nihihi, nesse ritmo, acabar com os mariscos desta praia é só questão de tempo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@163 fala id=4031 locutor=京介 alinh=id
+JP: さすがにそれはねーだろ……
+EN: Kyousuke「Of course, that would never happen...」
+ES: 「Por supuesto, eso nunca pasaría...」
+PT: Isso já é exagero...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@164 narracao alinh=seq
+JP: 言いながら、日向ちゃんが差し出したバケツを覗くと、中には結構な量のあさりが入っていた。
+EN: As I was saying that, I took a peek at the bucket＿Hinata-chan was holding, there were a decent＿amount of clams inside.
+PT: Dizendo isso, olhei dentro do balde que a Hinata-chan me mostrou, e tinha uma boa quantidade de vôngoles.
+NT: あさり = vôngole (amêijoa); 潮干狩り = catar mariscos na maré baixa. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@165 fala id=4032 locutor=京介 alinh=id
+JP: へえ、大したもんだな
+EN: Kyousuke「Oh-, that's quite a lot.」
+ES: 「Oh~, eso es bastante.」
+PT: Uau, mandaram bem.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@166 fala id=2976 locutor=日向 alinh=id
+JP: まあ、あたしたちの手にかかればざっとこんなもんよ！
+EN: Hinata「Well, that's expected if you leave it to us!」
+ES: 「Bueno, eso es lo esperado si nos lo dejas a nosotras!」
+PT: Bom, nas nossas mãos, é moleza!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@167 fala id=4539 locutor=珠希 alinh=id
+JP: おにぃちゃんは採れましたか？
+EN: Tamaki「Has Onii-chan found anything?」
+ES: 「Onii-chan ha encontrado algo?」
+PT: Onii-chan, você pegou algum?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@168 fala id=4033 locutor=京介 alinh=id
+JP: いや、それがなあ……
+EN: Kyousuke「Well, about that...」
+ES: 「Bueno, sobre eso...」
+PT: Bom, sabe como é...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@169 fala id=2977 locutor=日向 alinh=id
+JP: うわ、全然じゃん！　これじゃ、高坂くん今日はお昼抜きだね……
+EN: Hinata「Uwah, nothing at all?! Looks like you'll be going＿without lunch today, Kousaka-kun.」
+PT: Eita, nadinha! Assim, o Kousaka-kun fica sem almoço hoje...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@170 fala id=3438 locutor=黒猫 alinh=id
+JP: 折角、腕によりをかけて作ってきたのだけれど……
+EN: Kuroneko「I spent a lot of time and effort to prepare it, but...」
+ES: 「Pasé mucho tiempo y esfuerzo preparándolo, pero...」
+PT: E eu, que caprichei no almoço...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@171 fala id=4034 locutor=京介 alinh=id
+JP: なにぃ！？
+EN: Kyousuke「What!?」
+ES: 「Qué!?」
+PT: Quêêê!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@172 fala id=3439 locutor=黒猫 alinh=id
+JP: 働かざるもの食うべからず、よ
+EN: Kuroneko「If man will not work, he shall not eat.」
+ES: 「Si el hombre no trabaja, no comerá.」
+PT: Quem não trabalha não come.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@173 fala id=4035 locutor=京介 alinh=id
+JP: 待て待て、いまから俺の本当の実力を見せてやるから、ちょっと待ってろ！
+EN: Kyousuke「Wait, wait! I'll show you what I'm really made of!＿Look forward to it!」
+PT: Espera, espera, agora eu vou mostrar do que eu sou capaz de verdade, aguenta aí!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@174 fala id=3440 locutor=黒猫 alinh=id
+JP: はいはい、期待しているわよ
+EN: Kuroneko「Yes yes, I'm counting on you.」
+ES: 「Sí, sí, cuento contigo.」
+PT: Tá, tá, estou contando com você.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@175 fala id=2978 locutor=日向 alinh=id
+JP: うわっ、高坂くんもうすっかりルリ姉に胃袋握られちゃってるねえ……
+EN: Hinata「Uwah, Kousaka-kun has fallen completely into＿Ruri-nee's hands, just by getting through to his＿stomach...」
+PT: Eita, a Ruri-nee já conquistou o Kousaka-kun pelo estômago de vez...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@176 fala id=4036 locutor=京介 alinh=id
+JP: ほっとけ。大体、お前だって似たようなもんだろ？
+EN: Kyousuke「Leave me alone. Aren't you girls pretty much the＿same?」
+PT: Não é da sua conta. Aliás, você não é igualzinha?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@177 fala id=2979 locutor=日向 alinh=id
+JP: まあ、そうなんだけどね～
+EN: Hinata「Well, that's just how it is~」
+ES: 「Bueno, así son simplemente las cosas~」
+PT: Bom, isso é verdade~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@178 fala id=4540 locutor=珠希 alinh=id
+JP: 姉さまのお料理、とってもおいしいですから
+EN: Tamaki「It's because Nee-sama's cooking is really delicious.」
+ES: 「Es porque la comida de Nee-sama es realmente deliciosa.」
+PT: É que a comida da Nee-sama é muito gostosa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@180 fala id=2980 locutor=日向 alinh=id
+JP: ねえねえ、それよりさぁ～
+EN: Hinata「Hey, more importantly~」
+ES: 「Oigan, más importante~」
+PT: Ei, ei, mais importante~
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@181 fala id=4037 locutor=京介 alinh=id
+JP: ん？
+EN: Kyousuke「Hm?」
+ES: 「Hm?」
+PT: Hm?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@182 fala id=2981 locutor=日向 alinh=id
+JP: どう、この水着！　あまりの色っぽさに高坂くんも悩殺メロメロなんじゃない？
+EN: Hinata「How's my swimsuit?! I bet Kousaka-kun's＿completely enchanted by my sexiness?」
+PT: E aí, o que achou do meu biquíni?! Aposto que o Kousaka-kun ficou completamente hipnotizado com a minha sensualidade, né?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@184 fala id=4038 locutor=京介 alinh=id
+JP: いや、黒猫のほうが断然可愛い
+EN: Kyousuke「No, Kuroneko's swimsuit is definitely cuter.」
+ES: 「No, el traje de baño de Kuroneko es definitivamente más＿lindo.」
+PT: Não, a Kuroneko é muito mais fofa.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@185 fala id=3441 locutor=黒猫 alinh=id
+JP: ……っ
+EN: Kuroneko「...」
+ES: 「...」
+PT: ......!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@186 fala id=2982 locutor=日向 alinh=id
+JP: ここでノロケきた！　その判断は絶対カノジョ補正込みでしょ！？
+EN: Hinata「You're bragging about her! That's only because＿she's your girlfriend, right!?」
+PT: Lá vem ele se derretendo pela namorada! Essa avaliação tem bônus de namorada, com certeza, né!?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@187 fala id=4039 locutor=京介 alinh=id
+JP: そんなことないって
+EN: Kyousuke「It's nothing like that.」
+ES: 「No es nada de eso.」
+PT: Que nada.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@189 fala id=4040 locutor=京介 alinh=id
+JP: は？　なに言ってんの？
+EN: Kyousuke「Huh? What are you even saying?」
+ES: 「Eh? De qué estás hablando?」
+PT: Hã? Do que você tá falando?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@190 fala id=2983 locutor=日向 alinh=id
+JP: ちょっ！？　可愛い義妹のご機嫌を取ろうとか考えないの！？
+EN: Hinata「Wait!? Haven't you considered buttering up to your＿lovely sister-in-law?」
+PT: Ei!? Você não pensa em agradar a sua cunhadinha fofa!?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@191 fala id=4041 locutor=京介 alinh=id
+JP: いやいや、ないから。黒猫にならともかく……
+EN: Kyousuke「No no, not at all. It pales in comparison to Kuroneko...」
+ES: 「No, no, para nada. Ella no se compara con Kuroneko...」
+PT: Não, não, nada disso. Se fosse a Kuroneko, até vai...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@192 fala id=3442 locutor=黒猫 alinh=id
+JP: ククク……その男の魂は、そのひと欠片まで私のものなのよ
+EN: Kuroneko「Kukuku... This man's soul is fully in my grasp, down＿to the last shred.」
+PT: Kukuku... A alma desse homem é minha, até o último fragmento.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@193 fala id=2984 locutor=日向 alinh=id
+JP: くっ、この熱々バカップル！　ルリ姉だって、あたしとバストサイズ一緒のくせに……
+EN: Hinata「Guh, this lovey-dovey couple! Even though Ruri-nee＿has the same bust size as me...」
+PT: Argh, esse casalzinho meloso! Mesmo a Ruri-nee tendo o mesmo tamanho de busto que eu...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@194 fala id=4042 locutor=京介 alinh=id
+JP: なんだと……？
+EN: Kyousuke「What did you say...?」
+ES: 「Qué dijiste...?」
+PT: O que disse...?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@195 narracao alinh=seq
+JP: 黒猫と日向ちゃんの胸の大きさが同じ？＿待て待て待て、見たところ日向ちゃんのサイズは歳相応なわけで……つまり？　え？
+EN: Kuroneko and Hinata-chan have the same bust＿size? Wait, wait, wait, assuming Hinata-chan's are＿normal for her age, that means... eh?
+PT: A Kuroneko e a Hinata-chan têm o mesmo tamanho de seios? Espera, espera, espera... considerando que o tamanho da Hinata-chan é normal para a idade dela... então isso significa...? Hein?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@196 fala id=3443 locutor=黒猫 alinh=id
+JP: ふ、ふふふ……なにを言うかと思えば、とんだ妄言を……
+EN: Kuroneko「Fu, fufufu... I was wondering what you were going＿to say, to think they were such nonsense...」
+PT: Fu, fufufu... E eu me perguntando o que ia dizer... que disparate.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@197 fala id=2985 locutor=日向 alinh=id
+JP: 妄言？　いいや違うねっ！　ルリ姉が彼氏の前で水着を見せたがらないのも、その辺に理由が……
+EN: Hinata「Nonsense? Oh no, you're so wrong! Since you won't＿show your swimsuit to your boyfriend, the reason＿has to be...」
+PT: Bobagem? Nada disso! Ruri-nee não querer aparecer de roupa de banho pro namorado também tem a ver com isso......
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Codex; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@202 fala id=2986 locutor=日向 alinh=id
+JP: いったぁ！？　今本気で殴ったでしょ！？
+EN: Hinata「Ouch!? You really just hit me?!」
+ES: 「Auch!? Realmente acabas de golpearme?!」
+PT: Aiii!? Você me bateu pra valer agora, não foi!?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@203 fala id=3444 locutor=黒猫 alinh=id
+JP: あ、あなたが馬鹿なことばっかり言うからでしょう
+EN: Kuroneko「I-It's because you were saying nothing but absurd＿things.」
+PT: É-é porque você só fala besteira.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@204 fala id=2987 locutor=日向 alinh=id
+JP: だったら、どーしてそんなに顔が真っ赤なのか言ってみ？　ほら言ってみっ！
+EN: Hinata「Yeah? Then tell me why you're blushing so much!＿Well? Try saying it!」
+PT: Então explica por que tá com a cara tão vermelha? Vai, explica!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@205 fala id=3445 locutor=黒猫 alinh=id
+JP: ……
+EN: Kuroneko「...」
+ES: 「...」
+PT: ......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@206 fala id=2988 locutor=日向 alinh=id
+JP: ひゃぁ！？
+EN: Hinata「Hyaa!?」
+ES: 「Hyaa!?」
+PT: Hyaa!?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@207 fala id=3446 locutor=黒猫 alinh=id
+JP: ふ……ククク……ごめんなさい、先輩？　少し席を外させていただくわ……
+EN: Kuroneko「Fu... kukuku... I'm sorry, Senpai. I have to excuse＿myself for a while...」
+PT: Fu... kukuku... Com licença, senpai. Vou me ausentar um pouco...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@208 fala id=4043 locutor=京介 alinh=id
+JP: あ、ああ……
+EN: Kyousuke「O-Okay...」
+ES: 「D-Dale...」
+PT: T-tá...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@209 fala id=3447 locutor=黒猫 alinh=id
+JP: さあ、日向。あなたは、一から教育をし直さなければならないようね……
+EN: Kuroneko「Come now, Hinata. It seems like some rehabilitation＿is in order...」
+PT: Vamos, Hinata. Parece que você precisa ser reeducada do zero...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@210 fala id=2989 locutor=日向 alinh=id
+JP: いーやーっ！？
+EN: Hinata「N-ooooooo--!?」
+ES: 「N-Noooooo--!?」
+PT: Nãããão!?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@217 narracao alinh=seq
+JP: こうして日向ちゃんは、黒猫に連れられて遠くの方へ行ってしまった……。＿ドナドナド～ナ～ド～ナ～。
+EN: Just like that, Hinata-chan was taken to a distant＿place by Kuroneko... Farewell.
+PT: E assim, a Hinata-chan foi levada pela Kuroneko para bem longe...＿Donna, donna, donna~, donna~.
+NT: ドナドナ: canção 'Donna Donna' (o bezerro levado na carroça); 合掌 = 'que descanse em paz' (exagero cômico). | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@218 narracao alinh=seq
+JP: 荷馬車に乗せられた小牛よろしく、黒猫に引き摺られていく日向ちゃん。＿──とりあえず、頑張れ。合掌。
+EN: Like a calf loaded onto a wagon, Hinata-chan got＿dragged away by Kuroneko. Well, hang in there. I'll＿pray for you.
+PT: Arrastada pela Kuroneko, igual ao bezerrinho na carroça da canção.＿— Força aí. Que descanse em paz.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@219 fala id=4044 locutor=京介 alinh=id
+JP: ……本当に大丈夫か、あれ
+EN: Kyousuke「...Are you really okay with this?」
+ES: 「...Realmente estás bien con esto?」
+PT: ......Será que aquilo tá tudo bem mesmo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@225 fala id=4541 locutor=珠希 alinh=id
+JP: ？　どうかしたんですか、おにぃちゃん？
+EN: Tamaki「? Is something wrong, Onii-chan?」
+ES: 「? Pasa algo, Onii-chan?」
+PT: ? Aconteceu alguma coisa, Onii-chan?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@226 fala id=4045 locutor=京介 alinh=id
+JP: いや、なんでもねぇ。黒猫たちが戻ってくるまでに、バケツを一杯にしておこうぜ
+EN: Kyousuke「No, it's nothing. Let's fill up your bucket before they＿come back.」
+PT: Não, nada. Vamos encher o balde até a Kuroneko e a Hinata voltarem.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@227 fala id=4542 locutor=珠希 alinh=id
+JP: はいっ
+EN: Tamaki「Okay!」
+ES: 「Okay!」
+PT: Sim!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@228 narracao alinh=seq
+JP: 珠希ちゃんと一緒に潮干狩りを続けつつ、俺はぼんやりとこの夏の出来事を思い起こしていた。
+EN: As I continued the shellfish gathering with＿Tamaki-chan, I faintly recalled the things that＿happened during the summer.
+PT: Enquanto continuava catando mariscos com a Tamaki-chan, eu relembrava distraído o que tinha acontecido neste verão.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@229 narracao alinh=seq
+JP: 思えば、色々あったなあ……。
+EN: You know, a lot of things did happen...
+ES: Sabes, pasaron un montón de cosas...
+PT: Pensando bem, aconteceu muita coisa...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@242 narracao alinh=seq
+JP: 根を詰めすぎて倒れた黒猫を抱えて、保健室まで走ったり。
+EN: Carrying the overworked and unconscious＿Kuroneko, hurrying to the school infirmary.
+PT: Carreguei a Kuroneko até a enfermaria quando ela desmaiou de tanto se esforçar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@246 narracao alinh=seq
+JP: 同人誌を作るのを手伝うために、黒猫の家に行ったり。
+EN: Helping out with her doujin, going to Kuroneko's＿house.
+PT: Fui à casa da Kuroneko para ajudar a fazer um doujinshi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@250 narracao alinh=seq
+JP: そういえば、日向ちゃんや珠希ちゃんたちと初めて顔を合わせたのも、その頃だったっけ。
+EN: Which reminds me, that was also the first time I＿met Hinata-chan and Tamaki-chan.
+PT: Por falar nisso, foi mais ou menos nessa época que conheci a Hinata-chan e a Tamaki-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@254 fala id=3448 locutor=黒猫 alinh=id
+JP: これは、解呪の儀式。そして、新たなる呪い
+EN: Kuroneko「This is a ritual to break the curse. And now I'll＿make a new one.」
+PT: Isto é um ritual de quebra de maldição. E uma nova maldição.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@255 narracao alinh=seq
+JP: そして――俺と黒猫は、恋人になった。
+EN: After that, Kuroneko and I became lovers.
+ES: Después de eso, Kuroneko y yo nos convertimos en amantes.
+PT: E então — eu e a Kuroneko viramos namorados.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@259 fala id=3449 locutor=黒猫 alinh=id
+JP: そこでしおらしく、『《お義姉ちゃん：おねえちゃん》』と呼んでくれれば、私がこの台詞を言うことができたのに……残念だわ
+EN: Kuroneko「If only you were to call me "onee-sama" obediently,＿I would be able to say that phrase... what a pity.」
+PT: Se você me chamasse de "mana cunhada" bem comportadinha, eu poderia dizer esta frase... que pena.
+NT: 《お義姉ちゃん：おねえちゃん》 → 'mana cunhada'; 《義妹：いもうと》 → 'cunhadinha' (GLOSSARIO §2); a Kuroneko provoca a Kirino (flashback). | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@260 fala id=3450 locutor=黒猫 alinh=id
+JP: 『私の《義妹：いもうと》がこんなに可愛いわけがない』って
+EN: Kuroneko「It's 'My Little Sister Can't Be This Cute'.」
+ES: 「Es 'Mi Hermanita No Puede Ser Tan Linda'.」
+PT: "Não tem como minha cunhadinha ser tão fofa assim."
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@272 fala id=4046 locutor=京介 alinh=id
+JP: そういえば桐乃のやつ、まだ怒ってるかなー
+EN: Kyousuke「Oh yeah, I wonder if Kirino is still mad?」
+ES: 「Oh cierto, me pregunto si Kirino sigue enojada?」
+PT: Por falar nisso, será que a Kirino ainda tá brava?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@273 fala id=4543 locutor=珠希 alinh=id
+JP: ……？
+EN: Tamaki「...?」
+ES: 「...?」
+PT: ......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@274 narracao alinh=seq
+JP: 桐乃のやつはなんだかんだで黒猫のことが大好きだし、そうひどいことにはならねえだろ。
+EN: Kirino doesn't show it, but since she likes Kuroneko＿so much, she'll probably get over it.
+PT: No fim das contas, a Kirino adora a Kuroneko, então não deve dar em nada tão grave.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@275 narracao alinh=seq
+JP: それよりも、今一番大事なのは俺と黒猫とのことだ。
+EN: That aside, the most important thing now concerns＿me and Kuroneko.
+PT: Mais importante agora é a minha relação com a Kuroneko.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@276 narracao alinh=seq
+JP: ……せっかく恋人同士になったってのに、全然進展してねぇ。
+EN: ...Even though we've gone through so much trouble＿to become a couple, things haven't progressed at＿all.
+PT: ......A gente virou namorado e namorada, e não avançou nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@277 narracao alinh=seq
+JP: まあ、俺も初めて女の子と付き合うことになって、舞い上がってたところもあるしな。でも……。
+EN: Well, this is my first time dating a girl, I should be＿ecstatic. However...
+PT: Bom, é a primeira vez que eu namoro uma garota, e eu fiquei meio nas nuvens. Mas...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@278 narracao alinh=seq
+JP: いまだに手も繋げてないっていうのはなあ……。
+EN: Even now, we still don't even hold hands at all...
+ES: Incluso ahora, todavía ni siquiera nos tomamos de la mano...
+PT: não ter conseguido nem dar a mão até agora...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@306 fala id=4047 locutor=京介 alinh=id
+JP: 黒猫はまだ着替えてるのか？
+EN: Kyousuke「Kuroneko's not done changing yet?」
+ES: 「Kuroneko aún no termina de cambiarse?」
+PT: A Kuroneko ainda tá se trocando?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@308 fala id=2990 locutor=日向 alinh=id
+JP: まあまあ、女の子の身だしなみには時間がかかるもんだよ？
+EN: Hinata「Now now, girls do take time to change, you know?」
+ES: 「Vaya, vaya, las chicas sí se toman su tiempo＿para cambiarse, sabes?」
+PT: Calma, calma, menina leva tempo pra se arrumar, sabia?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@309 fala id=4048 locutor=京介 alinh=id
+JP: どっかの誰かはずいぶん早く出てきたけどな
+EN: Kyousuke「But a certain someone came out pretty fast, huh?」
+ES: 「Pero una cierta persona salió bastante rápido, no?」
+PT: Certa pessoa saiu bem rapidinho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@311 fala id=2991 locutor=日向 alinh=id
+JP: 高坂くん、乙女に対する配慮とかないの……？
+EN: Hinata「Kousaka-kun, don't you have any consideration for a＿maiden?」
+PT: Kousaka-kun, você não tem consideração nenhuma com as donzelas...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@312 fala id=4049 locutor=京介 alinh=id
+JP: なぁ。……そんなことより、ちょっと聞いてみたいことがあるんだけどさ
+EN: Kyousuke「Hey. Putting that aside, I have a question to ask.」
+ES: 「Oye. Dejando eso de lado, tengo una pregunta que hacer.」
+PT: Sei. ......Mais importante, tem uma coisa que eu queria perguntar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@318 fala id=2992 locutor=日向 alinh=id
+JP: そんなこと！？　ま、まあいいや。それで、聞きたいことって？
+EN: Hinata「That aside?! W-Well, whatever. Ask away?」
+ES: 「Dejando eso de lado?! B-Bueno,＿da igual. Pregunta nomás?」
+PT: "Mais importante"!? B-bom, tanto faz. E o que você quer perguntar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@319 fala id=4050 locutor=京介 alinh=id
+JP: いや、大したことじゃないんだけどさ。黒猫っていつからああなの？　あの格好とか
+EN: Kyousuke「It's nothing serious, but when did Kuroneko... you＿know... start acting like that? Like her outfit and＿such?」
+PT: Não é nada demais. Desde quando a Kuroneko é daquele jeito? Aquelas roupas e tal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@325 fala id=4544 locutor=珠希 alinh=id
+JP: 姉さまがたましいの真名にかくせい？　されたのは、最近のことです
+EN: Tamaki「Nee-sama's spiritual awakening? That happened＿recently.」
+PT: Faz pouco tempo que a Nee-sama despertou para o nome verdadeiro da alma?
+NT: Tamaki: 'despertar para o nome verdadeiro da alma' (repete a fala chuuni da irmã, com ？ de dúvida). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@328 fala id=2993 locutor=日向 alinh=id
+JP: ……数年前くらい、かな。でも、いきなりどうして？
+EN: Hinata「...A few years ago, I think. But, why this out of the＿blue?」
+PT: ......Uns anos atrás, acho. Mas por que assim de repente?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@329 fala id=4051 locutor=京介 alinh=id
+JP: いや、まあ……
+EN: Kyousuke「Well, um...」
+ES: 「Bueno, em...」
+PT: Bom, é que...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@330 narracao alinh=seq
+JP: 今日の水着みたいに、黒猫が普通の格好をするところも見てみたいなー＿……なんてね。
+EN: Just like seeing her in a swimsuit, I also want to see＿her dressed up normally... stuff like that.
+PT: Eu queria ver a Kuroneko usando roupa normal também, como hoje.＿......Brincadeira.
+NT: Claude: revisada e integrada 2026-11-04 | A6 06/12 (importação oficial): alteração editorial F13 K13 (troca condicionada) | L5 lote B (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@331 narracao alinh=seq
+JP: まあ、ゴスロリの黒猫ももちろん可愛いんだけどさ！
+EN: I mean, Gothic Lolita-style Kuroneko is cute too!
+ES: Digo, la Kuroneko estilo Gothic Lolita también es linda!
+PT: Bom, a Kuroneko de gothic lolita também é fofa, claro!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@333 fala id=2994 locutor=日向 alinh=id
+JP: あ、もしかしてケッコンしたあとのこと考えてるー？
+EN: Hinata「Ah, so you're thinking about what happens after the＿wedding?」
+PT: Ah, será que você tá pensando em depois do casamento?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@335 fala id=4052 locutor=京介 alinh=id
+JP: ぶっ！？　いきなりなに言ってんの！？
+EN: Kyousuke「Pfft?! What are you saying, all of a sudden!?」
+ES: 「Pfft?! Qué estás diciendo, de repente!?」
+PT: Pfff!? Que história é essa do nada!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@336 narracao alinh=seq
+JP: まあ、そっちの方の心配も当然ある。＿もしもこのままなんの進展もなく、黒猫の厨二病が悪化でもしたら……。
+EN: Well, naturally, I'm also concerned about that. If＿there's no development and Kuroneko's chuunibyou＿takes a turn for the worse...
+PT: Bom, essa preocupação também existe, claro.＿Se continuar assim, sem avançar nada, e o chuuni da Kuroneko piorar...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@358 fala id=3451 locutor=黒猫 alinh=id
+JP: 我は復讐の天使『闇猫』……闇に心を蝕まれた忌むべき存在
+EN: Kuroneko「I am the Angel of Vengeance "Yamineko"... an＿abominable existence whose heart has been＿devoured by darkness.」
+PT: Eu sou o anjo da vingança, "Yamineko"... um ser abominável cujo coração foi corroído pelas trevas.
+NT: 闇猫 = 'Yamineko' (GLOSSARIO §2); imaginação do Kyousuke (@336–@395). | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@359 narracao alinh=seq
+JP: その上、フェイトさん辺りにそそのかされて――
+EN: On top of that, if she gets tempted by Fate-san...
+ES: Encima de eso, si es tentada por Fate-san...
+PT: E, ainda por cima, instigada pela Fate-san ou alguém assim—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@365 fala id=3452 locutor=黒猫 alinh=id
+JP: 小説で賞を取るために、ネタ出しに行ってくるわ
+EN: Kuroneko「In order to win the short story award, I shall be＿going out to gather material.」
+PT: Para ganhar um prêmio com o meu romance, vou buscar ideias.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@366 fala id=4053 locutor=京介 alinh=id
+JP: 行くって、どこに？
+EN: Kyousuke「Where are you going?」
+ES: 「A dónde vas?」
+PT: Buscar onde?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@372 fala id=3453 locutor=黒猫 alinh=id
+JP: ……パチスロ
+EN: Kuroneko「...A pachinko parlor.」
+ES: 「...Una sala de pachinko.」
+PT: ......No caça-níquel.
+NT: パチスロ = caça-níquel de pachinko. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@373 fala id=2968 locutor=フェイト alinh=id
+JP: さあ、行きましょう！　黒猫さん！
+EN: Fate「Let us be off! Kuroneko-san!」
+ES: 「Marchémonos! Kuroneko-san!」
+PT: Vamos lá! Kuroneko-san!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@395 narracao alinh=seq
+JP: ……ありそうで困る。
+EN: ...Things might get troublesome.
+ES: ...Esto podría ponerse problemático.
+PT: ......O pior é que é bem capaz.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@397 fala id=2995 locutor=日向 alinh=id
+JP: どうしたの、高坂くん？　顔色すげー悪いよ？
+EN: Hinata「What's wrong, Kousaka-kun? You don't look so good.」
+ES: 「Qué pasa, Kousaka-kun? No te ves muy bien.」
+PT: O que foi, Kousaka-kun? Você tá com uma cara péssima.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@398 fala id=4054 locutor=京介 alinh=id
+JP: ああいや、なんでもない
+EN: Kyousuke「A-Ah, it's nothing.」
+ES: 「A-Ah, no es nada.」
+PT: Ah, não, não é nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@405 narracao alinh=seq
+JP: ともかく、そんな最悪の結末を迎えないためにも、行動を起こすべきだろう。
+EN: Anyway, in order to avoid the worst possible＿outcome, I should make my move.
+PT: Enfim, para não ter um final horrível desses, eu devia tomar uma atitude.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@411 fala id=3454 locutor=黒猫 alinh=id
+JP: お待たせ。……どうしたの？
+EN: Kuroneko「Sorry for the wait... What's wrong?」
+ES: 「Perdón por la espera... Qué pasa?」
+PT: Desculpe a demora. ......O que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

@@ -1,0 +1,707 @@
+# CENA _DSAO_0030A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 絶体絶命＝正念場
+EN: Driven Into a Corner, Do or Die
+ES: Acorralado, Todo O Nada
+PT: Beco sem saída, hora da verdade
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@10 narracao alinh=seq
+JP: ……う、うう……。
+EN: ...U-Ugh...
+ES: ...U-Ugh...
+PT: ......U-uh...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@11 fala id=6203 locutor=京介 alinh=id
+JP: ……ど、どうなったんだ……？
+EN: Kyousuke「...W-What happened...?」
+ES: 「...Q-Qué pasó...?」
+PT: ......O-o que aconteceu...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@12 fala id=4663 locutor=香織 alinh=id
+JP: フッフッフッフッ……
+EN: Kaori「Hahahaha...」
+ES: 「Hahahaha...」
+PT: Hehehehehe...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@23 fala id=4664 locutor=香織 alinh=id
+JP: ――気が付いたようだな
+EN: Kaori「Looks like you're awake.」
+ES: 「Parece que despertaste.」
+PT: —Parece que acordou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=6204 locutor=京介 alinh=id
+JP: あ、あんた……
+EN: Kyousuke「Y-You...」
+ES: 「Y-Tú...」
+PT: V-você...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@25 narracao alinh=seq
+JP: 勢いよく立ち上がろうとしたが――
+EN: I tried to stand, but...
+ES: Intenté ponerme de pie, pero...
+PT: Tentei me levantar com tudo, mas—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=6205 locutor=京介 alinh=id
+JP: 俺、縛られてる！？
+EN: Kyousuke「I'm tied up!?」
+ES: 「Estoy atado!?」
+PT: eu tô amarrado!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 fala id=4665 locutor=香織 alinh=id
+JP: 応、逃げられては困るからな
+EN: Kaori「Yeah, can't have you running away on me.」
+ES: 「Sí, no puedo dejarte escapar.」
+PT: É, seria um problema se você fugisse.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 narracao alinh=seq
+JP: マジか……！？
+EN: You for real...!?
+ES: En serio...!?
+PT: Sério...!?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@35 fala id=6206 locutor=京介 alinh=id
+JP: こ、この誘拐犯！　通報しますよ！
+EN: Kyousuke「Y-You kidnapper! I'll report you to the police!」
+ES: 「Y-Secuestradora! Te reportaré a la policía!」
+PT: S-sua sequestradora! Vou chamar a polícia!
+NT: 'Vou chamar a polícia' = bordão da Ayase (GLOSSARIO §4). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 narracao alinh=seq
+JP: つい、あやせの真似をしてしまったぜ。
+EN: Unintentionally... I did an Ayase impression.
+ES: Sin querer... hice una imitación de Ayase.
+PT: Sem querer, imitei a Ayase.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 fala id=4666 locutor=香織 alinh=id
+JP: 用が済んだら解放してやる。……たぶん
+EN: Kaori「I'll free you when we're done with business...＿probably.」
+PT: Quando eu terminar o que quero, te solto. ......Acho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@39 fala id=6207 locutor=京介 alinh=id
+JP: 『たぶん』て
+EN: Kyousuke「Whad'ya mean, "probably"?」
+ES: 「Qué se supone que significa, “probablemente”?」
+PT: "Acho"?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 narracao alinh=seq
+JP: 解放しないかもしれないってこと？　まったく安心できねーんだけど。
+EN: So she might not let me go? That's unsettling.
+ES: Así que quizás no me dejará ir? Eso es inquietante.
+PT: Quer dizer que talvez não me solte? Isso não me tranquiliza nem um pouco.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@41 fala id=6208 locutor=京介 alinh=id
+JP: 俺に、何の用があるってんだ
+EN: Kyousuke「You said you have some business with me?」
+ES: 「Dijiste que tienes algún asunto conmigo?」
+PT: O que você quer comigo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=4667 locutor=香織 alinh=id
+JP: おまえと話をしたかった。二人だけでな
+EN: Kaori「I wanted to talk to you, just the two of us.」
+ES: 「Quería hablar contigo, a solas.」
+PT: Queria conversar com você. Só nós dois.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@44 fala id=6209 locutor=京介 alinh=id
+JP: それならそうと言ってくれりゃいいのに
+EN: Kyousuke「Then why didn't you just ask?」
+ES: 「Entonces por qué simplemente no lo pediste?」
+PT: Se era isso, era só falar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 fala id=6210 locutor=京介 alinh=id
+JP: 何もこんなことをする必要ねーでしょうが
+EN: Kyousuke「There is no need for this.」
+ES: 「No hay necesidad de esto.」
+PT: Não precisava fazer nada disso, poxa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 fala id=6211 locutor=京介 alinh=id
+JP: ほどいてくださいよ
+EN: Kyousuke「Please untie me.」
+ES: 「Por favor desátame.」
+PT: Me desamarra, vai.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@48 fala id=4668 locutor=香織 alinh=id
+JP: 嫌だ
+EN: Kaori「No.」
+ES: 「No.」
+PT: Não.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@49 fala id=6212 locutor=京介 alinh=id
+JP: 即答！？
+EN: Kyousuke「Shot down that fast!?」
+ES: 「Derribado así de rápido!?」
+PT: Na lata!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@51 fala id=4669 locutor=香織 alinh=id
+JP: おまえはまだ状況がわかっていないようだな
+EN: Kaori「It seems you don't quite grasp the situation yet.」
+ES: 「Parece que todavía no comprendes bien la situación.」
+PT: Parece que você ainda não entendeu a situação.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@55 fala id=4670 locutor=香織 alinh=id
+JP: よし、言い換えよう
+EN: Kaori「Kay, I'll put it in another way.」
+ES: 「Kay, lo diré de otra manera.」
+PT: Certo, vou dizer de outro jeito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=4671 locutor=香織 alinh=id
+JP: おまえと話をしたかった。圧倒的に私優位の状況で
+EN: Kaori「I wanted to talk to you. In a situation where I had＿an overwhelming advantage.」
+PT: Queria conversar com você. Numa situação de vantagem esmagadora pra mim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 fala id=6213 locutor=京介 alinh=id
+JP: 正直者っすね！
+EN: Kyousuke「You're really honest!」
+ES: 「Eres realmente honesta!」
+PT: Que sincera!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@64 fala id=4672 locutor=香織 alinh=id
+JP: ふふ、よく言われる
+EN: Kaori「Haha, I get that often.」
+ES: 「Haha, eso lo escucho seguido.」
+PT: Hehe, me dizem muito isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@65 fala id=6214 locutor=京介 alinh=id
+JP: 嫌味だよクソ！
+EN: Kyousuke「I was being sarcastic, damnit!」
+ES: 「Estaba siendo sarcástico, maldición!」
+PT: Foi ironia, droga!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@71 fala id=4673 locutor=香織 alinh=id
+JP: なかなかいいツッコミをするじゃないか。殺してしまうのが惜しいな
+EN: Kaori「You make some great remarks. What a shame to＿kill someone like you.」
+PT: Até que você dá umas boas cortadas. Seria uma pena te matar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@72 fala id=6215 locutor=京介 alinh=id
+JP: え！？　俺、これから殺されんの！？
+EN: Kyousuke「Eh!? You're gonna kill me!?」
+ES: 「Eh!? Me vas a matar!?」
+PT: Hã!? Eu vou ser morto agora!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@74 fala id=4674 locutor=香織 alinh=id
+JP: 一度言ってみたかったんだ
+EN: Kaori「I just wanted to say that once in my life.」
+ES: 「Solo quería decir eso una vez en mi vida.」
+PT: Sempre quis dizer isso uma vez.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 fala id=6216 locutor=京介 alinh=id
+JP: シャレになってねえ！
+EN: Kyousuke「That's totally not a joke!」
+ES: 「Eso totalmente no es una broma!」
+PT: Isso não tem graça!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 narracao alinh=seq
+JP: 悪党台詞が似合い過ぎるんだよ！
+EN: Way too much of a villain's line!
+ES: Demasiada línea de villano!
+PT: Fala de vilão combina demais com ela!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=6217 locutor=京介 alinh=id
+JP: さっさと本題に入ってくれ。七時までに帰らないと、メシ抜きにされちまうんでね
+EN: Kyousuke「Just get to the point. If I don't get home by seven, I＿won't get dinner.」
+PT: Vai direto ao assunto. Se eu não voltar até as sete, fico sem janta.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@79 fala id=4675 locutor=香織 alinh=id
+JP: …………おまえ、なんでそんなに場馴れしているんだ？
+EN: Kaori「...What, so you're used to situations like these?」
+ES: 「...Qué, así que estás acostumbrado a situaciones como＿estas?」
+PT: ............Por que você tá tão à vontade com isso?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 fala id=4676 locutor=香織 alinh=id
+JP: 見た目のわりに修羅場を潜ってきているのか？
+EN: Kaori「You appear to be normal, but you've probably＿been in the line of fire often, huh?」
+PT: Já passou por muita encrenca, apesar da cara?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@82 fala id=6218 locutor=京介 alinh=id
+JP: ……いや、どうなんだろう
+EN: Kyousuke「...Well, I don't really know how to explain it.」
+ES: 「...Bueno, realmente no sé cómo explicarlo.」
+PT: ......Não, sei lá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@83 narracao alinh=seq
+JP: ……あやせのせいかな？
+EN: ...Maybe it's thanks to Ayase?
+ES: ...Quizás sea gracias a Ayase?
+PT: ......Será culpa da Ayase?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 fala id=6219 locutor=京介 alinh=id
+JP: とにかく、ここがどこなのか知りませんけど。帰りはちゃんとそのバイクで送ってくださいよ
+EN: Kyousuke「Anyway, I don't know where I am, but you better＿send me home on that motorcycle when we're＿done.」
+PT: Enfim, não sei onde a gente tá. Mas, na volta, me leva direitinho de moto, tá?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=4677 locutor=香織 alinh=id
+JP: …………あ、ああ、わかった
+EN: Kaori「...Y-Yeah, I got it.」
+ES: 「...S-Sí, entendí.」
+PT: ............A-ah, tá bom.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@88 fala id=4678 locutor=香織 alinh=id
+JP: 喜べ、香織たんのキミへの好感度が１ポイント上がったぞ
+EN: Kaori「Rejoice, for you have gained 1 point in Kaori-tan's＿affection meter.」
+PT: Alegre-se: a afeição da Kaori-tan por você subiu 1 ponto.
+NT: 香織たん → 'Kaori-tan' (sufixo afetivo de internet). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 narracao alinh=seq
+JP: まったく嬉しくねえ。
+EN: I'm not happy at all.
+ES: No estoy nada feliz.
+PT: Não fiquei nada feliz.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@98 fala id=4679 locutor=香織 alinh=id
+JP: よし、では――本題に入るとするか
+EN: Kaori「Okay then, let's cut to the chase.」
+ES: 「Okay entonces, vayamos al grano.」
+PT: Certo, então—vamos ao assunto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@99 narracao alinh=seq
+JP: ………………。
+EN: ...
+ES: ...
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@105 fala id=4680 locutor=香織 alinh=id
+JP: おまえ、沙織と別れろ
+EN: Kaori「You will break up with Saori.」
+ES: 「Terminarás con Saori.」
+PT: Termine com a Saori.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@106 fala id=6220 locutor=京介 alinh=id
+JP: イヤだよバーカ
+EN: Kyousuke「No way, idiiiot.」
+ES: 「Ni hablar, idi-o-ta.」
+PT: Não, sua besta.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@113 fala id=4681 locutor=香織 alinh=id
+JP: では死ね
+EN: Kaori「Then die.」
+ES: 「Entonces muere.」
+PT: Então morra.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@119 fala id=6221 locutor=京介 alinh=id
+JP: ｛125：ちょ！　やめろ！　早まるな！｝
+EN: Kyousuke「｛125：Wai-! Stop! Don't get ahead of yourself!｝」
+ES: 「｛125：Esp-! Para! No te adelantes tanto!｝」
+PT: Pera! Para! Não se precipita!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@121 fala id=4682 locutor=香織 alinh=id
+JP: もう一度言う。沙織と別れろ
+EN: Kaori「I'll say it again, break up with Saori.」
+ES: 「Lo diré otra vez, termina con Saori.」
+PT: Vou dizer mais uma vez. Termine com a Saori.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@122 fala id=6222 locutor=京介 alinh=id
+JP: ヤダって言ってんでしょーが。なんでアンタの言いなりにならなきゃいけねーんだ
+EN: Kyousuke「I'm telling you, no. Why do I have to do as you say?」
+ES: 「Te digo que no. Por qué tengo que hacer lo que dices?」
+PT: Já disse que não. Por que eu tenho que fazer o que você manda?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@123 fala id=6223 locutor=京介 alinh=id
+JP: 要求はわかったから、なんで別れさせたいのか、その理由を言ってくれ
+EN: Kyousuke「I understand your demand, so tell me why you＿want us to break up.」
+PT: Já entendi o que você quer; agora diz o motivo de querer separar a gente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@124 narracao alinh=seq
+JP: バイクで突撃一歩手前の相手に、我ながら俺もよくやるよな。
+EN: Seeing as I'm on the brink of being run over by a＿bike, I stood up for myself pretty well there.
+PT: Diante de alguém a um passo de me atropelar de moto, até eu me admiro de mim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@135 fala id=4683 locutor=香織 alinh=id
+JP: おまえが沙織の恋人に相応しくないからだ
+EN: Kaori「You're not a person worthy of her.」
+ES: 「No eres una persona digna de ella.」
+PT: Porque você não é digno de ser namorado da Saori.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@136 fala id=6224 locutor=京介 alinh=id
+JP: ふーん
+EN: Kyousuke「Huuuh.」
+ES: 「Huuuh.」
+PT: Hmm.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@142 fala id=4684 locutor=香織 alinh=id
+JP: ……なんだそのイラつくリアクションは
+EN: Kaori「...What's with that annoying reaction?」
+ES: 「...Qué es esa molesta reacción?」
+PT: ......Que reação irritante é essa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@143 fala id=6225 locutor=京介 alinh=id
+JP: だってそんなの、アンタが決めることじゃねーし
+EN: Kyousuke「I mean, that's not for you to decide.」
+ES: 「Digo, eso no es algo que tú decidas.」
+PT: É que isso não é você quem decide.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@144 fala id=6226 locutor=京介 alinh=id
+JP: 相応しいかどうかなんて、沙織が決めることでしょ
+EN: Kyousuke「Whether I'm worthy of not, that's something Saori＿will decide.」
+PT: Se eu sou digno ou não, quem decide é a Saori, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@150 fala id=4685 locutor=香織 alinh=id
+JP: 確かにそうだ
+EN: Kaori「You have a point.」
+ES: 「Tienes razón.」
+PT: De fato.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@151 narracao alinh=seq
+JP: あれ、潔い。
+EN: Huh, she's being fair.
+ES: Huh, está siendo justa.
+PT: Ué, aceitou rápido.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@153 fala id=4686 locutor=香織 alinh=id
+JP: 学校での評判が著しく悪く、後輩たちからは『セクハラ先輩』などと呼ばれており
+EN: Kaori「A horrible reputation at school, being called the＿"sexual harassment senpai" by your juniors...」
+PT: Tem péssima fama na escola, os kouhais te chamam de "Veterano do Assédio",
+NT: Claude: revisada e integrada 2026-11-04 | A6 06/12 (importação oficial): alteração editorial F13 S06+S11 (troca condicionada)
+ST: rev1
+
+@154 fala id=4687 locutor=香織 alinh=id
+JP: 同人誌を中学生の女の子に見せつけて悦んだり、公共の場で『俺は妹が大好きだ』などと絶叫したり
+EN: Kaori「Happily giving middle school girls doujinshis, yelling＿in public, "I love my little sister!"」
+PT: sente prazer em mostrar doujinshi pra uma garota do fundamental, grita em público "eu amo a minha irmã"......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@155 fala id=4688 locutor=香織 alinh=id
+JP: ちょいと調べただけでもこんな感じなのだが――沙織が自分で選んだ相手だものな
+EN: Kaori「I only did a little bit of digging and uncovered that,＿yet Saori still chose you.」
+PT: foi isso que achei numa pesquisa rápida, mas—foi a pessoa que a Saori escolheu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@156 fala id=6227 locutor=京介 alinh=id
+JP: くっ……
+EN: Kyousuke「Ugh...」
+ES: 「Ugh...」
+PT: Ugh...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@157 narracao alinh=seq
+JP: それらにはすべて深い訳が……！
+EN: All of those have some complicated reasons behind＿them...!
+PT: Tudo isso tem um motivo profundo...!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@158 narracao alinh=seq
+JP: って言っても聞いちゃくれねえだろうなあ。
+EN: But I'm sure she won't be interested in hearing me＿out.
+PT: Mas, mesmo que eu diga, ela não vai ouvir, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@160 fala id=4689 locutor=香織 alinh=id
+JP: 妹の自己責任だと言えなくもない
+EN: Kaori「You could say this is my little sister getting what＿she deserves.」
+PT: Não deixa de ser responsabilidade da minha irmã.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@162 fala id=4690 locutor=香織 alinh=id
+JP: だが、あいにくだな
+EN: Kaori「But, unfortunately...」
+ES: 「Pero, desafortunadamente...」
+PT: Mas, infelizmente,
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@164 fala id=4691 locutor=香織 alinh=id
+JP: わたしはわたしが納得するまで、全力で邪魔をすると決めている
+EN: Kaori「I am going to interrupt you guys at full force until＿I approve.」
+PT: eu decidi atrapalhar com todas as forças até me dar por satisfeita.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@165 fala id=6228 locutor=京介 alinh=id
+JP: そうだろうよ
+EN: Kyousuke「As I expected.」
+ES: 「Como esperaba.」
+PT: Aposto que sim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@166 narracao alinh=seq
+JP: 沙織から聞いた、あんたの性格を考えりゃ、当然そうくるわな。
+EN: Judging from what I heard from Saori, that is what＿you'd obviously do.
+PT: Pelo que a Saori me contou do seu jeito, é claro que você ia fazer isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@167 fala id=6229 locutor=京介 alinh=id
+JP: ……まあ、いいや
+EN: Kyousuke「...Well, whatever.」
+ES: 「...Bueno, como sea.」
+PT: ......Bom, tanto faz.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@168 fala id=6230 locutor=京介 alinh=id
+JP: ちょうどいい。俺もあんたと、話がしたいと思ってたところなんだ
+EN: Kyousuke「Perfect timing. I've been wanting to talk to you too.」
+ES: 「Momento perfecto. Yo también＿he querido hablar contigo.」
+PT: Veio a calhar. Eu também queria conversar com você.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@170 fala id=4692 locutor=香織 alinh=id
+JP: ……もしかしてわたしはいま、高校生男子にナンパされているのか？
+EN: Kaori「...Don't tell me, I'm about to be seduced by a high＿school boy?」
+PT: ......Será que agora estou sendo cantada por um colegial?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@171 fala id=6231 locutor=京介 alinh=id
+JP: するかっ！
+EN: Kyousuke「As if!」
+ES: 「Como si!」
+PT: Até parece!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@177 fala id=4693 locutor=香織 alinh=id
+JP: 悪いがこれでも人妻でな
+EN: Kaori「Sorry, but I'm someone's wife.」
+ES: 「Perdón, pero soy la esposa de alguien.」
+PT: Sinto muito, mas, por incrível que pareça, sou casada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@178 fala id=6232 locutor=京介 alinh=id
+JP: しねーっつってんだろ！
+EN: Kyousuke「I said I wasn't!」
+ES: 「Dije que no!」
+PT: Já disse que não!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@179 narracao alinh=seq
+JP: この人と結婚したら、ツッコミのしすぎで過労死してしまうんじゃないか？
+EN: If I married this person, wouldn't I die of＿exhaustion from making too many remarks?
+PT: Quem casar com essa mulher deve morrer de exaustão de tanto dar cortada, não?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@180 fala id=6233 locutor=京介 alinh=id
+JP: 沙織のことで、あんたに話があるんだよ
+EN: Kyousuke「I have to talk to you about Saori.」
+ES: 「Tengo que hablarte sobre Saori.」
+PT: Tenho uma coisa pra falar com você sobre a Saori.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@186 fala id=6234 locutor=京介 alinh=id
+JP: あんたさ
+EN: Kyousuke「You-」
+ES: 「Tú-」
+PT: Você, sabe......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@188 fala id=4694 locutor=香織 alinh=id
+JP: 待て
+EN: Kaori「Hold it.」
+ES: 「Alto ahí.」
+PT: Espere.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@190 fala id=4695 locutor=香織 alinh=id
+JP: 何を勝手に話し始めている
+EN: Kaori「What are you doing, starting a conversation.」
+ES: 「Qué haces, empezando una conversación.」
+PT: Por que está começando a falar por conta própria?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@191 fala id=4696 locutor=香織 alinh=id
+JP: こちらの用件が先だ
+EN: Kaori「My demands come first.」
+ES: 「Mis exigencias van primero.」
+PT: O meu assunto vem primeiro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@192 fala id=6235 locutor=京介 alinh=id
+JP: その件については、いくら話しても平行線にしかなりませんよ
+EN: Kyousuke「Your demands will only end in a stalemate.」
+ES: 「Tus exigencias soloterminarán en un estancamiento.」
+PT: Sobre isso, por mais que a gente fale, nunca vai chegar a lugar nenhum.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@198 fala id=4697 locutor=香織 alinh=id
+JP: そうだな。――では、ここで一つクイズと行こうじゃないか
+EN: Kaori「That's right. Well then, how about a quiz?」
+ES: 「Es cierto. Bueno entonces, qué tal una trivia?」
+PT: Verdade. —Então, vamos a um quiz.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@199 fala id=6236 locutor=京介 alinh=id
+JP: ……クイズだと？
+EN: Kyousuke「...A quiz?」
+ES: 「...Una trivia?」
+PT: ......Quiz?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@200 fala id=4698 locutor=香織 alinh=id
+JP: そう
+EN: Kaori「Yeah.」
+ES: 「Sí.」
+PT: Isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@206 fala id=4699 locutor=香織 alinh=id
+JP: おまえが本当に、沙織に相応しい男なら……答えられるはずの内容だ
+EN: Kaori「If you really are a man fit for Saori... you should be＿able to answer them.」
+PT: Se você é mesmo um homem digno da Saori... vai conseguir responder.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@207 fala id=6237 locutor=京介 alinh=id
+JP: …………
+EN: Kyousuke「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@208 narracao alinh=seq
+JP: そんなんで、相応しいとか相応しくないとか、わかるわけねーだろ。
+EN: There's no way that she can see if that's true with＿questions.
+PT: Como se com isso desse pra saber se alguém é digno ou não.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@209 fala id=6238 locutor=京介 alinh=id
+JP: ……それであんたが納得するなら、何だってやってやりますよ
+EN: Kyousuke「...If that's what it takes to get your approval, then I'll＿do anything.」
+PT: ......Se isso te deixa satisfeita, eu faço qualquer coisa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@211 fala id=4700 locutor=香織 alinh=id
+JP: 決まりだな
+EN: Kaori「Then it's settled.」
+ES: 「Entonces está decidido.」
+PT: Fechado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

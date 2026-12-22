@@ -1,0 +1,974 @@
+# CENA _EMAN_0018T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 麻奈実の金閣寺クイズ
+EN: Manami's Kinkaku-ji Temple Quiz
+ES: El Quiz De Manami Sobre El Kinkaku-Ji
+PT: O quiz da Manami sobre o Kinkaku-ji
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 fala id=8506 locutor=麻奈実 alinh=id
+JP: それじゃ、どこまで覚えているか、問題を出します！
+EN: Manami「Now then, let's see how much you remember! I＿have a quiz for you!」
+PT: Então, pra ver o quanto você lembra, vou fazer umas perguntas!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@29 fala id=7829 locutor=京介 alinh=id
+JP: おいおい、どうしてそうなるんだよ
+EN: Kyousuke「Hey, what's with this all of a sudden?」
+ES: 「Oye, qué es esto de repente?」
+PT: Ei, ei, por que isso agora?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 fala id=8507 locutor=麻奈実 alinh=id
+JP: ちょっとしたお遊びだから、難しく考えないでねー
+EN: Manami「It's just for fun, don't think too hard about it~」
+ES: 「Es solo por diversión, no lo pienses tanto~」
+PT: É só uma brincadeirinha, não precisa levar a sério~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 fala id=7830 locutor=京介 alinh=id
+JP: お、おぅ……何でも答えてやるぜ
+EN: Kyousuke「R-Right... I'll answer anything you got for me!」
+ES: 「V-Verdad... Responderé cualquier cosa que tengas!」
+PT: C-certo...... pode perguntar o que quiser.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 narracao alinh=seq
+JP: ちゃんと答えられるかは分かんねえけど。
+EN: I have no idea how many of these I can answer＿correctly though.
+PT: Se eu vou saber responder, aí já é outra história.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 fala id=8508 locutor=麻奈実 alinh=id
+JP: それじゃ、問題出すよー
+EN: Manami「Okay, question one!」
+ES: 「Bien, pregunta uno!」
+PT: Então, lá vai a pergunta~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 fala id=8509 locutor=麻奈実 alinh=id
+JP: 金閣寺の本来の名前は何でしょう？
+EN: Manami「What is the official name of Kinkaku-ji Temple, also＿known as the Golden Pavilion?」
+PT: Qual é o nome original do Kinkaku-ji?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@41 fala id=7831 locutor=京介 alinh=id
+JP: それくらい分かるぜ。鹿苑寺だろ？
+EN: Kyousuke「Pfft, even I know that. Rokuon-ji Temple.」
+ES: 「Pfft, hasta yo sé eso. El templo Rokuon-ji.」
+PT: Essa eu sei. Rokuon-ji, né?
+NT: 鹿苑寺 = Rokuon-ji (nome oficial do Kinkaku-ji); 舎利殿 = salão das relíquias. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=8510 locutor=麻奈実 alinh=id
+JP: 正解～。今見ているのは舎利殿で、これを金閣っていうんだよね
+EN: Manami「Correct! The reliquary hall in front of us is called＿"Kinkaku", a Golden Pavilion.」
+PT: Certo~. O que a gente tá vendo é o salão das relíquias, que chamam de Kinkaku.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@44 fala id=7832 locutor=京介 alinh=id
+JP: 金閣寺は、それをひっくるめた寺全体の通称……なんだっけ？
+EN: Kyousuke「The name Kinkaku-ji Temple was derived from that＿and became the nickname for the whole temple,＿right?」
+PT: Kinkaku-ji é o nome popular do templo inteiro, incluindo isso...... era assim?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 fala id=8511 locutor=麻奈実 alinh=id
+JP: うん、そうだね。すごいすごい！
+EN: Manami「Yes, you're right! Great job!」
+ES: 「Sí, es correcto! Bien hecho!」
+PT: Isso mesmo. Que demais!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@51 fala id=7833 locutor=京介 alinh=id
+JP: ……なんだっけ？
+EN: Kyousuke「...Uh, what was it?」
+ES: 「...Eh, cuál era?」
+PT: ......Como era mesmo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@54 fala id=8512 locutor=麻奈実 alinh=id
+JP: 鹿苑寺だよ。きょうちゃん
+EN: Manami「It's Rokuon-ji Temple, Kyou-chan.」
+ES: 「Es el templo Rokuon-ji, Kyou-chan.」
+PT: Rokuon-ji, Kyou-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@55 fala id=7834 locutor=京介 alinh=id
+JP: それだ。そうそう、鹿苑寺な
+EN: Kyousuke「Oh yeah. Uh huh, of course it's Rokuon-ji Temple.」
+ES: 「Ah sí. Claro, por supuesto que es el templo Rokuon-ji.」
+PT: Isso. É, é, Rokuon-ji.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@57 fala id=8513 locutor=麻奈実 alinh=id
+JP: もう、忘れちゃだめだよ
+EN: Manami「Geez, you can't just forget about this stuff.」
+ES: 「Vaya, no puedes simplemente olvidar estas cosas.」
+PT: Poxa, não pode esquecer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@58 narracao alinh=seq
+JP: まぁ、普段いらない知識だけどな……。
+EN: Well, this isn't some essential knowledge that's＿needed for our daily lives.
+PT: Bom, é um conhecimento que não serve pra nada no dia a dia......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=8514 locutor=麻奈実 alinh=id
+JP: それでは、次の問題！
+EN: Manami「Okay, next question!」
+ES: 「Bien, siguiente pregunta!」
+PT: Então, próxima pergunta!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 fala id=7835 locutor=京介 alinh=id
+JP: お、おう
+EN: Kyousuke「O-Okay...」
+ES: 「V-Vale...」
+PT: C-certo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@65 fala id=8515 locutor=麻奈実 alinh=id
+JP: 金閣寺を建てたのって、足利義満だった？
+EN: Manami「Was Kinkaku-ji Temple built by Ashikaga＿Yoshimitsu?」
+PT: Quem construiu o Kinkaku-ji foi o Ashikaga Yoshimitsu?
+NT: 足利義満 = Ashikaga Yoshimitsu; 足利義政 = Ashikaga Yoshimasa (@91); 慈照寺 = Jishou-ji (@93). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@68 fala id=7836 locutor=京介 alinh=id
+JP: いや、違うだろ
+EN: Kyousuke「Nah, that's wrong.」
+ES: 「Nah, eso está mal.」
+PT: Não, não foi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 fala id=8516 locutor=麻奈実 alinh=id
+JP: ふぇっ？
+EN: Manami「Eeh?」
+ES: 「Eeh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@71 fala id=7837 locutor=京介 alinh=id
+JP: 金閣寺を建てたのは……
+EN: Kyousuke「The one who built Kinkaku-ji Temple was...」
+ES: 「Quien construyó el templo Kinkaku-ji fue...」
+PT: Quem construiu o Kinkaku-ji foi......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=8517 locutor=麻奈実 alinh=id
+JP: ――建てたのは？
+EN: Manami「..Was?」
+ES: 「..Fue?」
+PT: — quem construiu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@74 fala id=7838 locutor=京介 alinh=id
+JP: 当時の大工さんだ
+EN: Kyousuke「The builder at the time!」
+ES: 「El constructor de la época!」
+PT: Os carpinteiros da época.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=8518 locutor=麻奈実 alinh=id
+JP: きょうちゃ～～ん、なぞなぞじゃないんだよ？
+EN: Manami「Kyou-chan... this isn't some trick question.」
+ES: 「Kyou-chan... esta no es una pregunta trampa.」
+PT: Kyou-chaaaan, não é charada, tá?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@78 fala id=7839 locutor=京介 alinh=id
+JP: 一度言ってみたかったんだよ。足利義満が建てたことくらい分かってるぜ
+EN: Kyousuke「I just wanted to try saying that. I know Ashikaga＿Yoshimitsu was the guy who built it.」
+PT: Sempre quis falar isso. Eu sei que foi o Ashikaga Yoshimitsu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 fala id=8519 locutor=麻奈実 alinh=id
+JP: もぅ、ちゃんと答えないとだめです
+EN: Manami「Geez, then just answer the question properly.」
+ES: 「Vaya, entonces responde la pregunta correctamente.」
+PT: Poxa, tem que responder direito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@82 fala id=7840 locutor=京介 alinh=id
+JP: へいへい
+EN: Kyousuke「Yeah yeah...」
+ES: 「Sí, sí...」
+PT: Tá, tá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=7841 locutor=京介 alinh=id
+JP: ………………
+EN: Kyousuke「...」
+ES: 「...」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@87 fala id=7842 locutor=京介 alinh=id
+JP: その通りじゃね？　確か足利義満が建てたんだよな
+EN: Kyousuke「Yeah, isn't that right? I definitely remember that＿Ashikaga Yoshimitsu built it.」
+PT: É isso mesmo, não? Se não me engano, foi o Ashikaga Yoshimitsu que construiu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@90 fala id=8520 locutor=麻奈実 alinh=id
+JP: 正解～。ちょっと易しすぎたかな？
+EN: Manami「Correct! Maybe that was too easy?」
+ES: 「Correcto! Quizá esa fue muy fácil?」
+PT: Certo~. Será que foi fácil demais?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 fala id=7843 locutor=京介 alinh=id
+JP: 銀閣寺の方は足利義政だっけ？
+EN: Kyousuke「Ginkaku-ji Temple, the Silver Pavilion was built by＿Ashikaga Yoshimasa, right?」
+PT: O Ginkaku-ji foi o Ashikaga Yoshimasa, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@93 fala id=8521 locutor=麻奈実 alinh=id
+JP: うん、そうだよ。そっちは慈照寺が銀閣寺って呼ばれてるんだよね
+EN: Manami「Yup, that's right. The official name for that is＿Jishou-ji Temple.」
+PT: Isso mesmo. Lá é o Jishou-ji que chamam de Ginkaku-ji, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@94 fala id=7844 locutor=京介 alinh=id
+JP: まぁ、これくらいは余裕だな
+EN: Kyousuke「Well, I can handle that much, at least.」
+ES: 「Bueno, eso al menos sí puedo manejarlo.」
+PT: Bom, isso aí é moleza.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 fala id=8522 locutor=麻奈実 alinh=id
+JP: それじゃあ、最後の問題です！
+EN: Manami「Okay then, final question.」
+ES: 「Bien entonces, pregunta final.」
+PT: Então, última pergunta!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 fala id=7845 locutor=京介 alinh=id
+JP: お、最後か
+EN: Kyousuke「Oh, the last one?」
+ES: 「Oh, la última?」
+PT: Opa, a última.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@99 fala id=8523 locutor=麻奈実 alinh=id
+JP: 金閣寺の創建年は１３９７年、応永４年だったよね？
+EN: Manami「Kinkaku-ji Temple was built in 1397, also known as＿Oei 4 at the time, correct?」
+PT: O Kinkaku-ji foi fundado em 1397, o ano 4 da era Ouei, certo?
+NT: 応永４年 = ano 4 da era Ouei; 太政大臣 = grande-chanceler (@113). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 fala id=7846 locutor=京介 alinh=id
+JP: おいおい、年号問題かよっ！
+EN: Kyousuke「Come on, you're asking me the year?」
+ES: 「Vamos, me preguntas el año?」
+PT: Ei, ei, pergunta de data!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@102 fala id=8524 locutor=麻奈実 alinh=id
+JP: きょうちゃん、がんばって
+EN: Manami「Good luck, Kyou-chan.」
+ES: 「Buena suerte, Kyou-chan.」
+PT: Força, Kyou-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@104 fala id=7847 locutor=京介 alinh=id
+JP: うぐっ……
+EN: Kyousuke「Ugh...」
+ES: 「Ugh...」
+PT: Ugh......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@107 fala id=7848 locutor=京介 alinh=id
+JP: １３９４年だろ？
+EN: Kyousuke「It's 1394, right?」
+ES: 「Es 1394, verdad?」
+PT: Foi em 1394, não?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@110 fala id=8525 locutor=麻奈実 alinh=id
+JP: 残念。不正解～
+EN: Manami「Too bad, incorrect!」
+ES: 「Lástima, incorrecto!」
+PT: Que pena. Errado~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@111 fala id=7849 locutor=京介 alinh=id
+JP: ……年号はかなり記憶があやふやなんだよな
+EN: Kyousuke「I'm really bad at remembering dates...」
+ES: 「Se me da muy mal recordar fechas...」
+PT: ......Datas eu lembro bem mal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@113 fala id=8526 locutor=麻奈実 alinh=id
+JP: １３９４年は、足利義満が太政大臣に任命された年だね
+EN: Manami「1394 was the year that Ashikaga Yoshimitsu＿became Grand Chancellor of State.」
+PT: Em 1394 o Ashikaga Yoshimitsu foi nomeado grande-chanceler, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@114 fala id=7850 locutor=京介 alinh=id
+JP: １３９４年、足利義満が太政大臣に任命された年……よし、今度こそ覚えた
+EN: Kyousuke「1394, Ashikaga Yoshimitsu became the Grand＿Chancellor of State... okay, I'll remember that.」
+PT: 1394, o ano em que o Ashikaga Yoshimitsu foi nomeado grande-chanceler...... pronto, agora eu decorei.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@116 fala id=8527 locutor=麻奈実 alinh=id
+JP: もう少しがんばりましょう……かな？
+EN: Manami「Try a little harder... okay?」
+ES: 「Esfuérzate un poco más... vale?」
+PT: Tem que se esforçar mais um pouquinho...... acho?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@120 fala id=7851 locutor=京介 alinh=id
+JP: ………………
+EN: Kyousuke「...」
+ES: 「...」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@122 fala id=7852 locutor=京介 alinh=id
+JP: 金閣寺の創建年は１３９７年、応永４年で間違いなくあってるぜ
+EN: Kyousuke「Kinkaku-ji Temple was built in 1397, the 4th year of＿Oei... yup, that's correct.」
+PT: O Kinkaku-ji foi fundado em 1397, ano 4 da era Ouei; tá certinho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@123 narracao alinh=seq
+JP: 自信満々に答えてはみたが……実はうろ覚えなんだよな。
+EN: I answered with confidence... but I was actually＿going on my hazy memory.
+PT: Respondi cheio de confiança...... mas, na verdade, lembrava mais ou menos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@126 fala id=8528 locutor=麻奈実 alinh=id
+JP: すごいよ。大正解！
+EN: Manami「Amazing, that's right!」
+ES: 「Increíble, es correcto!」
+PT: Que demais. Acertou em cheio!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@127 fala id=7853 locutor=京介 alinh=id
+JP: ……ま、こんなもんだ
+EN: Kyousuke「I guess that's that.」
+ES: 「Supongo que eso es todo.」
+PT: ......Bom, é isso aí.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@129 fala id=8529 locutor=麻奈実 alinh=id
+JP: 忘れてるかなぁって思ってたけど、さすがだね、きょうちゃん
+EN: Manami「I thought maybe you'd forgotten it. You're so＿smart, Kyou-chan.」
+PT: Achei que talvez você tivesse esquecido, mas não esperava menos de você, Kyou-chan.
+NT: Claude: revisada e integrada 2026-11-04 | L21m (lote 3) aprovada pelo Mike e aplicada em 22/12
+ST: rev1
+
+@130 fala id=7854 locutor=京介 alinh=id
+JP: たまたまだ。麻奈実も良く覚えてるよな？＿って、お前は頭いいから当然か
+EN: Kyousuke「Nah, it was just luck. You, on the other hand,＿remembered it all... Well, you got the brains for that＿sort of thing.」
+PT: Foi sorte. A Manami também lembra bem, né? ......Bom, você é inteligente, é natural.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@133 fala id=8530 locutor=麻奈実 alinh=id
+JP: え～、そんなことないよ
+EN: Manami「Eh? No, no, not at all.」
+ES: 「Eh? No, no, para nada.」
+PT: Hã~, que nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@141 fala id=8531 locutor=麻奈実 alinh=id
+JP: ねぇ、きょうちゃん、ぽいんとかーど貸して？
+EN: Manami「Hey, Kyou-chan, can I borrow your point card for a＿moment?」
+PT: Escuta, Kyou-chan, me empresta o cartão de pontos?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@142 fala id=7855 locutor=京介 alinh=id
+JP: こんなんでハンコ押していいのか？
+EN: Kyousuke「Does this really deserve points?」
+ES: 「Esto realmente merece puntos?」
+PT: Vale carimbo por isso?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@145 fala id=8532 locutor=麻奈実 alinh=id
+JP: うん、なんか受験時代を思い出して嬉しくなっちゃったから
+EN: Manami「Yup. It brought back some fond memories of when＿we were studying for entrance exams, I'm so＿happy.」
+PT: Vale, é que me lembrou da época do vestibular e eu fiquei contente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@146 fala id=7856 locutor=京介 alinh=id
+JP: そうか
+EN: Kyousuke「I see...」
+ES: 「Ya veo...」
+PT: Ah, é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@148 fala id=8533 locutor=麻奈実 alinh=id
+JP: 毎度ありがとうございます①
+EN: Manami「Thank you for your continued patronage!①」
+ES: 「Gracias por su preferencia continua!①」
+PT: Muito obrigada pela preferência①
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@152 fala id=7857 locutor=京介 alinh=id
+JP: 意外と忘れてるもんだな
+EN: Kyousuke「I guess I don't really remember anything at all...」
+ES: 「Supongo que en realidad no recuerdo nada...」
+PT: A gente esquece mais do que imagina, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@154 fala id=8534 locutor=麻奈実 alinh=id
+JP: 受験が終わっちゃったら勉強しなくなっちゃうもんね
+EN: Manami「You haven't been studying as much after finishing＿the exams.」
+PT: Quando o vestibular acaba, a gente para de estudar, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@155 fala id=7858 locutor=京介 alinh=id
+JP: ……まぁな
+EN: Kyousuke「...Yeah...」
+ES: 「...Sí...」
+PT: ......Pois é.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@156 narracao alinh=seq
+JP: 上手く答えられなかったな。＿つーか、どんだけ忘れてるんだよ俺！
+EN: I couldn't give the right answers... Man, just how did＿I forget all of that?
+PT: Não consegui responder direito. Aliás, quanta coisa eu esqueci!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@195 fala id=8506 locutor=麻奈実 alinh=seq
+JP: それじゃ、どこまで覚えているか、問題を出します！
+EN: Manami「Now then, let's see how much you remember! I＿have a quiz for you!」
+PT: Então, pra ver o quanto você lembra, vou fazer umas perguntas!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@196 fala id=7829 locutor=京介 alinh=seq
+JP: おいおい、どうしてそうなるんだよ
+EN: Kyousuke「Hey, what's with this all of a sudden?」
+ES: 「Oye, qué es esto de repente?」
+PT: Ei, ei, por que isso agora?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@198 fala id=8507 locutor=麻奈実 alinh=seq
+JP: ちょっとしたお遊びだから、難しく考えないでねー
+EN: Manami「It's just for fun, don't think too hard about it~」
+ES: 「Es solo por diversión, no lo pienses tanto~」
+PT: É só uma brincadeirinha, não precisa levar a sério~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@199 fala id=7830 locutor=京介 alinh=seq
+JP: お、おぅ……何でも答えてやるぜ
+EN: Kyousuke「R-Right... I'll answer anything you got for me!」
+ES: 「V-Verdad... Responderé cualquier cosa que tengas!」
+PT: C-certo...... pode perguntar o que quiser.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@200 narracao alinh=seq
+JP: ちゃんと答えられるかは分かんねえけど。
+EN: I have no idea how many of these I can answer＿correctly though.
+PT: Se eu vou saber responder, aí já é outra história.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@202 fala id=8508 locutor=麻奈実 alinh=seq
+JP: それじゃ、問題出すよー
+EN: Manami「Okay, question one!」
+ES: 「Bien, pregunta uno!」
+PT: Então, lá vai a pergunta~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@205 fala id=8509 locutor=麻奈実 alinh=seq
+JP: 金閣寺の本来の名前は何でしょう？
+EN: Manami「What is the official name of Kinkaku-ji Temple, also＿known as the Golden Pavilion?」
+PT: Qual é o nome original do Kinkaku-ji?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@208 fala id=7831 locutor=京介 alinh=seq
+JP: それくらい分かるぜ。鹿苑寺だろ？
+EN: Kyousuke「Pfft, even I know that. Rokuon-ji Temple.」
+ES: 「Pfft, hasta yo sé eso. El templo Rokuon-ji.」
+PT: Essa eu sei. Rokuon-ji, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@210 fala id=8510 locutor=麻奈実 alinh=seq
+JP: 正解～。今見ているのは舎利殿で、これを金閣っていうんだよね
+EN: Manami「Correct! The reliquary hall in front of us is called＿"Kinkaku", a Golden Pavilion.」
+PT: Certo~. O que a gente tá vendo é o salão das relíquias, que chamam de Kinkaku.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@211 fala id=7832 locutor=京介 alinh=seq
+JP: 金閣寺は、それをひっくるめた寺全体の通称……なんだっけ？
+EN: Kyousuke「The name Kinkaku-ji Temple was derived from that＿and became the nickname for the whole temple,＿right?」
+PT: Kinkaku-ji é o nome popular do templo inteiro, incluindo isso...... era assim?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@214 fala id=8511 locutor=麻奈実 alinh=seq
+JP: うん、そうだね。すごいすごい！
+EN: Manami「Yes, you're right! Great job!」
+ES: 「Sí, es correcto! Bien hecho!」
+PT: Isso mesmo. Que demais!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@218 fala id=7833 locutor=京介 alinh=seq
+JP: ……なんだっけ？
+EN: Kyousuke「...Uh, what was it?」
+ES: 「...Eh, cuál era?」
+PT: ......Como era mesmo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@221 fala id=8512 locutor=麻奈実 alinh=seq
+JP: 鹿苑寺だよ。きょうちゃん
+EN: Manami「It's Rokuon-ji Temple, Kyou-chan.」
+ES: 「Es el templo Rokuon-ji, Kyou-chan.」
+PT: Rokuon-ji, Kyou-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@222 fala id=7834 locutor=京介 alinh=seq
+JP: それだ。そうそう、鹿苑寺な
+EN: Kyousuke「Oh yeah. Uh huh, of course it's Rokuon-ji Temple.」
+ES: 「Ah sí. Claro, por supuesto que es el templo Rokuon-ji.」
+PT: Isso. É, é, Rokuon-ji.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@224 fala id=8513 locutor=麻奈実 alinh=seq
+JP: もう、忘れちゃだめだよ
+EN: Manami「Geez, you can't just forget about this stuff.」
+ES: 「Vaya, no puedes simplemente olvidar estas cosas.」
+PT: Poxa, não pode esquecer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@225 narracao alinh=seq
+JP: まぁ、普段いらない知識だけどな……。
+EN: Well, this isn't some essential knowledge that's＿needed for our daily lives.
+PT: Bom, é um conhecimento que não serve pra nada no dia a dia......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@228 fala id=8514 locutor=麻奈実 alinh=seq
+JP: それでは、次の問題！
+EN: Manami「Okay, next question!」
+ES: 「Bien, siguiente pregunta!」
+PT: Então, próxima pergunta!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@229 fala id=7835 locutor=京介 alinh=seq
+JP: お、おう
+EN: Kyousuke「O-Okay...」
+ES: 「V-Vale...」
+PT: C-certo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@232 fala id=8515 locutor=麻奈実 alinh=seq
+JP: 金閣寺を建てたのって、足利義満だった？
+EN: Manami「Was Kinkaku-ji Temple built by Ashikaga＿Yoshimitsu?」
+PT: Quem construiu o Kinkaku-ji foi o Ashikaga Yoshimitsu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@235 fala id=7836 locutor=京介 alinh=seq
+JP: いや、違うだろ
+EN: Kyousuke「Nah, that's wrong.」
+ES: 「Nah, eso está mal.」
+PT: Não, não foi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@237 fala id=8516 locutor=麻奈実 alinh=seq
+JP: ふぇっ？
+EN: Manami「Eeh?」
+ES: 「Eeh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@238 fala id=7837 locutor=京介 alinh=seq
+JP: 金閣寺を建てたのは……
+EN: Kyousuke「The one who built Kinkaku-ji Temple was...」
+ES: 「Quien construyó el templo Kinkaku-ji fue...」
+PT: Quem construiu o Kinkaku-ji foi......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@240 fala id=8517 locutor=麻奈実 alinh=seq
+JP: ――建てたのは？
+EN: Manami「..Was?」
+ES: 「..Fue?」
+PT: — quem construiu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@241 fala id=7838 locutor=京介 alinh=seq
+JP: 当時の大工さんだ
+EN: Kyousuke「The builder at the time!」
+ES: 「El constructor de la época!」
+PT: Os carpinteiros da época.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@244 fala id=8518 locutor=麻奈実 alinh=seq
+JP: きょうちゃ～～ん、なぞなぞじゃないんだよ？
+EN: Manami「Kyou-chan... this isn't some trick question.」
+ES: 「Kyou-chan... esta no es una pregunta trampa.」
+PT: Kyou-chaaaan, não é charada, tá?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@245 fala id=7839 locutor=京介 alinh=seq
+JP: 一度言ってみたかったんだよ。足利義満が建てたことくらい分かってるぜ
+EN: Kyousuke「I just wanted to try saying that. I know Ashikaga＿Yoshimitsu was the guy who built it.」
+PT: Sempre quis falar isso. Eu sei que foi o Ashikaga Yoshimitsu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@248 fala id=8519 locutor=麻奈実 alinh=seq
+JP: もぅ、ちゃんと答えないとだめです
+EN: Manami「Geez, then just answer the question properly.」
+ES: 「Vaya, entonces responde la pregunta correctamente.」
+PT: Poxa, tem que responder direito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@249 fala id=7840 locutor=京介 alinh=seq
+JP: へいへい
+EN: Kyousuke「Yeah yeah...」
+ES: 「Sí, sí...」
+PT: Tá, tá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@253 fala id=7841 locutor=京介 alinh=seq
+JP: ………………
+EN: Kyousuke「...」
+ES: 「...」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@254 fala id=7842 locutor=京介 alinh=seq
+JP: その通りじゃね？　確か足利義満が建てたんだよな
+EN: Kyousuke「Yeah, isn't that right? I definitely remember that＿Ashikaga Yoshimitsu built it.」
+PT: É isso mesmo, não? Se não me engano, foi o Ashikaga Yoshimitsu que construiu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@257 fala id=8520 locutor=麻奈実 alinh=seq
+JP: 正解～。ちょっと易しすぎたかな？
+EN: Manami「Correct! Maybe that was too easy?」
+ES: 「Correcto! Quizá esa fue muy fácil?」
+PT: Certo~. Será que foi fácil demais?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@258 fala id=7843 locutor=京介 alinh=seq
+JP: 銀閣寺の方は足利義政だっけ？
+EN: Kyousuke「Ginkaku-ji Temple, the Silver Pavilion was built by＿Ashikaga Yoshimasa, right?」
+PT: O Ginkaku-ji foi o Ashikaga Yoshimasa, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@260 fala id=8521 locutor=麻奈実 alinh=seq
+JP: うん、そうだよ。そっちは慈照寺が銀閣寺って呼ばれてるんだよね
+EN: Manami「Yup, that's right. The official name for that is＿Jishou-ji Temple.」
+PT: Isso mesmo. Lá é o Jishou-ji que chamam de Ginkaku-ji, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@261 fala id=7844 locutor=京介 alinh=seq
+JP: まぁ、これくらいは余裕だな
+EN: Kyousuke「Well, I can handle that much, at least.」
+ES: 「Bueno, eso al menos sí puedo manejarlo.」
+PT: Bom, isso aí é moleza.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@263 fala id=8522 locutor=麻奈実 alinh=seq
+JP: それじゃあ、最後の問題です！
+EN: Manami「Okay then, final question.」
+ES: 「Bien entonces, pregunta final.」
+PT: Então, última pergunta!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@264 fala id=7845 locutor=京介 alinh=seq
+JP: お、最後か
+EN: Kyousuke「Oh, the last one?」
+ES: 「Oh, la última?」
+PT: Opa, a última.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@266 fala id=8523 locutor=麻奈実 alinh=seq
+JP: 金閣寺の創建年は１３９７年、応永４年だったよね？
+EN: Manami「Kinkaku-ji Temple was built in 1397, also known as＿Oei 4 at the time, correct?」
+PT: O Kinkaku-ji foi fundado em 1397, o ano 4 da era Ouei, certo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@267 fala id=7846 locutor=京介 alinh=seq
+JP: おいおい、年号問題かよっ！
+EN: Kyousuke「Come on, you're asking me the year?」
+ES: 「Vamos, me preguntas el año?」
+PT: Ei, ei, pergunta de data!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@269 fala id=8524 locutor=麻奈実 alinh=seq
+JP: きょうちゃん、がんばって
+EN: Manami「Good luck, Kyou-chan.」
+ES: 「Buena suerte, Kyou-chan.」
+PT: Força, Kyou-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@271 fala id=7847 locutor=京介 alinh=seq
+JP: うぐっ……
+EN: Kyousuke「Ugh...」
+ES: 「Ugh...」
+PT: Ugh......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@274 fala id=7848 locutor=京介 alinh=seq
+JP: １３９４年だろ？
+EN: Kyousuke「It's 1394, right?」
+ES: 「Es 1394, verdad?」
+PT: Foi em 1394, não?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@277 fala id=8525 locutor=麻奈実 alinh=seq
+JP: 残念。不正解～
+EN: Manami「Too bad, incorrect!」
+ES: 「Lástima, incorrecto!」
+PT: Que pena. Errado~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@278 fala id=7849 locutor=京介 alinh=seq
+JP: ……年号はかなり記憶があやふやなんだよな
+EN: Kyousuke「I'm really bad at remembering dates...」
+ES: 「Se me da muy mal recordar fechas...」
+PT: ......Datas eu lembro bem mal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@280 fala id=8526 locutor=麻奈実 alinh=seq
+JP: １３９４年は、足利義満が太政大臣に任命された年だね
+EN: Manami「1394 was the year that Ashikaga Yoshimitsu＿became Grand Chancellor of State.」
+PT: Em 1394 o Ashikaga Yoshimitsu foi nomeado grande-chanceler, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@281 fala id=7850 locutor=京介 alinh=seq
+JP: １３９４年、足利義満が太政大臣に任命された年……よし、今度こそ覚えた
+EN: Kyousuke「1394, Ashikaga Yoshimitsu became the Grand＿Chancellor of State... okay, I'll remember that.」
+PT: 1394, o ano em que o Ashikaga Yoshimitsu foi nomeado grande-chanceler...... pronto, agora eu decorei.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@283 fala id=8527 locutor=麻奈実 alinh=seq
+JP: もう少しがんばりましょう……かな？
+EN: Manami「Try a little harder... okay?」
+ES: 「Esfuérzate un poco más... vale?」
+PT: Tem que se esforçar mais um pouquinho...... acho?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@287 fala id=7851 locutor=京介 alinh=seq
+JP: ………………
+EN: Kyousuke「...」
+ES: 「...」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@289 fala id=7852 locutor=京介 alinh=seq
+JP: 金閣寺の創建年は１３９７年、応永４年で間違いなくあってるぜ
+EN: Kyousuke「Kinkaku-ji Temple was built in 1397, the 4th year of＿Oei... yup, that's correct.」
+PT: O Kinkaku-ji foi fundado em 1397, ano 4 da era Ouei; tá certinho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@290 narracao alinh=seq
+JP: 自信満々に答えてはみたが……実はうろ覚えなんだよな。
+EN: I answered with confidence... but I was actually＿going on my hazy memory.
+PT: Respondi cheio de confiança...... mas, na verdade, lembrava mais ou menos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@293 fala id=8528 locutor=麻奈実 alinh=seq
+JP: すごいよ。大正解！
+EN: Manami「Amazing, that's right!」
+ES: 「Increíble, es correcto!」
+PT: Que demais. Acertou em cheio!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@294 fala id=7853 locutor=京介 alinh=seq
+JP: ……ま、こんなもんだ
+EN: Kyousuke「I guess that's that.」
+ES: 「Supongo que eso es todo.」
+PT: ......Bom, é isso aí.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@296 fala id=8529 locutor=麻奈実 alinh=seq
+JP: 忘れてるかなぁって思ってたけど、さすがだね、きょうちゃん
+EN: Manami「I thought maybe you'd forgotten it. You're so＿smart, Kyou-chan.」
+PT: Achei que talvez você tivesse esquecido, mas não esperava menos de você, Kyou-chan.
+NT: Claude: revisada e integrada 2026-11-04 | L21n (lote 3) aprovada pelo Mike e aplicada em 22/12
+ST: rev1
+
+@297 fala id=7854 locutor=京介 alinh=seq
+JP: たまたまだ。麻奈実も良く覚えてるよな？＿って、お前は頭いいから当然か
+EN: Kyousuke「Nah, it was just luck. You, on the other hand,＿remembered it all... Well, you got the brains for that＿sort of thing.」
+PT: Foi sorte. A Manami também lembra bem, né? ......Bom, você é inteligente, é natural.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@300 fala id=8530 locutor=麻奈実 alinh=seq
+JP: え～、そんなことないよ
+EN: Manami「Eh? No, no, not at all.」
+ES: 「Eh? No, no, para nada.」
+PT: Hã~, que nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@308 fala id=8531 locutor=麻奈実 alinh=seq
+JP: ねぇ、きょうちゃん、ぽいんとかーど貸して？
+EN: Manami「Hey, Kyou-chan, can I borrow your point card for a＿moment?」
+PT: Escuta, Kyou-chan, me empresta o cartão de pontos?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@309 fala id=7855 locutor=京介 alinh=seq
+JP: こんなんでハンコ押していいのか？
+EN: Kyousuke「Does this really deserve points?」
+ES: 「Esto realmente merece puntos?」
+PT: Vale carimbo por isso?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@312 fala id=8532 locutor=麻奈実 alinh=seq
+JP: うん、なんか受験時代を思い出して嬉しくなっちゃったから
+EN: Manami「Yup. It brought back some fond memories of when＿we were studying for entrance exams, I'm so＿happy.」
+PT: Vale, é que me lembrou da época do vestibular e eu fiquei contente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@313 fala id=7856 locutor=京介 alinh=seq
+JP: そうか
+EN: Kyousuke「I see...」
+ES: 「Ya veo...」
+PT: Ah, é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@315 fala id=8533 locutor=麻奈実 alinh=seq
+JP: 毎度ありがとうございます①
+EN: Manami「Thank you for your continued patronage!①」
+ES: 「Gracias por su preferencia continua!①」
+PT: Muito obrigada pela preferência①
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@319 fala id=7857 locutor=京介 alinh=seq
+JP: 意外と忘れてるもんだな
+EN: Kyousuke「I guess I don't really remember anything at all...」
+ES: 「Supongo que en realidad no recuerdo nada...」
+PT: A gente esquece mais do que imagina, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@321 fala id=8534 locutor=麻奈実 alinh=seq
+JP: 受験が終わっちゃったら勉強しなくなっちゃうもんね
+EN: Manami「You haven't been studying as much after finishing＿the exams.」
+PT: Quando o vestibular acaba, a gente para de estudar, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@322 fala id=7858 locutor=京介 alinh=seq
+JP: ……まぁな
+EN: Kyousuke「...Yeah...」
+ES: 「...Sí...」
+PT: ......Pois é.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@323 narracao alinh=seq
+JP: 上手く答えられなかったな。＿つーか、どんだけ忘れてるんだよ俺！
+EN: I couldn't give the right answers... Man, just how did＿I forget all of that?
+PT: Não consegui responder direito. Aliás, quanta coisa eu esqueci!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

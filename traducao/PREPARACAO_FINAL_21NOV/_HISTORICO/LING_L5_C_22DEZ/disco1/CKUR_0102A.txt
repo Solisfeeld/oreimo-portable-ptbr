@@ -1,0 +1,564 @@
+# CENA CKUR_0102A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・完全無視の辛酸
+EN: Kuroneko Route · Completely Disregarded Hardships
+HB: Rota Kuroneko · Dificuldades completamente ignoradas
+ES: Ruta de Kuroneko · Esfuerzos Completamente Ignorados
+PT: Rota Kuroneko · O amargor de ser ignorado
+ST: ok
+
+@9 narracao id=7629 alinh=id
+JP: こうなってみて初めてわかったんだが……一方的に無視される関係ってのは、なかなか辛い
+EN: This is the first time I have felt like this... it's really＿unbearable to be completely ignored by someone.
+HB: Esta é a primeira vez que me sinto assim...＿é realmente insuportável ser completamente＿ignorado por alguém.
+ES: Esta es la primera vez que me siento así... es realmente＿insoportable ser completamente ignorado por alguien.
+PT: Só percebi agora, nessa situação... ser ignorado unilateralmente é bem duro.
+ST: ok
+
+@23 fala id=11309 locutor=京介 alinh=id
+JP: よ、よう……
+EN: Kyousuke「Y-Yo...」
+HB: Kyousuke「E-Ei...」
+ES: 「Y-Yo...」
+PT: E-e aí...
+ST: ok
+
+@24 fala locutor=黒猫 alinh=seq
+JP: ………………
+EN: Kuroneko「.........」
+HB: Kuroneko「.........」
+ES: 「.........」
+PT: ..................
+ST: ok
+
+@28 fala id=11310 locutor=京介 alinh=id
+JP: 完全無視……か
+EN: Kyousuke「Completely ignored... huh.」
+HB: Kyousuke「Completamente ignorado... hein.」
+ES: 「Completamente ignorado... huh.」
+PT: Ignorado por completo... é.
+ST: ok
+
+@29 narracao id=7630 alinh=id
+JP: ったく、こんなのがずっと続くと思うと、気が滅入りそうだぜ……
+EN: Good grief... It's kinda depressing when I consider＿the possibility that this could last forever...
+HB: Meu Deus... É meio deprimente quando considero＿a possibilidade de que isso possa durar para＿sempre...
+ES: Por Dios... Es algo deprimente cuando considero＿la posibilidad de que esto podría durar para siempre...
+PT: Francamente, só de pensar que isso vai continuar, me dá um desânimo...
+ST: ok
+
+@30 narracao id=7632 alinh=id
+JP: 俺に任せてくれた沙織にゃ悪いが……あそこまで言われて、俺にどうしろってんだよ？
+EN: I know I'm letting down Saori who's counting on me...＿But after she said that to me, what am I supposed＿to do?
+HB: Eu sei que estou decepcionando Saori que conta＿comigo... Mas depois que ela me disse isso,＿o que devo fazer?
+ES: Sé que estoy defraudando a Saori que está contando＿conmigo... Pero después de que ella me dijo eso, ¿qué＿se supone que debo hacer?
+PT: Desculpa pra Saori, que confiou em mim... mas, depois de ouvir aquilo, o que ela queria que eu fizesse?
+ST: ok
+
+@31 narracao id=7633 alinh=id
+JP: 麻奈実も、俺を買いかぶりすぎだぜ……当の本人が望んでないなら、どうしようもないだろ？
+EN: Manami overestimated me too... If that's the wishes＿of the person concerned, there's nothing I can do!
+HB: Manami também me superestimou... Se esse é o desejo＿da pessoa em questão, não há nada que eu possa＿fazer!
+ES: Manami también me sobreestimó... Si esos son los deseos＿de la persona en cuestión, ¡no hay nada que pueda hacer!
+PT: A Manami também me superestima... se a própria pessoa não quer, não tem o que fazer, né?
+ST: ok
+
+@32 narracao id=7634 alinh=id
+JP: 桐乃にも、悪いことをしたかもな……でも、おまえは大丈夫だろ？
+EN: I have also let Kirino down... But, I'm sure you'll be＿fine.
+HB: Eu também decepcionei Kirino... Mas, tenho certeza＿que você ficará bem.
+ES: También he defraudado a Kirino... Pero, estoy seguro de＿que estarás bien.
+PT: Talvez eu tenha falhado com a Kirino também... mas você vai ficar bem, né?
+NT: Narração dirigida à Kirino (2ª pessoa interna).
+ST: ok
+
+@33 narracao id=7635 alinh=id
+JP: おまえと黒猫の仲なんだ。この程度で壊れるようなもんじゃ、ねーもんな
+EN: You and Kuroneko's friendship won't be broken by＿something like that...
+HB: Sua amizade com Kuroneko não será quebrada por algo＿assim...
+ES: Tu amistad con Kuroneko no se romperá por algo así...
+PT: É a sua amizade com a Kuroneko. Não é coisa que se quebra por tão pouco.
+ST: ok
+
+@34 narracao id=7636 alinh=id
+JP: でも、俺の方は……
+EN: But, as for me...
+HB: Mas, quanto a mim...
+ES: Pero, en cuanto a mí...
+PT: Mas, quanto a mim...
+ST: ok
+
+@35 fala id=11311 locutor=京介 alinh=id
+JP: ……はあ
+EN: Kyousuke「...*sigh*」
+HB: Kyousuke「...*suspiro*」
+ES: 「...*suspiro*」
+PT: ......Haa.
+ST: ok
+
+@52 fala id=36 locutor=赤城 alinh=id
+JP: で、今日も妹から聞いたんだけどな？
+EN: Akagi「Say, I've heard this from my sister today.」
+HB: Akagi「Ouvi isso de minha irmã hoje.」
+ES: 「Dime, escuché esto de mi hermana hoy.」
+PT: E aí, hoje também a minha irmã me contou, sabe?
+ST: ok
+
+@53 fala id=11312 locutor=京介 alinh=id
+JP: おう……
+EN: Kyousuke「Yeah...」
+HB: Kyousuke「Sim...」
+ES: 「Sí...」
+PT: Tá...
+ST: ok
+
+@54 fala id=37 locutor=赤城 alinh=id
+JP: あのコ……だいぶ、ヤバイらしいぞ……
+EN: Akagi「That girl... looks like she's in terrible shape...」
+HB: Akagi「Essa garota... parece que ela está em péssimo＿estado...」
+ES: 「Esa chica... parece que está en muy mal estado...」
+PT: Aquela menina... parece que tá mal pra caramba...
+NT: あのコ = Kuroneko (informação vinda de Sena, irmã do Akagi, do mesmo clube).
+ST: ok
+
+@55 fala id=11313 locutor=京介 alinh=id
+JP: ヤバイって……
+EN: Kyousuke「...Terrible?」
+HB: Kyousuke「...Terrível?」
+ES: 「...¿Mal estado?」
+PT: Mal...?
+ST: ok
+
+@56 fala id=38 locutor=赤城 alinh=id
+JP: かなり、行き詰ってるみたいだ
+EN: Akagi「Seems like she's constantly pushing her limits.」
+HB: Akagi「Parece que ela está sempre pressionando seus＿limites.」
+ES: 「Parece que está constantemente empujando sus límites.」
+PT: Parece que empacou feio.
+ST: ok
+
+@57 fala id=39 locutor=赤城 alinh=id
+JP: それで自分を追い込んで、余計に行き詰って……の悪循環
+EN: Akagi「And she continues to drive herself, reaching her＿limits... a vicious cycle.」
+HB: Akagi「E ela continua se conduzindo, chegando aos seus＿limites... um ciclo vicioso.」
+ES: 「Y continúa conduciéndose, alcanzando sus límites...＿un círculo vicioso.」
+PT: Aí ela se pressiona, empaca ainda mais... um círculo vicioso.
+ST: ok
+
+@58 fala id=11314 locutor=京介 alinh=id
+JP: 最悪のパターンだな
+EN: Kyousuke「Sounds like the worst pattern.」
+HB: Kyousuke「Parece o pior padrão.」
+ES: 「Suena como el peor patrón.」
+PT: O pior cenário.
+ST: ok
+
+@59 fala id=40 locutor=赤城 alinh=id
+JP: ああ、見事な自滅コースだ
+EN: Akagi「Yes, a splendid route to self-destruction.」
+HB: Akagi「Sim, um caminho esplêndido para a autodestruição.」
+ES: 「Sí, una espléndida ruta hacia la autodestrucción.」
+PT: É, um caminho perfeito pra autodestruição.
+ST: ok
+
+@60 fala id=41 locutor=赤城 alinh=id
+JP: 部活の先輩も止めようとしてるらしいんだが……言って聞くようなコじゃないんだろ？
+EN: Akagi「The senpai at the club wanted to stop her... but it＿seems she doesn't listen at all, right?」
+HB: Akagi「A senpai do clube queria impedi-la... mas parece＿que ela não ouve nada, certo?」
+ES: 「El senpai del club quería detenerla... pero parece que＿no escucha en absoluto, ¿no?」
+PT: Parece que o veterano do clube também tentou impedir... mas ela não é de ouvir ninguém, né?
+NT: 部活の先輩: gênero não marcado; 'o veterano do clube' (genérico). [revisar: provavelmente o presidente do clube de jogos]
+ST: ok
+
+@61 fala id=11315 locutor=京介 alinh=id
+JP: そんなんで止まってくれりゃ、俺が止めてたよ
+EN: Kyousuke「I would have stopped her earlier if it were so＿simple.」
+HB: Kyousuke「Eu a teria parado antes se fosse tão simples.」
+ES: 「La habría detenido antes si fuera tan simple.」
+PT: Se ela parasse com isso, eu já tinha feito ela parar.
+ST: ok
+
+@62 fala id=42 locutor=赤城 alinh=id
+JP: ……そうだな
+EN: Akagi「...That's true.」
+HB: Akagi「...Isso é verdade.」
+ES: 「...Es verdad.」
+PT: ......É verdade.
+ST: ok
+
+@63 fala id=43 locutor=赤城 alinh=id
+JP: で。部室への出入りを禁じようとか考えたらしいんだけど、見えないトコで無茶されるよりは、って感じらしい
+EN: Akagi「They intend to ban her from entering the＿clubroom... Though I doubt having her overexert＿herself somewhere people can't monitor is any」
+EN: Akagi「better.」
+HB: Akagi「Eles pretendem proibi-la de entrar na sala do＿clube. Apesar de que duvido que seja melhor tê-la＿se esforçando demais em」
+HB: Akagi「algum lugar que as pessoas não possam monitorar.」
+ES: 「Tienen la intención de prohibirle entrar al salón del club...＿Aunque dudo que exigirse de más en algún lugar donde＿la gente no pueda monitorearla sea cualquier」
+ES: 「mejor.」
+PT: Aí pensaram em proibir ela de entrar na sala do clube, mas acharam melhor do que ela se esforçar demais onde ninguém vê.
+ST: ok
+
+@64 fala id=11316 locutor=京介 alinh=id
+JP: そうか……
+EN: Kyousuke「Oh really...」
+HB: Kyousuke「Oh sério...」
+ES: 「Oh en serio...」
+PT: Ah, é...
+ST: ok
+
+@66 narracao id=7637 alinh=id
+JP: 黒猫が追い込まれているなら、力になりたい。その気持ちは、今でも変わっちゃいない
+EN: If Kuroneko is being pressured, I would like to＿support her. Even now that feeling hasn't changed.
+HB: Se Kuroneko está sendo pressionada, gostaria de＿apoiá-la. Mesmo agora esse sentimento não mudou.
+ES: Si Kuroneko está siendo presionada, me gustaría apoyarla.＿Incluso ahora ese sentimiento no ha cambiado.
+PT: Se a Kuroneko tá no limite, quero ajudar. Esse sentimento não mudou até agora.
+ST: ok
+
+@67 narracao id=7638 alinh=id
+JP: だけど……本人が望んでないのに、助けようとするのは……どうなんだ？
+EN: But... if the person in question doesn't desire help,＿what would happen if I were to help her?
+HB: Mas... se a pessoa em questão não deseja ajuda,＿o que aconteceria se eu a ajudasse?
+ES: Pero... si la persona en cuestión no desea ayuda, ¿qué pasaría＿si la ayudara?
+PT: Mas... tentar ajudar alguém que não quer ajuda... será que é certo?
+ST: ok
+
+@68 narracao id=7639 alinh=id
+JP: 俺はまだ、答えを出せちゃいねーんだ……
+EN: I'm still unable to find an answer to that...
+HB: Ainda não consegui encontrar uma resposta para＿isso...
+ES: Todavía no puedo encontrar una respuesta a eso...
+PT: Eu ainda não consegui chegar a uma resposta...
+ST: ok
+
+@69 narracao id=7640 alinh=id
+JP: ……そうだ……黒猫とあまり関わりのない赤城に聞いてみるってのも……ありなのか？
+EN: ...That's right... If I were to ask Akagi who's not really＿related to Kuroneko... Would that be good?
+HB: ...É isso mesmo... Se eu fosse perguntar a Akagi＿que não tem nenhuma relação com Kuroneko...＿Isso seria bom?
+ES: ...Así es... Si le preguntara a Akagi, que no está realmente＿relacionado con Kuroneko... ¿Sería eso bueno?
+PT: ......É mesmo... e se eu perguntasse pro Akagi, que quase não tem contato com a Kuroneko?
+ST: ok
+
+@71 narracao id=7641 alinh=id
+JP: いや、やめよう……軽々と話せるような内容じゃ、ねえもんな……
+EN: No, I should stop.... It's not like I have something to＿leisurely talk about....
+HB: Não, eu deveria parar.... Não é como se eu tivesse＿alguma coisa para falar de....
+ES: No, debería parar.... No es como si tuviera algo de qué hablar＿tranquilamente....
+PT: Não, melhor não... não é assunto pra falar assim, à toa...
+ST: ok
+
+@72 narracao id=7643 alinh=id
+JP: それにやっぱり……これは、自分で答えを出さなきゃいけねえんだ
+EN: And, also... This is something I must get the answer＿to by myself.
+HB: E, também... Isso é algo que devo obter a resposta＿sozinho.
+ES: Y, también... Esto es algo de lo que debo obtener la respuesta＿por mí mismo.
+PT: E, no fim, a resposta tenho que encontrar sozinho.
+ST: ok
+
+@73 narracao id=7644 alinh=id
+JP: だから……
+EN: That's why...
+HB: É por isso que...
+ES: Por eso...
+PT: Por isso...
+ST: ok
+
+@75 fala id=11317 locutor=京介 alinh=id
+JP: なあ、赤城……？
+EN: Kyousuke「Hey, Akagi...?」
+HB: Kyousuke「Ei, Akagi...?」
+ES: 「Oye, ¿Akagi...?」
+PT: Escuta, Akagi...?
+ST: ok
+
+@76 fala id=44 locutor=赤城 alinh=id
+JP: ん？　どうしたよ？
+EN: Akagi「Hmm? What is it?」
+HB: Akagi「Hmm? O que foi?」
+ES: 「¿Hmm? ¿Qué es?」
+PT: Hm? Que foi?
+ST: ok
+
+@77 fala id=11318 locutor=京介 alinh=id
+JP: たとえばの話なんだけど、な？
+EN: Kyousuke「This is just theoretically speaking, okay?」
+HB: Kyousuke「Isso é apenas teoricamente falando, ok?」
+ES: 「Esto es solo teóricamente hablando, ¿de acuerdo?」
+PT: É só uma hipótese, tá?
+ST: ok
+
+@78 fala id=45 locutor=赤城 alinh=id
+JP: ん？　おう
+EN: Akagi「Hmm? Yeah.」
+HB: Akagi「Hmm? sim.」
+ES: 「¿Hmm? Sí.」
+PT: Hm? Tá.
+ST: ok
+
+@79 fala id=11319 locutor=京介 alinh=id
+JP: おまえの妹が、見るからに無茶してたとする
+EN: Kyousuke「What if, from a glance you can tell your sister's＿trying to force herself...」
+HB: Kyousuke「E se, de relance, você pudesse dizer que sua irmã＿está tentando se forçar...」
+ES: 「¿Qué pasaría si, a simple vista pudieras decir que＿tu hermana está tratando de forzarse...」
+PT: Digamos que a sua irmã esteja visivelmente passando dos limites.
+ST: ok
+
+@80 fala id=11320 locutor=京介 alinh=id
+JP: 友達ともケンカして、それでも創作活動のためだ、とか言って……
+EN: Kyousuke「...And quarreled with her friend, saying it was all for＿the sake of production...」
+HB: Kyousuke「...E brigou com sua amiga, dizendo que era tudo＿para o bem da produção...」
+ES: 「...Y te pelearas con su amiga, diciendo que todo era por＿el bien de la producción...」
+PT: Até briga com os amigos e diz que é pela criação...
+NT: Revisão: 友達 sem gênero/número na hipótese → 'os amigos' (genérico).
+ST: ok
+
+@81 fala id=11321 locutor=京介 alinh=id
+JP: 見るからに痛々しくて、止めようとしても邪魔しないでとか言われるんだ……
+EN: Kyousuke「It's painful to look at, so you wanted to stop her, but＿were told not to interfere in return...」
+HB: Kyousuke「É doloroso olhar para ela, então você queria＿detê-la, mas lhe foi dito para não＿interferir...」
+ES: 「Es doloroso de ver, así que querías detenerla, pero＿te dijeron que no te metieras a cambio...」
+PT: Dá dó de ver, e, quando você tenta impedir, ela diz pra você não atrapalhar...
+ST: ok
+
+@82 fala id=11322 locutor=京介 alinh=id
+JP: そんな時……おまえなら、どうする？
+EN: Kyousuke「At that point... what would you do?」
+HB: Kyousuke「Nesse ponto... o que você faria?」
+ES: 「En ese punto... ¿qué harías?」
+PT: Numa hora dessas... o que você faria?
+ST: ok
+
+@83 fala id=46 locutor=赤城 alinh=id
+JP: 俺の妹はそんなこと言わんっ！！
+EN: Akagi「My sister would never say something like that!」
+HB: Akagi「Minha irmã nunca diria algo assim!」
+ES: 「¡Mi hermana nunca diría algo así!」
+PT: A minha irmã não diria uma coisa dessas!!
+ST: ok
+
+@84 fala id=11323 locutor=京介 alinh=id
+JP: ……予想通りの反応をありがとよ
+EN: Kyousuke「...Thanks for reacting just like what I expected.」
+HB: Kyousuke「...Obrigado por reagir exatamente como eu＿esperava.」
+ES: 「...Gracias por reaccionar exactamente como esperaba.」
+PT: ......Obrigado pela reação previsível.
+ST: ok
+
+@85 fala id=11324 locutor=京介 alinh=id
+JP: もうおまえには何も聞かん
+EN: Kyousuke「I won't ask you again.」
+HB: Kyousuke「Não vou perguntar de novo.」
+ES: 「No te preguntaré de nuevo.」
+PT: Nunca mais te pergunto nada.
+ST: ok
+
+@86 fala id=47 locutor=赤城 alinh=id
+JP: おいおい、俺、今なにか変なことを言ったか？
+EN: Akagi「Hey hey, did I say anything strange just now?」
+HB: Akagi「Ei, eu acabei de dizer algo estranho?」
+ES: 「Oye oye, ¿dije algo extraño hace un momento?」
+PT: Ei, ei, eu falei alguma coisa estranha?
+ST: ok
+
+@87 fala id=11325 locutor=京介 alinh=id
+JP: もう電話切るぞー
+EN: Kyousuke「I'm hanging up-」
+HB: Kyousuke「Vou desligar-」
+ES: 「Estoy colgando-」
+PT: Vou desligar~
+ST: ok
+
+@88 fala id=48 locutor=赤城 alinh=id
+JP: 待てって。なあ、高坂
+EN: Akagi「W-Wait! Hey, Kousaka.」
+HB: Akagi「Espere! Ei, Kousaka.」
+ES: 「¡E-Espera! Oye, Kousaka.」
+PT: Espera aí. Escuta, Kousaka.
+ST: ok
+
+@89 fala id=49 locutor=赤城 alinh=id
+JP: 妹が無茶してる時、兄貴にできることなんて……どこの家も、あんまり変わんないんじゃないのか？
+EN: Akagi「If my sister is being reckless, wouldn't it be more or＿less the same for anyone, doing what an elder＿brother would do?」
+HB: Akagi「Se minha irmã está sendo imprudente, não seria＿mais ou menos o mesmo para qualquer um, fazer＿o que um irmão mais velho faria?」
+ES: 「Si mi hermana está siendo imprudente, ¿no sería más＿o menos lo mismo para cualquiera, haciendo lo que haría＿un hermano mayor?」
+PT: Quando a irmã passa dos limites, o que o irmão mais velho pode fazer... não muda muito de família pra família, né?
+ST: ok
+
+@90 fala id=11326 locutor=京介 alinh=id
+JP: ──ん？　まあ……そうかもな
+EN: Kyousuke「...Eh? Well... I guess so.」
+HB: Kyousuke「...Eh? Bem... acho que sim.」
+ES: 「...¿Eh? Bueno... supongo que sí.」
+PT: —Hm? Bom... pode ser.
+ST: ok
+
+@91 fala id=50 locutor=赤城 alinh=id
+JP: あのコ……おまえにとって、【妹みたいなモン】なんだろ？
+EN: Akagi「That girl... She's 【like a little sister】 to you, isn't it?」
+HB: Akagi「Aquela garota... Ela é 【como uma irmãzinha】＿para você, não é?」
+ES: 「Esa chica... Es 【como una hermanita】 para ti, ¿no?」
+PT: Aquela menina... é 【Tipo uma irmã】 pra você, não é?
+NT: 【妹みたいなモン】 [provisório]: 'Tipo uma irmã' (palavra-chave O.R.E.).
+ST: ok
+
+@92 narracao id=7645 alinh=id
+JP: 妹──黒猫が、俺の妹ねぇ……
+EN: Little sister... Kuroneko isn't my sister...
+HB: Irmãzinha... Kuroneko não é minha irmã...
+ES: ¿Hermanita...? Kuroneko no es mi hermana...
+PT: Irmã— a Kuroneko, minha irmã, é...
+ST: ok
+
+@93 narracao id=7646 alinh=id
+JP: そういや、黒猫本人もそんなこと言ってた頃があったな……
+EN: Which reminds me, Kuroneko herself once said＿something similar before...
+HB: O que me lembra, a própria Kuroneko disse uma vez＿algo semelhante antes...
+ES: Lo que me recuerda, la propia Kuroneko dijo algo similar＿antes...
+PT: Falando nisso, teve uma época em que a própria Kuroneko disse algo assim...
+ST: ok
+
+@94 narracao id=7647 alinh=id
+JP: そん時も思ったがよ……おまえ……妹ってのは、コレだろ？
+EN: I thought about it... If you're my sister, it'll turn out＿like this?
+HB: Pensei sobre isso... Se você fosse minha irmã,＿seria assim?
+ES: Lo pensé... Si fueras mi hermana, ¿resultaría así?
+PT: Naquela hora eu também pensei... escuta... irmã é isto aqui, né?
+NT: Narração dirigida ao Akagi; コレ = Kirino (imaginada em @111).
+ST: ok
+
+@111 fala id=2659 locutor=桐乃 alinh=id
+JP: なにじろじろ見てんの？　キモ
+EN: Kirino「Why are you staring at me? Gross.」
+HB: Kirino「Por que você está me encarando? Que nojo.」
+ES: 「¿Por qué me estás mirando fijamente? Asqueroso.」
+PT: Tá me encarando por quê? Nojento.
+ST: ok
+
+@114 narracao id=7648 alinh=id
+JP: 黒猫が、コレみたいになる、ねぇ……
+EN: Kuroneko would be like her...
+HB: Kuroneko seria como ela...
+ES: Kuroneko sería como ella...
+PT: A Kuroneko ficar igual a isto aqui, é...
+ST: ok
+
+@119 fala id=4341 locutor=黒猫 alinh=id
+JP: なにを見ているの？　キモ
+EN: Kuroneko「What are you looking at? Gross.」
+HB: Kuroneko「Para onde você está olhando? Nojento.」
+ES: 「¿Qué estás mirando? Asqueroso.」
+PT: O que está olhando? Nojento.
+NT: Kuroneko imaginada falando como a Kirino.
+ST: ok
+
+@120 narracao id=7649 alinh=id
+JP: ……こんな、感じ？
+EN: ...Something like that?
+HB: ...Algo parecido?
+ES: ...¿Algo así?
+PT: ......Assim?
+ST: ok
+
+@127 fala id=11327 locutor=京介 alinh=id
+JP: そりゃ……嫌だな
+EN: Kyousuke「That would be... rather unpleasant.」
+HB: Kyousuke「Isso seria... bastante desagradável.」
+ES: 「Eso sería... bastante desagradable.」
+PT: Aí... não quero, não.
+ST: ok
+
+@128 fala id=51 locutor=赤城 alinh=id
+JP: そうなのか？　だって、【かわいい後輩】なんだろ？
+EN: Akagi「Really? But isn't she your 【cute kouhai】?」
+HB: Akagi「Sério? Mas ela não é a sua 【linda kouhai】?」
+ES: 「¿En serio? ¿Pero no es ella tu 【linda kohai】?」
+PT: Não? Mas ela não é a sua 【Caloura fofa】?
+ST: ok
+
+@144 fala id=11328 locutor=京介 alinh=id
+JP: なあ、赤城よ。俺は今、本気でおまえが心配になったんだが
+EN: Kyousuke「Say, Akagi, I'm really worried about you now.」
+HB: Kyousuke「Diga, Akagi, estou muito preocupado com você＿agora.」
+ES: 「Dime, Akagi, ahora estoy realmente preocupado por ti.」
+PT: Escuta, Akagi. Agora eu fiquei preocupado com você de verdade.
+ST: ok
+
+@145 fala id=11329 locutor=京介 alinh=id
+JP: なんで、『かわいい後輩』イコール『妹』なんだよ
+EN: Kyousuke「Why does 'cute kouhai' equal 'little sister'?」
+HB: Kyousuke「Por que 'linda kouhai' é igual a 'irmãzinha'?」
+ES: 「¿Por qué 'linda kohai' equivale a 'hermanita'?」
+PT: Por que "caloura fofa" é igual a "irmã"?
+ST: ok
+
+@146 fala id=52 locutor=赤城 alinh=id
+JP: はあ？　なんでだよ？
+EN: Akagi「Huh? Why?」
+HB: Akagi「Hã? Por que?」
+ES: 「¿Huh? ¿Por qué?」
+PT: Hã? Por quê?
+ST: ok
+
+@147 fala id=11330 locutor=京介 alinh=id
+JP: なら赤城よ。なぜ年下で気にかけてる相手だったら、みんな妹だと認識する？
+EN: Kyousuke「Then let me ask you again, Akagi, why do you see＿people you are concerned about and younger than＿you as little sisters?」
+HB: Kyousuke「Então, deixe-me perguntar novamente, Akagi, por que＿você vê as pessoas com quem se preocupa e mais＿jovens do que você como irmãzinhas?」
+ES: 「Entonces déjame preguntarte otra vez, Akagi, ¿por qué ves＿a las personas por las que te preocupas y que son más＿jóvenes que tú como hermanitas?」
+PT: Então me diz, Akagi. Por que, se é alguém mais novo de quem você cuida, você enxerga todo mundo como irmã?
+ST: ok
+
+@148 fala id=53 locutor=赤城 alinh=id
+JP: 失礼なヤツだな、おまえ……俺の妹は、１人だけだ！
+EN: Akagi「You sure are being disrespectful... I only have one＿single sister!」
+HB: Akagi「Você certamente está sendo desrespeitoso...＿Eu só tenho uma única irmã!」
+ES: 「Seguro que estás siendo irrespetuoso... ¡Yo solo tengo＿una sola hermana!」
+PT: Que desaforo... a minha irmã é uma só!
+ST: ok
+
+@149 fala id=11331 locutor=京介 alinh=id
+JP: しっとるわ！
+EN: Kyousuke「I know that!」
+HB: Kyousuke「Eu sei disso!」
+ES: 「¡Eso lo sé!」
+PT: Isso eu sei!
+ST: ok
+
+@151 fala id=11332 locutor=京介 alinh=id
+JP: とりあえず、電話切っぞ
+EN: Kyousuke「I'm hanging up.」
+HB: Kyousuke「Vou desligar.」
+ES: 「Estoy colgando.」
+PT: Enfim, vou desligar.
+ST: ok
+
+@152 fala id=54 locutor=赤城 alinh=id
+JP: おう、なんかよくわかんねーけど頑張れよ
+EN: Akagi「Okay, I don't really get it, but good luck anyway.」
+HB: Akagi「Ok, eu realmente não entendo, mas boa sorte de＿qualquer maneira.」
+ES: 「De acuerdo, no lo entiendo muy bien, pero buena suerte＿de todos modos.」
+PT: Tá, não entendi direito, mas boa sorte.
+ST: ok
+
+@153 fala id=55 locutor=赤城 alinh=id
+JP: ……けどおまえ、どうするつもりなんだ？
+EN: Akagi「...But what are you planning to do?」
+HB: Akagi「...Mas o que você está planejando fazer?」
+ES: 「...Pero, ¿qué planeas hacer?」
+PT: ......Mas o que você pretende fazer?
+ST: ok
+
+@154 fala id=11333 locutor=京介 alinh=id
+JP: さあ……
+EN: Kyousuke「Who knows...」
+HB: Kyousuke「Quem sabe...」
+ES: 「Quién sabe...」
+PT: Sei lá...
+ST: ok
+
+@155 fala id=11334 locutor=京介 alinh=id
+JP: もうちょっと、考えてみるさ。そんじゃ
+EN: Kyousuke「I guess I'll try thinking about it some more. See ya.」
+HB: Kyousuke「Acho que vou tentar pensar um pouco mais sobre＿isso. Até mais.」
+ES: 「Supongo que intentaré pensarlo＿un poco más. Nos vemos.」
+PT: Vou pensar mais um pouco. Tchau.
+ST: ok

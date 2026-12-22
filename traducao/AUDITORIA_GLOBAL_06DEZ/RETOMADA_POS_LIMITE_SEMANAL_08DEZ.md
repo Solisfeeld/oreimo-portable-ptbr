@@ -1324,3 +1324,8 @@ intocada. **Próximo: L2** (leitura JP × PT de 1.901 falas do D2, 1.862 em BKIR
 - Bloco 3 do L2 aprovado e aplicado (18 falas, item `L2_B3`, commit 9a25d42d); testes da nuvem OK.
 - L5: 3.480 falas propostas (A 2.911, B 135, C 434) em `AUDITORIA_LINGUISTICA_17DEZ/L5_22dez/`. Simulação: 0 recusadas. **Nada aplicado.**
 - Próximo: aprovação do Mike → aplicar os lotes C, B e A com `ling_aplicar_17dez.py --sem-obj`, criar a regressão, rodar os testes. Depois: títulos, D1 (176 falas), L3 e L4.
+
+### 22/12 — L5 aplicado ao fonte (lotes A, B e C)
+- 3.480 falas, 0 recusadas (itens `L5_A`, `L5_B`, `L5_C`). Testes da nuvem OK; regressão nova `testes/teste_pontuacao_travessao_reticencias.py`.
+- Pendente do Mike: lote D (11 falas), 4 títulos, `_GSEN_0022A`@52, 176 falas do D1 com "......", e a decisão sobre L3 e L4.
+- Pendente na etapa local: OBJ em memória (L1, L2 e L5) com `AG/ETAPA_LOCAL_22DEZ/PROMPT_LOCAL_OBJ_EM_MEMORIA.md`.

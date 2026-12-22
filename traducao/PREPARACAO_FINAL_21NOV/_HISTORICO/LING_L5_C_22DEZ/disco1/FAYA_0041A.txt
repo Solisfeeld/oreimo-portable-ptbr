@@ -1,0 +1,384 @@
+# CENA FAYA_0041A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: あやせ編・修羅場編
+EN: Ayase Route ・ Carnage Arc
+HB: Rota Ayase ・ Arco da Carnificina
+ES: Ruta de Ayase · El Arco De La Masacre
+PT: Rota Ayase · O barraco
+ST: ok
+
+@22 fala id=3138 locutor=桐乃 alinh=id
+JP: ……相談があるんだケド
+EN: Kirino「...I need some advice.」
+HB: Kirino「...Necessito de aconselhamento.」
+ES: 「...Necesito un consejo.」
+PT: ......Preciso de um conselho.
+ST: ok
+
+@23 fala id=14433 locutor=京介 alinh=id
+JP: おいおい、久しぶりだなその台詞
+EN: Kyousuke「Oh, haven't heard that in a while.」
+HB: Kyousuke「Ah, faz tempo que não ouço isso.」
+ES: 「Oh, no había escuchado eso en un tiempo.」
+PT: Ô, fazia tempo que eu não ouvia essa frase.
+ST: ok
+
+@24 fala id=14434 locutor=京介 alinh=id
+JP: 人生相談は、前回ので最後なんじゃなかったか？
+EN: Kyousuke「Though wasn't our previous session supposed to＿be the last one?」
+HB: Kyousuke「Embora nossa sessão anterior não devesse＿ter sido a última?」
+ES: 「Aunque, ¿no se suponía que nuestra sesión anterior era＿la última?」
+PT: O conselho de vida da outra vez não era o último?
+ST: ok
+
+@31 fala locutor=桐乃 alinh=seq
+JP: ………………
+EN: Kirino「...」
+HB: Kirino「...」
+ES: 「...」
+PT: ..................
+NT: reaproveitado de FAYA_0005A@125
+ST: ok
+
+@32 narracao id=9526 alinh=id
+JP: ……おおっと、深刻そうだ
+EN: Oh, seems like she's serious about this.
+HB: Oh, parece que ela está falando sério sobre isso.
+ES: Oh, parece que va en serio con esto.
+PT: ......Opa, parece sério.
+ST: ok
+
+@33 fala id=14435 locutor=京介 alinh=id
+JP: 茶化して悪かった。……話してみろよ
+EN: Kyousuke「Sorry. So, let's hear it.」
+HB: Kyousuke「Desculpe. Então, vamos ouvir.」
+ES: 「Perdón. Entonces, escuchemos.」
+PT: Foi mal brincar. ......Fala.
+ST: ok
+
+@36 fala id=3139 locutor=桐乃 alinh=id
+JP: うん……あの……あやせのことなんだけど、さ
+EN: Kirino「Well, it's... It's about Ayase.」
+HB: Kirino「Bem, é... É sobre Ayase.」
+ES: 「Bueno, es... Es sobre Ayase.」
+PT: Tá... é que... é sobre a Ayase.
+ST: ok
+
+@37 fala id=14436 locutor=京介 alinh=id
+JP: あやせの？
+EN: Kyousuke「Ayase?」
+HB: Kyousuke「Ayase?」
+ES: 「¿Ayase?」
+PT: A Ayase?
+ST: ok
+
+@39 fala id=3140 locutor=桐乃 alinh=id
+JP: うん
+EN: Kirino「Yeah.」
+HB: Kirino「Sim.」
+ES: 「Sí.」
+PT: É.
+ST: ok
+
+@40 narracao id=9527 alinh=id
+JP: ……それなら余計にほっとけないな。何しろあやせは──俺の彼女なんだから
+EN: Then I have to take this seriously. Ayase is my＿girlfriend, after all.
+HB: Então eu tenho que levar isso a sério. Afinal,＿Ayase é minha namorada.
+ES: Entonces tengo que tomarme esto en serio. Ayase es＿mi novia, después de todo.
+PT: ......Aí é que não dá pra deixar pra lá. Afinal, a Ayase é a minha namorada.
+ST: ok
+
+@41 fala id=3141 locutor=桐乃 alinh=id
+JP: 実は……あやせ、最近付き合い悪くてさ
+EN: Kirino「Actually... Lately, we haven't really seen eye to eye.」
+HB: Kirino「Na verdade... Ultimamente, não temos nos visto＿cara a cara.」
+ES: 「En realidad... Últimamente, no hemos estado viendo＿las cosas de la misma manera.」
+PT: É que... ultimamente a Ayase não tem saído comigo.
+ST: ok
+
+@42 fala id=14437 locutor=京介 alinh=id
+JP: えっ？
+EN: Kyousuke「Eh?」
+HB: Kyousuke「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@48 fala id=3142 locutor=桐乃 alinh=id
+JP: もしかしてあたし……避けられちゃってるのかな、って
+EN: Kirino「I was thinking... Maybe she's avoiding me or＿something.」
+HB: Kirino「Eu estava pensando... Talvez ela esteja me＿evitando ou algo assim.」
+ES: 「Estaba pensando... Quizás me está evitando o algo así.」
+PT: Será que... ela tá me evitando?
+ST: ok
+
+@49 fala id=3143 locutor=桐乃 alinh=id
+JP: この前、一緒にアキバ行ったときも怒らせちゃったし……
+EN: Kirino「Not so long ago, we went to Akiba together and I＿made her angry.」
+HB: Kirino「Não muito tempo atrás, fomos juntos para Akiba＿e eu a deixei com raiva.」
+ES: 「Hace no mucho, fuimos a Akiba juntas y la hice enojar.」
+PT: Outro dia, quando fomos juntas a Akiba, também deixei ela brava...
+ST: ok
+
+@50 narracao id=9529 alinh=id
+JP: あやせに【エッチなゲーム】の話を二時間もしたとかいう、アレか……
+EN: That time when she went on about 【H-games】 for＿two hours, huh.
+HB: Aquela vez em que ela falou sobre 【H-games】＿por duas horas, hein.
+ES: Esa vez que se pasó dos horas hablando de 【H-games】, huh.
+PT: Aquilo de falar de 【Jogos eróticos】 duas horas pra Ayase, é...
+ST: ok
+
+@56 fala id=3144 locutor=桐乃 alinh=id
+JP: やっぱりあたしの趣味が受けいれられなくて……嫌われちゃったのかも
+EN: Kirino「Maybe she really can't accept my hobbies... And＿now she doesn't like me anymore.」
+HB: Kirino「Talvez ela realmente não aceite meus hobbies...＿E agora ela não gosta mais de mim.」
+ES: 「Quizás realmente no puede aceptar mis aficiones... Y ahora＿ya no le gusto.」
+PT: Vai ver que ela não conseguiu aceitar o meu hobby... e passou a me odiar.
+ST: ok
+
+@57 fala id=14438 locutor=京介 alinh=id
+JP: そんなわけねーだろ
+EN: Kyousuke「Nope, that ain't happening.」
+HB: Kyousuke「Não, isso não está acontecendo.」
+ES: 「No, eso no está pasando.」
+PT: Claro que não, né.
+ST: ok
+
+@58 narracao id=9530 alinh=id
+JP: さすが親友。まったく同じ悩みを相談してくるとは……仲がよくて羨ましいぜ
+EN: They truly are best friends. They even come＿seeking advice for the same reasons. That kind of＿friendship makes me a bit jealous.
+HB: Elas realmente são melhores amigas. Elas até＿procuram conselhos pelos mesmos motivos. Esse tipo＿de amizade me deixa um pouco ciumento.
+ES: Son verdaderamente mejores amigas. Hasta vienen a buscar＿consejo por las mismas razones. Ese tipo de amistad me pone＿un poco celoso.
+PT: Melhores amigas mesmo. Vir pedir conselho com exatamente o mesmo problema... dá inveja de tão amigas.
+ST: ok
+
+@59 fala id=3145 locutor=桐乃 alinh=id
+JP: でも、いままでこんなこと……なかったのに
+EN: Kirino「But something like this... It's never happened＿before.」
+HB: Kirino「Mas algo assim... Nunca aconteceu antes.」
+ES: 「Pero algo así... Nunca ha pasado antes.」
+PT: Mas nunca tinha acontecido isso...
+ST: ok
+
+@61 fala id=3146 locutor=桐乃 alinh=id
+JP: 昨日も、一昨日も……仕事はないはずなのに、遊びに誘っても用事があるって断られちゃったし……用事がなんなのか、教えてくれないし……おかしいって絶対
+EN: Kirino「Yesterday and the day before that, she said she had＿something else to do when I asked her out, even＿though there wasn't any work. And then she」
+EN: Kirino「wouldn't even tell me what it was. It's definitely＿suspicious.」
+HB: Kirino「Ontem e no dia anterior, ela disse que tinha outra＿coisa para fazer quando eu a convidei para sair,＿mesmo que não houvesse」
+HB: Kirino「trabalho. E então ela nem mesmo me disse o que era.＿É definitivamente suspeito.」
+ES: 「Ayer y anteayer, dijo que tenía algo más que hacer cuando＿la invité a salir, aunque no había trabajo. Y luego」
+ES: 「ni siquiera me dijo qué era. Es＿definitivamente sospechoso.」
+PT: Ontem e anteontem... ela não tinha trabalho, mas, quando chamei pra sair, recusou dizendo que tinha compromisso... e não me conta que compromisso é... tá estranho, com certeza.
+ST: ok
+
+@62 narracao id=9531 alinh=id
+JP: 昨日も一昨日も、あやせは俺と遊んでいたんだよ。──なんて言えるか！
+EN: Both times she was out with me. Though I can't tell＿her that.
+HB: Nas duas vezes ela saiu comigo. Embora eu não possa＿dizer isso a ela.
+ES: Ambas veces estaba fuera conmigo. Aunque no puedo decirle＿eso.
+PT: Ontem e anteontem a Ayase tava saindo comigo. —Como é que eu vou dizer isso!
+ST: ok
+
+@63 narracao id=9532 alinh=id
+JP: ──まいったな
+EN: Oh boy.
+HB: Puxa vida.
+ES: Oh, vaya.
+PT: —Que enrascada.
+ST: ok
+
+@64 fala id=14439 locutor=京介 alinh=id
+JP: なあ、桐乃。そんなに心配するなよ
+EN: Kyousuke「Hey, Kirino, you don't have to worry.」
+HB: Kyousuke「Ei, Kirino, você não precisa se preocupar.」
+ES: 「Oye, Kirino, no tienes que preocuparte.」
+PT: Escuta, Kirino. Não se preocupa tanto.
+ST: ok
+
+@65 fala id=14440 locutor=京介 alinh=id
+JP: あやせがおまえのことを嫌いになるなんて──あるわけないだろ？
+EN: Kyousuke「It's just impossible that Ayase would hate you,＿right?」
+HB: Kyousuke「É simplesmente impossível que Ayase te odeie,＿certo?」
+ES: 「Es simplemente imposible que Ayase te odie, ¿verdad?」
+PT: A Ayase passar a te odiar— não tem como, né?
+ST: ok
+
+@71 fala id=3147 locutor=桐乃 alinh=id
+JP: わかってるよ。いまさらオタ話で喧嘩したくらいで……あやせとの仲がどうにかなっちゃうなんて、あるわけない。それはわかってる。でも……
+EN: Kirino「I know that. It's only because of otaku stuff that＿we've argued... It's not like our relationship would be＿affected by that. I know that, but...」
+HB: Kirino「Eu sei disso. É só por causa de coisas de otaku que＿temos discutido. Não é como se nosso relacionamento＿fosse afetado por isso. Eu sei disso, mas...」
+ES: 「Lo sé. Es solo por las cosas otaku que hemos peleado...＿No es como si nuestra relación se viera afectada por eso. Lo sé,＿pero...」
+PT: Eu sei. Só por uma briga por causa de papo otaku... a minha amizade com a Ayase não vai acabar. Isso eu sei. Mas...
+ST: ok
+
+@72 fala id=14441 locutor=京介 alinh=id
+JP: でも？
+EN: Kyousuke「But?」
+HB: Kyousuke「Mas?」
+ES: 「¿Pero?」
+PT: Mas?
+ST: ok
+
+@78 fala locutor=桐乃 alinh=seq
+JP: ………………
+EN: Kirino「...」
+HB: Kirino「...」
+ES: 「...」
+PT: ..................
+NT: reaproveitado de FAYA_0005A@125
+ST: ok
+
+@79 narracao id=9533 alinh=id
+JP: 桐乃は俯いて、黙り込んでしまった
+EN: Kirino lowered her head in silence.
+HB: Kirino abaixou a cabeça em silêncio.
+ES: Kirino bajó la cabeza en silencio.
+PT: A Kirino baixou a cabeça e ficou calada.
+ST: ok
+
+@80 fala id=3148 locutor=桐乃 alinh=id
+JP: ……やっぱ、いい
+EN: Kirino「...Never mind, it's fine.」
+HB: Kirino「...Não importa, está tudo bem.」
+ES: 「...Olvídalo, está bien.」
+PT: ......Deixa pra lá.
+ST: ok
+
+@81 fala id=14442 locutor=京介 alinh=id
+JP: え？
+EN: Kyousuke「Eh?」
+HB: Kyousuke「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@87 fala id=3149 locutor=桐乃 alinh=id
+JP: ……あんたには、相談しない
+EN: Kirino「I won't ask you for advice.」
+HB: Kirino「Não vou te pedir conselhos.」
+ES: 「No te pediré consejo.」
+PT: ......Pra você eu não vou pedir conselho.
+NT: Revisão: 相談しない = não pedir conselho (não 'não falar').
+ST: ok
+
+@88 fala id=14443 locutor=京介 alinh=id
+JP: な、なんでだよ。言いかけといてそりゃねーだろ
+EN: Kyousuke「W-Wait, what? Don't just stop like that!」
+HB: Kyousuke「E-Espere, o quê? Não pare assim!」
+ES: 「E-Espera, ¿qué? ¡No te detengas así!」
+PT: P-por quê? Começar e parar assim não dá, né.
+ST: ok
+
+@94 fala id=3150 locutor=桐乃 alinh=id
+JP: いいから！　ほっといてよ！
+EN: Kirino「I said it's fine! Leave me alone!」
+HB: Kirino「Eu disse que está tudo bem! Me deixe em paz!」
+ES: 「¡Dije que está bien! ¡Déjame en paz!」
+PT: Deixa! Me deixa em paz!
+ST: ok
+
+@95 fala id=14444 locutor=京介 alinh=id
+JP: ほっとけるか！
+EN: Kyousuke「I can't do that!」
+HB: Kyousuke「Eu não posso fazer isso!」
+ES: 「¡No puedo hacer eso!」
+PT: E eu vou deixar!?
+ST: ok
+
+@97 fala id=14445 locutor=京介 alinh=id
+JP: あのさ……あやせとの仲なら……俺がなんとかしてやるよ
+EN: Kyousuke「Look, if it's Ayase... I might be able to do something.」
+HB: Kyousuke「Olha, se for Ayase... talvez eu possa fazer algo.」
+ES: 「Mira, si es sobre Ayase... quizás pueda hacer algo.」
+PT: Escuta... se é a amizade com a Ayase... eu dou um jeito.
+ST: ok
+
+@98 fala id=14446 locutor=京介 alinh=id
+JP: 一年前のあのときみたいに。今度はもっとうまく、サクッと解決してやる
+EN: Kyousuke「You know, like last year, but this time I'll do it even＿better.」
+HB: Kyousuke「Sabe, como no ano passado, mas desta vez vou fazer＿ainda melhor.」
+ES: 「Sabes, como el año pasado, pero esta vez lo haré incluso＿mejor.」
+PT: Como naquela vez, um ano atrás. Desta vez, resolvo melhor e mais rápido.
+ST: ok
+
+@99 fala id=14447 locutor=京介 alinh=id
+JP: だから心配するな。俺に任せろ
+EN: Kyousuke「So don't worry and just leave it to me.」
+HB: Kyousuke「Então não se preocupe e deixe comigo.」
+ES: 「Así que no te preocupes y déjamelo a mí.」
+PT: Então não se preocupa. Deixa comigo.
+ST: ok
+
+@100 narracao id=9534 alinh=id
+JP: 桐乃が言いかけたことが、何だったのかはわからない
+EN: I don't really know what she wanted to talk to me＿about.
+HB: Eu realmente não sei sobre o que ela queria falar＿comigo.
+ES: Realmente no sé de qué quería hablar conmigo.
+PT: Não sei o que a Kirino ia dizer.
+ST: ok
+
+@101 narracao id=9535 alinh=id
+JP: でも、この悩みは楽に解決できるだろう
+EN: But I think I can solve the problem quite easily.
+HB: Mas acho que posso resolver o problema＿com bastante facilidade.
+ES: Pero creo que puedo resolver el problema con bastante＿facilidad.
+PT: Mas esse problema dá pra resolver fácil.
+ST: ok
+
+@102 narracao id=9536 alinh=id
+JP: 桐乃の気持ちを、あやせにそのまま伝えればいい
+EN: I just have to tell Ayase how Kirino feels.
+HB: Eu só tenho que dizer a Ayase como Kirino se sente.
+ES: Solo tengo que decirle a Ayase cómo se siente Kirino.
+PT: É só passar pra Ayase o que a Kirino sente, do jeito que é.
+ST: ok
+
+@103 narracao id=9537 alinh=id
+JP: 何の問題もないはずだ
+EN: No problem at all.
+HB: Não há problema algum.
+ES: No hay ningún problema.
+PT: Não deve ter problema nenhum.
+ST: ok
+
+@104 narracao id=9538 alinh=id
+JP: 桐乃はあやせのことが大好きで──
+EN: I mean, Kirino loves Ayase.
+HB: Quer dizer, Kirino ama Ayase.
+ES: Quiero decir, Kirino quiere a Ayase.
+PT: A Kirino adora a Ayase—
+ST: ok
+
+@105 narracao id=9540 alinh=id
+JP: あやせも桐乃のことが、大好きなんだから
+EN: Ayase loves Kirino just as much.
+HB: Ayase ama Kirino tanto quanto ela.
+ES: Ayase quiere a Kirino igual de mucho.
+PT: e a Ayase também adora a Kirino.
+ST: ok
+
+@111 fala id=3151 locutor=桐乃 alinh=id
+JP: あんたこそ、心配しないで
+EN: Kirino「Look, you don't have to worry about this.」
+HB: Kirino「Olha, você não precisa se preocupar com isso.」
+ES: 「Mira, no tienes que preocuparte por esto.」
+PT: Você é que não precisa se preocupar.
+ST: ok
+
+@112 fala id=3152 locutor=桐乃 alinh=id
+JP: 他のやつに、相談するから
+EN: Kirino「I'll just ask someone else for advice.」
+HB: Kirino「Vou apenas pedir conselhos a outra pessoa.」
+ES: 「Solo le pediré consejo a alguien más.」
+PT: Vou pedir conselho pra outra pessoa.
+ST: ok
+
+@113 narracao id=9541 alinh=id
+JP: 結局桐乃は、言いかけたことを、俺に教えてはくれなかった
+EN: And in the end, Kirino never told me what was on＿her mind.
+HB: E no final, Kirino nunca me disse o que estava＿pensando.
+ES: Y al final, Kirino nunca me dijo lo que tenía en mente.
+PT: No fim, a Kirino não me contou o que ia dizer.
+ST: ok

@@ -126,3 +126,11 @@ Pergunta feita ao Mike: "Aprova as 50 propostas dos blocos 1 e 2 do L2, incluind
 > Aprovar e iniciar L5
 
 (Resposta à pergunta: "Aprova as 18 propostas do bloco final do L2 e autoriza aplicá-las às cenas, com commit e push em `arquivo-completo`?")
+
+---
+
+## I. Pedido do Mike depois do levantamento do L5 (22/12/2026, texto integral)
+
+> Aplicar os três lotes
+
+(Resposta à pergunta: "Autoriza aplicar os lotes A, B e C do L5 às cenas (3.421 falas do Disco 2 e 59 do Disco 1), com commit e push em `arquivo-completo`?")

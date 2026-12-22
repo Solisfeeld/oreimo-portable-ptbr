@@ -1,0 +1,875 @@
+# CENA DSAO_0024A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・黒猫の使い魔でござる
+EN: Saori Route ・ Kuroneko's Familiar
+HB: Rota Saori ・ Familiar de Kuroneko
+ES: Ruta de Saori · La Familiar De Kuroneko
+PT: Rota Saori · Do familiar da Kuroneko
+ST: ok
+
+@20 fala id=16533 locutor=麻奈実 alinh=id
+JP: 明日から夏休みだから、みんな早く帰っちゃうんだね
+EN: Manami「Summer vacation starts tomorrow, so everyone's＿leaving early.」
+HB: Manami「As férias de verão começam amanhã, então todos＿estão saindo cedo.」
+ES: 「Las vacaciones de verano comienzan mañana, así que todos＿se van temprano.」
+PT: As férias de verão começam amanhã, então todo mundo foi embora cedo, né.
+ST: ok
+
+@21 fala id=12938 locutor=京介 alinh=id
+JP: そりゃ、終業式の日に学校に残るモノ好きなんかいねーだろ
+EN: Kyousuke「Well, there isn't anyone who likes to stay on the day＿of the closing ceremony.」
+HB: Kyousuke「Bem, não há quem goste de ficar no dia da＿cerimónia de encerramento.」
+ES: 「Bueno, no hay nadie a quien le guste quedarse el día de＿la ceremonia de clausura.」
+PT: Claro, ninguém é doido de ficar na escola no dia da cerimônia de encerramento.
+ST: ok
+
+@27 fala id=16534 locutor=麻奈実 alinh=id
+JP: そっか。そうだよね
+EN: Manami「Oh. That's true.」
+HB: Manami「Oh. Isso é verdade.」
+ES: 「Oh. Es cierto.」
+PT: É mesmo. Tem razão.
+ST: ok
+
+@33 fala id=16535 locutor=麻奈実 alinh=id
+JP: じゃあ、わたしたちもそろそろ帰ろっか？
+EN: Manami「Then, let's go home as well?」
+HB: Manami「Então, vamos para casa também?」
+ES: 「Entonces, ¿nos vamos a casa también?」
+PT: Então, vamos embora também?
+ST: ok
+
+@34 fala id=12939 locutor=京介 alinh=id
+JP: ああ、そうだな
+EN: Kyousuke「Ah, okay.」
+HB: Kyousuke「Ah, ok.」
+ES: 「Ah, está bien.」
+PT: É, vamos.
+NT: reaproveitado de BKIR_0140E@97 (havia 2 versões)
+ST: ok
+
+@47 narracao id=8076 alinh=id
+JP: ん……あそこにいるのは……
+EN: Hmm... That person over there is...
+HB: Hmm... Aquela pessoa ali é...
+ES: Hmm... Esa persona de allá es...
+PT: Hm... quem tá ali é...
+ST: ok
+
+@48 fala id=12940 locutor=京介 alinh=id
+JP: 黒猫！
+EN: Kyousuke「Kuroneko!」
+HB: Kyousuke「Kuroneko!」
+ES: 「¡Kuroneko!」
+PT: Kuroneko!
+ST: ok
+
+@54 fala id=4884 locutor=黒猫 alinh=id
+JP: ……あら、先輩方。ごきげんよう
+EN: Kuroneko「...oh, Kousaka-senpai, Tamura-senpai. Nice to meet＿you.」
+HB: Kuroneko「...oh, Kousaka-senpai, Tamura-senpai.＿Prazer em conhecê-lo.」
+ES: 「...oh, Kousaka-senpai, Tamura-senpai. Encantada＿de conocerlos.」
+PT: ......Ora, senpais. Saudações.
+NT: 先輩方 = Kyousuke e Manami ('senpais').
+ST: ok
+
+@59 fala id=16536 locutor=麻奈実 alinh=id
+JP: こんにちは、五更さん
+EN: Manami「Good afternoon, Gokou-san.」
+HB: Manami「Boa tarde, Gokou-san.」
+ES: 「Buenas tardes, Gokou-san.」
+PT: Olá, Gokou-san.
+ST: ok
+
+@65 fala id=16537 locutor=麻奈実 alinh=id
+JP: たくさん荷物を持ってるみたいだけど、大丈夫？　わたし、手伝おうか？
+EN: Manami「You look like you're carrying many things, but are＿you all right? Shall I help?」
+HB: Manami「Parece que você está carregando muitas coisas,＿mas você está bem? Devo ajudar?」
+ES: 「Parece que llevas muchas cosas, pero ¿estás bien? ¿Te＿ayudo?」
+PT: Você tá carregando um monte de coisa; tá tudo bem? Quer que eu ajude?
+ST: ok
+
+@66 narracao id=8077 alinh=id
+JP: 麻奈実の言う通り、黒猫は両手に手提げを持っていた
+EN: Just as Manami says, Kuroneko was carrying bags＿in both hands.
+HB: Assim como Manami diz, Kuroneko carregava sacos＿em ambas as mãos.
+ES: Tal como dijo Manami, Kuroneko llevaba bolsas en ambas＿manos.
+PT: Como a Manami disse, a Kuroneko carregava sacolas nas duas mãos.
+ST: ok
+
+@67 narracao id=8079 alinh=id
+JP: 中には分厚い辞書のような本が、何冊も入っているのが見える
+EN: I can see several books which are as thick as＿dictionaries stuffed inside.
+HB: Eu posso ver vários livros que são tão espessos＿quanto dicionários recheados dentro.
+ES: Puedo ver varios libros tan gruesos como diccionarios＿metidos dentro.
+PT: Dá pra ver que dentro tem vários livros grossos feito dicionário.
+ST: ok
+
+@68 narracao id=8080 alinh=id
+JP: この本を黒猫が運ぶのは、ちょいとばかし辛そうだ
+EN: It looks tough for Kuroneko to carry these.
+HB: Parece difícil para Kuroneko carregar isso.
+ES: Se ve difícil para Kuroneko cargar todo eso.
+PT: Carregar esses livros parece meio pesado pra Kuroneko.
+ST: ok
+
+@69 fala id=4885 locutor=黒猫 alinh=id
+JP: ……心配は結構よ
+EN: Kuroneko「There's no need for concern.」
+HB: Kuroneko「Não há necessidade de preocupação.」
+ES: 「No hay necesidad de preocuparse.」
+PT: ......Dispenso a preocupação.
+ST: ok
+
+@75 fala id=4886 locutor=黒猫 alinh=id
+JP: これは闇の眷属にしか扱えないものだから……
+EN: Kuroneko「Only the Denizens of Darkness can handle these...」
+HB: Kuroneko「Apenas os Habitantes das Trevas podem lidar com＿isso...」
+ES: 「Solo los Moradores de las Tinieblas＿pueden manejar esto...」
+PT: Isto é algo que só os da estirpe das trevas podem manusear...
+NT: 闇の眷属 = 'estirpe das trevas' (chuuni).
+ST: ok
+
+@77 fala id=16538 locutor=麻奈実 alinh=id
+JP: やみの　けんぞく？
+EN: Manami「Denizens of Darkness?」
+HB: Manami「Habitantes das Trevas?」
+ES: 「¿Moradores de las Tinieblas?」
+PT: Estirpe das trevas?
+ST: ok
+
+@78 fala id=12941 locutor=京介 alinh=id
+JP: なっ、なんでもねーって！
+EN: Kyousuke「I-It's nothing!」
+HB: Kyousuke「N-Não é nada!」
+ES: 「¡N-Nada!」
+PT: N-não é nada!
+ST: ok
+
+@79 fala id=12942 locutor=京介 alinh=id
+JP: 暑さでちょっと頭が沸騰しちまってんだよな、黒猫！？
+EN: Kyousuke「Just getting a little giddy from the heat, right,＿Kuroneko?」
+HB: Kyousuke「Apenas ficando um pouco tonto com o calor, certo,＿Kuroneko?」
+ES: 「Solo me estoy mareando un poco por el calor, ¿verdad,＿Kuroneko?」
+PT: É que o calor ferveu um pouco a cabeça dela, né, Kuroneko!?
+ST: ok
+
+@85 fala id=4887 locutor=黒猫 alinh=id
+JP: ……人間風情には話すだけ無駄よ
+EN: Kuroneko「...It's useless talking to humans.」
+HB: Kuroneko「...É inútil falar com humanos.」
+ES: 「...Es inútil hablar con humanos.」
+PT: ......Falar com meros humanos é inútil.
+ST: ok
+
+@86 fala id=12943 locutor=京介 alinh=id
+JP: あーあーあー！
+EN: Kyousuke「Ah-Ah-Ah!」
+HB: Kyousuke「Ah-Ah-Ah!」
+ES: 「¡Ah-Ah-Ah!」
+PT: Ah, ah, ah!
+ST: ok
+
+@87 fala id=12944 locutor=京介 alinh=id
+JP: 麻奈実！　俺は黒猫と話があるから、先行っててくんね？
+EN: Kyousuke「Manami! I have something to discuss with＿Kuroneko, so could you go ahead first?」
+HB: Kyousuke「Manami! Eu tenho algo para discutir com Kuroneko,＿então você poderia prosseguir primeiro?」
+ES: 「¡Manami! Tengo algo que discutir con Kuroneko, así＿que ¿podrías ir adelante primero?」
+PT: Manami! Eu preciso conversar com a Kuroneko; pode ir na frente?
+ST: ok
+
+@89 fala id=16539 locutor=麻奈実 alinh=id
+JP: うん？　わかったよ、きょうちゃん
+EN: Manami「Okay. Got it, Kyou-chan.」
+HB: Manami「Ok. Entendi, Kyou-chan.」
+ES: 「Está bien. Entendido, Kyou-chan.」
+PT: Hum? Tá bom, Kyou-chan.
+ST: ok
+
+@95 fala id=12945 locutor=京介 alinh=id
+JP: ……おまえなぁ
+EN: Kyousuke「...You.」
+HB: Kyousuke「...Você.」
+ES: 「...Tú.」
+PT: ......Olha, você...
+ST: ok
+
+@96 fala id=12946 locutor=京介 alinh=id
+JP: 麻奈実の前でも邪気眼発動するのやめろって
+EN: Kyousuke「Don't bring out your evil eye in front of Manami.」
+HB: Kyousuke「Não mostre seu olhar maligno na frente da Manami.」
+ES: 「No saques tu ojo maligno frente a Manami.」
+PT: Para de ativar o olho maligno até na frente da Manami.
+ST: ok
+
+@102 fala id=4888 locutor=黒猫 alinh=id
+JP: ……用事はそれだけ？　なら、そろそろおいとまさせてもらうわ
+EN: Kuroneko「...Is that all? Then, I'll be leaving you behind.」
+HB: Kuroneko「...Isso é tudo? Então, vou deixar você para trás.」
+ES: 「...¿Eso es todo? Entonces, te dejaré atrás.」
+PT: ......É só isso? Então, já vou me retirando.
+ST: ok
+
+@103 fala id=12947 locutor=京介 alinh=id
+JP: お、おい！　そんなに急ぐことねーだろ
+EN: Kyousuke「Hey! There's no need to be in such a hurry.」
+HB: Kyousuke「Ei! Não precisa ter tanta pressa.」
+ES: 「¡Oye! No hay necesidad de tanta prisa.」
+PT: E-ei! Não precisa ter tanta pressa, né?
+ST: ok
+
+@109 fala id=4889 locutor=黒猫 alinh=id
+JP: 生憎、私は先輩と違って忙しいの
+EN: Kuroneko「Unfortunately, I am busy, unlike you.」
+HB: Kuroneko「Infelizmente, estou ocupada, ao contrário de você.」
+ES: 「Desafortunadamente, estoy ocupada, a diferencia de ti.」
+PT: Infelizmente, ao contrário do senpai, eu sou ocupada.
+ST: ok
+
+@115 fala id=4890 locutor=黒猫 alinh=id
+JP: これから、沙織との約束もあるし……
+EN: Kuroneko「I also have a meeting with Saori later on.」
+HB: Kuroneko「Também tenho um encontro com Saori mais tarde.」
+ES: 「También tengo una reunión con Saori más tarde.」
+PT: Ainda tenho um compromisso com a Saori...
+ST: ok
+
+@116 fala id=12948 locutor=京介 alinh=id
+JP: 沙織と約束？
+EN: Kyousuke「A meeting with Saori?」
+HB: Kyousuke「Um encontro com Saori?」
+ES: 「¿Una reunión con Saori?」
+PT: Compromisso com a Saori?
+ST: ok
+
+@122 fala id=4891 locutor=黒猫 alinh=id
+JP: ええ。夏コミに出す新刊のため、どうしても資料が必要なの。この荷物はその資料の一部
+EN: Kuroneko「Yes. I absolutely need materials for my new＿publications to be released during Summer＿Comiket. This baggage is one part of said materials.」
+HB: Kuroneko「Sim. Eu preciso de materiais para minhas novas＿publicações a serem lançadas durante o Comiket de＿Verão. Esta bagagem é uma parte do referido material.」
+ES: 「Sí. Necesito absolutamente materiales para mis nuevas＿publicaciones que saldrán durante el Comiket de Verano. Este＿equipaje es una parte de dichos materiales.」
+PT: Sim. Preciso muito de material de referência para o lançamento novo da Comiket de verão. Esta bagagem é parte desse material.
+ST: ok
+
+@123 fala id=4892 locutor=黒猫 alinh=id
+JP: それで沙織にムックを借りに行く約束をしたのよ
+EN: Kuroneko「So I arranged a meeting with Saori to borrow some＿information booklets from her.」
+HB: Kuroneko「Então marquei um encontro com Saori para pedir＿emprestados alguns livretos informativos dela.」
+ES: 「Así que organicé una reunión con Saori para pedirle＿prestados algunos folletos de información.」
+PT: Por isso, combinei de ir pegar uns mooks emprestados com a Saori.
+NT: ムック = mook (revista-livro de referência).
+ST: ok
+
+@124 fala id=12949 locutor=京介 alinh=id
+JP: 夏コミの新刊？
+EN: Kyousuke「Summer Comiket's new publications?」
+HB: Kyousuke「As novas publicações do Comiket de Verão?」
+ES: 「¿Nuevas publicaciones del Comiket de Verano?」
+PT: Lançamento novo da Comiket de verão?
+ST: ok
+
+@125 narracao id=8081 alinh=id
+JP: 夏コミってあれだろ？　オタクの祭典
+EN: Summer Comiket is that thingy, right? The otaku＿festival.
+HB: O Comiket de Verão é essa coisa, certo?＿O festival otaku.
+ES: El Comiket de Verano es esa cosa, ¿verdad? El festival otaku.
+PT: Comiket de verão é aquilo, né? O festival dos otakus.
+ST: ok
+
+@126 narracao id=8082 alinh=id
+JP: ８月の猛暑の中、桐乃、黒猫、沙織の三人で行った帰り、偶然あやせと会ってオタバレしたんだよなぁ……あの時は酷い目にあったぜ
+EN: In the hot month of August, Kirino, Kuroneko and＿Saori went there; meeting Ayase by chance and＿exposed Kirino's otaku side... That was a dreadful
+EN: time.
+HB: No quente mês de agosto, Kirino, Kuroneko e Saori＿foram lá  encontrando Ayase por acaso e expondo＿o lado otaku de Kirino...  
+HB: Foi uma época horrível.
+ES: En el caluroso mes de agosto, Kirino, Kuroneko y Saori fueron＿allá; encontrándose con Ayase por casualidad y exponiendo＿el lado otaku de Kirino... Fue un
+ES: tiempo horrible.
+PT: No calorão de agosto, a Kirino, a Kuroneko e a Saori foram juntas. Na volta, deram de cara com a Ayase e o segredo otaku veio à tona... Que sufoco eu passei.
+NT: JP: 三人で行った (as três foram); 酷い目にあった = Kyousuke passou maus bocados.
+ST: ok
+
+@127 narracao id=8083 alinh=id
+JP: ──それはともかくとして、だ
+EN: Putting that aside.
+HB: Deixando isso de lado.
+ES: Dejando eso de lado.
+PT: —Mas deixando isso de lado.
+ST: ok
+
+@128 narracao id=8084 alinh=id
+JP: 俺の記憶が正しければ、この夏コミというやつは、お盆の時期に開催していたはずだが……
+EN: If I remember correctly, this Summer Comiket thing＿is held during the Lantern Festival period.
+HB: Se bem me lembro, esta coisa do Comiket de Verão é＿realizada durante o período do Festival das＿Lanternas.
+ES: Si mal no recuerdo, esto del Comiket de Verano se celebra＿durante el periodo del Festival de los Faroles.
+PT: Se não me falha a memória, essa tal Comiket de verão é realizada na época do Obon...
+ST: ok
+
+@129 fala id=12950 locutor=京介 alinh=id
+JP: 俺、そういうの詳しくねーからよくわかんないけど
+EN: Kyousuke「I'm not familiar with it, so I might be wrong.」
+HB: Kyousuke「Eu não estou familiarizado com isso, então posso＿estar errado.」
+ES: 「No estoy familiarizado con eso, así que podría estar＿equivocado.」
+PT: Eu não manjo dessas coisas, então não sei direito, mas...
+ST: ok
+
+@130 fala id=12951 locutor=京介 alinh=id
+JP: 今から資料を借りてて、間に合うもんなのか？
+EN: Kyousuke「Are you able to make it in time if you only start＿borrowing now?」
+HB: Kyousuke「Você é capaz de chegar a tempo se começar a pedir＿emprestado agora?」
+ES: 「¿Podrás terminar a tiempo si solo empiezas a pedir＿prestado ahora?」
+PT: pegando material emprestado só agora, dá tempo?
+ST: ok
+
+@132 fala id=4893 locutor=黒猫 alinh=id
+JP: …………フッ
+EN: Kuroneko「...Hmph.」
+HB: Kuroneko「...Hmph.」
+ES: 「...Hmph.」
+PT: ............Hmph.
+ST: ok
+
+@138 fala id=4894 locutor=黒猫 alinh=id
+JP: だから、忙しいって言ってるでしょう？
+EN: Kuroneko「That's why I said that I'm busy.」
+HB: Kuroneko「É por isso que eu disse que estou ocupada.」
+ES: 「Por eso dije que estoy ocupada.」
+PT: Por isso estou dizendo que estou ocupada, não?
+ST: ok
+
+@139 narracao id=8085 alinh=id
+JP: あ、目逸らしやがった！
+EN: Ah, I overlooked that!
+HB: Ah, eu esqueci isso!
+ES: ¡Ah, pasé eso por alto!
+PT: Ah, desviou o olhar!
+ST: ok
+
+@140 narracao id=8086 alinh=id
+JP: だけど、今ので黒猫が言いたいことはなんとなく察しがついたぜ
+EN: But, now I kind of get what Kuroneko is trying to＿say.
+HB: Mas agora eu meio que entendo o que Kuroneko está＿tentando dizer.
+ES: Pero, ahora entiendo más o menos lo que Kuroneko quiere＿decir.
+PT: Mas, com isso, deu pra sacar mais ou menos o que a Kuroneko quer dizer.
+ST: ok
+
+@141 narracao id=8087 alinh=id
+JP: 要するに、『今、ド修羅場を迎えてます！』ってことなんだろ
+EN: Basically, something like "Let the Crunch Time＿begin!"
+HB: Basicamente, algo como "Que comece a hora do＿Crunch"!
+ES: Básicamente, algo como «¡Que comience la Hora Del Apuro!»
+PT: Resumindo: "Estou em pleno sufoco!", né.
+NT: ド修羅場 = sufoco total (de produção).
+ST: ok
+
+@142 narracao id=8088 alinh=id
+JP: いつもは平静を取り繕っている黒猫だが、今はどこかそわそわしていて落ち着きねえ
+EN: Even the usually calm and composed Kuroneko is＿on tenterhooks at the moment.
+HB: Mesmo a Kuroneko, geralmente calma e composta,＿está aflita no momento.
+ES: Incluso la usualmente tranquila y serena Kuroneko está＿nerviosa en este momento.
+PT: A Kuroneko costuma manter a pose de calma, mas agora tá meio inquieta, sem sossego.
+ST: ok
+
+@143 narracao id=8090 alinh=id
+JP: こうして話してる時間さえ、惜しいのかもな
+EN: As such, she can't even spare time for chatting.
+HB: Portanto, ela não tem tempo para conversar.
+ES: Por ello, ni siquiera puede dedicar tiempo para charlar.
+PT: Vai ver que até o tempo dessa conversa faz falta.
+ST: ok
+
+@144 fala id=12952 locutor=京介 alinh=id
+JP: あのさ、なんならその資料のムックとやら……
+EN: Kyousuke「You know, regarding those information booklets...」
+HB: Kyousuke「Quanto a esses livretos informativos...」
+ES: 「Sabes, sobre esos folletos de información...」
+PT: Escuta, se quiser, esses tais mooks de referência...
+ST: ok
+
+@145 fala id=12953 locutor=京介 alinh=id
+JP: 代わりに俺が取りに行ってやろうか？
+EN: Kyousuke「How about I go get them for you?」
+HB: Kyousuke「Que tal eu ir buscá-los para você?」
+ES: 「¿Qué tal si voy a buscarlos por ti?」
+PT: quer que eu vá buscar no seu lugar?
+ST: ok
+
+@151 fala id=4895 locutor=黒猫 alinh=id
+JP: 先輩が？
+EN: Kuroneko「Senpai will?」
+HB: Kuroneko「Senpai irá?」
+ES: 「¿El senpai lo hará?」
+PT: O senpai?
+ST: ok
+
+@152 fala id=12954 locutor=京介 alinh=id
+JP: 原稿忙しいんだろ？　どうせ俺、暇だし
+EN: Kyousuke「You're busy with the manuscript, right? I'm free＿anyway.」
+HB: Kyousuke「Você está ocupada com o manuscrito, certo?＿Estou livre de qualquer maneira.」
+ES: 「Estás ocupada con el manuscrito, ¿verdad? De todos＿modos, estoy libre.」
+PT: Você tá ocupada com o original, né? Eu tô à toa mesmo.
+ST: ok
+
+@153 fala id=12955 locutor=京介 alinh=id
+JP: それにちょうど沙織に聞きたいこともあってさ
+EN: Kyousuke「I also have something to ask Saori, you see.」
+HB: Kyousuke「Eu também tenho algo a perguntar a Saori, sabe.」
+ES: 「También tengo algo que preguntarle a Saori, ¿ves.」
+PT: E, além disso, eu justamente queria perguntar uma coisa pra Saori.
+ST: ok
+
+@154 fala id=12956 locutor=京介 alinh=id
+JP: 俺がムックを取りに行けば、おまえはその間に原稿進めることができんじゃん
+EN: Kyousuke「If I get the booklets for you, you can work on the＿manuscript in the meantime.」
+HB: Kyousuke「Se eu conseguir os livretos para você, você＿pode trabalhar no manuscrito enquanto isso.」
+ES: 「Si consigo los folletos por ti, puedes trabajar en＿el manuscrito mientras tanto.」
+PT: Se eu for buscar os mooks, você pode adiantar o original enquanto isso.
+ST: ok
+
+@160 fala id=4896 locutor=黒猫 alinh=id
+JP: ……確かに、お互いの利害関係は一致しているわね
+EN: Kuroneko「...It's true that our interests align.」
+HB: Kuroneko「...É verdade que nossos interesses se alinham.」
+ES: 「...Es verdad que nuestros intereses coinciden.」
+PT: ......De fato, os nossos interesses coincidem.
+ST: ok
+
+@161 fala id=12957 locutor=京介 alinh=id
+JP: そういうことだ
+EN: Kyousuke「Yup.」
+HB: Kyousuke「Sim.」
+ES: 「Sip.」
+PT: É isso aí.
+ST: ok
+
+@163 fala locutor=黒猫 alinh=seq
+JP: …………
+EN: Kuroneko「.........」
+HB: Kuroneko「.........」
+ES: 「.........」
+PT: ............
+NT: reaproveitado de AKYO_0048A@112
+ST: ok
+
+@169 fala id=4897 locutor=黒猫 alinh=id
+JP: わかったわ。この取引のことは先輩にお願いするわ
+EN: Kuroneko「Understood. Please help me with this transaction.」
+HB: Kuroneko「Entendido. Por favor me ajude com esta transação.」
+ES: 「Entendido. Por favor, ayúdame con esta transacción.」
+PT: Entendido. Confio esta transação ao senpai.
+ST: ok
+
+@171 fala id=4898 locutor=黒猫 alinh=id
+JP: くれぐれも、灼熱の暑さに惑わされないようにね
+EN: Kuroneko「By all means, take care not to get addled by the＿summer heat.」
+HB: Kuroneko「Não se deixe enganar pelo calor escaldante.」
+ES: 「Por todos los medios, ten cuidado de no verte afectado＿por el calor del verano.」
+PT: Cuidado, sobretudo, para não se deixar enfeitiçar por este calor escaldante.
+ST: ok
+
+@186 narracao id=8091 alinh=id
+JP: 待たせていた麻奈実には先に帰ってもらい、俺は黒猫から教えてもらった待ち合わせ場所に来ていた
+EN: I got Manami who was waiting for me to return＿home first, and then I went to the meeting place as＿directed by Kuroneko.
+HB: Encontrei Manami que estava me esperando para voltar＿para casa primeiro, e depois fui para o local de＿encontro, conforme orientação de Kuroneko.
+ES: Primero dejé a Manami, que me esperaba para volver a casa,＿y luego fui al lugar de reunión indicado por Kuroneko.
+PT: Mandei a Manami, que tava me esperando, ir na frente, e fui até o ponto de encontro que a Kuroneko me indicou.
+ST: ok
+
+@192 fala id=12958 locutor=京介 alinh=id
+JP: わかっちゃいたことだが……
+EN: Kyousuke「Although I know that...」
+HB: Kyousuke「Embora eu saiba que...」
+ES: 「Aunque sé eso...」
+PT: Eu já sabia, mas...
+ST: ok
+
+@193 narracao id=8092 alinh=id
+JP: 今は夏だ。真夏だ。──つまり、解放の季節だ
+EN: It is summer. Mid-summer. Basically, the＿emancipation season.
+HB: É verão. Meio do verão. Basicamente, a temporada de＿emancipação.
+ES: Es verano. Pleno verano. Básicamente, la temporada＿de emancipación.
+PT: Agora é verão. Pleno verão. —Ou seja, a estação da libertação.
+ST: ok
+
+@194 narracao id=8093 alinh=id
+JP: 倫理の抑圧から解き放たれたカップル共が人目をはばかること無くベタベタしてやがる……
+EN: Couples freed from societal etiquette going all over＿each other in public without reservations.
+HB: Casais liberados da etiqueta da sociedade, que se＿entrelaçam em público sem reservas.
+ES: Parejas liberadas de la etiqueta social se lanzan una sobre＿otra en público sin reservas.
+PT: Os casais, libertos da repressão moral, se agarram sem a menor vergonha de quem tá olhando...
+ST: ok
+
+@195 narracao id=8094 alinh=id
+JP: あっちではソフトクリームの食べさせ合いっこ……
+EN: That couple sharing ice cream cones over there...
+HB: Aquele casal dividindo casquinhas de sorvete ali...
+ES: Esa pareja compartiendo conos de helado allá...
+PT: Ali, um dá sorvete na boca do outro...
+ST: ok
+
+@196 narracao id=8095 alinh=id
+JP: こっちではクソ暑い中、腕を絡ませ合って……。おうおう、お熱いですねー
+EN: And this couple linking arms over here despite the＿crazy heat... Ohhohh, it's getting hot out here!
+HB: E este casal de braços de dados ali, apesar do calor＿infernal... Ohhohh, está ficando quente aqui fora!
+ES: Y esta pareja entrelazando los brazos aquí a pesar del calor＿infernal... Ohhohh, ¡está haciendo calor aquí!
+PT: Aqui, neste calor dos infernos, andam de braços dados... Ora, ora, que calorzinho, hein.
+ST: ok
+
+@197 fala id=12959 locutor=京介 alinh=id
+JP: 羨ましいこって……ケッ！
+EN: Kyousuke「They're being so enviable... Damn!」
+HB: Kyousuke「Eles estão sendo tão invejáveis... Droga!」
+ES: 「¡Son tan envidiables...! ¡Maldición!」
+PT: Que inveja... Tsc!
+ST: ok
+
+@198 fala id=12960 locutor=京介 alinh=id
+JP: ──と……ありゃ、沙織か？
+EN: Kyousuke「Oh... is that Saori?」
+HB: Kyousuke「Ah... é a Saori?」
+ES: 「Oh... ¿es esa Saori?」
+PT: —Ué... aquela ali é a Saori?
+ST: ok
+
+@200 narracao id=8096 alinh=id
+JP: 噴水の近くに、沙織らしき女性の姿を見つけた
+EN: I found a girl who looked like Saori near the＿fountain.
+HB: Encontrei uma garota que parecia Saori perto da＿fonte.
+ES: Encontré a una chica que se parecía a Saori cerca de la fuente.
+PT: Perto da fonte, encontrei uma mulher que parecia ser a Saori.
+ST: ok
+
+@201 narracao id=8097 alinh=id
+JP: らしき……と言うのは、その女性がこちらに背を向けていたからだ
+EN: Similar... Because her back is facing me.
+HB: Semelhante... Porque ela está de costas para mim.
+ES: Parecida... Porque su espalda está de cara a mí.
+PT: "Parecia"... porque a mulher tava de costas pra mim.
+ST: ok
+
+@202 narracao id=8098 alinh=id
+JP: まあ、あれだけタッパのある女がそこかしこにゴロゴロいるとは思えねえし、十中八九沙織だろうよ
+EN: Well, I can't believe that a tall girl like that would be＿all alone, so it probably is Saori.
+HB: Bem, eu não posso acreditar que uma garota alta como＿essa estaria sozinha, então provavelmente é Saori.
+ES: Bueno, no puedo creer que una chica tan alta como esa＿estuviera toda sola, así que probablemente sea Saori.
+PT: Bom, não acho que tenha mulher daquele tamanho em qualquer esquina; com noventa por cento de certeza, é a Saori.
+NT: タッパ = altura (gíria).
+ST: ok
+
+@203 fala id=12961 locutor=京介 alinh=id
+JP: おーい
+EN: Kyousuke「Hey!」
+HB: Kyousuke「Ei!」
+ES: 「¡Oye!」
+PT: Ôô!
+ST: ok
+
+@204 narracao id=8099 alinh=id
+JP: 試しに呼んでみる
+EN: I tried calling out.
+HB: Eu tentei chamar.
+ES: Intenté llamarla.
+PT: Tento chamar.
+ST: ok
+
+@205 narracao id=8101 alinh=id
+JP: だが、俺の声は喧騒に紛れ、沙織には届かなかったようだ
+EN: But, my voice got lost in the noise. It seemed like it＿didn't reach Saori.
+HB: Mas, minha voz se perdeu no barulho. Parecia que não＿chegava a Saori.
+ES: Pero, mi voz se perdió en el ruido. Parecía que no llegó a Saori.
+PT: Mas a minha voz se perde no burburinho e, pelo jeito, não chega até a Saori.
+ST: ok
+
+@206 narracao id=8102 alinh=id
+JP: 沙織はきょろきょろと辺りを見渡し、黒猫を探している
+EN: Saori looked around the area restlessly, looking for＿Kuroneko.
+HB: Saori olhou ao redor inquietamente, procurando por＿Kuroneko.
+ES: Saori miró alrededor del área con inquietud, buscando＿a Kuroneko.
+PT: A Saori olha pra todos os lados, procurando a Kuroneko.
+ST: ok
+
+@208 fala id=12962 locutor=京介 alinh=id
+JP: 沙織ー！　おーい！
+EN: Kyousuke「Saoriii! Heyyy!」
+HB: Kyousuke「Saoriii! Eiii!」
+ES: 「¡Saoriii! ¡Oyeeyy!」
+PT: Saori! Ôô!
+ST: ok
+
+@214 fala id=17242 locutor=沙織 alinh=id
+JP: きょ、京介氏！？
+EN: Saori「Kyou-Kyousuke-shi?!」
+HB: Saori「Kyou-Kyousuke-shi?!」
+ES: 「¿Kyou-Kyousuke-shi?!」
+PT: Kyo-Kyousuke-shi!?
+ST: ok
+
+@215 fala id=12963 locutor=京介 alinh=id
+JP: よう！　見舞いに行ったとき以来だな
+EN: Kyousuke「Yo! It's been since the hospital!」
+HB: Kyousuke「Ei! Já faz muito tempo desde o hospital!」
+ES: 「¡Yo! ¡No nos veíamos desde el hospital!」
+PT: E aí! Desde a visita no hospital, né!
+ST: ok
+
+@217 narracao id=8103 alinh=id
+JP: 電話もダメ、メッセもダメ
+EN: Calling didn't work, mailing didn't work either.
+HB: Chamar não funcionou, enviar mensagens também não＿funcionou.
+ES: Llamar no funcionó, enviar correos tampoco.
+PT: Telefone não deu, mensagem não deu.
+ST: ok
+
+@218 narracao id=8104 alinh=id
+JP: 仏の顔も三度まで、だ
+EN: Even Buddha's tranquil face only lasts until the＿third time.
+HB: Mesmo o rosto tranquilo de Buda dura apenas até a＿terceira vez.
+ES: Incluso la cara tranquila de Buda solo dura hasta la tercera vez.
+PT: Nem Buda aguenta mais de três vezes.
+ST: ok
+
+@219 narracao id=8105 alinh=id
+JP: 直接会ってダメってことはねーだろ！
+EN: It's impossible that a direct meeting will fail!
+HB: É impossível que uma reunião direta falhe!
+ES: ¡Es imposible que una reunión directa falle!
+PT: Cara a cara, não tem como dar errado!
+ST: ok
+
+@220 fala id=12964 locutor=京介 alinh=id
+JP: 仏の顔も三度までだぜ、沙織！　今日こそおまえの悩み、教えろよ！
+EN: Kyousuke「Even Buddha's tranquil face only lasts until the＿third time, Saori! You'll have to tell me what's＿troubling you today!」
+HB: Kyousuke「Mesmo o rosto tranquilo de Buda dura apenas até a＿terceira vez, Saori! Você vai ter que me dizer＿o que está te incomodando hoje!」
+ES: 「¡Incluso la cara tranquila de Buda solo dura hasta la tercera＿vez, Saori! ¡Tendrás que decirme qué te preocupa hoy!」
+PT: Nem Buda aguenta mais de três vezes, Saori! Hoje você vai me contar o que te aflige!
+ST: ok
+
+@221 narracao id=8106 alinh=id
+JP: ──と、俺は沙織の肩を叩いた
+EN: I said that as I tapped Saori's shoulder.
+HB: Eu disse isso enquanto tocava no ombro do Saori.
+ES: Dije eso mientras le daba una palmada en el hombro a Saori.
+PT: —disse eu, batendo no ombro da Saori.
+ST: ok
+
+@234 fala id=17243 locutor=沙織 alinh=id
+JP: 京介氏……
+EN: Saori「Kyousuke-shi...」
+HB: Saori「Kyousuke-shi...」
+ES: 「Kyousuke-shi...」
+PT: Kyousuke-shi...
+NT: reaproveitado de DSAO_0010A@54
+ST: ok
+
+@235 fala id=17244 locutor=沙織 alinh=id
+JP: この度の邂逅、まっこと嬉しい限りなのでありますが──
+EN: Saori「I am very glad for this encounter, but...」
+HB: Saori「Estou muito feliz por este encontro, mas...」
+ES: 「Estoy muy contenta por este encuentro, pero...」
+PT: Este encontro é para mim uma verdadeira alegria, porém—
+ST: ok
+
+@242 fala id=17245 locutor=沙織 alinh=id
+JP: 拙者、黒猫氏と約束がある故、これにて……どろん！
+EN: Saori「Since I am bound to a meeting with Kuroneko-shi,＿as such... DORON!」
+HB: Saori「Já que estou prestes a me encontrar com＿Kuroneko-shi, como tal... DORON!」
+ES: 「Ya que estoy comprometida con una reunión＿con Kuroneko-shi, por lo tanto... ¡DORON!」
+PT: esta humilde pessoa tem um compromisso com Kuroneko-shi; portanto... sumi!
+NT: どろん = som do ninja sumindo.
+ST: ok
+
+@246 fala id=12965 locutor=京介 alinh=id
+JP: ──って、ちょっと待て！
+EN: Kyousuke「Hey! Wait!」
+HB: Kyousuke「Ei! Espere!」
+ES: 「¡Oye! ¡Espera!」
+PT: —Ei, peraí!
+ST: ok
+
+@252 fala id=17246 locutor=沙織 alinh=id
+JP: 待てと言われて待つ者はいないでござるよ～！
+EN: Saori「No one will wait when asked to!」
+HB: Saori「Ninguém vai esperar quando solicitado!」
+ES: 「¡Nadie esperará cuando se lo pidan!」
+PT: Ninguém espera só porque mandaram esperar～!
+ST: ok
+
+@256 narracao id=8107 alinh=id
+JP: 沙織は見た目からは想像できない俊足を発揮しリア充共の視線を掻い潜って公園の出口へと向かって行く
+EN: Saori, displaying unbelievable sprinting skills,＿slipped through the commoners and headed toward＿the park's exit.
+HB: Saori, exibindo habilidades de corrida＿inacreditáveis, deslizou entre os plebeus e se＿dirigiu para a saída do parque.
+ES: Saori, mostrando habilidades de sprint increíbles, se deslizó＿entre los plebeyos y se dirigió hacia la salida del parque.
+PT: Com uma velocidade inimaginável pela aparência, a Saori passa por entre os olhares dos casaizinhos e corre para a saída do parque.
+NT: リア充共 = os casaizinhos de vida resolvida.
+ST: ok
+
+@257 narracao id=8108 alinh=id
+JP: 俺の視界からは、どんどん沙織の姿が小さくなっていく……
+EN: Her figure gradually became smaller and smaller...
+HB: Sua figura tornou-se gradualmente menor e menor...
+ES: Su figura se hizo gradualmente más y más pequeña...
+PT: A figura da Saori vai ficando cada vez menor no meu campo de visão...
+ST: ok
+
+@260 narracao id=8109 alinh=id
+JP: 俺は何もすることができず、ただ遠ざかっていく沙織の背を見つめていた
+EN: Unable to do anything, I could only watch her back＿as she got away.
+HB: Incapaz de fazer qualquer coisa, eu só podia＿observá-la enquanto ela fugia.
+ES: Sin poder hacer nada, solo pude ver su espalda mientras＿se alejaba.
+PT: Sem conseguir fazer nada, eu só fiquei olhando as costas da Saori se afastando.
+ST: ok
+
+@273 fala id=12966 locutor=京介 alinh=id
+JP: 人の顔を見て逃げるなんざ、友達の風上にもおけん！
+EN: Kyousuke「Running away as you see someone's face is a＿friend's disgrace!」
+HB: Kyousuke「Fugir ao ver o rosto de alguém é a desgraça＿de um amigo!」
+ES: 「¡Huir al ver la cara de alguien＿es la desgracia de un amigo!」
+PT: Fugir só de ver a cara de alguém? Isso é uma vergonha pra qualquer amigo!
+NT: @273–275 e @286–288 são desfechos alternativos (escolha).
+ST: ok
+
+@274 fala id=12967 locutor=京介 alinh=id
+JP: もうおまえのことなど知るかっ！　勝手にしろ！
+EN: Kyousuke「I don't care about you anymore! Suit yourself!」
+HB: Kyousuke「Eu não me importo mais com você! Adeque-se!」
+ES: 「¡Ya no me importas! Haz lo que quieras.」
+PT: Não quero mais saber de você! Faz o que quiser!
+ST: ok
+
+@275 narracao id=8110 alinh=id
+JP: 俺は遠ざかっていく背を見送り、家路に着くことにした
+EN: I watched her get away and decided to return home.
+HB: Eu a vi fugir e decidi voltar para casa.
+ES: La vi alejarse y decidí volver a casa.
+PT: Vi as costas dela se afastando e resolvi voltar pra casa.
+ST: ok
+
+@286 narracao id=8112 alinh=id
+JP: 何故かはわからん
+EN: For some reason.
+HB: Por algum motivo.
+ES: Por alguna razón.
+PT: Não sei por quê.
+ST: ok
+
+@287 narracao id=8113 alinh=id
+JP: わからんが──ここで沙織を逃がしてしまったら、もう一生会えなくなるような気がした
+EN: I had a feeling that I wouldn't be able to meet Saori＿ever again if I let her escape now.
+HB: Tive a sensação de que nunca mais seria capaz de＿encontrar Saori se a deixasse escapar agora.
+ES: Tenía el presentimiento de que nunca volvería a ver a Saori＿si la dejaba escapar ahora.
+PT: Não sei, mas— senti que, se deixasse a Saori escapar aqui, nunca mais ia vê-la.
+ST: ok
+
+@288 fala id=12968 locutor=京介 alinh=id
+JP: 沙織、待て！　逃げようとするんじゃねえ！
+EN: Kyousuke「Saori, wait! Don't flee!」
+HB: Kyousuke「Saori, espera! Não fuja!
+ES: 「¡Saori, espera! ¡No huyas!」
+PT: Saori, espera! Não tenta fugir!
+ST: ok
+
+@290 fala id=17247 locutor=沙織 alinh=id
+JP: ッ！！
+EN: Saori「Aw!!」
+HB: Saori「Aw!!」
+ES: 「¡Aw!!」
+PT: Ah!!
+ST: ok
+
+@296 fala id=17248 locutor=沙織 alinh=id
+JP: あいたたたたたた！！
+EN: Saori「Ouch ouch ouch!!」
+HB: Saori「Ai ai ai!!」
+ES: 「¡Ay ay ay!!」
+PT: Ai, ai, ai, ai, ai!!
+ST: ok
+
+@297 fala id=17249 locutor=沙織 alinh=id
+JP: 京介氏！　痛いでござるよ！
+EN: Saori「Kyousuke-shi! It hurts!」
+HB: Saori「Kyousuke-shi! Isso dói!」
+ES: 「¡Kyousuke-shi! ¡Duele!」
+PT: Kyousuke-shi! Está doendo!
+ST: ok
+
+@298 fala id=12969 locutor=京介 alinh=id
+JP: え？　あ、ああ、すまん……
+EN: Kyousuke「Huh? A-Ah, sorry!」
+HB: Kyousuke「Hã? A-Ah, desculpe!」
+ES: 「¿Huh? ¿A-Ah, lo siento!」
+PT: Hã? A-ah, foi mal...
+ST: ok
+
+@304 fala id=17250 locutor=沙織 alinh=id
+JP: まったく、急に腕を掴むとは……
+EN: Saori「Really... Suddenly gripping my arm...」
+HB: Saori「Realmente... De repente, agarrando meu braço...」
+ES: 「En serio... Agarrarme el brazo de repente...」
+PT: Francamente, agarrar o braço assim, de repente...
+ST: ok
+
+@305 fala id=17251 locutor=沙織 alinh=id
+JP: 京介氏はレディに対しての扱いが些か乱暴ではござらんか？
+EN: Saori「Isn't Kyousuke-shi's treatment toward ladies＿slightly violent?」
+HB: Saori「O tratamento de Kyousuke-shi em relação às＿mulheres não é um pouco violento?」
+ES: 「¿No es el trato de Kyousuke-shi hacia las damas un poco＿violento?」
+PT: Kyousuke-shi não está tratando as damas de forma um tanto bruta?
+ST: ok
+
+@306 fala id=12970 locutor=京介 alinh=id
+JP: だから悪かったって。でも──
+EN: Kyousuke「I told you I'm sorry! But...」
+HB: Kyousuke「Eu disse que sinto muito! Mas...」
+ES: 「¡Te dije que lo siento! Pero...」
+PT: Já pedi desculpa. Mas—
+ST: ok
+
+@307 fala id=12971 locutor=京介 alinh=id
+JP: でも、今ここでおまえを見失ったら、二度と会えなくなる気がするんだ……
+EN: Kyousuke「But if I lost sight of you here, I had a feeling I＿wouldn't be able to meet you again...」
+HB: Kyousuke「Mas se eu te perdesse de vista aqui, eu tinha＿a sensação de que não poderia te encontrar＿novamente...」
+ES: 「Pero si te perdía de vista aquí, tenía el presentimiento＿de que no podría verte de nuevo...」
+PT: mas eu senti que, se eu te perdesse de vista aqui, nunca mais ia te ver...
+ST: ok
+
+@309 fala id=17252 locutor=沙織 alinh=id
+JP: 京介氏……
+EN: Saori「Kyousuke-shi...」
+HB: Saori「Kyousuke-shi...」
+ES: 「Kyousuke-shi...」
+PT: Kyousuke-shi...
+NT: reaproveitado de DSAO_0010A@54
+ST: ok
+
+@310 fala id=17253 locutor=沙織 alinh=id
+JP: 京介氏もついに黒猫氏と同じ病に掛かってしまわれたとは……
+EN: Saori「So Kyousuke-shi finally caught the same sickness＿Kuroneko has...」
+HB: Saori「Então Kyousuke-shi finalmente pegou a mesma＿doença que Kuroneko tem...」
+ES: 「Así que Kyousuke-shi finalmente contrajo la misma＿enfermedad que Kuroneko...」
+PT: Quem diria que Kyousuke-shi também acabaria pegando a mesma doença de Kuroneko-shi...
+ST: ok
+
+@312 fala id=12972 locutor=京介 alinh=id
+JP: ちげーよ！
+EN: Kyousuke「NO!」
+HB: Kyousuke「NÃO!」
+ES: 「¡NO!」
+PT: Não é isso!
+NT: reaproveitado de BKIR_0063T@89
+ST: ok
+
+@313 narracao id=8114 alinh=id
+JP: 断じて俺は、邪気眼《の類じ：　たぐい　》ゃねえ
+EN: I'm absolutely not one of those "Evil Eyes"!
+HB: Eu absolutamente não sou um daqueles＿"Olhos Malignos"!
+ES: ¡Definitivamente no soy uno de esos «Ojos Malignos»!
+PT: Eu, de jeito nenhum, sou dessa laia do olho maligno.
+ST: ok
+
+@315 fala id=17254 locutor=沙織 alinh=id
+JP: はっはっはっ！　まあ、冗談はさておき──
+EN: Saori「Ha Ha Ha! Well, jokes aside...」
+HB: Saori「Ha Ha Ha! Bem, brincadeiras à parte...」
+ES: 「¡Ja Ja Ja! Bueno, dejando las bromas de lado...」
+PT: Hahaha! Bem, brincadeiras à parte—
+ST: ok

@@ -1,0 +1,622 @@
+# CENA _IYAM_0000A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 妹たちからの人生相談
+EN: Life Counseling for the Little Sisters
+ES: Asesoría De Vida Para Las Hermanitas
+PT: Conselho de vida das irmãzinhas
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@30 fala id=15257 locutor=日向 alinh=id
+JP: 高坂くん！
+EN: Hinata「Kousaka-kun!」
+ES: 「Kousaka-kun!」
+PT: Kousaka-kun!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 fala id=15681 locutor=珠希 alinh=id
+JP: おにぃちゃん
+EN: Tamaki「Onii-chan.」
+ES: 「Onii-chan.」
+PT: Onii-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 fala id=15256 locutor=日向＆珠希 alinh=id
+JP: 人生相談があるの
+EN: Hinata & Tamaki「We need some life counseling.」
+ES: 「Necesitamos algo de asesoría de vida.」
+PT: Precisamos de um conselho de vida.
+NT: Fala conjunta (日向＆珠希); 人生相談 = 'conselho de vida' (bordão da série). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 narracao alinh=seq
+JP: この二人は、日向ちゃんと珠希ちゃん。
+EN: These two are Hinata-chan and Tamaki-chan.
+ES: Estas dos son Hinata-chan y Tamaki-chan.
+PT: Estas duas são a Hinata-chan e a Tamaki-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 narracao alinh=seq
+JP: この夏知り合った、黒猫の妹たちだ。
+EN: They are Kuroneko's younger sisters, who I got to＿know during this summer.
+PT: As irmãs da Kuroneko, que conheci neste verão.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 narracao alinh=seq
+JP: どうしてこんな状況になっているのかというと話は簡単で
+EN: How this situation came to be is easy to explain.
+ES: Cómo llegó a darse esta situación es fácil de explicar.
+PT: Como a situação chegou a isto? É simples:
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@39 narracao alinh=seq
+JP: 偶然、街で二人と出くわしたのだ。
+EN: I happened to meet them in town, by chance.
+ES: Me las encontré en la ciudad, por casualidad.
+PT: por acaso, esbarrei nas duas na rua.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 narracao alinh=seq
+JP: でもって、日向ちゃんに強引に袖を引かれてここまで連れて来られ――
+EN: And thus, I got forcibly dragged by Hinata-chan by＿the sleeve and brought here-
+PT: Aí a Hinata-chan me puxou pela manga à força até aqui——
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@41 narracao alinh=seq
+JP: 冒頭の台詞、というわけだった。
+EN: It was the starting point, so to speak.
+ES: Fue el punto de partida, por así decirlo.
+PT: e veio a fala do começo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@42 fala id=15516 locutor=京介 alinh=id
+JP: 人生相談、おまえらが？　俺に？
+EN: Kyousuke「You need life counseling? From me?」
+ES: 「Necesitan asesoría de vida? De mí?」
+PT: Conselho de vida? Vocês? Pra mim?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@48 fala id=15259 locutor=日向 alinh=id
+JP: うんっ
+EN: Hinata「Yep.」
+ES: 「Sip.」
+PT: Isso!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@54 fala id=15683 locutor=珠希 alinh=id
+JP: はいっ
+EN: Tamaki「Yes.」
+ES: 「Sí.」
+PT: Sim!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@55 fala id=15517 locutor=京介 alinh=id
+JP: いいよ。言ってみな
+EN: Kyousuke「That's fine. Ask away.」
+ES: 「Está bien. Pregunten lo que quieran.」
+PT: Pode ser. Fala aí.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@56 narracao alinh=seq
+JP: 友達の、かわいい妹たちからの相談なんだ。
+EN: Counseling with my friend's cute little sisters.
+ES: Asesoría con las lindas hermanitas de mi amigo.
+PT: É um pedido das irmãzinhas fofas de uma amiga.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@57 narracao alinh=seq
+JP: 俺にできることなら、なんだってしてやりたい。
+EN: If it's something I can do, I would do anything for＿them.
+PT: Se for algo que eu possa fazer, quero fazer qualquer coisa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@59 fala id=15684 locutor=珠希 alinh=id
+JP: ほら、わたしの言ったとおりでした
+EN: Tamaki「See? I was right.」
+ES: 「Ves? Tenía razón.」
+PT: Viu, eu não disse?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=15260 locutor=日向 alinh=id
+JP: うん。でもまだ、役に立つかわかんないよこの人
+EN: Hinata「Yes, but we still don't know if this person is going to＿be useful.」
+PT: É. Mas ainda não dá pra saber se esse aí vai servir pra alguma coisa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 fala id=15518 locutor=京介 alinh=id
+JP: はいそこ。聞こえてるからな
+EN: Kyousuke「Hey there! I can hear you.」
+ES: 「Oigan! Puedo escucharlas.」
+PT: Ei, você aí. Tô ouvindo, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=15261 locutor=日向 alinh=id
+JP: おおっと……ひひ
+EN: Hinata「Whoops... hehe.」
+ES: 「Uy... jeje.」
+PT: Opa... hihi.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@74 fala id=15519 locutor=京介 alinh=id
+JP: 笑ってごまかすな
+EN: Kyousuke「You can't fool me by laughing.」
+ES: 「No me vas a engañar riéndote.」
+PT: Não disfarça rindo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 fala id=15262 locutor=日向 alinh=id
+JP: ごめんなさ～い
+EN: Hinata「I'm sorry~」
+ES: 「Perdón~」
+PT: Desculpaaa~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@78 fala id=15685 locutor=珠希 alinh=id
+JP: ごめんなさい
+EN: Tamaki「I'm sorry.」
+ES: 「Perdón.」
+PT: Desculpe.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@79 fala id=15520 locutor=京介 alinh=id
+JP: はいよ
+EN: Kyousuke「That's okay.」
+ES: 「Está bien.」
+PT: Tá bom.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@80 narracao alinh=seq
+JP: 素直である。
+EN: So honest.
+ES: Qué honesta.
+PT: Que obedientes.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 narracao alinh=seq
+JP: 日向の方は、反省してるのかわからんが。
+EN: But on the other hand, I don't know if Hinata is truly＿sorry.
+PT: Se bem que a Hinata não sei se tá arrependida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 fala id=15263 locutor=日向 alinh=id
+JP: じゃ、えっと、改めて
+EN: Hinata「Well, umm, let's try this again.」
+ES: 「Bueno, umm, intentémoslo de nuevo.」
+PT: Então, é, de novo:
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=15264 locutor=日向 alinh=id
+JP: 実は――
+EN: Hinata「The truth is-」
+ES: 「La verdad es-」
+PT: na verdade——
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 fala id=15686 locutor=珠希 alinh=id
+JP: るり姉さまが、やみにしんしょくされてしまったのです
+EN: Tamaki「Ruri-onee-sama has been corroded by the darkness.」
+ES: 「Ruri-onee-sama ha sido corroída por la oscuridad.」
+PT: A Ruri-neesama foi tomada pelas trevas.
+NT: るり姉さま (Tamaki, fala em hiragana, educada) → 'Ruri-neesama'; ルリ姉 (Hinata) → 'Ruri-nee'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 fala id=15521 locutor=京介 alinh=id
+JP: ｛150：な、なんだって――！｝
+EN: Kyousuke「｛150：Wh-Whaaat!｝」
+ES: 「｛150：Q-Qué!｝」
+PT: O-o quêêê——!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@94 fala id=15522 locutor=京介 alinh=id
+JP: じゃなくて
+EN: Kyousuke「No, that's not it.」
+ES: 「No, eso no es.」
+PT: Não, pera.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 narracao alinh=seq
+JP: なに言ってんのこの娘。
+EN: What is this girl even saying?
+ES: Qué está diciendo esta niña?
+PT: O que é que essa menina tá falando?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 fala id=15523 locutor=京介 alinh=id
+JP: やべえ……珠希ちゃんが、黒猫みたいなこと言い始めた
+EN: Kyousuke「It's terrible... Tamaki-chan's picking up after＿Kuroneko's manner of speech now.」
+PT: Ferrou... a Tamaki-chan começou a falar igual à Kuroneko.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@98 fala id=15524 locutor=京介 alinh=id
+JP: おい日向ちゃん。こいつはいったいどういうことだ？
+EN: Kyousuke「Hey, Hinata-chan. What's up with her?」
+ES: 「Oye, Hinata-chan. Qué le pasa a ella?」
+PT: Ei, Hinata-chan. O que significa isso?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 fala id=15265 locutor=日向 alinh=id
+JP: や、それがさ
+EN: Hinata「Yeah, about that...」
+ES: 「Sí, sobre eso...」
+PT: Ah, então,
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@106 fala id=15266 locutor=日向 alinh=id
+JP: この前からルリ姉の様子がおかしーんだよね
+EN: Hinata「Ruri-nee has been acting a little weird lately.」
+ES: 「Ruri-nee ha estado actuando un poco rara últimamente.」
+PT: faz uns dias que a Ruri-nee tá estranha.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@107 fala id=15525 locutor=京介 alinh=id
+JP: おまえらの姉ちゃんの様子はいつもおかしいじゃないか
+EN: Kyousuke「Your sister's always acting weird, though?」
+ES: 「Tu hermana no siempre actúa rara?」
+PT: A irmã de vocês é sempre estranha, ué.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@109 fala id=15267 locutor=日向 alinh=id
+JP: そうだけどさ
+EN: Hinata「That's true, but...」
+ES: 「Es verdad, pero...」
+PT: É, mas
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@115 fala id=15268 locutor=日向 alinh=id
+JP: そうじゃないんだって。今回のは、いつもと違うの
+EN: Hinata「It's nothing like that. This time, it's different from her＿usual self.」
+PT: não é isso. Desta vez é diferente do normal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@116 fala id=15526 locutor=京介 alinh=id
+JP: どう違うってんだよ
+EN: Kyousuke「How different are we talking?」
+ES: 「Qué tan diferente estamos hablando?」
+PT: Diferente como?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@118 fala id=15269 locutor=日向 alinh=id
+JP: いつもよりさらにひどい
+EN: Hinata「Much worse than usual.」
+ES: 「Mucho peor de lo usual.」
+PT: Pior ainda que o normal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@119 fala id=15527 locutor=京介 alinh=id
+JP: ……おお
+EN: Kyousuke「...Ohhh.」
+ES: 「...Ohhh.」
+PT: ......Uau.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@120 fala id=15270 locutor=日向 alinh=id
+JP: しかも直らない。家にいるときも、ずーっとそのまま
+EN: Hinata「And she isn't getting better. She's always like that,＿the whole time at home, too.」
+PT: E não passa. Mesmo em casa, fica assim o tempo todo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@121 fala id=15528 locutor=京介 alinh=id
+JP: ……やばいな、それは
+EN: Kyousuke「...That's bad alright.」
+ES: 「...Eso sí que está mal.」
+PT: ......Isso é grave.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@123 fala id=15271 locutor=日向 alinh=id
+JP: やばいっしょ。えっとね――
+EN: Hinata「Isn't it? Umm--」
+ES: 「Verdad? Umm--」
+PT: Grave, né? Então——
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@147 fala id=15422 locutor=黒猫 alinh=id
+JP: …………ククク……ああ憎い……憎い……憎いわ
+EN: Kuroneko「...Kukuku... Detestable, how detestable, it is so＿detestable.」
+PT: ............Hehehe...... ah, que ódio...... que ódio...... que ódio.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@148 fala id=15423 locutor=黒猫 alinh=id
+JP: すべてが憎い
+EN: Kuroneko「Everything is detestable.」
+ES: 「Todo es detestable.」
+PT: Odeio tudo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@154 fala id=15424 locutor=黒猫 alinh=id
+JP: いまならば、黒く染まった我が心で世界を滅ぼせるやもしれぬ
+EN: Kuroneko「Perhaps now, my black-stained heart may be able＿to destroy the world.」
+PT: Agora, com o meu coração tingido de negro, talvez eu consiga destruir o mundo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@178 fala id=15272 locutor=日向 alinh=id
+JP: ――こんな感じ
+EN: Hinata「--Something like that.」
+ES: 「--Algo así.」
+PT: ——assim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@184 fala id=15687 locutor=珠希 alinh=id
+JP: 姉さまの心は、ふかいやみのなかにいらっしゃるのです
+EN: Tamaki「Onee-sama's heart exists in deep darkness.」
+ES: 「El corazón de Onee-sama existe en la oscuridad profunda.」
+PT: O coração da Nee-sama está numa escuridão profunda.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@190 fala id=15273 locutor=日向 alinh=id
+JP: 珠希の教育にも悪いしさー
+EN: Hinata「It's also being a bad influence on Tamaki.」
+ES: 「También está siendo una mala influencia para Tamaki.」
+PT: E ainda é má influência pra Tamaki.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@191 fala id=15529 locutor=京介 alinh=id
+JP: 確かに
+EN: Kyousuke「It surely is.」
+ES: 「Sí que lo es.」
+PT: De fato.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@197 fala id=15274 locutor=日向 alinh=id
+JP: アレ、どうにかしてくんない？
+EN: Hinata「Can't you do something about it?」
+ES: 「No puedes hacer algo al respecto?」
+PT: Dá pra dar um jeito naquilo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@198 fala id=15530 locutor=京介 alinh=id
+JP: そう言われてもな……
+EN: Kyousuke「Even if you ask me that...」
+ES: 「Aunque me lo pidas así...」
+PT: Você diz isso, mas...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@204 fala id=15688 locutor=珠希 alinh=id
+JP: おねがいします、おにぃちゃん
+EN: Tamaki「Please, Onii-chan.」
+ES: 「Por favor, Onii-chan.」
+PT: Por favor, Onii-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@205 fala id=15689 locutor=珠希 alinh=id
+JP: 姉さまを助けてあげてください
+EN: Tamaki「Please save Onee-sama.」
+ES: 「Por favor salva a Onee-sama.」
+PT: Ajude a Nee-sama.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@206 narracao alinh=seq
+JP: ――――。
+EN: ----.
+ES: ----.
+PT: ————
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@207 fala id=15531 locutor=京介 alinh=id
+JP: 分かった、任せとけ
+EN: Kyousuke「Understood, leave it to me.」
+ES: 「Entendido, déjenmelo a mí.」
+PT: Tá bom, deixa comigo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@208 narracao alinh=seq
+JP: 断れるわけ、ないよな。
+EN: How could I refuse?
+ES: Cómo podría negarme?
+PT: Não tem como recusar, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@210 fala id=15275 locutor=日向 alinh=id
+JP: やったあ！　高坂くんならそー言ってくれると思ってたよ！
+EN: Hinata「Hooray! I knew Kousaka-kun would say that!」
+ES: 「Yay! Sabía que Kousaka-kun diría eso!」
+PT: Eba! Eu sabia que o Kousaka-kun ia dizer isso!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@212 fala id=15690 locutor=珠希 alinh=id
+JP: ありがとうございます、おにぃちゃん
+EN: Tamaki「Thank you, Onii-chan.」
+ES: 「Gracias, Onii-chan.」
+PT: Muito obrigada, Onii-chan.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@213 fala id=15532 locutor=京介 alinh=id
+JP: おう
+EN: Kyousuke「Yeah.」
+ES: 「Sí.」
+PT: Tá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@214 fala id=15533 locutor=京介 alinh=id
+JP: ――じゃあ、さっそく、本人に会ってみるか
+EN: Kyousuke「So, let's try meeting the person herself immediately.」
+ES: 「Bueno, intentemos encontrarnos con ella en persona＿de inmediato.」
+PT: ——Então, vamos logo falar com ela.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@240 fala id=15276 locutor=日向 alinh=id
+JP: ……ルリ姉いない
+EN: Hinata「...Ruri-nee isn't here.」
+ES: 「...Ruri-nee no está aquí.」
+PT: ......A Ruri-nee não tá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@242 fala id=15691 locutor=珠希 alinh=id
+JP: 姉さま、おでかけ中ですか？
+EN: Tamaki「Has Onee-sama gone out?」
+ES: 「Onee-sama ha salido?」
+PT: A Nee-sama saiu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@244 fala id=15277 locutor=日向 alinh=id
+JP: タイミング悪いなぁ～
+EN: Hinata「This is such bad timing~」
+ES: 「Qué mal momento~」
+PT: Que falta de sorte~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@250 fala id=15278 locutor=日向 alinh=id
+JP: どこ行っちゃったんだろう
+EN: Hinata「I wonder where she went.」
+ES: 「Me pregunto a dónde habrá ido.」
+PT: Pra onde será que ela foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@251 fala id=15534 locutor=京介 alinh=id
+JP: 俺、電話してみるわ
+EN: Kyousuke「I'll try calling her.」
+ES: 「Intentaré llamarla.」
+PT: Vou ligar pra ela.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@273 fala id=15535 locutor=京介 alinh=id
+JP: あ！　あいつ電源切りやがった！
+EN: Kyousuke「Ah! She turned it off!」
+ES: 「Ah! La apagó!」
+PT: Ah! Ela desligou o celular!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@279 fala id=15279 locutor=日向 alinh=id
+JP: マジで？
+EN: Hinata「Seriously?」
+ES: 「En serio?」
+PT: Sério?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@280 fala id=15536 locutor=京介 alinh=id
+JP: おう
+EN: Kyousuke「Yeah.」
+ES: 「Sí.」
+PT: Tá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@282 fala id=15280 locutor=日向 alinh=id
+JP: ……どうしよっか
+EN: Hinata「...What should we do?」
+ES: 「...Qué hacemos?」
+PT: ......E agora?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@283 fala id=15537 locutor=京介 alinh=id
+JP: うーん、そうだな
+EN: Kyousuke「Hmm, let's see.」
+ES: 「Hmm, veamos.」
+PT: Hmm, deixa eu ver.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@284 narracao alinh=seq
+JP: 本人と会って話さないことには、始まらない。
+EN: Looks like we won't get anywhere unless I meet up＿and talk to her personally.
+PT: Sem encontrar e falar com ela, não dá pra começar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@285 fala id=15538 locutor=京介 alinh=id
+JP: とりあえず、あいつの行きそうなところ、探してみるよ
+EN: Kyousuke「For starters, I'll try searching the places she may＿have gone to.」
+PT: Por enquanto, vou procurar nos lugares aonde ela costuma ir.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@286 fala id=15539 locutor=京介 alinh=id
+JP: おまえらも心当たりがあったら教えてくれ
+EN: Kyousuke「Let me know if there's any info that might help.」
+ES: 「Avísenme si hay alguna información que pueda ayudar.」
+PT: Se vocês lembrarem de algum lugar, me contem.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@288 fala id=15281 locutor=日向 alinh=id
+JP: おっけー
+EN: Hinata「Okay!」
+ES: 「Bien!」
+PT: Beleza.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@290 fala id=15282 locutor=日向 alinh=id
+JP: お願いね、高坂くん
+EN: Hinata「I'm counting on you, Kousaka-kun.」
+ES: 「Cuento contigo, Kousaka-kun.」
+PT: Conto com você, Kousaka-kun.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@292 fala id=15283 locutor=日向 alinh=id
+JP: ルリ姉の行きそうなところは――
+EN: Hinata「The places she may have gone to are...」
+ES: 「Los lugares a donde pudo haber ido son...」
+PT: Os lugares aonde a Ruri-nee costuma ir são——
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

@@ -1,0 +1,593 @@
+# CENA _CKUR_0007A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: デートと遊びの差異
+EN: The Difference Between Playing and a Date
+ES: La Diferencia Entre Jugar Y Una Cita
+PT: Encontro × passeio: a diferença
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@11 narracao alinh=seq
+JP: 結局俺たちは、いつものように電器屋を見て回ることになった。＿それが嫌ってわけじゃないんだけどさ……。
+EN: In the end, we ended up going to the usual＿electronics store. It's not like I didn't want to, but...
+PT: No fim, a gente acabou rodando a loja de eletrônicos, como sempre.＿Não que eu não goste disso, mas......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@12 fala id=3592 locutor=黒猫 alinh=id
+JP: なっ……この間のペンタブレットが、さらに安くっ……もう少しだけ待っていれば……
+EN: Kuroneko「Wha... that pen tablet has dropped in price... If only＿we waited a bit longer.」
+PT: O quê...... a mesa digitalizadora daquele dia está ainda mais barata...... se eu tivesse esperado só mais um pouco......
+NT: ペンタブレット: a mesa digitalizadora que o Kyousuke deu a ela (_CKUR_0004A @98). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@13 fala id=4183 locutor=京介 alinh=id
+JP: でもそれじゃあ、あの時は間に合わなかっただろ？
+EN: Kyousuke「But if we did wait, you wouldn't have made the＿deadline, right?」
+PT: Mas aí não ia dar tempo naquela hora, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@14 narracao alinh=seq
+JP: そんなやりとりをしながら、電器屋を冷やかして回り……
+EN: With that exchange, we browsed around the＿electronics store...
+PT: Conversando assim, demos uma volta pela loja só olhando......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@20 fala id=4184 locutor=京介 alinh=id
+JP: なんか、デートっぽくないよなあ
+EN: Kyousuke「This... doesn't feel like how a date should be.」
+ES: 「Esto... No se siente como debería ser una cita.」
+PT: Isso não tá com cara de encontro, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@21 narracao alinh=seq
+JP: 駅前まで戻ってきた俺は、思わずそんなつぶやきをこぼしていた。
+EN: As we returned to the train station, I muttered that＿complaint.
+PT: Ao voltar para a frente da estação, deixei escapar esse comentário.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@22 narracao alinh=seq
+JP: だってさ、これじゃあ普段沙織たちと集まっている時とあまり変わらないっていうか……＿そして当の黒猫はというと……。
+EN: I mean, it wasn't very different from what we＿would normally do with Saori and gang, so now＿with just Kuroneko herself...
+PT: Afinal, assim não muda muito de quando a gente se reúne com a Saori e o pessoal......＿E a própria Kuroneko......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 fala id=3593 locutor=黒猫 alinh=id
+JP: ……
+EN: Kuroneko「...」
+ES: 「...」
+PT: ......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@29 fala id=4185 locutor=京介 alinh=id
+JP: おい、黒――
+EN: Kyousuke「Hey, Kuro-」
+ES: 「Oye, Kuro--」
+PT: Ei, Kuro—
+NT: 黒―― = o nome cortado: 'Kuro—'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@30 fala id=4572 locutor=女性 alinh=id
+JP: あの、すみません。少しよろしいでしょうか？
+EN: Woman「Um, excuse me. Do you have a second?」
+ES: 「Este, disculpe. Tiene un segundo?」
+PT: Hã, com licença. Teria um minutinho?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 narracao alinh=seq
+JP: そこに運悪く――駅前でアンケートをとっているらしい女の人に、黒猫は捕まってしまった。
+EN: Unfortunately, a lady with a survey had caught＿hold of Kuroneko at the train station.
+PT: Bem nessa hora, por azar — a Kuroneko foi parada por uma mulher que parecia estar fazendo uma pesquisa na frente da estação.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 fala id=4573 locutor=女性 alinh=id
+JP: すいません！　ちょっといいですか、今、簡単にできるアンケートをお願いしてまして……
+EN: Woman「Excuse me! If you have the time, can you help me＿fill out a very simple survey...」
+PT: Com licença! Só um minutinho, estamos fazendo uma pesquisa rapidinha......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 fala id=3594 locutor=黒猫 alinh=id
+JP: ……っ
+EN: Kuroneko「...Ah!」
+ES: 「...Ah!」
+PT: ......Ngh.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 fala id=4574 locutor=女性 alinh=id
+JP: もしおふたりで旅行に行くなら、どんなところに……
+EN: Woman「If you two were to go on vacation, where would＿you...」
+PT: Se vocês dois fossem viajar, que tipo de lugar......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@42 fala id=3595 locutor=黒猫 alinh=id
+JP: い、いえ……私は……
+EN: Kuroneko「Ah, no... I...」
+ES: 「Ah, no... Yo...」
+PT: N-não...... eu......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 narracao alinh=seq
+JP: いつもならどうってことのない応対に、黒猫は俯いてしまう。
+EN: Usually this wouldn't be a problem, but Kuroneko＿cast her eyes down.
+PT: Numa situação que normalmente ela tiraria de letra, a Kuroneko abaixou a cabeça.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 narracao alinh=seq
+JP: やっぱり、黒猫の様子がおかしい。
+EN: As I thought, something's not right with her.
+ES: Como pensaba, algo no anda bien con ella.
+PT: A Kuroneko está mesmo estranha.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 fala id=4186 locutor=京介 alinh=id
+JP: すいません、ちょっといいっすか？
+EN: Kyousuke「Excuse me. If I could?」
+ES: 「Disculpe. Puedo?」
+PT: Desculpa, posso falar um instante?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 fala id=4575 locutor=女性 alinh=id
+JP: はい、なんでしょう
+EN: Woman「Yes, what is it?」
+ES: 「Sí, qué ocurre?」
+PT: Pois não?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@53 fala id=3596 locutor=黒猫 alinh=id
+JP: ……ぁっ
+EN: Kuroneko「Ah...」
+ES: 「Ah...」
+PT: ......Ah.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@55 fala id=3597 locutor=黒猫 alinh=id
+JP: ありがとう
+EN: Kuroneko「Thanks.」
+ES: 「Gracias.」
+PT: Obrigada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@59 narracao alinh=seq
+JP: あの様子から察するに……多分、トイレだろう。
+EN: The cause of that behavior if I had to guess...＿nature calls.
+PT: Pelo jeito dela...... deve ser o banheiro.
+NT: 多分、トイレだろう: dedução do Kyousuke (narração). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 fala id=3598 locutor=黒猫 alinh=id
+JP: ……待たせたわね
+EN: Kuroneko「Thanks for waiting.」
+ES: 「Gracias por esperar.」
+PT: ......Desculpe a demora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=4187 locutor=京介 alinh=id
+JP: おう、お帰り。別に行きたい時に行けばいいのに
+EN: Kyousuke「Oh, welcome back. If you needed to go, you＿should've just went.」
+PT: Tudo bem, voltou. Era só ir quando quisesse.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@83 fala id=3599 locutor=黒猫 alinh=id
+JP: なんのことかしら。私はただ、日向と珠希に電話で《言伝：ことづて》があって、それで……
+EN: Kuroneko「What are you going on about? I was just calling＿Hinata and Tamaki, also...」
+PT: Do que está falando? Eu só tinha um recado para dar à Hinata e à Tamaki por telefone, e então......
+NT: 《言伝：ことづて》 → 'recado'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 narracao alinh=seq
+JP: ハンカチしまいながら言ってても説得力ないぞ？
+EN: Putting away your handkerchief while you say that＿isn't very convincing, you know?
+PT: Guardando o lenço enquanto fala isso, não convence ninguém, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 fala id=4188 locutor=京介 alinh=id
+JP: トイレだろ？
+EN: Kyousuke「You went to the toilet, right?」
+ES: 「Fuiste al baño, verdad?」
+PT: Foi no banheiro, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 fala id=3600 locutor=黒猫 alinh=id
+JP: 違うと言っているでしょう。呪うわよ
+EN: Kuroneko「Didn't I tell you otherwise? I'll curse you.」
+ES: 「No te dije que no? Te maldeciré.」
+PT: Já disse que não. Vou amaldiçoar você.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 fala id=4189 locutor=京介 alinh=id
+JP: ……
+EN: Kyousuke「...」
+ES: 「...」
+PT: ......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@94 fala id=3601 locutor=黒猫 alinh=id
+JP: ……いえ、ウソよ。ごめんなさい
+EN: Kuroneko「...No, that was a lie. I'm sorry.」
+ES: 「...No, eso fue mentira. Lo siento.」
+PT: ......Não, é mentira. Desculpe.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 fala id=3602 locutor=黒猫 alinh=id
+JP: 実は、喫茶店を出た辺りからずっと我慢していて……
+EN: Kuroneko「To be honest, I had been holding it ever since we＿left the cafe...」
+PT: Na verdade, desde que saímos do café eu estava segurando......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@101 fala id=4190 locutor=京介 alinh=id
+JP: 言ってくれればよかったのに
+EN: Kyousuke「It would've been better if you just told me.」
+ES: 「Habría sido mejor si simplemente me lo hubieras dicho.」
+PT: Era só ter me falado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@107 fala id=3603 locutor=黒猫 alinh=id
+JP: だって、恥ずかしかったから……それに、緊張していたし……
+EN: Kuroneko「But, it's embarrassing... and I was nervous...」
+ES: 「Pero, es vergonzoso... Y estaba nerviosa...」
+PT: Porque eu tinha vergonha...... e, além disso, estava nervosa......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@108 fala id=4191 locutor=京介 alinh=id
+JP: それって、俺と一緒だったからってこと？
+EN: Kyousuke「You mean, because you're with me?」
+ES: 「Quieres decir, porque estás conmigo?」
+PT: Quer dizer, por estar comigo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@110 fala id=3604 locutor=黒猫 alinh=id
+JP: 当たり前でしょう？　だって、はじめてのデートだもの
+EN: Kuroneko「Of course! I mean, this is our first date...」
+ES: 「Por supuesto! Digo, esta es nuestra primera cita...」
+PT: É claro, não? Afinal, é o nosso primeiro encontro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@111 fala id=4192 locutor=京介 alinh=id
+JP: あ、あんまり恥ずかしいこと言うなよ……
+EN: Kyousuke「D-Don't say something so embarrassing...」
+ES: 「N-No digas algo tan vergonzoso...」
+PT: N-não fica falando essas coisas que dão vergonha......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@117 fala id=3605 locutor=黒猫 alinh=id
+JP: あ、あなたが言わせたのでしょう？
+EN: Kuroneko「A-Aren't you the one who made me say it?」
+ES: 「A-Acaso no fuiste tú quien me hizo decirlo?」
+PT: F-foi você quem me fez dizer, não foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@118 fala id=4193 locutor=京介 alinh=id
+JP: ……わかった。俺が悪かったよ
+EN: Kyousuke「...That's right. It's my fault.」
+ES: 「...Cierto. Es mi culpa.」
+PT: ......Tá bom. A culpa foi minha.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@125 fala id=3606 locutor=黒猫 alinh=id
+JP: ……い、今は、その
+EN: Kuroneko「R-Right now... um...」
+ES: 「R-Recién... Este...」
+PT: ......A-agora, é que
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@131 fala id=3607 locutor=黒猫 alinh=id
+JP: ……ちょっと、お花を摘みに行ってくるわ
+EN: Kuroneko「I'm... going to go flower picking.」
+ES: 「Voy... A recolectar flores.」
+PT: ......Vou ali retocar a maquiagem.
+NT: お花を摘みに行く (eufemismo feminino para ir ao banheiro) → 'empoar o nariz'. | Claude: revisada e integrada 2026-11-04 | L18 aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: rev1
+
+@136 fala id=4194 locutor=京介 alinh=id
+JP: そうか、さっきから様子がおかしかったのって……トイレに行きたかったからなのか
+EN: Kyousuke「I see. That strange behavior of hers... It seems like＿she needed to go to the toilet.」
+PT: Ah, então ela estava estranha esse tempo todo...... porque queria ir ao banheiro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@153 fala id=3608 locutor=黒猫 alinh=id
+JP: ……待たせたわね
+EN: Kuroneko「Thanks for waiting.」
+ES: 「Gracias por esperar.」
+PT: ......Desculpe a demora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@154 fala id=4195 locutor=京介 alinh=id
+JP: おう、お帰り
+EN: Kyousuke「Ah, welcome back.」
+ES: 「Ah, bienvenida.」
+PT: Tudo bem, voltou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@155 fala id=3609 locutor=黒猫 alinh=id
+JP: ……
+EN: Kuroneko「...」
+ES: 「...」
+PT: ......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@156 fala id=4196 locutor=京介 alinh=id
+JP: ……どうした？
+EN: Kyousuke「What's wrong?」
+ES: 「Qué pasa?」
+PT: ......O que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@162 fala id=3610 locutor=黒猫 alinh=id
+JP: まあ、あなたにそんな気遣いを求めるだけ、無駄なのでしょうね……
+EN: Kuroneko「Well, I suppose it was pointless to expect you to be＿considerate...」
+PT: Bem, pedir esse tipo de atenção a você deve ser perda de tempo......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@163 fala id=4197 locutor=京介 alinh=id
+JP: あの、黒猫さん？　どうしてそんなに怒ってらっしゃるんでしょうか？
+EN: Kyousuke「Uh, Kuroneko-san? Why have you become so angry＿with me?」
+PT: Hã, Kuroneko-san? Por que a senhora está tão brava assim?
+NT: Kyousuke exageradamente cerimonioso (～らっしゃる) → 'a senhora'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@169 fala id=3611 locutor=黒猫 alinh=id
+JP: 自分の胸に手を当てて聞いてみるといいわ……
+EN: Kuroneko「Touch your heart and ask yourself that.」
+ES: 「Pon tu mano en tu corazón y pregúntatelo.」
+PT: Ponha a mão no peito e pergunte a si mesmo......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@170 fala id=4198 locutor=京介 alinh=id
+JP: ええと、その……
+EN: Kyousuke「Uhh, so...」
+ES: 「Uhh, entonces...」
+PT: Hã, é que......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@171 fala id=3612 locutor=黒猫 alinh=id
+JP: ……さっきアンケートの人に絡まれたとき、助け舟を出してくれてもよかったでしょうに
+EN: Kuroneko「...You could have helped when that survey lady got＿involved with me earlier.」
+PT: ......Quando aquela moça da pesquisa me abordou, você podia ter vindo me socorrer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@172 fala id=4199 locutor=京介 alinh=id
+JP: いや、さすがに無理だろ。超能力者でもあるまいし
+EN: Kyousuke「Oh no, that was impossible. It's not like I have some＿supernatural power.」
+PT: Não, isso não dava. Não sou nenhum paranormal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@178 fala id=3613 locutor=黒猫 alinh=id
+JP: 出来るはずよ。あなたの内に眠る力が目覚めれば……
+EN: Kuroneko「You're up to the task. If your dormant powers＿within were to be awoken...」
+PT: Dá, sim. Se o poder que dorme em você despertar......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@179 fala id=4200 locutor=京介 alinh=id
+JP: 無理だからな？
+EN: Kyousuke「That's impossible, you know?」
+ES: 「Eso es imposible, sabes?」
+PT: Não dá, tá?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@185 fala id=3614 locutor=黒猫 alinh=id
+JP: ……まだまだ覚醒には時間が掛かりそうね
+EN: Kuroneko「...Looks like it will take quite some time for your＿awakening.」
+PT: ......Pelo visto, o despertar ainda vai demorar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@193 fala id=3615 locutor=黒猫 alinh=id
+JP: それじゃあ、次はどこに行きましょうか？　今度は先輩の行きたいところに付き合ってあげるわ
+EN: Kuroneko「So, where shall we go next? This time, I'll＿accompany you wherever you want to go.」
+PT: Então, aonde vamos agora? Desta vez, eu acompanho você aonde o senpai quiser ir.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@194 fala id=4201 locutor=京介 alinh=id
+JP: いいけど……初デートの緊張はどうした
+EN: Kyousuke「That's fine and all but, what happened to those＿nerves from a first date?」
+PT: Tudo bem, mas...... e o nervosismo do primeiro encontro?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@196 fala id=3616 locutor=黒猫 alinh=id
+JP: 今のことで吹っ切れたのよ、いろいろと
+EN: Kuroneko「It's mostly gone now, thanks to what happened＿earlier.」
+PT: Com o que aconteceu agora, eu me desencanei. De muita coisa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@197 narracao alinh=seq
+JP: 黒猫はそう言うと、さっさと売り場の方に歩いていってしまった。＿なんかもう、本当に普段通りって感じになってきたな。
+EN: As Kuroneko said that, we walked towards the＿department stores. It's starting to feel like a normal＿date now.
+PT: Dizendo isso, a Kuroneko foi andando direto para as lojas.＿Pronto, já virou tudo igualzinho a sempre.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@198 fala id=4202 locutor=京介 alinh=id
+JP: じゃあさ、次はＣＤでも見にいこうぜ
+EN: Kyousuke「Okay, let's go check out some CDs.」
+ES: 「Bien, vámonos a ver unos CDs.」
+PT: Então, que tal ver uns CDs agora?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@204 fala id=3617 locutor=黒猫 alinh=id
+JP: なにか気になるものでもあるの？
+EN: Kuroneko「Is there something you have in mind?」
+ES: 「Hay algo que tengas en mente?」
+PT: Tem alguma coisa que te interessa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@205 fala id=4203 locutor=京介 alinh=id
+JP: いや、なんとなく……デートっぽいかなって
+EN: Kyousuke「Well no, but... Feels like it would be more＿appropriate for a date.」
+PT: Não, sei lá...... achei que tinha cara de encontro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@211 fala id=3618 locutor=黒猫 alinh=id
+JP: し、仕方ないわね……
+EN: Kuroneko「W-We might as well then...」
+ES: 「E-En tal caso, vamos...」
+PT: N-não tem jeito......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@223 narracao alinh=seq
+JP: そんな軽い考えでＣＤショップまで来た俺たちだったけど……
+EN: And with that simple train of thought, we arrived at＿the CD shop, but...
+PT: Foi com essa ideia boba que viemos parar na loja de CDs, mas......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@224 fala id=4204 locutor=京介 alinh=id
+JP: ……全っ然わからねえ。今の流行って、どの曲なんだ？
+EN: Kyousuke「...I don't understand this at all. What kind of albums＿are popular nowadays?」
+PT: ......Não entendo absolutamente nada. Qual é a música da moda hoje em dia?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@230 fala id=3619 locutor=黒猫 alinh=id
+JP: 私に聞かれても困るわ……
+EN: Kuroneko「Even if you asked me, I wouldn't know.」
+ES: 「Aunque me preguntes, no lo sabría.」
+PT: Não adianta perguntar para mim......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@231 fala id=4205 locutor=京介 alinh=id
+JP: Ｊ－ＰＯＰなら、タイトルくらいはまだわかるけど……洋楽になるともはや意味不明だ……
+EN: Kyousuke「I know the titles for J-POP but... Western music and＿the likes are beyond me.」
+PT: J-pop eu ainda reconheço pelo menos o título...... mas música estrangeira já é grego pra mim......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@233 fala id=3620 locutor=黒猫 alinh=id
+JP: アニソンならまだ――
+EN: Kuroneko「If it were Anisong...」
+ES: 「Si fuera Anisong...」
+PT: Música de anime, aí sim—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@235 fala id=3621 locutor=黒猫 alinh=id
+JP: あ
+EN: Kuroneko「Ah.」
+ES: 「Ah.」
+PT: Ah.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@242 fala id=4206 locutor=京介 alinh=id
+JP: っと、黒猫？
+EN: Kyousuke「Hm? Kuroneko?」
+ES: 「Hm? Kuroneko?」
+PT: Opa, Kuroneko?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@243 fala id=3622 locutor=黒猫 alinh=id
+JP: これ、まだ置いてるのね
+EN: Kuroneko「This still remains here, it seems.」
+ES: 「Esto sigue aquí todavía, parece.」
+PT: Isto ainda está à venda.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@244 fala id=4207 locutor=京介 alinh=id
+JP: なにか見つけたのか？
+EN: Kyousuke「What did you find?」
+ES: 「Qué encontraste?」
+PT: Achou alguma coisa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@251 fala id=3623 locutor=黒猫 alinh=id
+JP: 『マスケラ』１期のＤＶＤボックス
+EN: Kuroneko「A "Maschera" Season 1 DVD box-set.」
+ES: 「Un set en DVD de la Temporada 1 de "Maschera".」
+PT: O box de DVD da primeira temporada de "Maschera".
+NT: マスケラ = "Maschera" (grafia do Disco 1). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@252 fala id=4208 locutor=京介 alinh=id
+JP: あー……
+EN: Kyousuke「Ah...」
+ES: 「Ah...」
+PT: Ah......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@253 narracao alinh=seq
+JP: 多分売れ残りなんだろうな。半額シール貼ってあるし。
+EN: Probably leftover stock. It even has a 50% off＿sticker.
+PT: Deve ter encalhado. Tá com etiqueta de metade do preço.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@259 fala id=3624 locutor=黒猫 alinh=id
+JP: いいのよ、なにも言わなくて……。でも私たちファンは、まだ続編を諦めたわけではないわ
+EN: Kuroneko「It's alright. You don't have to say anything. But it's＿not like us fans have abandoned our hopes for a＿sequel.」
+PT: Tudo bem, não precisa dizer nada...... Mas nós, os fãs, ainda não desistimos da continuação.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@260 fala id=4209 locutor=京介 alinh=id
+JP: そ、そうか
+EN: Kyousuke「R-Really.」
+ES: 「D-De verdad.」
+PT: É-é mesmo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@261 narracao alinh=seq
+JP: さっきまでとは打って変わって、黒猫の語りが水を得た魚よろしく饒舌になる。＿もう本当に、いつもの流れじゃないか、これ。
+EN: She's completely different from earlier, she's fully in＿her element now. Once again, we're back to how＿we usually act around each other.
+PT: Ao contrário de antes, a Kuroneko desatou a falar, feito peixe na água.＿Isso aqui já é o roteiro de sempre, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

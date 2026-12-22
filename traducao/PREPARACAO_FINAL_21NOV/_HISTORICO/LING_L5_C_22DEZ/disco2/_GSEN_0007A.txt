@@ -1,0 +1,775 @@
+# CENA _GSEN_0007A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 暴走する兄×妄想する妹
+EN: Rampaging Brother x Delusional Sister
+ES: Hermano Desatado x Hermana Delirante
+PT: Irmão descontrolado × irmã fantasiosa
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@11 narracao alinh=seq
+JP: 数日後──。＿俺は赤城の部屋にいた。
+EN: A few days later, I ended up in Akagi's room.
+ES: Unos días después, terminé en la habitación de Akagi.
+PT: Alguns dias depois—. Eu estava no quarto do Akagi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@12 fala id=13061 locutor=赤城 alinh=id
+JP: まあ座ってくれ
+EN: Akagi「Here, have a seat.」
+ES: 「Aquí, toma asiento.」
+PT: Bom, senta aí.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@13 fala id=14058 locutor=京介 alinh=id
+JP: おう
+EN: Kyousuke「Okay.」
+ES: 「Vale.」
+PT: Beleza.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@15 narracao alinh=seq
+JP: …………。＿これが、問題のクローゼットか……。
+EN: ...So this has to be about the closet incident...
+ES: ...Así que esto tiene que ver con el incidente del armario...
+PT: ............ Então esse é o famoso armário...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote B (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@26 fala id=13062 locutor=赤城 alinh=id
+JP: どうした？
+EN: Akagi「What's wrong?」
+ES: 「Qué pasa?」
+PT: Que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=14059 locutor=京介 alinh=id
+JP: いや、別に
+EN: Kyousuke「Nah, it's nothing.」
+ES: 「Nah, no es nada.」
+PT: Não, nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 narracao alinh=seq
+JP: 瀬菜が隠れてたって言ってたのは、ここか。
+EN: So that is where Sena hid herself.
+ES: Así que ahí es donde Sena se escondió.
+PT: Foi aqui que a Sena disse que se escondeu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@29 narracao alinh=seq
+JP: 確かに、入り込むにはちょうどいい場所なのかもしれんが……。
+EN: Indeed, it seems to be a convenient location for＿peeping, but...
+PT: É verdade que é um lugar bom pra se enfiar, mas...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@31 narracao alinh=seq
+JP: まさか今日も中に瀬菜がいる……なんてことはねえよな。
+EN: Don't tell me Sena's in there right now... hopefully＿not...
+PT: Não é possível que a Sena esteja aí dentro hoje também... né.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@34 fala id=13063 locutor=赤城 alinh=id
+JP: おいおい、人の家に来るなりクローゼット開けるやつがいるかよ
+EN: Akagi「Hey man, what kind of person just opens someone＿else's closet like that?」
+PT: Ei, ei, onde já se viu chegar na casa dos outros e ir logo abrindo o armário?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 fala id=14725 locutor=？？？ alinh=id
+JP: きゃあっ！
+EN: ???「Gyah!」
+ES: 「Gyah!」
+PT: Kyaaa!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@42 fala id=14060 locutor=京介 alinh=id
+JP: 本当にいやがった！
+EN: Kyousuke「You really were in here!」
+ES: 「Realmente estabas aquí!」
+PT: Ela tava aí mesmo!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=13064 locutor=赤城 alinh=id
+JP: えええええええええええ！　瀬菜ちゃん！？
+EN: Akagi「Ehhhhhhhhhh! Sena-chan!?」
+ES: 「Ehhhhhhhhh! Sena-chan!?」
+PT: Quêêêêêêê! Sena-chan!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@44 fala id=14061 locutor=京介 alinh=id
+JP: なにやってんだおまえ！
+EN: Kyousuke「What the heck are you doing!?」
+ES: 「Qué demonios estás haciendo!?」
+PT: O que você tá fazendo!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 fala id=14726 locutor=瀬菜 alinh=id
+JP: えーっと……。＿しゃ、社会勉強……？
+EN: Sena「Uhhhh... S-Studying society...?」
+ES: 「Uhhh... E-Estudiando sociedad...?」
+PT: Hã... e-estudo social...?
+NT: 社会勉強 = 'estudo social' (desculpa esfarrapada). | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@46 fala id=14062 locutor=京介 alinh=id
+JP: ……兄貴のクローゼットに隠れて、なんの勉強しようって言うんだよ
+EN: Kyousuke「...What kind of studying are you doing in your＿brother's closet?」
+PT: ......Escondida no armário do irmão, você vai estudar o quê?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 fala id=14727 locutor=瀬菜 alinh=id
+JP: そ、それは……あの……
+EN: Sena「Th-That's... Um...」
+ES: 「E-Eso... Um...」
+PT: I-isso é... é que...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@48 fala id=14728 locutor=瀬菜 alinh=id
+JP: おっ……お兄ちゃんのバカ！
+EN: Sena「O... Onii-chan is an idiot!」
+ES: 「O... Onii-chan es un idiota!」
+PT: M... meu irmão idiota!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@49 fala id=13065 locutor=赤城 alinh=id
+JP: え？　な、なんでそこで俺に？＿なにを怒ってるの、瀬菜ちゃん？
+EN: Akagi「Eh? W-Why me? Why are you mad, Sena-chan?」
+ES: 「Eh? P-Por qué yo? Por qué estás enojada, Sena-chan?」
+PT: Hã? P-por que comigo agora? Por que você tá brava, Sena-chan?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@50 fala id=14729 locutor=瀬菜 alinh=id
+JP: お兄ちゃんが……お兄ちゃんが、家に急に彼氏を連れてきたりするもんだから、あたし、気になっちゃってそれで仕方なく……
+EN: Sena「Cause Onii-chan... Onii-chan suddenly brought his＿boyfriend over so, I got curious and couldn't help it...」
+PT: É que o meu irmão... o meu irmão trouxe o namorado pra casa de repente, e eu fiquei curiosa, aí não teve jeito...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@51 fala id=14063 locutor=京介 alinh=id
+JP: なにが仕方なくだ、そもそも彼氏じゃねえ！
+EN: Kyousuke「What do you mean "couldn't help it," and besides＿I'm not his boyfriend!」
+PT: Não teve jeito nada, e, pra começar, não sou namorado!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@52 fala id=14730 locutor=瀬菜 alinh=id
+JP: もう！　二人で仲良くベッドインでもなんでもすればいいじゃない！　いつもみたいに！
+EN: Sena「Argh! You two should just get going on the bed!＿Like you always do!!」
+PT: Ai, credo! Vocês dois deviam simplesmente ir pra cama e pronto! Como vocês sempre fazem!!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@58 fala id=14064 locutor=京介 alinh=id
+JP: ……逆ギレしてそのまま逃げやがるとは。なんなんだよあいつ……
+EN: Kyousuke「...What's with her, getting mad at us then just＿running off...」
+PT: ......Ficou brava do nada e ainda saiu correndo. Qual é a daquela garota...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@59 narracao alinh=seq
+JP: ていうか、『いつもみたいに』ってのはどういうことだよ。＿それ、おまえの脳内の『いつも』だろ。
+EN: And what's with "like you always do". It's only＿"always" happens in your brain.
+PT: Aliás, que história é essa de "como sempre"? Isso é o "sempre" da sua cabeça.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@60 fala id=13066 locutor=赤城 alinh=id
+JP: なあ──高坂
+EN: Akagi「Hey, Kousaka.」
+ES: 「Hey, Kousaka.」
+PT: Escuta— Kousaka.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=14065 locutor=京介 alinh=id
+JP: ん？
+EN: Kyousuke「Huh?」
+ES: 「Eh?」
+PT: Hm?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 fala id=13067 locutor=赤城 alinh=id
+JP: 瀬菜ちゃんがあんなに望んでるなら……俺はその期待に、応えてやるべきなんだろうか……？
+EN: Akagi「If Sena's looking forward to it that much... Shouldn't＿I try to meet her expectations...?」
+PT: Se a Sena-chan quer tanto isso... será que eu devia corresponder à expectativa dela...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@63 fala id=14066 locutor=京介 alinh=id
+JP: 応える必要はねえ！
+EN: Kyousuke「There's absolutely no need for that!」
+ES: 「No hay absolutamente ninguna necesidad de eso!」
+PT: Não precisa corresponder!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@65 fala id=14067 locutor=京介 alinh=id
+JP: ……そういや、お前の部屋に来たのって初めてだよな
+EN: Kyousuke「...Oh yeah, this is the first time I've been to your＿room, isn't it?」
+PT: ......Por falar nisso, é a primeira vez que eu venho no seu quarto, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@66 fala id=13068 locutor=赤城 alinh=id
+JP: そうだったっけ？
+EN: Akagi「Was it?」
+ES: 「En serio?」
+PT: Será?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@67 fala id=14068 locutor=京介 alinh=id
+JP: 遠慮なくくつろがせてもらうぜ
+EN: Kyousuke「I'll just make myself at home.」
+ES: 「Me quedaré como en mi casa.」
+PT: Vou ficar à vontade, sem cerimônia.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@68 fala id=13069 locutor=赤城 alinh=id
+JP: そういうのって、招かれる側が言うセリフじゃねーだろ
+EN: Akagi「That's not something a visitor usually says...」
+ES: 「Eso no suele decirlo un visitante...」
+PT: Isso não é fala de quem é convidado, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 narracao alinh=seq
+JP: …………？＿なんだ、この音……？
+EN: ...? What's that sound...?
+ES: ...? Qué es ese sonido...?
+PT: ............? Que barulho é esse...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote B (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@70 fala id=14069 locutor=京介 alinh=id
+JP: おい、なんか変な音しねーか？
+EN: Kyousuke「Hey, did you hear something weird?」
+ES: 「Hey, escuchaste algo raro?」
+PT: Ei, não tá ouvindo um barulho esquisito?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@71 fala id=13070 locutor=赤城 alinh=id
+JP: は？
+EN: Akagi「Huh?」
+ES: 「Eh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@72 fala id=14070 locutor=京介 alinh=id
+JP: ……どっかで、風が吹いてるような音が……。空気清浄機とか使ってるか？
+EN: Kyousuke「...It sounds like a breeze... Do you have an air purifier＿running?」
+PT: ......Em algum lugar, um barulho tipo vento soprando... você tá usando purificador de ar?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@73 fala id=13071 locutor=赤城 alinh=id
+JP: 俺の部屋にはこのエアコンしかないぜ
+EN: Akagi「I only have an air conditioner in here.」
+ES: 「Solo tengo un aire acondicionado aquí.」
+PT: No meu quarto só tem esse ar-condicionado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@74 narracao alinh=seq
+JP: 赤城は壁のエアコンを指し示す。
+EN: He pointed towards the air conditioner mounted on＿the wall.
+PT: O Akagi aponta o ar-condicionado da parede.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 fala id=14071 locutor=京介 alinh=id
+JP: あのよ、クローゼットの中から生温かい風が吹きつけてくるんだけど
+EN: Kyousuke「Hey, there's some warm, moist air coming from＿your closet.」
+PT: Escuta, tá vindo um vento morno de dentro do armário.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 fala id=13072 locutor=赤城 alinh=id
+JP: そうか？　スイッチ入れっぱなしでなにか入れたのかもしれないな
+EN: Akagi「That so? Maybe when I held the switch down＿something got in it.」
+PT: É? Vai ver eu guardei alguma coisa ligada lá dentro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=14731 locutor=？？？ alinh=id
+JP: スイッチ入れっぱなしでなにかを入れた……っ？　二人っきりだからって、な、なんて淫らな会話なの……！？
+EN: ???「Held the switch down and something got in it...?＿What dirty discussions just because they're alone...!」
+PT: Deixou o interruptor ligado e colocou alguma coisa...? Q-que conversa obscena é essa só porque estão a sós...!?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@78 fala id=14072 locutor=京介 alinh=id
+JP: お、おい……。いま、クローゼットの中から声が聞こえなかったか？
+EN: Kyousuke「H-Hey... Did you just hear a voice coming from your＿closet?」
+PT: E-ei... agora não deu pra ouvir uma voz de dentro do armário?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@79 fala id=13073 locutor=赤城 alinh=id
+JP: き、聞こえたかも……
+EN: Akagi「I-I think I did...」
+ES: 「C-Creo que sí...」
+PT: A-acho que deu...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@80 narracao alinh=seq
+JP: 俺たちが顔を見合わせていたそのときだった。
+EN: Just as we exchanged a puzzling look with each＿other...
+PT: Foi bem quando nos entreolhamos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@87 fala id=14732 locutor=瀬菜 alinh=id
+JP: きゃあっ！
+EN: Sena「Ah!」
+ES: 「Ah!」
+PT: Kyaaa!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@90 fala id=13320 locutor=ふたり alinh=id
+JP: 瀬菜！
+EN: Both「Sena!」
+ES: 「Sena!」
+PT: Sena!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 fala id=14074 locutor=京介 alinh=id
+JP: おまえなにやってんだ！
+EN: Kyousuke「What the heck were you doing?!」
+ES: 「Qué demonios estabas haciendo?!」
+PT: O que você tá fazendo!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 fala id=14733 locutor=瀬菜 alinh=id
+JP: チ、チガイマス、ヒトチガイデス
+EN: Sena「I-Incorrect, you've got the wrong person.」
+ES: 「I-Incorrecto, tienen a la persona equivocada.」
+PT: N-NÃO SOU EU, É ENGANO.
+NT: Fala em katakana (voz de robô) → MAIÚSCULAS. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@93 narracao alinh=seq
+JP: いやいやそれは無理があるだろ。
+EN: No no, that won't fly.
+ES: No no, eso no va a funcionar.
+PT: Não, não, aí já é forçar a barra.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@94 fala id=13075 locutor=赤城 alinh=id
+JP: ロボットみたいな声で否定しても、どう見ても瀬菜ちゃんだよ！？
+EN: Akagi「Even if you deny this while acting like a robot, you＿still look like Sena-chan!」
+PT: Pode negar com voz de robô, é a Sena-chan de qualquer jeito!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 fala id=14734 locutor=瀬菜 alinh=id
+JP: イ、イイエ。アタシハ、イモウトタイプクウキセイジョウキデス
+EN: Sena「I-Incorrect. I am a little-sister-model air purifier.」
+ES: 「I-Incorrecto. Soy un purificador＿de aire modelo hermanita.」
+PT: N-NÃO. EU SOU UM PURIFICADOR DE AR MODELO IRMÃZINHA.
+NT: 妹タイプ空気清浄機 = 'purificador de ar modelo irmãzinha'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 fala id=14075 locutor=京介 alinh=id
+JP: ……カクカクした動きとかしても意味ねーぞ？
+EN: Kyousuke「...There's no point in moving around like a robot too...」
+ES: 「...No tiene sentido moverse como robot tampoco...」
+PT: ......Fazer movimento de robô não adianta nada, sabia?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 fala id=13076 locutor=赤城 alinh=id
+JP: 妹タイプ空気清浄機……。俺のコレクションの中にそんなものあったっけ……？
+EN: Akagi「A little-sister-model air purifier... Was such a thing in＿my collection...?」
+PT: Purificador de ar modelo irmãzinha... será que tinha um desses na minha coleção...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@98 fala id=14076 locutor=京介 alinh=id
+JP: おい赤城、しっかりしろ！　騙されるな！
+EN: Kyousuke「Hey, Akagi, are you for real?! Don't fall for it!」
+ES: 「Hey, Akagi, hablas en serio?! No caigas en ello!」
+PT: Ei, Akagi, acorda! Não cai nessa!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@99 narracao alinh=seq
+JP: 俺たちがそんなやり取りをしていた間に、瀬菜はそーっとドアに向かい……。
+EN: In the midst of our conversation, Sena quietly＿sneaked towards the door...
+PT: Enquanto a gente discutia, a Sena foi de fininho até a porta e...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@100 fala id=14735 locutor=瀬菜 alinh=id
+JP: ………………あ、あの、えっと
+EN: Sena「...A-Ah, ummm.」
+ES: 「...A-Ah, este...」
+PT: ..................É, é que... hã...
+NT: Claude: revisada e integrada 2026-11-04 | Pontuação final aprovada pelo Mike em 17/12, aplicada em 22/12 (com a norma R-A/travessão)
+ST: rev1
+
+@101 fala id=14736 locutor=瀬菜 alinh=id
+JP: ご……ごめんなさい～っっ！！
+EN: Sena「I... I'm so sorry!!」
+ES: 「Yo... Lo siento mucho!!」
+PT: D... desculpaaaa~!!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@107 narracao alinh=seq
+JP: ……結局よくわからないまま、逃げやがった。＿なんなんだ、あいつ。
+EN: ...She got away without us knowing why she was in＿there. What's with that girl?
+PT: ...... No fim, ela fugiu sem a gente entender nada. O que é que deu nela?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@110 narracao alinh=seq
+JP: とまあ、赤城の部屋に通されるなり、とんでもないハプニングもあったわけだが。＿気を取り直して、本題だ。
+EN: And with that, an outrageous incident occurred at＿Akagi's place. Let's just put that aside and get back＿to the main issue.
+PT: E assim, mal entrei no quarto do Akagi, já teve um incidente absurdo. Mas vamos ao que interessa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@111 fala id=13077 locutor=赤城 alinh=id
+JP: 一段落したところで、改めて俺の人生相談なんだけどさ
+EN: Akagi「We've already gotten past that, so let's start the life＿counseling.」
+PT: Agora que acalmou, de novo o meu conselho de vida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@112 fala id=14077 locutor=京介 alinh=id
+JP: ああ
+EN: Kyousuke「Yeah.」
+ES: 「Sí.」
+PT: Tá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@113 narracao alinh=seq
+JP: そう。俺はこれを聞くために、今日ここに呼ばれたのだ。
+EN: Yes. I was called here today specifically for that.
+ES: Sí. Fui llamado aquí hoy específicamente para eso.
+PT: Isso. Foi pra ouvir isso que me chamaram aqui hoje.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@114 fala id=14078 locutor=京介 alinh=id
+JP: なにがあったんだ？
+EN: Kyousuke「What's on your mind?」
+ES: 「Qué tienes en mente?」
+PT: O que aconteceu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@115 fala id=13078 locutor=赤城 alinh=id
+JP: 実は……瀬菜ちゃんに、男が出来たらしいんだ
+EN: Akagi「The truth is... it seems Sena-chan has finally gotten a＿boyfriend...」
+PT: Na verdade... parece que a Sena-chan arrumou um cara.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@116 fala id=14079 locutor=京介 alinh=id
+JP: え？
+EN: Kyousuke「Eh?」
+ES: 「Eh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@117 fala id=13079 locutor=赤城 alinh=id
+JP: 瀬菜ちゃんに彼氏なんて、まだ早すぎるに決まってるだろ？
+EN: Akagi「It's way too early for her to be having boyfriends,＿right?」
+PT: É claro que é cedo demais pra Sena-chan ter namorado, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@118 fala id=13080 locutor=赤城 alinh=id
+JP: いやそもそも、瀬菜ちゃんに見合う彼氏なんかこの世にいるわけがない。だって瀬菜ちゃんは天使なんだから。彼氏なんて一生必要ない
+EN: Akagi「No, in the first place, there's no way there exists a＿guy who can match up to her. She's an angel after＿all. No need for a boyfriend in her life.」
+PT: Não, pra começar, não existe neste mundo um namorado à altura da Sena-chan. Porque a Sena-chan é um anjo. Namorado ela não precisa nunca.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@119 fala id=14080 locutor=京介 alinh=id
+JP: おい待てよ赤城
+EN: Kyousuke「Hey, hold it, Akagi.」
+ES: 「Hey, detente, Akagi.」
+PT: Ei, espera aí, Akagi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@120 fala id=13081 locutor=赤城 alinh=id
+JP: そもそも兄であるこの俺以上に親しい間柄の男なんて、必要ないんだよ！　俺が一番瀬菜ちゃんを好きなんだ！　瀬菜ちゃん！　ああ瀬菜ちゃん！
+EN: Akagi「And besides, there's no guy out there that can＿match my relationship with her! I love her most!＿Sena-chan! Ahh, Sena-chan!」
+PT: Pra começar, ela não precisa de nenhum homem mais próximo que eu, o irmão dela! Quem mais ama a Sena-chan sou eu! Sena-chan! Ah, Sena-chan!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@121 fala id=14081 locutor=京介 alinh=id
+JP: 赤城ってば
+EN: Kyousuke「Dude, Akagi.」
+ES: 「Tío, Akagi.」
+PT: Akagi, ô.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@122 fala id=13082 locutor=赤城 alinh=id
+JP: 瀬菜ちゃん可愛い、瀬菜ちゃんマジ天使！　そんな瀬菜ちゃんを世界一愛する俺！　瀬菜ちゃんなら踏まれても蹴られても痛くない！　そんなのむしろご褒美──
+EN: Akagi「She's so cute, practically an angel! I love her most＿in this world! It wouldn't hurt getting kicked or＿stepped on by her! It would be more like a rewa-」
+PT: A Sena-chan é fofa, a Sena-chan é um anjo, sério! E eu, que amo a Sena-chan mais que tudo no mundo! Se a Sena-chan me pisar ou me chutar, nem dói! Aliás, isso até é um prêmio—
+NT: ご褒美 = 'prêmio' (gíria masoquista otaku). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@128 fala id=14082 locutor=京介 alinh=id
+JP: 戻って来い、赤城！
+EN: Kyousuke「Snap out of it, Akagi!」
+ES: 「Reacciona, Akagi!」
+PT: Volta, Akagi!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@129 fala id=13083 locutor=赤城 alinh=id
+JP: はっ……俺はいままで何を？
+EN: Akagi「Huh... What was I doing?」
+ES: 「Eh... Qué estaba haciendo?」
+PT: Ah... o que eu tava fazendo até agora?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@130 fala id=14083 locutor=京介 alinh=id
+JP: 妹についての熱い思いを語っているうちに、遠い世界をさまよっていたところだ
+EN: Kyousuke「You were roaming about another world while＿gushing on and on about your sister.」
+PT: Falando do seu amor ardente pela sua irmã, você foi parar num mundo distante.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@131 fala id=13084 locutor=赤城 alinh=id
+JP: なんだ、いつものことか
+EN: Akagi「Oh, like always then.」
+ES: 「Oh, como siempre entonces.」
+PT: Ah, o de sempre.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@132 narracao alinh=seq
+JP: こいつヤバイな。＿確かに瀬菜の相談通り、キモさがはるかにパワーアップしていやがる。
+EN: This guy's beyond hope. Just like Sena said before,＿his creepiness level has powered up to an alltime＿high.
+PT: Esse cara é perigoso. É como a Sena disse: o nível de nojeira subiu muito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@133 fala id=14084 locutor=京介 alinh=id
+JP: 正気に戻ってるうちに言っとくが、瀬菜に男がいるとか聞いたことねえぞ？
+EN: Kyousuke「Lemme ask something while you're still sane, I＿haven't heard anything about another guy in her＿life.」
+PT: Enquanto você tá lúcido, vou dizer: nunca ouvi falar de a Sena ter namorado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@134 fala id=13085 locutor=赤城 alinh=id
+JP: 俺も直接その存在について話をされたわけじゃない。でもな……兄であるがゆえに、気づいちまったんだよ
+EN: Akagi「I haven't directly talked to her about it. But... as her＿brother, I have already noticed.」
+PT: Eu também não ouvi falar disso diretamente. Mas... justamente por ser irmão, eu percebi.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@135 fala id=13086 locutor=赤城 alinh=id
+JP: 最近の瀬菜ちゃんには、男の影が付きまとっている！
+EN: Akagi「Lately, there have been signs that Sena-chan's been＿together with a guy!」
+PT: Ultimamente, tem uma sombra de homem rondando a Sena-chan!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@136 fala id=14085 locutor=京介 alinh=id
+JP: おまえそんなこと前にも言ってたよな？　その時もなんでもなかったじゃねーか
+EN: Kyousuke「You said that before, didn't you? As I recall, nothing＿really happened?」
+PT: Você não disse isso antes também? Naquela vez não era nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@137 fala id=13087 locutor=赤城 alinh=id
+JP: あのときは瀬菜ちゃんが俺を困らせようとして、可愛い嘘をついたわけだ。ああ可愛い瀬菜ちゃん、可愛い可愛い可愛い
+EN: Akagi「That time she made up an adorable lie to mess＿with me. Ah, that cute Sena-chan, so cute cute＿cute-」
+PT: Daquela vez, a Sena-chan contou uma mentirinha fofa pra me deixar preocupado. Ah, a fofa Sena-chan, fofa, fofa, fofa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@138 fala id=14086 locutor=京介 alinh=id
+JP: うぜえ……
+EN: Kyousuke「Shut up...」
+ES: 「Cállate...」
+PT: Que saco...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@139 fala id=13088 locutor=赤城 alinh=id
+JP: だがな高坂、今回は根本的に違うんだ！　最近妙に俺のこと避けてるし、絶対何かある！
+EN: Akagi「But you know what Kousaka, this time it's＿completely different! She has been avoiding me＿recently, so something's definitely wrong!」
+PT: Mas, Kousaka, desta vez é completamente diferente! Ultimamente ela tá me evitando de um jeito estranho; tem alguma coisa, com certeza!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@140 narracao alinh=seq
+JP: …………。＿避けられてることに関しては、多分おまえのせいだと思うんだよな。
+EN: ...I think the reason why she's avoiding you is on full＿view right in front of me.
+PT: ............ Ela te evitar, isso deve ser culpa sua.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@141 narracao alinh=seq
+JP: 『お兄ちゃんがキモイっておまえの妹に相談されたぞ』って言うわけにもいかないから、黙っとくけどよ。
+EN: I can't just say "I've been counseling your sister＿because she thinks you're creepy," so I'll just listen.
+PT: Não dá pra dizer "a sua irmã me pediu conselho porque acha você nojento", então fico quieto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@142 fala id=13089 locutor=赤城 alinh=id
+JP: なあ、そこで頼みがあるんだが、おまえも犯人探しを手伝ってくれないか
+EN: Akagi「Hey, that's where I need a favor, could you help＿me search for the culprit?」
+PT: Escuta, então tenho um pedido: me ajuda a achar o culpado?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@143 fala id=14087 locutor=京介 alinh=id
+JP: 犯人探しぃ？
+EN: Kyousuke「Search for the culprit?」
+ES: 「Buscar al culpable?」
+PT: Achar o culpado?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@144 fala id=13090 locutor=赤城 alinh=id
+JP: 俺の瀬菜ちゃんに近寄る不届きものがいったい誰なのか、二人で探り出すんだよ！
+EN: Akagi「I want to get to the bottom of who this insolent＿person approaching my Sena-chan is, so let's hunt＿him down!」
+PT: Nós dois vamos descobrir quem é o atrevido que anda chegando perto da minha Sena-chan!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@145 narracao alinh=seq
+JP: ヤベエ、目がマジだ。
+EN: Crap, he's serious.
+ES: Mierda, va en serio.
+PT: Droga, o olhar dele é sério.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@146 fala id=14088 locutor=京介 alinh=id
+JP: そんな男……俺はいねえと思うけど？
+EN: Kyousuke「I... don't think that guy exists though?」
+ES: 「Aunque yo... no creo que ese chico exista?」
+PT: Esse cara... eu acho que não existe.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@147 fala id=13091 locutor=赤城 alinh=id
+JP: いなければそれに越したことはない！　だがいるのであれば、捕まえてこの世から葬り去る必要がある！
+EN: Akagi「It would be great if that's the case! But if he does＿exist, we need to consign him to oblivion!」
+PT: Se não existir, melhor ainda! Mas, se existir, tem que pegar e varrer ele da face da Terra!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@148 fala id=13092 locutor=赤城 alinh=id
+JP: な？　わかるだろ、妹がいる兄同士！　俺と瀬菜ちゃんのために、手を貸してくれ！
+EN: Akagi「Right? You must understand, you have a little sister＿too! Please help for our sake!」
+PT: Né? Você entende, de irmão mais velho pra irmão mais velho! Pela Sena-chan e por mim, me dá uma mão!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@149 narracao alinh=seq
+JP: 説得しても聞きそうにねえし……。＿ここは一旦、素直に従うふりをしておくか。
+EN: It doesn't seem like he'll listen to any attempts of＿persuasion... I'll just play along for now.
+PT: Ele não vai me ouvir nem com argumento... Melhor fingir que obedeço, por enquanto.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@150 fala id=14089 locutor=京介 alinh=id
+JP: ……仕方ねえな……。まあ、男の影とやらに、俺も注意はしとくよ
+EN: Kyousuke「...There's no way around it... Well, I'll keep a look out＿for anyone that matches that description.」
+PT: ......Fazer o quê... Bom, vou ficar de olho nessa tal sombra de homem.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@151 fala id=13093 locutor=赤城 alinh=id
+JP: 恩に着るぜ高坂！　ゲー研でおまえ瀬菜ちゃんと一緒にいるだろ？　そっちでの監視役は任せたからな！
+EN: Akagi「I'm in your debt! You're with her in the game＿research club, right? I'll leave the surveillance there＿to you!」
+PT: Valeu demais, Kousaka! No clube de games você fica junto da Sena-chan, né? A vigilância por lá fica com você!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@152 fala id=14090 locutor=京介 alinh=id
+JP: へいへい……
+EN: Kyousuke「Yeah yeah...」
+ES: 「Sí sí...」
+PT: Tá, tá...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@164 narracao alinh=seq
+JP: 妙な役を引き受けちまったなあ。つうかいねえだろ瀬菜に好きな男とか。いたら俺おっぱい揉めねえし――。
+EN: Looks like I took on a weird task. In fact, I bet Sena＿doesn't have anyone she fancies. If there is, I＿wouldn't be able to touch her breas-
+PT: Acabei aceitando um papel bem estranho. Aliás, duvido que a Sena tenha algum cara que ela goste. Se tivesse, eu não poderia apertar os peitos dela—.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@165 narracao alinh=seq
+JP: ──はっ！＿そうだ、今更気付いたぞ？
+EN: -Ah! That's it, I just noticed it!
+ES: -Ah! Eso es, acabo de darme cuenta!
+PT: — Ah! É isso, só agora eu percebi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@166 narracao alinh=seq
+JP: 瀬菜がどうしてクローゼットに隠れてたのか俺には理解できなかったが、これもまたギャルゲーでいうところのイベントのひとつだったのか？
+EN: I didn't know why Sena was hiding in the closet＿before but, isn't this just like another dating sim＿event?
+PT: Eu não entendia por que a Sena tinha se escondido no armário, mas será que isso também era um daqueles eventos de jogo de namoro?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@167 narracao alinh=seq
+JP: 正解の選択肢を選び続けて順調に好感度を上げている俺。＿そんな俺のことが気になった瀬菜は、隠れて様子を見に来ていたのでは……？
+EN: Don't tell me I've been making the right choices＿and my affection meter is going up. Did I catch her＿attention so she hid to watch me...?
+PT: Eu, escolhendo as opções certas e subindo a afinidade direitinho. A Sena, interessada em mim, veio às escondidas ver como eu estava...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@168 narracao alinh=seq
+JP: 俺は今日もまた、おっぱいイベントへと着実にコマを進めたのではないか……っ？
+EN: Have I made yet another step towards the boobs＿event today...?
+PT: Será que hoje eu dei mais um passo firme em direção ao evento dos peitos...?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@183 narracao alinh=seq
+JP: ふっふっふ……。待っていろよ、おっぱい……。＿あと４シーンほどイベントをこなし、俺はおまえを＿揉む！
+EN: Fufufu... Just you wait, boobs... Four more scenes and＿you'll be in my grasp!
+PT: Fufufu... Esperem só, peitos... Depois de passar por mais uns 4 eventos, eu vou＿apertar vocês!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1

@@ -1,0 +1,725 @@
+# CENA _BKIR_0007A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 人生で最後の人生相談
+EN: The Final Life Consultation In Life
+ES: La Última Orientación En La Vida
+PT: O último conselho de vida de toda a vida
+NT: 人生で最後の人生相談 (redundância proposital do JP) → 'O último conselho de vida de toda a vida'; 人生相談 = 'conselho de vida' (GLOSSARIO §2).
+ST: rev1
+
+@11 narracao alinh=seq
+JP: ………………。
+EN: .........
+ES: .........
+PT: ..................
+ST: rev1
+
+@12 narracao alinh=seq
+JP: …………………………。
+EN: ............
+ES: ............
+PT: ..............................
+ST: rev1
+
+@23 fala id=2166 locutor=京介 alinh=id
+JP: はい
+EN: Kyousuke「Yes.」
+ES: 「Sí.」
+PT: Oi?
+NT: L2-29 (L2 bloco 1) aprovada pelo Mike
+ST: rev1
+
+@24 fala id=572 locutor=桐乃 alinh=id
+JP: ……着た？
+EN: Kirino「...Are you dressed?」
+ES: 「...Ya estás vestido?」
+PT: ......Já se vestiu?
+ST: rev1
+
+@25 fala id=2167 locutor=京介 alinh=id
+JP: 着た着た
+EN: Kyousuke「I'm dressed, I'm dressed.」
+ES: 「Estoy vestido, estoy vestido.」
+PT: Já, já.
+ST: rev1
+
+@26 fala id=573 locutor=桐乃 alinh=id
+JP: 開けるけど……変なこと、してない？
+EN: Kirino「I'm opening the door, but... you won't do anything＿strange?」
+PT: Vou abrir, mas... você não tá fazendo nada estranho, né?
+ST: rev1
+
+@27 fala id=2168 locutor=京介 alinh=id
+JP: してないしてない
+EN: Kyousuke「I won't, I won't.」
+ES: 「No lo haré, no lo haré.」
+PT: Não, não.
+ST: rev1
+
+@28 fala id=574 locutor=桐乃 alinh=id
+JP: …………嘘だったら殺すから
+EN: Kirino「......If you're lying, I'll kill you.」
+ES: 「......Si estás mintiendo, te mato.」
+PT: ............Se for mentira, eu te mato.
+ST: rev1
+
+@29 narracao alinh=seq
+JP: 警戒してんなあ。
+EN: Don't be so vigilant.
+ES: No seas tan desconfiada.
+PT: Quanta desconfiança.
+ST: rev1
+
+@38 fala id=575 locutor=桐乃 alinh=id
+JP: ………………
+EN: Kirino「.........」
+ES: 「.........」
+PT: ..................
+ST: rev1
+
+@39 fala id=2169 locutor=京介 alinh=id
+JP: どうした？
+EN: Kyousuke「What's wrong?」
+ES: 「Qué te pasa?」
+PT: Que foi?
+ST: rev1
+
+@40 fala id=576 locutor=桐乃 alinh=id
+JP: ………………
+EN: Kirino「.........」
+ES: 「.........」
+PT: ..................
+ST: rev1
+
+@41 narracao alinh=seq
+JP: 黙ってちゃわからないぞ――と言いたいが。
+EN: I can't understand if you stay silent... is what I＿wanted to say, but.
+PT: "Se ficar calada, eu não entendo"—é o que eu queria dizer, mas...
+ST: rev1
+
+@42 narracao alinh=seq
+JP: もう少し待ってみよう。
+EN: I'll wait a little longer.
+ES: Esperaré un poco más.
+PT: vou esperar mais um pouco.
+ST: rev1
+
+@43 fala id=577 locutor=桐乃 alinh=id
+JP: ………………
+EN: Kirino「.........」
+ES: 「.........」
+PT: ..................
+ST: rev1
+
+@50 fala id=578 locutor=桐乃 alinh=id
+JP: ……あの、さ
+EN: Kirino「...Umm.」
+ES: 「...Emm.」
+PT: ......É que, sabe...
+ST: rev1
+
+@52 fala id=579 locutor=桐乃 alinh=id
+JP: ……あの
+EN: Kirino「...Err.」
+ES: 「...Bueno.」
+PT: ......É que...
+ST: rev1
+
+@53 fala id=2170 locutor=京介 alinh=id
+JP: ん？
+EN: Kyousuke「Hmm?」
+ES: 「Hmm?」
+PT: Hm?
+ST: rev1
+
+@55 fala id=580 locutor=桐乃 alinh=id
+JP: ………………
+EN: Kirino「.........」
+ES: 「.........」
+PT: ..................
+ST: rev1
+
+@61 fala id=581 locutor=桐乃 alinh=id
+JP: や、やっぱいいや
+EN: Kirino「A-Actually, it's fine.」
+ES: 「E-En realidad, olvídalo.」
+PT: D-deixa pra lá.
+ST: rev1
+
+@63 fala id=582 locutor=桐乃 alinh=id
+JP: なんでもない
+EN: Kirino「It's nothing.」
+ES: 「No es nada.」
+PT: Não é nada.
+ST: rev1
+
+@64 fala id=2171 locutor=京介 alinh=id
+JP: おいおい。なんでもないってことはないだろう
+EN: Kyousuke「Hey, hey. I doubt it's nothing.」
+ES: 「Oye, oye. Dudo mucho que no sea nada.」
+PT: Ei, ei. Até parece que não é nada.
+NT: L2-12 (L2 bloco 1) aprovada pelo Mike
+ST: rev1
+
+@65 fala id=2172 locutor=京介 alinh=id
+JP: なんか悩みか？
+EN: Kyousuke「Are you worried about something?」
+ES: 「Te preocupa algo?」
+PT: Tá preocupada com alguma coisa?
+ST: rev1
+
+@71 fala id=583 locutor=桐乃 alinh=id
+JP: ……そうだけど……やっぱ言うのやめた
+EN: Kirino「...Yes, but... I won't talk about it after all.」
+ES: 「...Sí, pero... mejor no hablaré de eso después de todo.」
+PT: ......Tô, mas... desisti de falar.
+ST: rev1
+
+@72 narracao alinh=seq
+JP: ふむ……。
+EN: Hmm...
+ES: Hmm...
+PT: Hum...
+ST: rev1
+
+@73 fala id=2173 locutor=京介 alinh=id
+JP: 実は俺も悩みがあってな
+EN: Kyousuke「Actually, I've been worried too.」
+ES: 「En realidad, yo también he estado preocupado.」
+PT: Na verdade, eu também ando preocupado com uma coisa.
+ST: rev1
+
+@79 fala id=584 locutor=桐乃 alinh=id
+JP: え？
+EN: Kirino「Eh?」
+ES: 「Eh?」
+PT: Hã?
+ST: rev1
+
+@80 fala id=2174 locutor=京介 alinh=id
+JP: もしかしたら俺とおまえ、同じことで悩んでるのかもしれん
+EN: Kyousuke「Perhaps we're both worried about the same thing.」
+ES: 「Quizás ambos estamos preocupados por la misma cosa.」
+PT: Pode ser que eu e você estejamos preocupados com a mesma coisa.
+ST: rev1
+
+@82 fala id=585 locutor=桐乃 alinh=id
+JP: ……ほんとに？
+EN: Kirino「...Really?」
+ES: 「...De verdad?」
+PT: ......Sério?
+ST: rev1
+
+@84 fala id=586 locutor=桐乃 alinh=id
+JP: ……ほんとに、あたしと同じことで、悩んでる？
+EN: Kirino「...Are you really worried about what I'm thinking?」
+ES: 「...Realmente te preocupa aquello en lo que estoy＿pensando?」
+PT: ......Sério que você tá preocupado com a mesma coisa que eu?
+ST: rev1
+
+@85 fala id=2175 locutor=京介 alinh=id
+JP: さあな
+EN: Kyousuke「Who knows.」
+ES: 「Quién sabe.」
+PT: Sei lá.
+ST: rev1
+
+@86 fala id=2176 locutor=京介 alinh=id
+JP: 答え合わせしてみねーことには、わからねえよ
+EN: Kyousuke「We won't know unless we talk more about it.」
+ES: 「No lo sabremos a menos que hablemos más del tema.」
+PT: Só dá pra saber conferindo as respostas.
+ST: rev1
+
+@88 fala id=587 locutor=桐乃 alinh=id
+JP: ……聞かせて
+EN: Kirino「...Tell me.」
+ES: 「...Cuéntamelo.」
+PT: ......Me conta.
+ST: rev1
+
+@89 fala id=2177 locutor=京介 alinh=id
+JP: ………………
+EN: Kyousuke「.........」
+ES: 「.........」
+PT: ..................
+ST: rev1
+
+@95 fala id=588 locutor=桐乃 alinh=id
+JP: 聞かせてよ
+EN: Kirino「Tell me already.」
+ES: 「Cuéntamelo ya.」
+PT: Me conta, vai.
+ST: rev1
+
+@96 fala id=2178 locutor=京介 alinh=id
+JP: …………なんか、言うの恥ずかしいんだよな
+EN: Kyousuke「......Somehow, it's embarrassing to put it into words.」
+ES: 「......De alguna forma, da vergüenza ponerlo en palabras.」
+PT: ............Sei lá, é meio vergonhoso de falar.
+ST: rev1
+
+@98 fala id=589 locutor=桐乃 alinh=id
+JP: なにそれ。言いかけといてやめるとかマジむかつくんですケド
+EN: Kirino「What's with that? It's really annoying when you＿start speaking and stop all of a sudden.」
+PT: Que é isso? Começar a falar e parar no meio me irrita muito, sabia?
+ST: rev1
+
+@99 narracao alinh=seq
+JP: 自分のことを棚に上げやがって。
+EN: The pot calling the kettle black.
+ES: Dice el burro al orejudo.
+PT: Olha quem fala.
+ST: rev1
+
+@100 fala id=2179 locutor=京介 alinh=id
+JP: はーっ
+EN: Kyousuke「*sigh*」
+ES: 「suspiro」
+PT: Haaah...
+ST: rev1
+
+@110 fala id=2180 locutor=京介 alinh=id
+JP: えっと、な
+EN: Kyousuke「Well, okay.」
+ES: 「Bueno, está bien.」
+PT: Bom, é o seguinte.
+ST: rev1
+
+@114 fala id=2181 locutor=京介 alinh=id
+JP: 人生相談、してもいいか？
+EN: Kyousuke「Can I have a Life Consultation with you?」
+ES: 「Puedo pedirte una orientación en la vida?」
+PT: Posso te pedir um conselho de vida?
+ST: rev1
+
+@115 fala id=590 locutor=桐乃 alinh=id
+JP: あんたが？　あたしに？
+EN: Kirino「You? From me?」
+ES: 「Tú? Conmigo?」
+PT: Você? Pra mim?
+ST: rev1
+
+@116 fala id=2182 locutor=京介 alinh=id
+JP: おう。俺が、おまえに
+EN: Kyousuke「Yes. I'd like your advice.」
+ES: 「Sí. Quisiera tu consejo.」
+PT: É. Eu, pra você.
+ST: rev1
+
+@117 fala id=591 locutor=桐乃 alinh=id
+JP: ……ふーん
+EN: Kirino「...Hmm.」
+ES: 「...Hmm.」
+PT: ......Hum.
+ST: rev1
+
+@118 fala id=592 locutor=桐乃 alinh=id
+JP: いいよ
+EN: Kirino「Okay.」
+ES: 「Okay.」
+PT: Pode.
+ST: rev1
+
+@119 fala id=593 locutor=桐乃 alinh=id
+JP: 何度も、相談乗ってもらったし
+EN: Kirino「You've let me consult with you many times, after all.」
+ES: 「Después de todo, tú me has dejado consultar contigo＿muchas veces.」
+PT: Você já me deu conselho tantas vezes.
+ST: rev1
+
+@120 fala id=2183 locutor=京介 alinh=id
+JP: さんきゅ
+EN: Kyousuke「Thank you.」
+ES: 「Gracias.」
+PT: Valeu.
+ST: rev1
+
+@121 fala id=2184 locutor=京介 alinh=id
+JP: おまえ……俺が最近素直になってるって、言ってたじゃんか
+EN: Kyousuke「You... said that I've been acting obedient lately,＿right?」
+PT: Você... disse que eu ando obediente ultimamente, lembra?
+ST: rev1
+
+@122 fala id=594 locutor=桐乃 alinh=id
+JP: うん
+EN: Kirino「Yeah.」
+ES: 「Sí.」
+PT: Aham.
+ST: rev1
+
+@123 fala id=2185 locutor=京介 alinh=id
+JP: あれさ、理由があるんだ
+EN: Kyousuke「There's a reason for that.」
+ES: 「Hay una razón para eso.」
+PT: Isso tem um motivo.
+ST: rev1
+
+@124 fala id=595 locutor=桐乃 alinh=id
+JP: ……理由？
+EN: Kirino「...A reason?」
+ES: 「...Una razón?」
+PT: ......Um motivo?
+ST: rev1
+
+@125 fala id=2186 locutor=京介 alinh=id
+JP: ああ
+EN: Kyousuke「Yeah.」
+ES: 「Sí.」
+PT: Tem.
+ST: rev1
+
+@126 fala id=2187 locutor=京介 alinh=id
+JP: 俺たち、ずっと長いこと、仲が悪かったろ？
+EN: Kyousuke「We were on bad terms for a long time, right?」
+ES: 「Nos llevábamos mal durante mucho tiempo, verdad?」
+PT: A gente passou muito tempo se dando mal, né?
+ST: rev1
+
+@127 fala id=596 locutor=桐乃 alinh=id
+JP: うん
+EN: Kirino「Yup.」
+ES: 「Sip.」
+PT: Aham.
+ST: rev1
+
+@128 fala id=2188 locutor=京介 alinh=id
+JP: でも、最近はそれなりに上手くやれていた
+EN: Kyousuke「But, recently we've gotten along better.」
+ES: 「Pero, recientemente nos llevamos mejor.」
+PT: Mas, ultimamente, a gente tava se entendendo até que bem.
+ST: rev1
+
+@129 fala id=2189 locutor=京介 alinh=id
+JP: しょっちゅう喧嘩はしてたけど、前みてーに無視し合ったり、ずっと喋らないみたいなことは、なかっただろ
+EN: Kyousuke「We always quarrel, but it's not like way back when＿we ignore each other, not speaking at all.」
+PT: A gente vivia brigando, mas não era como antes, de se ignorar e passar um tempão sem se falar.
+ST: rev1
+
+@130 fala id=2190 locutor=京介 alinh=id
+JP: なのに……俺たちが、血が繋がってないってことが分かってさ
+EN: Kyousuke「And yet. We found out that we aren't related by＿blood.」
+PT: Só que... aí a gente descobriu que não tem laço de sangue.
+ST: rev1
+
+@131 fala id=2191 locutor=京介 alinh=id
+JP: おまえはいつもどおりに接してくれてたけど……
+EN: Kyousuke「You interacted with me just like always, but...」
+ES: 「Tú seguiste interactuando conmigo igual que siempre,＿pero...」
+PT: Você continuou me tratando do mesmo jeito, mas...
+ST: rev1
+
+@132 fala id=2192 locutor=京介 alinh=id
+JP: 俺は、怖かった
+EN: Kyousuke「Honestly, I'm scared.」
+ES: 「honestamente, estoy asustado.」
+PT: eu fiquei com medo.
+ST: rev1
+
+@133 fala id=2193 locutor=京介 alinh=id
+JP: これがきっかけで、せっかく縮まったおまえとの距離が離れちまうのが……嫌だった
+EN: Kyousuke「It wasn't easy for us to get along, but for us to＿grow apart over what we found out... I don't want＿that.」
+PT: Eu não queria que isso fosse o motivo de a gente se afastar de novo, depois de ter se aproximado tanto.
+ST: rev1
+
+@134 fala id=2194 locutor=京介 alinh=id
+JP: バカにしてくれても構わないぜ。そのつもりで話したんだ
+EN: Kyousuke「I don't care if you make fun of me. I was prepared＿for that even before I told you all of this.」
+PT: Pode tirar sarro de mim, se quiser. Eu falei já esperando isso.
+ST: rev1
+
+@135 fala id=2195 locutor=京介 alinh=id
+JP: おまえには、俺の本音を知っておいてもらいたかった
+EN: Kyousuke「I just wanted to tell you how I really feel.」
+ES: 「Solo quería decirte cómo me siento realmente.」
+PT: Eu queria que você soubesse o que eu sinto de verdade.
+ST: rev1
+
+@136 fala id=2196 locutor=京介 alinh=id
+JP: 確かに俺たちは、血が繋がってないのかもしんねえ
+EN: Kyousuke「Sure, we might not be related by blood.」
+ES: 「Claro, puede que no estemos relacionados por sangre.」
+PT: É, pode ser que a gente não tenha laço de sangue.
+ST: rev1
+
+@137 fala id=2197 locutor=京介 alinh=id
+JP: けど、これからも、俺の妹でいてくれ
+EN: Kyousuke「Even so, please stay as my little sister.」
+ES: 「Incluso así, por favor sigue siendo mi hermanita.」
+PT: Mas continua sendo a minha irmã daqui pra frente.
+NT: これからも、俺の妹でいてくれ: pedido; 'continua sendo a minha irmã' (imperativo coloquial).
+ST: rev1
+
+@138 fala id=2198 locutor=京介 alinh=id
+JP: それが――俺からおまえへの、人生相談だ
+EN: Kyousuke「That is... what the Life Consultation is about, from＿me to you.」
+PT: Esse—é o conselho de vida que eu vim te pedir.
+ST: rev1
+
+@139 narracao alinh=seq
+JP: 俺の話を聞いた桐乃は――しばしの沈黙の後、ゆっくりと唇を動かした。
+EN: Having heard my words, Kirino... remained silent for＿a while, and then slowly moved her lips to speak.
+PT: Depois de me ouvir, Kirino—ficou um tempo em silêncio e então moveu os lábios devagar.
+ST: rev1
+
+@148 fala id=597 locutor=桐乃 alinh=id
+JP: ｛120：やだ｝
+EN: Kirino「｛120：No.｝」
+ES: 「｛120：No.｝」
+PT: Não quero.
+NT: ｛120｝ do JP mantido. | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@149 narracao alinh=seq
+JP: すげえ返事をしやがった。
+EN: She gave an unbelievable response.
+ES: Dio una respuesta increíble.
+PT: Que resposta.
+ST: rev1
+
+@150 fala id=2199 locutor=京介 alinh=id
+JP: …………え？
+EN: Kyousuke「......Eh?」
+ES: 「......Eh?」
+PT: ............Hã?
+ST: rev1
+
+@151 narracao alinh=seq
+JP: まさか俺も、さすがにここでこう返してくるとは思わなかった。
+EN: I would've never expected that after pouring my＿heart out, she would reply like that.
+PT: Nem eu imaginava que, justo aqui, ela fosse responder assim.
+ST: rev1
+
+@152 narracao alinh=seq
+JP: 慌てて問い返したよ。
+EN: I answered in a panic.
+ES: Respondí en pánico.
+PT: Perguntei, afobado:
+ST: rev1
+
+@153 fala id=2200 locutor=京介 alinh=id
+JP: な、なんで！
+EN: Kyousuke「W-Why!」
+ES: 「P-Por qué!」
+PT: P-por quê?!
+ST: rev1
+
+@154 narracao alinh=seq
+JP: 桐乃は、俺の問いにはすぐ答えず、代わりにこう言った。
+EN: Kirino didn't answer my question immediately, and＿instead said this.
+PT: Kirino não respondeu de imediato à minha pergunta; em vez disso, disse:
+ST: rev1
+
+@160 fala id=598 locutor=桐乃 alinh=id
+JP: ……あたしもさ、あんたにあるんだ。人生相談
+EN: Kirino「...I also have something to ask you. A Life＿Consultation.」
+PT: ......Eu também tenho um pra te pedir. Um conselho de vida.
+ST: rev1
+
+@162 fala id=599 locutor=桐乃 alinh=id
+JP: 正真正銘、人生で最後の人生相談
+EN: Kirino「The genuine Final Life Consultation.」
+ES: 「La genuina Última Orientación en la Vida.」
+PT: O último conselho de vida de toda a minha vida, de verdade.
+ST: rev1
+
+@163 fala id=600 locutor=桐乃 alinh=id
+JP: 聞いてくれる？
+EN: Kirino「Will you listen?」
+ES: 「Me escucharás?」
+PT: Você me escuta?
+ST: rev1
+
+@164 fala id=2201 locutor=京介 alinh=id
+JP: ……あ、ああ
+EN: Kyousuke「...S-Sure.」
+ES: 「...C-Claro.」
+PT: ......C-claro.
+ST: rev1
+
+@165 narracao alinh=seq
+JP: 頷くしかなかった。
+EN: I had no choice but to nod.
+ES: No tuve más opción que asentir.
+PT: Só me restava concordar.
+ST: rev1
+
+@166 narracao alinh=seq
+JP: この話の先に、さっきの返事の理由があると信じて。
+EN: I believed the reason for her reply lay at the end of＿this talk.
+PT: Acreditando que, no fim dessa conversa, estava o motivo daquela resposta.
+ST: rev1
+
+@172 fala id=601 locutor=桐乃 alinh=id
+JP: あたしさ……あんたのこと、好きなんだ
+EN: Kirino「I... love you.」
+ES: 「Yo... te amo.」
+PT: Eu... gosto de você.
+NT: 好き → 'gosto de você' (declaração; o EN dá 'love').
+ST: rev1
+
+@174 fala id=602 locutor=桐乃 alinh=id
+JP: だから……《妹：・》《だ：・》《け：・》じゃ、やだ
+EN: Kirino「That's why... I don't want to be "just your little＿sister".」
+PT: Por isso... não quero ser só a sua irmã.
+NT: 《妹だけ》 com pontos de ênfase; sem equivalente tipográfico.
+ST: rev1
+
+@176 fala id=603 locutor=桐乃 alinh=id
+JP: ねぇ、お願い
+EN: Kirino「So, please.」
+ES: 「Entonces, por favor.」
+PT: Ei, por favor.
+ST: rev1
+
+@177 fala id=604 locutor=桐乃 alinh=id
+JP: あたしの彼氏になってよ
+EN: Kirino「Be my boyfriend.」
+ES: 「Sé mi novio.」
+PT: Seja meu namorado.
+ST: rev1
+
+@178 narracao alinh=seq
+JP: 桐乃からの、人生で最後の人生相談。
+EN: The Final Life Consultation from Kirino.
+ES: La Última Orientación en la Vida de Kirino.
+PT: O último conselho de vida que Kirino me pediu na vida.
+ST: rev1
+
+@179 narracao alinh=seq
+JP: それは、もしも桐乃が俺の本当の妹だったなら、混乱して慌てふためいていたような――
+EN: It was something that would've made me confused＿and panicked if Kirino were my real little sister--
+PT: Era uma coisa que, se Kirino fosse minha irmã de verdade, me deixaria confuso e desesperado—
+ST: rev1
+
+@180 narracao alinh=seq
+JP: とんでもないものだった。
+EN: Something unthinkable.
+ES: Algo impensable.
+PT: um absurdo completo.
+ST: rev1
+
+@181 narracao alinh=seq
+JP: 真実を知る前の自分だったなら、どう応えていたのか、分からない。
+EN: I wonder how I would respond if I didn't know the＿truth? I'm not sure.
+PT: Não sei como eu teria respondido antes de saber a verdade.
+ST: rev1
+
+@182 fala id=2202 locutor=京介 alinh=id
+JP: …………
+EN: Kyousuke「......」
+ES: 「......」
+PT: ............
+ST: rev1
+
+@183 fala id=605 locutor=桐乃 alinh=id
+JP: …………
+EN: Kirino「......」
+ES: 「......」
+PT: ............
+ST: rev1
+
+@184 fala id=2203 locutor=京介 alinh=id
+JP: そうか
+EN: Kyousuke「I see.」
+ES: 「Ya veo.」
+PT: Entendi.
+ST: rev1
+
+@185 fala id=2204 locutor=京介 alinh=id
+JP: 気付かなかった
+EN: Kyousuke「I didn't realize.」
+ES: 「No me había dado cuenta.」
+PT: Eu não tinha percebido.
+ST: rev1
+
+@186 fala id=2205 locutor=京介 alinh=id
+JP: いまは、もう、そういう選択もありえるんだな
+EN: Kyousuke「That kind of option is also possible now.」
+ES: 「De que ese tipo de opción también es posible ahora.」
+PT: Agora, essa escolha também é possível, né.
+ST: rev1
+
+@188 fala id=606 locutor=桐乃 alinh=id
+JP: うん
+EN: Kirino「Yeah.」
+ES: 「Sí.」
+PT: Aham.
+ST: rev1
+
+@190 fala id=607 locutor=桐乃 alinh=id
+JP: 途中で血が繋がってないことがわかるなんて……ゲームだったら返品ものだけどね
+EN: Kirino「Finding out about not being related by blood＿midway... If this was a game, I would return it.」
+PT: Descobrir no meio da história que não tem laço de sangue... se fosse um jogo, era caso de devolver.
+ST: rev1
+
+@191 fala id=2206 locutor=京介 alinh=id
+JP: はっ……ゲームと現実、一緒にすんなよ
+EN: Kyousuke「Hah... Don't put games and reality together.」
+ES: 「Jah... No mezcles los juegos con la realidad.」
+PT: Hah... Não mistura jogo com realidade.
+ST: rev1
+
+@193 fala id=2207 locutor=京介 alinh=id
+JP: なあ、桐乃。俺たちさ
+EN: Kyousuke「Hey, Kirino. Shall we...」
+ES: 「Oye, Kirino. Y si...」
+PT: Ei, Kirino. A gente...
+ST: rev1
+
+@194 fala id=2208 locutor=京介 alinh=id
+JP: 付き合って、ずっと一緒にいるか
+EN: Kyousuke「...start dating, and stay together forever?」
+ES: 「...empezamos a salir y permanecemos＿juntos para siempre?」
+PT: vamos namorar e ficar juntos pra sempre?
+ST: rev1
+
+@196 fala id=608 locutor=桐乃 alinh=id
+JP: うん！
+EN: Kirino「Yeah!」
+ES: 「Sí!」
+PT: Aham!
+ST: rev1
+
+@203 narracao alinh=seq
+JP: お互いの人生相談への、ある意味で、究極的な回答。
+EN: To our respective Life Consultations, this was the＿perfect answer.
+PT: Para os nossos dois pedidos de conselho de vida, era, de certa forma, a resposta definitiva.
+ST: rev1
+
+@204 narracao alinh=seq
+JP: いままでずっと離れていて、急激に関係が修復されて
+EN: We'd always been distant until now, and suddenly＿our relationship was restored.
+PT: A gente passou muito tempo distante, e de repente a relação se consertou...
+ST: rev1
+
+@205 narracao alinh=seq
+JP: そして真実を知ったいまだからこそできる――
+EN: And it's possible now that we know the truth--
+ES: Y es posible ahora que conocemos la verdad--
+PT: e, justamente porque agora conhecemos a verdade, foi possível—
+ST: rev1
+
+@206 narracao alinh=seq
+JP: 些細なボタンの掛け違いだけで、たった一つの選択肢のミスで
+EN: With just a small misunderstanding, with just one＿wrong decision.
+PT: bastava um botão abotoado errado, um único erro de escolha,
+NT: ボタンの掛け違い = abotoar errado (pequeno desencontro); mantida a imagem. | L2-30 (L2 bloco 1) aprovada pelo Mike
+ST: rev1
+
+@207 narracao alinh=seq
+JP: きっとこうはならなかった。
+EN: Things surely wouldn't have turned out like this.
+ES: Seguramente las cosas no habrían terminado así.
+PT: e com certeza não teria acontecido assim.
+NT: L2-31 (L2 bloco 1) aprovada pelo Mike
+ST: rev1
+
+@208 narracao alinh=seq
+JP: 奇跡のような確率で、俺たちは恋人になったのだ。
+EN: By a miraculous chance, we became lovers.
+ES: Por una casualidad milagrosa, nos convertimos en amantes.
+PT: Por uma chance que parece milagre, nós viramos namorados.
+ST: rev1

@@ -1,0 +1,698 @@
+# CENA _EMAN_0020A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 町娘と行く映画村
+EN: Visiting the Studio Park With a Town Girl
+ES: Visitando El Parque De Estudios Con Una Chica De Pueblo
+PT: Na Cidade do Cinema com uma moça do povo
+NT: 町娘 = moça do povo (figura de filme de época). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@16 narracao alinh=seq
+JP: 金閣寺を鑑賞した俺と麻奈実は、その足で映画村に向かった。
+EN: After taking a gander at Kinkaku-ji Temple, Manami＿and I made our way to the Studio Park.
+PT: Depois de visitar o Kinkaku-ji, eu e a Manami fomos direto para a Cidade do Cinema.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@17 fala id=7870 locutor=京介 alinh=id
+JP: おお、結構人いるんだな
+EN: Kyousuke「Wow, there sure are a lot of people here.」
+ES: 「Vaya, sí que hay mucha gente aquí.」
+PT: Uau, tem bastante gente, hein.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@18 fala id=8543 locutor=麻奈実 alinh=id
+JP: みんな、わたしたちと同じ観光客みたいだね。あ、そうだ――
+EN: Manami「They're all tourists, like us. Oh, right...」
+ES: 「Todos son turistas, como nosotros. Ah, cierto...」
+PT: Parece que todo mundo é turista igual a gente, né. Ah, é mesmo—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@19 fala id=8544 locutor=麻奈実 alinh=id
+JP: ちょっと待っててね。今から着替えてくるから
+EN: Manami「Please wait for a bit. I'm going to change my＿clothes.」
+PT: Espera um pouquinho. Vou me trocar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@20 narracao alinh=seq
+JP: そういい残し、小走りで建物に入っていく。＿きっと昨日言っていた時代劇の衣装を着るんだろう。
+EN: With that, she jogged over to a nearby building. I＿bet she's getting herself dressed in those feudal-era＿costumes.
+PT: Dito isso, ela entrou correndinho num prédio. Deve ir vestir a fantasia de época de que falou ontem.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@21 fala id=7871 locutor=京介 alinh=id
+JP: 転ぶなよ～？
+EN: Kyousuke「Watch your step~」
+ES: 「Ten cuidado con el escalón~」
+PT: Não vai cair, hein~?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@22 narracao alinh=seq
+JP: 走る麻奈実に声を掛け、しばらく待つことにした。
+EN: After the brief reminder, I patiently awaited her＿return.
+PT: Falei com a Manami, que corria, e resolvi esperar um pouco.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 narracao alinh=seq
+JP: ――数十分後。
+EN: Several minutes later.
+ES: Varios minutos después.
+PT: — Dezenas de minutos depois.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@26 fala id=8545 locutor=麻奈実 alinh=id
+JP: きょうちゃん、お待たせ
+EN: Manami「Kyou-chan, sorry to make you wait.」
+ES: 「Kyou-chan, siento haberte hecho esperar.」
+PT: Kyou-chan, desculpa a demora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=7872 locutor=京介 alinh=id
+JP: おう、待ってた――ぜ？
+EN: Kyousuke「Oh, that was... nothing.」
+ES: 「Ah, eso no fue... nada.」
+PT: Tudo bem, eu tava esperan—do?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 fala id=8546 locutor=麻奈実 alinh=id
+JP: ど、どうかな？
+EN: Manami「H-How do I look?」
+ES: 「C-Cómo me veo?」
+PT: C-como ficou?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@39 fala id=7873 locutor=京介 alinh=id
+JP: なんで町娘？
+EN: Kyousuke「Why a Town Girl costume?」
+ES: 「Por qué un disfraz de chica de pueblo?」
+PT: Por que moça do povo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=8547 locutor=麻奈実 alinh=id
+JP: へ、変かな？　わたしこういうの着てみたかったんだけど
+EN: Manami「I-Is it strange? I've been wanting to try this on.」
+ES: 「E-Es raro? Siempre había querido probármelo.」
+PT: F-ficou estranho? Eu queria vestir uma roupa assim...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote B (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@44 fala id=7874 locutor=京介 alinh=id
+JP: 全然変じゃねえよ。っていうかすげー似合ってる
+EN: Kyousuke「Nah, it's not strange at all. In fact, it really suits you.」
+ES: 「No, para nada es raro. De hecho, te queda muy bien.」
+PT: Não tem nada de estranho. Aliás, ficou perfeito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@48 fala id=8548 locutor=麻奈実 alinh=id
+JP: 本当？　えへへ、嬉しいな
+EN: Manami「Really? Ehehe, I'm so happy.」
+ES: 「En serio? Ehehe, me pone tan feliz.」
+PT: Sério? Hehe, que bom.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@49 narracao alinh=seq
+JP: 違和感なく町娘の衣装を着こなす麻奈実……侮れないな。
+EN: Didn't expect the costume to fit her so well, in＿more ways than one... There's no underestimating＿her.
+PT: A Manami veste a roupa de moça do povo com toda a naturalidade... não dá pra subestimar.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@50 fala id=7875 locutor=京介 alinh=id
+JP: うん、今この衣裳を映画村で一番着こなしてるのはお前だな
+EN: Kyousuke「Yeah, you're probably the most well-dressed out of＿everyone here.」
+PT: É, agora, aqui na Cidade do Cinema, quem fica melhor nessa roupa é você.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@54 fala id=8549 locutor=麻奈実 alinh=id
+JP: え～～、そんなことないよ。……えへっ、きょうちゃんに褒められちゃった
+EN: Manami「Oh, you're just exaggerating... Ehehe, I got praised＿by Kyou-chan.」
+PT: Hã~~, que nada. ......Hehe, o Kyou-chan me elogiou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@55 fala id=7876 locutor=京介 alinh=id
+JP: 俺は思ったことをそのまま言ってるだけだよ。お姫様コスプレより断然似合ってる
+EN: Kyousuke「I'm just being honest. This suits you way better＿than some princess cosplay.」
+PT: Só tô falando o que eu penso. Fica muito melhor do que fantasia de princesa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@56 fala id=8550 locutor=麻奈実 alinh=id
+JP: ありがとうね、きょうちゃん。そんなに褒めても今は何も出ないけど……
+EN: Manami「Thank you, Kyou-chan. But, even if you say things＿like that, I can't give you anything in return...」
+PT: Obrigada, Kyou-chan. Mesmo me elogiando tanto, agora não tem nada pra você...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@57 narracao alinh=seq
+JP: 麻奈実がそっと俺に手を差し出す。多分ポイントカードをみせてという意味なのだろう。
+EN: She says that, but she's sticking her hand out to me.＿Probably wants the point card.
+PT: A Manami me estende a mão de leve. Deve ser pra eu mostrar o cartão de pontos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@58 narracao alinh=seq
+JP: ……何も出ないって、しっかり出てんじゃん。
+EN: Can't give anything? What's this, then?
+ES: Que no puedes dar nada? Y esto qué es, entonces?
+PT: ......"Não tem nada", e tem, sim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@59 fala id=7877 locutor=京介 alinh=id
+JP: おぅ、サンキューな
+EN: Kyousuke「Oh, thanks.」
+ES: 「Ah, gracias.」
+PT: Opa, valeu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@63 fala id=8551 locutor=麻奈実 alinh=id
+JP: 毎度ありがとうございます①
+EN: Manami「Thank you for your patronage.①」
+ES: 「Gracias por su preferencia.①」
+PT: Muito obrigada pela preferência①
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 narracao alinh=seq
+JP: ご褒美にも興味津々とはいえ、ポイント貯まっていくのって、なんか楽しいよな。
+EN: While I might be interested in the rewards, the＿process of collecting points is fun in its own way.
+PT: Tô curioso pela recompensa, mas juntar ponto é divertido, sei lá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@74 fala id=7878 locutor=京介 alinh=id
+JP: にしても……本当に似合ってるよな……
+EN: Kyousuke「Seriously though... that really looks good on you.」
+ES: 「Hablando en serio... eso te queda realmente bien.」
+PT: Mesmo assim... ficou bonito mesmo...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@75 fala id=8552 locutor=麻奈実 alinh=id
+JP: えへへ
+EN: Manami「Ehehe.」
+ES: 「Ehehe.」
+PT: Hehe.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 fala id=7879 locutor=京介 alinh=id
+JP: そうだ！　町娘コスプレならあれが出来そうだな
+EN: Kyousuke「Oh yeah! Since you're cosplaying like a town girl,＿maybe you could do "that"!」
+PT: Já sei! Com essa fantasia de moça do povo, dá pra fazer aquilo!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@80 fala id=8553 locutor=麻奈実 alinh=id
+JP: え？　何？
+EN: Manami「Eh? What?」
+ES: 「Eh? Qué cosa?」
+PT: Hã? O quê?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 fala id=7880 locutor=京介 alinh=id
+JP: 悪代官がやってる定番のあれだよ
+EN: Kyousuke「That thing the evil magistrates always do.」
+ES: 「Eso que siempre hacen los magistrados malvados.」
+PT: Aquilo clássico que o magistrado corrupto faz.
+NT: 悪代官 = o magistrado corrupto dos dramas de época; 良いではないか (@82) = a fala clássica dele girando a faixa do quimono da moça → 'vamos, vamos~, não seja tímida~'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@82 fala id=8554 locutor=麻奈実 alinh=id
+JP: あっ、良いではないか～良いではないか～ってくるくる回るあれのこと？
+EN: Manami「Ah, you mean when they go "It's fine, isn't it?", then＿they spin the girls around by pulling the sash?」
+PT: Ah, aquilo de rodar e rodar com "vamos, vamos~, não seja tímida~"?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@83 fala id=7881 locutor=京介 alinh=id
+JP: そうそう、それ
+EN: Kyousuke「Yeah, that.」
+ES: 「Sí, eso.」
+PT: Isso, isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 fala id=8555 locutor=麻奈実 alinh=id
+JP: ううん、なんだか目が回りそうだな～
+EN: Manami「Hmm, I think I'd get pretty dizzy.」
+ES: 「Mmm, creo que me marearía bastante.」
+PT: Hmm, parece que vai dar tontura~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 fala id=7882 locutor=京介 alinh=id
+JP: ……試しにやってみるか？
+EN: Kyousuke「...Wanna give it a go?」
+ES: 「...Quieres intentarlo?」
+PT: ......Quer tentar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=8556 locutor=麻奈実 alinh=id
+JP: え？　そんなことしたら危ないよ？
+EN: Manami「Eh?  But, it's not very safe.」
+ES: 「Eh? Pero no es muy seguro.」
+PT: Hã? Fazer isso é perigoso, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@87 fala id=8557 locutor=麻奈実 alinh=id
+JP: あの、きょうちゃん？　なんでそんな残念そうな顔してるの？
+EN: Manami「Um, Kyou-chan? Why do you look so disappointed?」
+ES: 「Oye, Kyou-chan, por qué te ves tan decepcionado?」
+PT: É, Kyou-chan? Por que essa cara de decepção?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@88 fala id=7883 locutor=京介 alinh=id
+JP: ……そんな顔、してねえよ……
+EN: Kyousuke「I'm not... disappointed at all...」
+ES: 「No estoy... decepcionado para nada...」
+PT: ......Não tô com cara nenhuma...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@89 fala id=7884 locutor=京介 alinh=id
+JP: まあでも、あれだな。そのコスプレに限って言うなら、昔のお前のほうが似合ってたかもな
+EN: Kyousuke「Ah, you know, speaking of this cosplay, I think the＿old you will be better suited for it.」
+PT: Bom, mas é o seguinte. Só nessa fantasia, talvez a você de antigamente ficasse ainda melhor.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@90 fala id=8558 locutor=麻奈実 alinh=id
+JP: ええっ！？
+EN: Manami「Eh?!」
+ES: 「Eh?!」
+PT: Hããã!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 fala id=7885 locutor=京介 alinh=id
+JP: なんせ、あの頃の麻奈実は本当に地味だったからなぁ
+EN: Kyousuke「I mean, you were really plain back then.」
+ES: 「O sea, eras bien sencillita en ese entonces.」
+PT: Afinal, a Manami daquela época era sem graça de verdade.
+NT: 地味 = 'sem graça' (o apelido 地味子, GLOSSARIO). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 fala id=7886 locutor=京介 alinh=id
+JP: それこそ、周りの景色に溶け込んで判別できないくらい似合ってたぜ、きっと
+EN: Kyousuke「I bet if that happens, you will blend into the＿background, no one would notice you at all.」
+PT: Ia combinar tanto que ia se misturar com a paisagem, sem dar pra distinguir, com certeza.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@93 fala id=8559 locutor=麻奈実 alinh=id
+JP: きょうちゃん、ひど～い。ぷんぷんっ
+EN: Manami「Kyou-chan, you're so mean. Boo...」
+ES: 「Kyou-chan, eres tan cruel. Buu...」
+PT: Kyou-chan, que maldaaade. Hunf, hunf!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@94 fala id=7887 locutor=京介 alinh=id
+JP: だからぷんぷんは……まぁいいか。さっそく、見て回ろうぜ？
+EN: Kyousuke「I told you not to act like that... Oh, never mind. Shall＿we have a look around?」
+PT: Já falei do hunf... bom, tanto faz. Vamos dar uma volta?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@98 fala id=8560 locutor=麻奈実 alinh=id
+JP: うん、行こう
+EN: Manami「Yup, let's go.」
+ES: 「Sí, vamos.」
+PT: Vamos!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@108 narracao alinh=seq
+JP: 俺たちはそのまま、映画村を回って過ごした。
+EN: And with that, we went around the Studio Park.
+ES: Y con eso, recorrimos el Parque de Estudios.
+PT: E assim passamos o tempo rodando pela Cidade do Cinema.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@128 narracao alinh=seq
+JP: 金閣寺を鑑賞した俺と麻奈実は、その足で映画村に向かった。
+EN: After taking a gander at Kinkaku-ji Temple, Manami＿and I made our way to the Studio Park.
+PT: Depois de visitar o Kinkaku-ji, eu e a Manami fomos direto para a Cidade do Cinema.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@129 fala id=7870 locutor=京介 alinh=seq
+JP: おお、結構人いるんだな
+EN: Kyousuke「Wow, there sure are a lot of people here.」
+ES: 「Vaya, sí que hay mucha gente aquí.」
+PT: Uau, tem bastante gente, hein.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@130 fala id=8543 locutor=麻奈実 alinh=seq
+JP: みんな、わたしたちと同じ観光客みたいだね。あ、そうだ――
+EN: Manami「They're all tourists, like us. Oh, right...」
+ES: 「Todos son turistas, como nosotros. Ah, cierto...」
+PT: Parece que todo mundo é turista igual a gente, né. Ah, é mesmo—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@131 fala id=8544 locutor=麻奈実 alinh=seq
+JP: ちょっと待っててね。今から着替えてくるから
+EN: Manami「Please wait for a bit. I'm going to change my＿clothes.」
+PT: Espera um pouquinho. Vou me trocar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@132 narracao alinh=seq
+JP: そういい残し、小走りで建物に入っていく。＿きっと昨日言っていた時代劇の衣装を着るんだろう。
+EN: With that, she jogged over to a nearby building. I＿bet she's getting herself dressed in those feudal-era＿costumes.
+PT: Dito isso, ela entrou correndinho num prédio. Deve ir vestir a fantasia de época de que falou ontem.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@133 fala id=7871 locutor=京介 alinh=seq
+JP: 転ぶなよ～？
+EN: Kyousuke「Watch your step~」
+ES: 「Ten cuidado con el escalón~」
+PT: Não vai cair, hein~?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@134 narracao alinh=seq
+JP: 走る麻奈実に声を掛け、しばらく待つことにした。
+EN: After the brief reminder, I patiently awaited her＿return.
+PT: Falei com a Manami, que corria, e resolvi esperar um pouco.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@137 narracao alinh=seq
+JP: ――数十分後。
+EN: Several minutes later.
+ES: Varios minutos después.
+PT: — Dezenas de minutos depois.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@138 fala id=8545 locutor=麻奈実 alinh=seq
+JP: きょうちゃん、お待たせ
+EN: Manami「Kyou-chan, sorry to make you wait.」
+ES: 「Kyou-chan, siento haberte hecho esperar.」
+PT: Kyou-chan, desculpa a demora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@139 fala id=7872 locutor=京介 alinh=seq
+JP: おう、待ってた――ぜ？
+EN: Kyousuke「Oh, that was... nothing.」
+ES: 「Ah, eso no fue... nada.」
+PT: Tudo bem, eu tava esperan—do?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@150 fala id=8546 locutor=麻奈実 alinh=seq
+JP: ど、どうかな？
+EN: Manami「H-How do I look?」
+ES: 「C-Cómo me veo?」
+PT: C-como ficou?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@151 fala id=7873 locutor=京介 alinh=seq
+JP: なんで町娘？
+EN: Kyousuke「Why a Town Girl costume?」
+ES: 「Por qué un disfraz de chica de pueblo?」
+PT: Por que moça do povo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@155 fala id=8547 locutor=麻奈実 alinh=seq
+JP: へ、変かな？　わたしこういうの着てみたかったんだけど
+EN: Manami「I-Is it strange? I've been wanting to try this on.」
+ES: 「E-Es raro? Siempre había querido probármelo.」
+PT: F-ficou estranho? Eu queria vestir uma roupa assim...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote B (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@156 fala id=7874 locutor=京介 alinh=seq
+JP: 全然変じゃねえよ。っていうかすげー似合ってる
+EN: Kyousuke「Nah, it's not strange at all. In fact, it really suits you.」
+ES: 「No, para nada es raro. De hecho, te queda muy bien.」
+PT: Não tem nada de estranho. Aliás, ficou perfeito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@160 fala id=8548 locutor=麻奈実 alinh=seq
+JP: 本当？　えへへ、嬉しいな
+EN: Manami「Really? Ehehe, I'm so happy.」
+ES: 「En serio? Ehehe, me pone tan feliz.」
+PT: Sério? Hehe, que bom.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@161 narracao alinh=seq
+JP: 違和感なく町娘の衣装を着こなす麻奈実……侮れないな。
+EN: Didn't expect the costume to fit her so well, in＿more ways than one... There's no underestimating＿her.
+PT: A Manami veste a roupa de moça do povo com toda a naturalidade... não dá pra subestimar.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@162 fala id=7875 locutor=京介 alinh=seq
+JP: うん、今この衣裳を映画村で一番着こなしてるのはお前だな
+EN: Kyousuke「Yeah, you're probably the most well-dressed out of＿everyone here.」
+PT: É, agora, aqui na Cidade do Cinema, quem fica melhor nessa roupa é você.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@166 fala id=8549 locutor=麻奈実 alinh=seq
+JP: え～～、そんなことないよ。……えへっ、きょうちゃんに褒められちゃった
+EN: Manami「Oh, you're just exaggerating... Ehehe, I got praised＿by Kyou-chan.」
+PT: Hã~~, que nada. ......Hehe, o Kyou-chan me elogiou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@167 fala id=7876 locutor=京介 alinh=seq
+JP: 俺は思ったことをそのまま言ってるだけだよ。お姫様コスプレより断然似合ってる
+EN: Kyousuke「I'm just being honest. This suits you way better＿than some princess cosplay.」
+PT: Só tô falando o que eu penso. Fica muito melhor do que fantasia de princesa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@168 fala id=8550 locutor=麻奈実 alinh=seq
+JP: ありがとうね、きょうちゃん。そんなに褒めても今は何も出ないけど……
+EN: Manami「Thank you, Kyou-chan. But, even if you say things＿like that, I can't give you anything in return...」
+PT: Obrigada, Kyou-chan. Mesmo me elogiando tanto, agora não tem nada pra você...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@169 narracao alinh=seq
+JP: 麻奈実がそっと俺に手を差し出す。多分ポイントカードをみせてという意味なのだろう。
+EN: She says that, but she's sticking her hand out to me.＿Probably wants the point card.
+PT: A Manami me estende a mão de leve. Deve ser pra eu mostrar o cartão de pontos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@170 narracao alinh=seq
+JP: ……何も出ないって、しっかり出てんじゃん。
+EN: Can't give anything? What's this, then?
+ES: Que no puedes dar nada? Y esto qué es, entonces?
+PT: ......"Não tem nada", e tem, sim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@171 fala id=7877 locutor=京介 alinh=seq
+JP: おぅ、サンキューな
+EN: Kyousuke「Oh, thanks.」
+ES: 「Ah, gracias.」
+PT: Opa, valeu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@175 fala id=8551 locutor=麻奈実 alinh=seq
+JP: 毎度ありがとうございます①
+EN: Manami「Thank you for your patronage.①」
+ES: 「Gracias por su preferencia.①」
+PT: Muito obrigada pela preferência①
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@182 narracao alinh=seq
+JP: ご褒美にも興味津々とはいえ、ポイント貯まっていくのって、なんか楽しいよな。
+EN: While I might be interested in the rewards, the＿process of collecting points is fun in its own way.
+PT: Tô curioso pela recompensa, mas juntar ponto é divertido, sei lá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@186 fala id=7878 locutor=京介 alinh=seq
+JP: にしても……本当に似合ってるよな……
+EN: Kyousuke「Seriously though... that really looks good on you.」
+ES: 「Hablando en serio... eso te queda realmente bien.」
+PT: Mesmo assim... ficou bonito mesmo...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@187 fala id=8552 locutor=麻奈実 alinh=seq
+JP: えへへ
+EN: Manami「Ehehe.」
+ES: 「Ehehe.」
+PT: Hehe.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@188 fala id=7879 locutor=京介 alinh=seq
+JP: そうだ！　町娘コスプレならあれが出来そうだな
+EN: Kyousuke「Oh yeah! Since you're cosplaying like a town girl,＿maybe you could do "that"!」
+PT: Já sei! Com essa fantasia de moça do povo, dá pra fazer aquilo!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@192 fala id=8553 locutor=麻奈実 alinh=seq
+JP: え？　何？
+EN: Manami「Eh? What?」
+ES: 「Eh? Qué cosa?」
+PT: Hã? O quê?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@193 fala id=7880 locutor=京介 alinh=seq
+JP: 悪代官がやってる定番のあれだよ
+EN: Kyousuke「That thing the evil magistrates always do.」
+ES: 「Eso que siempre hacen los magistrados malvados.」
+PT: Aquilo clássico que o magistrado corrupto faz.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@194 fala id=8554 locutor=麻奈実 alinh=seq
+JP: あっ、良いではないか～良いではないか～ってくるくる回るあれのこと？
+EN: Manami「Ah, you mean when they go "It's fine, isn't it?", then＿they spin the girls around by pulling the sash?」
+PT: Ah, aquilo de rodar e rodar com "vamos, vamos~, não seja tímida~"?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@195 fala id=7881 locutor=京介 alinh=seq
+JP: そうそう、それ
+EN: Kyousuke「Yeah, that.」
+ES: 「Sí, eso.」
+PT: Isso, isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@196 fala id=8555 locutor=麻奈実 alinh=seq
+JP: ううん、なんだか目が回りそうだな～
+EN: Manami「Hmm, I think I'd get pretty dizzy.」
+ES: 「Mmm, creo que me marearía bastante.」
+PT: Hmm, parece que vai dar tontura~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@197 fala id=7882 locutor=京介 alinh=seq
+JP: ……試しにやってみるか？
+EN: Kyousuke「...Wanna give it a go?」
+ES: 「...Quieres intentarlo?」
+PT: ......Quer tentar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@198 fala id=8556 locutor=麻奈実 alinh=seq
+JP: え？　そんなことしたら危ないよ？
+EN: Manami「Eh? But, it's not very safe.」
+ES: 「Eh? Pero no es muy seguro.」
+PT: Hã? Fazer isso é perigoso, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@199 fala id=8557 locutor=麻奈実 alinh=seq
+JP: あの、きょうちゃん？　なんでそんな残念そうな顔してるの？
+EN: Manami「Um, Kyou-chan? Why do you look so disappointed?」
+ES: 「Oye, Kyou-chan, por qué te ves tan decepcionado?」
+PT: É, Kyou-chan? Por que essa cara de decepção?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@200 fala id=7883 locutor=京介 alinh=seq
+JP: ……そんな顔、してねえよ……
+EN: Kyousuke「I'm not... disappointed at all...」
+ES: 「No estoy... decepcionado para nada...」
+PT: ......Não tô com cara nenhuma...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@201 fala id=7884 locutor=京介 alinh=seq
+JP: まあでも、あれだな。そのコスプレに限って言うなら、昔のお前のほうが似合ってたかもな
+EN: Kyousuke「Ah, you know, speaking of this cosplay, I think the＿old you will be better suited for it.」
+PT: Bom, mas é o seguinte. Só nessa fantasia, talvez a você de antigamente ficasse ainda melhor.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@202 fala id=8558 locutor=麻奈実 alinh=seq
+JP: ええっ！？
+EN: Manami「Eh?!」
+ES: 「Eh?!」
+PT: Hããã!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@203 fala id=7885 locutor=京介 alinh=seq
+JP: なんせ、あの頃の麻奈実は本当に地味だったからなぁ
+EN: Kyousuke「I mean, you were really plain back then.」
+ES: 「O sea, eras bien sencillita en ese entonces.」
+PT: Afinal, a Manami daquela época era sem graça de verdade.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@204 fala id=7886 locutor=京介 alinh=seq
+JP: それこそ、周りの景色に溶け込んで判別できないくらい似合ってたぜ、きっと
+EN: Kyousuke「I bet if that happens, you will blend into the＿background, no one would notice you at all.」
+PT: Ia combinar tanto que ia se misturar com a paisagem, sem dar pra distinguir, com certeza.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@205 fala id=8559 locutor=麻奈実 alinh=seq
+JP: きょうちゃん、ひど～い。ぷんぷんっ
+EN: Manami「Kyou-chan, you're so mean. Boo...」
+ES: 「Kyou-chan, eres tan cruel. Buu...」
+PT: Kyou-chan, que maldaaade. Hunf, hunf!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@206 fala id=7887 locutor=京介 alinh=seq
+JP: だからぷんぷんは……まぁいいか。さっそく、見て回ろうぜ？
+EN: Kyousuke「I told you not to act like that... Oh, never mind. Shall＿we have a look around?」
+PT: Já falei do hunf... bom, tanto faz. Vamos dar uma volta?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@210 fala id=8560 locutor=麻奈実 alinh=seq
+JP: うん、行こう
+EN: Manami「Yup, let's go.」
+ES: 「Sí, vamos.」
+PT: Vamos!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@220 narracao alinh=seq
+JP: 俺たちはそのまま、映画村を回って過ごした。
+EN: And with that, we went around the Studio Park.
+ES: Y con eso, recorrimos el Parque de Estudios.
+PT: E assim passamos o tempo rodando pela Cidade do Cinema.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

@@ -5,7 +5,8 @@
 > e aplicadas** (119 + 24 do lote 3, aprovado em 22/12; D1 18, D2 125; ST ok só nas 18 do T-6): `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/aplicacao/LEIA-ME.md`.
 > Testes sem jogo OK; **pendente na etapa local**: OBJ em memória (`traducao/AUDITORIA_GLOBAL_06DEZ/ETAPA_LOCAL_22DEZ/PROMPT_LOCAL_OBJ_EM_MEMORIA.md`). Nenhuma ISO; entrega do D1
 > intocada. **L2 ENCERRADO NO FONTE em 22/12** (1.901 falas lidas; 68 propostas aprovadas e aplicadas + envpsp 5137 do D2; total L1 + L2 = 211 falas; 269 separadas para revisão humana).
-> **L5 (travessões D1/D2 e reticências R-A no D2): levantamento concluído, 3.480 falas em 3 lotes aguardando aprovação do Mike, nada aplicado**
+> **L5: lotes A, B e C APROVADOS e APLICADOS ao fonte em 22/12** (3.480 falas, só pontuação: D2 3.421, D1 59; regressão `testes/teste_pontuacao_travessao_reticencias.py`).
+> Aguardam o Mike: lote D (11 falas do D2 com "—." no fim), 4 títulos, `_GSEN_0022A`@52 e 176 falas do D1 com "......" fora do glossário
 > (`traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/L5_22dez/LEIA-ME.md`). L3 e L4 continuam não autorizados.
 
 > *Histórico:* **PROJETO SUSPENSO (17/12/2026, ≈ 23h, decisão do Mike) e ARQUIVADO no GitHub privado.** Comece por `RETOMADA_COMPLETA_OREIMO.md`
