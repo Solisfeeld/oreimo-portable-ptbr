@@ -39,3 +39,10 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
   (roteiro: `AG/ETAPA_LOCAL_22DEZ/PROMPT_LOCAL_OBJ_EM_MEMORIA.md`); depois, amostra no PPSSPP na ISO de teste consolidada.
 - `testes/teste_estado_d2_pos_A6.py`: o elo EDIT passou a aceitar fala 104 (o registro da E2B não traz NT) exigindo que a NT anterior seja
   igual à do backup, cujo sha256 está na cadeia. Nenhuma verificação foi retirada.
+
+## L2, blocos 1 e 2 (aprovados pelo Mike em 22/12; item `L2_B12`)
+- 50 falas em 17 cenas `_BKIR` do D2, ST sem mudança. Entrada: `entradas_22dez/L2_BLOCOS_1_2.tsv`; backup: `PF/_HISTORICO/LING_L2_B12_22DEZ/`.
+- L2-44 (título de `_BKIR_0016A`): também o envpsp 5137 do D2 (sha256 c3df9080… → fea481a1…; registro `APROVACOES_EDITORIAIS_D2_INTERFACE.tsv`; backup `PF/_HISTORICO/L2_44_ENVPSP_D2_22DEZ/`).
+- L2-41 (`_BKIR_0014A`@214): mantido "o senhor", como manda a condição do Mike. Na mesma cena a Ayase usa "o senhor" em 9 falas onde o JP omite o sujeito
+  (@85, @147, @154, @171, @221, @242, @253, @282, @293; na @221 ela diz o nome e segue com "o senhor") e "Onii-san" onde o JP diz お兄さん.
+- Total aplicado ao fonte: 143 (L1) + 50 (L2) = **193 falas**. Testes da nuvem OK (parciais, quebra 73.916/73.916, área segura 37.166/37.166, `verificar.py` D1/D2 com 0 problemas).

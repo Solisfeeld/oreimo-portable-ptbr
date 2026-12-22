@@ -1,0 +1,985 @@
+# CENA _BKIR_0008A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 恋人同士のデートって？
+EN: A Date Between Lovers?
+ES: Una Cita Entre Amantes?
+PT: E um encontro de namorados é como?
+ST: rev1
+
+@18 fala id=2209 locutor=京介 alinh=id
+JP: ……というわけで、付き合うことになったわけだが
+EN: Kyousuke「...And so we're dating, but.」
+ES: 「...Y entonces estamos saliendo, pero.」
+PT: ......E foi assim que a gente começou a namorar, mas...
+ST: rev1
+
+@19 fala id=2210 locutor=京介 alinh=id
+JP: これからどうする？
+EN: Kyousuke「What should we do from now onwards?」
+ES: 「Qué deberíamos hacer de ahora en adelante?」
+PT: e agora, o que a gente faz?
+ST: rev1
+
+@22 fala id=609 locutor=桐乃 alinh=id
+JP: いま、あたしのあんたへの好感度は超下がったから
+EN: Kirino「My favorable impression of you lowered a lot just＿now.」
+PT: A minha afinidade por você acabou de despencar.
+NT: 好感度 = afinidade (medidor de galge); Kirino fala em termos de jogo.
+ST: rev1
+
+@24 fala id=2211 locutor=京介 alinh=id
+JP: なんでだよ！　付き合い始めてから５分も経ってないぞ！
+EN: Kyousuke「Why! It hasn't even been 5 minutes since we＿started dating!」
+PT: Por quê?! Não faz nem cinco minutos que a gente começou a namorar!
+ST: rev1
+
+@26 fala id=610 locutor=桐乃 alinh=id
+JP: 彼氏だったら、ちゃんとプラン立ててくれるもんでしょ
+EN: Kirino「As my boyfriend, you should make a proper plan.」
+ES: 「Como mi novio, deberías hacer un plan apropiado.」
+PT: Namorado que se preze faz um plano direitinho, ué.
+ST: rev1
+
+@27 narracao alinh=seq
+JP: ……こいつ、恋人になっても何にも変わらんな。
+EN: ...This girl hasn't changed at all even after we＿became lovers.
+PT: ......Essa garota não mudou nada, mesmo virando namorada.
+ST: rev1
+
+@29 fala id=2212 locutor=京介 alinh=id
+JP: 恥を忍んで言うが、俺は女の子と付き合ったことなんてないんですよ
+EN: Kyousuke「Although it pains me to say it, I've never dated a＿girl before.」
+PT: Morrendo de vergonha, confesso: eu nunca namorei uma garota.
+ST: rev1
+
+@31 fala id=611 locutor=桐乃 alinh=id
+JP: え？　その歳で？
+EN: Kirino「Eh? At your age?」
+ES: 「Eh? A tu edad?」
+PT: Hã? Com essa idade?
+ST: rev1
+
+@32 fala id=2213 locutor=京介 alinh=id
+JP: ……おい、かわいそうな人を見る目はやめろ
+EN: Kyousuke「...Hey, stop looking at me like I'm pitiful.」
+ES: 「...Oye, deja de mirarme como si diera lástima.」
+PT: ......Ei, para de me olhar como se eu fosse um coitado.
+ST: rev1
+
+@38 fala id=612 locutor=桐乃 alinh=id
+JP: まっじでぇ～？　ありえないんですケドｗ
+EN: Kirino「Seriously~? That's unbelievable. Hehe.」
+ES: 「En serio~? Eso es increíble. Jeje.」
+PT: Sériooo～? Não dá pra acreditar k
+NT: ｗ → 'k' (GLOSSARIO §1b).
+ST: rev1
+
+@39 narracao alinh=seq
+JP: くっ。
+EN: Kuh.
+ES: Kuh.
+PT: Ngh.
+ST: rev1
+
+@40 fala id=2214 locutor=京介 alinh=id
+JP: おまえだって人のこと言えねーだろ！
+EN: Kyousuke「You're not one to talk!」
+ES: 「Tú tampoco eres quien para hablar!」
+PT: Olha quem fala!
+ST: rev1
+
+@46 fala id=613 locutor=桐乃 alinh=id
+JP: あたしはいいの、女の子だから。あんたはダメなの、男だから
+EN: Kirino「It's fine for me since I'm a girl. It's no good for you＿since you're a guy.」
+PT: Comigo tudo bem, porque eu sou menina. Com você não pode, porque você é homem.
+ST: rev1
+
+@47 fala id=2215 locutor=京介 alinh=id
+JP: なんだその理屈は
+EN: Kyousuke「What's with that logic?」
+ES: 「Qué clase de lógica es esa?」
+PT: Que lógica é essa?
+ST: rev1
+
+@48 fala id=2216 locutor=京介 alinh=id
+JP: とにかく、そういうわけだから、おまえが気に入るようなプランを立てる自信がない
+EN: Kyousuke「Anyway, that's how it is, so I have no confidence in＿making a plan that will please you.」
+PT: Enfim, é isso, então eu não tenho confiança de fazer um plano que te agrade.
+ST: rev1
+
+@49 fala id=2217 locutor=京介 alinh=id
+JP: 一緒に考えてくれ
+EN: Kyousuke「Let's think about it together.」
+ES: 「Pensemoslo juntos.」
+PT: Pensa comigo.
+ST: rev1
+
+@55 fala id=614 locutor=桐乃 alinh=id
+JP: ったく、しょうがないなぁ～。一緒に考えてやるかぁ
+EN: Kirino「Geez, it can't be helped~. I guess I'll think about it＿with you.」
+PT: Afe, fazer o quê～. Vou pensar junto com você, vai.
+ST: rev1
+
+@57 fala id=615 locutor=桐乃 alinh=id
+JP: まぁ、正直でよろしい
+EN: Kirino「Well, I'm glad you're honest.」
+ES: 「Bueno, me alegra que seas honesto.」
+PT: Bom, ponto pela sinceridade.
+ST: rev1
+
+@58 narracao alinh=seq
+JP: 嬉しそうにしやがって。
+EN: She looks so happy.
+ES: Se ve tan feliz.
+PT: Toda feliz, olha só.
+ST: rev1
+
+@59 narracao alinh=seq
+JP: 俺を貶めることがそんなに好きなのかこいつは。
+EN: Does she really like looking down on me that much?
+ES: De verdad le gusta tanto mirarme por encima del hombro?
+PT: Será que ela gosta tanto assim de me rebaixar?
+ST: rev1
+
+@60 narracao alinh=seq
+JP: 絶対Ｓだよ、俺の彼女。
+EN: My girlfriend is definitely a sadist.
+ES: Mi novia definitivamente es una sádica.
+PT: A minha namorada é sádica, com certeza.
+ST: rev1
+
+@61 narracao alinh=seq
+JP: 桐乃を彼女にとか、早まったんじゃないの俺？
+EN: Was I too hasty in making Kirino my girlfriend?
+ES: Fue apresurado hacer de Kirino mi novia?
+PT: Será que eu me precipitei ao fazer de Kirino minha namorada?
+ST: rev1
+
+@64 fala id=2218 locutor=京介 alinh=id
+JP: で――どうする？
+EN: Kyousuke「So... what do we do?」
+ES: 「Entonces... qué hacemos?」
+PT: E aí—o que a gente faz?
+ST: rev1
+
+@70 fala id=616 locutor=桐乃 alinh=id
+JP: せっかくだから、恋人っぽいことしたいよね
+EN: Kirino「We finally started dating, so I want to do things that＿lovers would do.」
+PT: Já que é assim, quero fazer coisas de namorados, né?
+ST: rev1
+
+@72 fala id=617 locutor=桐乃 alinh=id
+JP: 付き合い始めた記念みたいな
+EN: Kirino「Like a commemoration for us starting to date.」
+ES: 「Como una conmemoración por empezar a salir.」
+PT: Tipo uma comemoração de quando a gente começou a namorar.
+ST: rev1
+
+@73 fala id=2219 locutor=京介 alinh=id
+JP: 記念ねえ
+EN: Kyousuke「A commemoration, huh.」
+ES: 「Una conmemoración, eh?」
+PT: Comemoração, é?
+ST: rev1
+
+@74 narracao alinh=seq
+JP: そう言われてもな。
+EN: Even if you say that.
+ES: Aunque tú lo digas.
+PT: Assim, de repente...
+ST: rev1
+
+@75 fala id=2220 locutor=京介 alinh=id
+JP: ひとっ走り本屋まで行って、デート雑誌買ってくるか
+EN: Kyousuke「I'll head down to the bookstore and buy a dating＿magazine then.」
+PT: Vou dar um pulo na livraria e comprar uma revista de encontros, então.
+ST: rev1
+
+@82 fala id=618 locutor=桐乃 alinh=id
+JP: ばっかじゃないの！
+EN: Kirino「What are you, stupid?!」
+ES: 「Qué eres, estúpido?!」
+PT: Você é idiota?!
+ST: rev1
+
+@88 fala id=619 locutor=桐乃 alinh=id
+JP: あんたは何にもわかってない！
+EN: Kirino「You don't understand a thing!」
+ES: 「No entiendes absolutamente nada!」
+PT: Você não entende nada!
+ST: rev1
+
+@89 fala id=2221 locutor=京介 alinh=id
+JP: ええ！？
+EN: Kyousuke「Eeh?!」
+ES: 「Eeh?!」
+PT: Quê?!
+ST: rev1
+
+@91 fala id=620 locutor=桐乃 alinh=id
+JP: なんですぐマニュアルに頼っちゃうわけ！？
+EN: Kirino「Why are you immediately relying on some＿third-rate manual?!」
+PT: Por que você corre logo pra um manual?!
+ST: rev1
+
+@93 fala id=621 locutor=桐乃 alinh=id
+JP: あたしたちの記念日なんだから、あたしたちが自分で考えるのがいいんじゃん！
+EN: Kirino「It's our commemoration day, so we should think＿about it ourselves!」
+PT: É o nosso dia especial, então o legal é a gente mesmo pensar!
+ST: rev1
+
+@94 narracao alinh=seq
+JP: すぐキレるな、この女。
+EN: This girl gets angry easily.
+ES: Esta chica se enoja con facilidad.
+PT: Ela se irrita rápido, essa mulher.
+ST: rev1
+
+@95 fala id=2222 locutor=京介 alinh=id
+JP: まあ、一理ある
+EN: Kyousuke「Well, you have a point.」
+ES: 「Bueno, tienes razón en algo.」
+PT: Bom, você tem razão.
+ST: rev1
+
+@96 fala id=2223 locutor=京介 alinh=id
+JP: 俺たちらしい、記念日にしたいもんな
+EN: Kyousuke「I want to do a commemoration day that suits us.」
+ES: 「Quiero hacer un día conmemorativo que nos quede＿a nosotros.」
+PT: Quero que seja uma data especial com a nossa cara.
+ST: rev1
+
+@102 fala id=622 locutor=桐乃 alinh=id
+JP: うんっ
+EN: Kirino「Yeah.」
+ES: 「Sí.」
+PT: Isso!
+ST: rev1
+
+@103 narracao alinh=seq
+JP: 元気よく返事をする。
+EN: She responds energetically.
+ES: Responde con energía.
+PT: Ela responde, toda animada.
+ST: rev1
+
+@104 narracao alinh=seq
+JP: その笑顔は、とてもかわいい。
+EN: Her smiling face was extremely cute.
+ES: Su cara sonriente era extremadamente linda.
+PT: Aquele sorriso é muito fofo.
+ST: rev1
+
+@105 narracao alinh=seq
+JP: その意味も、感じ方も、昨日までと今日以降とでは違ってくるのかもしれない。
+EN: Its meaning and feeling may gradually change as＿the days go by.
+PT: Talvez o significado dele, e o que eu sinto ao vê-lo, sejam diferentes de ontem pra hoje.
+ST: rev1
+
+@106 fala id=2224 locutor=京介 alinh=id
+JP: じゃあ、そうだな……おまえの好きなものを絡めていこうか
+EN: Kyousuke「Well, in that case... how about we throw together＿things you like?」
+PT: Então, vejamos... e se a gente puxar algo de que você gosta?
+ST: rev1
+
+@108 fala id=623 locutor=桐乃 alinh=id
+JP: 例えば？
+EN: Kirino「For example?」
+ES: 「Por ejemplo?」
+PT: Tipo o quê?
+ST: rev1
+
+@109 fala id=2225 locutor=京介 alinh=id
+JP: 陸上とか
+EN: Kyousuke「Like track and field.」
+ES: 「Como atletismo.」
+PT: Tipo atletismo.
+ST: rev1
+
+@115 fala id=624 locutor=桐乃 alinh=id
+JP: いきなり恋愛から離れた気がする
+EN: Kirino「That's the furthest thing I'd associate with love.」
+ES: 「Eso es lo último que asociaría con el amor.」
+PT: Acho que de repente fugiu bem do romance.
+ST: rev1
+
+@116 fala id=2226 locutor=京介 alinh=id
+JP: じゃあ……ゲームとか？
+EN: Kyousuke「Then... how about games?」
+ES: 「Entonces... qué tal los juegos?」
+PT: Então... jogo?
+ST: rev1
+
+@118 fala id=625 locutor=桐乃 alinh=id
+JP: お。いいセンいってるかも
+EN: Kirino「Oh. You might be on the right track.」
+ES: 「Oh. Puede que vayas por buen camino.」
+PT: Opa. Talvez esteja no caminho certo.
+ST: rev1
+
+@119 narracao alinh=seq
+JP: 好感触。
+EN: That went well.
+ES: Eso salió bien.
+PT: Boa reação.
+ST: rev1
+
+@120 narracao alinh=seq
+JP: じゃあ、ええと……。
+EN: Okay, how about...
+ES: Vale, qué tal...
+PT: Então, hã...
+ST: rev1
+
+@121 fala id=2227 locutor=京介 alinh=id
+JP: おまえの好きなゲームでは、告白して、付き合うことになったあと、どうすんの？
+EN: Kyousuke「About the games you like, what happens after the＿characters confess and start dating?」
+PT: Nos jogos de que você gosta, o que acontece depois da declaração, quando eles começam a namorar?
+ST: rev1
+
+@124 fala id=626 locutor=桐乃 alinh=id
+JP: エッチシーンに決まってんじゃん！！！！
+EN: Kirino「A H-scene, of course!!!!」
+ES: 「Una escena H, por supuesto!!!」
+PT: Cena erótica, óbvio!!!!
+NT: エッチシーン → 'cena erótica' (com 'jogo erótico', _BKIR_0006A).
+ST: rev1
+
+@126 fala id=2228 locutor=京介 alinh=id
+JP: ………………
+EN: Kyousuke「.........」
+ES: 「.........」
+PT: ..................
+ST: rev1
+
+@127 narracao alinh=seq
+JP: 超力説である。
+EN: There was major emphasis there.
+ES: Hubo un énfasis mayúsculo ahí.
+PT: Que convicção.
+ST: rev1
+
+@133 fala id=627 locutor=桐乃 alinh=id
+JP: ………………はっ！
+EN: Kirino「............Ah!」
+ES: 「............Ah!」
+PT: ..................Ah!
+ST: rev1
+
+@141 fala id=628 locutor=桐乃 alinh=id
+JP: な、なに言わせてんの！！　このヘンタイ！！
+EN: Kirino「W-What are you making me say!! You pervert!!」
+ES: 「P-P-Por qué me haces decir esas cosas!! Pervertido!」
+PT: O-o que você me faz dizer?! Seu pervertido!!
+ST: rev1
+
+@142 fala id=2229 locutor=京介 alinh=id
+JP: いや、ヘンタイはおまえだ
+EN: Kyousuke「No, the pervert is you.」
+ES: 「No, la pervertida eres tú.」
+PT: Não, a pervertida aqui é você.
+NT: ヘンタイ: Kirino → 'pervertido'; Kyousuke devolve no feminino ('a pervertida aqui é você').
+ST: rev1
+
+@144 fala id=629 locutor=桐乃 alinh=id
+JP: ち、ちがうでしょ！　あんたがあたしに、そう言うように誘導したんでしょ！
+EN: Kirino「N-No way! You baited me into saying that!」
+ES: 「N-No puede ser. Me tendiste＿la trampa para que dijera eso!」
+PT: N-não é nada disso! Foi você que me induziu a falar isso!
+ST: rev1
+
+@145 fala id=2230 locutor=京介 alinh=id
+JP: そういう意図は一切なかった
+EN: Kyousuke「I absolutely had no such intentions.」
+ES: 「Absolutamente no tenía tales intenciones.」
+PT: Eu não tive nenhuma intenção disso.
+ST: rev1
+
+@147 fala id=630 locutor=桐乃 alinh=id
+JP: なっ
+EN: Kirino「Wha-」
+ES: 「Qué--」
+PT: O quê...
+ST: rev1
+
+@149 fala id=2231 locutor=京介 alinh=id
+JP: これからエッチシーンが始まるんですかね
+EN: Kyousuke「So it looks like a H-scene will be starting now.」
+ES: 「Así que parece que ahora comenzará una escena H.」
+PT: Quer dizer que agora começa a cena erótica?
+ST: rev1
+
+@151 fala id=631 locutor=桐乃 alinh=id
+JP: ～～～～～～～～～～～～～ッ
+EN: Kirino「~~~~~~~~~~~~~~~~~~」
+ES: 「~~~~~~~~~~~~~~~~~~」
+PT: ～～～～～～～～～～～～～!
+ST: rev1
+
+@158 fala id=632 locutor=桐乃 alinh=id
+JP: …………もう、どうなっても知らないから
+EN: Kirino「......Seriously, I don't care what happens anymore.」
+ES: 「......En serio, ya me da igual lo que pase.」
+PT: ............Agora não respondo pelo que acontecer.
+ST: rev1
+
+@165 fala id=2232 locutor=京介 alinh=id
+JP: ……お、おい……なにをするつもりだ
+EN: Kyousuke「...H-Hey... What are you going to do?」
+ES: 「...O-Oye... Qué vas a hacer?」
+PT: ......E-ei... o que você vai fazer?
+ST: rev1
+
+@166 fala id=633 locutor=桐乃 alinh=id
+JP: なにって……
+EN: Kirino「What, you say...」
+ES: 「Que qué voy a hacer...?」
+PT: Como assim, o quê...
+ST: rev1
+
+@167 fala id=634 locutor=桐乃 alinh=id
+JP: 恋人っぽいコトでしょ？
+EN: Kirino「Something lovers-like, right?」
+ES: 「Algo propio de amantes, verdad?」
+PT: Coisa de namorados, ué.
+ST: rev1
+
+@168 fala id=2233 locutor=京介 alinh=id
+JP: …………
+EN: Kyousuke「......」
+ES: 「......」
+PT: ............
+ST: rev1
+
+@169 fala id=635 locutor=桐乃 alinh=id
+JP: …………
+EN: Kirino「......」
+ES: 「......」
+PT: ............
+ST: rev1
+
+@170 narracao alinh=seq
+JP: 唇が触れあいそうな距離で、見つめ合う俺たち。
+EN: We gaze at each other from such a close distance＿that our lips are about to touch.
+PT: A gente se encara, tão perto que os lábios quase se tocam.
+ST: rev1
+
+@171 narracao alinh=seq
+JP: くらくらする。
+EN: I feel dizzy.
+ES: Siento mareos.
+PT: Minha cabeça gira.
+ST: rev1
+
+@172 fala id=2234 locutor=京介 alinh=id
+JP: ………………目が据わってるぞ
+EN: Kyousuke「.........Your gaze is intense.」
+ES: 「.........Tu mirada es intensa.」
+PT: ..................Seu olhar tá fixo.
+ST: rev1
+
+@173 fala id=636 locutor=桐乃 alinh=id
+JP: ……あっそ
+EN: Kirino「...Is that so.」
+ES: 「...Ah, sí?」
+PT: ......Ah, é?
+ST: rev1
+
+@174 fala id=637 locutor=桐乃 alinh=id
+JP: ……あんたが悪いんだからね？
+EN: Kirino「...Isn't this your fault?」
+ES: 「...Acaso no es tu culpa?」
+PT: ......A culpa é sua, tá?
+ST: rev1
+
+@175 fala id=2235 locutor=京介 alinh=id
+JP: そうか、俺が悪いのか
+EN: Kyousuke「I see, I caused this.」
+ES: 「Ya veo, fui yo quien causó esto.」
+PT: Entendi, a culpa é minha.
+ST: rev1
+
+@176 fala id=638 locutor=桐乃 alinh=id
+JP: そ、そう
+EN: Kirino「Y-Yes.」
+ES: 「S-Sí.」
+PT: É-é.
+ST: rev1
+
+@177 fala id=2236 locutor=京介 alinh=id
+JP: じゃあ、仕方ないな
+EN: Kyousuke「Well, nothing else to do but.」
+ES: 「Bueno, no queda otra cosa que hacer que...」
+PT: Então, fazer o quê.
+ST: rev1
+
+@181 fala id=639 locutor=桐乃 alinh=id
+JP: ……んっ
+EN: Kirino「...Hhn.」
+ES: 「...Hhn.」
+PT: ......Mm.
+ST: rev1
+
+@185 fala id=640 locutor=桐乃 alinh=id
+JP: な……な、な……
+EN: Kirino「Wha... Wha-wha...」
+ES: 「Qué... Qué-q-qué...」
+PT: Q... q-q...
+ST: rev1
+
+@186 fala id=641 locutor=桐乃 alinh=id
+JP: あ、あああ、あんた……
+EN: Kirino「Y-Y-Y-Y-You...」
+ES: 「T-T-T-T-Tú...」
+PT: V-v-você...
+ST: rev1
+
+@187 fala id=2237 locutor=京介 alinh=id
+JP: …………
+EN: Kyousuke「......」
+ES: 「......」
+PT: ............
+ST: rev1
+
+@188 fala id=2238 locutor=京介 alinh=id
+JP: いまさ、一年前のこと、思い出した
+EN: Kyousuke「I just recalled what happened one year ago.」
+ES: 「Acabo de recordar lo que pasó hace un año.」
+PT: Agora há pouco, eu me lembrei de uma coisa de um ano atrás.
+ST: rev1
+
+@189 fala id=642 locutor=桐乃 alinh=id
+JP: は、話変えてごまかすつもり！？
+EN: Kirino「Y-You're changing the topic to cover that up?!」
+ES: 「Cambias de tema para taparlo?!」
+PT: V-vai mudar de assunto pra disfarçar?!
+ST: rev1
+
+@190 fala id=2239 locutor=京介 alinh=id
+JP: そうじゃない
+EN: Kyousuke「That's not it.」
+ES: 「No es eso.」
+PT: Não é isso.
+ST: rev1
+
+@191 fala id=2240 locutor=京介 alinh=id
+JP: おまえに、初めて人生相談をされたとき――
+EN: Kyousuke「The first time we had a Life Consultation...」
+ES: 「La primera vez que tuvimos una orientación en la vida...」
+PT: Quando você me pediu um conselho de vida pela primeira vez—
+ST: rev1
+
+@192 fala id=2241 locutor=京介 alinh=id
+JP: こんな体勢に、なっただろ？
+EN: Kyousuke「We were in this kind of position, right?」
+ES: 「Estábamos en este tipo de posición, verdad?」
+PT: a gente ficou nessa mesma posição, lembra?
+ST: rev1
+
+@193 fala id=643 locutor=桐乃 alinh=id
+JP: あっ……
+EN: Kirino「Ah...」
+ES: 「Ah...」
+PT: Ah...
+ST: rev1
+
+@194 fala id=2242 locutor=京介 alinh=id
+JP: あのとき、同じことしてたら、どうなったんだろうな
+EN: Kyousuke「I wonder what would have happened if I did the＿same thing back then.」
+PT: Se eu tivesse feito a mesma coisa naquela hora, o que será que teria acontecido?
+ST: rev1
+
+@195 fala id=644 locutor=桐乃 alinh=id
+JP: そっ、そんなの――
+EN: Kirino「T-That's...」
+ES: 「E-Eso es...」
+PT: I-isso aí—
+ST: rev1
+
+@196 fala id=645 locutor=桐乃 alinh=id
+JP: 思いっきりひっぱたいてたに、決まってんじゃん
+EN: Kirino「I would have thrashed you with all my strength, of＿course.」
+PT: eu teria te dado um tapa com toda a força, é claro.
+ST: rev1
+
+@197 fala id=2243 locutor=京介 alinh=id
+JP: ……そっか
+EN: Kyousuke「...I see.」
+ES: 「...Ya veo.」
+PT: ......Entendi.
+ST: rev1
+
+@198 fala id=2244 locutor=京介 alinh=id
+JP: いまは？
+EN: Kyousuke「And now?」
+ES: 「Y ahora?」
+PT: E agora?
+ST: rev1
+
+@199 fala id=2245 locutor=京介 alinh=id
+JP: 殴らないのか
+EN: Kyousuke「You're not going to hit me?」
+ES: 「No vas a golpearme?」
+PT: Não vai me bater?
+ST: rev1
+
+@200 fala id=646 locutor=桐乃 alinh=id
+JP: …………っ
+EN: Kirino「......」
+ES: 「......」
+PT: ............!
+ST: rev1
+
+@201 fala id=647 locutor=桐乃 alinh=id
+JP: ……むかつく
+EN: Kirino「...So irritating.」
+ES: 「...Qué irritante.」
+PT: ......Que raiva.
+ST: rev1
+
+@205 narracao alinh=seq
+JP: ぱしん、と軽く頬をはたかれる。
+EN: She lightly strikes my cheek.
+ES: Golpea ligeramente mi mejilla.
+PT: Paf—ela me dá um tapinha de leve no rosto.
+ST: rev1
+
+@206 narracao alinh=seq
+JP: いつもの理不尽なビンタと比べたら、蚊に刺されたようなものだった。
+EN: Compared to her usual irrational slaps, it was like＿being bitten by a mosquito.
+PT: Perto dos tapas sem motivo de sempre, foi como uma picada de mosquito.
+ST: rev1
+
+@210 fala id=648 locutor=桐乃 alinh=id
+JP: ばかじゃん
+EN: Kirino「Idiot.」
+ES: 「Idiota.」
+PT: Bobo.
+ST: rev1
+
+@211 narracao alinh=seq
+JP: そう言って。
+EN: She said that.
+ES: Dijo eso.
+PT: Dizendo isso,
+ST: rev1
+
+@212 narracao alinh=seq
+JP: 照れ隠しをするように、桐乃はもう一度――
+EN: As if to cover her embarrassment, Kirino once＿more--
+PT: como quem disfarça a vergonha, Kirino mais uma vez—
+ST: rev1
+
+@216 narracao alinh=seq
+JP: 今度は自分から、唇を重ねてきた。
+EN: this time by her own action, placed her lips on mine.
+ES: esta vez por acción propia, colocó sus labios sobre los míos.
+PT: desta vez por conta própria, juntou os lábios aos meus.
+ST: rev1
+
+@223 fala id=649 locutor=桐乃 alinh=id
+JP: も……もう知らない！
+EN: Kirino「I... I don't care anymore!」
+ES: 「Yo... ya me da igual todo!」
+PT: P-pronto, chega!
+ST: rev1
+
+@224 narracao alinh=seq
+JP: 桐乃は突然立ち上がって出て行こうとする。
+EN: Kirino suddenly got up and tried to leave.
+ES: Kirino se levantó de repente e intentó irse.
+PT: Kirino se levanta de repente e tenta sair.
+ST: rev1
+
+@225 fala id=2246 locutor=京介 alinh=id
+JP: あ……ちょっと待てよ！
+EN: Kyousuke「Ah... wait a minute!」
+ES: 「Ah... espera un minuto!」
+PT: Ah... espera aí!
+ST: rev1
+
+@227 fala id=650 locutor=桐乃 alinh=id
+JP: 次、デートどこ行くか考えといてよね！
+EN: Kirino「You'd better come up with something for our date!」
+ES: 「Será mejor que prepares algo bueno para nuestra cita!」
+PT: Vê se pensa aonde a gente vai no próximo encontro!
+ST: rev1
+
+@233 narracao alinh=seq
+JP: あーあー、捨て台詞を残して出て行っちまいやがった。
+EN: Aah, she left with that parting remark.
+ES: Aah, se fue con esa despedida.
+PT: Aaah, ela saiu soltando essa última frase.
+ST: rev1
+
+@234 narracao alinh=seq
+JP: …………ったく。
+EN: ......Geez.
+ES: ...Hombre.
+PT: ............Afe.
+ST: rev1
+
+@235 narracao alinh=seq
+JP: ところで、ちょっと変なことを言ってもいいだろうか。
+EN: By the way, I want to bring up something weird＿here.
+PT: Aliás, posso dizer uma coisa meio estranha?
+ST: rev1
+
+@236 narracao alinh=seq
+JP: いま、妙な違和感を覚えたのだ。
+EN: I felt a strange discomfort just now.
+ES: Justo ahora sentí una incomodidad extraña.
+PT: Agora há pouco eu senti uma sensação esquisita de que algo não se encaixava.
+ST: rev1
+
+@237 narracao alinh=seq
+JP: そう、まるで――
+EN: Yes, it's almost as if--
+ES: Sí, es casi como si--
+PT: Sim, como se—
+ST: rev1
+
+@238 narracao alinh=seq
+JP: イベントＣＧを取り逃してしまったかのような、じんわりとした不安感。
+EN: Playing a game and wondering if I failed to get an＿Event CG, that kind of uneasiness.
+PT: eu tivesse deixado passar um CG de evento: aquela inquietação que vai crescendo devagar.
+NT: @235–@241 e @302–@308: o mesmo aviso metalinguístico nos dois ramos (sem o beijo, o jogador 'perdeu' o CG).
+ST: rev1
+
+@239 narracao alinh=seq
+JP: ……もしも少し前のセーブデータが残っているのなら、ロードした方がいいんじゃないか？
+EN: ...If I had some Save Data from a little while earlier,＿shouldn't I load it to find out?
+PT: ......Se eu ainda tiver os dados salvos de um pouco antes, não seria melhor carregar?
+ST: rev1
+
+@240 narracao alinh=seq
+JP: ………………。
+EN: .........
+ES: .........
+PT: ..................
+ST: rev1
+
+@241 narracao alinh=seq
+JP: …………はっ、俺はいま、いったい何を考えていたんだ。
+EN: ......Ah, what the heck was I thinking about...
+ES: ......Ah, qué demonios estaba pensando...?
+PT: ............Ah, no que diabos eu tava pensando agora?
+ST: rev1
+
+@243 fala id=2247 locutor=京介 alinh=id
+JP: うーん、そうだな
+EN: Kyousuke「Yeah, that's true.」
+ES: 「Sí, es verdad.」
+PT: Hmm, é verdade.
+ST: rev1
+
+@244 fala id=2248 locutor=京介 alinh=id
+JP: じゃあ、デートするか
+EN: Kyousuke「Let's go on a date then.」
+ES: 「Vayamos a una cita entonces.」
+PT: Então vamos marcar um encontro.
+ST: rev1
+
+@250 fala id=651 locutor=桐乃 alinh=id
+JP: どこ行くの？
+EN: Kirino「Where will we go?」
+ES: 「A dónde iremos?」
+PT: Aonde a gente vai?
+ST: rev1
+
+@251 fala id=2249 locutor=京介 alinh=id
+JP: まだ考えてない
+EN: Kyousuke「I haven't thought of it yet.」
+ES: 「Todavía no lo he pensado.」
+PT: Ainda não pensei.
+ST: rev1
+
+@253 fala id=652 locutor=桐乃 alinh=id
+JP: さっさと考えて
+EN: Kirino「Think quickly.」
+ES: 「Piénsalo rápido.」
+PT: Pensa logo.
+ST: rev1
+
+@254 narracao alinh=seq
+JP: 偉そうにしやがって。
+EN: Acting so self-important.
+ES: Actuando tan engreída.
+PT: Quanta pose.
+ST: rev1
+
+@255 fala id=2250 locutor=京介 alinh=id
+JP: ――植物園とかどうだ？
+EN: Kyousuke「...How about a botanical garden?」
+ES: 「...Qué tal un jardín botánico?」
+PT: —Que tal um jardim botânico?
+ST: rev1
+
+@261 fala id=653 locutor=桐乃 alinh=id
+JP: ださっ
+EN: Kirino「Lame.」
+ES: 「Aburrido.」
+PT: Que brega.
+ST: rev1
+
+@262 fala id=2251 locutor=京介 alinh=id
+JP: ばっさりだなオイ
+EN: Kyousuke「You're quick to reject it.」
+ES: 「Qué rápida en rechazarlo.」
+PT: Que fora seco, hein.
+ST: rev1
+
+@268 fala id=654 locutor=桐乃 alinh=id
+JP: ジジ臭いんだって。もっとちゃんと考えてよ
+EN: Kirino「It reeks of something from an old man. Think about＿it properly.」
+PT: Isso é coisa de velho. Pensa direito.
+ST: rev1
+
+@269 narracao alinh=seq
+JP: ちゃんと考えた結果なんだけどなあ。
+EN: That was the result of thinking properly, though.
+ES: Aunque eso fue el resultado de pensar bien.
+PT: Mas eu pensei direito...
+ST: rev1
+
+@270 fala id=2252 locutor=京介 alinh=id
+JP: ふつーに駅前とかじゃダメなのか？
+EN: Kyousuke「Is going somewhere near the train station like usual＿no good?」
+PT: Não dá pra ser normal, tipo perto da estação?
+ST: rev1
+
+@276 fala id=655 locutor=桐乃 alinh=id
+JP: ダメ
+EN: Kirino「No good.」
+ES: 「No sirve.」
+PT: Não dá.
+ST: rev1
+
+@277 fala id=2253 locutor=京介 alinh=id
+JP: なんで
+EN: Kyousuke「Why?」
+ES: 「Por qué?」
+PT: Por quê?
+ST: rev1
+
+@279 fala id=656 locutor=桐乃 alinh=id
+JP: は？　わかんないの？
+EN: Kirino「Huh? You still don't get it?」
+ES: 「Eh? Todavía no lo entiendes?」
+PT: Hã? Não entendeu?
+ST: rev1
+
+@280 fala id=657 locutor=桐乃 alinh=id
+JP: 付き合って初めてのデートってのは、大切な記念日なわけ
+EN: Kirino「A couple's first date is an important day of＿commemoration.」
+PT: O primeiro encontro depois de começar a namorar é uma data especial importante.
+ST: rev1
+
+@286 fala id=658 locutor=桐乃 alinh=id
+JP: だから昨日までのデートとは全然違うわけ
+EN: Kirino「That's why it's completely different from the past＿dates we had.」
+PT: Por isso é totalmente diferente dos encontros de antes.
+ST: rev1
+
+@288 fala id=659 locutor=桐乃 alinh=id
+JP: 特別な場所に連れてって欲しいわけ
+EN: Kirino「I want to be taken somewhere special.」
+ES: 「Quiero que me lleves a algún lugar especial.」
+PT: Eu quero que você me leve a um lugar especial.
+ST: rev1
+
+@294 fala id=660 locutor=桐乃 alinh=id
+JP: わかった？
+EN: Kirino「Understand?」
+ES: 「Entiendes?」
+PT: Entendeu?
+ST: rev1
+
+@295 fala id=2254 locutor=京介 alinh=id
+JP: ……わ、わかった
+EN: Kyousuke「...I-I understand.」
+ES: 「...E-Entiendo.」
+PT: ......E-entendi.
+ST: rev1
+
+@296 narracao alinh=seq
+JP: なにこの剣幕。
+EN: What's with her attitude?
+ES: Qué pasa con su actitud?
+PT: Que fúria é essa?
+ST: rev1
+
+@297 narracao alinh=seq
+JP: なんで俺、付き合ったばかりの彼女に怒られてんの？
+EN: I just got a girlfriend, but she's fuming already?
+ES: Acabo de conseguir novia, y ya está furiosa.
+PT: Por que eu tô levando bronca da namorada que acabei de arrumar?
+ST: rev1
+
+@299 fala id=661 locutor=桐乃 alinh=id
+JP: つかさー、こんなのも言われなくちゃわかんないとか、脳味噌足りてないんじゃないの？
+EN: Kirino「I mean, for me to explain such things so you can＿understand, is your brain defective?」
+PT: Tipo, se você precisa que eu diga uma coisa dessas pra entender, não tá faltando miolo, não?
+ST: rev1
+
+@300 fala id=2255 locutor=京介 alinh=id
+JP: そこまで言うことないだろうが！
+EN: Kyousuke「You don't have to go that far!」
+ES: 「No tienes que llegar tan lejos!」
+PT: Não precisa falar desse jeito!
+ST: rev1
+
+@301 narracao alinh=seq
+JP: …………ったく。
+EN: ......Geez.
+ES: ...Hombre.
+PT: ............Afe.
+ST: rev1
+
+@302 narracao alinh=seq
+JP: ところで、ちょっと変なことを言ってもいいだろうか。
+EN: By the way, I want to bring up something weird＿here.
+PT: Aliás, posso dizer uma coisa meio estranha?
+ST: rev1
+
+@303 narracao alinh=seq
+JP: いま、妙な違和感を覚えたのだ。
+EN: I felt a strange discomfort just now.
+ES: Justo ahora sentí una incomodidad extraña.
+PT: Agora há pouco eu senti uma sensação esquisita de que algo não se encaixava.
+ST: rev1
+
+@304 narracao alinh=seq
+JP: そう、まるで――
+EN: Yes, it's almost as if--
+ES: Sí, es casi como si--
+PT: Sim, como se—
+ST: rev1
+
+@305 narracao alinh=seq
+JP: イベントＣＧを取り逃してしまったかのような、じんわりとした不安感。
+EN: Playing a game and wondering if I failed to get an＿Event CG, that kind of uneasiness.
+PT: eu tivesse deixado passar um CG de evento: aquela inquietação que vai crescendo devagar.
+ST: rev1
+
+@306 narracao alinh=seq
+JP: ……もしも少し前のセーブデータが残っているのなら、ロードした方がいいんじゃないか？
+EN: ...If I had some Save Data from a little while earlier,＿shouldn't I load it to find out?
+PT: ......Se eu ainda tiver os dados salvos de um pouco antes, não seria melhor carregar?
+ST: rev1
+
+@307 narracao alinh=seq
+JP: ………………。
+EN: .........
+ES: .........
+PT: ..................
+ST: rev1
+
+@308 narracao alinh=seq
+JP: …………はっ、俺はいま、いったい何を考えていたんだ。
+EN: ......Ah, what the heck was I thinking about...
+ES: ......Ah, qué demonios estaba pensando...?
+PT: ............Ah, no que diabos eu tava pensando agora?
+ST: rev1

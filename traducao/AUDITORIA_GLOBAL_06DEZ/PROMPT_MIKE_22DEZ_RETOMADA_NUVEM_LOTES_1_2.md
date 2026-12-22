@@ -101,3 +101,20 @@ Pergunta feita ao Mike: "Aprova as 37 propostas do bloco 1 do L2 e autoriza apli
 >    - Assim aprovo e aplico os blocos juntos em um lote só, economizando commits e turnos.
 >
 > Lembrete: execuções Python síncronas com timeout curto e nenhum processo ativo no fim do turno.
+
+## G. Aprovação dos blocos 1 e 2 do L2 e leitura do bloco final
+
+Pergunta feita ao Mike: "Aprova as 50 propostas dos blocos 1 e 2 do L2, incluindo a linha 5137 do `envpsp.tsv` do Disco 2, e autoriza aplicá-las num lote só, com commit e push em `arquivo-completo`?" Resposta do Mike (integral):
+
+> Pode aprovar e aplicar os blocos 1 e 2 (incluindo a linha 5137 do envpsp.tsv do Disco 2), com apenas um ajuste na proposta 41 (_BKIR_0014A@214):
+>
+> - Propostas 01 a 40 e 42 a 50: aprovadas exatamente como apresentadas.
+> - Proposta 41 (_BKIR_0014A@214): confira como a Ayase trata o Kyousuke no restante da cena _BKIR_0014A e no glossário. Ela normalmente usa "Onii-san", não "o senhor". Se ela não usa "o senhor" nessa cena, ajuste para "Se o Onii-san não tem laço de sangue com a Kirino — acaba assim mesmo, não é?" (ou o tratamento que ela já usa ali) e aplique junto.
+>
+> Depois de aplicar, rodar os testes da nuvem e fazer commit + push em arquivo-completo, já leia neste mesmo turno o bloco final do L2 (as 512 falas restantes, de _BKIR_0019A a _BKIR_0025A + as 39 soltas), sem aplicar nada desse bloco final antes da minha aprovação.
+>
+> No retorno do bloco final do L2:
+> - Traga TODAS as propostas diretamente no chat (médias e leves), com JP, atual, proposta e motivo curto.
+> - Inclua um resumo consolidado de todo o L2 (total de falas lidas, propostas por gravidade, falas separadas para revisão humana e tempo total) para eu decidir como vamos conduzir L3, L4 e L5.
+>
+> Lembrete: execuções Python síncronas com timeout curto e nenhum processo ativo no fim do turno.
