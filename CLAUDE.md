@@ -4,10 +4,25 @@ Tradução brasileira nova de *Ore no Imouto ga Konna ni Kawaii Wake ga Nai
 Portable ga Tsuzuku Wake ga Nai*, **a partir do japonês**. Leia antes de agir:
 `STATUS.md` (onde paramos), `FORMATOS.md` (formatos), `GLOSSARIO.md` (estilo).
 
-> **PROJETO SUSPENSO (17/12/2026, ≈ 23h, decisão do Mike) e ARQUIVADO no GitHub privado.** Comece por `RETOMADA_COMPLETA_OREIMO.md`
+> **22/12/2026 — PROJETO RETOMADO (modo nuvem, ramo `arquivo-completo`; pedido `traducao/AUDITORIA_GLOBAL_06DEZ/PROMPT_MIKE_22DEZ_RETOMADA_NUVEM_LOTES_1_2.md`).**
+> A suspensão de 17/12 está encerrada e a ordem de apagar arquivos locais não vale mais. **Etapa L1, lotes 1 e 2: 119 falas aprovadas em 17/12
+> aplicadas ao fonte** (50 propostas + 18 do T-6, agora ST ok + 51 de pontuação final; D1 16, D2 103):
+> `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/aplicacao/LEIA-ME.md`. Testes sem jogo OK; **pendente na etapa local**: OBJ em memória
+> (`teste_estado_d2_pos_A6.py` e `teste_dialogos_escala_100.py` completos). Nenhuma ISO; entrega do D1 intocada. **Próximo: lote 3** (17 propostas + 5 de
+> pontuação a reavaliar, para aprovação do Mike) → L2 (1.901 falas do D2, 1.862 em BKIR) → L5 (travessão e reticências R-A).
+
+> *Histórico:* **PROJETO SUSPENSO (17/12/2026, ≈ 23h, decisão do Mike) e ARQUIVADO no GitHub privado.** Comece por `RETOMADA_COMPLETA_OREIMO.md`
 > (raiz): restauração (ramo `arquivo-completo` + anexos da release `OREIMO_ARQUIVAMENTO_COMPLETO` do repositório privado
 > `Solisfeeld/oreimo-portable-ptbr`), ISOs originais (hashes), patches xdelta3, ambiente, pendências exatas e próximo passo.
 > Pedido: `traducao/AUDITORIA_GLOBAL_06DEZ/PROMPT_MIKE_17DEZ_ARQUIVAMENTO_GITHUB_LIMPEZA.md`. Nada foi aprovado na suspensão.
+
+## Modo nuvem (regra do Mike, 22/12/2026)
+
+* Tudo que não exige ISO, build ou PPSSPP é feito na nuvem, com commit e push em `arquivo-completo` (Conventional Commits). Nunca subir ISO, `RES.DAT` ou
+  credencial, nem tornar o repositório público.
+* O que exige o jogo vai para a etapa local: commit e push do que está pronto + comandos git + mini-prompt + lista de evidências a devolver.
+* Python sempre síncrono, com timeout; conferir que nenhum processo ficou ativo antes de encerrar o turno.
+* Sem `RES.DAT`: `AG/scripts/testes_parciais_nuvem_22dez.py` (não substitui os testes completos).
 
 ## Estado vigente e retomada (atualizado em 06/12/2026)
 

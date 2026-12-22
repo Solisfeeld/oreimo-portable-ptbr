@@ -19,10 +19,10 @@ Decisões marcadas **[provisório]** podem ser revistas pelo Mike.
 | Honoríficos | mantidos: -san, -chan, -kun, -sama, -dono, -shi (Saori usa 氏 = "-shi": Kiririn-shi, Kyousuke-shi). Formas de tratamento de irmão em contexto otaku: Onii-chan, Onii, Aniki, Ani-kun |
 | Artigo antes de nomes | evitar ("é Kirino", não "é a Kirino"), salvo quando soar artificial |
 | Títulos de cena (700) | frase curta, só a 1ª letra maiúscula (ex.: "Minha irmã", "Burst no quarto") |
-| Reticências | `...` (três pontos; `……` JP → `...`, `…………` → `......`) — o `…` da fonte é largo. **No início da fala** (silêncio antes de falar) o padrão aplicado é `……` → `......` (1857 falas × 17 com `...`, medido em 27/10). Balões de réplica: `......` também no meio/fim (12 balões; pendente de decisão do Mike se devem seguir o `...` das falas) |
+| Reticências | `...` (três pontos; `……` JP → `...`, `…………` → `......`) — o `…` da fonte é largo. **No início da fala** (silêncio antes de falar) o padrão aplicado é `……` → `......` (1857 falas × 17 com `...`, medido em 27/10). Balões de réplica: `......` também no meio/fim (12 balões; pendente de decisão do Mike se devem seguir o `...` das falas). **R-A aprovada pelo Mike (17/12): vale para os dois discos.** Dentro da frase e no fim, `……` → `...`; silêncio que abre a fala **ou a frase seguinte** (JP `。……`) → `......` (D1: 54 × 2, medido em 22/12). Não duplicar a pausa entre caixas consecutivas do mesmo personagem |
 | ハンデ (jogo) | "desvantagem" (a que o mais forte assume para equilibrar); AKYO_0056T: ハンデ → "desvantagem", ハンディキャップ → "contrapeso" (a piada da troca de palavra) — 28/10 |
 | 誤解 (predicativo) | "é **um** mal-entendido" (com artigo: "É um mal-entendido", "Isso é um mal-entendido"); sem artigo só nas expressões fixas ("dá margem a mal-entendido") — auditoria 27/10 |
-| Travessão | `—` para os `──` do JP (interrupção, fala cortada, prolongamento) |
+| Travessão | `—` (U+2014) para os `──`/`――` do JP; norma T1–T7 aprovada pelo Mike (17/12; `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/etapa2/NORMA_PONTUACAO_TRAVESSAO.md`), com uma mudança: **pausa no meio da frase = `palavra — continuação`, com espaço dos dois lados** (nunca colado). Interrupção no fim: colado (`Senão—`); retomada: colado no início (`—Hã?`); prolongamento: `——` |
 | Aspas | `"..."` para 『』 e citações; `'...'` dentro de aspas |
 | 【】 | mantidos como no original (destaque de nomes de lugares/eventos) |
 | Rubi `《a：b》` | não usar no PT; traduzir o sentido (ex.: 《体：てい》よく → "com uma desculpa educada") |
@@ -66,6 +66,7 @@ Coloquialismos de fala comum ("pô", "ferrou", "caramba") são aceitos quando o 
 | ハンドルネーム | nome de usuário(a) / nick | |
 | 中学 / 中学生 | ensino fundamental / aluno(a) do fundamental | Kirino: 14 anos |
 | 高校 / 高校生 | ensino médio / colégio | Kyousuke: 18 anos neste jogo |
+| níveis escolares (alternativa A, aprovada pelo Mike em 17/12) | 小学 = primário; 中学 = fundamental; 高校 = ensino médio | 中1/2/3 = 7º/8º/9º ano; 高n = nº ano do ensino médio; "colegial" = substantivo na fala; "colégio" = a escola |
 | 県 | província | |
 | 夏コミ / コミケ | Comiket de Verão / Comiket | |
 | 秋葉原 / アキバ | Akihabara | |

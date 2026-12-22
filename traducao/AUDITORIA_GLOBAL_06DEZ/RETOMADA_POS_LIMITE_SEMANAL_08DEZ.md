@@ -1284,3 +1284,11 @@ bash traducao/AUDITORIA_GLOBAL_06DEZ/scripts/rotas_sessao/d1_lote.sh "$(realpath
 - T-5 confirmado pelo Mike (KIFK_0015A@108 mantida); conferência visual pendente na ISO consolidada.
 - Teste/ferramenta históricos restaurados (6/6 sha256); `teste_estado_d2_pos_A6.py` TUDO OK; envpsp D1 656d4d89 / D2 c3df9080; cenas D1 sem alteração desde 01/11; entrega D1 1ea0b2ba.
 - Nada aplicado; nenhuma ISO. Próximo: decisões do Mike (L0 do `PLANO_REVISAO_LINGUISTICA.md`): 80 propostas, 60 de pontuação, norma do travessão, reticências R-A/B/C, níveis escolares A/B/C, T-6; depois L1 (aplicação com registro) e L2 (D2 sem revisão documentada, 1.902 falas).
+
+### 22/12 — retomada na nuvem; etapa L1, lotes 1 e 2
+**22/12/2026 — PROJETO RETOMADO (modo nuvem, ramo `arquivo-completo`; pedido `traducao/AUDITORIA_GLOBAL_06DEZ/PROMPT_MIKE_22DEZ_RETOMADA_NUVEM_LOTES_1_2.md`).**
+A suspensão de 17/12 está encerrada e a ordem de apagar arquivos locais não vale mais. **Etapa L1, lotes 1 e 2: 119 falas aprovadas em 17/12
+aplicadas ao fonte** (50 propostas + 18 do T-6, agora ST ok + 51 de pontuação final; D1 16, D2 103):
+`traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/aplicacao/LEIA-ME.md`. Testes sem jogo OK; **pendente na etapa local**: OBJ em memória
+(`teste_estado_d2_pos_A6.py` e `teste_dialogos_escala_100.py` completos). Nenhuma ISO; entrega do D1 intocada. **Próximo: lote 3** (17 propostas + 5 de
+pontuação a reavaliar, para aprovação do Mike) → L2 (1.901 falas do D2, 1.862 em BKIR) → L5 (travessão e reticências R-A).

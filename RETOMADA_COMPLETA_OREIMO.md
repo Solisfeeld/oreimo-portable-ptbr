@@ -1,5 +1,14 @@
 # RETOMADA COMPLETA — Projeto Oreimo PT-BR (PSP, 2 discos)
 
+> **22/12/2026 — PROJETO RETOMADO (modo nuvem, ramo `arquivo-completo`; pedido `traducao/AUDITORIA_GLOBAL_06DEZ/PROMPT_MIKE_22DEZ_RETOMADA_NUVEM_LOTES_1_2.md`).**
+> A suspensão de 17/12 está encerrada e a ordem de apagar arquivos locais não vale mais. **Etapa L1, lotes 1 e 2: 119 falas aprovadas em 17/12
+> aplicadas ao fonte** (50 propostas + 18 do T-6, agora ST ok + 51 de pontuação final; D1 16, D2 103):
+> `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/aplicacao/LEIA-ME.md`. Testes sem jogo OK; **pendente na etapa local**: OBJ em memória
+> (`teste_estado_d2_pos_A6.py` e `teste_dialogos_escala_100.py` completos). Nenhuma ISO; entrega do D1 intocada. **Próximo: lote 3** (17 propostas + 5 de
+> pontuação a reavaliar, para aprovação do Mike) → L2 (1.901 falas do D2, 1.862 em BKIR) → L5 (travessão e reticências R-A).
+>
+> **O texto abaixo descreve o estado de 17/12; a §7.1 e a §15 ("nada aplicado") estão superadas pelo parágrafo acima.**
+>
 > **Projeto SUSPENSO por tempo indeterminado pelo Mike em 17/12/2026, ≈ 23h00 (horário de Brasília).**
 > Este documento basta para outra pessoa ou IA retomar o trabalho sem nenhuma conversa anterior.
 > Pedido de suspensão e arquivamento, na íntegra: `traducao/AUDITORIA_GLOBAL_06DEZ/PROMPT_MIKE_17DEZ_ARQUIVAMENTO_GITHUB_LIMPEZA.md`.

@@ -1,0 +1,72 @@
+# Pedidos do Mike — 22/12/2026 (texto integral)
+
+## A. "RETOMADA DO PROJETO OREIMO PORTABLE PT-BR — MODO NUVEM (22/12/2026)"
+
+Sou o responsável pelo projeto (Solisfeeld). Vamos retomar a localização PT-BR de Ore no Imouto ga Konna ni Kawaii Wake ga Nai Portable ga Tsuzuku Wake ga Nai (PSP, 2 discos) a partir do último estado REAL do repositório https://github.com/Solisfeeld/oreimo-portable-ptbr, sem reiniciar etapas já concluídas.
+
+IMPORTANTE: o antigo pedido de arquivamento/exclusão local NÃO vale mais como ordem de apagar nada. Agora o objetivo é retomar e concluir o projeto.
+
+### 1. MODO DE OPERAÇÃO: NUVEM COMO PADRÃO + PROTOCOLO AUTOMÁTICO NUVEM -> LOCAL -> NUVEM
+- Todo o trabalho que não exigir ISOs originais, build de ISO ou PPSSPP deve ser feito AQUI NA NUVEM.
+- Você está autorizado a usar a potência máxima de tokens e raciocínio para fazer análises completas, bem fundamentadas e sem superficialidade.
+- GIT / COMMITS LIBERADOS (a partir do término da Fase Zero): você está autorizado a commitar e fazer push seguindo Conventional Commits (ex.: docs:, fix:, feat:, refactor:, test:, chore:).
+  - O repositório tem 3 branches e esta sessão aponta para `arquivo-completo`. ANTES de qualquer edição ou commit, inspecione todas as branches (`git branch -a`), tags, últimos commits (`git log --all --oneline -20`) e status de privacidade/releases (se acessível) para confirmar em qual branch está o estado mais recente e evitar conflitos ou perda de trabalho.
+  - Nunca torne o repositório público, nunca publique GitHub Pages e nunca suba ISOs comerciais, ROMs, RES.DAT ou credenciais.
+
+- PROTOCOLO AUTOMÁTICO DE TRANSIÇÃO PARA A MÁQUINA LOCAL:
+  Sempre que uma tarefa exigir estritamente o ambiente local (ex.: ISOs originais JP/EN, geração de ISO consolidada/teste, execução do PPSSPP em software 1x / OpenGL 2x, capturas reais ou saves locais), NÃO tente improvisar nem fingir execução na nuvem. Avise imediatamente e execute este fechamento padrão:
+  1. Confirme que nenhum processo Python continua rodando em segundo plano.
+  2. Faça commit e push na branch de trabalho (Conventional Commits) com tudo o que já estiver pronto e validado na nuvem.
+  3. Entregue um bloco único e objetivo contendo:
+     - os comandos `git` exatos para eu atualizar meu repositório local na mesma branch e commit;
+     - um mini-prompt curto e autocontido para rodar na máquina local (com caminhos exatos, hashes esperados e limites de timeout para qualquer script Python);
+     - a lista exata de arquivos/evidências que o ambiente local deverá commitar e enviar no push de volta para retomarmos imediatamente aqui na nuvem.
+
+### 2. CONTROLE RIGOROSO DE EXECUÇÕES PYTHON (REGRA CRÍTICA)
+- Em uma sessão anterior, um script Python ficou rodando despercebidamente e gastou metade do tempo/orçamento à toa depois de já ter feito o que precisava.
+- NUNCA deixe código Python rodando em segundo plano sem supervisão ou sem condição de parada imediata.
+- Regras obrigatórias para qualquer execução Python:
+  1. Execute de forma síncrona e controlada, sempre com timeout curto/explicitado e prints objetivos de início, progresso e término.
+  2. Encerre imediatamente assim que o resultado for produzido; não use loops de espera sem limite nem watchers.
+  3. Antes de finalizar qualquer turno, commitar ou disparar outro comando, confirme que não restou nenhum processo Python ocioso ou preso em execução.
+  4. Evite rodar suítes pesadas ou varreduras inteiras sem necessidade comprovada; prefira validações rápidas, determinísticas e focadas no que mudou.
+
+### 3. EDIÇÕES GRÁFICAS: INSPEÇÃO VISUAL DURANTE O PROCESSO
+- Lembre-se de que as edições gráficas podem ser observadas visualmente no andar do próprio processo (gerando PNGs comparativos 1:1 e ampliados nearest-neighbor 6x/12x/24x, mapas de pixels alterados e inspeção direta das imagens produzidas).
+- Use isso a nosso favor sempre que mexer em qualquer imagem: inspecione visualmente o resultado durante o processo antes de dar o item como pronto ou me apresentar, evitando defeitos óbvios e ciclos infinitos de microvariantes.
+- Preserve rigorosamente originais, dimensões, coordenadas, paleta (P8/P4), canal alfa, transparência, contornos, proporções e artes já aprovadas. Não redesenhe nem reabra recursos encerrados sem defeito concreto e autorização.
+
+### 4. MARCOS CONHECIDOS (ATÉ 17/12) — CONFERIR NO REPO, NÃO REFAZER
+Confronte estes pontos com o estado real do repositório (o repositório atual prevalece sobre este resumo):
+- D1 entrega promovida em 14/12 (MD5 prefixo 1ea0b2ba, E5 84, AG21, v6, --hud): intocável; novas mudanças só entram em futuro build aprovado.
+- D2 ISO EXP de 07/12 (MD5 prefixo 0f8c3adc); manifesto referência 22NOV_ap e reserva 22NOV_aq (conferir se houve revisão posterior).
+- A6 aplicada oficialmente (2.567 unidades em rev1), 43 ST regularizadas, extrator tipo 104 corrigido (18 falas em _AKYO_0000A, ramos A/B/C).
+- T-1 a T-5 aprovados, aplicados e protegidos:
+  - Regra definitiva T-5: TODOS os diálogos dos dois discos em escala 100%, mesma fonte e tamanho normal, sem ampliações/reduções/graduações; limite 480 unidades, máx. 3 linhas por caixa; exceção de quebra mantida em _KIFK_0015A@108 (486 u sem quebra); teste permanente `testes/teste_dialogos_escala_100.py`. Não mexer em menus, Dicas, fontes ou interfaces por causa dessa regra.
+- T-8 Dicas O.R.E. v4 (17/12): aprovado/protegido (44 aprovadas da v3 + 14 refinamentos da v4, 5 títulos longos D1 em 2 linhas, patch EBOOT D1 localizado). Não regredir para v3.
+- G-12 (AG20 pausa minijogo) e G-13 (et_icon2 Cenários Extras / cartaz CG312A): continuam ADIADOS até nova ordem.
+- Último lote apresentado antes da pausa: auditoria linguística etapa 2 (17/12) — 80 propostas (`PROPOSTAS_v2`), 60 propostas de pontuação final, normas de travessão/reticências/níveis escolares, T-6 (18 falas tipo 104) e plano L0–L7. Nenhuma dessas propostas devia ter sido aplicada sem aprovação explícita.
+
+Regras permanentes que seguem valendo:
+- Responda sempre em PT-BR, sem emoji, direto ao ponto.
+- Japonês é fonte definitiva (EN > ES > HB são auxiliares). Não inventar sujeito/pronome/gênero/tom; não fazer substituições globais cegas; não promover ST rev1 para ok sem aprovação humana real.
+- Diferencie claramente: "aprovado editorialmente", "aplicado ao fonte", "protegido", "na reserva do manifesto", "integrado à ISO", "validado no PPSSPP" e "entregue". Nunca declare 100% sem evidência real.
+- Preserve testes históricos intactos; nunca enfraqueça um teste de regressão para passar.
+
+### 5. TAREFA IMEDIATA DESTE PRIMEIRO TURNO (FASE ZERO — SOMENTE LEITURA)
+Nesta primeira resposta, NÃO altere arquivos oficiais, NÃO faça commit/push ainda e NÃO gere ISO. Faça apenas o diagnóstico real em leitura:
+
+1. Estado do Git: liste as 3 branches, o último commit de cada uma, tags, divergências entre branches e confirme em qual branch devemos trabalhar e commitar na nuvem (confirmando se `arquivo-completo` é mesmo a mais atual).
+2. Leitura real da documentação vigente: leia `CLAUDE.md`, `STATUS.md`, `FORMATOS.md`, `GLOSSARIO.md`, eventual documento de arquivamento/retomada e os índices mais recentes em `traducao/AUDITORIA_GLOBAL_06DEZ/` e `traducao/PREPARACAO_FINAL_21NOV/`. Diga exatamente quais caminhos leu e se houve qualquer avanço posterior a 17/12.
+3. Inventário Nuvem vs. Local:
+   - O que está 100% disponível aqui na nuvem (cenas D1/D2, envpsp, scripts, manifestos, pacotes protegidos, auditoria linguística etapa 2, imagens de trabalho, `Ore Imagens`).
+   - O que ficou fora do Git (insumos JP/EN, anexos de release, PPSSPP, ISOs) e exigirá acionar o protocolo local no futuro.
+4. Verificações rápidas sem ISO (com timeout curto e encerramento imediato): rode apenas testes leves que funcionem sem ISO (ex.: `teste_dialogos_escala_100.py`, `teste_estado_d2_pos_A6.py`, `teste_t8_dicas_aprovado.py`, `verificar.py` — somente os que existirem e forem seguros sem ISO) e reporte o resultado exato.
+5. Tabela consolidada do estado real de cada item (G-1 a G-13, T-1 a T-11, E-1, E-2 e L0–L7), separando: encerrado / protegido aguardando build consolidado / aguarda minha decisão / adiado / exige etapa local.
+6. Próxima pauta pronta para decisão (L0): se confirmar que paramos na auditoria linguística etapa 2 (17/12), confirme os caminhos exatos das 80 propostas (`PROPOSTAS_v2`), 60 pontuação final, normas e T-6, e proponha a melhor divisão em lotes curtos para começarmos imediatamente após a minha resposta.
+
+## B. Resposta ao diagnóstico da Fase Zero
+
+Pergunta feita ao Mike: "Posso aplicar os lotes 1 e 2 (120 falas já aprovadas) aos arquivos de cena, com commit e push em `arquivo-completo`?"
+
+Resposta do Mike: "Aplicar lotes 1 e 2"
