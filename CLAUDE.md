@@ -8,9 +8,10 @@ Portable ga Tsuzuku Wake ga Nai*, **a partir do japonês**. Leia antes de agir:
 > A suspensão de 17/12 está encerrada e a ordem de apagar arquivos locais não vale mais. **Etapa L1 CONCLUÍDA NO FONTE: lotes 1, 2 e 3 = 143 falas aprovadas
 > e aplicadas** (119 + 24 do lote 3, aprovado em 22/12; D1 18, D2 125; ST ok só nas 18 do T-6): `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/aplicacao/LEIA-ME.md`.
 > Testes sem jogo OK; **pendente na etapa local**: OBJ em memória (`traducao/AUDITORIA_GLOBAL_06DEZ/ETAPA_LOCAL_22DEZ/PROMPT_LOCAL_OBJ_EM_MEMORIA.md`). Nenhuma ISO; entrega do D1
-> intocada. **L2 em andamento** (JP × PT de 1.901 falas do D2, autorizada em 17/12): **bloco 1 lido em 22/12** (`_BKIR_0000A` a `_BKIR_0010A`, 889 falas + 11 títulos): 37 propostas
-> **aguardando aprovação do Mike, nada aplicado**, e 101 falas separadas para revisão humana: `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/L2_22dez/bloco1/CONFERENCIA_L2_BLOCO1.md`.
-> Restam 1.012 falas (`_BKIR_0011A` em diante + 39 soltas) → L5 (travessão e reticências R-A).
+> intocada. **L2 em andamento** (JP × PT de 1.901 falas do D2, autorizada em 17/12): **blocos 1 e 2 lidos em 22/12** (`_BKIR_0000A` a `_BKIR_0018A`, 1.389 falas + 19 títulos): 50 propostas
+> **aguardando aprovação do Mike para aplicar num lote só, nada aplicado** (bloco 1: médias 01–04, 08–12 e 14–17 pré-aprovadas), e 193 falas separadas para revisão humana:
+> `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/L2_22dez/bloco1/` e `bloco2/`. A L2-44 é título: muda também o envpsp 5137.
+> Restam 512 falas (`_BKIR_0019A` a `_BKIR_0025A` + 39 soltas) → L5 (travessão e reticências R-A).
 
 > *Histórico:* **PROJETO SUSPENSO (17/12/2026, ≈ 23h, decisão do Mike) e ARQUIVADO no GitHub privado.** Comece por `RETOMADA_COMPLETA_OREIMO.md`
 > (raiz): restauração (ramo `arquivo-completo` + anexos da release `OREIMO_ARQUIVAMENTO_COMPLETO` do repositório privado

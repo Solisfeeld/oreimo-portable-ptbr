@@ -84,3 +84,20 @@ Resposta do Mike: "Aprovar lote 3"
 ## E. Resposta depois do lote 3 aplicado
 
 Pergunta feita ao Mike: "Começo o L2 pelo primeiro bloco?" (leitura JP × PT das 1.901 falas do D2 sem revisão documentada, em 4 blocos) Resposta do Mike: "Começar L2"
+
+## F. Bloco 1 do L2: conferência no chat e leitura do bloco 2
+
+Pergunta feita ao Mike: "Aprova as 37 propostas do bloco 1 do L2 e autoriza aplicá-las às cenas, com commit e push em `arquivo-completo`?" Resposta do Mike (integral):
+
+> Não aplique o bloco 1 ainda. Antes de aprovar, quero fazer duas coisas neste mesmo turno:
+>
+> 1. Completar a conferência do bloco 1 aqui no chat (para eu não precisar aprovar nada sem ver):
+>    - Mostre o JP e o motivo curto das propostas médias 05, 06, 07 e 13 (que mudam tempo verbal ou nuance).
+>    - Liste as 20 propostas leves do bloco 1 em uma tabela curta (nº | cena | atual | proposta). As demais médias (01–04, 08–12 e 14–17) já estão pré-aprovadas, salvo se algo conflitar com o resto.
+>
+> 2. Já ler o bloco 2 do L2 (sem aplicar nada às cenas ainda):
+>    - Mantenha a regra de não cortar cena no meio.
+>    - Traga TODAS as propostas do bloco 2 diretamente aqui no chat (médias e leves em tabelas curtas), incluindo o JP sempre que houver mudança de sentido, tempo verbal ou nuance.
+>    - Assim aprovo e aplico os blocos juntos em um lote só, economizando commits e turnos.
+>
+> Lembrete: execuções Python síncronas com timeout curto e nenhum processo ativo no fim do turno.

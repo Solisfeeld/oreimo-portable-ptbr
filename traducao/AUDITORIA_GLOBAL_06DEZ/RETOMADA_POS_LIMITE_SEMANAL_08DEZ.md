@@ -1306,3 +1306,10 @@ intocada. **Próximo: L2** (leitura JP × PT de 1.901 falas do D2, 1.862 em BKIR
 - `_BKIR_0000A` a `_BKIR_0010A`: 889 falas + 11 títulos lidos contra o JP. 37 propostas (17 médias, 20 leves; nenhum erro grave), 101 falas separadas para revisão humana, 10 travessões para o L5.
 - `AUDITORIA_LINGUISTICA_17DEZ/L2_22dez/bloco1/CONFERENCIA_L2_BLOCO1.md`; entrada do aplicador simulada (37 aceitas, 0 recusadas). **Nada aplicado.**
 - Próximo: decisão do Mike; depois `_BKIR_0011A` em diante (1.012 falas restantes, contando as 39 soltas).
+
+### 22/12 — L2, bloco 2 lido; blocos 1 e 2 aguardam aprovação conjunta
+- `_BKIR_0011A` a `_BKIR_0018A`: 500 falas + 8 títulos lidos. 13 propostas (L2-38 a L2-50; 7 médias, 6 leves), 92 falas separadas para revisão humana, 15 travessões para o L5 (2 já corrigidos em propostas).
+- `AUDITORIA_LINGUISTICA_17DEZ/L2_22dez/bloco2/CONFERENCIA_L2_BLOCO2.md`. Entradas dos dois blocos juntas simuladas: 50 aceitas, 0 recusadas. **Nada aplicado.**
+- Mike pré-aprovou as médias 01–04, 08–12 e 14–17 do bloco 1, para aplicar só no lote conjunto.
+- Ao aplicar a L2-44 (título de `_BKIR_0016A`), mudar também o envpsp 5137 do D2 e o registro de interface.
+- Restam 512 falas: `_BKIR_0019A` a `_BKIR_0025A` (473) + 39 soltas.
