@@ -1,10 +1,10 @@
 # Lote 3: falas a reavaliar (22/12/2026)
 
-**Estado: PROPOSTAS, aguardando aprovação do Mike. Nada aplicado às cenas.** Pedido: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` §1 e §5.
+**Estado: APROVADO pelo Mike e APLICADO AO FONTE em 22/12/2026 (item `L1_LOTE3`). Não integrado a ISO, não visto no PPSSPP.** Pedido: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` §1 e §5.
 
 26 falas = 22 a reavaliar (17 propostas + 5 de pontuação) + 4 novas ligadas a elas (L36c, L36d, L36e, PF1b). 24 a alterar, 2 a manter.
 Nas propostas, " / " mostra a quebra de linha calculada pelo motor do projeto; todas cabem em uma caixa. O ST não muda.
-Depois de aprovado: `ENTRADA_LOTE3.tsv` alimenta o `AG/scripts/ling_aplicar_17dez.py`.
+Aplicado com `ENTRADA_LOTE3.tsv` e o `AG/scripts/ling_aplicar_17dez.py`.
 
 ## 1. Redação indicada por você
 
