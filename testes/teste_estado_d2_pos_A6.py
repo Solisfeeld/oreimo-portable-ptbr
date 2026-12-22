@@ -266,6 +266,8 @@ def esperado(R):
         e = E[c][i]
         # NT antes: igual ao esperado; numa unidade regularizada (REG 07/12), a NT esperada + a marca da regularização (mesma regra do v_estado)
         nt_coerente = e.nt == r["NT_antes"] or ((c, i) in nt_reg and r["NT_antes"].startswith(e.nt) and MARCA_REG in r["NT_antes"])
+        if not nt_coerente and e.jp is None:           # fala 104 (E2B): o registro da E2B não traz a NT → tem de ser a do backup (sha256 na cadeia)
+            nt_coerente = r["NT_antes"] == {x.idx: x for x in tradfile.parse(ROOT / r["backup"])[1]}[i].nt
         if (e.pt, e.st) != (r["PT_antes"], r["ST_antes"]) or not nt_coerente:
             raise AssertionError(f"registro EDIT incoerente em {c}@{i}")
         e.pt, e.st, e.nt = r["PT_depois"], r["ST_depois"], r["NT_depois"]

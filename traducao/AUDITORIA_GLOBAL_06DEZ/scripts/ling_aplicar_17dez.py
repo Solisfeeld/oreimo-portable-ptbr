@@ -2,7 +2,7 @@
 """Aplicador das alterações linguísticas APROVADAS pelo Mike (auditoria linguística, 17/12/2026 —
 traducao/AUDITORIA_GLOBAL_06DEZ/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md). Uso:
 
-    python3 ling_aplicar_17dez.py ENTRADA.tsv ITEM [--simular]
+    python3 ling_aplicar_17dez.py ENTRADA.tsv ITEM [--simular] [--sem-obj]
 
 ENTRADA.tsv (tab): disco, cena, idx, PT_antes, PT_depois, ST_depois (vazio = mantém), NT_marca, rotulo
 Para cada aplicação (um ITEM por execução):
@@ -11,14 +11,16 @@ Para cada aplicação (um ITEM por execução):
      (falas que não passam são RECUSADAS e listadas; o resto segue);
   3. OBJ de cada cena montados em memória (D1 base JP + reserva EN; D2 --base-jp) ANTES e DEPOIS: mesmo nº e tipo de blocos,
      blocos não textuais byte a byte, caixas extras iguais, só blocos de texto mudam (falha → restaura os backups);
-  4. backup dos arquivos de cena em PF/_HISTORICO/LING_<ITEM>_17DEZ/discoN/ (recusa sobrescrever);
+  4. backup dos arquivos de cena em PF/_HISTORICO/LING_<ITEM>_22DEZ/discoN/ (recusa sobrescrever);
   5. registro: D2 → traducao/disco2/APROVACOES_EDITORIAIS_D2.tsv (elo EDIT do testes/teste_estado_d2_pos_A6.py);
      D1 → traducao/disco1/APROVACOES_EDITORIAIS_D1_CENAS.tsv (mesmas colunas).
+--sem-obj (22/12/2026, modo nuvem): sem RES.DAT, pula SÓ o passo 3 e grava "obj_em_memoria": "PENDENTE" no RESULTADO.json; a edição
+unidade a unidade e as linhas não editáveis (@, JP, EN, HB, ES) continuam conferidas. O passo 3 fica para a etapa local.
 Saída: AG/AUDITORIA_LINGUISTICA_17DEZ/aplicacao/<ITEM>/{RESULTADO.json, APLICADAS.tsv, RECUSADAS.tsv}."""
 import csv, hashlib, json, shutil, subprocess, sys
 from pathlib import Path
 
-ROOT = Path("/home/mike/Documentos/Oreimo")
+ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "ferramentas"))
 import construir, tradfile  # noqa: E402
 
@@ -27,7 +29,8 @@ H = ROOT / "traducao/PREPARACAO_FINAL_21NOV/_HISTORICO"
 REG = {"1": ROOT / "traducao/disco1/APROVACOES_EDITORIAIS_D1_CENAS.tsv", "2": ROOT / "traducao/disco2/APROVACOES_EDITORIAIS_D2.tsv"}
 CAMPOS = ["item", "cena", "idx", "sha256_antes", "sha256_depois", "backup", "PT_antes", "PT_depois", "ST_antes", "ST_depois",
           "NT_antes", "NT_depois", "aprovacao", "data"]
-PROMPT = "PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md"
+PROMPT = "PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md; aplicação: PROMPT_MIKE_22DEZ_RETOMADA_NUVEM_LOTES_1_2.md"
+DATA, SUF = "2026-12-22", "22DEZ"
 
 CODE = r"""
 import sys, json, hashlib, contextlib, io
@@ -96,7 +99,7 @@ def caixas(pt, fala):
 
 def main():
     entrada, item = Path(sys.argv[1]), sys.argv[2]
-    simular = "--simular" in sys.argv
+    simular = "--simular" in sys.argv; sem_obj = "--sem-obj" in sys.argv
     rows = list(csv.DictReader(open(entrada, encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE))
     out = AG / "AUDITORIA_LINGUISTICA_17DEZ/aplicacao" / item
     out.mkdir(parents=True, exist_ok=True)
@@ -126,12 +129,12 @@ def main():
     print(f"{item}: {len(aplic)} a aplicar, {len(recus)} recusadas")
     if simular or not aplic:
         return
-    bkdir = H / f"LING_{item}_17DEZ"
+    bkdir = H / f"LING_{item}_{SUF}"
     for d in ("1", "2"):
         cenas = sorted(c for (dd, c) in alvos if dd == d)
         if not cenas:
             continue
-        A = objs(d, cenas)
+        A = None if sem_obj else objs(d, cenas)
         bk = bkdir / f"disco{d}"; bk.mkdir(parents=True, exist_ok=True)
         assert not any((bk / f"{c}.txt").exists() for c in cenas), "backup já existe"
         sha_a = {}
@@ -142,23 +145,28 @@ def main():
             for c in cenas:
                 p = ROOT / f"traducao/disco{d}/cenas/{c}.txt"
                 p.write_text(editar(p.read_text(encoding="utf-8"), alvos[(d, c)]), encoding="utf-8")
-            D = objs(d, cenas)
+            D = None if sem_obj else objs(d, cenas)
             prob = []
             for c in cenas:
-                a, b = A[c], D[c]
-                if [x[0] for x in a["blocos"]] != [y[0] for y in b["blocos"]]:
-                    prob.append(f"D{d} {c}: blocos/tipos mudaram"); continue
-                if (a["caixas_extras"], a["fallback"]) != (b["caixas_extras"], b["fallback"]):
-                    prob.append(f"D{d} {c}: caixas extras/reserva mudaram")
-                for x, y in zip(a["blocos"], b["blocos"]):
-                    if x[1] != y[1] and (x[2] is None or y[2] is None):
-                        prob.append(f"D{d} {c}: bloco não textual mudou")
+                if not sem_obj:
+                    a, b = A[c], D[c]
+                    if [x[0] for x in a["blocos"]] != [y[0] for y in b["blocos"]]:
+                        prob.append(f"D{d} {c}: blocos/tipos mudaram"); continue
+                    if (a["caixas_extras"], a["fallback"]) != (b["caixas_extras"], b["fallback"]):
+                        prob.append(f"D{d} {c}: caixas extras/reserva mudaram")
+                    for x, y in zip(a["blocos"], b["blocos"]):
+                        if x[1] != y[1] and (x[2] is None or y[2] is None):
+                            prob.append(f"D{d} {c}: bloco não textual mudou")
+                fixas = [[l for l in q.read_text(encoding="utf-8").split("\n") if not l.startswith(("PT: ", "NT: ", "ST: "))]
+                         for q in (bk / f"{c}.txt", ROOT / f"traducao/disco{d}/cenas/{c}.txt")]
+                if fixas[0] != fixas[1]:
+                    prob.append(f"D{d} {c}: linha fora de PT/NT/ST mudou")
                 es = {e.idx: e for e in tradfile.parse(ROOT / f"traducao/disco{d}/cenas/{c}.txt")[1]}
                 for i, (v, n, st, _) in alvos[(d, c)].items():
                     if es[i].pt != n or (st and es[i].st != st):
                         prob.append(f"D{d} {c}@{i}: edição não confere")
                 for i, e in es.items():
-                    if i not in alvos[(d, c)] and (e.pt, e.st) != (ents[(d, c)][i].pt, ents[(d, c)][i].st):
+                    if i not in alvos[(d, c)] and (e.pt, e.st, e.nt) != (ents[(d, c)][i].pt, ents[(d, c)][i].st, ents[(d, c)][i].nt):
                         prob.append(f"D{d} {c}@{i}: alterada sem estar na lista")
             if prob:
                 raise RuntimeError("; ".join(prob[:10]))
@@ -176,11 +184,12 @@ def main():
                 for i in sorted(alvos[(d, c)]):
                     e0, e1 = ents[(d, c)][i], es[i]
                     f.write("\t".join([item, c, str(i), sha_a[c], sha_d, str((bk / f"{c}.txt").relative_to(ROOT)), e0.pt, e1.pt,
-                                       e0.st, e1.st, e0.nt, e1.nt, f"aprovado pelo Mike ({PROMPT})", "2026-12-17"]) + "\n")
+                                       e0.st, e1.st, e0.nt, e1.nt, f"aprovado pelo Mike ({PROMPT})", DATA]) + "\n")
         print(f"D{d}: {len(cenas)} cenas, {sum(len(alvos[(d, c)]) for c in cenas)} falas aplicadas")
     with open(out / "APLICADAS.tsv", "w", encoding="utf-8", newline="") as f:
         w_ = csv.writer(f, delimiter="\t"); w_.writerow(["disco", "cena", "idx", "rotulo", "PT_antes", "PT_depois", "layout"]); w_.writerows(aplic)
     (out / "RESULTADO.json").write_text(json.dumps(dict(item=item, aplicadas=len(aplic), recusadas=len(recus),
+                                                         obj_em_memoria="PENDENTE (etapa local)" if sem_obj else "OK",
                                                          backup=str(bkdir.relative_to(ROOT))), ensure_ascii=False, indent=1), encoding="utf-8")
 
 
