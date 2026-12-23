@@ -1,6 +1,6 @@
 # Protocolo de Orquestração Assíncrona (Antigravity ↔ Claude Code)
 
-Fluxo de trabalho assíncrono via GitHub Actions usando `anthropics/claude-code-action@v1` autenticado exclusivamente com `CLAUDE_CODE_OAUTH_TOKEN` (assinatura Claude Pro, limite de 20 turnos por execução).
+Fluxo de trabalho assíncrono via GitHub Actions usando `anthropics/claude-code-action@v1` autenticado exclusivamente com `CLAUDE_CODE_OAUTH_TOKEN` (assinatura Claude Pro, limite de 25 turnos por execução).
 
 ## Trava de controle e branch de trabalho
 
@@ -9,26 +9,44 @@ Fluxo de trabalho assíncrono via GitHub Actions usando `anthropics/claude-code-
 - **Trava liga/desliga (`claude-ativo`):** o workflow só executa se a PR/Issue estiver com a label `claude-ativo`. Sem a label, nenhuma menção dispara a action.
 - **Segurança:** o bloqueio padrão para bots permanece ativo (`allowed_bots` não configurado), pois os comentários de orquestração são postados pela conta pessoal `Misticoon`.
 
+## Regras permanentes (Antigravity e `@claude`)
+
+### 1. Parada obrigatória para parte gráfica e máquina local
+Sempre que qualquer etapa, proposta ou achado envolver **parte gráfica/visual/UI** (imagens, texturas `.gim`, telas, menus, Records, títulos ou elementos de interface) **ou** exigir **máquina local** (ISOs, `RES.DAT`, conferência de OBJ em memória, build local ou PPSSPP):
+- **parar imediatamente**;
+- **não avançar nem aplicar nada automaticamente**;
+- **avisar o mantenedor** detalhando o que precisa ser decidido ou executado localmente antes de continuar.
+
+### 2. Cadência para o teto de 25 turnos
+- **Nunca misturar leitura e aplicação na mesma rodada.**
+- Agrupar leituras em **script Python síncrono com timeout curto** (**zero processos em segundo plano**).
+- Encadear validações e testes em **um único comando**.
+- Iniciar o fechamento **no máximo no turno 19**, reservando margem até o limite de 25 turnos.
+
+### 3. Trava de 1 único commit por rodada
+- Validar tudo antes de commitar.
+- Fazer **1 único commit** (Conventional Commits) + **`git push`** em `orquestracao/claude` + **atualização final do comentário** na PR e **encerrar imediatamente** (sem abrir um 2º commit de retoque no fim do orçamento de turnos).
+
 ## Papel do Antigravity (revisor / orquestrador)
 
 Quando o mantenedor pedir para avançar a rodada:
 
 1. Ler o último commit, o diff correspondente e o último comentário da PR/Issue.
-2. Avaliar o progresso em relação ao escopo da rodada anterior e às regras do projeto (`CLAUDE.md`, `STATUS.md`).
+2. Avaliar o progresso em relação ao escopo da rodada anterior, às regras permanentes acima e às regras do projeto (`CLAUDE.md`, `STATUS.md`).
 3. Postar um comentário começando com `@claude` contendo **uma única tarefa bem delimitada**:
    - objetivo específico da rodada;
    - arquivos-alvo permitidos;
-   - critérios de aceite objetivos;
-   - pedido explícito para encerrar com commit, `git push` na mesma branch e resumo curto.
+   - critérios de aceite objetivos e lembrete das regras permanentes aplicáveis;
+   - pedido explícito para encerrar com 1 único commit, `git push` na mesma branch e resumo curto.
 
 ## Papel do `@claude` (executor)
 
 Ao ser acionado em uma PR/Issue com a label `claude-ativo`:
 
 1. Executar **apenas** o escopo pedido no último comentário, sem expandir a tarefa nem criar branches paralelas.
-2. Rodar apenas as verificações rápidas pertinentes ao que foi alterado.
-3. Fazer commit claro e `git push` na **mesma branch** da PR.
-4. Responder no comentário com um resumo objetivo contendo:
+2. Respeitar as regras permanentes (parada obrigatória para parte gráfica/UI ou máquina local, cadência de 25 turnos com fechamento no máximo no turno 19 e 1 único commit por rodada).
+3. Rodar validações rápidas pertinentes encadeadas em um único comando antes do commit.
+4. Fazer **1 único commit** (Conventional Commits) e `git push` na **mesma branch** da PR, atualizando o comentário final e encerrando imediatamente com um resumo em PT-BR (sem emoji) contendo:
    - **Commit:** hash do commit enviado;
    - **Arquivos alterados:** lista curta;
    - **Verificações:** o que foi rodado e o que passou (ou falhou);
