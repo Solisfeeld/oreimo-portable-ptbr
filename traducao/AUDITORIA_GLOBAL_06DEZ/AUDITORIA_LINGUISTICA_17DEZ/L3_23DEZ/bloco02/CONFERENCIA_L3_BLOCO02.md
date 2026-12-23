@@ -12,7 +12,7 @@
 - EN: Kuroneko「Going by Akagi-san's words, it does seem that way.」
 - Atual: Segundo o Akagi-san, parece que tem.
 - Proposta: **Segundo a Akagi-san, parece que tem.**
-- Motivo: Gênero trocado: 「赤城さん」, dito pela Kuroneko, é a Sena. Nas 9 outras falas em que ela usa 「赤城さん」 (`_GSEN`), o PT já tem "a Akagi-san"; o irmão Kouhei é outro personagem.
+- Motivo: Gênero trocado: 「赤城さん」, dito pela Kuroneko, é a Sena. Nas 5 outras falas dela (`_GSEN`) em que o nome leva artigo, o PT já tem "a Akagi-san"; o irmão Kouhei é outro personagem.
 
 **L3-45** · MÉDIA · `_CKUR_0000A`@325 · 珠希
 - JP: 姉さまがたましいの真名にかくせい？　されたのは、最近のことです
