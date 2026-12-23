@@ -150,3 +150,7 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 - 34 falas do D2 em 3 cenas (`_EMAN_0007A` 12, `_EMAN_0008T` 12, `_EMAN_0009A` 10; L3-337 a L3-370, 17 pares em ramos repetidos), ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B5_P3_22DEZ/`. Entrada: `entradas_22dez/L3_B5_P3.tsv` (sem escape de aspas).
 - Layout: todas em 1 cx, até 2 linhas; L3-343/L3-344 larg. 476; L3-347/L3-348 larg. 470; L3-367/L3-368 larg. 469; L3-351/L3-352 larg. 460. Pontuação do L5 preservada. Nenhum título; `envpsp.tsv` intocado. As 4 T-5 (`_EMAN_0007A`@94/@231, `_EMAN_0008T`@38/@194) intocadas. OBJ em memória pendente na etapa local.
 - **Bloco 5 ENCERRADO NO FONTE: 11 + 44 + 34 = 89 unidades da leitura normal** (`L3_B5_P1` a `L3_B5_P3`), mais 18 da repescagem Opus 5.6 na parte 1 (`L3_B5_P1_OPUS`).
+
+## L3, bloco 6, parte 1 (aprovado por autonomia editorial em 23/12; item `L3_B6_P1`)
+- 34 falas do D2 em 2 cenas (`_EMAN_0010A` 14, `_EMAN_0011A` 20; L3-371 a L3-404, 17 pares em ramos repetidos; `_EMAN_0012A` sem proposta), ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B6_P1_22DEZ/`. Entrada: `entradas_22dez/L3_B6_P1.tsv` (sem escape de aspas).
+- Layout: todas em 1 cx, até 3 linhas; L3-399/L3-400 larg. 478; L3-397/L3-398 larg. 469; L3-403/L3-404 larg. 465; L3-383/L3-384 larg. 462. Pontuação do L5 preservada, inclusive o espaço depois do `......` inicial de L3-393/L3-394 e L3-397/L3-398. Títulos e `envpsp.tsv` intocados. OBJ em memória pendente na etapa local.
