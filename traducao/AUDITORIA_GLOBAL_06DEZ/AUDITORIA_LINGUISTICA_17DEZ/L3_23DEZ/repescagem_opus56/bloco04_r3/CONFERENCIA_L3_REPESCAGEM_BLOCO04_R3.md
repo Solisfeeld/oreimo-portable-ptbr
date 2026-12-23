@@ -1,6 +1,6 @@
 # L3, repescagem Opus 5.6, bloco 4, recorte 3: rota Saori (`_DSAO_0028A` a `_DSAO_0031A`) — 23/12/2026
 
-**Estado: LIDA (2ª passada); 14 propostas (L3-290 a L3-303) aguardando aprovação. Nada aplicado às cenas.**
+**Estado: LIDA (2ª passada); 14 propostas (L3-290 a L3-303) APROVADAS (autonomia editorial) e APLICADAS ao fonte em 23/12 (item `L3_B4_R3_OPUS`, `--sem-obj`; 0 recusadas; em 1 cx: L3-299 2 linhas, larg. 462; L3-303 2 linhas, larg. 455; L3-291 2 linhas, larg. 445; L3-298 2 linhas, larg. 444). Par L3-300 + L3-301 aplicado junto. OBJ em memória pendente na etapa local.**
 
 * Relidas: 278 falas L3 (EN em todas; ES onde o arquivo tem) + 4 títulos = 282 registros em `COBERTURA_L3_REPESCAGEM_BLOCO04_R3.tsv`, o mesmo conjunto da 1ª passada nestas cenas. Cenas: 0028A 37, 0029A 40, 0030A 89, 0031A 112.
 * Fora da leitura e intocadas: as 16 reservadas de `_DSAO_0031A` (@70, @71, @73, @78, @82, @100, @105, @106, @107, @108, @165, @171, @172, @173, @213 e @223, esta também T-5) e as T-5 `_DSAO_0029A`@114 e `_DSAO_0030A`@119.
