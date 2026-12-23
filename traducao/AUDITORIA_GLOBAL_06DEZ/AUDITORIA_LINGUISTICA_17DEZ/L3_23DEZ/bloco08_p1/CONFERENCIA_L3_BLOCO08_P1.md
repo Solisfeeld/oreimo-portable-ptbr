@@ -1,6 +1,6 @@
 # L3, bloco 8, parte 1: rota Ayase (`_FAYA_0000A` a `_FAYA_0003A`) — 23/12/2026
 
-**Estado: 27 propostas (L3-652 a L3-678) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas.**
+**Estado: 27 propostas (L3-652 a L3-678) APROVADAS (autonomia editorial) e APLICADAS ao fonte em 23/12 (item `L3_B8_P1`, `--sem-obj`; 0 recusadas; o par L3-674/L3-675 aplicado junto). OBJ em memória pendente na etapa local.** Critério conservador confirmado na aprovação: as unidades de `traducao/disco2/revisao_humana/_FAYA_*.tsv` seguem separadas, sem proposta automática, no resto da rota Ayase.
 
 * Lidas: 329 falas L3 (EN e ES onde o arquivo tem) + 4 títulos = 333 registros. Cenas: 0000A 162, 0001A 75, 0002A 67, 0003A 25. O `COBERTURA_L3_BLOCO08_P1.tsv` tem 340 linhas: os 333 registros e mais 7 linhas marcadas "EXCLUÍDA" (2 reservadas e 5 T-5).
 * Reservadas (2), intocadas: `_FAYA_0000A`@215 e `_FAYA_0002A`@121. T-5 (5), intocadas: `_FAYA_0001A`@102, @111 e @199; `_FAYA_0002A`@64 e @159.
@@ -13,7 +13,7 @@
 * Títulos: os 4 são iguais no `envpsp.tsv` (tokens 5613, 5617, 5621 e 5625); nenhuma proposta.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item.
 * Layout: cada proposta medida com `construir.layout` (1 caixa, como o PT vigente, até 3 linhas, até 480 u; maior: 477).
-* `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados: a rodada não altera cenas.
+* Na rodada de leitura, `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, porque ela não alterava cenas; foram rodados na aplicação.
 
 Lidos e mantidos de propósito:
 
