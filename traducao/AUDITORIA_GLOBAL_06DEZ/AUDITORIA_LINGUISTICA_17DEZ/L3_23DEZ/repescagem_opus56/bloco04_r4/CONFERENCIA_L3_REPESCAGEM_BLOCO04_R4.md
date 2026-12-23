@@ -1,11 +1,11 @@
 # L3, repescagem Opus 5.6, bloco 4, recorte 4: rota Saori (`_DSAO_0032A`, `_DSAO_0033A`, `_DSAO_0034A`, `_DSAO_0060B`) — 23/12/2026
 
-**Estado: LIDA (2ª passada); 15 propostas (L3-304 a L3-318) aguardando aprovação. Nada aplicado às cenas.**
+**Estado: LIDA (2ª passada); 15 propostas (L3-304 a L3-318) APROVADAS (autonomia editorial) e APLICADAS ao fonte em 23/12 (item `L3_B4_R4_OPUS`, `--sem-obj`; 0 recusadas; em 1 cx: L3-314 1 linha, larg. 472; L3-315 2 linhas, larg. 467; L3-317 2 linhas, larg. 463; L3-310 2 linhas, larg. 451; L3-311 1 linha, larg. 450). Repescagem do bloco 4 ENCERRADA NO FONTE (14 + 17 + 14 + 15 = 60 unidades). OBJ em memória pendente na etapa local.**
 
 * Relidas: 227 falas L3 (EN em todas; ES onde o arquivo tem) + 4 títulos = 231 registros em `COBERTURA_L3_REPESCAGEM_BLOCO04_R4.tsv`, o mesmo conjunto da 1ª passada nestas cenas. Cenas: 0032A 85, 0033A 39, 0034A 93, 0060B 10.
 * Reservadas: 0. T-5: 0. Os 5 `aviso` de interface (`_DSAO_0034A`@279, @281 e @285; `_DSAO_0060B`@90 e @92) ficam fora da cobertura e intocados.
 * Propostas: 15 (0 graves, 6 médias, 9 leves). `ST: rev1`, decisão T-5 e pontuação do L5 preservados; nenhuma proposta muda reticências ou travessão. `_DSAO_0060B` não teve proposta.
-* Para decidir à parte: L3-310 (o EN apoia o texto atual; o JP diz o contrário) e L3-315 (fala mantida de propósito na 1ª passada).
+* Decididas à parte, com aprovação expressa: L3-310 (o EN apoiava o texto anterior; prevalece o JP) e L3-315 (fala mantida de propósito na 1ª passada; retoma a conversa pedida na @92).
 * As 6 unidades de `L3_B4_P4` foram relidas: nenhuma tem erro objetivo e nenhuma recebeu proposta.
 * Separadas para revisão humana: nenhuma, nem na 1ª passada nem nesta.
 * Títulos: os 4 são iguais no `envpsp.tsv` (tokens 5469, 5473, 5477, 5481); nenhuma proposta.
