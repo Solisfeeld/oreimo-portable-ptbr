@@ -1,6 +1,6 @@
 # L3, bloco 9, parte 3: rota Ayase (`_FAYA_0027A` a `_FAYA_0033E`) — 23/12/2026
 
-**Estado: 15 propostas (L3-753 a L3-767) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas.**
+**Estado: 15 propostas (L3-753 a L3-767) APROVADAS (autonomia editorial, sem ajuste) e APLICADAS ao fonte em 23/12 (item `L3_B9_P3`, `--sem-obj`; 0 recusadas). OBJ em memória pendente na etapa local.**
 
 * Cobertura: 327 falas L3 + 8 títulos = 335 registros. Cenas: 0027A 11, 0028A 54, 0029A 60, 0030A 46, 0031B 14, 0031E 23, 0032A 55, 0033E 64. O `COBERTURA_L3_BLOCO09_P3.tsv` tem 442 linhas: os 335 registros e mais 107 linhas "EXCLUÍDA" (103 reservadas e 6 T-5, com 2 nas duas listas).
 * **Alcance real da leitura:** das 327 falas, 119 estão no `revisao_humana/` e foram só identificadas e separadas pelo script, sem avaliação do texto (na cobertura, linhas "SEPARADA"). As outras 208 foram lidas contra JP, EN e ES (onde há). A `_FAYA_0032A` está inteira no `revisao_humana/`: nenhuma fala dela foi lida.
@@ -13,7 +13,7 @@
 * Títulos: os 8 são iguais no `envpsp.tsv` (tokens 5741, 5745, 5749, 5753, 5757, 5761, 5765, 5769); nenhuma proposta.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item novo. Os avisos de interface `_FAYA_0031B`@105 e @107 e `_FAYA_0033E`@141, @143 e @147 ficaram fora da cobertura e intocados.
 * Layout: cada proposta medida com `construir.layout` (1 caixa, como o PT vigente, até 3 linhas, até 480 u; maior: 470). O medidor reproduziu os 21 valores registrados na parte 2.
-* `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, porque esta rodada não altera cenas.
+* Na rodada de leitura, `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, porque ela não alterava cenas; foram rodados na aplicação.
 
 Conferência dos números do pedido: todos batem com o `MAPA_L3.tsv` e com as marcas `NT`. Única observação: o título `_FAYA_0027A`@1 também traz a marca de reserva na `NT`; ele não conta entre as 103 reservadas, que são falas, e já está no `revisao_humana/`.
 
