@@ -11,11 +11,12 @@ Fluxo de trabalho assíncrono via GitHub Actions usando `anthropics/claude-code-
 
 ## Regras permanentes (Antigravity e `@claude`)
 
-### 1. Parada obrigatória para parte gráfica e máquina local
-Sempre que qualquer etapa, proposta ou achado envolver **parte gráfica/visual/UI** (imagens, texturas `.gim`, telas, menus, Records, títulos ou elementos de interface) **ou** exigir **máquina local** (ISOs, `RES.DAT`, conferência de OBJ em memória, build local ou PPSSPP):
-- **parar imediatamente**;
-- **não avançar nem aplicar nada automaticamente**;
-- **avisar o mantenedor** detalhando o que precisa ser decidido ou executado localmente antes de continuar.
+### 1. Tratamento de parte gráfica/UI e máquina local (enfileirar, avisar e continuar)
+Sempre que qualquer etapa, proposta ou achado envolver **parte gráfica/visual/UI** (imagens, texturas `.gim`, telas, menus, Records, títulos que alterem `envpsp.tsv` ou elementos de interface) **ou** exigir **máquina local** (ISOs, `RES.DAT`, conferência de OBJ em memória, build local ou PPSSPP):
+- **não aplicar** esse item específico automaticamente — separar/pular apenas o item afetado (aplicando normalmente todas as demais falas puramente textuais do mesmo sub-lote);
+- **registrar o item com detalhes** (ID, cena, tipo gráfico/UI ou local, texto atual/proposto, link do commit/PR e ação necessária) na fila centralizada da **Issue #2 (`Pendências humanas (Gráficos e Máquina Local)`)**;
+- **enviar e-mail** para `lucas.luk.lima@gmail.com` com o assunto `[Oreimo PT-BR] Ação humana pendente (<tipo>)` contendo resumo do item e link direto da Issue/PR (quando o canal de e-mail estiver disponível no ambiente; caso ainda não esteja configurado, acumular na Issue #2 sem travar o loop);
+- **continuar o loop normalmente** para os próximos sub-lotes e blocos puramente textuais, sem pausar esperando aprovação humana.
 
 ### 2. Cadência para o teto de 25 turnos
 - **Nunca misturar leitura e aplicação na mesma rodada.**
@@ -45,11 +46,10 @@ Sempre que qualquer etapa, proposta ou achado envolver **parte gráfica/visual/U
   - layout validado dentro de `<= 480 u`, `<= 3 linhas` e `1 caixa` (sem expandir caixas);
   - regras de pontuação do L5;
   - intocabilidade absoluta de falas reservadas, `ST: rev1` e decisão T-5.
-- **Condições de parada obrigatória** — diante de qualquer uma das 4 situações abaixo, **parar imediatamente**, não disparar a próxima rodada e avisar o mantenedor com resumo detalhado:
-  1. **Parte gráfica / visual / UI:** qualquer proposta, cena ou tarefa que envolva imagens, texturas `.gim`, telas, menus, Records, elementos de interface ou títulos que alterem `envpsp.tsv`.
-  2. **Máquina local:** qualquer etapa que exija ISOs, `RES.DAT`, conferência de OBJ em memória, build local ou PPSSPP.
-  3. **Falha técnica ou violação de protocolo:** falha no GitHub Actions, estouro de turnos sem comentário completo, mais de 1 commit por rodada, vazamento de autoria `claude[bot]` ou `Co-authored-by:`, falha em qualquer um dos 7 testes da nuvem ou alteração indevida em falas reservadas, `ST: rev1` ou T-5.
-  4. **Limite de cota / rate limit:** limite de cota ou rate limit do Claude Pro ou do GitHub Actions (pausar de forma limpa mantendo o estado íntegro e avisar).
+- **Fila de pendências humanas (sem pausar o loop):** itens de **parte gráfica/UI** (imagens, `.gim`, telas, menus, Records ou títulos que alterem `envpsp.tsv`) ou **máquina local** (ISOs, `RES.DAT`, OBJ em memória, build local ou PPSSPP) não são aplicados automaticamente; são separados/pulados no sub-lote, registrados na **Issue #2 (`Pendências humanas (Gráficos e Máquina Local)`)** e notificados por e-mail para `lucas.luk.lima@gmail.com` (`[Oreimo PT-BR] Ação humana pendente (<tipo>)`, quando o canal de e-mail estiver disponível), enquanto o loop continua para as falas textuais e próximos sub-lotes.
+- **Condições de parada obrigatória (apenas bloqueios técnicos reais)** — diante de qualquer situação abaixo, **parar imediatamente**, não disparar a próxima rodada, avisar o mantenedor com resumo detalhado (e enviar e-mail para `lucas.luk.lima@gmail.com`, se o canal de e-mail estiver disponível):
+  1. **Falha técnica ou violação de protocolo:** falha no GitHub Actions, estouro de turnos sem comentário completo, mais de 1 commit por rodada, vazamento de autoria `claude[bot]` ou `Co-authored-by:`, falha em qualquer um dos 7 testes da nuvem, erro de permissão ou alteração indevida em falas reservadas, `ST: rev1` ou T-5.
+  2. **Limite de cota / rate limit:** limite de cota ou rate limit do Claude Pro ou do GitHub Actions (pausar de forma limpa mantendo o estado íntegro e avisar).
 
 ## Papel do Antigravity (revisor / orquestrador)
 
@@ -57,8 +57,11 @@ Na orquestração contínua autônoma (ou quando acionado pelo mantenedor):
 
 1. Acompanhar a execução do GitHub Actions e auditar rigorosamente o resultado: status `success`, turnos usados (teto 25), exatamente 1 commit novo, autoria exclusiva `Lucas <107047470+Misticoon@users.noreply.github.com>` sem `Co-authored-by:`, comentário completo na PR #1 e integridade dos arquivos e testes.
 2. Avaliar o progresso em relação ao escopo da rodada anterior, às regras permanentes acima e às regras do projeto (`CLAUDE.md`, `STATUS.md`, `GLOSSARIO.md`).
-3. Em rodadas de **leitura**, revisar todas as propostas; se houver apenas propostas puramente textuais de diálogo, decidir diretamente aprovações, ajustes e recusas e disparar a rodada de **aplicação**; se qualquer proposta ou achado acionar uma das 4 condições de parada obrigatória, interromper imediatamente e reportar ao mantenedor.
-4. Em rodadas de **aplicação**, conferir patches, recusas, 7 testes da nuvem e integridade; estando tudo limpo, disparar o próximo sub-lote de **leitura** (~300 a 400 falas, cenas inteiras).
+3. Em rodadas de **leitura**, revisar todas as propostas:
+   - para itens puramente textuais de diálogo, decidir diretamente aprovações, ajustes e recusas e disparar a rodada de **aplicação**;
+   - se alguma proposta ou achado envolver parte gráfica/UI, título/`envpsp.tsv` ou máquina local, separá-lo da aplicação automática, registrá-lo na **Issue #2**, avisar por e-mail (se disponível) e **seguir normalmente** aplicando os demais diálogos textuais do sub-lote;
+   - interromper o loop apenas em caso de bloqueio técnico real (condições de parada obrigatória da §5).
+4. Em rodadas de **aplicação**, conferir patches, recusas, 7 testes da nuvem e integridade; estando tudo limpo, atualizar o registro de etapa local na Issue #2 (quando pertinente) e disparar o próximo sub-lote de **leitura** (~300 a 400 falas, cenas inteiras).
 5. Postar comentários começando com `@claude` (pela conta humana `Misticoon`) contendo **uma única tarefa bem delimitada**:
    - objetivo específico da rodada (em leitura: sub-lote de ~300 a 400 falas, 3 a 5 cenas inteiras sem cortar cena no meio);
    - arquivos-alvo permitidos;
