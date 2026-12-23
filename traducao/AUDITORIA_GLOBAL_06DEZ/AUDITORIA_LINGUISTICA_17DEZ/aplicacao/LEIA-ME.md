@@ -103,3 +103,7 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 ## L3, bloco 4, parte 4 (aprovado por autonomia editorial em 23/12; item `L3_B4_P4`)
 - 6 falas do D2 em 3 cenas `_DSAO` (L3-149 a L3-154), ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B4_P4_22DEZ/`. Entrada: `entradas_22dez/L3_B4_P4.tsv`.
 - Layout: todas em 1 cx; L3-149 larg. 332; L3-154 larg. 450 com aspas e `......` preservados. Nenhum título; `envpsp.tsv` e os 5 `aviso` intocados. BLOCO 4 ENCERRADO NO FONTE (47 aplicadas, 1 recusada L3-116). OBJ em memória pendente na etapa local; bloco 5 (Manami) a ler.
+
+## L3, bloco 5, parte 1 (aprovado por autonomia editorial em 23/12; item `L3_B5_P1`)
+- 11 falas do D2 em 4 cenas `_EMAN` (L3-155 a L3-165), ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B5_P1_22DEZ/`. Entrada: `entradas_22dez/L3_B5_P1.tsv`.
+- Layout: todas em 1 cx; L3-160 3 linhas, larg. 455, " — " com espaços; par L3-162/L3-163 (larg. 290 e 218) com `......` inicial preservado. Nenhum título; `envpsp.tsv` intocado. 8 falas T-5 (`_EMAN_0001A`@82; `_EMAN_0003A`@63, @132, @141, @157, @202; `_EMAN_0004A`@86, @162) intocadas. OBJ em memória pendente na etapa local; partes 2 e 3 do bloco 5 pendentes.
