@@ -1,6 +1,6 @@
 # L3, bloco 8, parte 3: rota Ayase (`_FAYA_0011A` a `_FAYA_0014A`) — 23/12/2026
 
-**Estado: 13 propostas (L3-696 a L3-708) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas.** Com esta parte, a leitura do bloco 8 está completa.
+**Estado: 13 propostas (L3-696 a L3-708) APROVADAS (autonomia editorial) e APLICADAS ao fonte em 23/12 (item `L3_B8_P3`, `--sem-obj`; 0 recusadas). OBJ em memória pendente na etapa local.** Bloco 8 encerrado no fonte: 27 + 17 + 13 = 57 unidades.
 
 * Cobertura: 272 falas L3 + 4 títulos = 276 registros. Cenas: 0011A 107, 0012A 58, 0013T 44, 0014A 63. O `COBERTURA_L3_BLOCO08_P3.tsv` tem 281 linhas: os 276 registros e mais 5 linhas "EXCLUÍDA" (as T-5).
 * **Alcance real da leitura:** das 272 falas, 171 estão no `revisao_humana/` e foram só identificadas e separadas pelo script, sem avaliação do texto (na cobertura, linhas "SEPARADA"). As outras 101 foram lidas contra JP, EN e ES (onde há): 0011A 59, 0012A 38, 0013T 1, 0014A 3.
@@ -13,7 +13,7 @@
 * Títulos: os 4 são iguais no `envpsp.tsv` (tokens 5665, 5669, 5673 e 5677); nenhuma proposta.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item.
 * Layout: cada proposta medida com `construir.layout` (1 caixa, como o PT vigente, até 3 linhas, até 480 u; maior: 458).
-* `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, porque esta rodada não altera cenas.
+* Na rodada de leitura, `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, porque ela não alterava cenas; foram rodados na aplicação.
 
 Lidos e mantidos de propósito:
 
