@@ -1,6 +1,6 @@
 # L3, repescagem Opus 5.6, bloco 5, parte 1: rota Manami (`_EMAN_0001A`, `_EMAN_0002T`, `_EMAN_0003A`, `_EMAN_0004A`) — 23/12/2026
 
-**Estado: LIDA (2ª passada); 18 propostas (L3-319 a L3-336) aguardando aprovação. Nada aplicado às cenas.**
+**Estado: LIDA (2ª passada); 18 propostas (L3-319 a L3-336) APROVADAS (autonomia editorial) e APLICADAS ao fonte em 23/12 (item `L3_B5_P1_OPUS`, `--sem-obj`; 0 recusadas; em 1 cx: L3-322 3 linhas, larg. 479; L3-331 2 linhas, larg. 479; L3-326 2 linhas, larg. 466; L3-323 2 linhas, larg. 465; L3-330 1 linha, larg. 465). Repescagem Opus 5.6 ENCERRADA NO FONTE (bloco 3: 49 + bloco 4: 60 + bloco 5 parte 1: 18 = 127 unidades). OBJ em memória pendente na etapa local.**
 
 * Relidas: 383 falas L3 (EN em todas; ES onde o arquivo tem) + 4 títulos = 387 registros em `COBERTURA_L3_REPESCAGEM_BLOCO05_P1.tsv`, o mesmo conjunto da 1ª passada. Cenas: 0001A 70, 0002T 75, 0003A 115, 0004A 123.
 * Reservadas: 0. T-5 excluídas e intocadas (8): `_EMAN_0001A`@82; `_EMAN_0003A`@63, @132, @141, @157, @202; `_EMAN_0004A`@86, @162.
@@ -12,8 +12,8 @@
 * `GLOSSARIO.md` §4: nenhuma fala destas cenas usa "mana".
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item.
 * Layout: cada proposta medida com `construir.layout` (1 caixa, como o PT vigente, até 3 linhas, até 480 u; maior: 479).
-* Não rodados, conforme o pedido desta rodada: `ling_aplicar_17dez.py` e os testes da nuvem.
-* Se a L3-336 for aplicada: a NT de `_EMAN_0004A`@251 ainda dirá "→ 'hora de pagar o pato'"; a marca da aplicação entra depois dela.
+* `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados na leitura, conforme o pedido; ficaram para a rodada de aplicação.
+* L3-336 aplicada: a NT de `_EMAN_0004A`@251 mantém o texto anterior ("→ 'hora de pagar o pato'"), por decisão expressa; a marca da aprovação entra depois dele e vale o PT novo.
 
 Lidos e mantidos de propósito:
 
