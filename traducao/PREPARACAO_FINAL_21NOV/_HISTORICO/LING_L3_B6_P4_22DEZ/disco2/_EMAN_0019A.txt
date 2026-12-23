@@ -1,0 +1,480 @@
+# CENA _EMAN_0019A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 赤面記念写真
+EN: Red-Faced Commemorative Photo
+ES: Foto Conmemorativa Con La Cara Roja
+PT: Foto de lembrança, de rosto vermelho
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@20 fala id=7859 locutor=京介 alinh=id
+JP: そろそろ映画村行くか？
+EN: Kyousuke「Shall we head over to the Studio Park?」
+ES: 「Vamos al Parque de Estudios de cine?」
+PT: Vamos pra Cidade do Cinema?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@26 fala id=8535 locutor=麻奈実 alinh=id
+JP: うん。……今度は冬に金閣寺を見たいね
+EN: Manami「Okay. You know, I'd like to visit Kinkaku-ji again, in＿the winter.」
+PT: Vamos. ......Da próxima vez, eu queria ver o Kinkaku-ji no inverno.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=7860 locutor=京介 alinh=id
+JP: 冬に？
+EN: Kyousuke「A winter visit?」
+ES: 「Una visita en invierno?」
+PT: No inverno?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 fala id=8536 locutor=麻奈実 alinh=id
+JP: 雪が積もるとまた綺麗なんだって
+EN: Manami「I bet it'll be so pretty, all covered in snow.」
+ES: 「Apuesto a que se verá hermoso, todo cubierto de nieve.」
+PT: Dizem que, com neve, fica lindo de outro jeito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 fala id=7861 locutor=京介 alinh=id
+JP: ……そうか。それはちょっと見てみたいな
+EN: Kyousuke「I see. Yeah, I'd like to see that, too.」
+ES: 「Ya veo. Sí, a mí también me gustaría verlo así.」
+PT: ......Ah, é? Isso eu queria ver.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 fala id=8537 locutor=麻奈実 alinh=id
+JP: きょうちゃんもそう思う？
+EN: Manami「You too?」
+ES: 「A ti también?」
+PT: Você também acha, Kyou-chan?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 fala id=7862 locutor=京介 alinh=id
+JP: まぁな
+EN: Kyousuke「Yeah.」
+ES: 「Sí.」
+PT: Bom, acho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 fala id=8822 locutor=観光客 alinh=id
+JP: あのぅ。写真撮ってもらえませんか？
+EN: Tourist「Excuse me. Can you please take a photo for us?」
+ES: 「Disculpen. Podrían tomarnos una foto?」
+PT: Com licença. Podem tirar uma foto pra gente?
+NT: 観光客 = turista (gênero não determinado no JP; PT sem marca de gênero onde dá). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@41 narracao alinh=seq
+JP: その時、後ろから突然声を掛けられた。あっちも観光で来ている人みたいだ。
+EN: Right at this moment, we heard a voice from＿behind. They have to be tourists too.
+PT: Nessa hora, alguém falou com a gente, de repente, por trás. Parecia outro turista.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@42 fala id=7863 locutor=京介 alinh=id
+JP: いいっスよ
+EN: Kyousuke「Sure.」
+ES: 「Claro.」
+PT: Claro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=8823 locutor=観光客 alinh=id
+JP: どうもすみません。このカメラのシャッター押してもらえれば……
+EN: Tourist「Thank you very much. Just push the button here...」
+ES: 「Muchas gracias. Solo hay que apretar este botón aquí...」
+PT: Desculpe o incômodo. É só apertar o botão desta câmera...
+NT: どうもすみません → 'desculpe o incômodo'; @62 'agradeço muito' (formas sem gênero: o do turista não é confirmado). | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@44 narracao alinh=seq
+JP: 旅行の思い出か。
+EN: Vacation memories, huh...
+ES: Recuerdos de vacaciones, eh...?
+PT: Lembrança de viagem, é.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 fala id=8824 locutor=観光客 alinh=id
+JP: ありがとうございました
+EN: Tourist「Thanks so much.」
+ES: 「Muchísimas gracias.」
+PT: Agradeço muito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@63 fala id=7864 locutor=京介 alinh=id
+JP: あの……よければ、俺達も、写真撮ってもらってもいいですか？
+EN: Kyousuke「Um... If it's no trouble, could you also take a photo＿for us?」
+PT: É... se não for incômodo, pode tirar uma nossa também?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@64 fala id=8825 locutor=観光客 alinh=id
+JP: あ、はい、いいですよ
+EN: Tourist「Ah, sure, not a problem.」
+ES: 「Ah, claro, no hay problema.」
+PT: Ah, claro, pode ser.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 fala id=8538 locutor=麻奈実 alinh=id
+JP: きょうちゃん、写真ならわたしが……
+EN: Manami「Kyou-chan, if it's photos, I can...」
+ES: 「Kyou-chan, si es para fotos, yo puedo...」
+PT: Kyou-chan, se for foto, eu...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@70 fala id=7865 locutor=京介 alinh=id
+JP: 折角だし、俺たちもふたりで撮ろうぜ。……あ、嫌だったか？
+EN: Kyousuke「It's a rare opportunity, let's have a photo of us＿together... Ah, you don't want to?」
+PT: Já que estamos aqui, vamos tirar uma de nós dois. ......Ah, você não queria?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 fala id=8539 locutor=麻奈実 alinh=id
+JP: ううん、そんなことないよ！
+EN: Manami「No, that's not it!」
+ES: 「No, no es eso!」
+PT: Que nada, não é isso!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=7866 locutor=京介 alinh=id
+JP: それじゃ、お願いします
+EN: Kyousuke「Okay, please.」
+ES: 「Bien, por favor.」
+PT: Então, por favor.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@78 fala id=8826 locutor=観光客 alinh=id
+JP: じゃ、こっち見てくださいね
+EN: Tourist「Right then, please look over here.」
+ES: 「Muy bien, miren hacia acá, por favor.」
+PT: Então, olhem pra cá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@84 fala id=8540 locutor=麻奈実 alinh=id
+JP: ……ね、きょうちゃん。腕組んでいい？
+EN: Manami「K-Kyou-chan? Can I hold your arm?」
+ES: 「K-Kyou-chan? Puedo tomarte del brazo?」
+PT: ......Escuta, Kyou-chan. Posso dar o braço?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 fala id=7867 locutor=京介 alinh=id
+JP: あ、あぁ、別にいいけど……
+EN: Kyousuke「A-Ah, sure...」
+ES: 「A-Ah, claro...」
+PT: C-claro, pode...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@91 fala id=8541 locutor=麻奈実 alinh=id
+JP: えへへ、それじゃあ失礼しますっ
+EN: Manami「Ehehe, don't mind me then.」
+ES: 「Ehehe, no me hagas caso, entonces.」
+PT: Hehe, então, com licença.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 narracao alinh=seq
+JP: やっべ！　思った以上に恥ずかしいぞ、これ！？
+EN: Crap! This is... way more embarrassing than I＿thought?!
+PT: Droga! Isso dá muito mais vergonha do que eu imaginava!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 fala id=8827 locutor=観光客 alinh=id
+JP: それじゃ、撮りますね。はい、いきますよ～
+EN: Tourist「Okay, here we go. Say cheese~」
+ES: 「Muy bien, aquí vamos. Digan whisky~」
+PT: Então, vou tirar. Lá vai~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@104 fala id=7868 locutor=京介 alinh=id
+JP: ありがとうございました
+EN: Kyousuke「Thank you very much.」
+ES: 「Muchas gracias.」
+PT: Agradeço muito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@105 narracao alinh=seq
+JP: 俺は観光客にお礼を言って、カメラを受け取る。
+EN: I thanked the tourist and took my camera back.
+ES: Le agradecí al turista y recuperé mi cámara.
+PT: Agradeci ao turista e peguei a câmera.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@110 fala id=8542 locutor=麻奈実 alinh=id
+JP: なんだか、恥ずかしいね
+EN: Manami「You know... it's a little embarrassing.」
+ES: 「Sabes... da un poco de vergüenza.」
+PT: Dá vergonha, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@111 fala id=7869 locutor=京介 alinh=id
+JP: ま、まぁな
+EN: Kyousuke「Y-Yeah.」
+ES: 「S-Sí.」
+PT: B-bom, dá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@112 narracao alinh=seq
+JP: もしかして、写真の中の俺達、顔真っ赤なんじゃないか？
+EN: I bet we were totally blushing in that photo...
+ES: Apuesto a que estábamos totalmente sonrojados en esa foto...
+PT: Será que, na foto, a gente tá com a cara toda vermelha?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@136 fala id=7859 locutor=京介 alinh=seq
+JP: そろそろ映画村行くか？
+EN: Kyousuke「Shall we head over to the Studio Park?」
+ES: 「Vamos al Parque de Estudios de cine?」
+PT: Vamos pra Cidade do Cinema?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@142 fala id=8535 locutor=麻奈実 alinh=seq
+JP: うん。……今度は冬に金閣寺を見たいね
+EN: Manami「Okay. You know, I'd like to visit Kinkaku-ji again, in＿the winter.」
+PT: Vamos. ......Da próxima vez, eu queria ver o Kinkaku-ji no inverno.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@143 fala id=7860 locutor=京介 alinh=seq
+JP: 冬に？
+EN: Kyousuke「A winter visit?」
+ES: 「Una visita en invierno?」
+PT: No inverno?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@149 fala id=8536 locutor=麻奈実 alinh=seq
+JP: 雪が積もるとまた綺麗なんだって
+EN: Manami「I bet it'll be so pretty, all covered in snow.」
+ES: 「Apuesto a que se verá hermoso, todo cubierto de nieve.」
+PT: Dizem que, com neve, fica lindo de outro jeito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@150 fala id=7861 locutor=京介 alinh=seq
+JP: ……そうか。それはちょっと見てみたいな
+EN: Kyousuke「I see. Yeah, I'd like to see that, too.」
+ES: 「Ya veo. Sí, a mí también me gustaría verlo así.」
+PT: ......Ah, é? Isso eu queria ver.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@152 fala id=8537 locutor=麻奈実 alinh=seq
+JP: きょうちゃんもそう思う？
+EN: Manami「You too?」
+ES: 「A ti también?」
+PT: Você também acha, Kyou-chan?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@153 fala id=7862 locutor=京介 alinh=seq
+JP: まぁな
+EN: Kyousuke「Yeah.」
+ES: 「Sí.」
+PT: Bom, acho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@156 fala id=8822 locutor=観光客 alinh=seq
+JP: あのぅ。写真撮ってもらえませんか？
+EN: Tourist「Excuse me. Can you please take a photo for us?」
+ES: 「Disculpen. Podrían tomarnos una foto?」
+PT: Com licença. Podem tirar uma foto pra gente?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@157 narracao alinh=seq
+JP: その時、後ろから突然声を掛けられた。あっちも観光で来ている人みたいだ。
+EN: Right at this moment, we heard a voice from＿behind. They have to be tourists too.
+PT: Nessa hora, alguém falou com a gente, de repente, por trás. Parecia outro turista.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@158 fala id=7863 locutor=京介 alinh=seq
+JP: いいっスよ
+EN: Kyousuke「Sure.」
+ES: 「Claro.」
+PT: Claro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@159 fala id=8823 locutor=観光客 alinh=seq
+JP: どうもすみません。このカメラのシャッター押してもらえれば……
+EN: Tourist「Thank you very much. Just push the button here...」
+ES: 「Muchas gracias. Solo hay que apretar este botón aquí...」
+PT: Desculpe o incômodo. É só apertar o botão desta câmera...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@160 narracao alinh=seq
+JP: 旅行の思い出か。
+EN: Vacation memories, huh...
+ES: Recuerdos de vacaciones, eh...?
+PT: Lembrança de viagem, é.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@178 fala id=8824 locutor=観光客 alinh=seq
+JP: ありがとうございました
+EN: Tourist「Thanks so much.」
+ES: 「Muchísimas gracias.」
+PT: Agradeço muito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@179 fala id=7864 locutor=京介 alinh=seq
+JP: あの……よければ、俺達も、写真撮ってもらってもいいですか？
+EN: Kyousuke「Um... If it's no trouble, can you also take a photo for＿us?」
+PT: É... se não for incômodo, pode tirar uma nossa também?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@180 fala id=8825 locutor=観光客 alinh=seq
+JP: あ、はい、いいですよ
+EN: Tourist「Ah, sure, not a problem.」
+ES: 「Ah, claro, no hay problema.」
+PT: Ah, claro, pode ser.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@185 fala id=8538 locutor=麻奈実 alinh=seq
+JP: きょうちゃん、写真ならわたしが……
+EN: Manami「Kyou-chan, if it's photos, I can...」
+ES: 「Kyou-chan, si es para fotos, yo puedo...」
+PT: Kyou-chan, se for foto, eu...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@186 fala id=7865 locutor=京介 alinh=seq
+JP: 折角だし、俺たちもふたりで撮ろうぜ。……あ、嫌だったか？
+EN: Kyousuke「It's a rare opportunity, let's have a photo of us＿together... Ah, you don't want to?」
+PT: Já que estamos aqui, vamos tirar uma de nós dois. ......Ah, você não queria?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@192 fala id=8539 locutor=麻奈実 alinh=seq
+JP: ううん、そんなことないよ！
+EN: Manami「No, that's not it!」
+ES: 「No, no es eso!」
+PT: Que nada, não é isso!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@193 fala id=7866 locutor=京介 alinh=seq
+JP: それじゃ、お願いします
+EN: Kyousuke「Okay, please.」
+ES: 「Bien, por favor.」
+PT: Então, por favor.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@194 fala id=8826 locutor=観光客 alinh=seq
+JP: じゃ、こっち見てくださいね
+EN: Tourist「Right then, please look over here.」
+ES: 「Muy bien, miren hacia acá, por favor.」
+PT: Então, olhem pra cá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@200 fala id=8540 locutor=麻奈実 alinh=seq
+JP: ……ね、きょうちゃん。腕組んでいい？
+EN: Manami「K-Kyou-chan? Can I hold your arm?」
+ES: 「K-Kyou-chan? Puedo tomarte del brazo?」
+PT: ......Escuta, Kyou-chan. Posso dar o braço?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@201 fala id=7867 locutor=京介 alinh=seq
+JP: あ、あぁ、別にいいけど……
+EN: Kyousuke「A-Ah, sure...」
+ES: 「A-Ah, claro...」
+PT: C-claro, pode...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@207 fala id=8541 locutor=麻奈実 alinh=seq
+JP: えへへ、それじゃあ失礼しますっ
+EN: Manami「Ehehe, don't mind me then.」
+ES: 「Ehehe, no me hagas caso, entonces.」
+PT: Hehe, então, com licença.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@208 narracao alinh=seq
+JP: やっべ！　思った以上に恥ずかしいぞ、これ！？
+EN: Crap! This is... way more embarrassing than I＿thought?!
+PT: Droga! Isso dá muito mais vergonha do que eu imaginava!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@211 fala id=8827 locutor=観光客 alinh=seq
+JP: それじゃ、撮りますね。はい、いきますよ～
+EN: Tourist「Okay, here we go. Say cheese~」
+ES: 「Muy bien, aquí vamos. Digan whisky~」
+PT: Então, vou tirar. Lá vai~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@220 fala id=7868 locutor=京介 alinh=seq
+JP: ありがとうございました
+EN: Kyousuke「Thank you very much.」
+ES: 「Muchas gracias.」
+PT: Agradeço muito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@221 narracao alinh=seq
+JP: 俺は観光客にお礼を言って、カメラを受け取る。
+EN: I thanked the tourist and took my camera back.
+ES: Le agradecí al turista y recuperé mi cámara.
+PT: Agradeci ao turista e peguei a câmera.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@226 fala id=8542 locutor=麻奈実 alinh=seq
+JP: なんだか、恥ずかしいね
+EN: Manami「You know... it's a little embarrassing.」
+ES: 「Sabes... da un poco de vergüenza.」
+PT: Dá vergonha, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@227 fala id=7869 locutor=京介 alinh=seq
+JP: ま、まぁな
+EN: Kyousuke「Y-Yeah.」
+ES: 「S-Sí.」
+PT: B-bom, dá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@228 narracao alinh=seq
+JP: もしかして、写真の中の俺達、顔真っ赤なんじゃないか？
+EN: I bet we were totally blushing in that photo...
+ES: Apuesto a que estábamos totalmente sonrojados en esa foto...
+PT: Será que, na foto, a gente tá com a cara toda vermelha?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
