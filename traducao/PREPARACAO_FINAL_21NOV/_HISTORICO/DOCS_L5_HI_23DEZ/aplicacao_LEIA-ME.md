@@ -1,0 +1,66 @@
+# Etapa L1: aplicação dos lotes 1, 2 e 3 (22/12/2026, modo nuvem)
+
+Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovação) e `AG/PROMPT_MIKE_22DEZ_RETOMADA_NUVEM_LOTES_1_2.md` (aplicação).
+
+**Estado: aprovado editorialmente e aplicado ao fonte. NÃO integrado a ISO, NÃO visto no PPSSPP, NÃO entregue.**
+
+| Item | Falas | D1 | D2 | ST |
+|---|---|---|---|---|
+| `L1_PROPOSTAS` (as 50 aprovadas) | 50 | 15 | 35 | sem mudança (D1 ok, D2 rev1) |
+| `T6` (18 falas do tipo 104; "do jogo anterior" em @240/@261) | 18 | 0 | 18 | rev1 → **ok** |
+| `L1_PONTUACAO` (pontuação final) | 51 | 1 | 50 | sem mudança |
+| **Lotes 1 e 2** | **119** | 16 | 103 | |
+| `L1_LOTE3` (reavaliações; aprovado em 22/12) | 24 | 2 | 22 | sem mudança |
+| **Total** | **143** | 18 | 125 | |
+
+- Entradas: `entradas_22dez/*.tsv` e `../lote3_22dez/ENTRADA_LOTE3.tsv`. Resultado por item: `<ITEM>/APLICADAS.tsv` (antes, depois e layout), `RECUSADAS.tsv` (nenhuma), `RESULTADO.json`.
+- Registros: `traducao/disco2/APROVACOES_EDITORIAIS_D2.tsv` e `traducao/disco1/APROVACOES_EDITORIAIS_D1_CENAS.tsv` (novo).
+- Backups: `PF/_HISTORICO/LING_<ITEM>_22DEZ/`.
+- T-6 @263 conferida e mantida: "o anterior" fica claro porque a @261, do mesmo ramo, já diz "do jogo anterior".
+
+## Ajuste às normas aprovadas no mesmo dia (R-A e travessão)
+- Dentro da frase e em fala suspensa no fim, 「……」 = "...". Foi conferido fala a fala contra o JP: 2 das 50 propostas (L20b, L22f) e as falas de
+  pontuação com reticências.
+- **Silêncio que abre a frase seguinte, depois de "." "!" "?" (JP 「。……」), fica "......"**, como no D1 (medido em 22/12: 54 casos com
+  "......" contra 2 com "..."). Por isso L22l/L22m ficaram como propostas. A mesma regra vale para o L5.
+- `_EMAN_0007A`@94/@231: a retomada "— Hã?" passou a "—Hã?" (norma T2).
+
+## Fora da aplicação
+- `_CKUR_0007A`@125 (「……い、今は、その」): a caixa seguinte, também da Kuroneko, abre com "......"; a reticência final duplicaria a pausa.
+  Foi para o lote 3, que a manteve sem mudança.
+- `FAYA_0035A`@288 (L25): "meio esquisita" mantida por decisão do Mike.
+- 13 propostas e 4 de pontuação reservadas: não aplicadas.
+
+## Verificação
+- Na nuvem, OK: `AG/scripts/testes_parciais_nuvem_22dez.py`, `teste_quebra.py` (73.916/73.916), `teste_area_segura_caixas.py` (37.166/37.166),
+  `verificar.py` D1 e D2 (0 problemas). Nenhuma caixa a mais; só linhas PT/NT/ST mudaram.
+- **PENDENTE na etapa local** (precisa do RES.DAT): OBJ em memória = `testes/teste_estado_d2_pos_A6.py` completo e
+  `testes/teste_dialogos_escala_100.py` completo
+  (roteiro: `AG/ETAPA_LOCAL_22DEZ/PROMPT_LOCAL_OBJ_EM_MEMORIA.md`); depois, amostra no PPSSPP na ISO de teste consolidada.
+- `testes/teste_estado_d2_pos_A6.py`: o elo EDIT passou a aceitar fala 104 (o registro da E2B não traz NT) exigindo que a NT anterior seja
+  igual à do backup, cujo sha256 está na cadeia. Nenhuma verificação foi retirada.
+
+## L2, blocos 1 e 2 (aprovados pelo Mike em 22/12; item `L2_B12`)
+- 50 falas em 17 cenas `_BKIR` do D2, ST sem mudança. Entrada: `entradas_22dez/L2_BLOCOS_1_2.tsv`; backup: `PF/_HISTORICO/LING_L2_B12_22DEZ/`.
+- L2-44 (título de `_BKIR_0016A`): também o envpsp 5137 do D2 (sha256 c3df9080… → fea481a1…; registro `APROVACOES_EDITORIAIS_D2_INTERFACE.tsv`; backup `PF/_HISTORICO/L2_44_ENVPSP_D2_22DEZ/`).
+- L2-41 (`_BKIR_0014A`@214): mantido "o senhor", como manda a condição do Mike. Na mesma cena a Ayase usa "o senhor" em 9 falas onde o JP omite o sujeito
+  (@85, @147, @154, @171, @221, @242, @253, @282, @293; na @221 ela diz o nome e segue com "o senhor") e "Onii-san" onde o JP diz お兄さん.
+- Total aplicado ao fonte: 143 (L1) + 50 (L2) = **193 falas**. Testes da nuvem OK (parciais, quebra 73.916/73.916, área segura 37.166/37.166, `verificar.py` D1/D2 com 0 problemas).
+
+## L2, bloco 3 (aprovado pelo Mike em 22/12; item `L2_B3`)
+- 18 falas em 7 cenas `_BKIR` do D2 (L2-51 a L2-68), ST sem mudança. Entrada: `entradas_22dez/L2_BLOCO_3.tsv`; backup: `PF/_HISTORICO/LING_L2_B3_22DEZ/`.
+- **L2 encerrado no fonte: 68 falas. Total L1 + L2 = 211 falas.** Testes da nuvem OK; falta a etapa local (OBJ em memória).
+
+## L5, lotes A, B e C (aprovados pelo Mike em 22/12; itens `L5_A`, `L5_B`, `L5_C`)
+- 3.480 falas, só pontuação, ST sem mudança: D2 3.421 (A 2.911, B 135, C 375) e D1 59 (C). Entradas: `entradas_22dez/L5_*.tsv`; backups: `PF/_HISTORICO/LING_L5_*_22DEZ/`.
+- Regras, exceções e pendências: `../L5_22dez/LEIA-ME.md`. Testes da nuvem OK, com a regressão nova; falta a etapa local (OBJ em memória).
+
+## L5, lote D e 4 títulos (aprovados pelo Mike em 22/12; item `L5_D`)
+- 15 unidades do D2 (11 falas sem o ponto depois do travessão; 4 títulos com "..."), ST sem mudança. Os 4 títulos também no `envpsp.tsv` do D2 (tokens 5161, 5317, 5517,
+  5721; registro `APROVACOES_EDITORIAIS_D2_INTERFACE.tsv`; backup `PF/_HISTORICO/L5_D_TITULOS_ENVPSP_D2_22DEZ/`).
+- `_GSEN_0022A`@52: só pré-aprovada; aplicar na etapa local.
+
+## L5, lotes E, F e G (aprovados pelo Mike em 23/12; itens `L5_E`, `L5_F`, `L5_G`)
+- 138 falas do D1 (113 + 6 + 19), só reticências, ST sem mudança; 0 recusadas; backups `PF/_HISTORICO/LING_L5_{E,F,G}_22DEZ/` (o aplicador grava a data fixa de 22/12).
+- Lote G conferido no contexto antes de gravar: nenhuma das 7 falas continua a frase da caixa anterior.
+- O teste permanente cobre agora as reticências e os títulos dos dois discos.

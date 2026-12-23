@@ -1340,3 +1340,7 @@ intocada. **Próximo: L2** (leitura JP × PT de 1.901 falas do D2, 1.862 em BKIR
 ### 23/12 — L5: lotes E, F e G aplicados ao D1; travessão duplo lido uma a uma
 - 138 falas do D1 aplicadas (itens `L5_E`, `L5_F`, `L5_G`). Teste permanente nos dois discos, 263 exceções. Testes da nuvem OK.
 - Travessão duplo: 301 falas classificadas; aguardam o Mike o lote H (186) e o lote I (18 dúvidas). Depois disso: regra nova no teste permanente, etapa local e decisão sobre o L3.
+
+### 23/12 — L5 encerrado no fonte (lotes H e I)
+- Travessão duplo: 203 falas aplicadas (itens `L5_H`, `L5_I`); regra V5 na regressão permanente (303 exceções). Total do L5: 3.832 falas. Testes da nuvem OK.
+- Falta: etapa local (`ETAPA_LOCAL_22DEZ/PROMPT_LOCAL_OBJ_EM_MEMORIA.md`, com `_GSEN_0022A`@52). L3 e L4 só com autorização do Mike.

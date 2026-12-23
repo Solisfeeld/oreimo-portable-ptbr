@@ -26,7 +26,7 @@ Arquivos: `PROPOSTAS_L5.tsv` (tudo, com JP), `ENTRADA_L5_A/B/C.tsv` (para o apli
 
 Simulação com o aplicador: 3.480 aceitas, 0 recusadas (mesmo número de caixas, até 3 linhas, até 480 unidades).
 ## Depois da aplicação
-- Regressão permanente: `testes/teste_pontuacao_travessao_reticencias.py`, com as 263 exceções uma a uma em `testes/pontuacao_l5_excecoes.tsv` (texto exato e motivo).
+- Regressão permanente: `testes/teste_pontuacao_travessao_reticencias.py`, com as 303 exceções uma a uma em `testes/pontuacao_l5_excecoes.tsv` (texto exato e motivo).
 - **Lacuna do levantamento, achada pela regressão:** 11 falas do D2 terminam em "—." (a norma diz que não vem ponto depois do travessão). Proposta: só tirar o ponto
   (`ENTRADA_L5_D_COMPLEMENTAR.tsv`). **Aprovado e aplicado em 22/12 (item `L5_D`).** Em `_GSEN_0024A`@53 e `_KIFK_0009A`@12 o "——" virou "—": o JP tem 「──」/「――」 comum, sem prolongamento.
 - As reservadas são 134, e não 122: outras 12 falas reservadas do D2 têm só travessão fora da norma e não tinham entrado na contagem.
@@ -36,13 +36,14 @@ Simulação com o aplicador: 3.480 aceitas, 0 recusadas (mesmo número de caixas
 55 reservadas (fora do escopo do D1, 06/11). Achado inverso, lote G: 19 falas do D1 com "..." onde o silêncio abre a fala, a frase ou ocupa a caixa inteira
 (o glossário pede "......"). Simulação com o aplicador: E 113, F 6 e G 19 aceitas, 0 recusadas.
 
-## Travessão duplo (leitura uma a uma em 23/12; NADA aplicado) — `TRAVESSAO_DUPLO_PARA_DECISAO.tsv`
+## Travessão duplo (lido uma a uma em 23/12; lotes H e I APROVADOS e APLICADOS em 23/12: itens `L5_H`, `L5_I`; 203 falas) — classificação: `TRAVESSAO_DUPLO_PARA_DECISAO.tsv`
 A norma reserva "——" para o prolongamento. As 301 falas com "——" e texto, uma a uma (as 40 caixas só com traços ficam, como no JP):
 - 186 inequívocas (D2 172, D1 14; lote H, `ENTRADA_L5_H.tsv`): o JP tem o travessão comum → "—";
 - 18 dúvidas (D2 17, D1 1): 17 com recomendação de troca (lote I, `ENTRADA_L5_I.tsv`) e 1 com recomendação de manter;
 - 12 prolongamentos e 56 com traço longo no JP (quatro ou mais): ficam;
 - 29 reservadas (D2 20, D1 9): só listadas.
 Substitui a contagem automática de 22/12 (198), que só olhava falas com dois traços no JP. Simulação: H e I aceitas inteiras, sem mudança no número de caixas.
+`_KIFK_0022A`@95 mantida. A regressão permanente ganhou a regra V5 ("——" só com traço longo no JP ou com exceção registrada). **L5 encerrado no fonte.**
 
 ## `_GSEN_0022A`@52
 Pré-aprovada pelo Mike em 22/12 (2 caixas viram 1, como no JP); entra na etapa local: `AG/ETAPA_LOCAL_22DEZ/PROMPT_LOCAL_OBJ_EM_MEMORIA.md` §3.

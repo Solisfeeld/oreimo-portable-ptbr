@@ -8,10 +8,11 @@ Diálogos (tipos 100 e 104):
   V2 (D1 e D2) "palavra— continuação" só nas falas conferidas (palavra cortada ou correção);
   V3 (D1 e D2) retomada com espaço ("— Hã?") ou com "——" depois de frase;
   V4 (D1 e D2) "—." e o caractere "─" (U+2500);
+  V5 (D1 e D2) "——" junto de texto só quando o JP tem traço longo (3 ou mais seguidos); com o travessão comum, "—";
   T1 (D1 e D2) títulos: "......" só quando o JP tem pausa longa; e o título da cena = a linha dele no envpsp.tsv (lote de 22/12);
   P1 (D1 e D2) cada fala dos registros editoriais de cena tem hoje o último PT aprovado.
 As falas fora da regra estão uma a uma em testes/pontuacao_l5_excecoes.tsv, com o PT exato: se o texto mudar, a exceção deixa de valer.
-As reticências do D1 entraram em 23/12 (lotes E, F e G). Fora do alcance: o resto da interface.
+As reticências do D1 (lotes E, F e G) e a regra V5 (lotes H e I) entraram em 23/12. Fora do alcance: o resto da interface.
 Uso: python3 testes/teste_pontuacao_travessao_reticencias.py [--listar]"""
 import csv, re, sys
 from pathlib import Path
@@ -57,6 +58,8 @@ def violacoes(d, jp, pt):
         v.add("V2")
     if re.match(r"—+ ", t) or re.search(r"[.!?…]\"? ——+[^\s—]", t):
         v.add("V3")
+    if "——" in t and re.search(r"[^\s—!?.\"”]", t) and not re.search(r"[―─—]{3,}", jp):
+        v.add("V5")
     return v
 
 
@@ -111,11 +114,12 @@ def main():
     neg = [("2", "そう……だ", "É...... isso.", "R1"), ("2", "……うん", "...É.", "R2"), ("1", "ふう……。", "Ufa......", "R1"), ("1", "……", "...", "R2"), ("1", "で──見たの？", "E aí—você viu?", "V1"),
            ("2", "だが――今日は", "Só que— hoje, não.", "V2"), ("2", "――え？", "— Hã?", "V3"), ("2", "お待たせ。――上がれよ", "Desculpa. ——Entra.", "V3"),
            ("2", "さて──。", "Pronto—. Acabou.", "V4"), ("1", "────", "────", "V4"),
-           ("2", "翌日――。", "No dia seguinte——.", "V4")]
+           ("2", "翌日――。", "No dia seguinte——.", "V4"),
+           ("1", "翌日──", "No dia seguinte——", "V5"), ("2", "――どうぞ", "——Entre.", "V5"), ("2", "こいつ", "Será que ela——", "V5")]
     ok(all(r in violacoes(d, j, p) for d, j, p, r in neg), f"negativos: {len(neg)} formas erradas acusadas")
     pos = [("2", "……うん……", "......É..."), ("2", "彼は…………だ", "Ele...... foi."), ("1", "で──見たの？", "E aí — você viu?"), ("1", "……っ……", "......Ngh..."), ("1", "つか…………でもよ", "Mas...... mesmo assim."),
            ("2", "――え？", "—Hã?"), ("2", "きゃ――っ！", "Kyaaa—!"), ("2", "そうか。……じゃあ", "Entendi. ......Então vamos."), ("2", "お待たせ。――上がれよ", "Desculpa. —Entra."),
-           ("2", "翌日――。", "No dia seguinte—")]
+           ("2", "翌日――。", "No dia seguinte—"), ("1", "間があって────", "Depois de alguns instantes——"), ("2", "――――ッ！！", "——!!"), ("2", "――ッ！！", "——!!")]
     ok(not any(violacoes(d, j, p) for d, j, p in pos), f"positivos: {len(pos)} formas certas aceitas")
     k = next(iter(exc)); jp, pt = falas[k[:3]]
     ok(bool(conferir({k[:3]: (jp, pt + " x")}, exc)), "negativo: exceção não vale para outro texto")

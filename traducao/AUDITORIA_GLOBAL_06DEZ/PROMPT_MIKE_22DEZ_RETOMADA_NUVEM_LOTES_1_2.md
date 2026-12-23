@@ -156,3 +156,9 @@ Pode aprovar e aplicar os lotes E (113), F (6) e G (19) às cenas do Disco 1, at
    - Traga aqui no chat a tabela de contagens, uma amostra por categoria e todos os casos de borda/dúvida para eu fechar o L5 de vez no próximo turno.
 
 Lembrete: execuções Python síncronas com timeout curto e nenhum processo ativo no fim do turno.
+
+## L. "Aplicar lotes H e I" (23/12/2026, texto integral)
+
+Aplicar lotes H e I
+
+(Resposta à pergunta: "Autoriza aplicar o lote H (186 falas) e as 17 trocas do lote I nos dois discos, mantendo as 56 de traço longo, com commit e push em `arquivo-completo`?")

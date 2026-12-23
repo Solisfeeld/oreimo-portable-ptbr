@@ -64,3 +64,7 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 - 138 falas do D1 (113 + 6 + 19), só reticências, ST sem mudança; 0 recusadas; backups `PF/_HISTORICO/LING_L5_{E,F,G}_22DEZ/` (o aplicador grava a data fixa de 22/12).
 - Lote G conferido no contexto antes de gravar: nenhuma das 7 falas continua a frase da caixa anterior.
 - O teste permanente cobre agora as reticências e os títulos dos dois discos.
+
+## L5, lotes H e I (aprovados pelo Mike em 23/12; itens `L5_H`, `L5_I`)
+- Travessão duplo → "—": 203 falas (186 + 17; D2 188, D1 15), só o traço (e a quebra ＿ em 2 falas), ST sem mudança; 0 recusadas; backups `PF/_HISTORICO/LING_L5_{H,I}_22DEZ/` (data fixa do aplicador).
+- `_KIFK_0022A`@95, as 56 falas com traço longo no JP, os 12 prolongamentos e as 29 reservadas ficaram como estavam.

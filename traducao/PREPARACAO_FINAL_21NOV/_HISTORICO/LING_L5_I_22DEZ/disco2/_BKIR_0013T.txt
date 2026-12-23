@@ -1,0 +1,326 @@
+# CENA _BKIR_0013T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 緊急ネゴシエーション
+EN: Urgent Negotiation
+ES: Negociación Urgente
+PT: Negociação de emergência
+NT: 緊急 → 'de emergência', como 緊急回避 'Fuga de emergência' (GLOSSARIO §7).
+ST: rev1
+
+@23 narracao alinh=seq
+JP: ……やっぱそうくるか。
+EN: ...As I thought, it's come to this.
+ES: ...Como pensaba, llegó a esto.
+PT: ......Eu sabia que ia ser assim.
+ST: rev1
+
+@24 narracao alinh=seq
+JP: ようし。
+EN: Alright.
+ES: Muy bien.
+PT: Muito bem.
+ST: rev1
+
+@25 narracao alinh=seq
+JP: 俺たちのこと……あやせにツーショット会話で認めさせてやるぜ。
+EN: I'll make Ayase accept our relationship through a＿Two-Shot conversation.
+PT: Vou fazer a Ayase aceitar a gente... numa Conversa a Dois.
+ST: rev1
+
+@27 fala id=224 locutor=あやせ alinh=id
+JP: 桐乃……お兄さん……
+EN: Ayase「Kirino... Onii-san...」
+ES: 「Kirino... Onii-san...」
+PT: Kirino... Onii-san...
+ST: rev1
+
+@29 fala id=225 locutor=あやせ alinh=id
+JP: 改めて、聞かせてもらいますよ
+EN: Ayase「I'll ask once again.」
+ES: 「Preguntaré una vez más.」
+PT: Vou perguntar mais uma vez.
+ST: rev1
+
+@31 fala id=226 locutor=あやせ alinh=id
+JP: どういうことですか
+EN: Ayase「What's the meaning of this?」
+ES: 「Qué significado tiene esto?」
+PT: O que significa isso?
+ST: rev1
+
+@35 fala id=227 locutor=あやせ alinh=id
+JP: 桐乃がお兄さんのことを……京介、だなんて
+EN: Ayase「Why did Kirino call Onii-san... "Kyousuke"?」
+ES: 「Por qué Kirino llamó a Onii-san... «Kyousuke»?」
+PT: A Kirino chamando o Onii-san de... "Kyousuke"?
+ST: rev1
+
+@38 fala id=2325 locutor=京介 alinh=id
+JP: 実は――
+EN: Kyousuke「The truth is...」
+ES: 「La verdad es que...」
+PT: A verdade é que—
+ST: rev1
+
+@39 fala id=2326 locutor=京介 alinh=id
+JP: 俺たち、いま付き合ってるんだ
+EN: Kyousuke「We're dating now.」
+ES: 「Ahora estamos saliendo.」
+PT: a gente tá namorando.
+ST: rev1
+
+@43 fala id=228 locutor=あやせ alinh=id
+JP: ｛120：妹相手に何やってるんですか｝＿｛150：死ねぇぇぇえぇぇぇ――！！｝
+EN: Ayase「｛120：What are you doing, dating your＿little sister?!｝｛150： Diiiiiiiiiiiiiiie!!｝」
+PT: O que o senhor faz com a própria irmã?!＿Morraaaaaa————!!
+NT: Dois comandos (｛120｝ e ｛150｝) e o ＿ do JP mantidos. Ayase usa お兄さん: 'o senhor' nas falas formais e irritadas. | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@51 fala id=2327 locutor=京介 alinh=id
+JP: うおっとぉ――！　そのキックは読めていたぜ！！
+EN: Kyousuke「Whoa there! I saw that kick coming from a mile＿away!!」
+PT: Opaaa—! Esse chute eu já tinha previsto!!
+ST: rev1
+
+@52 fala id=2328 locutor=京介 alinh=id
+JP: いい加減、ワンパターンなんだよ！
+EN: Kyousuke「Give that one pattern of yours a rest!」
+ES: 「Descansa ya con ese patrón tuyo.」
+PT: Você é previsível demais, sabia?!
+ST: rev1
+
+@56 fala id=229 locutor=あやせ alinh=id
+JP: くっ……避けるなんて……この、卑怯者……！
+EN: Ayase「Kuh... you dodged... you coward...!」
+ES: 「Kuh... lo esquivaste... cobarde...!」
+PT: Ngh... desviou... seu covarde...!
+ST: rev1
+
+@57 fala id=2329 locutor=京介 alinh=id
+JP: 卑怯だと！？　当たったら痛いじゃ済まないんだぞ……！
+EN: Kyousuke「Coward?! It'll hurt if it hits, so no thanks...!」
+ES: 「Cobarde? Duele si conecta, así que gracias pero no...」
+PT: Covarde?! Se acertar, não é só uma dorzinha, não...!
+ST: rev1
+
+@58 narracao alinh=seq
+JP: なぁ、見たやついるか？
+EN: Hey, is there anyone here who saw it?
+ES: Oigan, hay alguien aquí que lo haya visto?
+PT: Ei, alguém aí viu?
+ST: rev1
+
+@59 narracao alinh=seq
+JP: いつかのあの日――俺があやせに蹴り飛ばされて、盛大にローリングしながら吹き飛ばされるかわいそうな姿を。
+EN: On that day in the past... when I was kicked and＿blown away by Ayase as my pitiful figure spun＿through the air.
+PT: Aquele dia — em que eu levei um chute da Ayase e saí voando, rolando de um jeito espetacular e lamentável.
+NT: L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@63 fala id=2330 locutor=京介 alinh=id
+JP: まあ待て。物事には順番というものがある
+EN: Kyousuke「Well, wait. There's a sequential order to everything.」
+ES: 「Bueno, espera. Hay un orden secuencial para todo.」
+PT: Calma aí. As coisas têm uma ordem.
+ST: rev1
+
+@64 narracao alinh=seq
+JP: 沙織との一件で、学んだのだ。
+EN: I learned from the time with Saori.
+ES: Aprendí de la experiencia con Saori.
+PT: Aprendi com o que aconteceu com a Saori.
+ST: rev1
+
+@65 narracao alinh=seq
+JP: いきなり『俺たち付き合ってるんだ』なんて言ったら、驚かせてしまう。
+EN: She'll be shocked if I just suddenly say "we're＿dating".
+PT: Se eu disser de repente "a gente tá namorando", ela vai levar um susto.
+ST: rev1
+
+@66 narracao alinh=seq
+JP: まずは、俺たちの血が繋がっていなかったというところから説明しないと――
+EN: First, I have to start explaining from the fact that＿we're not related by blood...
+PT: Primeiro, tenho que explicar que a gente não tem laço de sangue—
+ST: rev1
+
+@67 fala id=750 locutor=桐乃 alinh=id
+JP: あたしたち、付き合ってるんだ
+EN: Kirino「We're dating now.」
+ES: 「Ahora estamos saliendo.」
+PT: A gente tá namorando.
+ST: rev1
+
+@68 fala id=2332 locutor=京介 alinh=id
+JP: ｛125：桐乃ぉ――！！｝
+EN: Kyousuke「｛125：Kirino--!!｝」
+ES: 「｛125：Kirino--.｝」
+PT: Kirinooo————!!
+NT: T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@70 narracao alinh=seq
+JP: ぜんぶ台無しにしやがったこいつ！
+EN: She just bluntly confessed everything!
+ES: Simplemente confesó todo sin rodeos!
+PT: Essa garota estragou tudo!
+ST: rev1
+
+@73 fala id=230 locutor=あやせ alinh=id
+JP: ｛125：お兄ぃ――さん！！　今度という今度は許しませんよ！！｝
+EN: Ayase「｛125：Oniiiiii-san!! I won't forgive you this time!!｝」
+ES: 「｛125：Oniiiiiii-san. Esta vez no te perdonaré.｝」
+PT: Oniii————san!! Desta vez eu não perdoo!!
+NT: T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@81 fala id=2333 locutor=京介 alinh=id
+JP: どぁぁぁぁぁぁ！！　危ッぶねえぇぇぇ――！！
+EN: Kyousuke「Doaaaaaaaah!! That was close-!!」
+ES: 「Doaaaaaaaah. Estuvo cerca-.」
+PT: Uaaaaaaah!! Essa foi por poucooo————!!
+ST: rev1
+
+@84 fala id=231 locutor=あやせ alinh=id
+JP: かわした……！？
+EN: Ayase「You dodged...?!」
+ES: 「Esquivaste?!」
+PT: Desviou...!?
+ST: rev1
+
+@85 fala id=2334 locutor=京介 alinh=id
+JP: かわすわっ！！　おまえに何度蹴られたと思ってんだ！！
+EN: Kyousuke「Of course I dodged! How many times do you think＿I've been kicked by you?!」
+PT: Claro que desviei!! Quantas vezes você acha que já levei chute seu?!
+ST: rev1
+
+@89 fala id=232 locutor=あやせ alinh=id
+JP: 当然の報いでしょう？
+EN: Ayase「Isn't that what you deserve?」
+ES: 「No es lo que mereces?」
+PT: Não é o castigo que você merece?
+ST: rev1
+
+@90 fala id=2335 locutor=京介 alinh=id
+JP: おまえにはもう、何を言っても無駄だな
+EN: Kyousuke「It's useless trying to convince you otherwise.」
+ES: 「Es inútil intentar convencerte de lo contrario.」
+PT: Com você não adianta falar mais nada.
+ST: rev1
+
+@91 fala id=2336 locutor=京介 alinh=id
+JP: しかし一つ忠告しておこう。俺を殺してしまっては、話の続きを聞くことはできん
+EN: Kyousuke「But, I'll give you one piece of advice. You won't be＿able to hear the rest of the story if you kill me.」
+PT: Mas deixa eu te dar um aviso. Se você me matar, não vai poder ouvir o resto da história.
+ST: rev1
+
+@94 fala id=233 locutor=あやせ alinh=id
+JP: ……むっ
+EN: Ayase「...Guh.」
+ES: 「...Guh.」
+PT: ......Hmpf.
+ST: rev1
+
+@96 narracao alinh=seq
+JP: 悩んでる悩んでる。
+EN: She's actually conflicted over it.
+ES: De verdad está en conflicto por ello.
+PT: Ela tá pensando, tá pensando.
+ST: rev1
+
+@97 narracao alinh=seq
+JP: おっかねえなあ。
+EN: How frightening.
+ES: Qué miedo.
+PT: Que medo.
+ST: rev1
+
+@98 narracao alinh=seq
+JP: しかしいまのような台詞が不自然ではない状況って……いったい何事だよ。
+EN: But, to say those words just now as if they were＿natural to me... Just what is going on?
+PT: Mas que situação é essa em que uma fala dessas não soa estranha...?
+ST: rev1
+
+@101 fala id=234 locutor=あやせ alinh=id
+JP: それもそうですね。お兄さんの処遇は、話をすべて聞いてから決めましょう
+EN: Ayase「That's also true. I'll decide how to deal with Onii-san＿after hearing everything.」
+PT: É verdade. Vou decidir o que fazer com o senhor depois de ouvir a história toda.
+ST: rev1
+
+@102 fala id=2337 locutor=京介 alinh=id
+JP: 冷静な判断をしてくれて嬉しいよ
+EN: Kyousuke「I'm so glad that you've made a calm decision.」
+ES: 「Me alegro tanto de que hayas tomado una decisión＿tranquila.」
+PT: Que bom que você está pensando com calma.
+ST: rev1
+
+@103 fala id=2338 locutor=京介 alinh=id
+JP: 話す順序が逆になっちまったけど――聞いてくれ
+EN: Kyousuke「The order of what I was going to say has been＿reversed, but... please listen.」
+PT: A ordem da conversa acabou invertida, mas — me escuta.
+NT: L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@104 fala id=2339 locutor=京介 alinh=id
+JP: 俺と桐乃は、血が繋がっていないんだ
+EN: Kyousuke「Kirino and I aren't related by blood.」
+ES: 「Kirino y yo no estamos relacionados por sangre.」
+PT: Eu e Kirino não temos laço de sangue.
+ST: rev1
+
+@106 fala id=235 locutor=あやせ alinh=id
+JP: 突拍子もない嘘をつかないでください
+EN: Ayase「Please don't say such a crazy lie.」
+ES: 「Por favor no diga una locura semejante.」
+PT: Não conte mentiras absurdas, por favor.
+ST: rev1
+
+@107 fala id=2340 locutor=京介 alinh=id
+JP: 一切の迷いなく嘘と断じやがったな
+EN: Kyousuke「You just decided it was a lie without a sliver of＿hesitation.」
+PT: Decretou que é mentira sem hesitar nem um pouco.
+ST: rev1
+
+@111 fala id=236 locutor=あやせ alinh=id
+JP: だって嘘ですよね？
+EN: Ayase「But you're just lying, right?」
+ES: 「Pero está mintiendo, verdad?」
+PT: Mas é mentira, não é?
+ST: rev1
+
+@112 fala id=2341 locutor=京介 alinh=id
+JP: 嘘じゃない。本当のことだ。――なぁ、桐乃
+EN: Kyousuke「I'm not lying. It's the truth... Hey, Kirino.」
+ES: 「No estoy mintiendo. Es la verdad... Oiga, Kirino.」
+PT: Não é mentira. É verdade. —Né, Kirino?
+ST: rev1
+
+@113 fala id=751 locutor=桐乃 alinh=id
+JP: うん、なんかね、そうなんだって
+EN: Kirino「Yeah, I guess, it turned out that way.」
+ES: 「Sí, supongo, así terminaron las cosas.」
+PT: É, sei lá, dizem que é assim.
+ST: rev1
+
+@114 fala id=2342 locutor=京介 alinh=id
+JP: お、おい……その言い方だと
+EN: Kyousuke「H-Hey... That phrasing of yours.」
+ES: 「O-Oye... Esa manera tuya de formularlo.」
+PT: E-ei... falando desse jeito...
+ST: rev1
+
+@117 fala id=237 locutor=あやせ alinh=id
+JP: ……桐乃――お兄さんに、騙されてるの？
+EN: Ayase「...Kirino... Are you being deceived by Onii-san?」
+ES: 「...Kirino... Está siendo engañada por Onii-san?」
+PT: ......Kirino — o Onii-san está te enganando?
+NT: L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@119 fala id=2343 locutor=京介 alinh=id
+JP: 予想どおりの反応ありがとよ！
+EN: Kyousuke「Thank you for reacting just as I expected!」
+ES: 「Gracias por reaccionar exactamente como esperaba.」
+PT: Obrigado pela reação que eu já esperava!
+ST: rev1

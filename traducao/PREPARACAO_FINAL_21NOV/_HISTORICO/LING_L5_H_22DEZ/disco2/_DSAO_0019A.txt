@@ -1,0 +1,768 @@
+# CENA _DSAO_0019A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 帰ってきた香織
+EN: Kaori Returns
+ES: Kaori Regresa
+PT: A volta da Kaori
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=4587 locutor=香織 alinh=id
+JP: 応、久しぶりだな――我が妹よ
+EN: Kaori「Oh, long time no see, my little sister.」
+ES: 「Oh, cuánto tiempo sin verte, mi hermanita.」
+PT: Opa, quanto tempo — minha irmã.
+NT: Kaori: adulta (casada, morou no exterior), fala masculina e provocadora (応, わたし com tom de homem). | Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@30 fala id=6786 locutor=沙織 alinh=id
+JP: 久しぶりじゃありませんわっ！　な、なんてことをするんですか！
+EN: Saori「It's not the time for that! J-Just what have you＿done!?」
+PT: Quanto tempo coisa nenhuma! O-o que pensa que está fazendo!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 fala id=4588 locutor=香織 alinh=id
+JP: すまんすまん、バイクが滑ったんだ
+EN: Kaori「Sorry sorry, my bike slipped.」
+ES: 「Perdón perdón, mi moto resbaló.」
+PT: Foi mal, foi mal, a moto derrapou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 fala id=6787 locutor=沙織 alinh=id
+JP: そんなわけありますかっ！　無駄にスケールの大きな言い訳はやめてくださいっ！
+EN: Saori「Like that would happen! Don't use such a ridiculous＿excuse!」
+PT: Como se isso fosse possível! Pare com essas desculpas exageradas à toa!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@44 fala id=4589 locutor=香織 alinh=id
+JP: ハハハハハハ！
+EN: Kaori「Hahahahahaha!」
+ES: 「Hahahahahaha!」
+PT: Hahahahahaha!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 fala id=4590 locutor=香織 alinh=id
+JP: ずいぶん元気そうじゃないか。安心したよ
+EN: Kaori「Well, aren't you energetic! That's a relief.」
+ES: 「Bueno, qué energética estás! Eso es un alivio.」
+PT: Parece bem animada. Fico aliviada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@48 fala id=4591 locutor=香織 alinh=id
+JP: 相変わらず怒鳴ってばかりか？　短気なやつだ
+EN: Kaori「Looks like you're yelling as always. How＿short-tempered of you.」
+PT: Continua só gritando? Que pavio curto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@54 fala id=6788 locutor=沙織 alinh=id
+JP: 短気なのは姉さんの前だけです！
+EN: Saori「I'm only short-tempered when it comes to you!」
+ES: 「Solo soy iracunda cuando se trata de ti!」
+PT: Pavio curto eu só tenho com você!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@56 fala id=6789 locutor=沙織 alinh=id
+JP: あなたが――いつも人を怒らせるようなことをするから！
+EN: Saori「After all, you're al-ways doing stuff that makes＿people mad!」
+PT: Porque você — sempre faz coisas pra deixar os outros com raiva!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@62 fala id=6790 locutor=沙織 alinh=id
+JP: 京介さんに謝ってください！
+EN: Saori「Apologize to Kyousuke-san!」
+ES: 「Discúlpate con Kyousuke-san!」
+PT: Peça desculpas ao Kyousuke-san!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@65 fala id=4592 locutor=香織 alinh=id
+JP: フン
+EN: Kaori「Hmph.」
+ES: 「Hmph.」
+PT: Hmpf.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@68 fala id=4593 locutor=香織 alinh=id
+JP: ……《京：・》《介：・》さん……だと？
+EN: Kaori「...Kyousuke-san... you said?」
+ES: 「...Kyousuke-san... dijiste?」
+PT: ......"Kyousuke-san"..., é?
+NT: Pontos de ênfase em 《京：・》《介：・》 omitidos. | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@70 fala id=6791 locutor=沙織 alinh=id
+JP: そ、そうです
+EN: Saori「Y-Yes.」
+ES: 「Y-Sí.」
+PT: É-é isso mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@72 narracao alinh=seq
+JP: そこで沙織のお姉さん――香織さんは、改めて俺を見た。
+EN: At this moment, Saori's sister, Kaori-san, looked at＿me again.
+PT: Aí a irmã da Saori — a Kaori-san — me olhou de novo.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@73 narracao alinh=seq
+JP: なにこの……ゴキを見るよーな眼差し。
+EN: What the... It's like she's glaring at a cockroach.
+ES: Qué demonios... Es como si estuviera mirando a una cucaracha.
+PT: Que é esse... olhar de quem vê uma barata?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@74 narracao alinh=seq
+JP: かつての桐乃みたいなんだけど。
+EN: Just like the old Kirino used to do.
+ES: Justo como solía hacerlo la Kirino del pasado.
+PT: Igualzinho à Kirino de antigamente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@80 fala id=4594 locutor=香織 alinh=id
+JP: ――誰だおまえは？
+EN: Kaori「Who the heck are you?」
+ES: 「Quién demonios eres tú?」
+PT: —Quem é você?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 narracao alinh=seq
+JP: 自分が蹴り飛ばした相手に向かってかける言葉じゃねえ。
+EN: That's not something you say to someone you sent＿flying.
+PT: Isso não é coisa que se diga pra quem você mesma acabou de chutar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@82 narracao alinh=seq
+JP: 俺は、何故か威圧感たっぷりに俺を蔑む姉ちゃんに、ややビビりながらもこう言った。
+EN: While experiencing the intense air of intimidation＿from her, I mustered up some courage and said＿the following.
+PT: Diante da irmã que, sei lá por quê, me desprezava com toda a imponência, eu, meio intimidado, disse:
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@83 fala id=6090 locutor=京介 alinh=id
+JP: お、俺は沙織の彼氏ですよ
+EN: Kyousuke「I-I am Saori's boyfriend.」
+ES: 「Y-Yo soy el novio de Saori.」
+PT: E-eu sou o namorado da Saori.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 fala id=4595 locutor=香織 alinh=id
+JP: 彼氏？　ふーん
+EN: Kaori「Boyfriend? Hmmm.」
+ES: 「Novio? Hmmm.」
+PT: Namorado? Hmm.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=6091 locutor=京介 alinh=id
+JP: ふーんって……他になんか言うことないんですか
+EN: Kyousuke「What's with that "Hmm..."? Is that all you have to＿say?」
+PT: "Hmm"... não tem mais nada pra dizer?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@88 fala id=4596 locutor=香織 alinh=id
+JP: わたしが乗っていたのがヘリじゃなくてよかったな
+EN: Kaori「It's a good thing I didn't come here via helicopter＿today.」
+PT: Sorte sua eu não estar de helicóptero.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 fala id=6092 locutor=京介 alinh=id
+JP: もしもヘリに乗ってたら、うっかりヘリが滑って俺に突撃してくるところだったの！？
+EN: Kyousuke「You mean if you traveled by helicopter, I would've＿been slammed by that instead!?」
+PT: Se você estivesse de helicóptero, ele ia derrapar sem querer e vir pra cima de mim!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@93 fala id=5318 locutor=京介 alinh=id
+JP: 死ぬわ！
+EN: Kyousuke「That'll kill me!」
+ES: 「Eso me mataría!」
+PT: Eu ia morrer!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 fala id=4597 locutor=香織 alinh=id
+JP: 痴漢かと思ったんだよ
+EN: Kaori「I thought you were a molester.」
+ES: 「Pensé que eras un pervertido.」
+PT: Achei que fosse um tarado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 fala id=6093 locutor=京介 alinh=id
+JP: 目ぇ腐ってんのかアンタ！
+EN: Kyousuke「Are your eyes rotten or something?!」
+ES: 「Tienes los ojos podridos o qué?!」
+PT: Você tá com os olhos podres!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 narracao alinh=seq
+JP: どう見てもラブラブカップルだったろーが。
+EN: No matter how you look at it, we were a＿lovey-dovey couple.
+PT: Era um casal apaixonado, olhando de qualquer jeito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@103 fala id=4598 locutor=香織 alinh=id
+JP: おい沙織、こいつ失礼なヤツだな
+EN: Kaori「Hey Saori, he sure is a rude one.」
+ES: 「Oye Saori, vaya que es un grosero.」
+PT: Ei, Saori, que sujeito mal-educado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@105 fala id=6792 locutor=沙織 alinh=id
+JP: 失礼なのは姉さんの方ですわ！
+EN: Saori「You're the rude one!」
+ES: 「La grosera eres tú!」
+PT: Mal-educada é você, Nee-san!
+NT: Claude: revisada e integrada 2026-11-04 | L36e (lote 3) aprovada pelo Mike e aplicada em 22/12
+ST: rev1
+
+@111 fala id=6793 locutor=沙織 alinh=id
+JP: も、もう……いいから早くどこかに行ってしまってください……！
+EN: Saori「G-Geez... Enough already, just leave...!」
+ES: 「G-Hombre... Suficiente ya, solo vete...!」
+PT: P-poxa... chega, vá logo embora pra algum lugar...!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@112 fala id=6794 locutor=沙織 alinh=id
+JP: 邪魔です
+EN: Saori「You're in the way.」
+ES: 「Estás en el camino.」
+PT: Está atrapalhando.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@114 fala id=4599 locutor=香織 alinh=id
+JP: 久しぶりに会った姉に対して、ひどい言い草だな
+EN: Kaori「That's such a cruel thing to say to your sister you＿haven't seen in a while.」
+PT: Que jeito horrível de falar com a irmã que você não via fazia tempo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@116 fala id=4600 locutor=香織 alinh=id
+JP: 『おかえりなさい』の一言くらい、あってもいいんじゃないか？
+EN: Kaori「Couldn't you at least give a "Welcome home?"」
+ES: 「Acaso no podrías al menos dar un “Bienvenida a casa?”」
+PT: Um "bem-vinda de volta" pelo menos não cairia mal, não?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@122 fala id=6795 locutor=沙織 alinh=id
+JP: ……『おかえりなさい』……これでご満足ですか？
+EN: Saori「..."Welcome home"... Are you satisfied now?」
+ES: 「...“Bienvenida a casa”... Estás satisfecha ahora?」
+PT: ......"Bem-vinda de volta"... satisfeita?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@124 fala id=4601 locutor=香織 alinh=id
+JP: もっと『お姉ちゃん大好き①』という真心を込めて言ってくれ
+EN: Kaori「Put more "I love you Onee-chan①" sincerity into it＿and try again.」
+PT: Diga com mais sinceridade, tipo "eu amo a minha mana①".
+NT: Claude: revisada e integrada 2026-11-04 | A6 06/12 (importação oficial): alteração editorial F13 M1 (troca condicionada)
+ST: rev1
+
+@126 fala id=6796 locutor=沙織 alinh=id
+JP: そのような気持ちは、わたしの中に存在しません
+EN: Saori「No such feelings of that sort exist within me.」
+ES: 「Ningún sentimiento de ese tipo existe dentro de mí.」
+PT: Esse sentimento não existe dentro de mim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@132 fala id=4602 locutor=香織 alinh=id
+JP: 長い反抗期だ。まだ治っていなかったとは
+EN: Kaori「That's quite a long rebellious stage of yours. I can't＿believe you haven't gotten over it yet.」
+PT: Que fase rebelde longa. Ainda não passou, quem diria.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@138 fala id=6797 locutor=沙織 alinh=id
+JP: いいえ、単に姉さんのことが人間的に嫌いなだけですわ
+EN: Saori「No, I just specifically hate you in particular.」
+ES: 「No, simplemente te odio a ti en particular.」
+PT: Não. Eu simplesmente não gosto de você como pessoa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@144 fala id=4603 locutor=香織 alinh=id
+JP: フッ、成程。これがツンデレ妹か
+EN: Kaori「Hmph, I see. This is the so-called tsundere little＿sister, huh.」
+PT: Heh, entendi. Então isto é uma irmã tsundere.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@150 fala id=6798 locutor=沙織 alinh=id
+JP: 違います！
+EN: Saori「That's not it!」
+ES: 「Eso no es así!」
+PT: Não é!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@151 narracao alinh=seq
+JP: なんというか――
+EN: You know...
+ES: Sabes...
+PT: Como dizer—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@152 narracao alinh=seq
+JP: 槇島姉妹の関係が、一目瞭然に分かるやり取りだった。
+EN: It's very apparent the kind of relationship the＿Makishima sisters have, with this conversation alone.
+PT: foi uma troca que mostrava num instante a relação entre as irmãs Makishima.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@154 narracao alinh=seq
+JP: が――沙織の放った言葉で、雰囲気が一変する。
+EN: However, what followed from Saori changed the＿mood in an instant.
+PT: Mas — uma fala da Saori mudou o clima de uma vez.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@157 fala id=6799 locutor=沙織 alinh=id
+JP: い――
+EN: Saori「P-」
+ES: 「P-」
+PT: Ch——
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@159 fala id=6800 locutor=沙織 alinh=id
+JP: いい加減にしてください
+EN: Saori「Please get over yourself!」
+ES: 「Deja de creerte tanto!」
+PT: chega.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@161 fala id=6801 locutor=沙織 alinh=id
+JP: なんなんですのいったい？
+EN: Saori「Just what are you up to?」
+ES: 「Qué es exactamente lo que traes entre manos?」
+PT: O que significa tudo isso?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@163 fala id=6802 locutor=沙織 alinh=id
+JP: 勝手にいなくなったと思えば、いきなり帰って来て……！
+EN: Saori「Disappearing as you please, returning all of a＿sudden...!」
+PT: Some sem avisar e, de repente, volta...!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@169 fala id=6803 locutor=沙織 alinh=id
+JP: いつもわたしのことをからかって、いつもみんなを引っかき回して……！
+EN: Saori「Always teasing me, even messing up everyone's＿relationships...!」
+PT: Sempre zombando de mim, sempre bagunçando todo mundo...!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@175 fala id=6804 locutor=沙織 alinh=id
+JP: 姉さんは、一体何がやりたいんですの！？
+EN: Saori「What is it you're trying to do!?」
+ES: 「Qué es lo que intentas hacer!?」
+PT: O que é que você quer, afinal!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@177 fala id=4604 locutor=香織 alinh=id
+JP: ――――
+EN: Kaori「---」
+ES: 「---」
+PT: ————
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@180 fala id=4605 locutor=香織 alinh=id
+JP: わたしはいつも――わたしのやりたいことを自分勝手にやっているだけさ
+EN: Kaori「I've always been doing whatever I please, that's all.」
+ES: 「Siempre he estado haciendo＿lo que me plazce, eso es todo.」
+PT: Eu sempre — só faço o que eu quero, do meu jeito.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@182 narracao alinh=seq
+JP: それはいつか、沙織が俺に言ったものと……同じ台詞だった。
+EN: That was something Saori told me before at some＿point... the same exact phrase.
+PT: Era a mesma fala que a Saori me disse um dia.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@183 narracao alinh=seq
+JP: 同じ台詞なのに――口に出す人間が違うだけで、こうも印象が変わるものか。
+EN: It's the same, but coming from a different person, it＿leaves a different impression altogether.
+PT: A mesma fala — e, mudando só quem diz, a impressão muda tanto assim.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@189 fala id=4606 locutor=香織 alinh=id
+JP: もちろん今回もな
+EN: Kaori「Of course, this time's the same.」
+ES: 「Por supuesto, esta vez es igual.」
+PT: Desta vez também, claro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@191 fala id=6805 locutor=沙織 alinh=id
+JP: そんなことは知っています
+EN: Saori「I know all about that.」
+ES: 「Sé todo sobre eso.」
+PT: Isso eu sei.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@197 fala id=6806 locutor=沙織 alinh=id
+JP: 姉さんは、いつだってそうじゃありませんの
+EN: Saori「Haven't you always been like that?」
+ES: 「Acaso no siempre has sido así?」
+PT: Você é sempre assim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@203 fala id=6807 locutor=沙織 alinh=id
+JP: そろそろ……はぐらかすのはやめませんか？
+EN: Saori「Why don't you... stop beating around the bush?」
+ES: 「Por qué no... dejas de andar con rodeos?」
+PT: Não está na hora... de parar de enrolar?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@205 fala id=6808 locutor=沙織 alinh=id
+JP: 今回、姉さんがやりたいこととはなんです？
+EN: Saori「This time... what exactly do you want to do?」
+ES: 「Esta vez... qué es exactamente lo que quieres hacer?」
+PT: O que é que você quer fazer desta vez?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@207 fala id=6809 locutor=沙織 alinh=id
+JP: 何のために――日本に帰って来たんですの
+EN: Saori「What did you return to Japan for?」
+ES: 「Para qué regresaste a Japón?」
+PT: Pra que — você voltou pro Japão?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@208 narracao alinh=seq
+JP: 勇ましく胸を張って、姉を真っ直ぐ見据える沙織。
+EN: Saori bravely pushed out her chest and stared＿straight at her sister.
+PT: Estufando o peito com coragem, a Saori encara a irmã de frente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@214 fala id=4607 locutor=香織 alinh=id
+JP: 別に、はぐらかすつもりはなかった
+EN: Kaori「I wasn't trying to beat around the bush.」
+ES: 「No estaba tratando de andar con rodeos.」
+PT: Eu não pretendia enrolar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@215 fala id=4608 locutor=香織 alinh=id
+JP: まぁ、はっきり言わせてもらうとだな
+EN: Kaori「Well, I'll just be blunt then.」
+ES: 「Bueno, entonces seré directa.」
+PT: Bom, já que é pra falar claramente,
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@217 fala id=4609 locutor=香織 alinh=id
+JP: ――おまえらの邪魔をしにきてやったんだ
+EN: Kaori「I came to intrude on you guys.」
+ES: 「Vine a entrometerme en ustedes.」
+PT: —vim atrapalhar vocês.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@221 fala id=6810 locutor=沙織 alinh=id
+JP: ――――！？
+EN: Saori「...!?」
+ES: 「...!?」
+PT: ————!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@227 fala id=4610 locutor=香織 alinh=id
+JP: 《あ：・》《の：・》妹に、彼氏ができた――そんな噂を聞いたものでな
+EN: Kaori「"That little sister of yours has gotten a boyfriend..."＿I've been hearing rumors like that.」
+PT: Ouvi um boato de que aquela irmã arranjou namorado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@229 fala id=4611 locutor=香織 alinh=id
+JP: いちゃもんを付けに来たというわけさ
+EN: Kaori「So here I am, ready to pick a fight.」
+ES: 「Así que aquí estoy, lista para provocar una pelea.」
+PT: Então vim botar defeito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@230 narracao alinh=seq
+JP: 悪意たっぷりに紡がれた言葉に、妙な引っかかりを覚える。
+EN: I caught on to something unusual hidden within＿those spiteful words.
+PT: As palavras, ditas com toda a malícia, me deixaram com uma estranha impressão.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@231 narracao alinh=seq
+JP: ……この人……。
+EN: ...This woman...
+ES: ...Esta mujer...
+PT: ......Essa mulher...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@233 fala id=6811 locutor=沙織 alinh=id
+JP: …………
+EN: Saori「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@235 fala id=6812 locutor=沙織 alinh=id
+JP: ……面白いですわ
+EN: Saori「...How interesting.」
+ES: 「...Qué interesante.」
+PT: ......Interessante.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@236 fala id=6813 locutor=沙織 alinh=id
+JP: どんなやり方で邪魔をしようとしているのか知りませんが――
+EN: Saori「I don't know how you intend to intrude in our＿affairs...」
+PT: Não sei de que jeito pretende atrapalhar, mas—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@242 fala id=6814 locutor=沙織 alinh=id
+JP: 負けるつもりはありません
+EN: Saori「But I don't plan on losing.」
+ES: 「Pero no pienso perder.」
+PT: não pretendo perder.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@248 fala id=4612 locutor=香織 alinh=id
+JP: ほう
+EN: Kaori「Huh.」
+ES: 「Huh.」
+PT: Oh.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@250 fala id=4613 locutor=香織 alinh=id
+JP: 言うようになったじゃないか、あの泣き虫が
+EN: Kaori「The crybaby I once knew has learned to say what＿she means.」
+PT: Agora fala grosso, hein, aquela chorona.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@256 fala id=6815 locutor=沙織 alinh=id
+JP: 自信がありますから
+EN: Saori「I have confidence, after all.」
+ES: 「Tengo confianza, después de todo.」
+PT: Porque eu tenho confiança.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@262 fala id=6816 locutor=沙織 alinh=id
+JP: 姉さんが何を企んでいたところで、わたしたちの仲をどうにかするなんて、できませんもの
+EN: Saori「Whatever you have planned, you won't be able to＿destroy our bond.」
+PT: Seja lá o que você esteja tramando, não vai conseguir fazer nada com a nossa relação.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@263 fala id=6094 locutor=京介 alinh=id
+JP: ――よく言った
+EN: Kyousuke「Well said.」
+ES: 「Bien dicho.」
+PT: —Muito bem dito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@270 narracao alinh=seq
+JP: 俺は沙織の背を叩く。
+EN: I pat Saori on the back.
+ES: Le doy una palmada en la espalda a Saori.
+PT: Dei um tapinha nas costas da Saori.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@271 fala id=6095 locutor=京介 alinh=id
+JP: 妹の幸せを邪魔するようなやつに、負けるわけにゃいかんよな
+EN: Kyousuke「How can we lose to someone who wants to intrude＿upon their little sister's happiness?」
+PT: Não dá pra perder pra alguém que atrapalha a felicidade da irmã, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@272 fala id=6817 locutor=沙織 alinh=id
+JP: 京介さん……はいっ！
+EN: Saori「Kyosuke-san... Yes!」
+ES: 「Kyosuke-san... Sí!」
+PT: Kyousuke-san... sim!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@278 fala id=4614 locutor=香織 alinh=id
+JP: ――やれやれ、すっかり悪役だ
+EN: Kaori「Good grief, it's like I'm playing the part of a villain＿now.」
+PT: —Puxa, virei a vilã de vez.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@284 fala id=4615 locutor=香織 alinh=id
+JP: まあ、好きにすればいい。お互いにな
+EN: Kaori「Well, do as you please. I know I will.」
+ES: 「Bueno, hagan lo que les plazca. Yo sé que lo haré.」
+PT: Bom, façam como quiserem. Os dois lados.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@285 fala id=6818 locutor=沙織 alinh=id
+JP: そうさせてもらいますわ
+EN: Saori「I will too.」
+ES: 「Yo también lo haré.」
+PT: É o que vou fazer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@286 narracao alinh=seq
+JP: 香織は不敵な笑顔で。
+EN: Facing the fearless smile of Kaori's.
+ES: Frente a la sonrisa sin miedo de Kaori,
+PT: A Kaori, com um sorriso desafiador.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@287 narracao alinh=seq
+JP: 沙織は唇を噛みしめて。
+EN: Saori bit her lips.
+ES: Saori apretó sus labios.
+PT: A Saori, mordendo os lábios.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@288 narracao alinh=seq
+JP: 姉妹の視線が火花を散らす。
+EN: There are sparks flying between the glares of these＿sisters.
+PT: Os olhares das irmãs soltam faíscas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@292 narracao alinh=seq
+JP: やがて香織は、しなやかな仕草でバイクにまたがり、エンジンをかける。
+EN: Before long, Kaori got on her bike again, and＿started the engine.
+PT: Por fim, a Kaori montou na moto com um movimento ágil e deu a partida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@295 fala id=4616 locutor=香織 alinh=id
+JP: ――今日のところは帰るよ。じゃあな
+EN: Kaori「I'm gonna go home for today. See ya.」
+ES: 「Me voy a casa por hoy. Nos vemos.」
+PT: —Por hoje eu vou embora. Até mais.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@301 fala id=6819 locutor=沙織 alinh=id
+JP: わたしたちも行きましょう、京介さん
+EN: Saori「Let us make a move as well, Kyousuke-san.」
+ES: 「Nosotras también nos marcharemos, Kyousuke-san.」
+PT: Vamos também, Kyousuke-san.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@303 fala id=6820 locutor=沙織 alinh=id
+JP: どこかのおばかさんのせいで、人が集まってきちゃいましたわ
+EN: Saori「We've been attracting the attention of everyone＿around us, thanks to a certain idiot coming out＿from nowhere.」
+PT: Por culpa de uma certa bobona, juntou gente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@304 fala id=6096 locutor=京介 alinh=id
+JP: あ、ああ
+EN: Kyousuke「Y-Yeah.」
+ES: 「Y-Sí.」
+PT: A-ah, vamos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@308 narracao alinh=seq
+JP: ほんっと、姉ちゃんのことが嫌いなんだなこいつ。
+EN: She really hates her sister.
+ES: Realmente odia a su hermana.
+PT: Ela detesta mesmo a irmã, essa garota.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@309 narracao alinh=seq
+JP: その気持ちはわからなくもないが――
+EN: I can't say I don't understand her, but...
+ES: No puedo decir que no la entiendo, pero...
+PT: Até entendo o sentimento, mas—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@310 narracao alinh=seq
+JP: キツい妹を持つ兄貴としては、いちいち胸が痛いよ。
+EN: As a big brother with a hateful little sister, it＿definitely struck a chord within me.
+PT: como irmão de uma irmã difícil, cada coisa dessas me dói no peito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@317 narracao alinh=seq
+JP: 俺を置き去りにする勢いで、沙織はどんどんと歩いて行く。
+EN: As if she's trying to leave me behind, Saori walked＿off in a hurry.
+PT: Com um ímpeto de quem ia me deixar pra trás, a Saori seguiu andando.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@318 narracao alinh=seq
+JP: その背に声がかけられた。
+EN: And at that moment, someone called out to her.
+ES: Y en ese momento, alguien le llamó.
+PT: Alguém chamou por ela, às suas costas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@319 fala id=4617 locutor=香織 alinh=id
+JP: ああ――そうだ、言い忘れていた
+EN: Kaori「Oh, that's right, I forgot to tell you.」
+ES: 「Oh, es cierto, olvidé decirte.」
+PT: Ah — é, esqueci de dizer.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@321 fala id=4618 locutor=香織 alinh=id
+JP: ――ただいま、沙織
+EN: Kaori「...I'm home, Saori.」
+ES: 「...Ya llegué, Saori.」
+PT: —Cheguei, Saori.
+NT: ただいま (resposta tardia ao おかえりなさい de @122) → 'Cheguei'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
