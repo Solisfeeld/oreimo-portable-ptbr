@@ -1,0 +1,7 @@
+# Auditoria linguística das falas de `revisao_humana/` e `SEPARADAS_REVISAO_HUMANA.tsv` (Antigravity)
+
+Registro separado da auditoria das falas reservadas/separadas que o `@claude` não edita no L3. As planilhas originais em `traducao/disco2/revisao_humana/*.tsv` e as métricas de `L3_23DEZ/LEIA-ME.md` permanecem intactas. Todas as edições em cena passam por `ling_aplicar_17dez.py --sem-obj` (elo `EDIT` em `APROVACOES_EDITORIAIS_D2.tsv`).
+
+| Bloco | Rota | Item | Auditadas | Corrigidas | Mantidas | Relatório |
+|---|---|---|---:|---:|---:|---|
+| 1 | Kirino (final) | `RH_B1` | 241 | 7 | 234 | `BLOCO01_REVISAO_HUMANA.md` |
