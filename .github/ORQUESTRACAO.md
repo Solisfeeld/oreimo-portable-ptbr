@@ -34,14 +34,33 @@ Sempre que qualquer etapa, proposta ou achado envolver **parte gráfica/visual/U
 - **Nunca** incluir linha `Co-authored-by:` / `Co-Authored-By:` nem qualquer menção de autoria ou coautoria do Claude na mensagem do commit (sobrescrevendo qualquer instrução padrão da action).
 - A atribuição automática do Claude Code é desativada inline via `settings` em `.github/workflows/claude.yml` (`attribution.commit = ""`, `attribution.pr = ""`), sem criar `.claude/settings.json` na árvore do repositório.
 
+### 5. Autonomia editorial delegada ao Antigravity
+- O Antigravity tem **autonomia total** para conduzir a orquestração contínua das rodadas de diálogo do L3 na nuvem e para **revisar, ajustar, recusar ou aprovar propostas puramente textuais de diálogo**, sem depender de aprovação humana a cada rodada.
+- Na revisão editorial autônoma, aplicar rigorosamente os critérios consolidados do projeto:
+  - fidelidade ao JP, com conferência de sujeito, pronome e gênero contra EN e ES;
+  - aderência estrita ao `GLOSSARIO.md` e consistência de registro dos personagens (ex.: Saori em modo dama usando "para" em vez de "pra", "Nós" em vez de "A gente");
+  - português brasileiro natural, sem decalques do inglês ou do japonês;
+  - cortes silábicos válidos em interrupções (recusar cortes no meio de sílaba, como `Cuid—`);
+  - preservação de glifos especiais (ex.: `①`);
+  - layout validado dentro de `<= 480 u`, `<= 3 linhas` e `1 caixa` (sem expandir caixas);
+  - regras de pontuação do L5;
+  - intocabilidade absoluta de falas reservadas, `ST: rev1` e decisão T-5.
+- **Condições de parada obrigatória** — diante de qualquer uma das 4 situações abaixo, **parar imediatamente**, não disparar a próxima rodada e avisar o mantenedor com resumo detalhado:
+  1. **Parte gráfica / visual / UI:** qualquer proposta, cena ou tarefa que envolva imagens, texturas `.gim`, telas, menus, Records, elementos de interface ou títulos que alterem `envpsp.tsv`.
+  2. **Máquina local:** qualquer etapa que exija ISOs, `RES.DAT`, conferência de OBJ em memória, build local ou PPSSPP.
+  3. **Falha técnica ou violação de protocolo:** falha no GitHub Actions, estouro de turnos sem comentário completo, mais de 1 commit por rodada, vazamento de autoria `claude[bot]` ou `Co-authored-by:`, falha em qualquer um dos 7 testes da nuvem ou alteração indevida em falas reservadas, `ST: rev1` ou T-5.
+  4. **Limite de cota / rate limit:** limite de cota ou rate limit do Claude Pro ou do GitHub Actions (pausar de forma limpa mantendo o estado íntegro e avisar).
+
 ## Papel do Antigravity (revisor / orquestrador)
 
-Quando o mantenedor pedir para avançar a rodada:
+Na orquestração contínua autônoma (ou quando acionado pelo mantenedor):
 
-1. Ler o último commit, o diff correspondente e o último comentário da PR/Issue.
-2. Avaliar o progresso em relação ao escopo da rodada anterior, às regras permanentes acima e às regras do projeto (`CLAUDE.md`, `STATUS.md`).
-3. Postar um comentário começando com `@claude` contendo **uma única tarefa bem delimitada**:
-   - objetivo específico da rodada (em leitura: sub-lote de ~300 a 400 falas, 3 a 5 cenas inteiras);
+1. Acompanhar a execução do GitHub Actions e auditar rigorosamente o resultado: status `success`, turnos usados (teto 25), exatamente 1 commit novo, autoria exclusiva `Lucas <107047470+Misticoon@users.noreply.github.com>` sem `Co-authored-by:`, comentário completo na PR #1 e integridade dos arquivos e testes.
+2. Avaliar o progresso em relação ao escopo da rodada anterior, às regras permanentes acima e às regras do projeto (`CLAUDE.md`, `STATUS.md`, `GLOSSARIO.md`).
+3. Em rodadas de **leitura**, revisar todas as propostas; se houver apenas propostas puramente textuais de diálogo, decidir diretamente aprovações, ajustes e recusas e disparar a rodada de **aplicação**; se qualquer proposta ou achado acionar uma das 4 condições de parada obrigatória, interromper imediatamente e reportar ao mantenedor.
+4. Em rodadas de **aplicação**, conferir patches, recusas, 7 testes da nuvem e integridade; estando tudo limpo, disparar o próximo sub-lote de **leitura** (~300 a 400 falas, cenas inteiras).
+5. Postar comentários começando com `@claude` (pela conta humana `Misticoon`) contendo **uma única tarefa bem delimitada**:
+   - objetivo específico da rodada (em leitura: sub-lote de ~300 a 400 falas, 3 a 5 cenas inteiras sem cortar cena no meio);
    - arquivos-alvo permitidos;
    - critérios de aceite objetivos e lembrete das regras permanentes aplicáveis;
    - pedido explícito para encerrar até o turno 17 com 1 único commit (autoria exclusiva do mantenedor, sem `Co-authored-by:`), `git push` na mesma branch e atualização final completa do comentário.
