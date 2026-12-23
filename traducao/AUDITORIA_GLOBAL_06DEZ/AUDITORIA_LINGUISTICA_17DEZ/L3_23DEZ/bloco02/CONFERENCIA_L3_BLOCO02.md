@@ -1,6 +1,6 @@
 # L3, bloco 2: rota Kuroneko (`_CKUR_0000A` a `_CKUR_0025E`) — 23/12/2026
 
-**Estado: PROPOSTAS, aguardando aprovação do Mike. Nada aplicado às cenas.**
+**Estado: 27 propostas APROVADAS pelo Mike e APLICADAS ao fonte em 23/12 (item `L3_B2`); o título também no `envpsp.tsv` do D2. ST sem mudança. OBJ em memória e jogo: pendentes.**
 
 * Lidas: 1254 falas (EN em todas; ES em 768, as outras 486 não têm ES no arquivo) + os títulos das cenas.
 * Propostas: 27 (1 grave, 6 médias, 19 leves, 1 título).

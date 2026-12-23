@@ -1354,3 +1354,7 @@ intocada. **Próximo: L2** (leitura JP × PT de 1.901 falas do D2, 1.862 em BKIR
 - Bloco 1: 43 unidades aplicadas ao fonte (item `L3_B1`), 2 títulos também no envpsp do D2 (5193, 5197). Testes da nuvem OK; nada visto no jogo.
 - Bloco 2 (rota Kuroneko, 1.254 falas) lido: 27 propostas (1 grave, 6 médias, 19 leves, 1 título com envpsp 5265), 213 falas separadas. Nada aplicado.
 - Próximo: decisão do Mike sobre o bloco 2; depois, bloco 3 (Saori, 1.117 falas). Para o bloco 8: `_FAYA_0002A`@170 tem o mesmo caso das L3-04 e L3-47.
+
+### 23/12 — L3: bloco 2 aplicado; parado antes do bloco 3
+- Bloco 2: 27 unidades aplicadas ao fonte (item `L3_B2`), 1 título também no envpsp do D2 (5265). Testes da nuvem OK; nada visto no jogo.
+- O Mike aprovou só o bloco 2: o bloco 3 (Saori, `_DSAO_0000A` a `_DSAO_0016A`, 1.117 falas) só começa com autorização.

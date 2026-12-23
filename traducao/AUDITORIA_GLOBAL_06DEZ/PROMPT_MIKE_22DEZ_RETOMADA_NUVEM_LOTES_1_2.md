@@ -180,3 +180,9 @@ Lembrete: execuções Python síncronas com timeout curto e nenhum processo ativ
 Aprovar e ler bloco 2
 
 (Resposta à pergunta: "Aprova as 43 propostas do bloco 1 (com os 2 títulos no `envpsp.tsv` do Disco 2), para eu aplicar ao fonte, testar, enviar e seguir para a leitura do bloco 2 (Kuroneko, 1.254 falas)?")
+
+## O. "Aprovar só bloco 2" (23/12/2026, texto integral)
+
+Aprovar só bloco 2
+
+(Resposta à pergunta: "Aprova as 27 propostas do bloco 2 (com o título também no `envpsp.tsv` do Disco 2), para eu aplicar ao fonte, testar, enviar e seguir para a leitura do bloco 3 (Saori, 1.117 falas)?" A leitura do bloco 3 não foi autorizada nesta resposta.)
