@@ -1,6 +1,6 @@
 # L3, bloco 3, parte 1: rota Saori (`_DSAO_0000A` a `_DSAO_0008A`) — 23/12/2026
 
-**Estado: leitura concluída; 14 propostas AGUARDANDO aprovação do Mike. Nada foi aplicado às cenas nem ao `envpsp.tsv`. Parte 2 (`_DSAO_0009A` a `_DSAO_0016A`) pendente.**
+**Estado: 14 propostas APROVADAS pelo Mike e APLICADAS ao fonte do D2 em 23/12 (item `L3_B3_P1`; `--sem-obj`; OBJ em memória pendente na etapa local). Ajustes expressos: L3-73 com "quando lembro que" e L3-77 com "para"; L3-84 com "..." final. Nada no `envpsp.tsv`. Parte 2 (`_DSAO_0009A` a `_DSAO_0016A`) pendente.**
 
 * Lidas: 555 falas L3 (EN em todas; ES onde o arquivo tem) + 9 títulos. Fora da leitura e intocadas: as 9 reservadas G2/G3 de `_DSAO_0008A` (@38, 139, 152, 153, 167, 168, 169, 171, 173) e 5 falas já lidas na etapa do T-5 (`_DSAO_0004A`@139, `_DSAO_0005A`@66, `_DSAO_0007A`@91, `_DSAO_0008A`@18 e @155; a @171 do T-5 é uma das 9 reservadas).
 * Propostas: 14 (2 graves, 4 médias, 8 leves), L3-71 a L3-84. Nenhuma de título; nenhuma toca o `envpsp.tsv`.
@@ -27,8 +27,8 @@
 - JP: 気が回らなかった自分を呪いつつ、しかしこれが初めてのデートと思えば、胸が高鳴りもする。
 - EN: I berated myself for not getting around to thinking＿about it, but when I thought about how this would＿be our first date, my heart started racing.
 - Atual: Amaldiçoando a mim mesmo por não ter pensado nisso, mas pensando que este é o primeiro encontro, o meu coração também dispara.
-- Proposta: **Me amaldiçoo por não ter pensado nisso, mas, quando penso que este é o primeiro encontro, o meu coração também dispara.**
-- Layout: 1>1 cx; 3 lin; 436 | Me amaldiçoo por não ter pensado nisso, mas, / quando penso que este é o primeiro encontro, / o meu coração também dispara.
+- Proposta: **Me amaldiçoo por não ter pensado nisso, mas, quando lembro que este é o primeiro encontro, o meu coração também dispara.**
+- Layout: 1>1 cx; 3 lin; 436 | Me amaldiçoo por não ter pensado nisso, mas, / quando lembro que este é o primeiro encontro, / o meu coração também dispara.
 - Motivo: A frase vigente começa com gerúndio solto ("Amaldiçoando a mim mesmo...") e fica sem verbo principal ligado ao sujeito; o JP é 「呪いつつ、しかし…と思えば、胸が高鳴りもする」: duas ações simultâneas do Kyousuke, no presente da narração.
 
 **L3-74** · MÉDIA · `_DSAO_0002A`@18 · 沙織
@@ -59,8 +59,8 @@
 - JP: い、今更なのですが……
 - EN: Saori「I-It may be a bit too late for this, but...」
 - Atual: A-a esta altura, mas...
-- Proposta: **J-já é tarde pra dizer isso, mas...**
-- Layout: 1>1 cx; 1 lin; 303 | J-já é tarde pra dizer isso, mas...
+- Proposta: **J-já é tarde para dizer isso, mas...**
+- Layout: 1>1 cx; 1 lin; 303 | J-já é tarde para dizer isso, mas...
 - Motivo: 「今更なのですが」 = "já é tarde pra isso, mas". "A esta altura, mas..." fica sem sentido completo.
 
 **L3-78** · LEVE · `_DSAO_0003T`@112 · narração

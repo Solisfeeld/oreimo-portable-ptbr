@@ -78,3 +78,8 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 - 27 unidades do D2 (26 falas e 1 título), ST sem mudança; 0 recusadas; backup `PF/_HISTORICO/LING_L3_B2_22DEZ/` (data fixa do aplicador).
 - O título também no `envpsp.tsv` do D2 (token 5265; registro `APROVACOES_EDITORIAIS_D2_INTERFACE.tsv`; backup `PF/_HISTORICO/L3_B2_TITULO_ENVPSP_D2_23DEZ/`).
 - Testes da nuvem OK; OBJ em memória pendente na etapa local.
+
+## L3, bloco 3, parte 1 (aprovado pelo Mike em 23/12; item `L3_B3_P1`)
+- 14 falas do D2 em 7 cenas `_DSAO` (L3-71 a L3-84), ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B3_P1_22DEZ/` (data fixa do aplicador). Entrada: `entradas_22dez/L3_B3_P1.tsv`.
+- Ajustes aprovados: L3-73 "quando lembro que"; L3-77 "para"; L3-84 termina em "...". Nenhum título; `envpsp.tsv` intocado. OBJ em memória pendente na etapa local.
+- Testes da nuvem OK (parciais, quebra 73.916/73.916, área segura 37.166/37.166, pontuação, `verificar.py` D1/D2 com 0 problemas).
