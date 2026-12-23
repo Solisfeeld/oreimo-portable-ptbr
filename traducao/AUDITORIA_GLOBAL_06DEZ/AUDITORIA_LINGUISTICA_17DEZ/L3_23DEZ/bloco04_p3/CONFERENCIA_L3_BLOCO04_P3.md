@@ -1,6 +1,6 @@
 # L3, bloco 4, parte 3: rota Saori (`_DSAO_0028A` a `_DSAO_0031A`) — 23/12/2026
 
-**Estado: 12 propostas (L3-137 a L3-148) aguardando aprovação; NADA aplicado às cenas.** Parte 4 pendente.
+**Estado: 12 propostas (L3-137 a L3-148) APROVADAS (autonomia editorial) e APLICADAS ao fonte em 23/12 (item `L3_B4_P3`); ajuste expresso em L3-148: "Poderia continuar... de onde paramos da outra vez?" (1 cx, 1 lin, 476 u); OBJ em memória pendente na etapa local.** Parte 4 pendente.
 
 * Lidas: 278 falas L3 (EN em todas; ES onde o arquivo tem) + 4 títulos = 282 registros em `COBERTURA_L3_BLOCO04_P3.tsv`. Cenas: 0028A 37, 0029A 40, 0030A 89, 0031A 112.
 * Fora da leitura e intocadas: 16 reservadas de `_DSAO_0031A` (@70, 71, 73, 78, 82, 100, 105, 106, 107, 108, 165, 171, 172, 173, 213, 223; @223 também T-5); T-5 fora das reservadas: `_DSAO_0029A`@114 e `_DSAO_0030A`@119.
@@ -102,7 +102,7 @@
 - JP: この前の続き……してくださいますか？
 - EN: Saori「Could we continue... where we left off?」
 - Atual: Você... continua o que começamos da outra vez?
-- Proposta: **Poderia continuar... o que fizemos da outra vez?**
+- Proposta: **Poderia continuar... de onde paramos da outra vez?**
 - Layout: 1>1 cx; 1 lin; 445
 - Motivo: 「してくださいますか」 é pedido cortês da Saori (modo dama). "Você... continua" é afirmação sem o pedido; "Poderia" restaura a cortesia.
 

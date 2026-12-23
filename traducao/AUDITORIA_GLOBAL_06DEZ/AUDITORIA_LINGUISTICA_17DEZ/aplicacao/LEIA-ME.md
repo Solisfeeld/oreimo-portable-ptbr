@@ -95,3 +95,7 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 ## L3, bloco 4, parte 2 (aprovado por autonomia editorial em 23/12; item `L3_B4_P2`)
 - 16 falas do D2 em 7 cenas `_DSAO` (L3-121 a L3-136), ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B4_P2_22DEZ/`. Entrada: `entradas_22dez/L3_B4_P2.tsv`.
 - Layout: L3-121 1 cx, larg. 478; L3-131 1 cx, larg. 472 com aspas preservadas; L3-132 mantém `......` e `...`. Nenhum título; `envpsp.tsv` intocado. T-5 de `_DSAO_0027A` (@178, @183) intocadas. OBJ em memória pendente na etapa local; partes 3 e 4 pendentes.
+
+## L3, bloco 4, parte 3 (aprovado por autonomia editorial em 23/12; item `L3_B4_P3`)
+- 12 falas do D2 em 4 cenas `_DSAO` (L3-137 a L3-148), ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B4_P3_22DEZ/`. Entrada: `entradas_22dez/L3_B4_P3.tsv`.
+- Ajuste expresso: L3-148 "Poderia continuar... de onde paramos da outra vez?" (1 cx, larg. 476). L3-140/L3-142 (par casado, travessões do L5) e L3-143 (`......` e ponto final) preservados. 16 reservadas de `_DSAO_0031A` e T-5 (`_DSAO_0029A`@114, `_DSAO_0030A`@119) intocadas. Nenhum título; `envpsp.tsv` intocado. OBJ em memória pendente na etapa local; parte 4 pendente.
