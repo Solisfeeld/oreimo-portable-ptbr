@@ -1,6 +1,6 @@
 # L3, bloco 10, parte 2: rota Sena (`_GSEN_0008A` a `_GSEN_0012A`) — 23/12/2026
 
-**Estado: 28 propostas (L3-793 a L3-820) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas.**
+**Estado: 28 propostas (L3-793 a L3-820) APROVADAS (autonomia editorial; a L3-801 e a L3-805 com ajuste) e APLICADAS ao fonte em 23/12 (item `L3_B10_P2`, `--sem-obj`; 0 recusadas). OBJ em memória pendente na etapa local.**
 
 * Cobertura: 325 falas L3 + 5 títulos = 330 registros. Cenas: 0008A 51, 0009T 62, 0010A 38, 0011A 116, 0012A 58. O `COBERTURA_L3_BLOCO10_P2.tsv` tem 368 linhas: os 330 registros e mais 38 linhas "EXCLUÍDA" (26 reservadas do MAPA_L3 e 17 T-5, com 5 nas duas listas).
 * **Alcance real da leitura:** 324 falas foram lidas contra JP, EN e ES (onde há). A 325ª, `_GSEN_0009T`@184, conta nas falas L3 do `MAPA_L3.tsv`, mas está no `revisao_humana/`: ficou "SEPARADA", sem avaliação do texto. As reservadas também não foram avaliadas, só identificadas pelo script.
@@ -13,9 +13,9 @@
 * Títulos: os 5 são iguais no `envpsp.tsv` (tokens 5969, 5973, 5977, 5981, 5985); nenhuma proposta.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item novo. Não há avisos de interface nestas cenas.
 * Layout: cada proposta medida com `construir.layout` (mesmo número de caixas do PT vigente, até 3 linhas por caixa, até 480 u; maior: 480). Todas em 1 caixa, menos a L3-794, que já ocupa 2 no PT vigente e continua em 2. O medidor reproduziu 25 dos 25 valores registrados na parte 1 do bloco 10.
-* `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, porque esta rodada não altera cenas.
+* Na rodada de leitura, `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, porque ela não alterava cenas; foram rodados na aplicação.
 
-Decidir em conjunto: L3-795 + L3-796 (fim de uma fala e começo da outra), L3-804 + L3-809 (雑用) e L3-805 + L3-806 (a Sena fala com o Makabe).
+Decididas em conjunto e aprovadas: L3-795 + L3-796 (fim de uma fala e começo da outra), L3-804 + L3-809 (雑用) e L3-805 + L3-806 (a Sena fala com o Makabe).
 
 **"Mano" (norma da parte 1):** a única ocorrência nestas cenas é a `_GSEN_0012A`@114, que é T-5 e ficou intocada. Pela norma, a Sena chama o irmão de "Onii-chan"; a troca exige autorização expressa. Nas demais falas lidas, "o meu irmão" em 3ª pessoa segue a norma.
 
@@ -115,6 +115,7 @@ Lidos e mantidos de propósito:
 - EN: Sena「You're... right. If it's possible, I want to give it a try, but...」
 - Atual: É... quero. O máximo que der, eu mesma.
 - Proposta: **É... quero. Eu mesma quero fazer tudo o que der.**
+- **Aplicado com ajuste (decisão editorial de 23/12): "É... sim. Eu mesma quero fazer tudo o que der."** Layout: 1 cx; 1 lin; 432. Motivo do ajuste: evita a repetição imediata "quero. Eu mesma quero" e reflete melhor そう……ですね。. O layout e o motivo abaixo são os da proposta original.
 - Layout: 1>1 cx; 1 lin; 453
 - Motivo: "O máximo que der, eu mesma." fica sem verbo; o JP é frase completa (自分で取り組みたいです).
 
@@ -151,6 +152,7 @@ Lidos e mantidos de propósito:
 - EN: Sena「You already have the important role of becoming my model.」
 - Atual: O Makabe-senpai tem o papel importante de modelo, oras.
 - Proposta: **Você tem o papel importante de modelo, Makabe-senpai, oras.**
+- **Aplicado com ajuste (decisão editorial de 23/12): "Makabe-senpai, você tem o papel importante de modelo, oras."** Layout: 1 cx; 2 lin; 422. Motivo do ajuste: o vocativo na abertura evita duas vírgulas acumuladas no fecho. O layout e o motivo abaixo são os da proposta original.
 - Layout: 1>1 cx; 2 lin; 385 | Você tem o papel importante de modelo, / Makabe-senpai, oras.
 - Motivo: A Sena responde à pergunta do próprio Makabe (@137); EN "You already have the important role". Vocativo + 2ª pessoa, critério de L3-776, aprovada. Par com a @141.
 
