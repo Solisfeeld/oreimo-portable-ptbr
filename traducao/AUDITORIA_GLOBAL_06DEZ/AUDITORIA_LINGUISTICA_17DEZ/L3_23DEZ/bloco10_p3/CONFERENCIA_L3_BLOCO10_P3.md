@@ -1,6 +1,6 @@
 # L3, bloco 10, parte 3: rota Sena (`_GSEN_0013T` a `_GSEN_0016A`) — 23/12/2026
 
-**Estado: 28 propostas (L3-821 a L3-848) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas. Com esta parte, a leitura do bloco 10 está completa.**
+**Estado: 28 propostas (L3-821 a L3-848) APROVADAS (autonomia editorial, sem ajuste) e APLICADAS ao fonte em 23/12 (item `L3_B10_P3`, `--sem-obj`; 0 recusadas). BLOCO 10 ENCERRADO NO FONTE (25 + 28 + 28 = 81 unidades). OBJ em memória pendente na etapa local.**
 
 * Cobertura: 240 falas L3 + 4 títulos = 244 registros. Cenas: 0013T 63, 0014G 15, 0015A 55, 0016A 107. O `COBERTURA_L3_BLOCO10_P3.tsv` tem 277 linhas: os 244 registros e mais 33 linhas "EXCLUÍDA" (18 reservadas do MAPA_L3 e 18 T-5, com 3 nas duas listas).
 * **Alcance real da leitura:** as 240 falas foram lidas contra JP, EN e ES (onde há). As 18 reservadas apareceram na extração das cenas, mas o texto delas não foi avaliado.
@@ -12,15 +12,17 @@
 * Títulos: os 4 são iguais no `envpsp.tsv` (tokens 5989, 5993, 5997, 6001); nenhuma proposta. O `_GSEN_0014G`@1 está no `revisao_humana/`: só foi comparado, sem avaliação do texto.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item novo. Não há avisos de interface nestas cenas.
 * Layout: cada proposta medida com `construir.layout` (mesmo número de caixas do PT vigente, até 3 linhas, até 480 u; maior: 480). O medidor reproduziu 28 dos 28 valores registrados na parte 2 do bloco 10.
-* Simulação em cópia temporária, fora do repositório: o aplicador oficial (`--sem-obj`) aceitou as 28, com 0 recusadas; com elas aplicadas, `teste_pontuacao_travessao_reticencias.py`, `teste_area_segura_caixas.py`, `teste_quebra.py` e `verificar.py --disco 2` passaram. `testes_parciais_nuvem_22dez.py` e `verificar.py --disco 1` ficam para a rodada de aplicação.
+* Na rodada de leitura, simulação em cópia temporária, fora do repositório: o aplicador oficial (`--sem-obj`) aceitou as 28, com 0 recusadas; com elas aplicadas, `teste_pontuacao_travessao_reticencias.py`, `teste_area_segura_caixas.py`, `teste_quebra.py` e `verificar.py --disco 2` passaram. Os 6 testes da nuvem foram rodados na aplicação, antes do commit.
 
-## Decidir em conjunto
+## Decididas em conjunto e aprovadas
 
-* **"Mano" → "Onii-chan": L3-833, L3-834, L3-835, L3-840, L3-843 e L3-845.** São as 6 falas de `_GSEN_0016A` em que a Sena chama o irmão de "mano". O texto atual não é descuido: a `NT:` delas registra uma alteração editorial da importação A6 ("F13 M2, troca condicionada"). A proposta segue o `GLOSSARIO.md` (§4) e a norma da parte 1, posterior.
-* Se aprovadas, a Sena ainda dirá "mano" em `_GSEN_0012A`@114 (T-5), `_GSEN_0017T`@17 e `_GSEN_0025A`@211, @214, @221, @222, @224, @238, @260 e @282, fora deste recorte.
+* **"Mano" → "Onii-chan": L3-833, L3-834, L3-835, L3-840, L3-843 e L3-845.** São as 6 falas de `_GSEN_0016A` em que a Sena chama o irmão de "mano". O texto atual não é descuido: a `NT:` delas registra uma alteração editorial da importação A6 ("F13 M2, troca condicionada"). A troca aprovada segue o `GLOSSARIO.md` (§4) e a norma da parte 1, posterior.
+* Com a aplicação, a Sena ainda diz "mano" em `_GSEN_0012A`@114 (T-5), `_GSEN_0017T`@17 e `_GSEN_0025A`@211, @214, @221, @222, @224, @238, @260 e @282, fora deste recorte.
 * O Akagi chama a si mesmo de "maninho" em `_GSEN_0016A`@46 e @118 (separada e reservada), `_GSEN_0024A`@201 e `_GSEN_0025A`@192. Só registrado.
 
 ## Separadas com possível correção (decisão humana)
+
+Intocadas nesta aplicação; ficam para a auditoria do `revisao_humana/` do bloco 10 (`RH_B10`).
 
 * `_GSEN_0013T`@84: "uma garota da minha idade" é decalque de 年頃の女の子.
 * `_GSEN_0014G`@39: "Se for comigo, tô dentro... de novo." não corresponde a 俺で良ければ、また……な.
