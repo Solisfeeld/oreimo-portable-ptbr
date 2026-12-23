@@ -68,3 +68,8 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 ## L5, lotes H e I (aprovados pelo Mike em 23/12; itens `L5_H`, `L5_I`)
 - Travessão duplo → "—": 203 falas (186 + 17; D2 188, D1 15), só o traço (e a quebra ＿ em 2 falas), ST sem mudança; 0 recusadas; backups `PF/_HISTORICO/LING_L5_{H,I}_22DEZ/` (data fixa do aplicador).
 - `_KIFK_0022A`@95, as 56 falas com traço longo no JP, os 12 prolongamentos e as 29 reservadas ficaram como estavam.
+
+## L3, bloco 1 (aprovado pelo Mike em 23/12; item `L3_B1`)
+- 43 unidades do D2 (41 falas e 2 títulos), ST sem mudança; 0 recusadas; backup `PF/_HISTORICO/LING_L3_B1_22DEZ/` (data fixa do aplicador).
+- Os 2 títulos também no `envpsp.tsv` do D2 (tokens 5193 e 5197; registro `APROVACOES_EDITORIAIS_D2_INTERFACE.tsv`; backup `PF/_HISTORICO/L3_B1_TITULOS_ENVPSP_D2_23DEZ/`).
+- Testes da nuvem OK; OBJ em memória pendente na etapa local.

@@ -1349,3 +1349,8 @@ intocada. **Próximo: L2** (leitura JP × PT de 1.901 falas do D2, 1.862 em BKIR
 - 15.338 falas do D2 em 15 blocos por rota: `AUDITORIA_LINGUISTICA_17DEZ/L3_23DEZ/` (`LEIA-ME.md`, `MAPA_L3.tsv`).
 - Bloco 1 (fim da rota Kirino, 832 falas) lido: 43 propostas (8 médias, 33 leves, 2 títulos com envpsp), 61 falas separadas. Nada aplicado.
 - Próximo: decisão do Mike sobre o bloco 1; depois, bloco 2 (Kuroneko, 1.254 falas).
+
+### 23/12 — L3: bloco 1 aplicado, bloco 2 lido
+- Bloco 1: 43 unidades aplicadas ao fonte (item `L3_B1`), 2 títulos também no envpsp do D2 (5193, 5197). Testes da nuvem OK; nada visto no jogo.
+- Bloco 2 (rota Kuroneko, 1.254 falas) lido: 27 propostas (1 grave, 6 médias, 19 leves, 1 título com envpsp 5265), 213 falas separadas. Nada aplicado.
+- Próximo: decisão do Mike sobre o bloco 2; depois, bloco 3 (Saori, 1.117 falas). Para o bloco 8: `_FAYA_0002A`@170 tem o mesmo caso das L3-04 e L3-47.

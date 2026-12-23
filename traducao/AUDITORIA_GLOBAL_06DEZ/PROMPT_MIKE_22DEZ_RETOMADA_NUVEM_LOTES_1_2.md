@@ -174,3 +174,9 @@ Pode começar o L3 na nuvem (somente leitura e propostas, sem aplicar nada às c
 5. Já entregue o mapa das rotas e a leitura completa do bloco 1 neste mesmo turno.
 
 Lembrete: execuções Python síncronas com timeout curto e nenhum processo ativo no fim do turno.
+
+## N. "Aprovar e ler bloco 2" (23/12/2026, texto integral)
+
+Aprovar e ler bloco 2
+
+(Resposta à pergunta: "Aprova as 43 propostas do bloco 1 (com os 2 títulos no `envpsp.tsv` do Disco 2), para eu aplicar ao fonte, testar, enviar e seguir para a leitura do bloco 2 (Kuroneko, 1.254 falas)?")

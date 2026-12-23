@@ -1,6 +1,6 @@
 # L3, bloco 1: fim da rota Kirino (`_BKIR_0026A` a `_0040B` e 1 fala de `_BKIR_0006A`) — 23/12/2026
 
-**Estado: PROPOSTAS, aguardando aprovação do Mike. Nada aplicado às cenas.**
+**Estado: 43 propostas APROVADAS pelo Mike e APLICADAS ao fonte em 23/12 (item `L3_B1`); os 2 títulos também no `envpsp.tsv` do D2. ST sem mudança. OBJ em memória e jogo: pendentes.**
 
 * Lidas: 832 falas (EN em todas; ES em 596, as demais não têm ES no arquivo) + os títulos das cenas.
 * Propostas: 43 (8 médias, 33 leves, 2 títulos). Nenhum erro grave.
