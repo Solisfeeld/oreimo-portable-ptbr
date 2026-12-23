@@ -5,3 +5,4 @@ Registro separado da auditoria das falas reservadas/separadas que o `@claude` n√
 | Bloco | Rota | Item | Auditadas | Corrigidas | Mantidas | Relat√≥rio |
 |---|---|---|---:|---:|---:|---|
 | 1 | Kirino (final) | `RH_B1` | 241 | 7 | 234 | `BLOCO01_REVISAO_HUMANA.md` |
+| 2 | Kuroneko (incl. 3 cenas 100% reservadas) | `RH_B2` | 518 | 58 | 460 | `BLOCO02_REVISAO_HUMANA.md` |
