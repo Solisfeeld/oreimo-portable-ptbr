@@ -1,0 +1,23 @@
+# L3: leitura das 15.338 falas restantes do Disco 2 (desde 23/12/2026)
+
+Só leitura e propostas; nada é aplicado sem aprovação do Mike. Cenas por bloco: `MAPA_L3.tsv`.
+
+| Bloco | Rota | Cenas | Falas | Estado |
+|---|---|---|---|---|
+| 1 | Kirino (final) | `_BKIR_0006A` a `_BKIR_0040B` | 832 | 43 propostas aprovadas e aplicadas ao fonte em 23/12 (item `L3_B1`) |
+| 2 | Kuroneko | `_CKUR_0000A` a `_CKUR_0025E` | 1254 | lido; 27 propostas aguardando o Mike |
+| 3 | Saori | `_DSAO_0000A` a `_DSAO_0016A` | 1117 | a ler |
+| 4 | Saori | `_DSAO_0017A` a `_DSAO_0060B` | 1162 | a ler |
+| 5 | Manami | `_EMAN_0001A` a `_EMAN_0009A` | 1077 | a ler |
+| 6 | Manami | `_EMAN_0010A` a `_EMAN_0021A` | 1134 | a ler |
+| 7 | Manami | `_EMAN_0022A` a `_EMAN_0030E` | 1086 | a ler |
+| 8 | Ayase | `_FAYA_0000A` a `_FAYA_0014A` | 872 | a ler |
+| 9 | Ayase | `_FAYA_0015A` a `_FAYA_0033E` | 925 | a ler |
+| 10 | Sena | `_GSEN_0000A` a `_GSEN_0016A` | 921 | a ler |
+| 11 | Sena | `_GSEN_0017T` a `_GSEN_0029E` | 967 | a ler |
+| 12 | Kanako | `_KIFK_0000A` a `_KIFK_0016A` | 1059 | a ler |
+| 13 | Kanako | `_KIFK_0017A` a `_KIFK_0039E` | 1042 | a ler |
+| 14 | Cenários das irmãs da Kuroneko | `_IYAM_0000A` a `_LTAM_0003A` | 919 | a ler |
+| 15 | Cenários extras | `_JDAI_0000A` a `_JDAI_0007A` | 971 | a ler |
+
+Critério: naturalidade contra o JP; sujeito, pronome e gênero contra EN e ES em todas as falas (quando o arquivo tem ES); reservadas intocadas; pontuação do L5 só muda com motivo registrado.
