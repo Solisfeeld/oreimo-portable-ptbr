@@ -1,6 +1,6 @@
 # L3, bloco 10, parte 1: rota Sena (`_GSEN_0000A` a `_GSEN_0007A`) — 23/12/2026
 
-**Estado: 25 propostas (L3-768 a L3-792) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas.**
+**Estado: 25 propostas (L3-768 a L3-792) APROVADAS (autonomia editorial; a L3-792 com ajuste) e APLICADAS ao fonte em 23/12 (item `L3_B10_P1`, `--sem-obj`; 0 recusadas). OBJ em memória pendente na etapa local.**
 
 * Cobertura: 356 falas L3 + 8 títulos = 364 registros. Cenas: 0000A 13, 0001T 23, 0002A 54, 0003A 34, 0004A 50, 0005T 47, 0006A 40, 0007A 95. O `COBERTURA_L3_BLOCO10_P1.tsv` tem 467 linhas: os 364 registros e mais 103 linhas "EXCLUÍDA" (99 reservadas e 12 T-5, com 8 nas duas listas).
 * **Alcance real da leitura:** as 356 falas foram lidas contra JP, EN e ES (onde há). As 99 falas do `revisao_humana/` são as mesmas 99 reservadas: foram só identificadas pelo script, sem avaliação do texto, e aparecem na cobertura como "EXCLUÍDA". A única linha "SEPARADA" é o título `_GSEN_0000A`@1.
@@ -13,13 +13,15 @@
 * Títulos: os 8 são iguais no `envpsp.tsv` (tokens 5937, 5941, 5945, 5949, 5953, 5957, 5961, 5965); nenhuma proposta.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item novo. Não há avisos de interface nestas cenas.
 * Layout: cada proposta medida com `construir.layout` (mesmo número de caixas do PT vigente, até 3 linhas por caixa, até 480 u; maior: 477). Todas em 1 caixa, menos a L3-791, que já ocupa 2 no PT vigente e continua em 2. O medidor reproduziu os 15 valores registrados na parte 3 do bloco 9.
-* `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, porque esta rodada não altera cenas.
+* Na rodada de leitura, `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, porque ela não alterava cenas; foram rodados na aplicação.
 
 Conferência dos números do pedido: todos batem com o `MAPA_L3.tsv` e com as marcas `NT`. Única observação: o título `_GSEN_0000A`@1 também traz a marca de reserva na `NT`; ele não conta entre as 99 reservadas, que são falas, e já está no `revisao_humana/`.
 
-Decidir em conjunto: L3-785 + L3-786 ("Onii-chan" dito ao irmão) e L3-787 + L3-788 (pergunta e resposta).
+Decididas em conjunto e aprovadas: L3-785 + L3-786 ("Onii-chan" dito ao irmão) e L3-787 + L3-788 (pergunta e resposta).
 
-Ponto para decisão, tratamento do irmão: o `GLOSSARIO.md` (§4) diz que a Sena chama o Akagi de "Onii-chan", e as propostas L3-785 e L3-786 seguem isso. Mais adiante na rota, o PT vigente usa "mano" (`_GSEN_0012A`@114, `_GSEN_0016A`@29, @47, @74 e @136, `_GSEN_0017T`@17, `_GSEN_0025A`@260). Fica só registrado; convém escolher uma forma antes das próximas partes.
+**Norma para o resto da rota (decisão editorial de 23/12):** a Sena chama o irmão de "Onii-chan" quando fala com ele (`GLOSSARIO.md` §4); em 3ª pessoa, para os outros, segue "o meu irmão". As ocorrências de "mano" citadas abaixo serão avaliadas nas partes seguintes; nada foi alterado fora das 25 falas.
+
+Registro da leitura que levou à norma acima, tratamento do irmão: o `GLOSSARIO.md` (§4) diz que a Sena chama o Akagi de "Onii-chan", e as propostas L3-785 e L3-786 seguem isso. Mais adiante na rota, o PT vigente usa "mano" (`_GSEN_0012A`@114, `_GSEN_0016A`@29, @47, @74 e @136, `_GSEN_0017T`@17, `_GSEN_0025A`@260). Fica só registrado, para as próximas partes.
 
 Observações nas separadas por critério, para a revisão humana (sem proposta):
 
@@ -287,5 +289,6 @@ Fora do escopo, só registrado: `_GSEN_0013T`@154 também usa "até a sala do cl
 - ES: -Ah! Eso es, acabo de darme cuenta!
 - Atual: —Ah! É isso, só agora eu percebi?
 - Proposta: **—Ah! É isso, como é que só agora eu percebi?**
+- **Aplicado com ajuste (decisão editorial de 23/12): "—Ah! É isso, só agora eu fui perceber, hein?"** Layout: 1 cx; 1 lin; 388. Motivo do ajuste: o diagnóstico procede (constatação, não dúvida), mas "como é que" acrescenta uma pergunta que o JP não faz; ぞ？ é ênfase (critério de L3-273 e L3-320). O layout e o motivo abaixo são os da proposta original.
 - Layout: 1>1 cx; 1 lin; 411
 - Motivo: 今更気付いたぞ？ é constatação (EN "I just noticed it!"). "Só agora eu percebi?" vira dúvida de verdade sobre quando ele percebeu. Mesmo critério de L3-273 e L3-320, aprovadas. O travessão e o sinal final ficam.
