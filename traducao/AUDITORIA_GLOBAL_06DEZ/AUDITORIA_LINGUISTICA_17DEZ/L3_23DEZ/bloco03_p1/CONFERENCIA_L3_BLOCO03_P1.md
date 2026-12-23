@@ -2,7 +2,7 @@
 
 **Estado: leitura concluída; 14 propostas AGUARDANDO aprovação do Mike. Nada foi aplicado às cenas nem ao `envpsp.tsv`. Parte 2 (`_DSAO_0009A` a `_DSAO_0016A`) pendente.**
 
-* Lidas: 555 falas L3 (EN em todas; ES onde o arquivo tem) + 9 títulos. Excluídas da leitura, intocadas: 9 reservadas (G2/G3) de `_DSAO_0008A` e 6 falas já lidas na etapa do T-5 (`_DSAO_0004A`@139, `_DSAO_0005A`@66, `_DSAO_0007A`@91, `_DSAO_0008A`@18/155/171; as duas últimas são reservadas).
+* Lidas: 555 falas L3 (EN em todas; ES onde o arquivo tem) + 9 títulos. Fora da leitura e intocadas: as 9 reservadas G2/G3 de `_DSAO_0008A` (@38, 139, 152, 153, 167, 168, 169, 171, 173) e 5 falas já lidas na etapa do T-5 (`_DSAO_0004A`@139, `_DSAO_0005A`@66, `_DSAO_0007A`@91, `_DSAO_0008A`@18 e @155; a @171 do T-5 é uma das 9 reservadas).
 * Propostas: 14 (2 graves, 4 médias, 8 leves), L3-71 a L3-84. Nenhuma de título; nenhuma toca o `envpsp.tsv`.
 * Separadas para revisão humana, sem proposta: 68 falas (trechos de toque, beijo, maiô e corpo com personagem menor, e vizinhas das reservadas).
 * Pontuação do L5 preservada; `ST: rev1` e decisão T-5 intocados.
