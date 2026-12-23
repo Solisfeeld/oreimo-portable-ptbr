@@ -1,6 +1,6 @@
 # L3, bloco 7, parte 4: rota Manami (`_EMAN_0029E`, `_EMAN_0030B`, `_EMAN_0030E`) — 23/12/2026
 
-**Estado: 30 propostas (L3-622 a L3-651) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas.** Com esta parte, a leitura do bloco 7 e da rota Manami está completa.
+**Estado: 30 propostas (L3-622 a L3-651: 13 pares + 4 avulsas) APROVADAS (autonomia editorial) e APLICADAS ao fonte em 23/12 (item `L3_B7_P4`, `--sem-obj`; 0 recusadas; os dois ramos de cada par aplicados juntos). OBJ em memória pendente na etapa local.** Bloco 7 ENCERRADO NO FONTE (48 + 39 + 46 + 30 = 163 unidades); rota Manami concluída no L3 (bloco 5: 89 + bloco 6: 118 + bloco 7: 163 = 370 unidades da leitura normal, mais 18 da repescagem Opus 5.6 = 388).
 
 * Lidas: 208 falas L3 (EN e ES onde o arquivo tem) + 3 títulos = 211 registros em `COBERTURA_L3_BLOCO07_P4.tsv`. Cenas: 0029E 44, 0030B 14, 0030E 150.
 * **Trechos repetidos** (JP e PT iguais nos dois ramos, conferido por script): `_EMAN_0030E`@N = @N+313 (75 pares lidos). Aprovar ou recusar os dois IDs do par juntos. `_EMAN_0029E` e `_EMAN_0030B` não têm repetição.
@@ -11,7 +11,7 @@
 * Títulos: os 3 são iguais no `envpsp.tsv` (tokens 5601, 5605 e 5609); nenhuma proposta.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item.
 * Layout: cada proposta medida com `construir.layout` (1 caixa, como o PT vigente, até 3 linhas, até 480 u; maior: 478).
-* `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, conforme o pedido.
+* Na rodada de leitura, `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, conforme o pedido; foram rodados na aplicação.
 
 Lidos e mantidos de propósito (em `_EMAN_0030E`, o mesmo vale para a unidade repetida):
 
