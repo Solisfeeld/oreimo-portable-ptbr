@@ -1,6 +1,6 @@
 # L3, bloco 11, parte 1: rota Sena (`_GSEN_0017T` a `_GSEN_0022A`) — 23/12/2026
 
-**Estado: 19 propostas (L3-849 a L3-867) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas.**
+**Estado: 19 propostas (L3-849 a L3-867) APROVADAS (autonomia editorial, sem ajuste) e APLICADAS ao fonte em 23/12 (item `L3_B11_P1`, `--sem-obj`; 0 recusadas). OBJ em memória pendente na etapa local. Partes 2 e 3 do bloco 11 a ler.**
 
 * Cobertura: 338 falas L3 + 6 títulos = 344 registros. Cenas: 0017T 54, 0018A 106, 0019A 70, 0020T 54, 0021G 25, 0022A 29. O `COBERTURA_L3_BLOCO11_P1.tsv` tem 362 linhas: os 344 registros e mais 18 linhas "EXCLUÍDA" (14 reservadas do MAPA_L3 e 6 T-5, com 2 nas duas listas). Bate com o pedido, sem divergência.
 * **Alcance real da leitura:** as 338 falas foram lidas contra JP, EN e ES (onde há). O texto das 14 reservadas e das 6 T-5 ficou fora da extração; uma delas (`_GSEN_0018A`@17) apareceu numa busca de termos e não foi avaliada.
@@ -12,14 +12,16 @@
 * Títulos: os 6 são iguais no `envpsp.tsv` (tokens 6005, 6009, 6013, 6017, 6021, 6025); nenhuma proposta. O `_GSEN_0021G`@1 está no `revisao_humana/`: só foi comparado, sem avaliação do texto.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item novo. Não há avisos de interface nestas cenas.
 * Layout: cada proposta medida com `construir.layout` (mesmo número de caixas do PT vigente, até 3 linhas, até 480 u; maior: 480). O medidor reproduziu 28 dos False valores registrados na parte 3 do bloco 10.
-* Simulação em cópia temporária, fora do repositório: o aplicador oficial (`--sem-obj`) aceitou as 19, com 0 recusadas; com elas aplicadas, `teste_pontuacao_travessao_reticencias.py`, `teste_area_segura_caixas.py`, `teste_quebra.py` e `verificar.py --disco 2` passaram. `testes_parciais_nuvem_22dez.py` e `verificar.py --disco 1` ficam para a rodada de aplicação.
+* Na rodada de leitura, simulação em cópia temporária, fora do repositório: o aplicador oficial (`--sem-obj`) aceitou as 19, com 0 recusadas; com elas aplicadas, `teste_pontuacao_travessao_reticencias.py`, `teste_area_segura_caixas.py`, `teste_quebra.py` e `verificar.py --disco 2` passaram. Os 6 testes da nuvem foram rodados na aplicação, antes do commit.
 
-## Decidir em conjunto
+## Decididas em conjunto e aprovadas
 
 * **L3-850 + L3-851** (a quem a Kuroneko se refere) e **L3-855 + L3-856** (mesma fala, relembrada depois).
-* **"Mano" → "Onii-chan" (L3-849):** a `NT:` da fala registra a alteração editorial da importação A6 ("F13 M2, troca condicionada"), como no grupo L3-833. Se aprovada, a Sena ainda dirá "mano" em `_GSEN_0012A`@114 (T-5) e em `_GSEN_0024A`@165 (fala dela citada pelo Akagi) e `_GSEN_0025A`@211, @214, @221, @222, @224, @238, @260 e @282, que são da parte 2.
+* **"Mano" → "Onii-chan" (L3-849):** a `NT:` da fala registra a alteração editorial da importação A6 ("F13 M2, troca condicionada"), como no grupo L3-833. Com a aplicação, a Sena ainda diz "mano" em `_GSEN_0012A`@114 (T-5) e em `_GSEN_0024A`@165 (fala dela citada pelo Akagi) e `_GSEN_0025A`@211, @214, @221, @222, @224, @238, @260 e @282, que são da parte 2.
 
 ## Separadas com possível correção (decisão humana)
+
+Intocadas nesta aplicação.
 
 * `_GSEN_0017T`@85: erro de concordância: "Levado pela atitude dela, a minha mão acabou dando..." liga o masculino a "a minha mão".
 * `_GSEN_0018A`@223: いるっていうんならな é condição possível; "Se a Sena estivesse sempre aqui" se lê como hipótese irreal.
