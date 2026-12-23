@@ -167,3 +167,7 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 - 28 falas do D2 em 3 cenas (`_EMAN_0019A` 4, `_EMAN_0020A` 18, `_EMAN_0021A` 6; L3-461 a L3-488, 14 pares em ramos repetidos), ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B6_P4_22DEZ/`. Entrada: `entradas_22dez/L3_B6_P4.tsv` (sem escape de aspas).
 - Layout: todas em 1 cx, até 3 linhas; L3-465/L3-466 larg. 479; L3-483/L3-484 e L3-485/L3-486 larg. 476; L3-487/L3-488 larg. 471; L3-467/L3-468 larg. 466. Pontuação do L5 preservada. Os títulos, as linhas com ① (`_EMAN_0020A`@63, `_EMAN_0021A`@75) e `envpsp.tsv` intocados. OBJ em memória pendente na etapa local.
 - Bloco 6: 34 (parte 1) + 36 (parte 2) + 20 (parte 3) + 28 (parte 4) = 118 unidades.
+
+## L3, bloco 7, parte 1 (aprovado por autonomia editorial em 23/12; item `L3_B7_P1`)
+- 48 falas do D2 em 3 cenas (`_EMAN_0022A` 16, `_EMAN_0023T` 26, `_EMAN_0024A` 6; L3-489 a L3-536, 21 pares em ramos repetidos + 6 avulsas), ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B7_P1_22DEZ/`. Entrada: `entradas_22dez/L3_B7_P1.tsv` (sem escape de aspas).
+- Layout: todas em 1 cx, até 3 linhas; L3-531 larg. 478; L3-493/L3-494 larg. 477; L3-491/L3-492 larg. 475; L3-511/L3-512 larg. 469; L3-501/L3-502 larg. 466; L3-533 larg. 465; L3-534 larg. 462. Pontuação do L5 preservada. Os títulos e `envpsp.tsv` intocados. OBJ em memória pendente na etapa local.
