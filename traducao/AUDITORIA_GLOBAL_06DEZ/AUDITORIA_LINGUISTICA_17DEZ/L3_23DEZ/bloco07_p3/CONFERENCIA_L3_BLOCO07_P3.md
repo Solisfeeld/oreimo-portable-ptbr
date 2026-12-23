@@ -1,23 +1,23 @@
 # L3, bloco 7, parte 3: rota Manami (`_EMAN_0027A`, `_EMAN_0028A`) — 23/12/2026
 
-**Estado: 46 propostas (L3-576 a L3-621) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas.**
+**Estado: 46 propostas (L3-576 a L3-621: 23 pares) APROVADAS (autonomia editorial) e APLICADAS ao fonte em 23/12 (item `L3_B7_P3`, `--sem-obj`; 0 recusadas; os dois ramos de cada par aplicados juntos). OBJ em memória pendente na etapa local.**
 
 * Lidas: 258 falas L3 (EN e ES onde o arquivo tem) + 2 títulos = 260 registros em `COBERTURA_L3_BLOCO07_P3.tsv`. Cenas: 0027A 128, 0028A 130.
 * **Trechos repetidos** (JP e PT iguais nos dois ramos, conferido por script): `_EMAN_0027A`@N = @N+141 (64 pares), `_EMAN_0028A`@N = @N+218 (65 pares). Aprovar ou recusar os dois IDs do par juntos.
 * Reservadas (14), fora da leitura e sem proposta: `_EMAN_0027A`@74 a @77, @81 a @83, @215 a @218 e @222 a @224 (`SEPARADAS_REVISAO_HUMANA.tsv`). T-5: 0.
 * Propostas: 46 (0 graves, 18 médias, 28 leves): 0027A 24, 0028A 22. `ST: rev1` preservado.
-* Pontuação: só `_EMAN_0027A`@124 e @265 mudam o sinal final ("!" vira "!?"), com o motivo na proposta. Reticências e travessões iguais aos vigentes.
+* Pontuação: só `_EMAN_0027A`@124 e @265 mudam o sinal final ("!" vira "!?"), com o motivo na proposta e aprovação expressa. Reticências e travessões iguais aos vigentes.
 * Títulos: os 2 são iguais no `envpsp.tsv` (tokens 5593 e 5597); nenhuma proposta.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item.
 * Layout: cada proposta medida com `construir.layout` (1 caixa, como o PT vigente, até 3 linhas, até 480 u; maior: 478).
-* `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, conforme o pedido.
+* Na rodada de leitura, `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, conforme o pedido; foram rodados na aplicação.
 
 Lidos e mantidos de propósito (o mesmo vale para a unidade repetida):
 
 * `_EMAN_0027A`@22: "Dormindo gostoso." sem sujeito, porque continua "A Manami..." da @20.
 * `_EMAN_0027A`@72: "Dá pra ficar de molho com calma" fala desse tipo de banheira, como no JP.
 * `_EMAN_0027A`@102, @121 e @123; `_EMAN_0028A`@157: "o Kyou-chan" em 3ª pessoa carinhosa da Manami, sem mistura com "você".
-* `_EMAN_0028A`@168: "Eu também amo o Kyou-chan.", mesmo critério; se L3-620 for aprovada, a resposta continua clara.
+* `_EMAN_0028A`@168: "Eu também amo o Kyou-chan.", mesmo critério; com a L3-620 aplicada, a resposta continua clara.
 * `_EMAN_0028A`@50 e @51: "Cheguei" para ただいま, dito por cada um.
 * `_EMAN_0028A`@97 e @101: "foi atrás" sem objeto; o contexto (@93) resolve.
 * `_EMAN_0028A`@98 e @100: "Endureci o coração" e a retomada na narração; "raposa ou texugo" conforme a `NT:` da cena.
