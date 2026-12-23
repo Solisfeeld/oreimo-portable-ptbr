@@ -1,6 +1,6 @@
 # L3, bloco 4, parte 4: rota Saori (`_DSAO_0032A`, `_DSAO_0033A`, `_DSAO_0034A`, `_DSAO_0060B`) — 23/12/2026
 
-**Estado: 6 propostas (L3-149 a L3-154) aguardando aprovação; nada aplicado às cenas. OBJ em memória pendente na etapa local.**
+**Estado: 6 propostas (L3-149 a L3-154) APROVADAS (autonomia editorial) e APLICADAS ao fonte em 23/12 (item `L3_B4_P4`, `--sem-obj`; L3-149 com " — " com espaços, L3-154 com aspas e `......` preservados, 1 cx, larg. 450). BLOCO 4 ENCERRADO NO FONTE (13 + 16 + 12 + 6 = 47 aplicadas, 1 recusada L3-116). OBJ em memória pendente na etapa local; bloco 5 (Manami) a ler.**
 
 * Lidas: 227 falas L3 (EN em todas; ES onde o arquivo tem) + 4 títulos = 231 registros em `COBERTURA_L3_BLOCO04_P4.tsv`. Cenas: 0032A 85, 0033A 39, 0034A 93, 0060B 10.
 * Reservadas: 0. T-5: 0. Intocados os 5 `aviso` de interface (`_DSAO_0034A`@279, @281, @285 e `_DSAO_0060B`@90, @92), conforme GLOSSARIO §7; ficam fora da cobertura.

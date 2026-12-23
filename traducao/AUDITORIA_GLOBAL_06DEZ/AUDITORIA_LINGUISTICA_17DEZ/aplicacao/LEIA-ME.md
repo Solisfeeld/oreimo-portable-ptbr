@@ -99,3 +99,7 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 ## L3, bloco 4, parte 3 (aprovado por autonomia editorial em 23/12; item `L3_B4_P3`)
 - 12 falas do D2 em 4 cenas `_DSAO` (L3-137 a L3-148), ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B4_P3_22DEZ/`. Entrada: `entradas_22dez/L3_B4_P3.tsv`.
 - Ajuste expresso: L3-148 "Poderia continuar... de onde paramos da outra vez?" (1 cx, larg. 476). L3-140/L3-142 (par casado, travessões do L5) e L3-143 (`......` e ponto final) preservados. 16 reservadas de `_DSAO_0031A` e T-5 (`_DSAO_0029A`@114, `_DSAO_0030A`@119) intocadas. Nenhum título; `envpsp.tsv` intocado. OBJ em memória pendente na etapa local; parte 4 pendente.
+
+## L3, bloco 4, parte 4 (aprovado por autonomia editorial em 23/12; item `L3_B4_P4`)
+- 6 falas do D2 em 3 cenas `_DSAO` (L3-149 a L3-154), ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B4_P4_22DEZ/`. Entrada: `entradas_22dez/L3_B4_P4.tsv`.
+- Layout: todas em 1 cx; L3-149 larg. 332; L3-154 larg. 450 com aspas e `......` preservados. Nenhum título; `envpsp.tsv` e os 5 `aviso` intocados. BLOCO 4 ENCERRADO NO FONTE (47 aplicadas, 1 recusada L3-116). OBJ em memória pendente na etapa local; bloco 5 (Manami) a ler.
