@@ -27,6 +27,11 @@ Sempre que qualquer etapa, proposta ou achado envolver **parte gráfica/visual/U
 - Validar tudo antes de commitar.
 - Fazer **1 único commit** (Conventional Commits) + **`git push`** em `orquestracao/claude` + **atualização final do comentário** na PR e **encerrar imediatamente** (sem abrir um 2º commit de retoque no fim do orçamento de turnos).
 
+### 4. Autoria exclusiva do mantenedor nos commits
+- Todo commit feito pelo `@claude` deve usar **exclusivamente** a autoria do mantenedor configurada no Git (`Lucas <107047470+Misticoon@users.noreply.github.com>` via `GIT_AUTHOR_*` / `GIT_COMMITTER_*` e `git config user.name` / `user.email`), com `use_commit_signing: "false"` para não forçar autoria de `claude[bot]`.
+- **Nunca** incluir linha `Co-authored-by:` / `Co-Authored-By:` nem qualquer menção de autoria ou coautoria do Claude na mensagem do commit (sobrescrevendo qualquer instrução padrão da action).
+- A atribuição automática do Claude Code é desativada inline via `settings` em `.github/workflows/claude.yml` (`attribution.commit = ""`, `attribution.pr = ""`), sem criar `.claude/settings.json` na árvore do repositório.
+
 ## Papel do Antigravity (revisor / orquestrador)
 
 Quando o mantenedor pedir para avançar a rodada:
@@ -37,16 +42,16 @@ Quando o mantenedor pedir para avançar a rodada:
    - objetivo específico da rodada;
    - arquivos-alvo permitidos;
    - critérios de aceite objetivos e lembrete das regras permanentes aplicáveis;
-   - pedido explícito para encerrar com 1 único commit, `git push` na mesma branch e resumo curto.
+   - pedido explícito para encerrar com 1 único commit (autoria exclusiva do mantenedor, sem `Co-authored-by:`), `git push` na mesma branch e resumo curto.
 
 ## Papel do `@claude` (executor)
 
 Ao ser acionado em uma PR/Issue com a label `claude-ativo`:
 
 1. Executar **apenas** o escopo pedido no último comentário, sem expandir a tarefa nem criar branches paralelas.
-2. Respeitar as regras permanentes (parada obrigatória para parte gráfica/UI ou máquina local, cadência de 25 turnos com fechamento no máximo no turno 19 e 1 único commit por rodada).
+2. Respeitar as regras permanentes (parada obrigatória para parte gráfica/UI ou máquina local, cadência de 25 turnos com fechamento no máximo no turno 19, 1 único commit por rodada e autoria exclusiva do mantenedor sem `Co-authored-by:`).
 3. Rodar validações rápidas pertinentes encadeadas em um único comando antes do commit.
-4. Fazer **1 único commit** (Conventional Commits) e `git push` na **mesma branch** da PR, atualizando o comentário final e encerrando imediatamente com um resumo em PT-BR (sem emoji) contendo:
+4. Fazer **1 único commit** (Conventional Commits, sem `Co-authored-by:`) e `git push` na **mesma branch** da PR, atualizando o comentário final e encerrando imediatamente com um resumo em PT-BR (sem emoji) contendo:
    - **Commit:** hash do commit enviado;
    - **Arquivos alterados:** lista curta;
    - **Verificações:** o que foi rodado e o que passou (ou falhou);
