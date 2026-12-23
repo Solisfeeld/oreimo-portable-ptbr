@@ -83,3 +83,7 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 - 14 falas do D2 em 7 cenas `_DSAO` (L3-71 a L3-84), ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B3_P1_22DEZ/` (data fixa do aplicador). Entrada: `entradas_22dez/L3_B3_P1.tsv`.
 - Ajustes aprovados: L3-73 "quando lembro que"; L3-77 "para"; L3-84 termina em "...". Nenhum título; `envpsp.tsv` intocado. OBJ em memória pendente na etapa local.
 - Testes da nuvem OK (parciais, quebra 73.916/73.916, área segura 37.166/37.166, pontuação, `verificar.py` D1/D2 com 0 problemas).
+
+## L3, bloco 3, parte 2 (aprovado pelo Mike em 23/12; item `L3_B3_P2`)
+- 22 falas do D2 em 5 cenas `_DSAO` (L3-85 a L3-106), ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B3_P2_22DEZ/`. Entrada: `entradas_22dez/L3_B3_P2.tsv`.
+- Ajustes aprovados: L3-90 "Nós nos dávamos" (1 cx, larg. 396); L3-101 "Ora, ora — que coisa boa de se ouvir." (1 cx, larg. 353); L3-102 fecho "Eu, particularmente, não tenho muito interesse.". Nenhum título; `envpsp.tsv` intocado. Bloco 3 encerrado no fonte (36 unidades). OBJ em memória pendente na etapa local.

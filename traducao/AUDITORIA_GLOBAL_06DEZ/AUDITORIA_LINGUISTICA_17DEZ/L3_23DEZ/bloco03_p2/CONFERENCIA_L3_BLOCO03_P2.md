@@ -1,6 +1,6 @@
 # L3, bloco 3, parte 2: rota Saori (`_DSAO_0009A` a `_DSAO_0016A`) — 23/12/2026
 
-**Estado: LIDA, 22 propostas (L3-85 a L3-106) AGUARDANDO APROVAÇÃO do Mike. Nada aplicado; `ENTRADA_L3_BLOCO03_P2.tsv` é só preparação (NÃO rodar o aplicador antes da aprovação). Parte 1 (L3-71 a L3-84) já aplicada. Nenhuma proposta de título, nenhuma toca o `envpsp.tsv`, nenhuma envolve gráfico/UI/máquina local.**
+**Estado: APROVADA e APLICADA ao fonte em 23/12 (22 propostas L3-85 a L3-106; item `L3_B3_P2`, `--sem-obj`; OBJ em memória pendente na etapa local). Bloco 3 encerrado no fonte (14 + 22 = 36). Textos finais de L3-90 ("Nós nos dávamos") e L3-101 ("Ora, ora — que coisa boa de se ouvir.") abaixo do original. Parte 1 (L3-71 a L3-84) já aplicada. Nenhuma proposta de título, nenhuma toca o `envpsp.tsv`, nenhuma envolve gráfico/UI/máquina local.**
 
 * Lidas: 562 falas L3 (EN em todas; ES onde o arquivo tem) + 8 títulos (sem proposta de título). Cenas: 0009A 22, 0010A 53, 0011A 33, 0012A 74, 0013A 30, 0014A 114, 0015A 153, 0016A 83.
 * Fora da leitura e intocadas: 5 reservadas G2/G3 (`_DSAO_0009A`@60 e @82; `_DSAO_0012A`@153, @160, @162) e 6 falas já lidas na etapa do T-5 (`_DSAO_0009A`@73, `_DSAO_0011A`@74, `_DSAO_0012A`@56 e @108, `_DSAO_0014A`@152 e @154; a @73 da 0009A é a única das seis que também está fora por outro motivo: lida no T-5 e reservada pelo contexto da cena).
@@ -54,7 +54,7 @@
 - JP: ――……ずっと一緒に、遊んでもらっていましたから。本当に――仲が良かったのですよ。ちょうど、いまのわたしたちのように
 - EN: Saori「...They've always hung out with me. We were really＿close. Just like we are right now.」
 - Atual: —...Elas sempre brincavam comigo. A gente se dava muito bem, de verdade. Assim como nós, agora.
-- Proposta: **—...Estavam sempre brincando comigo. A gente se dava muito bem, de verdade. Assim como nós, agora.**
+- Proposta (final aprovada): **—...Estavam sempre brincando comigo. Nós nos dávamos muito bem, de verdade. Assim como nós, agora.**
 - Layout: 1>1 cx; 3 lin; 443 | —...Estavam sempre brincando comigo. A gente / se dava muito bem, de verdade. Assim como / nós, agora.
 - Motivo: 「仲間たち」 não tem gênero no JP, e o PT vigente chama o grupo de "Elas" (@279) e "cada uma" (@281), enquanto a narração usa "os amigos" (@268, @282). Grupo misto na história (a Kirara, a Kanata e a irmã são mulheres, mas os demais membros não são descritos). Neutralizado com sujeito oculto e o masculino genérico já usado na narração.
 
@@ -142,7 +142,7 @@
 - JP: それはまた――嬉しいことを言ってくださる
 - EN: Saori「You have told me another pleasant thing.」
 - Atual: Que coisa boa de ouvir — você me diz.
-- Proposta: **Que coisa boa de ouvir você me dizer.**
+- Proposta (final aprovada): **Ora, ora — que coisa boa de se ouvir.**
 - Layout: 1>1 cx; 1 lin; 358 | Que coisa boa de ouvir você me dizer.
 - Motivo: Ordem invertida ("— você me diz") com cara de calco. 「嬉しいことを言ってくださる」: o que ele diz é que a deixa feliz; a ordem natural resolve.
 

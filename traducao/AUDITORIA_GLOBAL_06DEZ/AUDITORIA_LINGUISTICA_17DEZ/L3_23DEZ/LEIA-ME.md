@@ -6,7 +6,7 @@ Só leitura e propostas; nada é aplicado sem aprovação do Mike. Cenas por blo
 |---|---|---|---|---|
 | 1 | Kirino (final) | `_BKIR_0006A` a `_BKIR_0040B` | 832 | 43 propostas aprovadas e aplicadas ao fonte em 23/12 (item `L3_B1`) |
 | 2 | Kuroneko | `_CKUR_0000A` a `_CKUR_0025E` | 1254 | 27 propostas aprovadas e aplicadas ao fonte em 23/12 (item `L3_B2`) |
-| 3 | Saori | `_DSAO_0000A` a `_DSAO_0016A` | 1117 | parte 1 (`_DSAO_0000A` a `_DSAO_0008A`, 555 falas) APLICADA ao fonte em 23/12 (14 propostas aprovadas (`bloco03_p1/`, item `L3_B3_P1`; OBJ em memória pendente na etapa local); parte 2 (`_DSAO_0009A` a `_DSAO_0016A`, 562 falas) lida em 23/12: 22 propostas L3-85 a L3-106 AGUARDANDO APROVAÇÃO (`bloco03_p2/`; nada aplicado) |
+| 3 | Saori | `_DSAO_0000A` a `_DSAO_0016A` | 1117 | parte 1 (`_DSAO_0000A` a `_DSAO_0008A`, 555 falas) APLICADA ao fonte em 23/12 (14 propostas aprovadas (`bloco03_p1/`, item `L3_B3_P1`; OBJ em memória pendente na etapa local); parte 2 (`_DSAO_0009A` a `_DSAO_0016A`, 562 falas) APLICADA ao fonte em 23/12 (22 propostas L3-85 a L3-106 aprovadas, `bloco03_p2/`, item `L3_B3_P2`; OBJ em memória pendente na etapa local). BLOCO 3 ENCERRADO NO FONTE: 36 unidades (14 + 22) |
 | 4 | Saori | `_DSAO_0017A` a `_DSAO_0060B` | 1162 | a ler |
 | 5 | Manami | `_EMAN_0001A` a `_EMAN_0009A` | 1077 | a ler |
 | 6 | Manami | `_EMAN_0010A` a `_EMAN_0021A` | 1134 | a ler |
