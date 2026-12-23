@@ -21,3 +21,10 @@ Só leitura e propostas; nada é aplicado sem aprovação do Mike. Cenas por blo
 | 15 | Cenários extras | `_JDAI_0000A` a `_JDAI_0007A` | 971 | a ler |
 
 Critério: naturalidade contra o JP; sujeito, pronome e gênero contra EN e ES em todas as falas (quando o arquivo tem ES); reservadas intocadas; pontuação do L5 só muda com motivo registrado.
+
+## Repescagem pente-fino Opus 5.6
+
+2ª passada sobre os blocos 3, 4 e 5 (parte 1), só com problemas objetivos. Não reabre as propostas já aplicadas.
+
+* Bloco 3, recorte 1 (`_DSAO_0000A` a `_DSAO_0006A`, 405 falas + 7 títulos): LIDO em 23/12; 11 propostas (L3-210 a L3-220) aguardando aprovação (`repescagem_opus56/bloco03_r1/`).
+* Demais recortes: pendentes.
