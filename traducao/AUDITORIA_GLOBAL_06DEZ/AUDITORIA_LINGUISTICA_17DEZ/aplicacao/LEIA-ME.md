@@ -91,3 +91,7 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 ## L3, bloco 4, parte 1 (aprovado pelo Mike em 23/12; item `L3_B4_P1`)
 - 13 falas do D2 em 3 cenas `_DSAO` (L3-107 a L3-115 e L3-117 a L3-120), ST sem mudança (`rev1`); 1 recusada pelo mantenedor (L3-116, `_DSAO_0018A`@262, mantido "Cuida—"); aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B4_P1_22DEZ/`. Entrada: `entradas_22dez/L3_B4_P1.tsv`.
 - Ajustes aprovados: L3-107 "será que você..."; L3-111 "Por outro lado, até que dá para dizer que ela é prática e agradável."; L3-109 com `①` preservado. Nenhum título; `envpsp.tsv` intocado. OBJ em memória pendente na etapa local.
+
+## L3, bloco 4, parte 2 (aprovado por autonomia editorial em 23/12; item `L3_B4_P2`)
+- 16 falas do D2 em 7 cenas `_DSAO` (L3-121 a L3-136), ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B4_P2_22DEZ/`. Entrada: `entradas_22dez/L3_B4_P2.tsv`.
+- Layout: L3-121 1 cx, larg. 478; L3-131 1 cx, larg. 472 com aspas preservadas; L3-132 mantém `......` e `...`. Nenhum título; `envpsp.tsv` intocado. T-5 de `_DSAO_0027A` (@178, @183) intocadas. OBJ em memória pendente na etapa local; partes 3 e 4 pendentes.

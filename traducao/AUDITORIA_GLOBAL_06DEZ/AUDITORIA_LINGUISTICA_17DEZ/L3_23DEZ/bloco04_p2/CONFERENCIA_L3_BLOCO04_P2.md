@@ -1,6 +1,6 @@
 # L3, bloco 4, parte 2: rota Saori (`_DSAO_0020A` a `_DSAO_0027A`) — 23/12/2026
 
-**Estado: LIDA, 16 propostas AGUARDANDO APROVAÇÃO (nada aplicado).** Itens: `L3-121` a `L3-136`.
+**Estado: 16 propostas APROVADAS (autonomia editorial) e APLICADAS ao fonte em 23/12 (item `L3_B4_P2`, `--sem-obj`; 0 recusadas; layout: L3-121 1 cx, larg. 478; L3-131 1 cx, larg. 472, aspas preservadas; OBJ em memória pendente na etapa local). Partes 3 e 4 pendentes.** Itens: `L3-121` a `L3-136`.
 
 * Lidas: 350 falas L3 (EN em todas; ES onde o arquivo tem) + 8 títulos = 358 registros em `COBERTURA_L3_BLOCO04_P2.tsv`. Cenas: 0020A 103, 0021A 45, 0022A 43, 0023A 20, 0024A 4, 0025T 36, 0026A 20, 0027A 79.
 * Fora da leitura e intocadas: 0 reservadas G2/G3; 2 falas já lidas no T-5 (`_DSAO_0027A`@178 e @183: [('_DSAO_0027A', 178), ('_DSAO_0027A', 183)]).
