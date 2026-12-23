@@ -40,7 +40,9 @@ jobs:
 
       - name: Run Claude Code
         id: claude
-        uses: anthropics/claude-code-action@v1
+        # SHA fixado em main de anthropics/claude-code-action (Claude Code v2.1.357 + Agent SDK 0.3.357),
+        # necessário para suporte a claude-opus-5-6 (exige CLI >= 2.1.354; a tag @v1/v1.0.298 ainda está em 2.1.345).
+        uses: anthropics/claude-code-action@d5bb3f4e60fb9de377ffdd760488cd5aaa44232a
         with:
           # Autenticação exclusiva via assinatura Claude Pro (sem ANTHROPIC_API_KEY).
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -54,8 +56,8 @@ jobs:
           bot_name: "Misticoon"
           bot_id: "107047470"
 
-          # Desativa atribuição automática do Claude Code (sem Co-Authored-By) e fixa
-          # GIT_AUTHOR_* / GIT_COMMITTER_* no subprocesso (preservados pelo git-env.sh).
+          # Desativa atribuição automática do Claude Code (sem Co-Authored-By), fixa esforço alto
+          # e fixa GIT_AUTHOR_* / GIT_COMMITTER_* no subprocesso (preservados pelo git-env.sh).
           # Inline via settings do workflow para não adicionar .claude/settings.json à árvore.
           settings: |
             {
@@ -63,6 +65,7 @@ jobs:
                 "commit": "",
                 "pr": ""
               },
+              "effortLevel": "high",
               "env": {
                 "GIT_AUTHOR_NAME": "Lucas",
                 "GIT_AUTHOR_EMAIL": "107047470+Misticoon@users.noreply.github.com",
@@ -71,5 +74,5 @@ jobs:
               }
             }
 
-          # Proteção de cota da assinatura Pro: máximo de 25 turnos por execução.
-          claude_args: "--max-turns 25"
+          # Modelo Opus 5.6 + esforço alto + proteção de cota da assinatura Pro (teto de 25 turnos).
+          claude_args: "--max-turns 25 --model claude-opus-5-6 --effort high"
