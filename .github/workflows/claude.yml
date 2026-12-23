@@ -1,0 +1,48 @@
+name: Claude Code (Orquestração)
+
+on:
+  issue_comment:
+    types: [created]
+
+concurrency:
+  group: claude-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  claude:
+    # Executa apenas quando:
+    # 1) o comentário é de conta humana (bloqueio padrão para bots mantido — comentários saem como Misticoon),
+    # 2) o texto contém @claude, e
+    # 3) a Issue/PR está com a label de trava `claude-ativo`.
+    if: |
+      github.event_name == 'issue_comment' &&
+      github.event.comment.user.type == 'User' &&
+      contains(github.event.comment.body, '@claude') &&
+      contains(github.event.issue.labels.*.name, 'claude-ativo')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+      id-token: write
+      actions: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Run Claude Code
+        id: claude
+        uses: anthropics/claude-code-action@v1
+        with:
+          # Autenticação exclusiva via assinatura Claude Pro (sem ANTHROPIC_API_KEY).
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+
+          # Em PR aberta, a action faz checkout e push diretamente na branch da PR,
+          # sem criar branches paralelas. Em Issue avulsa, usa `arquivo-completo` como base.
+          base_branch: arquivo-completo
+
+          # Proteção de cota da assinatura Pro: máximo de 20 turnos por execução.
+          claude_args: "--max-turns 20"
