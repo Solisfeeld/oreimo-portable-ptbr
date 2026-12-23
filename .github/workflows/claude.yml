@@ -21,6 +21,11 @@ jobs:
       contains(github.event.issue.labels.*.name, 'claude-ativo')
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      GIT_AUTHOR_NAME: Lucas
+      GIT_AUTHOR_EMAIL: 107047470+Misticoon@users.noreply.github.com
+      GIT_COMMITTER_NAME: Lucas
+      GIT_COMMITTER_EMAIL: 107047470+Misticoon@users.noreply.github.com
     permissions:
       contents: write
       pull-requests: write
@@ -43,6 +48,28 @@ jobs:
           # Em PR aberta, a action faz checkout e push diretamente na branch da PR,
           # sem criar branches paralelas. Em Issue avulsa, usa `arquivo-completo` como base.
           base_branch: arquivo-completo
+
+          # Autoria exclusiva do mantenedor (sem assinatura de commit via bot claude[bot]).
+          use_commit_signing: "false"
+          bot_name: "Misticoon"
+          bot_id: "107047470"
+
+          # Desativa atribuição automática do Claude Code (sem Co-Authored-By) e fixa
+          # GIT_AUTHOR_* / GIT_COMMITTER_* no subprocesso (preservados pelo git-env.sh).
+          # Inline via settings do workflow para não adicionar .claude/settings.json à árvore.
+          settings: |
+            {
+              "attribution": {
+                "commit": "",
+                "pr": ""
+              },
+              "env": {
+                "GIT_AUTHOR_NAME": "Lucas",
+                "GIT_AUTHOR_EMAIL": "107047470+Misticoon@users.noreply.github.com",
+                "GIT_COMMITTER_NAME": "Lucas",
+                "GIT_COMMITTER_EMAIL": "107047470+Misticoon@users.noreply.github.com"
+              }
+            }
 
           # Proteção de cota da assinatura Pro: máximo de 25 turnos por execução.
           claude_args: "--max-turns 25"
