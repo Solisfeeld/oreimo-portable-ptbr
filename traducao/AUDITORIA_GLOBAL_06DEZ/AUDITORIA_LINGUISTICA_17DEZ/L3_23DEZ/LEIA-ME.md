@@ -29,4 +29,5 @@ Critério: naturalidade contra o JP; sujeito, pronome e gênero contra EN e ES e
 * Bloco 3, recorte 1 (`_DSAO_0000A` a `_DSAO_0006A`, 405 falas + 7 títulos): APLICADO ao fonte em 23/12 (11 propostas L3-210 a L3-220 aprovadas por autonomia editorial; `repescagem_opus56/bloco03_r1/`, item `L3_B3_R1_OPUS`; OBJ em memória pendente na etapa local).
 * Bloco 3, recorte 2 (`_DSAO_0007A` a `_DSAO_0012A`, 332 falas + 5 títulos): APLICADO ao fonte em 23/12 (17 propostas L3-221 a L3-237 aprovadas por autonomia editorial; `repescagem_opus56/bloco03_r2/`, item `L3_B3_R2_OPUS`; OBJ em memória pendente na etapa local).
 * Bloco 3, recorte 3 (`_DSAO_0013A` a `_DSAO_0016A`, 380 falas + 4 títulos): APLICADO ao fonte em 23/12 (21 propostas L3-238 a L3-258 aprovadas por autonomia editorial; `repescagem_opus56/bloco03_r3/`, item `L3_B3_R3_OPUS`; OBJ em memória pendente na etapa local). Repescagem do bloco 3 ENCERRADA NO FONTE: 11 + 17 + 21 = 49 unidades.
+* Bloco 4, recorte 1 (`_DSAO_0017A` a `_DSAO_0019A`, 307 falas + 3 títulos): LIDO em 23/12, 14 propostas (L3-259 a L3-272) aguardando aprovação (`repescagem_opus56/bloco04_r1/`).
 * Demais recortes: pendentes.
