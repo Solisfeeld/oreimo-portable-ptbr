@@ -1,6 +1,6 @@
 # L3, bloco 9, parte 1: rota Ayase (`_FAYA_0015A` a `_FAYA_0021A`) — 23/12/2026
 
-**Estado: 23 propostas (L3-709 a L3-731) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas.**
+**Estado: 23 propostas (L3-709 a L3-731) APROVADAS (autonomia editorial; a L3-723 com ajuste) e APLICADAS ao fonte em 23/12 (item `L3_B9_P1`, `--sem-obj`; 0 recusadas). OBJ em memória pendente na etapa local.**
 
 * Cobertura: 285 falas L3 + 8 títulos = 293 registros. Cenas: 0015A 71, 0016A 11, 0017T 62, 0018A 30, 0019A 47, 0020B 18, 0020E 23, 0021A 23. O `COBERTURA_L3_BLOCO09_P1.tsv` tem 305 linhas: os 293 registros e mais 12 linhas "EXCLUÍDA" (2 reservadas e 10 T-5).
 * **Alcance real da leitura:** das 285 falas, 61 estão no `revisao_humana/` e foram só identificadas e separadas pelo script, sem avaliação do texto (na cobertura, linhas "SEPARADA"). As outras 224 foram lidas contra JP, EN e ES (onde há).
@@ -13,7 +13,7 @@
 * Títulos: os 8 são iguais no `envpsp.tsv` (tokens 5681, 5685, 5689, 5693, 5697, 5701, 5705 e 5709); nenhuma proposta.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item. Os avisos de interface `_FAYA_0020B`@125 e @127 ficaram fora da cobertura e intocados.
 * Layout: cada proposta medida com `construir.layout` (1 caixa, como o PT vigente, até 3 linhas, até 480 u; maior: 477).
-* `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, porque esta rodada não altera cenas.
+* Na rodada de leitura, `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, porque ela não alterava cenas; foram rodados na aplicação.
 
 Observações nas separadas por critério, para a revisão humana (sem proposta):
 
@@ -177,6 +177,7 @@ Fora do escopo, só registrado: `_FAYA_0024A`@60 e `_KIFK_0000A`@162 também tra
 - ES: 「Entonces, o sea, mi mánager actual es totalmente inútil.」
 - Atual: Então~, a empresária atual é inútil demais~
 - Proposta: **Então~, quem me empresaria agora é inútil demais~**
+- **Aplicado com ajuste (decisão editorial de 23/12): "Então~, o empresário atual é inútil demais~"** Layout: 1 cx; 1 lin; 408 | Então~, o empresário atual é inútil demais~. Motivo do ajuste: "quem me empresaria agora" soa artificial na boca da Kanako; o masculino genérico não marca gênero em PT e mantém o termo do projeto. O layout e o motivo abaixo são os da proposta original.
 - Layout: 1>1 cx; 2 lin; 352 | Então~, quem me empresaria agora é / inútil demais~
 - Motivo: 今のマネージャー não diz o gênero (EN "my current manager"), e uma busca pelo termo nas cenas não achou quem é essa pessoa. "A empresária atual" fixa uma mulher sem base no JP. "Quem me empresaria" mantém o termo do projeto (empresário) sem gênero.
 
