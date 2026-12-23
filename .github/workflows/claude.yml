@@ -44,5 +44,5 @@ jobs:
           # sem criar branches paralelas. Em Issue avulsa, usa `arquivo-completo` como base.
           base_branch: arquivo-completo
 
-          # Proteção de cota da assinatura Pro: máximo de 20 turnos por execução.
-          claude_args: "--max-turns 20"
+          # Proteção de cota da assinatura Pro: máximo de 25 turnos por execução.
+          claude_args: "--max-turns 25"
