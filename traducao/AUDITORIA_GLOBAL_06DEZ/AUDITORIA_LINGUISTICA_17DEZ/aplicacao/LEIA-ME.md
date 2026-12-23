@@ -111,3 +111,7 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 ## L3, bloco 5, parte 2 (aprovado por autonomia editorial em 23/12; item `L3_B5_P2`)
 - 44 falas do D2 em 2 cenas (`_EMAN_0005A` 28, `_EMAN_0006A` 16; L3-166 a L3-209, 22 pares em ramos repetidos), ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B5_P2_22DEZ/`. Entrada: `entradas_22dez/L3_B5_P2.tsv` (sem escape de aspas).
 - Layout: todas em 1 cx; L3-184/L3-185 1 linha, larg. 396, aspas preservadas; L3-190/L3-191 com `—` final preservado; L3-208/L3-209 2 linhas, larg. 475. Nenhum título; `envpsp.tsv` intocado. OBJ em memória pendente na etapa local; parte 3 do bloco 5 pendente.
+
+## L3, repescagem Opus 5.6, bloco 3, recorte 1 (aprovado por autonomia editorial em 23/12; item `L3_B3_R1_OPUS`)
+- 11 falas do D2 em 5 cenas (`_DSAO_0000A` 2, `_DSAO_0001A` 1, `_DSAO_0003T` 4, `_DSAO_0005A` 2, `_DSAO_0006A` 2; L3-210 a L3-220), ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B3_R1_OPUS_22DEZ/`. Entrada: `entradas_22dez/L3_B3_R1_OPUS.tsv` (sem escape de aspas).
+- Layout: todas em 1 cx; L3-210 2 linhas, larg. 478; L3-216 1 linha, larg. 477. Nenhum título; `envpsp.tsv` intocado. As 11 unidades de `L3_B3_P1` nestas cenas, as 27 falas separadas e as 2 falas T-5 (`_DSAO_0004A`@139, `_DSAO_0005A`@66) intocadas. OBJ em memória pendente na etapa local; demais recortes da repescagem pendentes.

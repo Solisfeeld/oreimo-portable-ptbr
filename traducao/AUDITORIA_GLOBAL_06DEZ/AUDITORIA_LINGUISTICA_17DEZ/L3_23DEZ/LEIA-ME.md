@@ -26,5 +26,5 @@ Critério: naturalidade contra o JP; sujeito, pronome e gênero contra EN e ES e
 
 2ª passada sobre os blocos 3, 4 e 5 (parte 1), só com problemas objetivos. Não reabre as propostas já aplicadas.
 
-* Bloco 3, recorte 1 (`_DSAO_0000A` a `_DSAO_0006A`, 405 falas + 7 títulos): LIDO em 23/12; 11 propostas (L3-210 a L3-220) aguardando aprovação (`repescagem_opus56/bloco03_r1/`).
+* Bloco 3, recorte 1 (`_DSAO_0000A` a `_DSAO_0006A`, 405 falas + 7 títulos): APLICADO ao fonte em 23/12 (11 propostas L3-210 a L3-220 aprovadas por autonomia editorial; `repescagem_opus56/bloco03_r1/`, item `L3_B3_R1_OPUS`; OBJ em memória pendente na etapa local).
 * Demais recortes: pendentes.
