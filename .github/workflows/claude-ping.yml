@@ -1,0 +1,66 @@
+name: Claude Ping (Janela 5h)
+
+on:
+  workflow_dispatch:
+    inputs:
+      conta:
+        description: 'Conta Claude Pro para iniciar a janela de 5 horas'
+        required: true
+        type: choice
+        default: conta-1
+        options:
+          - conta-1
+          - conta-2
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Validate active Claude account secret
+        env:
+          CONTA: ${{ inputs.conta }}
+          HAS_TOKEN_1: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+          HAS_TOKEN_2: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_2 != '' }}
+        run: |
+          if [ "$CONTA" = "conta-2" ]; then
+            echo "Conta ativa: Conta 2"
+            if [ "$HAS_TOKEN_2" != "true" ]; then
+              echo "::error::Secret CLAUDE_CODE_OAUTH_TOKEN_2 está vazio para a Conta 2."
+              exit 1
+            fi
+          elif [ "$CONTA" = "conta-1" ]; then
+            echo "Conta ativa: Conta 1"
+            if [ "$HAS_TOKEN_1" != "true" ]; then
+              echo "::error::Secret CLAUDE_CODE_OAUTH_TOKEN está vazio para a Conta 1."
+              exit 1
+            fi
+          else
+            echo "::error::Valor inválido para input conta: $CONTA"
+            exit 1
+          fi
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Run Claude Ping
+        id: claude_ping
+        uses: anthropics/claude-code-action@d5bb3f4e60fb9de377ffdd760488cd5aaa44232a
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          claude_code_oauth_token: ${{ inputs.conta == 'conta-2' && secrets.CLAUDE_CODE_OAUTH_TOKEN_2 || secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: "Oi"
+          settings: |
+            {
+              "attribution": {
+                "commit": "",
+                "pr": ""
+              },
+              "effortLevel": "low"
+            }
+          claude_args: "--max-turns 1 --model claude-haiku-5-5 --effort low"
