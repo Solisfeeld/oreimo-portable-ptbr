@@ -38,6 +38,26 @@ jobs:
         with:
           fetch-depth: 1
 
+      - name: Validate active Claude account secret
+        env:
+          USE_ACCOUNT_2: ${{ contains(github.event.issue.labels.*.name, 'claude-conta-2') }}
+          HAS_TOKEN_1: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+          HAS_TOKEN_2: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_2 != '' }}
+        run: |
+          if [ "$USE_ACCOUNT_2" = "true" ]; then
+            echo "Conta ativa: Conta 2"
+            if [ "$HAS_TOKEN_2" != "true" ]; then
+              echo "::error::Secret CLAUDE_CODE_OAUTH_TOKEN_2 está vazio para a Conta 2 (label claude-conta-2 ativa)."
+              exit 1
+            fi
+          else
+            echo "Conta ativa: Conta 1"
+            if [ "$HAS_TOKEN_1" != "true" ]; then
+              echo "::error::Secret CLAUDE_CODE_OAUTH_TOKEN está vazio para a Conta 1."
+              exit 1
+            fi
+          fi
+
       - name: Run Claude Code
         id: claude
         # SHA fixado em main de anthropics/claude-code-action (Claude Code v2.1.357 + Agent SDK 0.3.357),
@@ -45,7 +65,7 @@ jobs:
         uses: anthropics/claude-code-action@d5bb3f4e60fb9de377ffdd760488cd5aaa44232a
         with:
           # Autenticação exclusiva via assinatura Claude Pro (sem ANTHROPIC_API_KEY).
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          claude_code_oauth_token: ${{ contains(github.event.issue.labels.*.name, 'claude-conta-2') && secrets.CLAUDE_CODE_OAUTH_TOKEN_2 || secrets.CLAUDE_CODE_OAUTH_TOKEN }}
 
           # Em PR aberta, a action faz checkout e push diretamente na branch da PR,
           # sem criar branches paralelas. Em Issue avulsa, usa `arquivo-completo` como base.
