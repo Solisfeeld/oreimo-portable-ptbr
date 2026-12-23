@@ -1,0 +1,1114 @@
+# CENA BKIR_0070A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 桐乃編・俺の妹に手助けしないわけがない
+EN: Kirino Route · There's No Way I Wouldn't Help My Little Sister
+HB: Rota Kirino · De jeito nenhum eu não ajudaria minha irmãzinha
+ES: Ruta de Kirino · Es Imposible Que Yo No Ayude A Mi Hermanita
+PT: Rota Kirino · Não tem como eu não ajudar minha irmã
+ST: ok
+
+@15 fala locutor=きりりん alinh=seq
+JP: こんにちは、えと、みんな元気だった？
+EN: Kiririn「Good day, err, is everyone doing well?」
+HB: Kiririn「Bom dia, err, estão todos bem?」
+ES: 「Buen día, err, ¿están todas bien?」
+PT: Oi, hum, como vocês estão?
+ST: ok
+
+@17 fala locutor=沙織 alinh=seq
+JP: まぁきりりんさん、お久しぶりですわ！　しばらくログインされなかったので心配しておりましたの
+EN: Saori「Ah, Kiririn-san, it has been a while! I was worried＿since you haven't logged on for quite some time.」
+HB: Saori「Ah, Kiririn-san, já faz um tempo! Eu estava＿preocupada, já que você não se conecta há＿algum tempo.」
+ES: 「Ah, ¡Kiririn-san, cuánto tiempo! Estaba preocupada ya＿que no te has conectado desde hace bastante tiempo.」
+PT: Ora, Kiririn-san, quanto tempo! Como você não entrava fazia dias, eu estava preocupada.
+NT: Saori no chat escreve como ojousama (～ですわ) — registro refinado.
+ST: ok
+
+@19 fala locutor=沙織 alinh=seq
+JP: いつもは毎日のようにお話していましたものね
+EN: Saori「You usually come online to chat with us almost＿daily.」
+HB: Saori「Você costuma ficar online para conversar conosco＿quase diariamente.」
+ES: 「Normalmente te conectas para chatear con nosotras casi＿a diario.」
+PT: Afinal, normalmente conversávamos quase todos os dias, não é mesmo?
+ST: ok
+
+@20 fala locutor=きりりん alinh=seq
+JP: ごめん、ちょっと仕事が忙しくて
+EN: Kiririn「Sorry, I was a little busy with work.」
+HB: Kiririn「Desculpe, eu estava um pouco ocupada com o＿trabalho.」
+ES: 「Perdón, estuve un poco ocupada con el trabajo.」
+PT: Desculpa, o trabalho tava meio puxado.
+ST: ok
+
+@22 fala locutor=黒猫 alinh=seq
+JP: ふ、てっきり生まれ故郷のスイーツ（笑）星に帰ったのかと思ってたわ
+EN: Kuroneko「Heh, I thought you had surely returned to your＿homeland, the planet of fashion mongers.」
+HB: Kuroneko「Heh, pensei que você tinha voltado para sua terra＿natal, o planeta dos monges da moda.」
+ES: 「Je, pensé que seguramente habías vuelto a tu tierra natal,＿el planeta de los esclavos de la moda.」
+PT: Hmph, pensei que você tivesse voltado ao seu planeta natal, o planeta das patricinhas (risos).
+ST: ok
+
+@23 fala id=2134 locutor=桐乃 alinh=id
+JP: ……なに、このいきなり失礼な奴
+EN: Kirino「...What's with the sudden impoliteness from this＿person?」
+HB: Kirino「...Por que a repentina indelicadeza dessa pessoa?」
+ES: 「...¿Qué pasa con la repentina grosería de esta persona?」
+PT: ......Quem é essa grossa do nada?
+ST: ok
+
+@24 fala id=9000 locutor=京介 alinh=id
+JP: いや、これは翻訳すると、『さみしかったわ。連絡くらいしてくれればいいのに』と言ってるんだ
+EN: Kyousuke「Well, to put it in a way you can understand, she's＿saying "I was lonely. You could have at least＿contacted me."」
+HB: Kyousuke「Bem, para dizer de uma forma que você possa＿entender, ela está dizendo "eu estava sozinha". Você＿poderia ao menos ter me contatado".」
+ES: 「Bueno, para decirlo de una manera que puedas entender,＿está diciendo «Estaba sola. Podrías al menos haberte＿contactado conmigo».」
+PT: Não, traduzindo, ela tá dizendo: "Senti sua falta. Podia pelo menos ter dado notícia".
+ST: ok
+
+@25 fala id=2135 locutor=桐乃 alinh=id
+JP: はぁ？　このイヤミな文面のどこをどう読めば、そう解釈できるわけ？
+EN: Kirino「Huh? How can you even interpret that annoying＿sentence that way?」
+HB: Kirino「Hã? Como você pode interpretar essa frase incômoda＿dessa maneira?」
+ES: 「¿Huh? ¿Cómo puedes siquiera interpretar esa oración＿molesta de esa manera?」
+PT: Hã? Como é que alguém lê esse texto cheio de veneno e entende isso?
+ST: ok
+
+@26 fala id=2136 locutor=桐乃 alinh=id
+JP: そんなへそ曲がりなやつ、いるはずないじゃん
+EN: Kirino「There's no way such a perverse person exists.」
+HB: Kirino「Não tem como existir uma pessoa tão perversa.」
+ES: 「No hay forma de que exista una persona tan perversa.」
+PT: Não existe ninguém do contra desse jeito.
+ST: ok
+
+@27 narracao id=7010 alinh=id
+JP: 俺の目の前にも一人いるな
+EN: The one before my eyes is also such a person.
+HB: Aquela diante dos meus olhos também é uma pessoa＿assim.
+ES: La que tengo ante mis ojos también es una persona así.
+PT: Tem uma bem na minha frente.
+ST: ok
+
+@28 fala id=9011 locutor=京介 alinh=id
+JP: それよりも、まずは京都土産の話だろ？
+EN: Kyousuke「Putting that aside, talk about the Kyoto souvenirs＿first, all right?」
+HB: Kyousuke「Deixando isso de lado, fale primeiro sobre os＿souvenirs de Kyoto, certo?」
+ES: 「Dejando eso a un lado, habla primero de los recuerdos＿de Kioto, ¿de acuerdo?」
+PT: Deixa isso pra lá: primeiro, o assunto das lembrancinhas de Kyoto, tá?
+ST: ok
+
+@29 fala id=2137 locutor=桐乃 alinh=id
+JP: ……チッ、わかったっつーの
+EN: Kirino「...Tch, I know that.」
+HB: Kirino「...Tch, eu sei disso.」
+ES: 「...Tch, lo sé.」
+PT: ......Tsc, já entendi.
+ST: ok
+
+@30 fala id=2138 locutor=桐乃 alinh=id
+JP: え～と、今さっき、死んだ魚のような目の男から、あんたたちに京都土産を渡したいって伝言をもらったんだけど、っと
+EN: Kirino「Err, the guy with eyes of a dead fish made me tell＿you guys that he would like to hand over souvenirs＿he got from Kyoto to you.」
+HB: Kirino「Err, o cara com os olhos de um peixe morto me fez＿dizer a vocês que gostaria de entregar-lhes os＿souvenirs que ele trouxe de Kyoto para vocês..」
+ES: 「Err, el chico con ojos de pez muerto me hizo decirles que le＿gustaría entregarles los recuerdos que trajo de Kioto.」
+PT: Hum, o cara de olhos de peixe morto acabou de pedir pra avisar que quer dar lembrancinhas de Kyoto pra vocês... e... enviado.
+NT: 〜っと: Kirino digita em voz alta e envia.
+ST: ok
+
+@31 fala id=9022 locutor=京介 alinh=id
+JP: し、死んだ魚……って
+EN: Kyousuke「D-Dead fish...?」
+HB: Kyousuke「P-Peixe morto...?」
+ES: 「¿P-Pez muerto...?」
+PT: P-peixe morto...?
+ST: ok
+
+@33 fala locutor=沙織 alinh=seq
+JP: あら、凶介お兄様がわたくしたちに？　どんなものでしょう？
+EN: Saori「Oh my, big brother Kyousuke wants to give us＿something? What kind of souvenirs are they?」
+HB: Saori「Oh meu, o irmão mais velho Kyousuke quer nos dar＿algo? Que tipo de souvenirs são?」
+ES: 「Oh cielos, ¿el hermano mayor Kyousuke quiere darnos＿algo? ¿Qué clase de recuerdos son?」
+PT: Ora, o Kyousuke-oniisama tem algo para nós? O que será?
+NT: 凶介: no chat a Saori grafa o nome com 凶 ('azar, mau agouro') em vez de 京 — mesma leitura (きょうすけ), alfinetada só visual, sem reação de ninguém e sem voz. Decisão: manter 'Kyousuke'. O PT não tem camada de grafia homófona; qualquer adaptação ('Kyou-azar-suke', 'Kyou$uke') vira apelido visível e artificial que o JP não tem. Perda registrada. (Mesmo nas 3 falas.)
+ST: ok
+
+@35 fala locutor=黒猫 alinh=seq
+JP: 先輩のセンスを考えるなら、お土産には期待しない方が無難ね
+EN: Kuroneko「If we were to consider Senpai's tastes, it's better＿for us not to have high expectations of the＿souvenirs.」
+HB: Kuroneko「Se fôssemos considerar os gostos do Senpai, seria＿melhor não termos grandes expectativas em relação＿aos souvenirs.」
+ES: 「Si consideráramos los gustos de Senpai, es mejor＿para nosotras no tener altas expectativas de los recuerdos.」
+PT: Considerando o gosto do senpai, o mais seguro é não esperar muito da lembrancinha.
+ST: ok
+
+@36 fala id=9033 locutor=京介 alinh=id
+JP: ……誰もフォローしてくれねえ
+EN: Kyousuke「...No one is supporting me.」
+HB: Kyousuke「...Ninguém está me apoiando.」
+ES: 「...Nadie me apoya.」
+PT: ......Ninguém me defende.
+ST: ok
+
+@37 fala id=2139 locutor=桐乃 alinh=id
+JP: なにブツブツ言ってんの？　で、次は何を話せばいいわけ？
+EN: Kirino「What are you mumbling about? So, what should I＿say next?」
+HB: Kirino「Sobre o que você está murmurando? Então, o que＿devo dizer a seguir?」
+ES: 「¿Qué estás murmurando? Entonces, ¿qué debería decir＿después?」
+PT: Tá resmungando o quê? E aí, o que eu falo agora?
+ST: ok
+
+@39 fala id=9044 locutor=京介 alinh=id
+JP: うぅ……
+EN: Kyousuke「Guh...」
+HB: Kyousuke「Guh...」
+ES: 「Guh...」
+PT: Uuh...
+ST: ok
+
+@40 fala id=9055 locutor=京介 alinh=id
+JP: ええと、つ、次はだな……
+EN: Kyousuke「Err, n-next...」
+HB: Kyousuke「Err, p-próximo...」
+ES: 「Err, l-lo siguiente...」
+PT: Hum, a-agora é...
+ST: ok
+
+@41 narracao id=7011 alinh=id
+JP: この間のゲーム大会の話なんかどうだろう？
+EN: How about talking about the recent game＿tournament?
+HB: Que tal falar sobre o recente torneio de jogos?
+ES: ¿Qué tal hablar del torneo de juegos reciente?
+PT: Que tal o assunto do torneio de outro dia?
+ST: ok
+
+@43 fala id=9066 locutor=京介 alinh=id
+JP: まぁ、適当に話の流れにあわせていけばいいと思うぞ
+EN: Kyousuke「Well, just following the flow of the conversation＿naturally will suffice, I guess.」
+HB: Kyousuke「Bem, apenas seguir o fluxo da conversa naturalmente＿será suficiente, eu acho.」
+ES: 「Bueno, solo seguir el flujo de la conversación naturalmente＿bastará, supongo.」
+PT: Bom, acho que é só ir acompanhando o rumo da conversa.
+ST: ok
+
+@44 fala id=2140 locutor=桐乃 alinh=id
+JP: は？　そんなんでいいの？　じゃぁ…………
+EN: Kirino「Huh? So that's okay? Then...」
+HB: Kirino「Hã? Então está tudo bem? Então...」
+ES: 「¿Huh? ¿Así que está bien? Entonces...」
+PT: Hã? Só isso? Então............
+ST: ok
+
+@46 narracao id=7012 alinh=id
+JP: 二人とも根はいい奴だし、桐乃が何を書いても、なんだかんだフォローを入れてくれるだろ
+EN: The two of them are good girls inside, so whatever＿Kirino types, they'll follow through somehow.
+HB: As duas são boas garotas por dentro, portanto＿qualquer que seja o tipo de Kirino, elas seguirão＿adiante de alguma forma.
+ES: Las dos son buenas chicas por dentro, así que lo que sea＿que Kirino escriba, lo seguirán de alguna manera.
+PT: As duas são boas pessoas no fundo; escreva o que a Kirino escrever, no fim elas vão dar um jeito de contornar.
+NT: Revisão: repetição 'de um jeito ou de outro... dar um jeito' eliminada (なんだかんだ = no fim).
+ST: ok
+
+@47 narracao id=7013 alinh=id
+JP: 安心して、桐乃たちのチャットを見守っていよう……
+EN: I'll just relax and watch over the chat between＿Kirino and the other two...
+HB: Vou apenas relaxar e observar a conversa entre＿Kirino e os outras duas...
+ES: Solo me relajaré y vigilaré el chat entre Kirino y las otras dos...
+PT: Vou ficar tranquilo, só acompanhando o chat da Kirino com elas...
+ST: ok
+
+@48 fala id=2141 locutor=桐乃 alinh=id
+JP: えっと……さっきからゲームとかアニメとかの話ばっかりでマジうざいんですけど？　っと
+EN: Kirino「Err... He's been talking about nothing but games＿and anime for a while now and is being seriously＿annoying, you know? Send.」
+HB: Kirino「Err... Ele não fala de nada além de jogos e anime＿há algum tempo e está sendo seriamente chato,＿sabe? Enviar.」
+ES: 「Err... Ha estado hablando de nada más que juegos y anime＿por un tiempo y está siendo seriamente molesto, ¿sabes?＿Enviar.」
+PT: Hum... desde agora há pouco é só papo de jogo e anime, que saco, sabia?... e... enviado.
+NT: EN errou o sujeito ('He's been'); JP: o papo (das duas) só é de jogo/anime.
+ST: ok
+
+@50 fala id=9077 locutor=京介 alinh=id
+JP: ……って、てめえなんてこと書いてやがるっ！？
+EN: Kyousuke「...Wait, what the heck are you writing?!」
+HB: Kyousuke「...Espere, o que diabos você está escrevendo?!」
+ES: 「...¡Espera, ¿qué demonios estás escribiendo?!」
+PT: ......Ei, o que você tá escrevendo aí!?
+ST: ok
+
+@51 narracao id=7014 alinh=id
+JP: 空気が読めないにもほどがあるだろ！！
+EN: There's a limit up to not being able to read the＿atmosphere!!
+HB: Há um limite para não conseguir ler a atmosfera!!
+ES: ¡¡Hay un límite para no poder leer el ambiente!!
+PT: Não ler o clima tem limite!!
+ST: ok
+
+@53 fala locutor=沙織 alinh=seq
+JP: き、きりりんさん、今日は何かあったんですの？　なんだかいつもと様子が違うような……
+EN: Saori「Ki-Kiririn-san, did something happen today? You＿seem to be acting different from usual...」
+HB: Saori「Ki-Kiririn-san, aconteceu alguma coisa hoje? Você＿parece estar agindo diferente do normal...」
+ES: 「Ki-Kiririn-san, ¿pasó algo hoy? Pareces estar actuando＿diferente a lo habitual...」
+PT: K-Kiririn-san, aconteceu alguma coisa hoje? Você parece um pouco diferente do normal...
+ST: ok
+
+@55 fala locutor=黒猫 alinh=seq
+JP: ええ、いつもの１６倍は不愉快ね
+EN: Kuroneko「Yes, usually you're 16 times more unpleasant.」
+HB: Kuroneko「Sim, geralmente você é 16 vezes mais desagradável.」
+ES: 「Sí, normalmente eres 16 veces más desagradable.」
+PT: Sim, dezesseis vezes mais desagradável que o normal.
+NT: EN errou; JP: いつもの16倍は不愉快 = 16x mais desagradável que o normal.
+ST: ok
+
+@57 fala locutor=黒猫 alinh=seq
+JP: 漆黒に塗れたあなたの魂は、煉獄に落ちるといいわ
+EN: Kuroneko「I hope your black-stained soul falls into the depths＿of purgatory.」
+HB: Kuroneko「Espero que sua alma manchada de preto caia nas＿profundezas do purgatório.」
+ES: 「Espero que tu alma manchada de negro caiga en＿las profundidades del purgatorio.」
+PT: Que sua alma, coberta de trevas, despenque no purgatório.
+ST: ok
+
+@58 fala locutor=きりりん alinh=seq
+JP: は？　意味わかんないんだケド
+EN: Kiririn「Huh? I don't get what you're saying at all.」
+HB: Kiririn「Hã? Eu não entendo o que você está dizendo.」
+ES: 「¿Huh? No entiendo nada de lo que estás diciendo.」
+PT: Hã? Não entendi nada.
+ST: ok
+
+@60 fala locutor=黒猫 alinh=seq
+JP: あなたこそ、この間までそのゲームやアニメの話を嬉々としていたのだけれど
+EN: Kuroneko「Right back at you. You were joyfully talking about＿that game and anime just the other day.」
+HB: Kuroneko「O mesmo para você. Você estava falando alegremente＿sobre esse jogo e anime ainda no outro dia.」
+ES: 「Te lo devuelvo. Estabas hablando alegremente sobre ese＿juego y anime el otro día.」
+PT: Diz a pessoa que, até outro dia, falava toda contente desses jogos e animes.
+ST: ok
+
+@61 fala locutor=きりりん alinh=seq
+JP: いや普通、年頃の女の子の話題つったらお化粧とかファッションとかでしょ？　おかしいのはあんたら……
+EN: Kiririn「No, usually, the topics discussed by girls our age＿are about make-up or fashion, right? You guys are＿the strange ones...」
+HB: Kiririn「Não, geralmente os assuntos discutidos pelas＿meninas da nossa idade são sobre maquiagem ou moda,＿certo? Vocês são as estranhas...」
+ES: 「No, normalmente, los temas discutidos por las chicas de＿nuestra edad son sobre maquillaje o moda, ¿verdad? Ustedes＿son las raras...」
+PT: Não, o normal é garota da nossa idade falar de maquiagem e moda, né? Estranhas são vocês...
+ST: ok
+
+@62 fala id=9088 locutor=京介 alinh=id
+JP: やめろって。そこまで言わなくてもいいだろ
+EN: Kyousuke「I told you to stop. There's no need for you to say＿that much.」
+HB: Kyousuke「Eu disse para você parar. Não há necessidade de＿você dizer tanto.」
+ES: 「Te dije que pares. No hay necesidad de que digas tanto.」
+PT: Para com isso. Não precisa falar desse jeito.
+ST: ok
+
+@63 fala id=2142 locutor=桐乃 alinh=id
+JP: こういう勘違いしてるのは、一回ガツンと言わなきゃだめなのよ
+EN: Kirino「To solve this kind of misunderstanding, you have to＿tell the other person straight up.」
+HB: Kirino「Para resolver esse tipo de mal-entendido, você＿deve contar diretamente à outra pessoa.」
+ES: 「Para resolver este tipo de malentendido, tienes que decirle＿a la otra persona directamente.」
+PT: Gente equivocada assim precisa ouvir umas verdades de uma vez.
+ST: ok
+
+@64 narracao id=7016 alinh=id
+JP: いつものおまえが聞いたら血管ぶち切れるようなことを平気で書きやがって
+EN: You just calmly typed something that would make＿your usual self flip out angrily if you read it.
+HB: Você simplesmente digitou calmamente algo que＿faria com que seu eu habitual ficasse furioso se＿você o lesse.
+ES: Acabas de escribir calmadamente algo que haría que tu yo＿habitual se enfureciera si lo leyera.
+PT: Escrevendo na maior tranquilidade umas coisas que fariam a Kirino de sempre estourar uma veia.
+ST: ok
+
+@65 narracao id=7017 alinh=id
+JP: あーあ、あいつら今ごろ、パソコンの前で、ぽかーんってしてんだろうな
+EN: Aaah, those girls are probably looking＿open-mouthed at the screen of their computers＿right now.
+HB: Aaah, essas garotas provavelmente estão olhando＿boquiabertas para a tela de seus computadores＿agora.
+ES: Aaah, esas chicas probablemente están mirando con la boca＿abierta la pantalla de sus computadoras ahora mismo.
+PT: Aaah, aquelas duas devem estar de queixo caído na frente do computador agora.
+ST: ok
+
+@66 narracao id=7018 alinh=id
+JP: くそっ、後でフォローいれとかねえと……
+EN: Damn it, I'll have to do something about that later...
+HB: Droga, vou ter que fazer algo sobre isso mais＿tarde...
+ES: Maldición, tendré que hacer algo al respecto después...
+PT: Droga, depois eu vou ter que consertar isso...
+ST: ok
+
+@68 fala id=9099 locutor=京介 alinh=id
+JP: 桐乃、こないだ大会でもらった賞品の話をしてみろ
+EN: Kyousuke「Kirino, talk about the prizes we won from the game＿tournament the other day.」
+HB: Kyousuke「Kirino, fala sobre os prêmios que ganhamos no＿outro dia do torneio de jogo.」
+ES: 「Kirino, habla de los premios que ganamos del torneo＿de juegos el otro día.」
+PT: Kirino, fala do prêmio do torneio de outro dia.
+NT: Revisão: こないだ大会でもらった賞品 sem sujeito; 'vocês ganharam' excluía Kyousuke, que também jogou (@165-167).
+ST: ok
+
+@69 fala id=2143 locutor=桐乃 alinh=id
+JP: は？　そんなもん知らないし。普通にムリ
+EN: Kirino「Huh? I don't know anything about that. Talking＿about it normally is impossible.」
+HB: Kirino「Hã? Eu não sei nada sobre isso. Falar sobre＿isso normalmente é impossível.」
+ES: 「¿Huh? No sé nada sobre eso. Hablar de ello normalmente＿es imposible.」
+PT: Hã? Eu não sei nada disso. Não dá, simplesmente.
+ST: ok
+
+@70 fala id=9110 locutor=京介 alinh=id
+JP: 別に何でもいいから。みんな賞品をどうしてるか、とか、とにかく話題に出してみてくれ
+EN: Kyousuke「It doesn't matter what you say. You can ask what＿everyone is doing with their prizes, for example.＿Anyway, just bring up the topic.」
+HB: Kyousuke「Não importa o que você diz. Você pode perguntar＿o que cada um está fazendo com seus prêmios, por＿exemplo. De qualquer forma, é só trazer o tópico.」
+ES: 「No importa lo que digas. Puedes preguntar qué está＿haciendo cada una con sus premios, por ejemplo. De todos＿modos, solo saca el tema.」
+PT: Pode ser qualquer coisa. Pergunta o que cada uma fez com o prêmio, por exemplo; só puxa o assunto.
+ST: ok
+
+@71 narracao id=7019 alinh=id
+JP: あの気遣い上手な沙織のことだ
+EN: After all, the other party includes the really＿considerate Saori.
+HB: Afinal, a outra parte inclui a tão atenciosa Saori.
+ES: Después de todo, la otra parte incluye a la muy considerada＿Saori.
+PT: Afinal, do outro lado está a Saori, que é ótima em ser atenciosa.
+ST: ok
+
+@72 narracao id=7020 alinh=id
+JP: 強引にでも話を向ければ、いい感じで広げてくれるに違いねえ
+EN: Even if a topic is forcibly brought up, she'll＿definitely make sure that the conversation＿develops pleasantly.
+HB: Mesmo que um tópico seja abordado à força, ela＿definitivamente se certificará de que a conversa＿se desenvolva de maneira agradável.
+ES: Incluso si un tema es sacado a la fuerza, definitivamente＿se asegurará de que la conversación se desarrolle＿agradablemente.
+PT: Mesmo que o assunto venha meio forçado, ela com certeza vai desenvolver a conversa direitinho.
+ST: ok
+
+@73 fala id=2144 locutor=桐乃 alinh=id
+JP: ……わかった
+EN: Kirino「...I get it.」
+HB: Kirino「...Entendo.」
+ES: 「...Lo entiendo.」
+PT: ......Tá bom.
+ST: ok
+
+@74 fala locutor=きりりん alinh=seq
+JP: そういえば、こないだの大会でもらった賞品なんだけどさ。あれ、みんなどうしてる？
+EN: Kiririn「Come to think of it, about the prizes we won from＿the game tournament the other day. What did＿everyone do with theirs?」
+HB: Kiririn「Pensando bem, nos prêmios que ganhamos no torneio＿do jogo outro dia. O que cada um fez com o deles?」
+ES: 「Ahora que lo pienso, sobre los premios que ganamos＿del torneo de juegos el otro día. ¿Qué hizo cada una con＿los suyos?」
+PT: Falando nisso, o prêmio que a gente ganhou no torneio de outro dia... o que vocês fizeram com ele?
+ST: ok
+
+@76 fala locutor=沙織 alinh=seq
+JP: わたくしの触手妹ポスターは防水処理して、バスカーテンに加工し直しましたの。おかげでお風呂の時間も楽しく過ごせておりますわ
+EN: Saori「I waterproofed my Tentacle Little Sister poster and＿made it into a bath curtain. I can spend my bath＿time happily thanks to that.」
+HB: Saori「Eu impermeabilizei meu pôster da irmãzinha＿Tentáculo e o transformei em uma cortina de banho.＿Posso passar meu tempo de banho feliz com isso.」
+ES: 「Impermeabilicé mi póster de Tentacle Little Sister y＿lo convertí en una cortina de baño. Puedo pasar mi tiempo＿de baño feliz gracias a eso.」
+PT: Impermeabilizei meu pôster da Irmãzinha Tentáculo e fiz dele uma cortina de box. Assim, a hora do banho ficou uma delícia.
+ST: ok
+
+@78 fala locutor=黒猫 alinh=realocado?
+JP: あの設定集の知識は、既に私の内面世界の中に吸収済み。もはや、本と言う形でしかないアレに興味はないわ
+EN: Kuroneko「I've finished absorbing the knowledge from that＿encyclopedia into my inner world. I no longer have＿any interest in that item whose form can only be」
+EN: Kuroneko「called a book.」
+HB: Kuroneko「Acabei absorvendo o conhecimento dessa enciclopédia＿em meu mundo interior. Não tenho mais interesse＿naquele item cuja forma」
+HB: Kuroneko「só pode ser chamada de livro.」
+ES: 「He terminado de absorber el conocimiento de esa＿enciclopedia en mi mundo interior. Ya no tengo ningún＿interés en ese artículo cuya forma solo puede ser」
+ES: 「llamada un libro.」
+PT: Já absorvi o conhecimento daquele compêndio no meu mundo interior. Aquilo, agora mera forma de livro, não me interessa mais.
+ST: ok
+
+@79 fala id=2145 locutor=桐乃 alinh=id
+JP: ねぇ……こいつら何言ってんの？　ってか触手って何？
+EN: Kirino「Hey... what are these people saying? Rather, what＿does she mean by tentacles?」
+HB: Kirino「Ei... o que essas pessoas estão dizendo? Ou melhor,＿o que ela quer dizer com tentáculos?」
+ES: 「Oye... ¿qué están diciendo estas personas? Más bien, ¿qué＿quiere decir con tentáculos?」
+PT: Escuta... do que essas aí tão falando? Aliás, que tentáculo é esse?
+ST: ok
+
+@80 fala id=9121 locutor=京介 alinh=id
+JP: ……あんま深く気にするな
+EN: Kyousuke「...It's best that you don't think about it too deeply.」
+HB: Kyousuke「...É melhor que você não pense muito nisso.」
+ES: 「...Es mejor que no lo pienses demasiado.」
+PT: ......Melhor não pensar muito nisso.
+ST: ok
+
+@81 narracao id=7021 alinh=id
+JP: ちなみに触手妹ってのはシスカリに出てくる魔導院レイカってキャラの通称なんだけど……
+EN: By the way, Tentacle Little Sister is the nickname＿of the character, Madouin Reika, that appears in＿Siscaly, but...
+HB: A propósito, Tentacle Little Sister é o apelido da＿personagem, Madouin Reika, que aparece em Siscaly,＿mas...
+ES: Por cierto, Tentacle Little Sister es el apodo del personaje,＿Madouin Reika, que aparece en Siscaly, pero...
+PT: Aliás, "Irmãzinha Tentáculo" é o apelido de uma personagem de Siscaly chamada Madouin Reika...
+ST: ok
+
+@82 narracao id=7022 alinh=id
+JP: 風呂場で触手妹って……そのセレクトはどうなのよ？
+EN: Putting the Tentacle Little Sister in the bathroom...＿why did she make such a choice?
+HB: Colocar a Irmãzinha Tentáculo no banheiro...＿por que ela fez tal escolha?
+ES: Poniendo a la Tentacle Little Sister en el baño... ¿por qué hizo＿una elección así?
+PT: Irmãzinha Tentáculo no banheiro... que escolha é essa?
+ST: ok
+
+@84 fala locutor=沙織 alinh=seq
+JP: 確か、きりりんさんは声優さんのサイン色紙でしたわね
+EN: Saori「If I remember correctly, Kiririn-san's portion was＿the autograph board signed by a seiyuu.」
+HB: Saori「Se bem me lembro, a parte de Kiririn-san era＿o quadro de autógrafos assinado por uma＿seiyuuu.」
+ES: 「Si recuerdo correctamente, la parte de Kiririn-san era＿la tablilla de autógrafos firmada por un seiyuu.」
+PT: Se não me engano, o seu foi o shikishi autografado de seiyuu, não é, Kiririn-san?
+NT: 声優 sem gênero no JP → 'de seiyuu'.
+ST: ok
+
+@86 fala locutor=沙織 alinh=seq
+JP: 部屋に飾ったら画像を送ってくれると仰ってましたけどその後どうされましたの？
+EN: Saori「You even said you would send us a photo of it being＿displayed in your room, but what happened＿afterwards?」
+HB: Saori「Você até disse que iria nos mandar uma foto dele＿exposto no seu quarto, mas o que aconteceu＿depois?」
+ES: 「Incluso dijiste que nos enviarías una foto de ella exhibida＿en tu habitación, pero ¿qué pasó después?」
+PT: Você disse que mandaria uma foto quando o pendurasse no quarto. Como ficou?
+ST: ok
+
+@87 fala locutor=きりりん alinh=seq
+JP: え……
+EN: Kiririn「Eh...」
+HB: Kiririn「Eh...」
+ES: 「¿Eh...」
+PT: Hã...
+ST: ok
+
+@88 narracao id=7023 alinh=id
+JP: や、やべ！
+EN: C-Crap!
+HB: D-Droga!
+ES: ¡M-Mierda!
+PT: F-ferrou!
+ST: ok
+
+@94 fala id=2146 locutor=桐乃 alinh=id
+JP: ちょっと、どういうこと？
+EN: Kirino「Hold on, what's going on?」
+HB: Kirino「Espere, o que está acontecendo?」
+ES: 「Espera, ¿qué está pasando?」
+PT: Peraí, que história é essa?
+ST: ok
+
+@95 fala id=9132 locutor=京介 alinh=id
+JP: こ、この色紙だ。早くこれを携帯でとって送れ
+EN: Kyousuke「I-It's this autograph board. Quickly take a photo of＿it with your cell phone and send it to them.」
+HB: Kyousuke「É este quadro de autógrafos. Tire rapidamente uma＿foto dele com seu celular e envie-a para elas.」
+ES: 「E-Es esta tablilla de autógrafos. Rápidamente toma una foto＿de ella con tu teléfono celular y envíalasela.」
+PT: É-é este shikishi. Tira uma foto com o celular e manda logo.
+ST: ok
+
+@96 fala id=2147 locutor=桐乃 alinh=id
+JP: な、なにこれ……誰のサインだかもわかんない上に、なんかオタク丸だしのイラストがついてるんですけど
+EN: Kirino「W-What's this... Not only do I have no idea whose＿autograph that is, the illustration on it reeks of＿otaku.」
+HB: Kirino「O que é isso... Não só não faço ideia de quem é o＿autógrafo, como a ilustração nele cheira a otaku.」
+ES: 「¿Q-Qué es esto...? No solo no tengo idea de quién es ese＿autógrafo, la ilustración en ella apesta a otaku.」
+PT: Q-que é isso... Nem sei de quem é o autógrafo e ainda tem uma ilustração otaku descarada.
+ST: ok
+
+@97 fala id=2148 locutor=桐乃 alinh=id
+JP: っていうかもう限界。なんでこのあたしがこんなオタ１００％の話に乗らなきゃいけないわけ？
+EN: Kirino「Rather, this is my limit. Why do I have to join in on＿this 100% otaku filled conversation?」
+HB: Kirino「Ao contrário, este é o meu limite. Por que eu tenho＿que participar desta conversa 100% otaku?」
+ES: 「Más bien, este es mi límite. ¿Por qué tengo que unirme＿a esta conversación llena 100% de otaku?」
+PT: Aliás, chega, não aguento mais. Por que eu tenho que entrar nessa conversa 100% otaku?
+ST: ok
+
+@98 fala id=9143 locutor=京介 alinh=id
+JP: お、落ち着け、こいつらも悪気はないんだ
+EN: Kyousuke「C-Calm down, these people have no ill intentions.」
+HB: Kyousuke「C-Calma, essa gente não tem más intenções.」
+ES: 「C-Cálmate, estas personas no tienen malas intenciones.」
+PT: C-calma, elas não fazem por mal.
+ST: ok
+
+@99 fala id=2149 locutor=桐乃 alinh=id
+JP: うっさい。悪気はなくてもムカつくもんはムカつく
+EN: Kirino「Shut up. Even if there aren't any ill intentions, what＿makes me angry just makes me angry.」
+HB: Kirino「Cale a boca. Mesmo que não haja más intenções,＿o que me irrita simplesmente me irrita.」
+ES: 「Cállate. Incluso si no hay malas intenciones, lo que＿me enoja simplemente me enoja.」
+PT: Cala a boca. Mesmo sem maldade, o que irrita, irrita.
+ST: ok
+
+@100 fala id=9154 locutor=京介 alinh=id
+JP: あああ、もう！　その話は後だ！　とりあえず今は、後で送るとか言って適当に誤魔化せ
+EN: Kyousuke「Aaah, geez! We can talk about that later! For now,＿say that you'll send it to them later and properly＿deceive them.」
+HB: Kyousuke「Aaah, caramba! Podemos falar sobre isso mais＿tarde! Por enquanto, diga que você lhes enviará isso＿mais tarde e as enganará adequadamente.」
+ES: 「Aaah, ¡Dios! ¡Podemos hablar de eso después! Por ahora, di＿que se la enviarás después y engáñalas adecuadamente.」
+PT: Aaah, chega! Disso a gente fala depois! Por enquanto, diz que manda depois e disfarça.
+ST: ok
+
+@101 narracao id=7024 alinh=id
+JP: まずいな、二人のオタトークに置いてけぼりを食らって、桐乃の怒りが限界に達してる
+EN: This is bad. Kirino can't keep up with the otaku＿conversation with these two, and her anger is＿reaching its limit.
+HB: Isto é ruim. Kirino não consegue acompanhar a＿conversa de otaku com estas duas, e sua raiva＿está chegando ao seu limite.
+ES: Esto es malo. Kirino no puede seguir el ritmo de＿la conversación otaku con estas dos, y su enojo está llegando＿a su límite.
+PT: Que droga: ficando pra trás no papo otaku das duas, a raiva da Kirino chegou no limite.
+ST: ok
+
+@102 narracao id=7025 alinh=id
+JP: ショック療法を期待したんだけど、この様子じゃ無理か……
+EN: Although I was hoping that some shock therapy＿would work, based on how things are looking right＿now, it's no good...
+HB: Embora eu esperasse que alguma terapia de choque＿funcionasse, com base em como as coisas estão＿agora, não adianta...
+ES: Aunque esperaba que alguna terapia de shock funcionara,＿según cómo se ven las cosas ahora mismo, no sirve...
+PT: Eu esperava que funcionasse como terapia de choque, mas, desse jeito, não vai dar...
+ST: ok
+
+@106 fala locutor=きりりん alinh=seq
+JP: ごめん、忘れてた。今度写メ送る
+EN: Kiririn「Sorry, I forgot about it. I'll send the photo over＿another time.」
+HB: Kiririn「Desculpe, eu esqueci sobre isso. Vou enviar a＿foto em outra ocasião.」
+ES: 「Perdón, lo olvidé. Enviaré la foto en otra ocasión.」
+PT: Desculpa, esqueci. Depois eu mando a foto.
+ST: ok
+
+@108 fala locutor=沙織 alinh=seq
+JP: いいえ、気にしないでくださいまし
+EN: Saori「No, please don't worry about it.」
+HB: Saori「Não, por favor, não se preocupe com isso.」
+ES: 「No, por favor no te preocupes por ello.」
+PT: Imagine, não se preocupe.
+ST: ok
+
+@110 fala locutor=沙織 alinh=seq
+JP: うふふ、写メといえば、お会いして何度目かのオフ会の時三人で撮りましたわね
+EN: Saori「Ufufu, speaking of photos, we took a photo of the＿three of us during one of the many times we got＿together at an offline meeting.」
+HB: Saori「Ufufu, por falar em fotos, tiramos uma foto de nós＿três em uma das muitas vezes que nos reunimos em＿uma reunião offline.」
+ES: 「Ufufu, hablando de fotos, nos tomamos una foto de las tres＿durante una de las muchas veces que nos reunimos en＿una reunión fuera de línea.」
+PT: Hihi, falando em fotos, numa das nossas reuniões presenciais nós três tiramos uma foto juntas, não foi?
+NT: 三人 = Saori, Kuroneko e Kirino (todas garotas) → 'juntas'.
+ST: ok
+
+@111 fala locutor=きりりん alinh=seq
+JP: しゃ、写メ？　そんなもんあるの？
+EN: Kiririn「P-Photo? Was there such a thing?」
+HB: Kiririn「F-Foto? Existia tal coisa?」
+ES: 「¿F-Foto? ¿Existía tal cosa?」
+PT: F-foto? Existe uma foto dessas?
+ST: ok
+
+@113 fala locutor=沙織 alinh=seq
+JP: あら？　きりりんさんには送っておりませんでしたか？　ごめんなさい、うっかりしていたようですわ
+EN: Saori「Oh my? I didn't send it to Kiririn-san? Sorry, it must＿have carelessly slipped my mind.」
+HB: Saori「Oh meu? Eu não enviei para Kiririn-san? Desculpe,＿deve ter me esquecido descuidadamente.」
+ES: 「¿Oh cielos? ¿No se la envié a Kiririn-san? Perdón, debe＿haberse deslizado descuidadamente de mi mente.」
+PT: Ora? Eu não mandei para você, Kiririn-san? Desculpe, devo ter me distraído.
+ST: ok
+
+@115 fala locutor=沙織 alinh=seq
+JP: では、今お送りしますわね
+EN: Saori「Then, I'll send it to you now.」
+HB: Saori「Então, eu vou enviar para você agora.」
+ES: 「Entonces, se la enviaré ahora.」
+PT: Então vou mandar agora mesmo.
+ST: ok
+
+@118 fala id=2150 locutor=桐乃 alinh=id
+JP: ……え……？
+EN: Kirino「... Eh...?」
+HB: Kirino「...Eh...?」
+ES: 「...¿Eh...?」
+PT: ......Hã......?
+ST: ok
+
+@123 fala id=2151 locutor=桐乃 alinh=id
+JP: なに……これ……あたし？
+EN: Kirino「What's... this.... it's me?」
+HB: Kirino「O que é... isto.... sou eu?」
+ES: 「¿Qué es... esto.... soy yo?」
+PT: O que... é isso... sou eu?
+ST: ok
+
+@124 fala id=9165 locutor=京介 alinh=id
+JP: ああ、このゴスロリ服が黒猫、グルグルメガネのデカいのが沙織だ
+EN: Kyousuke「Yes, the one in the Gothic Lolita outfit is Kuroneko,＿and the big one with swirly glasses is Saori.」
+HB: Kyousuke「Sim, a que está na roupa de Lolita gótica é a＿Kuroneko, e a maior com óculos de redemoinho é a＿Saori.」
+ES: 「Sí, la del atuendo gótico lolita es Kuroneko, y la grande＿con anteojos espiralados es Saori.」
+PT: É. A de gothic lolita é a Kuroneko, e a grandona de óculos de espiral é a Saori.
+ST: ok
+
+@125 fala id=2152 locutor=桐乃 alinh=id
+JP: でも……あたしこんなの撮った覚えない
+EN: Kirino「But... I don't remember taking this photo before.」
+HB: Kirino「Mas... não me lembro de ter tirado essa foto＿antes.」
+ES: 「Pero... no recuerdo haberme tomado esta foto antes.」
+PT: Mas... eu não lembro de ter tirado essa foto.
+ST: ok
+
+@126 fala id=9176 locutor=京介 alinh=id
+JP: ……この写真のおまえ、すげえ楽しそうだよな
+EN: Kyousuke「...You look really happy in this photo.」
+HB: Kyousuke「...Você parece muito feliz nesta foto.」
+ES: 「...Te ves muy feliz en esta foto.」
+PT: ......Você tá com uma cara tão feliz nessa foto, né.
+ST: ok
+
+@127 fala id=9187 locutor=京介 alinh=id
+JP: ……わかるだろ？　こいつらは、本当におまえの友達なんだ
+EN: Kyousuke「...You understand, right? These people really are＿your friends.」
+HB: Kyousuke「...Você entende, certo? Essas pessoas são＿realmente suas amigas.」
+ES: 「...Entiendes, ¿verdad? Estas personas de verdad son tus＿amigas.」
+PT: ......Entende agora? Elas são suas amigas de verdade.
+ST: ok
+
+@128 fala id=2153 locutor=桐乃 alinh=id
+JP: ……そん……な……
+EN: Kirino「... How... is that...」
+HB: Kirino「...Como... isso...」
+ES: 「... Cómo... es eso...」
+PT: ......Não... pode...
+ST: ok
+
+@134 fala id=9198 locutor=京介 alinh=id
+JP: お、おい桐乃、どこ行くんだよ？
+EN: Kyousuke「Hey, Kirino, where are you going?」
+HB: Kyousuke「Ei, Kirino, onde você está indo?」
+ES: 「Oye, Kirino, ¿a dónde vas?」
+PT: E-ei, Kirino, aonde você vai?
+ST: ok
+
+@139 fala locutor=桐乃 alinh=seq
+JP: ……………………
+EN: Kirino「.........」
+HB: Kirino「.........」
+ES: 「.........」
+PT: ........................
+ST: ok
+
+@151 fala id=9209 locutor=京介 alinh=id
+JP: そうだな。次はシスカリのゲーム大会の話をしてみよう
+EN: Kyousuke「I know, try talking about the Siscaly Game＿tournament next.」
+HB: Kyousuke「Já sei, tente falar a seguir sobre o torneio de＿jogos de Siscaly.」
+ES: 「Lo sé, intenta hablar sobre el torneo del juego Siscaly＿después.」
+PT: Já sei. Agora tenta falar do torneio de Siscaly.
+ST: ok
+
+@155 fala id=2154 locutor=桐乃 alinh=id
+JP: ハァ！？　そんなの知らないって！
+EN: Kirino「Huh?! I don't know anything about that!」
+HB: Kirino「Hã?! Eu não sei nada sobre isso!」
+ES: 「¡¿Huh?! ¡No sé nada sobre eso!」
+PT: Hã!? Eu não sei nada disso!
+ST: ok
+
+@156 fala id=9220 locutor=京介 alinh=id
+JP: 知らなくてもおまえは確実に参加したんだ。なら体が覚えているはず。喋っているうちに思い出すって
+EN: Kyousuke「Even if you don't know about it, you certainly＿participated. So your body must remember it. You'll＿remember as you speak about it.」
+HB: Kyousuke「Mesmo que você não saiba, com certeza você＿participou. Portanto, seu corpo deve lembrar-se＿disso. Você se lembrará enquanto fala sobre isso.」
+ES: 「Incluso si no sabes sobre ello, ciertamente participaste. Así＿que tu cuerpo debe recordarlo. Lo recordarás mientras hables＿de ello.」
+PT: Mesmo que não saiba, você participou, com certeza. Então o corpo deve lembrar. Conversando, você lembra.
+ST: ok
+
+@157 fala id=2155 locutor=桐乃 alinh=id
+JP: チッ、マンガの見過ぎだっつーの
+EN: Kirino「Tsk, you read way too much manga.」
+HB: Kirino「Tsk, você lê mangá demais.」
+ES: 「Tsk, lees demasiado manga.」
+PT: Tsc, você lê mangá demais.
+ST: ok
+
+@161 fala locutor=きりりん alinh=seq
+JP: えーと……ところでシスカリの大会ってさあ……
+EN: Kiririn「Err... By the way, about the Siscaly tournament...」
+HB: Kiririn「Err... A propósito, sobre o torneio de Siscaly...」
+ES: 「Err... Por cierto, sobre el torneo de Siscaly...」
+PT: Hum... aliás, aquele torneio de Siscaly...
+ST: ok
+
+@163 fala locutor=沙織 alinh=seq
+JP: あれは本当に残念でしたわね
+EN: Saori「That really was a pity.」
+HB: Saori「Isso realmente foi uma pena.」
+ES: 「Eso realmente fue una lástima.」
+PT: Foi mesmo uma pena, não?
+ST: ok
+
+@165 fala locutor=黒猫 alinh=seq
+JP: あなたのお兄さんのヘタレ度は私の予想をはるかに超えていたわ
+EN: Kuroneko「Your brother's incompetence surpassed my＿expectations by far.」
+HB: Kuroneko「A incompetência de seu irmão superou de longe＿minhas expectativas.」
+ES: 「La incompetencia de tu hermano superó mis expectativas＿con creces.」
+PT: O nível de frouxidão do seu irmão superou de longe as minhas previsões.
+ST: ok
+
+@167 fala locutor=沙織 alinh=realocado?
+JP: まぁまぁ、凶介お兄様はアーケード版をやったことがほとんどなかったのですし、短期間であれ以上を望むのは無理ですわ
+EN: Saori「Well well, big brother Kyousuke had almost no＿experience with the arcade version, so it's＿unreasonable to wish for him to be better than that」
+EN: Saori「in the short time he had.」
+HB: Saori「Bem, o irmão mais velho Kyousuke quase não tinha＿experiência com a versão arcade, então não é＿razoável desejar que ele seja」
+HB: Saori「melhor do que isso no pouco tempo que ele teve.」
+ES: 「Bueno bueno, el hermano mayor Kyousuke casi no tenía＿experiencia con la versión arcade, así que es irrazonable＿desear que sea mejor que eso」
+ES: 「en el poco tiempo que tuvo.」
+PT: Ora, ora, o Kyousuke-oniisama quase não tinha jogado a versão de fliperama; esperar mais que aquilo em tão pouco tempo seria impossível.
+NT: 凶介: no chat a Saori grafa o nome com 凶 ('azar, mau agouro') em vez de 京 — mesma leitura (きょうすけ), alfinetada só visual, sem reação de ninguém e sem voz. Decisão: manter 'Kyousuke'. O PT não tem camada de grafia homófona; qualquer adaptação ('Kyou-azar-suke', 'Kyou$uke') vira apelido visível e artificial que o JP não tem. Perda registrada. (Mesmo nas 3 falas.)
+ST: ok
+
+@168 fala locutor=きりりん alinh=seq
+JP: アーケード版ってなに？
+EN: Kiririn「What does arcade version mean?」
+HB: Kiririn「O que significa versão arcade?」
+ES: 「¿Qué significa versión arcade?」
+PT: Que versão de fliperama?
+ST: ok
+
+@170 fala locutor=黒猫 alinh=seq
+JP: ふ、あなたの一族はそんなことも忘れてしまったの？　さすが現役女子中学生作家様、脳の魔術回路が足りないのね
+EN: Kuroneko「Heh, did your clan forget even that? As expected of＿an active writer in middle school, the Magic Circuits＿in your brain are lacking.」
+HB: Kuroneko「Heh, seu clã esqueceu mesmo isso? Como esperado de＿um escritor ativo no ensino médio, faltam os＿Circuitos Mágicos em seu cérebro.」
+ES: 「Je, ¿tu clan olvidó hasta eso? Como era de esperar de una＿escritora activa en la secundaria, los Circuitos Mágicos en＿tu cerebro son deficientes.」
+PT: Hmph, seu clã esqueceu até isso? Típico da ilustre autora do fundamental: faltam circuitos mágicos no seu cérebro.
+NT: 現役女子中学生作家様: ironia de Kuroneko (Kirino é autora publicada).
+ST: ok
+
+@171 fala locutor=きりりん alinh=seq
+JP: ……
+EN: Kiririn「...」
+HB: Kiririn「...」
+ES: 「...」
+PT: ...
+ST: ok
+
+@173 fala locutor=黒猫 alinh=seq
+JP: ……それに、あなたさっきから、知っているはずのことを聞き返してばかりじゃない
+EN: Kuroneko「...Also, since earlier, you've been repeatedly asking＿about nothing except things you should already＿know about.」
+HB: Kuroneko「...Além disso, desde antes, você tem perguntado＿repetidamente sobre nada, exceto sobre coisas que＿você já deveria saber.」
+ES: 「...También, desde hace rato, has estado preguntando＿repetidamente sobre nada más que cosas que ya deberías＿saber.」
+PT: ......Além disso, desde agora há pouco você só fica perguntando coisas que deveria saber.
+ST: ok
+
+@177 fala id=2156 locutor=桐乃 alinh=id
+JP: こいつ……なんだかぶっ殺したくなってきたんだけど……
+EN: Kirino「This girl... I really want to kill her...」
+HB: Kirino「Essa garota... eu realmente quero matá-la...」
+ES: 「Esta chica... de verdad quiero matarla...」
+PT: Essa aí... tô ficando com vontade de matar ela...
+ST: ok
+
+@178 fala id=9231 locutor=京介 alinh=id
+JP: ま、まぁ、こらえてくれ。こいつ、なかなか治らない病気を患ってて、たまに変なこと言うんだよ
+EN: Kyousuke「W-Well, endure it. She suffers from an incurable＿illness, so she sometimes says strange things.」
+HB: Kyousuke「Bem, aguente. Ela sofre de uma doença incurável,＿então às vezes ela diz coisas estranhas.」
+ES: 「B-Bueno, aguanta. Sufre de una enfermedad incurable, así＿que a veces dice cosas extrañas.」
+PT: B-bom, aguenta firme. Ela sofre de uma doença difícil de curar e às vezes fala coisas esquisitas.
+ST: ok
+
+@179 narracao id=7027 alinh=id
+JP: 厨二病っていう不治の病をな
+EN: The incurable illness known as being a Chuunibyou.
+HB: A doença incurável conhecida como Chuunibyou.
+ES: La enfermedad incurable conocida como ser una Chuunibyou.
+PT: A doença incurável chamada chuunibyou.
+ST: ok
+
+@180 narracao id=7028 alinh=id
+JP: ……しかし、黒猫のやつ、相変わらず鋭いな
+EN: ....But seriously, Kuroneko is as sharp as always.
+HB: ...Mas falando sério, Kuroneko está afiada como＿sempre.
+ES: ....Pero en serio, Kuroneko es tan perspicaz como siempre.
+PT: ......Mas a Kuroneko continua afiada como sempre.
+ST: ok
+
+@181 fala id=2157 locutor=桐乃 alinh=id
+JP: チッ……
+EN: Kirino「Tch...」
+HB: Kirino「Tch...」
+ES: 「Tch...」
+PT: Tsc...
+ST: ok
+
+@187 fala id=9242 locutor=京介 alinh=id
+JP: お、おいどこ行く気だよ？
+EN: Kyousuke「H-Hey, where do you think you're going?」
+HB: Kyousuke「E-Ei, onde você pensa que está indo?」
+ES: 「O-Oye, ¿a dónde crees que vas?」
+PT: E-ei, aonde você pensa que vai?
+ST: ok
+
+@192 fala locutor=桐乃 alinh=seq
+JP: …………………………
+EN: Kirino「.........」
+HB: Kirino「.........」
+ES: 「.........」
+PT: ..............................
+ST: ok
+
+@211 fala locutor=黒猫 alinh=seq
+JP: ……一般人は騙せても、闇の《寵：ちょ》《姫：うき》たる私までは騙せなくてよ
+EN: Kuroneko「...Even if you can fool commoners, you can't fool me,＿the mistress favored by darkness.」
+HB: Kuroneko「...Mesmo que você possa enganar os plebeus, você＿não pode me enganar, a amante favorecida pela＿escuridão.」
+ES: 「...Incluso si puedes engañar a los mortales, no puedes＿engañarme a mí, la señora favorecida por la oscuridad.」
+PT: ......Você pode enganar os mortais comuns, mas não a mim, a predileta das trevas.
+NT: 闇の寵姫 = 'a predileta (consorte favorita) das trevas'.
+ST: ok
+
+@213 fala locutor=黒猫 alinh=seq
+JP: 今日のあなたは【どこかおかしい】わ
+EN: Kuroneko「【Something's strange】 about you today.」
+HB: Kuroneko「【Algo está estranho】 sobre você hoje.」
+ES: 「Hay 【algo extraño】 en ti hoy.」
+PT: Hoje 【Tem algo estranho】 em você.
+NT: 【どこかおかしい】 [provisório]: 'Tem algo estranho' (palavra-chave O.R.E.; forma sem gênero).
+ST: ok
+
+@215 fala locutor=沙織 alinh=seq
+JP: ええ、実はわたくしもそう思っていましたの
+EN: Saori「Yeah, to be honest I'm wondering about that too.」
+HB: Saori「Sim, para ser honesta, também estou me perguntando＿sobre isso.」
+ES: 「Sí, para ser honesta, también me lo estoy preguntando.」
+PT: Sim, para ser sincera, eu também estava achando isso.
+ST: ok
+
+@217 fala locutor=黒猫 alinh=seq
+JP: いったいあなたは何を隠しているのかしら
+EN: Kuroneko「Just what are you hiding exactly?」
+HB: Kuroneko「O que você está escondendo exatamente?」
+ES: 「¿Qué exactamente estás escondiendo?」
+PT: O que será que você está escondendo?
+ST: ok
+
+@226 narracao id=7029 alinh=id
+JP: やべえ……このままじゃ記憶喪失のことがバレちまう
+EN: This is bad... her loss of memory is going to be＿exposed at this rate.
+HB: Isso é ruim... a perda de memória dela vai ser＿exposta nesse ritmo.
+ES: Esto es malo... su pérdida de memoria va a ser expuesta＿a este paso.
+PT: Ferrou... desse jeito a amnésia vai ser descoberta.
+ST: ok
+
+@227 narracao id=7030 alinh=id
+JP: くっ……桐乃の奴、こんな時にどっか行きやがって
+EN: Guh... that Kirino, where did she go at a time like＿this?
+HB: Guh... aquela Kirino, onde ela foi numa hora＿dessas?
+ES: Guh... esa Kirino, ¿a dónde se fue en un momento así?
+PT: Urgh... a Kirino foi sumir logo numa hora dessas.
+ST: ok
+
+@229 narracao id=7031 alinh=id
+JP: どうする、どうする……？
+EN: What should I do, what should I do...?
+HB: O que devo fazer, o que devo fazer...?
+ES: ¿Qué debería hacer, qué debería hacer...?
+PT: E agora, e agora...?
+ST: ok
+
+@230 narracao id=7032 alinh=id
+JP: こ、こうなったら、なんとか誤魔化すしかねえ
+EN: S-Since it's come to this, I can only try to fool them.
+HB: Já que chegamos a isso, só posso tentar＿enganá-las.
+ES: Y-Ya que se ha llegado a esto, solo puedo tratar de engañarlas.
+PT: S-se é assim, só me resta disfarçar de algum jeito.
+ST: ok
+
+@235 fala locutor=きりりん alinh=seq
+JP: な、なんでもないって！
+EN: Kiririn「T-There's nothing wrong at all!」
+HB: Kiririn「N-Não há nada de errado!」
+ES: 「¡N-No hay nada malo en absoluto!」
+PT: N-não é nada, já falei!
+ST: ok
+
+@237 fala locutor=沙織 alinh=seq
+JP: ……そうですの？　まぁ言いづらいようでしたら深くは聞きませんわ
+EN: Saori「...Is that the case? Well, we will stop asking if it's＿difficult to speak about it.」
+HB: Saori「...É esse o caso? Bem, vamos parar de perguntar＿se é difícil falar sobre isso.」
+ES: 「...¿Es ese el caso? Bueno, dejaremos de preguntar si es＿difícil hablar de ello.」
+PT: ......É mesmo? Bem, se for difícil falar, não vou insistir.
+ST: ok
+
+@238 narracao id=7033 alinh=id
+JP: さ、さすが沙織……
+EN: A-As expected from Saori...
+HB: C-Como esperado de Saori...
+ES: C-Como era de esperar de Saori...
+PT: É-é a Saori...
+ST: ok
+
+@239 narracao id=7034 alinh=id
+JP: 見かけはアレだが、素晴らしく空気の読める女だぜ
+EN: She's a woman that can splendidly read the＿atmosphere despite her outward appearance.
+HB: Ela é uma mulher que pode ler esplendidamente a＿atmosfera, apesar de sua aparência externa.
+ES: Es una mujer que puede leer espléndidamente el ambiente＿a pesar de su apariencia exterior.
+PT: Por fora ela é aquilo, mas é uma mulher que sabe ler o clima maravilhosamente.
+ST: ok
+
+@250 fala locutor=きりりん alinh=seq
+JP: どこかおかしい……って、そう見える？
+EN: Kiririn「You're saying I'm weird... Do I seem that way?」
+HB: Kiririn「Você está dizendo que eu sou estranha... Eu pareço＿assim?」
+ES: 「Estás diciendo que soy rara... ¿Parezco así?」
+PT: "Algo estranho"... é o que parece?
+ST: ok
+
+@252 fala locutor=黒猫 alinh=seq
+JP: ええ、明らかに奇妙ね
+EN: Kuroneko「Yes, it's obvious you're acting strange.」
+HB: Kuroneko「Sim, é óbvio que você está agindo de forma＿estranha.」
+ES: 「Sí, es obvio que estás actuando raro.」
+PT: Sim. Está evidentemente esquisita.
+ST: ok
+
+@254 fala locutor=沙織 alinh=seq
+JP: やはり前回のチャットの時、なにかあったんですの？
+EN: Saori「As I thought, something happened during our last＿chat?」
+HB: Saori「Como eu pensei, algo aconteceu durante nosso＿último bate-papo?」
+ES: 「Como pensé, ¿algo pasó durante nuestro último chat?」
+PT: Então aconteceu mesmo alguma coisa no último chat?
+ST: ok
+
+@255 fala locutor=きりりん alinh=seq
+JP: ……えと、あんまり覚えてないんだけど……何かあったっけ？
+EN: Kiririn「...Well, I can't really remember it well... what＿happened exactly?」
+HB: Kiririn「...Bem, eu realmente não consigo me lembrar bem...＿o que aconteceu exatamente?」
+ES: 「...Bueno, no puedo recordarlo bien... ¿qué pasó＿exactamente?」
+PT: ......Hum, eu não lembro direito... aconteceu alguma coisa?
+ST: ok
+
+@257 fala locutor=沙織 alinh=seq
+JP: ええ、覚えてないならお話しますけど……
+EN: Saori「Hmm, if you can't remember, I can tell you about it,＿but...」
+HB: Saori「Hmm, se você não consegue se lembrar, posso falar＿sobre isso, mas...」
+ES: 「Hmm, si no puedes recordar, puedo contarte sobre ello,＿pero...」
+PT: Bem, se não se lembra, eu conto, mas...
+ST: ok
+
+@258 narracao id=7035 alinh=id
+JP: 戸惑いが伝わるような文面で、沙織は前回の、つまり７月１４日のチャットについて語りはじめた
+EN: With words that conveyed a sense of puzzlement,＿Saori started explaining about what happened＿during their last chat, on the 14th of July.
+HB: Com palavras que transmitiam certa perplexidade,＿Saori começou a explicar o ocorrido durante o＿último bate-papo, no dia 14 de julho.
+ES: Con palabras que transmitían una sensación de desconcierto,＿Saori empezó a explicar sobre lo que pasó durante su último＿chat, el 14 de julio.
+PT: Num texto em que transparecia a hesitação, a Saori começou a contar sobre o chat anterior, ou seja, o do dia 14 de julho.
+ST: ok
+
+@268 fala id=3732 locutor=きりりん alinh=id
+JP: っていうか、『《妹×妹：しすしす》』をやらずに修学旅行に行くなんてありえなくない！
+EN: Kiririn「Rather, how could he have gone on a school trip＿without playing 【Sis×Sis】!」
+HB: Kiririn「Em vez disso, como ele poderia ter ido em uma＿viagem escolar sem jogar 【Sis×Sis】!」
+ES: 「¡Más bien, cómo pudo haberse ido al viaje escolar sin jugar＿【Sis×Sis】!」
+PT: Aliás, ir pra viagem escolar sem jogar "SisSis"? Isso não existe!
+ST: ok
+
+@269 fala id=18123 locutor=沙織 alinh=id
+JP: まぁまぁ、きりりんさんに学校での生活があるように、凶介お兄様にも自分の生活があるのだと思いますわ
+EN: Saori「Well well, just as you have your own school life,＿Kiririn-san, I think big brother Kyousuke has his＿own life too.」
+HB: Saori「Bem, assim como você tem sua própria vida escolar,＿Kiririn-san, acho que o irmão mais velho Kyousuke＿também tem sua própria vida.」
+ES: 「Bueno bueno, así como tú tienes tu propia vida escolar,＿Kiririn-san, creo que el hermano mayor Kyousuke también＿tiene su propia vida.」
+PT: Ora, ora, assim como você tem a sua vida escolar, Kiririn-san, acho que o Kyousuke-oniisama também tem a vida dele.
+NT: 凶介: no chat a Saori grafa o nome com 凶 ('azar, mau agouro') em vez de 京 — mesma leitura (きょうすけ), alfinetada só visual, sem reação de ninguém e sem voz. Decisão: manter 'Kyousuke'. O PT não tem camada de grafia homófona; qualquer adaptação ('Kyou-azar-suke', 'Kyou$uke') vira apelido visível e artificial que o JP não tem. Perda registrada. (Mesmo nas 3 falas.)
+ST: ok
+
+@270 fala id=5075 locutor=黒猫 alinh=id
+JP: ふっ。そもそもあなたが怒っているのはゲームをやらなかったことじゃないのでしょう？
+EN: Kuroneko「Hmph. To begin with, the reason you're angry isn't＿actually because he didn't play the game, right?」
+HB: Kuroneko「Hmph. Para começar, a razão pela qual você está com＿raiva não é porque ele não jogou o jogo, certo?」
+ES: 「Hmph. Para empezar, la razón por la que estás enojada＿no es realmente porque él no jugó el juego, ¿verdad?」
+PT: Hmph. Pra começar, o que te irrita não é ele não ter jogado, é?
+ST: ok
+
+@271 fala id=3733 locutor=きりりん alinh=id
+JP: な、何言ってんの！？
+EN: Kiririn「W-What are you saying?!」
+HB: Kiririn「O-O que você está dizendo?!」
+ES: 「¡¿Q-Qué estás diciendo?!」
+PT: O-o que você tá dizendo!?
+ST: ok
+
+@272 fala id=5076 locutor=黒猫 alinh=id
+JP: 《田村先輩：ベルフェゴール》に、あなたの大好きな兄さんを取られたのが、そんなに悔しい？　《巧夫：クンフー》が足りないわね
+EN: Kuroneko「You're that upset because your beloved brother＿has been taken away by Belphegor? Your kung fu＿was not enough.」
+HB: Kuroneko「Você está chateada porque seu amado irmão foi＿levado por Belphegor? Seu kung fu não foi＿suficiente.」
+ES: 「¿Estás tan molesta porque tu amado hermano ha sido＿arrebatado por Belfegor? Tu kung fu no fue suficiente.」
+PT: Tão inconformada assim porque a Belphegor roubou o seu adorado irmão? Seu kung fu ainda é fraco.
+NT: 《田村先輩：ベルフェゴール》: Kuroneko chama Manami de 'Belphegor'; 《巧夫：クンフー》 = kung fu.
+ST: ok
+
+@273 fala id=3734 locutor=きりりん alinh=id
+JP: は？　あんなもんいなくてもいいの
+EN: Kiririn「Huh? I'm fine even without him here.」
+HB: Kiririn「Hã? Estou bem mesmo sem ele aqui.」
+ES: 「¿Huh? Estoy bien incluso sin él aquí.」
+PT: Hã? Aquilo lá nem precisa estar aqui.
+NT: あんなもん = Kyousuke (desdém).
+ST: ok
+
+@274 fala id=3735 locutor=きりりん alinh=id
+JP: そりゃ……いないよりはいたほうがいいけどね。ちょっとは
+EN: Kiririn「Well... It is better to have him here than not. Just a＿little.」
+HB: Kiririn「Bem... É melhor tê-lo aqui do que não. Só um＿pouco.」
+ES: 「Bueno... Es mejor tenerlo aquí que no tenerlo. Solo＿un poco.」
+PT: Bom... é melhor ter do que não ter, né. Um pouquinho.
+ST: ok
+
+@275 fala id=3736 locutor=きりりん alinh=id
+JP: ま、あたしには『《妹×妹：しすしす》』のりんこりんがいるし
+EN: Kiririn「Well, I have Rinko-rin from 【Sis×Sis】 with me.」
+HB: Kiririn「Bem, eu tenho Rinko-rin de 【Sis×Sis】 comigo.」
+ES: 「Bueno, tengo a Rinko-rin de 【Sis×Sis】 conmigo.」
+PT: Enfim, eu tenho a Rinko-rin de "SisSis".
+ST: ok
+
+@276 fala id=5077 locutor=黒猫 alinh=id
+JP: ……シスコンここに極まれり、か。あなたの変態的な妹好きはつくづく度し難いわね
+EN: Kuroneko「...A siscon to the extreme, huh. That perverted little＿sister fetish of yours is beyond help.」
+HB: Kuroneko「...Um siscon ao extremo, hein. Esse seu fetiche＿pervertido por irmãzinha está além de qualquer＿ajuda.」
+ES: 「...Una siscon al extremo, eh. Ese fetiche pervertido＿de hermanita tuyo está más allá de la ayuda.」
+PT: ......Eis o ápice do siscon, é? Esse seu gosto pervertido por irmãzinhas não tem mesmo salvação.
+ST: ok
+
+@277 fala id=3737 locutor=きりりん alinh=id
+JP: あんたこそ、りんこりんルートの神台詞を聞けば、妹の素晴らしさが全部わかるから！
+EN: Kiririn「You too will completely understand the＿wonderfulness of a little sister if you listen to that＿godly dialogue in Rinko-rin's route!」
+HB: Kiririn「Você também entenderá completamente a maravilha de＿uma irmãzinha se ouvir esse diálogo divino na rota＿de Rinko-rin!」
+ES: 「¡Tú también entenderás completamente la maravilla de＿una hermanita si escuchas ese diálogo divino en la ruta＿de Rinko-rin!」
+PT: Você também, se ouvir a fala divina da rota da Rinko-rin, vai entender toda a maravilha das irmãzinhas!
+ST: ok
+
+@278 fala id=5078 locutor=黒猫 alinh=id
+JP: ……『【ずっとずっと好きだったよ】』ですっけ？
+EN: Kuroneko「...【I've always, always loved you】, right?」
+HB: Kuroneko「...【Eu sempre, sempre amei você】, certo?」
+ES: 「...【Siempre te he amado,＿siempre te he amado】, ¿verdad?」
+PT: ......"【Sempre, sempre te amei】", não era?
+NT: 【ずっとずっと好きだったよ】 [provisório]: 'Sempre, sempre te amei' — fala da Rinko em SisSis (palavra-chave O.R.E.).
+ST: ok
+
+@287 fala id=3738 locutor=きりりん alinh=id
+JP: そうそうそう。ぐっとくるでしょ！
+EN: Kiririn「Yes, yes, yes. It leaves such strong impression!」
+HB: Kiririn「Sim, sim, sim. Deixa uma impressão tão forte!」
+ES: 「¡Sí, sí, sí. Deja una impresión tan fuerte!」
+PT: Isso, isso, isso. Mexe com a gente, né!
+ST: ok
+
+@288 fala id=5079 locutor=黒猫 alinh=id
+JP: ……今、あなたの最期が視えた。二次元と三次元の境を見失って、絶望にのたうち回りながら悲惨な最期を遂げるわ
+EN: Kuroneko「...I just saw your end. Losing sight of the boundaries＿between 2D and 3D, you'll meet a miserable end＿while writhing in despair.」
+HB: Kuroneko「...Acabei de ver o seu fim. Perdendo de vista os＿limites entre 2D e 3D, você encontrará um final＿miserável enquanto se contorce em desespero.」
+ES: 「...Acabo de ver tu final. Perdiendo de vista los límites entre＿2D y 3D, encontrarás un final miserable retorciéndote en＿la desesperación.」
+PT: ......Acabei de ver o seu fim. Vai perder a noção da fronteira entre o 2D e o 3D e terá um fim miserável, se contorcendo de desespero.
+ST: ok
+
+@289 fala id=3739 locutor=きりりん alinh=id
+JP: あああああもうううううくぁｗせｄｒｆｔｇｙふじこｌ
+EN: Kiririn「Aaaahyouqawsedrftgyhujikol.」
+HB: Kiririn「Aaaahyouqawsedrftgyhujikol.」
+ES: 「Aaaahyouqawsedrftgyhujikol.」
+PT: Aaaaaaah, droooooga, qawsedrftgyhujikol
+NT: くぁｗせｄｒｆｔｇｙふじこｌｐ = teclado esmagado (meme); mantido em letras latinas.
+ST: ok
+
+@300 fala locutor=沙織 alinh=seq
+JP: と、そこから、しばらくきりりんさんの反応がなくなったんです
+EN: Saori「And after that, Kiririn-san didn't reply back＿anymore for a while.」
+HB: Saori「E depois disso, Kiririn-san não respondeu mais＿por um tempo.」
+ES: 「Y después de eso, Kiririn-san no respondió más por＿un tiempo.」
+PT: E, a partir dali, a Kiririn-san parou de responder por um tempo.
+ST: ok
+
+@302 fala locutor=沙織 alinh=seq
+JP: そのまま書き込みがなくなってしまって……わたくし心配してましたの
+EN: Saori「There weren't any other entries after that... I was＿really worried.」
+HB: Saori「Não houve mais registros depois disso... Fiquei＿muito preocupada.」
+ES: 「No hubo otras entradas después de eso... Estaba realmente＿preocupada.」
+PT: Não houve mais mensagens depois disso... e eu fiquei preocupada.
+ST: ok
+
+@303 fala locutor=きりりん alinh=seq
+JP: ……
+EN: Kiririn「...」
+HB: Kiririn「...」
+ES: 「...」
+PT: ...
+ST: ok
+
+@305 fala locutor=沙織 alinh=seq
+JP: ──まさかきりりんさん、あのあと何かあったんですの？
+EN: Saori「...Could it be that something happened after that,＿Kiririn-san?」
+HB: Saori「...Será que algo aconteceu depois disso,＿Kiririn-san?」
+ES: 「...¿Podría ser que algo pasó después de eso, Kiririn-san?」
+PT: —Será que aconteceu alguma coisa depois daquilo, Kiririn-san?
+ST: ok

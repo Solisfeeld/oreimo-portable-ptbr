@@ -59,3 +59,8 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 - 15 unidades do D2 (11 falas sem o ponto depois do travessão; 4 títulos com "..."), ST sem mudança. Os 4 títulos também no `envpsp.tsv` do D2 (tokens 5161, 5317, 5517,
   5721; registro `APROVACOES_EDITORIAIS_D2_INTERFACE.tsv`; backup `PF/_HISTORICO/L5_D_TITULOS_ENVPSP_D2_22DEZ/`).
 - `_GSEN_0022A`@52: só pré-aprovada; aplicar na etapa local.
+
+## L5, lotes E, F e G (aprovados pelo Mike em 23/12; itens `L5_E`, `L5_F`, `L5_G`)
+- 138 falas do D1 (113 + 6 + 19), só reticências, ST sem mudança; 0 recusadas; backups `PF/_HISTORICO/LING_L5_{E,F,G}_22DEZ/` (o aplicador grava a data fixa de 22/12).
+- Lote G conferido no contexto antes de gravar: nenhuma das 7 falas continua a frase da caixa anterior.
+- O teste permanente cobre agora as reticências e os títulos dos dois discos.

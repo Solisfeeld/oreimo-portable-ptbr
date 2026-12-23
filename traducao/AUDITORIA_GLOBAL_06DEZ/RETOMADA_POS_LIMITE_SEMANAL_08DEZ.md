@@ -1336,3 +1336,7 @@ intocada. **Próximo: L2** (leitura JP × PT de 1.901 falas do D2, 1.862 em BKIR
 - **Correção antes da etapa local:** o `v_obj` do `teste_estado_d2_pos_A6.py` usa a posição no OBJ montado; com as caixas extras, acusaria falas sem erro. Usar
   `AG/scripts/teste_estado_d2_indice_22dez.py` (importa o teste sem alterá-lo; ensaio sintético OK; com o RES.DAT ainda não rodou).
 - Aguardam o Mike: D1 lotes E (113), F (6), G (19); 198 falas com "——"; L3 e L4 sem autorização.
+
+### 23/12 — L5: lotes E, F e G aplicados ao D1; travessão duplo lido uma a uma
+- 138 falas do D1 aplicadas (itens `L5_E`, `L5_F`, `L5_G`). Teste permanente nos dois discos, 263 exceções. Testes da nuvem OK.
+- Travessão duplo: 301 falas classificadas; aguardam o Mike o lote H (186) e o lote I (18 dúvidas). Depois disso: regra nova no teste permanente, etapa local e decisão sobre o L3.

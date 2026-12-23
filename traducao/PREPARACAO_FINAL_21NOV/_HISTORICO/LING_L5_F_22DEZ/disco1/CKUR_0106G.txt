@@ -1,0 +1,213 @@
+# CENA CKUR_0106G
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 黒猫編・卒倒中の奮闘劇
+EN: Kuroneko Route · Fainting in the midst of a hard struggle
+HB: Rota Kuroneko · Desmaio em meio a uma dura luta
+ES: Ruta de Kuroneko · Desmayo En Medio Del Esfuerzo
+PT: Rota Kuroneko · Luta durante o desmaio
+ST: ok
+
+@9 fala id=11400 locutor=京介 alinh=id
+JP: いますぐ、保健室に運んでやるからな！
+EN: Kyousuke「I'm bringing you to the infirmary right now!」
+HB: Kyousuke「Estou levando você para a enfermaria agora mesmo!」
+ES: 「¡Te estoy llevando a la enfermería ahora mismo!」
+PT: Vou te levar pra enfermaria agora mesmo!
+ST: ok
+
+@19 fala id=4392 locutor=黒猫 alinh=id
+JP: ……っ……
+EN: Kuroneko「...Uh...」
+HB: Kuroneko「...Uh...」
+ES: 「...Ah...」
+PT: ......Uh...
+NT: L5 lote E (reticências do D1; glossário) aprovado pelo Mike
+ST: ok
+
+@20 fala id=4393 locutor=黒猫 alinh=id
+JP: ……せん、ぱい…………
+EN: Kuroneko「...Senpai...」
+HB: Kuroneko「...Senpai...」
+ES: 「...Senpai...」
+PT: ......Sen... pai..............
+ST: ok
+
+@21 fala id=11401 locutor=京介 alinh=id
+JP: 黒猫！？　おい、大丈夫か？
+EN: Kyousuke「Kuroneko?! Hey, are you okay?」
+HB: Kyousuke「Kuroneko?! Ei, você está bem?」
+ES: 「¡¿Kuroneko?! Oye, ¿estás bien?」
+PT: Kuroneko!? Ei, tá tudo bem?
+ST: ok
+
+@22 fala id=4394 locutor=黒猫 alinh=id
+JP: んんっ……せんぱい……せんぱい…………
+EN: Kuroneko「Nnn... Senpai... Senpai...」
+HB: Kuroneko「Nnn... Senpai... Senpai...」
+ES: 「Nnn... Senpai... Senpai...」
+PT: Nnh... senpai... senpai..............
+ST: ok
+
+@23 narracao id=7689 alinh=id
+JP: 意識……ねえのか……
+EN: So she's unconscious....
+HB: Então ela está inconsciente....
+ES: Así que está inconsciente...
+PT: Ela tá... inconsciente...
+ST: ok
+
+@24 narracao id=7690 alinh=id
+JP: だからきっと、俺が応えたってわかんねえんだろうけど、よ……
+EN: So she definitely won't be able to react to whatever＿I say...
+HB: Então ela definitivamente não será capaz de reagir＿ao que eu disser...
+ES: Así que seguramente no podrá reaccionar ante nada de＿lo que yo diga...
+PT: Então, mesmo que eu responda, ela não vai saber, mas...
+ST: ok
+
+@25 fala id=11402 locutor=京介 alinh=id
+JP: 大丈夫だぜ……俺は、ここにいる……
+EN: Kyousuke「It's all right... I'm right here...」
+HB: Kyousuke「Está tudo bem... Eu estou bem aqui...」
+ES: 「Está bien... Estoy justo aquí...」
+PT: Tá tudo bem... eu tô aqui...
+ST: ok
+
+@26 fala id=4395 locutor=黒猫 alinh=id
+JP: んん……
+EN: Kuroneko「Uh...」
+HB: Kuroneko「Uh...」
+ES: 「Ah...」
+PT: Nnh...
+ST: ok
+
+@27 fala id=4396 locutor=黒猫 alinh=id
+JP: くぅ……すぅ……
+EN: Kuroneko「Uh... Hm...」
+HB: Kuroneko「Uh... Hm...」
+ES: 「Ah... Mm...」
+PT: Ku... suu...
+ST: ok
+
+@28 narracao id=7691 alinh=id
+JP: ……ホントは、手でも握っていってやったほうが、キマるんだろうけどな……
+EN: ...I really should be holding onto your hand at this＿moment...
+HB: ...Eu realmente deveria estar segurando sua mão＿neste momento...
+ES: ...Realmente debería estar sosteniendo su mano en este＿momento...
+PT: ......O certo, pra ficar bonito, seria segurar a mão dela...
+ST: ok
+
+@29 narracao id=7692 alinh=id
+JP: あいにくと、おまえの体持つので埋まっちまっ＿てんだよ。だから、もうちょっと……ガマンしてくれよ
+EN: However, I'm carrying you right now... So bear with＿it for a moment.
+HB: No entanto, estou carregando você agora mesmo...＿Por isso, aguente um pouco.
+ES: Sin embargo, la estoy cargando ahora mismo... Así＿que sopórtalo por un momento.
+PT: Só que minhas mãos estão ocupadas carregando você. Então aguenta... só mais um pouco.
+NT: Narração dirigida à Kuroneko.
+ST: ok
+
+@30 fala id=11403 locutor=京介 alinh=id
+JP: 保健室に着いたら……いくらでも、握ってやるからさ
+EN: Kyousuke「You can hold onto my hand for as long as you wish＿when we reach the infirmary...」
+HB: Kyousuke「Você pode segurar minha mão o quanto quiser quando＿chegarmos à enfermaria...」
+ES: 「Puedes sostener mi mano el tiempo que quieras cuando＿lleguemos a la enfermería...」
+PT: Quando a gente chegar na enfermaria... eu seguro a sua mão o quanto você quiser.
+ST: ok
+
+@32 fala id=4397 locutor=黒猫 alinh=id
+JP: ……んっ……………………
+EN: Kuroneko「...Ugh...」
+HB: Kuroneko「...Ugh...」
+ES: 「...Agh...」
+PT: ......Nnh..............................
+ST: ok
+
+@34 narracao id=7693 alinh=id
+JP: ……でも、よ……
+EN: ...But, well...
+HB: ...Mas, bem...
+ES: ...Pero, bueno...
+PT: ......Mas...
+ST: ok
+
+@35 narracao id=7694 alinh=id
+JP: いくらなんでも、軽すぎやしねえか？
+EN: Honestly speaking though, isn't she a little too＿light?
+HB: Honestamente falando, ela não é um pouco leve＿demais?
+ES: Hablando con honestidad, ¿no está demasiado liviana?
+PT: ela não é leve demais, não?
+ST: ok
+
+@36 narracao id=7695 alinh=id
+JP: 肩だって、足だって、こんなに細いのかよ……。ちょっと力いれっと、折れちまいそうだよな……
+EN: Her shoulders, legs, all of them are so slim... It's like＿they'll break if I were to use just a little force...
+HB: Seus ombros, pernas, todos tão magros... É como se＿eles fossem quebrar se eu fizesse um pouco de＿força...
+ES: Sus hombros, sus piernas, todos son tan delgados... Como＿si se rompieran si aplicara un poco de fuerza...
+PT: Os ombros, as pernas, tão finos assim... Parece que, se eu apertar um pouco, quebram...
+ST: ok
+
+@37 narracao id=7696 alinh=id
+JP: 体重だって……きっと、俺の半分とちょっとぐらいしかないんだろうな、これじゃ……こんな身体で、ぶっ倒れるまで頑張りやがってよ……
+EN: Her weight... it's certainly less than half of mine. Her＿body has finally succumbed to fatigue after working＿so hard.
+HB: O peso dela... certamente é menos da metade do meu.＿Seu corpo finalmente sucumbiu à fadiga depois de＿trabalhar tanto.
+ES: Su peso... ciertamente es menos de la mitad del mío.＿Su cuerpo finalmente sucumbió a la fatiga después de trabajar＿tan duro.
+PT: O peso... deve ser só um pouco mais da metade do meu... E, com um corpo desses, ela se esforçou até cair...
+NT: EN errou ('less than half'); JP: 半分とちょっと = pouco mais da metade.
+ST: ok
+
+@38 narracao id=7698 alinh=id
+JP: 目ぇ、覚ましたら説教してやる……！
+EN: ...I'll talk some sense into her when she wakes up!
+HB: ...Vou colocar algum juízo nela quando ela acordar!
+ES: ¡...Le haré entrar en razón cuando despierte!
+PT: Quando acordar, vai levar um sermão...!
+ST: ok
+
+@39 fala id=4398 locutor=黒猫 alinh=id
+JP: せん、ぱい……？……そこに、いるの？
+EN: Kuroneko「Senpai...? Are you... there...?」
+HB: Kuroneko「Senpai...? Você está aí...?」
+ES: 「¿Senpai...? ¿Estás... ahí...?」
+PT: Sen... pai...? ......Você... está aí?
+ST: ok
+
+@40 fala id=11404 locutor=京介 alinh=id
+JP: ……黒猫？　気付いたのか？
+EN: Kyousuke「...Kuroneko? Are you awake?」
+HB: Kyousuke「...Kuroneko? Você está acordada?」
+ES: 「...¿Kuroneko? ¿Estás despierta?」
+PT: ......Kuroneko? Acordou?
+ST: ok
+
+@41 fala id=4399 locutor=黒猫 alinh=id
+JP: んんっ……はぁ……
+EN: Kuroneko「Uhh... Ah...」
+HB: Kuroneko「Uhh... Ah...」
+ES: 「Ahh... Aah...」
+PT: Nnh... haa...
+ST: ok
+
+@42 narracao id=7699 alinh=id
+JP: なんだ……うなされてただけ、か……
+EN: What... so she's just having a dream...
+HB: O que... então ela está apenas tendo um sonho...
+ES: Qué... así que solo está teniendo un sueño...
+PT: Ah... era só delírio...
+ST: ok
+
+@43 fala id=11405 locutor=京介 alinh=id
+JP: ああ、いるよ……だから安心して、眠っちまえ
+EN: Kyousuke「Yeah, I'm here... so just relax and rest.」
+HB: Kyousuke「Sim, estou aqui... então apenas relaxe e descanse.」
+ES: 「Sí, estoy aquí... así que solo relájate y descansa.」
+PT: É, tô aqui... então pode ficar tranquila e dormir.
+ST: ok
+
+@44 fala id=4400 locutor=黒猫 alinh=id
+JP: …………ん……
+EN: Kuroneko「...Nnn...」
+HB: Kuroneko「...Nnn...」
+ES: 「...Nnn...」
+PT: ..............Nn......
+ST: ok

@@ -1,0 +1,609 @@
+# CENA FAYA_0014A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: あやせ編・あやせとデート編
+EN: Ayase Route ・ Ayase's Date Arc
+HB: Rota Ayase ・ Arco de Encontro de Ayase
+ES: Ruta de Ayase · El Arco De La Cita De Ayase
+PT: Rota Ayase · O encontro com a Ayase
+NT: reaproveitado de FAYA_0010A@1
+ST: ok
+
+@21 fala id=527 locutor=あやせ alinh=id
+JP: つ、次は──どこに行くんです？
+EN: Ayase「W-Where do we... go next?」
+HB: Ayase「P-Para onde vamos a seguir?」
+ES: 「¿A-A dónde... vamos ahora?」
+PT: E-e agora — aonde vamos?
+NT: L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: ok
+
+@22 fala id=14084 locutor=京介 alinh=id
+JP: がんばるなあ
+EN: Kyousuke「You sure try hard.」
+HB: Kyousuke「Você com certeza se esforça.」
+ES: 「Ciertamente te esfuerzas.」
+PT: Você se esforça, hein.
+ST: ok
+
+@28 fala id=528 locutor=あやせ alinh=id
+JP: き、桐乃の──いえ、自分のため、ですから
+EN: Ayase「T-This is for Kirino's... No, this is for my own sake.」
+HB: Ayase「I-Isto é para o Kirino... Não, isto é para＿o meu próprio bem.」
+ES: 「E-Esto es por Kirino... No, esto es por mi propio bien.」
+PT: É-é pela Kirino— não, por mim mesma.
+ST: ok
+
+@29 fala id=14085 locutor=京介 alinh=id
+JP: 少し休んだらどうだ？
+EN: Kyousuke「How about taking a little break?」
+HB: Kyousuke「Que tal fazer uma pequena pausa?」
+ES: 「¿Qué tal si tomamos un pequeño descanso?」
+PT: Que tal descansar um pouco?
+ST: ok
+
+@31 fala id=529 locutor=あやせ alinh=id
+JP: 大丈夫です。次、行きましょう
+EN: Ayase「I'm fine. Let's go to the next place.」
+HB: Ayase「Estou bem. Vamos para o próximo lugar.」
+ES: 「Estoy bien. Vamos al siguiente lugar.」
+PT: Estou bem. Vamos para o próximo.
+ST: ok
+
+@32 narracao id=9364 alinh=id
+JP: 気合十分だな
+EN: She's going all in here.
+HB: Ela vai com tudo aqui.
+ES: Está dándolo todo aquí.
+PT: Cheia de garra, hein.
+ST: ok
+
+@33 narracao id=9365 alinh=id
+JP: ここらで一旦休憩させてやりたいのだが……普通に提案しても聞いてくれなさそうだ
+EN: I really want to take a break... but she wouldn't＿listen even if I asked.
+HB: Eu realmente quero fazer uma pausa... mas ela não＿me escutaria mesmo que eu pedisse.
+ES: Realmente quiero tomar un descanso... pero no me escucharía＿incluso si lo pidiera.
+PT: Queria fazer ela descansar um pouco agora... mas, se eu propuser normalmente, ela não vai topar.
+ST: ok
+
+@34 fala id=14086 locutor=京介 alinh=id
+JP: じゃあ、昼飯にしようぜ。『桐乃がよく行くお店』でさ
+EN: Kyousuke「Well, let's go have lunch at the shop Kirino usually＿goes to.」
+HB: Kyousuke「Bem, vamos almoçar na loja que Kirino costuma＿frequentar.」
+ES: 「Bueno, vamos a almorzar en la tienda a la que Kirino suele＿ir.」
+PT: Então vamos almoçar. Num "lugar aonde a Kirino costuma ir".
+ST: ok
+
+@48 fala id=16634 locutor=メイド alinh=id
+JP: ごゆっくりおくつろぎください①ご主人様、お嬢様
+EN: Maid「Please enjoy yourselves① Master, Mistress.」
+HB: Maid「Por favor, divirtam-se① Mestre, Dona.」
+ES: 「Disfruten① Señor, Señora.」
+PT: Fiquem à vontade① mestre, senhorita.
+NT: ① do JP mantido.
+ST: ok
+
+@49 fala id=16635 locutor=メイド alinh=id
+JP: こちらメニューでぇす
+EN: Maid「Here is the menu.」
+HB: Maid「Aqui está o menu.」
+ES: 「Aquí está el menú.」
+PT: Aqui está o cardápio～.
+NT: L19a aprovada pelo Mike em 17/12, aplicada em 22/12
+ST: ok
+
+@50 fala id=14087 locutor=京介 alinh=id
+JP: あ、ども
+EN: Kyousuke「Ah, thanks.」
+HB: Kyousuke「Ah, obrigado.」
+ES: 「Ah, gracias.」
+PT: Ah, valeu.
+ST: ok
+
+@56 fala id=530 locutor=あやせ alinh=id
+JP: あの……お兄さん
+EN: Ayase「Um... Onii-san?」
+HB: Ayase「Um... Onii-san?」
+ES: 「Um... ¿Onii-san?」
+PT: É... Onii-san.
+NT: reaproveitado de FAYA_0003A@100
+ST: ok
+
+@62 fala id=531 locutor=あやせ alinh=id
+JP: な、なんです？　このお店は……
+EN: Ayase「W-What's going on? Is this shop...」
+HB: Ayase「O-O que está acontecendo? Essa loja é...」
+ES: 「¿Q-¿Qué está pasando? ¿Es esta tienda...」
+PT: O-o que é... este lugar...
+ST: ok
+
+@63 fala id=14088 locutor=京介 alinh=id
+JP: メイド喫茶だ
+EN: Kyousuke「It's a maid cafe.」
+HB: Kyousuke「É um café de empregadas.」
+ES: 「Es un maid café.」
+PT: É um maid café.
+ST: ok
+
+@69 fala id=532 locutor=あやせ alinh=id
+JP: め、メイド喫茶？
+EN: Ayase「M-Maid cafe?」
+HB: Ayase「C-Café de empregadas?」
+ES: 「¿M-Maid café?」
+PT: M-maid café?
+ST: ok
+
+@70 fala id=14089 locutor=京介 alinh=id
+JP: そう、かわいいメイドさんが接客をしてくれる喫茶店のことをいう
+EN: Kyousuke「Yeah. A cafe where they have cute maids serving＿the customers.」
+HB: Kyousuke「Sim. Um café onde eles têm empregadas fofas＿servindo os clientes.」
+ES: 「Sí. Un café donde tienen lindas maids sirviendo a＿los clientes.」
+PT: Isso; um café em que maids fofas atendem os clientes.
+ST: ok
+
+@72 fala id=533 locutor=あやせ alinh=id
+JP: えっと、ということは……店員さんが着ているのって
+EN: Ayase「Which would mean... that what all the waitresses are＿wearing is...」
+HB: Ayase「O que significaria... que o que todas as＿garçonetes estão vestindo é...」
+ES: 「Lo que significaría... que lo que todas las meseras llevan＿puesto es...」
+PT: Hã, ou seja... o que as atendentes estão vestindo é...
+ST: ok
+
+@73 fala id=14090 locutor=京介 alinh=id
+JP: メイド服だ
+EN: Kyousuke「Maid costumes.」
+HB: Kyousuke「Trajes de empregada.」
+ES: 「Trajes de maid.」
+PT: Uniforme de maid.
+ST: ok
+
+@75 fala id=534 locutor=あやせ alinh=id
+JP: ……メイド服って、あんなにフリフリ付いてましたっけ？
+EN: Ayase「...Were maid costumes always that frilly?」
+HB: Ayase「...Os trajes de empregada sempre foram tão＿cheias de babados?」
+ES: 「...¿Los trajes de maid siempre fueron tan almidonados?」
+PT: ......Uniforme de maid tinha tanto babado assim?
+ST: ok
+
+@76 fala id=14091 locutor=京介 alinh=id
+JP: 細かいことは気にするなよ
+EN: Kyousuke「Don't fret over the minor details.」
+HB: Kyousuke「Não se preocupe com os pequenos detalhes.」
+ES: 「No te preocupes por los detalles menores.」
+PT: Não liga pros detalhes.
+ST: ok
+
+@77 fala id=14092 locutor=京介 alinh=id
+JP: とにかく、アキバといえば『メイド喫茶』だろう
+EN: Kyousuke「Anyway, when you think Akiba, you think maid＿cafes.」
+HB: Kyousuke「De qualquer forma, quando você pensa em Akiba,＿pensa em cafés de empregadas domésticas.」
+ES: 「De todos modos, cuando piensas en Akiba, piensas＿en maid cafés.」
+PT: Enfim, Akiba é sinônimo de "maid café".
+ST: ok
+
+@83 fala id=535 locutor=あやせ alinh=id
+JP: そ、そうなんですか……じゃ、じゃあ……体験してみないといけませんね
+EN: Ayase「R-Really? ...T-Then I'll have to savor this＿opportunity.」
+HB: Ayase「S-Sério? ...T-Então vou ter que aproveitar essa＿oportunidade.」
+ES: 「¿E-En serio? ...E-Entonces tendré que saborear esta＿oportunidad.」
+PT: É-é mesmo...? E-então... preciso experimentar, não é?
+ST: ok
+
+@84 narracao id=9366 alinh=id
+JP: あやせを休ませるには、いい口実だったな
+EN: Well, this was a pretty neat excuse to get Ayase to＿take a break.
+HB: Bem, essa foi uma boa desculpa para fazer Ayase＿fazer uma pausa.
+ES: Bueno, esta fue una excusa bastante buena para hacer＿que Ayase tomara un descanso.
+PT: Foi um bom pretexto pra Ayase descansar.
+ST: ok
+
+@105 fala id=536 locutor=あやせ alinh=id
+JP: へ、へぇ……こんなお店が、この町にはあるんですね
+EN: Ayase「W-Wow... I never would have thought there was a＿shop like this here.」
+HB: Ayase「U-Uau... Eu nunca teria pensado que havia uma＿loja como esta aqui.」
+ES: 「G-Guau... Nunca habría pensado que había una tienda así＿aquí.」
+PT: N-nossa... existe um lugar assim nesta cidade.
+ST: ok
+
+@106 narracao id=9367 alinh=id
+JP: あやせはしきりにきょろきょろして、落ち着かない様子
+EN: Ayase was looking around restlessly, seemingly＿unable to settle down.
+HB: Ayase estava olhando incansavelmente em volta,＿aparentemente incapaz de se acomodar.
+ES: Ayase estaba mirando a su alrededor inquieta, aparentemente＿incapaz de calmarse.
+PT: A Ayase não parava de olhar pros lados, inquieta.
+ST: ok
+
+@107 narracao id=9368 alinh=id
+JP: 俺が初めてこのお店に入ったときも、似たような反応をしてたっけ
+EN: That's probably how I reacted when I first came＿here.
+HB: Provavelmente foi assim que reagi quando＿cheguei aqui.
+ES: Probablemente así reaccioné cuando vine por primera vez.
+PT: Quando eu entrei aqui pela primeira vez, também tive uma reação parecida.
+ST: ok
+
+@108 narracao id=9369 alinh=id
+JP: ……いつの間にか、このメイド喫茶にも、慣れてしまったな
+EN: ...But then I somehow got used to it.
+HB: ...Mas então eu de alguma forma me＿acostumei com isso.
+ES: ...Pero luego de alguna manera me acostumbré.
+PT: ......Quando vi, já tinha me acostumado com este maid café.
+ST: ok
+
+@109 fala id=14093 locutor=京介 alinh=id
+JP: さて、なに食べる？
+EN: Kyousuke「So, what do you want to eat?」
+HB: Kyousuke「Então, o que você quer comer?」
+ES: 「Entonces, ¿qué quieres comer?」
+PT: Bom, o que vai comer?
+ST: ok
+
+@111 fala id=537 locutor=あやせ alinh=id
+JP: そう言われても……メニューに何が書いてあるのか、よくわからないんですけど
+EN: Ayase「Even if you say that... I don't really understand＿what's on the menu.」
+HB: Ayase「Mesmo se você disser isso... eu realmente não＿entendo o que está no menu.」
+ES: 「Incluso si dices eso... no entiendo realmente lo que hay＿en el menú.」
+PT: Mesmo você perguntando... não entendo direito o que está escrito no cardápio.
+ST: ok
+
+@112 fala id=14094 locutor=京介 alinh=id
+JP: ああ、それな。俺も初めて来たときはわかんなかった
+EN: Kyousuke「Ah, right. I didn't get it when I first came here＿either.」
+HB: Kyousuke「Ah, certo. Eu também não entendi quando＿cheguei aqui.」
+ES: 「Ah, cierto. Tampoco lo entendí cuando vine aquí＿por primera vez.」
+PT: Ah, isso. Na primeira vez, eu também não entendia.
+ST: ok
+
+@113 fala id=14095 locutor=京介 alinh=id
+JP: えーと、じゃあ、オムライスと紅茶でいいか？
+EN: Kyousuke「Well, you okay with omelette rice and black tea?」
+HB: Kyousuke「Bem, tudo bem com omelete de arroz e chá preto?」
+ES: 「Bueno, ¿te parece bien omelette rice y té negro?」
+PT: Hã, então, omurice e chá preto pode ser?
+ST: ok
+
+@115 fala id=538 locutor=あやせ alinh=id
+JP: はい
+EN: Ayase「Yes.」
+HB: Ayase「Sim.」
+ES: 「Sí.」
+PT: Sim.
+ST: ok
+
+@116 fala id=14096 locutor=京介 alinh=id
+JP: よし。──すみませーん
+EN: Kyousuke「Okay. Excuse me!」
+HB: Kyousuke「Ok. Com licença!」
+ES: 「De acuerdo. ¡Disculpe!」
+PT: Pronto. —Licençaaa.
+ST: ok
+
+@122 fala id=539 locutor=あやせ alinh=id
+JP: ……て、手慣れてますね？
+EN: Ayase「...Y-You're quite familiar with this, aren't you?」
+HB: Ayase「...V-Você está bastante familiarizado com isso,＿não está?」
+ES: 「...E-Estás bastante familiarizado con esto, ¿verdad?」
+PT: ......V-você tem prática, não?
+ST: ok
+
+@123 fala id=14097 locutor=京介 alinh=id
+JP: え？
+EN: Kyousuke「Eh?」
+HB: Kyousuke「Eh?」
+ES: 「¿Eh?」
+PT: Hã?
+ST: ok
+
+@125 fala id=540 locutor=あやせ alinh=id
+JP: ……よく来るんですか、こういうお店？
+EN: Ayase「...Do you go to shops like this often?」
+HB: Ayase「...Você vai a lojas como esta com frequência?」
+ES: 「...¿Vas seguido a tiendas como esta?」
+PT: ......Vem sempre a lugares assim?
+ST: ok
+
+@126 fala id=14098 locutor=京介 alinh=id
+JP: い、いやっ。そ──そんなことないぞ？
+EN: Kyousuke「N-No! I-I don't!」
+HB: Kyousuke「N-Não! E-Eu não!」
+ES: 「¡N-No! ¡Y-Yo no!」
+PT: N-não! N-nada disso!
+ST: ok
+
+@136 fala id=3744 locutor=きらら alinh=id
+JP: あ！　おにぃちゃん！　また来てくれたんだぁ～①　
+EN: Kirara「Ah! Onii-chan! You came back again～①」
+HB: Kirara「Ah! Onii-chan! Você voltou novamente～①」
+ES: 「¡Ah! ¡Onii-chan! ¡Volviste otra vez～①」
+PT: Ah! Onii-chan! Voltou de novo～①
+ST: ok
+
+@137 fala id=3745 locutor=きらら alinh=id
+JP: 最近たくさん来てくれて、きらら嬉しいなっ♪
+EN: Kirara「Kirara is happy that you're coming so often lately,＿Onii-chan♪」
+HB: Kirara「Kirara está feliz que você está vindo com tanta＿frequência ultimamente, Onii-chan♪」
+ES: 「¡Kirara está feliz de que estés viniendo tan seguido＿últimamente, Onii-chan♪!」
+PT: Você tem vindo tanto ultimamente; a Kirara fica feliz♪
+ST: ok
+
+@139 fala id=14099 locutor=京介 alinh=id
+JP: ……げぇ……っ……
+EN: Kyousuke「Geh...」
+HB: Kyousuke「Geh...」
+ES: 「Geh...」
+PT: ......Ih......
+ST: ok
+
+@140 fala id=541 locutor=あやせ alinh=id
+JP: ……ふーん
+EN: Ayase「Hmm...」
+HB: Ayase「Hmm...」
+ES: 「Hmm...」
+PT: ......Hmm.
+ST: ok
+
+@142 fala id=14100 locutor=京介 alinh=id
+JP: ち、違うんだあやせ！　俺の話を聞いてくれ！
+EN: Kyousuke「I-It's not like that, Ayase! Please listen to me!」
+HB: Kyousuke「N-Não é assim, Ayase! Por favor, ouça-me!」
+ES: 「¡N-No es como crees, Ayase! ¡Por favor escúchame!」
+PT: N-não é nada disso, Ayase! Me escuta!
+ST: ok
+
+@143 fala id=542 locutor=あやせ alinh=id
+JP: メイドさんから、どうして『おにぃちゃん』って呼ばれているんです？
+EN: Ayase「Why exactly is this Maid-san here calling you＿'Onii-chan'?」
+HB: Ayase「Por que exatamente essa Maid-san está chamando＿você de 'Onii-chan'?」
+ES: 「¿Por qué exactamente esta Maid-san de aquí te llama＿«Onii-chan»?」
+PT: Por que a maid chama você de "Onii-chan"?
+ST: ok
+
+@144 fala id=3746 locutor=きらら alinh=id
+JP: はい、お嬢様♪　当店では『呼び方のオーダーサービス』を実施しておりまして～
+EN: Kirara「That, Mistress♪, is because our shop offers the＿service to have you, the customers, decide for＿yourself how we should address you～」
+HB: Kirara「Isso, senhorita♪, é porque nossa loja oferece o＿serviço para que você, cliente, decida por si mesmo＿como devemos nos dirigir a você～」
+ES: 「Eso, Señora♪, es porque nuestra tienda ofrece el servicio＿de que ustedes, los clientes, decidan por sí mismos cómo＿deberíamos llamarles～」
+PT: Sim, senhorita♪ A nossa loja oferece o "serviço de tratamento personalizado"～
+ST: ok
+
+@145 fala id=3747 locutor=きらら alinh=id
+JP: 初めてご来店いただいたときに、わたくしどもがぁ、ご主人様方のことをどう呼ぶか、決めていただくことができるんです♪
+EN: Kirara「The first time you come to our shop, you get to＿decide what we are supposed to call you♪」
+HB: Kirara「A primeira vez que você vem à nossa loja,＿você decide como devemos chamá-lo♪」
+ES: 「La primera vez que vienen a nuestra tienda, pueden decidir＿cómo se supone que debemos llamarles♪」
+PT: Na primeira visita, os nossos mestres podem decidir como nós devemos chamá-los♪
+ST: ok
+
+@146 fala id=543 locutor=あやせ alinh=id
+JP: 『おにぃちゃん』にしたってことですか！！！
+EN: Ayase「And you chose 'Onii-chan'?!」
+HB: Ayase「E você escolheu 'Onii-chan'?!」
+ES: 「¡¿Y elegiste «Onii-chan»?!」
+PT: E você escolheu "Onii-chan"!!!
+ST: ok
+
+@147 fala id=14101 locutor=京介 alinh=id
+JP: 色々事情があったんだよ！！！
+EN: Kyousuke「There are many reasons for that!!!」
+HB: Kyousuke「Há muitas razões para isso!!!」
+ES: 「¡¡Hay muchas razones para eso!!!」
+PT: Tinha toda uma história!!!
+ST: ok
+
+@148 narracao id=9370 alinh=id
+JP: こ、このメイド……！　またしても俺の世間体を粉々にしやがって！
+EN: D-Damn this maid...! She's ruining my already bad＿image!
+HB: M-Maldita seja esta empregada...! Ela está＿arruinando minha imagem já ruim!
+ES: ¡M-Maldita esta maid...! ¡Está arruinando mi ya de por sí mala＿imagen!
+PT: E-essa maid...! Mais uma vez despedaçando a minha reputação!
+ST: ok
+
+@149 narracao id=9371 alinh=id
+JP: なーにが『おにぃちゃん』だ！　どう見てもアンタの方が俺より■歳ぐらい年上じゃねーか！
+EN: But really, 'Onii-chan'? You're obviously â â  years＿older than me!
+HB: Mas sério, 'Onii-chan'? Você obviamente â â anos＿mais velha que eu!
+ES: Pero en serio, ¿«Onii-chan»? Claramente eres unos ■■ años＿mayor que yo!
+PT: Que "Onii-chan" o quê! Olhando bem, você deve ser uns ■ anos mais velha que eu!
+NT: ■ = número censurado no próprio JP (piada).
+ST: ok
+
+@150 fala id=3748 locutor=きらら alinh=id
+JP: うふふ～、お嬢様はぁ。呼び方のオーダーはございますかぁ？
+EN: Kirara「Hehe, Mistress, how would you like us to address＿you?」
+HB: Kirara「Hehe, Senhorita, como você gostaria que nos＿dirigíssemos a você?」
+ES: 「Jeje, Señora, ¿cómo le gustaría que la llamáramos?」
+PT: Ufufu～, e a senhorita, deseja algum tratamento especial?
+ST: ok
+
+@151 fala id=544 locutor=あやせ alinh=id
+JP: ……そ、そのままで結構です
+EN: Ayase「...I-It's fine as it is.」
+HB: Ayase「...Já estou bem assim.」
+ES: 「...E-Está bien así como está.」
+PT: ......N-não, está bem assim.
+ST: ok
+
+@152 fala id=3749 locutor=きらら alinh=id
+JP: かしこまりました～、お嬢様♪
+EN: Kirara「Certainly, Mistress♪」
+HB: Kirara「Certamente, Senhorita♪」
+ES: 「Por supuesto, Señora♪」
+PT: Como desejar～, senhorita♪
+ST: ok
+
+@153 narracao id=9372 alinh=id
+JP: このメイドさんは、星野きららさん
+EN: This maid is called Hoshino Kirara.
+HB: Essa empregada se chama Hoshino Kirara.
+ES: Esta maid se llama Hoshino Kirara.
+PT: Esta maid é a Hoshino Kirara-san.
+ST: ok
+
+@154 narracao id=9373 alinh=id
+JP: 説明するまでもないが、俺や桐乃の行きつけのメイド喫茶『プリティガーデン』に勤めるメイドさんである
+EN: Though it doesn't really require explaining, she's＿one of the maids at the Pretty Garden cafe that＿Kirino and I often visit..
+HB: Embora não exija explicações, ela é uma das＿empregadas do café Pretty Garden que Kirino＿e eu costumamos visitar.
+ES: Aunque realmente no requiere explicación, es una de＿las maids del café Pretty Garden que Kirino y yo visitamos＿a menudo..
+PT: Nem precisa explicar: trabalha no "Pretty Garden", o maid café que eu e a Kirino frequentamos.
+ST: ok
+
+@155 fala id=14102 locutor=京介 alinh=id
+JP: えっと、オムライスと紅茶を、二つずつください
+EN: Kyousuke「Then we'd like two sets of omelette rice and black＿tea.」
+HB: Kyousuke「Então queremos dois conjuntos de omelete de＿arroz e chá preto.」
+ES: 「Entonces queremos dos órdenes de omelette rice y té＿negro.」
+PT: Hã, duas omurices e dois chás pretos, por favor.
+ST: ok
+
+@156 fala id=3750 locutor=きらら alinh=id
+JP: はぁい☆
+EN: Kirara「Yes☆」
+HB: Kirara「Sim☆」
+ES: 「Sí☆」
+PT: Siiim☆
+ST: ok
+
+@157 fala id=3751 locutor=きらら alinh=id
+JP: おにぃちゃん、今日はまた違う女の子を連れてるんだね♪
+EN: Kirara「So you're here with a different girl today,＿Onii-chan♪」
+HB: Kirara「Então você está aqui com uma garota diferente hoje,＿Onii-chan♪」
+ES: 「Entonces hoy viniste con una chica diferente, Onii-chan♪」
+PT: Onii-chan, hoje você trouxe uma garota diferente de novo, né♪
+ST: ok
+
+@158 fala id=14103 locutor=京介 alinh=id
+JP: アンタわざとやってるでしょ！
+EN: Kyousuke「You're doing this on purpose aren't you!」
+HB: Kyousuke「Você está fazendo isso de propósito, não é!」
+ES: 「¡Lo estás haciendo a propósito, ¿no!」
+PT: Você tá fazendo de propósito, né!
+ST: ok
+
+@159 fala id=3752 locutor=きらら alinh=id
+JP: うふふふ～～
+EN: Kirara「Ehehehe～」
+HB: Kirara「Ehehehe～」
+ES: 「Ehehehe～」
+PT: Ufufufu～～
+ST: ok
+
+@160 fala id=545 locutor=あやせ alinh=id
+JP: どういうことですか……？　お兄さん
+EN: Ayase「What is this all about, Onii-san?」
+HB: Ayase「Do que se trata, Onii-san?」
+ES: 「¿De qué trata todo esto, Onii-san?」
+PT: O que isso quer dizer...? Onii-san.
+ST: ok
+
+@161 fala id=14104 locutor=京介 alinh=id
+JP: ほら、さらなる誤解が発生しちゃった！　どうしてくれるんですか！
+EN: Kyousuke「Look, it's just one big misunderstanding! What can I＿do?」
+HB: Kyousuke「Olha, é apenas um grande mal-entendido!＿O que posso fazer?」
+ES: 「Mira, ¡es solo un gran malentendido! ¿Qué puedo hacer?」
+PT: Viu, mais um mal-entendido! Como é que fica isso!
+ST: ok
+
+@162 fala id=3753 locutor=きらら alinh=id
+JP: うーん、でもでも、さっきから『大尉』がずーっと気にしていらっしゃるみたいだったしぃ
+EN: Kirara「Hmm... But you know, the Lieutenant seems pretty＿curious about this.」
+HB: Kirara「Hmm... Mas sabe, a tenente parece bastante＿curiosa sobre isso.」
+ES: 「Hmm... Pero, sabes, la Teniente parece bastante curiosa＿sobre esto.」
+PT: Hmm, mas é que a "Capitã" parecia tão curiosa desde antes～
+NT: 大尉 = 'Capitã' (patente; Saori Bajeena remete a Quattro Bajeena, de Gundam).
+ST: ok
+
+@163 fala id=14105 locutor=京介 alinh=id
+JP: はあ？　『大尉』？　『大尉』って誰すか？
+EN: Kyousuke「Huh? The Lieutenant? Who's this Lieutenant?」
+HB: Kyousuke「Hã? A tenente? Quem é essa tenente?」
+ES: 「¿Huh? ¿La Teniente? ¿Quién es esta Teniente?」
+PT: Hã? "Capitã"? Quem é essa "Capitã"?
+ST: ok
+
+@164 fala id=3754 locutor=きらら alinh=id
+JP: このお店の常連さんですよ～。呼びましょうか？
+EN: Kirara「She's a regular customer here. Want me to call for＿her?」
+HB: Kirara「Ela é uma cliente regular aqui. Quer que eu ligue＿para ela?」
+ES: 「Es una clienta habitual aquí. ¿Quieres que la llame?」
+PT: Uma cliente habitual da loja～. Quer que eu chame?
+ST: ok
+
+@165 fala id=14106 locutor=京介 alinh=id
+JP: えっ……？　え、ええ
+EN: Kyousuke「Eh? ...S-Sure...」
+HB: Kyousuke「Eh? ...C-Claro...」
+ES: 「¿Eh? ...S-Claro...」
+PT: Hã...? H-hã, quero.
+ST: ok
+
+@166 narracao id=9375 alinh=id
+JP: 『大尉』なんてヤツにゃ、まったく心当たりがないんだが──
+EN: I really have no clue who this Lieutenant is＿supposed to be.
+HB: Eu realmente não tenho ideia de quem é esse tenente.
+ES: Realmente no tengo idea de quién se supone que es esta＿«Teniente».
+PT: Não faço a menor ideia de quem seja essa tal "Capitã"—
+ST: ok
+
+@167 fala id=3755 locutor=きらら alinh=id
+JP: 『大尉』～、おにぃちゃんがお呼びですよーう♪
+EN: Kirara「Lieutenant! Onii-chan is calling for you♪」
+HB: Kirara「Tenente! Onii-chan está chamando por você♪」
+ES: 「¡Teniente! ¡Onii-chan te está llamando♪!」
+PT: Capitãã～, o Onii-chan tá chamando♪
+ST: ok
+
+@179 fala id=18007 locutor=沙織 alinh=id
+JP: はっはー！　沙織・バジーナ大尉、ただいま参上でござる！！
+EN: Saori「Yes, yes! Lieutenant Saori Bajeena is right here!」
+HB: Saori「Sim, Sim! A tenente Saori Bajeena está bem aqui!」
+ES: 「¡Sí, sí! ¡La Teniente Saori Bajeena está justo aquí!」
+PT: Ha ha! Capitã Saori Bajeena, apresentando-se!!
+ST: ok
+
+@180 fala id=14107 locutor=京介 alinh=id
+JP: 『大尉』ってオマエかよ！！
+EN: Kyousuke「You're the Lieutenant?!」
+HB: Kyousuke「Você é a tenente?!」
+ES: 「¡¿Tú eres la Teniente?!」
+PT: A "Capitã" é você!!
+ST: ok
+
+@181 narracao id=9376 alinh=id
+JP: そ、そうか！　こいつはこの店の常連なんだから、出くわしても不思議じゃなかった！
+EN: I-I see! Since she's a regular customer here, it's not＿so strange that she would be here.
+HB: Entendo! Como ela é uma cliente regular aqui,＿não é tão estranho que ela esteja aqui.
+ES: ¡Y-Ya veo! Ya que es una clienta habitual aquí, no es tan＿extraño que esté aquí.
+PT: C-claro! Ela é cliente habitual daqui, não era estranho a gente topar com ela!
+ST: ok
+
+@182 fala id=546 locutor=あやせ alinh=id
+JP: お、おおお、お兄さん……こ、こちらはお知り合い……ですか？
+EN: Ayase「O... O-O-O... Onii-san... D-Do you know her?」
+HB: Ayase「O... O-O-O... Onii-san... V-Você a conhece?」
+ES: 「O... O-O-O... Onii-san... ¿C-Conoces a esa persona?」
+PT: O-o-o-o-Onii-san... e-esta pessoa é... sua conhecida?
+ST: ok
+
+@183 narracao id=9377 alinh=id
+JP: 間近で見る沙織のデカさに、あやせ《は戦い：　おのの　》ている
+EN: Seeing up close how tall Saori was, Ayase started＿shuddering.
+HB: Vendo de perto a altura de Saori, Ayase＿começou a tremer.
+ES: Al ver de cerca lo alta que era Saori, Ayase empezó＿a estremecerse.
+PT: Diante do tamanho da Saori vista de perto, a Ayase tremia.
+ST: ok
+
+@184 fala id=14108 locutor=京介 alinh=id
+JP: えーと
+EN: Kyousuke「Well...」
+HB: Kyousuke「Bem...」
+ES: 「Bueno...」
+PT: Hã...
+ST: ok
+
+@185 narracao id=9378 alinh=id
+JP: ど、どう説明したらいいんだ……？
+EN: H-How am I supposed to explain this...?
+HB: C-Como devo explicar isso...?
+ES: ¿C-Cómo se supone que explique esto...?
+PT: C-como é que eu explico isso...?
+ST: ok

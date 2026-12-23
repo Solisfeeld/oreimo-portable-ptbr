@@ -1,0 +1,746 @@
+# CENA DSAO_0000A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編・アキバ待ち合わせでござる
+EN: Saori Route · Meeting at Akibahara
+HB: Rota Saori · Encontro em Akibahara
+ES: Ruta de Saori · Encuentro En Akihabara
+PT: Rota Saori · Do encontro marcado em Akiba
+NT: Títulos da rota Saori terminam em でござる: PT em registro arcaico/pomposo ('Do…', 'deveras'), sem padrão rígido.
+ST: ok
+
+@13 narracao id=7911 alinh=id
+JP: 修学旅行を終えた翌々日
+EN: Two days after the field trip ended.
+HB: Dois dias após o término da viagem de campo.
+ES: Dos días después de que terminara el viaje escolar.
+PT: Dois dias depois do fim da viagem escolar.
+ST: ok
+
+@14 narracao id=7912 alinh=id
+JP: 俺は沙織に土産を渡すため、休日の秋葉原を訪れていた
+EN: I went to Akihabara on my day off to give Saori＿some souvenirs.
+HB: Fui a Akihabara em meu dia de folga para dar a＿Saori alguns souvenirs.
+ES: Fui a Akihabara en mi día libre para darle a Saori unos＿souvenirs.
+PT: Num dia de folga, fui a Akihabara pra entregar a lembrancinha da Saori.
+ST: ok
+
+@20 fala id=12669 locutor=京介 alinh=id
+JP: 沙織のやつ……。電話じゃ『ちょうど京介氏に用事があった』とか言ってたけど……
+EN: Kyousuke「She told me over the phone that she also had＿something to talk about.」
+HB: Kyousuke「Ela me disse por telefone que também tinha algo＿para conversar.」
+ES: 「Me dijo por teléfono que también＿tenía algo de qué hablar.」
+PT: Aquela Saori... Pelo telefone, disse que "justamente tinha um assunto a tratar com Kyousuke-shi", mas...
+ST: ok
+
+@21 fala id=12670 locutor=京介 alinh=id
+JP: あいつから俺宛に用事ってなんだ？
+EN: Kyousuke「What could she be wanting to talk to me about?」
+HB: Kyousuke「Sobre o que ela pode estar querendo falar comigo?」
+ES: 「¿Qué podría querer hablarme?」
+PT: Que assunto ela teria comigo?
+ST: ok
+
+@22 narracao id=7913 alinh=id
+JP: 考えられるのは、当然オタク関連のこと──
+EN: The only thing I could think of, naturally, was＿otaku-related stuff.
+HB: A única coisa que eu conseguia pensar, naturalmente,＿eram coisas relacionadas a otaku.
+ES: Lo único que se me ocurría, naturalmente, era algo＿relacionado con el otaku.
+PT: O que dá pra imaginar, claro, é coisa de otaku—
+ST: ok
+
+@23 narracao id=7915 alinh=id
+JP: たとえば、『お一人様限定一点もののプラモを買うため、付き合って欲しいでござる！』とか
+EN: For example, things like, "This model is limited to＿one per person, so I would like you to come with＿me!".
+HB: Por exemplo, coisas como: "Este modelo é limitado a＿um por pessoa, então gostaria que você viesse＿comigo!".
+ES: Por ejemplo, cosas como, «Este modelo es limitado a uno＿por persona, así que me gustaría que vinieras conmigo!».
+PT: Por exemplo: "Quero que me acompanhe para comprar um plastimodelo exclusivo, limitado a uma unidade por pessoa!"
+ST: ok
+
+@24 narracao id=7916 alinh=id
+JP: もしくは、『等身大のフィギュアを買ったから、運ぶのを手伝ってくだされ！』とか
+EN: Or maybe, "I bought a life-size figurine, help me＿carry it!"
+HB: Ou talvez: "Comprei uma estatueta em tamanho real,＿ajude-me a carregá-la!"
+ES: O tal vez, «¡Compré una figura de tamaño real, ayúdame＿a cargarla!»
+PT: Ou então: "Comprei uma figure em tamanho real; ajude-me a carregá-la, por obséquio!"
+ST: ok
+
+@25 narracao id=7917 alinh=id
+JP: まあ、そんなところが妥当だわな
+EN: It has to be something like that.
+HB: Tem que ser algo assim.
+ES: Tiene que ser algo así.
+PT: Bom, deve ser algo nessa linha.
+ST: ok
+
+@26 fala id=17033 locutor=？？？ alinh=id
+JP: おぉ～い！　京介氏～～～～！
+EN: ???「Hey-! Kyousuke-shi～!」
+HB: ???「Ei-! Kyousuke-shi～!」
+ES: 「¡Oye-! ¿¡Kyousuke-shi～!」
+PT: Ooo～i! Kyousuke-shi～～～～!
+ST: ok
+
+@32 fala id=17034 locutor=沙織 alinh=id
+JP: いやぁ、申し訳ない！　少し準備に手間取って遅れてしまいました！
+EN: Saori「Ah, my sincerest apologies! The preparations took＿me longer than I thought they would.」
+HB: Saori「Ah, minhas mais sinceras desculpas! Os preparativos＿levaram mais tempo do que eu pensava.」
+ES: 「Ah, ¡mis más sinceras disculpas! Los preparativos＿me tomaron más tiempo del que pensé.」
+PT: Ah, mil perdões! Demorei um pouco com os preparativos e acabei me atrasando!
+ST: ok
+
+@33 fala id=12671 locutor=京介 alinh=id
+JP: いや、俺も今来たところ──
+EN: Kyousuke「It's okay, I just got here...」
+HB: Kyousuke「Tudo bem, acabei de chegar...」
+ES: 「Está bien, acabo de llegar...」
+PT: Não, eu também acabei de chegar—
+ST: ok
+
+@34 fala id=12672 locutor=京介 alinh=id
+JP: ──って、なんだよその荷物？
+EN: Kyousuke「...Wait, what's with those bags?」
+HB: Kyousuke「...Espere, o que há com essas sacolas?」
+ES: 「...Espera, ¿qué pasa con esas bolsas?」
+PT: —peraí, que bagagem é essa?
+ST: ok
+
+@35 narracao id=7918 alinh=id
+JP: これから戦場にでも行くつもりか、この大量の荷物は？
+EN: What's she planning? Is she going to go to war with＿those huge things?
+HB: O que ela está planejando? Ela vai entrar em guerra＿com essas coisas enormes?
+ES: ¿Qué está planeando? ¿Va a ir a la guerra con esas cosas＿enormes?
+PT: Vai pra guerra, por acaso, com essa montanha de bagagem?
+ST: ok
+
+@36 fala id=12673 locutor=京介 alinh=id
+JP: ほらっ、その両手に持ってる荷物を貸せよ。重いだろ
+EN: Kyousuke「Here, give me some of those bags, they look heavy.」
+HB: Kyousuke「Aqui, me dê algumas dessas sacolas, elas parecem＿pesadas.」
+ES: 「Aquí, dame algunas de esas bolsas, se ven pesadas.」
+PT: Vai, me dá essas coisas que você tá carregando nas duas mãos. Deve tá pesado.
+ST: ok
+
+@42 fala id=17035 locutor=沙織 alinh=id
+JP: 荷物のことなど、気にしない気にしない！
+EN: Saori「Don't be concerned, I have it under control!」
+HB: Saori「Não se preocupe, eu tenho tudo sob controle!」
+ES: 「¡No te preocupes, lo tengo bajo control!」
+PT: Não se preocupe com a bagagem, não se preocupe!
+ST: ok
+
+@44 fala id=17036 locutor=沙織 alinh=id
+JP: それより、立ち話もあれでしょうし喫茶店にでも行きませぬか？
+EN: Saori「With that said, shall we depart to a cafe or some＿such in lieu of idly standing around?」
+HB: Saori「Dito isto, devemos partir para um café ou algo＿assim em vez de ficarmos parados?」
+ES: 「Dicho eso, ¿partimos hacia un café o algo así en lugar＿de quedarnos parados ociosamente?」
+PT: Mais importante: conversar em pé não fica bem; que tal irmos a um café?
+ST: ok
+
+@45 fala id=12674 locutor=京介 alinh=id
+JP: 喫茶店って……
+EN: Kyousuke「By a cafe you mean...」
+HB: Kyousuke「Por um café você quer dizer...」
+ES: 「¿Por café te refieres a...」
+PT: Café...
+ST: ok
+
+@51 fala id=17037 locutor=沙織 alinh=id
+JP: ふっふっふっ……
+EN: Saori「Heh heh heh...」
+HB: Saori「Heh heh heh...」
+ES: 「Jejeje...」
+PT: Fufufu...
+ST: ok
+
+@52 narracao id=7919 alinh=id
+JP: いつもみたいに口元《をωに：　こんなふう　》して、笑うってことは……
+EN: When she gives this catty smile...
+HB: Quando ela dá esse sorriso malicioso...
+ES: Cuando ella da esta sonrisa felina...
+PT: Quando ela ri desse jeito, com a boca em ω, como sempre...
+NT: 口元をωに（こんなふう） = boca em forma de ω (o sorriso característico da Saori).
+ST: ok
+
+@53 narracao id=7920 alinh=id
+JP: 当然、あそこに行くわけだな……
+EN: It definitely means we're going there...
+HB: Isso definitivamente significa que estamos indo＿para lá...
+ES: Definitivamente significa que vamos a ir ahí...
+PT: é claro que vamos praquele lugar...
+ST: ok
+
+@55 fala id=17038 locutor=沙織 alinh=id
+JP: ──もちろん、メイド喫茶でござるよ！
+EN: Saori「...A maid cafe, of course!」
+HB: Saori「...Um Maid Café, é claro!」
+ES: 「...¡Un café de sirvientas, por supuesto!」
+PT: —Mas é claro, a um maid café!
+ST: ok
+
+@68 fala id=16632 locutor=メイド alinh=id
+JP: おかえりなさいませ、ご主人様、お嬢様☆
+EN: Maid「Welcome back, Master, Mistress.」
+HB: Maid「Bem-vindos de volta, Mestre, Ama.」
+ES: 「Bienvenido, Amo y Amante.」
+PT: Bem-vindos de volta, mestre, senhorita☆
+ST: ok
+
+@75 fala id=17039 locutor=沙織 alinh=id
+JP: ふう……。よっこらっしょっと！
+EN: Saori「Phew... There... we... go...」
+HB: Saori「Ufa... Lá... nós... vamos...」
+ES: 「Uf... Aquí... vamos...」
+PT: Ufa...... upa!
+ST: ok
+
+@79 narracao id=7921 alinh=id
+JP: 沙織の持ってたリュック、やたら重そうだな。中身はなにが入ってんだ？
+EN: Saori's backpack looks pretty heavy. I wonder＿what's inside?
+HB: A mochila da Saori parece bem pesada.＿O que será que tem dentro?
+ES: La mochila de Saori se ve bastante pesada. Me pregunto qué＿habrá dentro.
+PT: A mochila que a Saori tava carregando parece pesada pra caramba. O que será que tem dentro?
+ST: ok
+
+@80 narracao id=7922 alinh=id
+JP: ──と、そういや……
+EN: ...Oh yeah...
+HB: ...Oh sim...
+ES: ...Oh, sí...
+PT: —Ah, falando nisso...
+ST: ok
+
+@82 narracao id=7923 alinh=id
+JP: そうだ、土産……！
+EN: Oh right, the souvenirs...! I should give them to her...
+HB: Ah, certo, os souvenirs...! Eu deveria dar a ela...
+ES: Oh, cierto, ¡los souvenirs...! Debería dárselos...
+PT: É mesmo, a lembrancinha...!
+ST: ok
+
+@83 narracao id=7924 alinh=id
+JP: ──と思ったけど、沙織のこの荷物じゃなぁ……
+EN: That's what I thought, but this stuff she's carrying...
+HB: Isso é o que eu pensei, mas essas coisas que ela＿está carregando...
+ES: Eso fue lo que pensé, pero estas cosas que está cargando...
+PT: —foi o que pensei, mas, com essa bagagem toda da Saori...
+ST: ok
+
+@84 narracao id=7926 alinh=id
+JP: チラ見するだけでも、軽く２～３キロはありそうだ
+EN: Just looking at it, it seemed like it's at least 2 or 3＿kilos...
+HB: Só de olhar parece que tem pelo menos＿2 ou 3 quilos...
+ES: Con solo mirarlo, parecía que pesa al menos 2 o 3 kilos...
+PT: Só de bater o olho, deve ter fácil uns dois ou três quilos.
+ST: ok
+
+@85 narracao id=7927 alinh=id
+JP: 今日はまだ行くところもあるだろうし、帰りにでも渡しゃ問題ねーか
+EN: We still have places to go.ãééMaybe I should wait＿until we part ways.
+HB: Ainda temos lugares para ir. Talvez eu devesse＿esperar até nos separarmos.
+ES: Todavía tenemos lugares a dónde ir. Tal vez debería esperar＿hasta que nos separemos.
+PT: Hoje a gente ainda deve passar em outros lugares; se eu entregar na volta, não tem problema.
+ST: ok
+
+@87 fala id=12675 locutor=京介 alinh=id
+JP: ほら、おまえに土産。頼まれたもんは用意できなかったんだけど……
+EN: Kyousuke「Here, your souvenirs. Although I couldn't get what＿you wanted...」
+HB: Kyousuke「Aqui, seus souvenirs. Embora eu não tenha＿conseguido o que você queria...」
+ES: 「Aquí tienes, tus souvenirs. Aunque no pude conseguir＿lo que querías...」
+PT: Toma, a sua lembrancinha. Não consegui arranjar o que você pediu, mas...
+ST: ok
+
+@88 fala id=12676 locutor=京介 alinh=id
+JP: どうだ！　京都限定モデルのロボットのプラモだぜ！
+EN: Kyousuke「How about this! Limited edition regional robot＿model available only in Kyoto!」
+HB: Kyousuke「Que tal isso! Modelo de robô regional de edição＿limitada disponível apenas em Kyoto!」
+ES: 「¿Qué tal esto! ¡Modelo de robot regional de edición＿limitada disponible solo en Kioto!」
+PT: Que tal! Um plastimodelo de robô, modelo exclusivo de Kyoto!
+ST: ok
+
+@90 fala id=17040 locutor=沙織 alinh=id
+JP: あー……これはこれは……
+EN: Saori「Ah... Not bad...」
+HB: Saori「Ah... Nada mal...」
+ES: 「Ah... No está mal...」
+PT: Ah... ora, ora...
+ST: ok
+
+@96 fala id=17041 locutor=沙織 alinh=id
+JP: 実に拙者の心を踊らすフォルム！　古の都を思わせる渋いチョイスなのですが……
+EN: Saori「This model does indeed make my heart just leap! It's＿brimming with an aura of the old capital, but...」
+HB: Saori「Este modelo realmente faz meu coração saltar!＿Está repleto de uma aura da antiga capital, mas...」
+ES: 「Este modelo de hecho hace que mi corazón salte! Está＿rebosante de un aura de la vieja capital, pero...」
+PT: Uma forma que faz dançar o coração desta humilde pessoa! Uma escolha sóbria, que evoca a antiga capital, mas...
+ST: ok
+
+@97 fala id=12677 locutor=京介 alinh=id
+JP: あれ？　もしかして気に入らなかったか？
+EN: Kyousuke「Oh? You don't like it?」
+HB: Kyousuke「Oh? Você não gostou?」
+ES: 「¿Oh? ¿No te gusta?」
+PT: Ué? Será que você não gostou?
+ST: ok
+
+@103 fala id=17042 locutor=沙織 alinh=id
+JP: いやいや！　そういうことではありません！
+EN: Saori「By no means! That's not it.」
+HB: Saori「De jeito nenhum! Não é isso.」
+ES: 「¡Para nada! No es eso.」
+PT: Não, não! Não se trata disso!
+ST: ok
+
+@104 fala id=12678 locutor=京介 alinh=id
+JP: どういうことだ？
+EN: Kyousuke「Then what is it?」
+HB: Kyousuke「Então, o que é?」
+ES: 「Entonces, ¿qué es?」
+PT: Então se trata do quê?
+ST: ok
+
+@106 fala id=17043 locutor=沙織 alinh=id
+JP: 京介氏の好意は大変有り難いのですが、今はそれを受けとるわけにはいきません
+EN: Saori「I'm beyond grateful for your good will, but I am in no＿position to accept it at the present time.」
+HB: Saori「Estou muito grata por sua boa vontade, mas não＿estou em posição de aceitá-la no momento.」
+ES: 「Estoy más que agradecida por tu buena voluntad, pero no＿estoy en condiciones de aceptarlo en el momento presente.」
+PT: Sou imensamente grata pela gentileza de Kyousuke-shi, mas, agora, não posso aceitá-la.
+ST: ok
+
+@107 fala id=12679 locutor=京介 alinh=id
+JP: 今は？　ああ、もしかしてこれから買い物行くから荷物増やすなってこと？
+EN: Kyousuke「At the present time? Ah, because you're going＿shopping afterwards, so it will unduly increase your＿total cargo?」
+HB: Kyousuke「Atualmente? Ah, porque você vai fazer compras＿depois, então isso aumentará indevidamente＿sua carga total?」
+ES: 「¿En el momento presente? Ah, ¿porque vas a ir de compras＿después, así que aumentará indebidamente tu carga total?」
+PT: Agora? Ah, será que é porque você ainda vai fazer compras e não quer aumentar a bagagem?
+ST: ok
+
+@108 fala id=12680 locutor=京介 alinh=id
+JP: 別にいいって。おまえの買い物済むまで、持っててやるし
+EN: Kyousuke「It's all right. I'll hold on to it until you're done＿shopping.」
+HB: Kyousuke「Está tudo bem. Vou segurá-lo até que você＿termine de comprar.」
+ES: 「Está bien. Lo guardaré yo hasta que termines de comprar.」
+PT: Não tem problema. Eu seguro pra você até terminar as compras.
+ST: ok
+
+@110 fala id=17044 locutor=沙織 alinh=id
+JP: いえ、そういったわけではなく……
+EN: Saori「No, it's not that...」
+HB: Saori「Não é isso não...」
+ES: 「No, no es eso...」
+PT: Não, não é por esse motivo...
+ST: ok
+
+@111 fala id=12681 locutor=京介 alinh=id
+JP: なんだよ、はっきり言えって
+EN: Kyousuke「What is it? Just tell me.」
+HB: Kyousuke「O que é? Apenas me diga.」
+ES: 「¿Qué es? Solo dímelo.」
+PT: O que foi? Fala logo de uma vez.
+ST: ok
+
+@117 fala locutor=沙織 alinh=seq
+JP: …………
+EN: Saori「...」
+HB: Saori「...」
+ES: 「...」
+PT: ............
+ST: ok
+
+@123 fala id=17045 locutor=沙織 alinh=id
+JP: それを受けとることは、【未来永劫叶わない】かもしれません
+EN: Saori「If I accept it, it might 【never come true】.」
+HB: Saori「Se eu aceitar, pode 【nunca se tornar realidade】.」
+ES: 「Si lo acepto, podría 【nunca hacerse realidad】.」
+PT: Talvez aceitar isso seja 【Impossível por toda a eternidade】.
+NT: Termo O.R.E. 未来永劫叶わない = 'Impossível por toda a eternidade'. EN errou o sentido ('if I accept it, it might never come true').
+ST: ok
+
+@133 narracao id=7928 alinh=id
+JP: な　ん　だ　っ　て　！　？
+EN: What    are    you    saying!?
+HB: O que você está dizendo!?
+ES: ¿Qué    estás    diciendo    !?
+PT: C o m o   é   q u e   é ! ?
+NT: Fala espaçada como no JP (な　ん　だ　っ　て).
+ST: ok
+
+@134 fala id=12682 locutor=京介 alinh=id
+JP: どういう意味だよそれ？
+EN: Kyousuke「What does that even mean?」
+HB: Kyousuke「O que isso significa?」
+ES: 「¿Qué significa eso siquiera?」
+PT: O que você quer dizer com isso?
+ST: ok
+
+@135 fala id=12683 locutor=京介 alinh=id
+JP: 俺の土産が気に食わなかったんなら、……頼まれたもん用意できなかったこともあるし、言ってくれりゃ引き取るぞ
+EN: Kyousuke「If you don't like the gift... you should just say so, if it＿was because I didn't get what you asked.」
+HB: Kyousuke「Se você não gostou do presente... você deveria＿apenas dizer isso, se foi porque eu não consegui＿o que você pediu.」
+ES: 「Si no te gusta el regalo... deberías decirlo, si fue porque＿no conseguí lo que pediste.」
+PT: Se não gostou da minha lembrancinha... bom, também não consegui o que você pediu; é só falar que eu levo de volta.
+ST: ok
+
+@141 fala id=17046 locutor=沙織 alinh=id
+JP: いえ、そうではないのでござる！
+EN: Saori「No, that's nowhere close to the case!」
+HB: Saori「Não, isso não chega nem perto do caso!」
+ES: 「¡No, eso está lejos de ser el caso!」
+PT: Não, não é nada disso!
+ST: ok
+
+@147 fala id=17047 locutor=沙織 alinh=id
+JP: 本当に拙者は京介氏には、深い感謝をしておりますぞ？
+EN: Saori「I have the utmost gratitude for your gift.」
+HB: Saori「Tenho a maior gratidão pelo seu presente.」
+ES: 「Tengo el más profundo agradecimiento por tu regalo.」
+PT: Esta humilde pessoa é profundamente grata a Kyousuke-shi, de verdade, sabia?
+ST: ok
+
+@153 fala id=17048 locutor=沙織 alinh=id
+JP: ですが、今それを受けとるわけには……
+EN: Saori「But, for now it's not possible for me to accept...」
+HB: Saori「Mas, por enquanto não me é possível aceitar...」
+ES: 「Pero, por ahora no me es posible aceptarlo...」
+PT: Mas aceitar isso agora...
+ST: ok
+
+@154 fala id=12684 locutor=京介 alinh=id
+JP: うーん……
+EN: Kyousuke「Hmm...」
+HB: Kyousuke「Hmm...」
+ES: 「Hmm...」
+PT: Hmmm...
+ST: ok
+
+@155 narracao id=7929 alinh=id
+JP: 様子から察するに、用意した土産が不服だったわけじゃあ……無さそうだな
+EN: Looks like it's not because she doesn't like the＿souvenir...
+HB: Parece que não é porque ela não gosta do＿souvenir...
+ES: Parece que no es porque no le guste el souvenir...
+PT: Pelo jeito dela, não parece... que a lembrancinha tenha desagradado.
+ST: ok
+
+@156 narracao id=7930 alinh=id
+JP: しかし、そうなると事情がさっぱり飲み込めんぞ
+EN: But if that's the case, I have no idea what's going＿on.
+HB: Mas se for esse o caso, não tenho ideia do que＿está acontecendo.
+ES: Pero si ese es el caso, no tengo idea de qué está pasando.
+PT: Mas, sendo assim, não tô entendendo absolutamente nada.
+ST: ok
+
+@157 narracao id=7931 alinh=id
+JP: 未来永劫プラモを受け取れないかもしれないって、いったいどういうことなんだ？
+EN: It'll "never come true" if she accepts it... what's up＿with that?
+HB: Isso "nunca se tornará realidade" se ela＿aceitar... o que há com isso?
+ES: «Nunca se hará realidad» si lo acepta... ¿qué hay con eso?
+PT: Talvez nunca, jamais, possa receber o plastimodelo... que diabos isso quer dizer?
+ST: ok
+
+@163 fala id=17049 locutor=沙織 alinh=id
+JP: 手間賃代わり……にはならないかもしれませんが……
+EN: Saori「This can't be counted as compensation...」
+HB: Saori「Isso não pode ser contado como compensação...」
+ES: 「Esto no puede contarse como compensación...」
+PT: Talvez não sirva como pagamento pelo incômodo... mas...
+ST: ok
+
+@164 fala id=17050 locutor=沙織 alinh=id
+JP: 代わりにこれを──
+EN: Saori「As a replacement...」
+HB: Saori「Como substituto...」
+ES: 「Como reemplazo...」
+PT: em troca, isto—
+ST: ok
+
+@168 fala id=12685 locutor=京介 alinh=id
+JP: うお！？　いきなりテーブルの上に荷物置くなって！
+EN: Kyousuke「What!? Don't suddenly place those bags on the＿table!」
+HB: Kyousuke「O que!? Não coloque de repente essas sacolas na＿mesa!」
+ES: 「¿¡Qué!? ¡No coloques esas bolsas en la mesa de repente!」
+PT: Uou!? Não larga bagagem em cima da mesa assim, do nada!
+ST: ok
+
+@169 fala id=12686 locutor=京介 alinh=id
+JP: つうか、さっきから気になってたんだけどその中身っていったいなんだ？
+EN: Kyousuke「Well, it's been on my mind from the start, but what's＿inside?」
+HB: Kyousuke「Bem, isso está na minha cabeça desde o começo,＿mas o que tem dentro?」
+ES: 「Bueno, me ha estado rondando la cabeza desde＿el principio, pero ¿qué hay dentro?」
+PT: Aliás, isso tá me intrigando desde antes: o que diabos tem aí dentro?
+ST: ok
+
+@175 fala id=17051 locutor=沙織 alinh=id
+JP: なーに！　拙者からの、ほんのささやかなプレゼントでござるよ
+EN: Saori「Nothing much! It is just my trifling gift.」
+HB: Saori「Praticamente nada! É apenas o meu presente＿insignificante.」
+ES: 「¡Nada especial! Es solo mi insignificante regalo.」
+PT: Ora! Um presentinho bem modesto desta humilde pessoa!
+ST: ok
+
+@179 narracao id=7932 alinh=id
+JP: ごそごそとリュックを漁り、沙織が中から取り出したものは──
+EN: Saori rummaged through her backpack and took＿out something...
+HB: Saori vasculhou sua mochila e tirou algo...
+ES: Saori revolvió su mochila y sacó algo...
+PT: Remexendo na mochila, o que a Saori tirou lá de dentro foi—
+ST: ok
+
+@181 fala id=12687 locutor=京介 alinh=id
+JP: こ、これは……！？
+EN: Kyousuke「Th-This is...!?」
+HB: Kyousuke「I-Isso é...!?」
+ES: 「¡E-Esto es...!?」
+PT: I-isto é...!?
+ST: ok
+
+@186 fala id=17052 locutor=沙織 alinh=id
+JP: 見ての通り、拙者のコレクションでござる！
+EN: Saori「It is as you see,  my humble collection!」
+HB: Saori「É como você vê, minha humilde coleção!」
+ES: 「Es como ves, ¡mi humilde colección!」
+PT: Como pode ver, é a coleção desta humilde pessoa!
+ST: ok
+
+@188 fala id=17053 locutor=沙織 alinh=id
+JP: どれもプレミアがついた激レア品──
+EN: Saori「All of them rare and premium goods...」
+HB: Saori「Todos eles produtos raros e premium...」
+ES: 「Todos ellos bienes raros y premium...」
+PT: Todos itens raríssimos, que valem uma fortuna—
+ST: ok
+
+@194 fala id=17054 locutor=沙織 alinh=id
+JP: ──ばかりではないのでござるが、京介氏には気に入ってもらえるかと思いまして
+EN: Saori「...It may not be much, but I gather that＿Kyousuke-shi would be interested in it.」
+HB: Saori「...Pode não ser muito, mas deduzo que Kyousuke-shi＿estaria interessado nisso.」
+ES: 「...Puede que no sea mucho, pero supongo＿que Kyousuke-shi estaría interesado en ello.」
+PT: —bem, nem todos, mas pensei que Kyousuke-shi fosse gostar.
+ST: ok
+
+@195 fala id=12688 locutor=京介 alinh=id
+JP: 展開が唐突過ぎて状況が把握できん。どういうことか一から十まで説明してくれ
+EN: Kyousuke「This development is too sudden, and I can't get a＿grip. Can you explain what's going on from the＿beginning?」
+HB: Kyousuke「Este desenvolvimento é muito repentino e não＿consigo me controlar. Você pode explicar o que＿está acontecendo desde o começo?」
+ES: 「Este desarrollo es demasiado repentino, y no puedo＿entenderlo. ¿Puedes explicar qué está pasando desde＿el principio?」
+PT: Isso foi muito do nada, não tô conseguindo acompanhar. Me explica tudo, tim-tim por tim-tim.
+ST: ok
+
+@201 fala id=17055 locutor=沙織 alinh=id
+JP: それがかくかくしかじか……
+EN: Saori「Well, it is like this and that, et cetera...」
+HB: Saori「Bem, é assim e assim...」
+ES: 「Bueno, es así y asá, etcétera...」
+PT: Pois é, assim e assado...
+ST: ok
+
+@202 fala id=12689 locutor=京介 alinh=id
+JP: なるほど。それでまるまるうまうま……
+EN: Kyousuke「I see, so that's why it's like this and that...」
+HB: Kyousuke「Entendo, então é por isso que é assim...」
+ES: 「Ya veo, así que por eso es así y asá...」
+PT: Entendi. Então, isso e aquilo...
+ST: ok
+
+@203 fala id=12690 locutor=京介 alinh=id
+JP: ──って、漫画やゲームじゃねーんだからわかるかっ！
+EN: Kyousuke「...Tsk, this isn't a manga or game, how would I know!」
+HB: Kyousuke「...Tsk, isso não é um mangá ou jogo, como eu＿poderia saber!」
+ES: 「...Tsk, ¡esto no es un manga o un juego, cómo lo sabría!」
+PT: —como se isso fosse mangá ou game pra eu entender assim!
+ST: ok
+
+@209 fala id=17056 locutor=沙織 alinh=id
+JP: はっはっはっ！
+EN: Saori「Hahaha!」
+HB: Saori「Hahaha!」
+ES: 「¡Jajaja!」
+PT: Hahaha!
+ST: ok
+
+@210 narracao id=7933 alinh=id
+JP: クソ……こいつ、俺の反応見て楽しんでやがるぜ……
+EN: Damn... This person's having fun at my expense...
+HB: Droga... Essa pessoa está se divertindo às minhas＿custas...
+ES: Maldición... Esta persona se está divirtiendo a mi costa...
+PT: Droga... essa aí tá se divertindo com a minha reação...
+ST: ok
+
+@211 narracao id=7934 alinh=id
+JP: ──改めてテーブルに拡げられたグッズを見る
+EN: ...I took a look at another one on the table.
+HB: ... Dei uma olhada em outro na mesa.
+ES: ...Eché un vistazo a otro objeto sobre la mesa.
+PT: —Olho de novo os produtos espalhados na mesa.
+ST: ok
+
+@212 narracao id=7935 alinh=id
+JP: どれも限定版や絶版になっている──《所謂：いわゆる》コレクターズアイテムと呼ばれるものだ
+EN: Each and every one of them are either limited＿editions or out of print; they are basically＿collector's items.
+HB: Todos e cada um deles são edições limitadas ou＿esgotadas, são basicamente itens de colecionador.
+ES: Cada uno de ellos son ediciones limitadas o descatalogados;＿básicamente son artículos de colección.
+PT: Todos são edições limitadas ou fora de catálogo — os chamados itens de colecionador.
+ST: ok
+
+@213 narracao id=7937 alinh=id
+JP: このプラモ。たしか今や入手困難で目玉が飛び出る桁が、オークションでついていたやつじゃ……？
+EN: This figure is so hard to obtain that you can only＿find it in auctions...
+HB: Esta figura é tão difícil de obter que só se＿encontra em leilões...
+ES: Esta figura es tan difícil de conseguir que solo la encuentras＿en subastas...
+PT: Este plastimodelo. Hoje em dia, ele não é dificílimo de achar e não tava saindo por um preço de fazer o olho saltar nos leilões...?
+NT: EN simplificou; JP: hoje é difícil de achar e foi a leilão por preço altíssimo.
+ST: ok
+
+@214 narracao id=7938 alinh=id
+JP: しかもこっちのゲーム、出演声優のサイン入り……！？
+EN: And this game is autographed by the voice＿actress...?!
+HB: E esse jogo é autografado pela dubladora...?!
+ES: ¿¡Y este juego está firmado por la actriz de voz...!?
+PT: E este game aqui, autografado pelo elenco de dubladores...!?
+NT: 出演声優 sem número/gênero; EN 'voice actress'. PT neutro ('elenco de dubladores').
+ST: ok
+
+@216 narracao id=7939 alinh=id
+JP: そして、未だリュックから誇らしげに覗く、二本のビームサーベル……
+EN: Aside from that, there are two beam sabers sticking＿out of her backpack...
+HB: Além disso, há dois sabres de luz saindo de sua＿mochila...
+ES: Aparte de eso, hay dos sables de luz sobresaliendo de＿su mochila...
+PT: E, ainda espiando orgulhosos da mochila, dois sabres de luz...
+NT: ビームサーベル = 'sabres de luz' (Gundam). Prêmio do torneio de Siscaly (AKYO).
+ST: ok
+
+@217 narracao id=7940 alinh=id
+JP: この白き刃の如き、天に向かって伸びる双塔……
+EN: It's as if the pair of white blades are extending to＿the heavens...
+HB: É como se o par de lâminas brancas se estendesse＿para o céu...
+ES: Es como si el par de hojas blancas se extendieran hacia＿los cielos...
+PT: Torres gêmeas que se erguem rumo ao céu, como lâminas brancas...
+ST: ok
+
+@218 narracao id=7941 alinh=id
+JP: ……いや待て。俺、これどっかで見覚えあるんだけど……
+EN: ...No, wait. I have seen this somewhere...
+HB: ...Não, espere. já vi isso em algum lugar...
+ES: ...No, espera. He visto esto en algún lugar...
+PT: ......Não, peraí. Eu já vi isso em algum lugar...
+ST: ok
+
+@220 narracao id=7942 alinh=id
+JP: この間の大会の賞品……じゃねえか？
+EN: What? It's not part of the trophy rewards from that＿competition?
+HB: O que? Não faz parte das recompensas do troféu＿dessa competição?
+ES: ¿Qué? ¿No es parte de los premios de trofeo de esa＿competencia?
+PT: Não é... o prêmio daquele torneio?
+ST: ok
+
+@221 narracao id=7943 alinh=id
+JP: いやいや、ビームサーベルってだけでそりゃ考え過ぎだろ
+EN: No, no, that was just for the sabers.
+HB: Não, não, isso era apenas para os sabres.
+ES: No, no, eso era solo por los sables.
+PT: Não, não, só por serem sabres de luz, já é pensar demais.
+ST: ok
+
+@222 narracao id=7944 alinh=id
+JP: それよりも、このコレクションを手放したいという沙織の真意が俺にはまったく読めん
+EN: Even so, I have no idea what Saori's intentions are,＿letting go of all these collectible goods...
+HB: Mesmo assim, não tenho ideia de quais são as＿intenções de Saori, abrindo mão de todos esses＿itens colecionáveis...
+ES: Aun así, no tengo idea de cuáles son las intenciones de Saori,＿soltando todos estos artículos de colección...
+PT: Além disso, não consigo entender de jeito nenhum a real intenção da Saori em querer se desfazer dessa coleção.
+ST: ok
+
+@224 fala id=12691 locutor=京介 alinh=id
+JP: それ、この間の大会の賞品だろ？　みんなで山分けしたやつ
+EN: Kyousuke「Isn't this the tournament prize from before? We＿split it among ourselves.」
+HB: Kyousuke「Este não é o prêmio do torneio de antes?＿Dividimos entre nós.」
+ES: 「¿No es este el premio del torneo de antes? Lo repartimos＿entre nosotros.」
+PT: Isso aí é o prêmio do torneio daquele dia, né? Aquele que a gente dividiu entre todo mundo.
+ST: ok
+
+@230 fala id=17057 locutor=沙織 alinh=id
+JP: そのとおり！　あの日の思い出の詰まった逸品と、拙者、選りすぐりのコレクションでござる
+EN: Saori「That's right! One of the finest pieces in my＿collection, filled with memories from that day.」
+HB: Saori「Isso mesmo! Uma das melhores peças da minha＿coleção, repleta de lembranças daquele dia.」
+ES: 「¡Eso es! Una de las mejores piezas de mi colección, llena＿de recuerdos de ese día.」
+PT: Exatamente! São a preciosidade repleta de lembranças daquele dia e a seleta coleção desta humilde pessoa.
+ST: ok
+
+@231 fala id=12692 locutor=京介 alinh=id
+JP: ここにあるのって、おまえの大事なモンじゃねえの？
+EN: Kyousuke「Aren't these all the things that you treasure the＿most?」
+HB: Kyousuke「Não são essas as coisas que você mais valoriza?」
+ES: 「¿No son todas estas las cosas que más aprecias?」
+PT: Isso aqui não são coisas importantes pra você?
+ST: ok
+
+@237 fala id=17058 locutor=沙織 alinh=id
+JP: ええ、もちろんでござる
+EN: Saori「Yes, certainly.」
+HB: Saori「Sim certamente.」
+ES: 「Sí, ciertamente.」
+PT: Sim, naturalmente.
+ST: ok
+
+@238 fala id=12693 locutor=京介 alinh=id
+JP: さらりと言うな
+EN: Kyousuke「Don't say it so lightly.」
+HB: Kyousuke「Não diga isso tão levianamente.」
+ES: 「No lo digas tan a la ligera.」
+PT: Não fala assim, como se não fosse nada.
+ST: ok
+
+@239 fala id=12694 locutor=京介 alinh=id
+JP: 大事なモノなら自分でとっとけ。他人に渡すモンじゃねーだろ
+EN: Kyousuke「If it's that important, then keep it properly, and＿don't just give it to others.」
+HB: Kyousuke「Se é tão importante, guarde-o adequadamente.＿Não é algo que você dá a outra pessoa.」
+ES: 「Si es tan importante, entonces guárdalo apropiadamente,＿y no se lo des a otros.」
+PT: Se é importante, guarda pra você. Não é coisa de se dar pros outros.
+ST: ok
+
+@242 fala id=17059 locutor=沙織 alinh=id
+JP: ……京介氏！
+EN: Saori「...Kyousuke-shi!」
+HB: Saori「...Kyousuke-shi!」
+ES: 「...¡Kyousuke-shi!」
+PT: ......Kyousuke-shi!
+ST: ok
+
+@243 fala id=12695 locutor=京介 alinh=id
+JP: な、なんだよ、急に改まって……
+EN: Kyousuke「Wh-What is it, getting serious all of a sudden...」
+HB: Kyousuke「O-O que é isso, ficando sério de repente...」
+ES: 「¿Q-Qué pasa, poniéndote seria de repente...」
+PT: Q-que foi, ficando séria de repente...
+ST: ok
+
+@244 fala id=17060 locutor=沙織 alinh=id
+JP: 【本当に大事なモノ】だからこそ、京介氏にもらってほしいのでござる
+EN: Saori「It is precisely because these are 【truly valuable＿things】, that I would like you to have them.」
+HB: Saori「É precisamente porque estas são 【coisas＿verdadeiramente valiosas】, que eu gostaria que＿você as mantesse.」
+ES: 「Es precisamente porque estas son 【cosas realmente＿valiosas】, que me gustaría que las tuvieras.」
+PT: É justamente por serem 【Coisas muito importantes】 que quero que Kyousuke-shi fique com elas.
+NT: Termo O.R.E. 本当に大事なモノ = 'Coisas muito importantes' (paralelo a 本当に大切な人 = 'Alguém muito importante').
+ST: ok
+
+@253 fala id=12696 locutor=京介 alinh=id
+JP: ……は？
+EN: Kyousuke「...Huh?」
+HB: Kyousuke「...Huh?」
+ES: 「...¿Huh?」
+PT: ......Hã?
+ST: ok
+
+@255 fala id=12697 locutor=京介 alinh=id
+JP: いや、全然意味がわかんねーんだけど
+EN: Kyousuke「Wait, I don't get it at all.」
+HB: Kyousuke「Espere, não estou entendendo nada.」
+ES: 「Espera, no lo entiendo en absoluto.」
+PT: Não, não tô entendendo nada.
+ST: ok
+
+@257 fala id=17061 locutor=沙織 alinh=id
+JP: まあまあ、とにかく──
+EN: Saori「Now now, at any rate...」
+HB: Saori「Ok, de qualquer maneira──」
+ES: 「Bien bien, de todos modos...」
+PT: Ora, ora, de qualquer forma—
+ST: ok

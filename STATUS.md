@@ -6,8 +6,8 @@
 > Testes sem jogo OK; **pendente na etapa local**: OBJ em memória (`traducao/AUDITORIA_GLOBAL_06DEZ/ETAPA_LOCAL_22DEZ/PROMPT_LOCAL_OBJ_EM_MEMORIA.md`). Nenhuma ISO; entrega do D1
 > intocada. **L2 ENCERRADO NO FONTE em 22/12** (1.901 falas lidas; 68 propostas aprovadas e aplicadas + envpsp 5137 do D2; total L1 + L2 = 211 falas; 269 separadas para revisão humana).
 > **L5: lotes A, B e C APROVADOS e APLICADOS ao fonte em 22/12** (3.480 falas, só pontuação: D2 3.421, D1 59; regressão `testes/teste_pontuacao_travessao_reticencias.py`).
-> **Lote D (11 falas) e 4 títulos do D2 (cena + envpsp) também APLICADOS em 22/12**; `_GSEN_0022A`@52 pré-aprovada, só na etapa local. Aguardam o Mike: reticências do D1
-> (lotes E 113, F 6 e G 19; 55 reservadas) e 198 falas com "——" onde o JP tem o travessão comum. Na etapa local usar `AG/scripts/teste_estado_d2_indice_22dez.py`
+> **Lote D (11 falas) e 4 títulos do D2 (cena + envpsp) também APLICADOS em 22/12**; `_GSEN_0022A`@52 pré-aprovada, só na etapa local. **Reticências do D1 APLICADAS em 23/12** (lotes
+> E, F e G, 138 falas; 55 reservadas). Aguardam o Mike: travessão duplo "——" → "—" (lote H, 186 falas; lote I, 18 dúvidas). Na etapa local usar `AG/scripts/teste_estado_d2_indice_22dez.py`
 > (`traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/L5_22dez/LEIA-ME.md`). L3 e L4 continuam não autorizados.
 
 > *Histórico:* **PROJETO SUSPENSO (17/12/2026, ≈ 23h, decisão do Mike) e ARQUIVADO no GitHub privado.** Comece por `RETOMADA_COMPLETA_OREIMO.md`

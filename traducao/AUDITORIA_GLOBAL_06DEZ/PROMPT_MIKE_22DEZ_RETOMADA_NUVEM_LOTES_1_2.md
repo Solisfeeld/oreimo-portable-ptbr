@@ -144,3 +144,15 @@ Pode aprovar e aplicar o lote D (11 falas) e os 4 títulos do Disco 2 (nas cenas
 3. Ainda neste mesmo turno, levante as 176 falas do Disco 1 com "......" fora do glossário (sem aplicar nada ainda): traga a contagem por tipo (inequívocas com 「……」 curto vs. revisão uma a uma vs. reservadas) e uma amostra aqui no chat para eu aprovar e fechar o L5 completo nos dois discos antes da etapa local e do L3.
 
 Lembrete: execuções Python síncronas com timeout curto e nenhum processo ativo no fim do turno.
+
+## K. "Aplicar E, F e G; levantar o travessão duplo" (23/12/2026, texto integral)
+
+Pode aprovar e aplicar os lotes E (113), F (6) e G (19) às cenas do Disco 1, atualizar o teste permanente para cobrir também as reticências do Disco 1, rodar os testes da nuvem e fazer commit e push em arquivo-completo — com apenas uma conferência antes de gravar o lote G:
+
+1. No lote G, confirme que nenhuma das 7 falas é continuação de frase da caixa anterior (caso em que "..." no início está correto e deve ser mantido). Se houver alguma assim, deixe de fora e liste no retorno; aplique o restante normalmente.
+2. Ainda neste mesmo turno, faça o levantamento e a leitura uma a uma das ~198 falas com travessão duplo ("——") nos dois discos (sem aplicar nada delas ainda):
+   - Separe: inequívocas (JP com travessão comum 「──」/「――」 -> "—"), casos em que "——" ou prolongamento se justifica, e falas reservadas (fora do escopo).
+   - Confira também se alguma troca mexe em quebra de linha ou número de caixas.
+   - Traga aqui no chat a tabela de contagens, uma amostra por categoria e todos os casos de borda/dúvida para eu fechar o L5 de vez no próximo turno.
+
+Lembrete: execuções Python síncronas com timeout curto e nenhum processo ativo no fim do turno.

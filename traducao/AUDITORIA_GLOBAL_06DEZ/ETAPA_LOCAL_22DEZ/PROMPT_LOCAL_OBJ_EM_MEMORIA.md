@@ -1,4 +1,4 @@
-# Etapa local: OBJ em memória depois dos lotes 1, 2 e 3 do L1 e dos blocos 1, 2 e 3 do L2 e lotes A a D do L5 (22/12/2026)
+# Etapa local: OBJ em memória depois dos lotes 1, 2 e 3 do L1 e dos blocos 1, 2 e 3 do L2 e lotes A a G do L5 (22/12/2026)
 
 Rodar no computador do Mike, em `/home/mike/Documentos/Oreimo`, no ramo `arquivo-completo`. Não gera ISO e não abre o PPSSPP; a única cena alterada é a do item 3.
 
