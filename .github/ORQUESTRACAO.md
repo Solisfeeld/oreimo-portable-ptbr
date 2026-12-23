@@ -19,13 +19,15 @@ Sempre que qualquer etapa, proposta ou achado envolver **parte gráfica/visual/U
 
 ### 2. Cadência para o teto de 25 turnos
 - **Nunca misturar leitura e aplicação na mesma rodada.**
+- **Recorte de rodadas SOMENTE LEITURA:** limitar cada sub-lote de leitura a **~300 a 400 falas** (3 a 5 cenas inteiras, sem cortar cena no meio).
 - Agrupar leituras em **script Python síncrono com timeout curto** (**zero processos em segundo plano**).
-- Encadear validações e testes em **um único comando**.
-- Iniciar o fechamento **no máximo no turno 19**, reservando margem até o limite de 25 turnos.
+- Nas rodadas de leitura, **gerar os 5 arquivos de saída + atualização do `LEIA-ME.md` + validação de layout/contagem em 1 único script Python síncrono** (em vez de chamadas separadas de `Write`/`Edit`).
+- Nas rodadas de aplicação, encadear validações e testes em **um único comando**.
+- **Fechamento antecipado:** iniciar o fechamento (commit único + `git push` + atualização completa do comentário na PR #1) **no máximo no turno 17**, reservando folga confortável até o limite de 25 turnos.
 
 ### 3. Trava de 1 único commit por rodada
 - Validar tudo antes de commitar.
-- Fazer **1 único commit** (Conventional Commits) + **`git push`** em `orquestracao/claude` + **atualização final do comentário** na PR e **encerrar imediatamente** (sem abrir um 2º commit de retoque no fim do orçamento de turnos).
+- Fazer **1 único commit** (Conventional Commits) + **`git push`** em `orquestracao/claude` + **atualização final completa do comentário** na PR e **encerrar imediatamente** (sem abrir um 2º commit de retoque no fim do orçamento de turnos).
 
 ### 4. Autoria exclusiva do mantenedor nos commits
 - Todo commit feito pelo `@claude` deve usar **exclusivamente** a autoria do mantenedor configurada no Git (`Lucas <107047470+Misticoon@users.noreply.github.com>` via `GIT_AUTHOR_*` / `GIT_COMMITTER_*` e `git config user.name` / `user.email`), com `use_commit_signing: "false"` para não forçar autoria de `claude[bot]`.
@@ -39,19 +41,19 @@ Quando o mantenedor pedir para avançar a rodada:
 1. Ler o último commit, o diff correspondente e o último comentário da PR/Issue.
 2. Avaliar o progresso em relação ao escopo da rodada anterior, às regras permanentes acima e às regras do projeto (`CLAUDE.md`, `STATUS.md`).
 3. Postar um comentário começando com `@claude` contendo **uma única tarefa bem delimitada**:
-   - objetivo específico da rodada;
+   - objetivo específico da rodada (em leitura: sub-lote de ~300 a 400 falas, 3 a 5 cenas inteiras);
    - arquivos-alvo permitidos;
    - critérios de aceite objetivos e lembrete das regras permanentes aplicáveis;
-   - pedido explícito para encerrar com 1 único commit (autoria exclusiva do mantenedor, sem `Co-authored-by:`), `git push` na mesma branch e resumo curto.
+   - pedido explícito para encerrar até o turno 17 com 1 único commit (autoria exclusiva do mantenedor, sem `Co-authored-by:`), `git push` na mesma branch e atualização final completa do comentário.
 
 ## Papel do `@claude` (executor)
 
 Ao ser acionado em uma PR/Issue com a label `claude-ativo`:
 
 1. Executar **apenas** o escopo pedido no último comentário, sem expandir a tarefa nem criar branches paralelas.
-2. Respeitar as regras permanentes (parada obrigatória para parte gráfica/UI ou máquina local, cadência de 25 turnos com fechamento no máximo no turno 19, 1 único commit por rodada e autoria exclusiva do mantenedor sem `Co-authored-by:`).
+2. Respeitar as regras permanentes (parada obrigatória para parte gráfica/UI ou máquina local; cadência de 25 turnos com geração de relatórios em 1 único script Python síncrono e fechamento no máximo no turno 17; 1 único commit por rodada; autoria exclusiva do mantenedor sem `Co-authored-by:`).
 3. Rodar validações rápidas pertinentes encadeadas em um único comando antes do commit.
-4. Fazer **1 único commit** (Conventional Commits, sem `Co-authored-by:`) e `git push` na **mesma branch** da PR, atualizando o comentário final e encerrando imediatamente com um resumo em PT-BR (sem emoji) contendo:
+4. Fazer **1 único commit** (Conventional Commits, sem `Co-authored-by:`) e `git push` na **mesma branch** da PR, atualizando o comentário final completo e encerrando imediatamente com um resumo em PT-BR (sem emoji) contendo:
    - **Commit:** hash do commit enviado;
    - **Arquivos alterados:** lista curta;
    - **Verificações:** o que foi rodado e o que passou (ou falhou);
