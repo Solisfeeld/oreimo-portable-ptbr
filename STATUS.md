@@ -9,7 +9,8 @@
 > **Lote D (11 falas) e 4 títulos do D2 (cena + envpsp) também APLICADOS em 22/12**; `_GSEN_0022A`@52 pré-aprovada, só na etapa local. **Reticências do D1 APLICADAS em 23/12** (lotes
 > E, F e G, 138 falas; 55 reservadas). **Travessão duplo "——" → "—" APLICADO em 23/12** (lotes H e I, 203 falas). **L5 ENCERRADO NO FONTE**
 > (3.832 falas). Na etapa local usar `AG/scripts/teste_estado_d2_indice_22dez.py`
-> (`traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/L5_22dez/LEIA-ME.md`). L3 e L4 continuam não autorizados.
+> (`traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/L5_22dez/LEIA-ME.md`). **L3 autorizado em 23/12 (só leitura
+> e propostas)**: 15 blocos; bloco 1 lido, 43 propostas aguardam o Mike (`traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/L3_23DEZ/LEIA-ME.md`). L4 não autorizado.
 
 > *Histórico:* **PROJETO SUSPENSO (17/12/2026, ≈ 23h, decisão do Mike) e ARQUIVADO no GitHub privado.** Comece por `RETOMADA_COMPLETA_OREIMO.md`
 > (raiz): restauração (ramo `arquivo-completo` + anexos da release `OREIMO_ARQUIVAMENTO_COMPLETO` do repositório privado

@@ -1344,3 +1344,8 @@ intocada. **Próximo: L2** (leitura JP × PT de 1.901 falas do D2, 1.862 em BKIR
 ### 23/12 — L5 encerrado no fonte (lotes H e I)
 - Travessão duplo: 203 falas aplicadas (itens `L5_H`, `L5_I`); regra V5 na regressão permanente (303 exceções). Total do L5: 3.832 falas. Testes da nuvem OK.
 - Falta: etapa local (`ETAPA_LOCAL_22DEZ/PROMPT_LOCAL_OBJ_EM_MEMORIA.md`, com `_GSEN_0022A`@52). L3 e L4 só com autorização do Mike.
+
+### 23/12 — L3 iniciado (só leitura e propostas)
+- 15.338 falas do D2 em 15 blocos por rota: `AUDITORIA_LINGUISTICA_17DEZ/L3_23DEZ/` (`LEIA-ME.md`, `MAPA_L3.tsv`).
+- Bloco 1 (fim da rota Kirino, 832 falas) lido: 43 propostas (8 médias, 33 leves, 2 títulos com envpsp), 61 falas separadas. Nada aplicado.
+- Próximo: decisão do Mike sobre o bloco 1; depois, bloco 2 (Kuroneko, 1.254 falas).

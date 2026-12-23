@@ -162,3 +162,15 @@ Lembrete: execuções Python síncronas com timeout curto e nenhum processo ativ
 Aplicar lotes H e I
 
 (Resposta à pergunta: "Autoriza aplicar o lote H (186 falas) e as 17 trocas do lote I nos dois discos, mantendo as 56 de traço longo, com commit e push em `arquivo-completo`?")
+
+## M. "Começar o L3 na nuvem" (23/12/2026, texto integral)
+
+Pode começar o L3 na nuvem (somente leitura e propostas, sem aplicar nada às cenas ainda). Antes de ler o primeiro bloco, siga este padrão para todo o L3:
+
+1. Mapa do L3: comece mostrando uma tabela curta com a divisão das 15.338 falas por rota do Disco 2 (quantas falas e quantos blocos por rota), para acompanharmos o avanço com clareza.
+2. Tamanho dos blocos: trabalhe por rota inteira (para rotas menores) ou em blocos de ~1.000 a 1.500 falas sem cortar cena no meio.
+3. Critério de conferência: além da naturalidade contra o JP, cumpra a conferência de sujeito, pronome e gênero contra EN e ES em todas as falas (para pegar trocas de sujeito como a grave do L2). Preserve integralmente as falas reservadas fora de escopo e não altere a pontuação já padronizada pelo L5 sem motivo claro.
+4. Apresentação aqui no chat: traga TODAS as propostas do bloco diretamente na resposta (graves, médias e leves em tabelas curtas), com JP, atual, proposta e motivo objetivo — sem esconder propostas leves só em arquivo. Sinalize também qualquer título que afete o envpsp.tsv.
+5. Já entregue o mapa das rotas e a leitura completa do bloco 1 neste mesmo turno.
+
+Lembrete: execuções Python síncronas com timeout curto e nenhum processo ativo no fim do turno.
