@@ -1,6 +1,6 @@
 # L3, bloco 8, parte 2: rota Ayase (`_FAYA_0004B` a `_FAYA_0010A`) — 23/12/2026
 
-**Estado: 17 propostas (L3-679 a L3-695) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas.**
+**Estado: 17 propostas (L3-679 a L3-695) APROVADAS (autonomia editorial) e APLICADAS ao fonte em 23/12 (item `L3_B8_P2`, `--sem-obj`; 0 recusadas; o par L3-683/L3-685 aplicado junto). OBJ em memória pendente na etapa local.**
 
 * Cobertura: 271 falas L3 + 9 títulos = 280 registros. Cenas: 0004B 17, 0004E 15, 0005T 47, 0006G 15, 0007A 46, 0008B 15, 0008E 27, 0009T 56, 0010A 33. O `COBERTURA_L3_BLOCO08_P2.tsv` tem 317 linhas: os 280 registros e mais 37 linhas "EXCLUÍDA" (31 reservadas e 7 T-5; a `_FAYA_0006G`@73 é as duas).
 * **Alcance real da leitura:** das 271 falas, 68 estão no `revisao_humana/` e foram só identificadas e separadas pelo script, sem avaliação do texto (na cobertura, linhas "SEPARADA"). As outras 203 foram lidas contra JP, EN e ES (onde há).
@@ -15,8 +15,8 @@
 * Títulos: os 9 são iguais no `envpsp.tsv` (tokens 5629, 5633, 5637, 5641, 5645, 5649, 5653, 5657, 5661); nenhuma proposta.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item.
 * Layout: cada proposta medida com `construir.layout` (1 caixa, como o PT vigente, até 3 linhas, até 480 u; maior: 475).
-* `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, porque esta rodada não altera cenas.
-* Fora do escopo, só registrado: `_BKIR_0040B`@27 tem a mesma frase da L3-692, e `_FAYA_0026B`@25 e `_IYAM_0007B`@31 têm variantes dela.
+* Na rodada de leitura, `ling_aplicar_17dez.py` e os testes da nuvem não foram rodados, porque ela não alterava cenas; foram rodados na aplicação.
+* Fora do escopo, só registrado: `_BKIR_0040B`@27 tem a mesma frase da L3-692, e `_FAYA_0026B`@25 e `_IYAM_0007B`@31 têm variantes dela. Decisão na aprovação: as três ficam intocadas e serão alinhadas quando essas cenas forem lidas.
 
 Lidos e mantidos de propósito:
 
