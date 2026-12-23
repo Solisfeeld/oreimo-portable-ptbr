@@ -1,6 +1,6 @@
 # L3, bloco 5, parte 2: rota Manami (`_EMAN_0005A`, `_EMAN_0006A`) — 23/12/2026
 
-**Estado: LIDA; 44 propostas (L3-166 a L3-209) aguardando aprovação. Nada aplicado às cenas.**
+**Estado: 44 propostas (L3-166 a L3-209, 22 pares) APROVADAS (autonomia editorial) e APLICADAS ao fonte em 23/12 (item `L3_B5_P2`, `--sem-obj`; 0 recusadas; os dois ramos de cada par aplicados juntos; aspas de L3-184/L3-185 e travessão final de L3-190/L3-191 preservados; L3-208/L3-209 em 1 cx, 2 linhas, larg. 475). OBJ em memória pendente na etapa local; parte 3 do bloco 5 pendente.**
 
 * Lidas: 392 falas L3 (EN em todas; ES onde o arquivo tem) + 2 títulos = 394 registros em `COBERTURA_L3_BLOCO05_P2.tsv`. Cenas: 0005A 178, 0006A 214.
 * **As duas cenas têm trechos repetidos** (mesmo JP em dois ramos): `_EMAN_0005A`@N = @N+236 e `_EMAN_0006A`@N = @N+327. Por isso cada correção vale para 2 unidades: 22 textos, 44 IDs. Aprovar ou recusar os dois IDs do par juntos, para os ramos não divergirem.
