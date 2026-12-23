@@ -47,9 +47,15 @@ Sempre que qualquer etapa, proposta ou achado envolver **parte gráfica/visual/U
   - regras de pontuação do L5;
   - intocabilidade absoluta de falas reservadas, `ST: rev1` e decisão T-5.
 - **Fila de pendências humanas (sem pausar o loop):** itens de **parte gráfica/UI** (imagens, `.gim`, telas, menus, Records ou títulos que alterem `envpsp.tsv`) ou **máquina local** (ISOs, `RES.DAT`, OBJ em memória, build local ou PPSSPP) não são aplicados automaticamente; são separados/pulados no sub-lote, registrados na **Issue #2 (`Pendências humanas (Gráficos e Máquina Local)`)** e notificados por e-mail para `lucas.luk.lima@gmail.com` (`[Oreimo PT-BR] Ação humana pendente (<tipo>)`, quando o canal de e-mail estiver disponível), enquanto o loop continua para as falas textuais e próximos sub-lotes.
+- **Tratamento de limite de cota / rate limit do Claude Pro (pausa limpa e retomada automática):**
+  - Quando uma rodada falhar com `is_error: true` sem commit e sem erro técnico real (assinatura compatível com limite de cota / rate limit da assinatura Claude Pro), **NÃO encerrar o fluxo definitivamente**:
+    1. Verificar nos logs da execução se há alguma indicação do horário de reset da cota do Claude.
+    2. Se houver horário de reset, pausar a rodada de forma limpa (mantendo o estado íntegro) e agendar a retomada automática para **5 minutos após** esse horário (usando `/schedule` se disponível, ou mecanismo equivalente da sessão).
+    3. Se o log público não exibir o horário de reset, pausar a rodada de forma limpa e agendar uma tentativa automática após **60 minutos** (repetindo a cada 60 minutos até liberar, no máximo **5 tentativas**).
+    4. Só parar definitivamente e enviar e-mail para `lucas.luk.lima@gmail.com` se o bloqueio persistir após a janela de tentativas ou se for erro técnico real.
 - **Condições de parada obrigatória (apenas bloqueios técnicos reais)** — diante de qualquer situação abaixo, **parar imediatamente**, não disparar a próxima rodada, avisar o mantenedor com resumo detalhado (e enviar e-mail para `lucas.luk.lima@gmail.com`, se o canal de e-mail estiver disponível):
-  1. **Falha técnica ou violação de protocolo:** falha no GitHub Actions, estouro de turnos sem comentário completo, mais de 1 commit por rodada, vazamento de autoria `claude[bot]` ou `Co-authored-by:`, falha em qualquer um dos 7 testes da nuvem, erro de permissão ou alteração indevida em falas reservadas, `ST: rev1` ou T-5.
-  2. **Limite de cota / rate limit:** limite de cota ou rate limit do Claude Pro ou do GitHub Actions (pausar de forma limpa mantendo o estado íntegro e avisar).
+  1. **Falha técnica ou violação de protocolo:** falha técnica real no GitHub Actions (não compatível com rate limit do Claude Pro), estouro de turnos sem comentário completo, mais de 1 commit por rodada, vazamento de autoria `claude[bot]` ou `Co-authored-by:`, falha em qualquer um dos 7 testes da nuvem, erro de permissão ou alteração indevida em falas reservadas, `ST: rev1` ou T-5.
+  2. **Bloqueio persistente de cota / rate limit:** limite de cota do Claude Pro que persista após a janela de retomada automática acima (ou após horário de reset + 5 minutos), ou limite de cota / rate limit do GitHub Actions (pausar de forma limpa mantendo o estado íntegro e avisar por e-mail).
 
 ## Papel do Antigravity (revisor / orquestrador)
 
