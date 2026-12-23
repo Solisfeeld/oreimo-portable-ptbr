@@ -1,6 +1,6 @@
 # L3, bloco 4, parte 1: rota Saori (`_DSAO_0017A` a `_DSAO_0019A`) — 23/12/2026
 
-**Estado: LIDA, propostas aguardando aprovação do Mike (nada aplicado). 14 propostas (L3-107 a L3-120). Nenhuma proposta de título; nenhuma toca o `envpsp.tsv`; nenhuma envolve gráfico/UI/máquina local.**
+**Estado: 13 propostas APROVADAS e APLICADAS ao fonte em 23/12 (item `L3_B4_P1`, `--sem-obj`; OBJ em memória pendente na etapa local); L3-116 RECUSADA pelo mantenedor (mantido "K-Kyousuke-san! Cuida—" em `_DSAO_0018A`@262). Ajustes aprovados: L3-107 "Hmm, Kyousuke-san, será que você..." (1 cx, 1 lin, larg. 348); L3-111 "Por outro lado, até que dá para dizer que ela é prática e agradável."; L3-109 com `①` preservado. Partes 2 a 4 do Bloco 4 pendentes. Propostas originais (14, L3-107 a L3-120): Nenhuma proposta de título; nenhuma toca o `envpsp.tsv`; nenhuma envolve gráfico/UI/máquina local.**
 
 * Lidas: 307 falas L3 (EN em todas; ES onde o arquivo tem) + 3 títulos (sem proposta de título). Cenas: 0017A 112, 0018A 96, 0019A 99.
 * Fora da leitura e intocadas: 3 reservadas G2/G3 (`_DSAO_0017A`@151, @152, @155) e 3 falas já lidas na etapa do T-5 (`_DSAO_0017A`@123, `_DSAO_0018A`@267 e @284).
@@ -122,3 +122,8 @@
 - Proposta: **Ouvi um boato de que aquela minha irmã arranjou namorado.**
 - Layout: 1>1 cx; 2 lin; 388 | Ouvi um boato de que aquela minha irmã / arranjou namorado.
 - Motivo: 「あの妹」 é a irmã da própria Kaori ("aquela irmãzinha minha"). "Aquela irmã", sem possessivo, fica ambíguo.
+
+
+## Decisão do mantenedor (23/12)
+- Aprovadas e aplicadas: L3-107 a L3-115 e L3-117 a L3-120 (13). Textos finais de L3-107 e L3-111 diferem da proposta original (ver acima); L3-109 mantém `①`.
+- Recusada: L3-116 (`_DSAO_0018A`@262), registrada em `aplicacao/L3_B4_P1/RECUSADAS.tsv`. `_DSAO_0019A`@111 segue sem alteração.

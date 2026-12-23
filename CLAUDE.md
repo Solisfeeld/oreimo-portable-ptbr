@@ -15,7 +15,7 @@ Portable ga Tsuzuku Wake ga Nai*, **a partir do japonês**. Leia antes de agir:
 > (3.832 falas). Na etapa local usar `AG/scripts/teste_estado_d2_indice_22dez.py`
 > (`traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/L5_22dez/LEIA-ME.md`). **L3 em andamento desde 23/12**
 > (15 blocos; aplicação só com aprovação por bloco): blocos 1 e 2 APROVADOS e APLICADOS ao fonte (43 + 27 unidades, 3 títulos também no envpsp do D2);
-> bloco 3 (Saori) ENCERRADO NO FONTE em 23/12: partes 1 e 2 aprovadas e aplicadas (14 + 22 = 36 unidades; OBJ em memória pendente na etapa local) (`traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/L3_23DEZ/LEIA-ME.md`). L4 não autorizado.
+> bloco 3 (Saori) ENCERRADO NO FONTE em 23/12: partes 1 e 2 aprovadas e aplicadas (14 + 22 = 36 unidades; OBJ em memória pendente na etapa local) (`traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/L3_23DEZ/LEIA-ME.md`). Bloco 4 (Saori), parte 1 (`_DSAO_0017A` a `_DSAO_0019A`): 13 unidades APLICADAS ao fonte em 23/12 (L3-116 recusada; OBJ em memória pendente na etapa local); partes 2 a 4 pendentes. L4 não autorizado.
 
 > *Histórico:* **PROJETO SUSPENSO (17/12/2026, ≈ 23h, decisão do Mike) e ARQUIVADO no GitHub privado.** Comece por `RETOMADA_COMPLETA_OREIMO.md`
 > (raiz): restauração (ramo `arquivo-completo` + anexos da release `OREIMO_ARQUIVAMENTO_COMPLETO` do repositório privado
