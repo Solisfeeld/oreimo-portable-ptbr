@@ -1,6 +1,6 @@
 # L3, bloco 11, parte 3: rota Sena (`_GSEN_0027B` a `_GSEN_0029E`) — 24/12/2026
 
-**Estado: 20 propostas (L3-893 a L3-912) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas. Com esta parte, a leitura do bloco 11 e da rota Sena está completa.**
+**Estado: 20 propostas (L3-893 a L3-912) APROVADAS (autonomia editorial; a L3-910 com ajuste) e APLICADAS ao fonte em 24/12 (item `L3_B11_P3`, `--sem-obj`; 0 recusadas). BLOCO 11 ENCERRADO NO FONTE (19 + 25 + 20 = 64 unidades); rota Sena concluída no L3 (bloco 10: 81 + bloco 11: 64 = 145 unidades). OBJ em memória pendente na etapa local.**
 
 * Cobertura: 263 falas L3 (MAPA_L3) + 4 títulos = 267 registros. Cenas: 0027B 12, 0027E 42, 0028A 112, 0029E 97. O `COBERTURA_L3_BLOCO11_P3.tsv` tem 281 linhas: os 267 registros, 9 "EXCLUÍDA" (8 reservadas e 1 T-5) e 5 "aviso (interface, sem proposta)". Bate com o pedido.
 * **Avisos de interface:** foram listados na própria cobertura (não à parte). São `_GSEN_0027B`@97 e @99 e `_GSEN_0029E`@146, @148 e @152. Lidos contra JP e EN, sem erro objetivo.
@@ -15,14 +15,17 @@
 * Títulos: os 4 são iguais no `envpsp.tsv` (tokens 6041, 6045, 6049, 6053); nenhuma proposta.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item novo.
 * Layout: cada proposta medida com `construir.layout` (mesmo número de caixas do PT vigente, até 3 linhas, até 480 u; maior: 475). O medidor reproduziu 25 dos 25 valores registrados na parte 2.
-* Não rodados nesta rodada de leitura: o aplicador e os testes da nuvem.
+* Na rodada de leitura não foram rodados o aplicador nem os testes da nuvem. Os 6 testes da nuvem e a conferência das cenas foram rodados na aplicação, antes do commit.
 
-## Pontos para decidir
+## Pontos decididos na aprovação
 
-* **Grupo 設定 (L3-902 a L3-905):** "configuração de namorados" → "história de namorados". Decidir as 4 juntas.
-* **L3-910 (abraço, `_GSEN_0029E`@101):** a mais discutível; reescreve a frase para fugir do decalque e nomeia a Sena, que o JP deixa subentendida.
+* **Grupo 設定 (L3-902 a L3-905):** "configuração de namorados" → "história de namorados". Aprovadas em conjunto, pelo precedente `_FAYA_0020B`@55.
+* **L3-906 (`_GSEN_0029E`@54):** "Onii-chaaan" aprovado pela norma da Sena (`GLOSSARIO.md` §4).
+* **L3-910 (abraço, `_GSEN_0029E`@101):** aprovada com ajuste, para não nomear a Sena, que o JP deixa subentendida; o texto aplicado está na própria proposta, abaixo.
 
 ## Separadas com possível correção (decisão humana)
+
+Intocadas nesta aplicação.
 
 * `_GSEN_0028A`@92: あ、あの só chama a atenção dele; "É, é..." se lê como concordância (mesmo achado de L3-353 e L3-475).
 * `_GSEN_0028A`@97: あ、ああ é gaguejo de embaraço; "É, é..." se lê como concordância impaciente (mesmo achado de L3-353).
@@ -218,6 +221,7 @@
 - ES: Sostuve suavemente la pequeña espalda frente a mí.
 - Atual: Puxei com cuidado pra perto de mim as costas pequenas à minha frente.
 - Proposta: **Abracei com cuidado as costas pequenas à minha frente, trazendo a Sena pra perto de mim.**
+- **Aplicado com ajuste (decisão editorial de 24/12): "Envolvi com cuidado as costas pequenas à minha frente e a trouxe pra perto."** Layout: 1 cx; 2 lin; 362. Motivo do ajuste: evita o decalque "puxar as costas" e não nomeia a Sena, subentendida no JP; mantém 小さな背中, そっと e 抱き寄せた. O layout e o motivo abaixo são os da proposta original.
 - Layout: 1>1 cx; 2 lin; 447 | Abracei com cuidado as costas pequenas / à minha frente, trazendo a Sena pra perto de mim.
 - Motivo: "Puxei... as costas" é decalque de 背中を抱き寄せた: em PT não se puxam as costas de alguém. 抱き寄せる = abraçar trazendo para perto. É a Sena, encostada nele desde a @83.
 
