@@ -1,6 +1,6 @@
 # L3, bloco 15, parte 1: Cenários extras (`_JDAI_0000A` a `_JDAI_0002A`) — 24/12/2026
 
-**Estado: leitura concluída; 17 propostas (L3-1108 a L3-1124) aguardando aprovação. NADA APLICADO às cenas.**
+**Estado: 17 propostas (L3-1108 a L3-1124) APROVADAS (autonomia editorial; a L3-1120 com ajuste); 16 APLICADAS ao fonte em 24/12 (item `L3_B15_P1`, `--sem-obj`; 0 recusadas) e a L3-1123 RETIDA (ver os pontos decididos). OBJ em memória pendente na etapa local.** Partes 2 e 3 do bloco 15 a ler.
 
 * Cobertura: 327 falas L3 (109 + 114 + 104) + 3 títulos = 330 registros. O `COBERTURA_L3_BLOCO15_P1.tsv` tem 340 linhas: os 330 registros e as 10 T-5 excluídas. Bate com o pedido.
 * **Alcance real da leitura:** das 327 falas, 37 estão no `revisao_humana/` e foram só identificadas pelo script; o texto delas não foi exibido nem avaliado. As outras 290 (72 + 114 + 104) foram lidas contra JP, EN e ES (onde há), sem o contexto das linhas mascaradas. O texto das T-5 também não foi exibido.
@@ -9,23 +9,27 @@
 * Separadas por critério desta leitura, sem proposta (32): `_JDAI_0000A` @98 e as 26 falas da consulta entre a @119 e a @234 que não estão no `revisao_humana/`; `_JDAI_0001A` @199, @200, @203, @254, @255.
 * `_JDAI_0001A` @168 e @169 (`ST: ok`, T-1): lidas, intocadas, sem proposta.
 * Propostas: 17 (0 graves, 8 médias, 9 leves): 0000A 4, 0001A 6, 0002A 7. Todas em fala `ST: rev1`.
-* Pontuação: reticências, travessões, aspas, quebra ＿ e sinal final comparados por script; iguais aos vigentes. Dentro da L3-1120, o "?" do meio da fala vira ".", como o 。 do JP.
+* Pontuação: reticências, travessões, aspas, quebra ＿ e sinal final comparados por script; iguais aos vigentes. Dentro da L3-1120, o "?" do meio da fala vira ".", como o 。 do JP (também no texto ajustado).
 * Layout: medido com `construir.layout`; todas em 1 caixa, como o PT vigente, até 2 linhas e no máximo 480 u (L3-1117, no limite exato). O medidor reproduziu 21 dos 21 valores registrados na parte 3 do bloco 14.
 * Títulos `@1` ("Kirino", "Kuroneko", "Saori"): sem erro objetivo. O `envpsp.tsv` não tem token com 桐乃編, 黒猫編 ou 沙織編 sozinhos; os tokens 6184 a 6186 só trazem o nome do arquivo da cena. Não há, portanto, texto a comparar.
-* Não rodados, por ser rodada de leitura: `ling_aplicar_17dez.py` e os testes da nuvem.
+* Na rodada de leitura não foram rodados o aplicador nem os testes da nuvem. Os 6 testes da nuvem e a conferência das cenas foram rodados na aplicação, antes do commit.
 
 ## Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local)
 
 Nenhum item novo.
 
-## Pontos para decidir
+## Pontos decididos na aprovação
 
-* **L3-1120 ("Titio coisa nenhuma"):** é a mais idiomática das 17.
-* **L3-1117:** mede exatamente 480 u.
-* **オジサマ diverge entre as cenas do bloco:** "titio" em `_JDAI_0002A` @74 e @75 (Saori); "coroa"/"senhor coroa" em `_JDAI_0006A` @64, @67, @97, @116, @124, @126, @129, @137 e @170 e "o senhor" na @119 (Sena). A `_JDAI_0006A` não é desta parte; decidir quando ela for lida.
-* **むぅ do Daisuke diverge:** "Hum" em `_JDAI_0000A`@270, `_JDAI_0004A`@328, `_JDAI_0007A`@96 e @318; "Hmm" em `_JDAI_0001A`@257 e `_JDAI_0002A`@281. Só listado.
-* **小娘 diverge:** "menina" em `_JDAI_0000A`@71 e "mocinha" em `_JDAI_0002A`@123 (aqui, em tom de bronca). Só listado.
+* **L3-1108 a L3-1119 e L3-1121 a L3-1124:** as 16 aprovadas como propostas.
+
+* **L3-1120 (`_JDAI_0002A`@75):** aprovada com ajuste: "Não sou seu titio. Chame-me de professor." O decalque é real, mas "coisa nenhuma" é coloquial demais para o Daisuke (formal e seco, `GLOSSARIO.md` §4).
+* **L3-1123 (`_JDAI_0002A`@136): aprovada, NÃO aplicada.** "apare— cof" é travessão da regra V2 (palavra cortada), que só passa com exceção de texto exato em `testes/pontuacao_l5_excecoes.tsv`. A exceção existente vale para o texto vigente ("apar— cof"), e o pedido da rodada não autoriza alterar esse arquivo. Com a L3-1123 aplicada, `teste_pontuacao_travessao_reticencias.py` acusou 1 falha; ela foi retirada e a cena ficou com o texto vigente. Para aplicar: autorizar a troca da exceção.
+* **L3-1117:** aprovada; mede exatamente 480 u, dentro do limite.
+* **オジサマ diverge entre as cenas do bloco:** "titio" em `_JDAI_0002A` @74 e @75 (Saori); "coroa"/"senhor coroa" em `_JDAI_0006A` @64, @67, @97, @116, @124, @126, @129, @137 e @170 e "o senhor" na @119 (Sena). Sem mudança: depende da persona de quem fala. Reavaliar a `_JDAI_0006A` na parte 3.
+* **むぅ do Daisuke diverge:** "Hum" em `_JDAI_0000A`@270, `_JDAI_0004A`@328, `_JDAI_0007A`@96 e @318; "Hmm" em `_JDAI_0001A`@257 e `_JDAI_0002A`@281. Só listado; sem mudança.
+* **小娘 diverge:** "menina" em `_JDAI_0000A`@71 e "mocinha" em `_JDAI_0002A`@123 (aqui, em tom de bronca). Só listado; sem mudança.
 * **`_JDAI_0001A`@254 (separada):** "de qualquer jeito que se olhe" é decalque de どう考えても. Fica para a revisão humana, sem texto proposto.
+* **Separadas para revisão humana (32) e as 38 linhas do `revisao_humana/`:** intocadas nesta aplicação; ficam para a auditoria `RH_B15`.
 
 ## Papel da Yoshino (佳乃)
 
@@ -172,6 +176,7 @@ Mãe da Kirino e do Kyousuke e mulher do Daisuke (母さん, お父さん, あ�
 - ES: 「A quién llamas Tío? Dirígete a mí como Sensei.」
 - Atual: Quem é titio? Chame-me de professor.
 - Proposta: **Titio coisa nenhuma. Chame-me de professor.**
+- Aplicado (com ajuste): **Não sou seu titio. Chame-me de professor.**
 - Layout: 1>1 cx; 1 lin; 425
 - Motivo: 誰がオジサマだ não é pergunta, é recusa do apelido. "Quem é titio?" se lê como se ele quisesse saber de quem ela fala. Mesma solução de `BKIR_0123T`@45 (誰が変態だ, "Pervertido coisa nenhuma."). O "titio" da @74 fica.
 
@@ -199,6 +204,7 @@ Mãe da Kirino e do Kyousuke e mulher do Daisuke (母さん, お父さん, あ�
 - EN: Daisuke「My daughter is featur- *cough*  I mean, I love to read them.」
 - Atual: São as que a minha filha apar— cof, não, são leituras minhas.
 - Proposta: **A minha filha apare— cof, não, são leituras minhas.**
+- Aplicação: retida; a cena mantém o texto vigente.
 - Layout: 1>1 cx; 1 lin; 470
 - Motivo: Erro de regência ("as que a minha filha aparece", sem o "em"), e o corte "apar—" cai no meio da sílaba. "Apare—" corta entre sílabas (a-pa-re-ce), como o 載って── do JP.
 
