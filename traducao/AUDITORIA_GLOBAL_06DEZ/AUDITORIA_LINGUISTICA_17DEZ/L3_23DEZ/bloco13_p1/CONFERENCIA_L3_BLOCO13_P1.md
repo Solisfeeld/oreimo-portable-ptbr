@@ -1,6 +1,6 @@
 # L3, bloco 13, parte 1: rota Kanako (`_KIFK_0017A` a `_KIFK_0024A`) — 24/12/2026
 
-**Estado: 19 propostas (L3-969 a L3-987) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas.**
+**Estado: 19 propostas (L3-969 a L3-987) APROVADAS (autonomia editorial, sem ajuste) e APLICADAS ao fonte em 24/12 (item `L3_B13_P1`, `--sem-obj`; 0 recusadas). OBJ em memória pendente na etapa local.** Partes seguintes do bloco 13 (`_KIFK_0025A` a `_KIFK_0039E`) a ler.
 
 * Cobertura: 376 falas L3 (MAPA_L3) + 8 títulos = 384 registros. Cenas: 0017A 106, 0018A 26, 0019T 82, 0020A 9, 0021A 6, 0022A 46, 0023A 46, 0024A 55. O `COBERTURA_L3_BLOCO13_P1.tsv` tem 438 linhas: os 384 registros e mais 54 "EXCLUÍDA" (45 reservadas e 11 T-5, com 2 sobreposições em `_KIFK_0022A`). Não há avisos de interface. Bate com o pedido.
 * **Alcance real da leitura:** das 376 falas, 86 estão no `revisao_humana/` e foram só identificadas pelo script; o texto delas não foi exibido nem avaliado (na cobertura, linhas "SEPARADA"). As outras 290 foram lidas contra JP, EN e ES (onde há), sem o contexto das linhas mascaradas. O texto das reservadas e das T-5 também não foi exibido. Em `_KIFK_0021A` só 5 falas eram elegíveis e em `_KIFK_0023A` só 3, todas de reticências.
@@ -15,13 +15,14 @@
 * Títulos: os 8 são iguais no `envpsp.tsv` (`_KIFK_0017A` 5841; `_KIFK_0018A` 5845; `_KIFK_0019T` 5849; `_KIFK_0020A` 5853; `_KIFK_0021A` 5857; `_KIFK_0022A` 5861; `_KIFK_0023A` 5865; `_KIFK_0024A` 5869); nenhuma proposta. Os de `_KIFK_0021A` e `_KIFK_0023A` estão no `revisao_humana/` e foram só comparados por script.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item novo.
 * Layout: cada proposta medida com `construir.layout` (mesmo número de caixas do PT vigente, até 3 linhas, até 480 u; maior: 466). O medidor reproduziu 17 dos 17 valores registrados na parte 3 do bloco 12.
-* Não foram rodados o aplicador nem os testes da nuvem (rodada somente leitura).
+* Na rodada de leitura não foram rodados o aplicador nem os testes da nuvem. Os 6 testes da nuvem e a conferência das cenas foram rodados na aplicação, antes do commit.
 
-## Pontos para decidir
+## Pontos decididos na aprovação
 
-* **L3-979 + L3-980:** a segunda retoma "cara" da primeira; decidir juntas.
-* **L3-982 (`_KIFK_0021A`@22):** cena quase toda reservada, mas a fala só trata de estudo e não está no `revisao_humana/`.
-* **L3-985 e L3-987:** trocam a resposta por outra; conferidas contra a fala anterior e a seguinte.
+* **L3-979 + L3-980:** a segunda retoma "cara" da primeira; aprovadas juntas.
+* **L3-982 (`_KIFK_0021A`@22):** cena quase toda reservada, mas a fala só trata de estudo e não está no `revisao_humana/`. Aprovada.
+* **L3-985 e L3-987:** trocam a resposta por outra; conferidas contra a fala anterior e a seguinte. Aprovadas.
+* **Separadas para revisão humana (33) e as 137 linhas do `revisao_humana/`:** intocadas nesta aplicação; ficam para a auditoria `RH_B13`, no encerramento do bloco 13.
 
 ## Separada com possível correção (decisão humana)
 
