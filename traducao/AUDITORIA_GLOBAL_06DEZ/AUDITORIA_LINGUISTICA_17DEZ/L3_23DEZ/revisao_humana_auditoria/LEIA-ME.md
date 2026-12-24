@@ -12,3 +12,4 @@ Registro separado da auditoria das falas reservadas/separadas que o `@claude` n�
 | 5 | Manami (`_EMAN_0001A` a `_EMAN_0009A`) | `RH_B5` (sem ocorrências) | 0 | 0 | 0 | — (conferido em `BLOCO07_REVISAO_HUMANA.md`) |
 | 6 | Manami (`_EMAN_0010A` a `_EMAN_0021A`) | `RH_B6` (sem ocorrências) | 0 | 0 | 0 | — (conferido em `BLOCO07_REVISAO_HUMANA.md`) |
 | 7 | Manami (`_EMAN_0022A` a `_EMAN_0030E`) | `RH_B7` | 14 | 4 | 10 | `BLOCO07_REVISAO_HUMANA.md` |
+| 8 | Ayase (`_FAYA_0000A` a `_FAYA_0014A`) | `RH_B8` | 430 | 21 | 409 | `BLOCO08_REVISAO_HUMANA.md` |
