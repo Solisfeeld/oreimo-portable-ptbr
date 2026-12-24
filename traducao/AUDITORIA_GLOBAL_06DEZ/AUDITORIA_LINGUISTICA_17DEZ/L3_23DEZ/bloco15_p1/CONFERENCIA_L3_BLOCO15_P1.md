@@ -1,6 +1,6 @@
 # L3, bloco 15, parte 1: Cenários extras (`_JDAI_0000A` a `_JDAI_0002A`) — 24/12/2026
 
-**Estado: 17 propostas (L3-1108 a L3-1124) APROVADAS (autonomia editorial; a L3-1120 com ajuste); 16 APLICADAS ao fonte em 24/12 (item `L3_B15_P1`, `--sem-obj`; 0 recusadas) e a L3-1123 RETIDA (ver os pontos decididos). OBJ em memória pendente na etapa local.** Partes 2 e 3 do bloco 15 a ler.
+**Estado: 17 propostas (L3-1108 a L3-1124) APROVADAS (autonomia editorial; a L3-1120 com ajuste); 16 APLICADAS ao fonte em 24/12 (item `L3_B15_P1`, `--sem-obj`; 0 recusadas) e a L3-1123 RETIRADA, com o texto vigente mantido (ver os pontos decididos). OBJ em memória pendente na etapa local.** Partes 2 e 3 do bloco 15 a ler.
 
 * Cobertura: 327 falas L3 (109 + 114 + 104) + 3 títulos = 330 registros. O `COBERTURA_L3_BLOCO15_P1.tsv` tem 340 linhas: os 330 registros e as 10 T-5 excluídas. Bate com o pedido.
 * **Alcance real da leitura:** das 327 falas, 37 estão no `revisao_humana/` e foram só identificadas pelo script; o texto delas não foi exibido nem avaliado. As outras 290 (72 + 114 + 104) foram lidas contra JP, EN e ES (onde há), sem o contexto das linhas mascaradas. O texto das T-5 também não foi exibido.
@@ -23,7 +23,7 @@ Nenhum item novo.
 * **L3-1108 a L3-1119 e L3-1121 a L3-1124:** as 16 aprovadas como propostas.
 
 * **L3-1120 (`_JDAI_0002A`@75):** aprovada com ajuste: "Não sou seu titio. Chame-me de professor." O decalque é real, mas "coisa nenhuma" é coloquial demais para o Daisuke (formal e seco, `GLOSSARIO.md` §4).
-* **L3-1123 (`_JDAI_0002A`@136): aprovada, NÃO aplicada.** "apare— cof" é travessão da regra V2 (palavra cortada), que só passa com exceção de texto exato em `testes/pontuacao_l5_excecoes.tsv`. A exceção existente vale para o texto vigente ("apar— cof"), e o pedido da rodada não autoriza alterar esse arquivo. Com a L3-1123 aplicada, `teste_pontuacao_travessao_reticencias.py` acusou 1 falha; ela foi retirada e a cena ficou com o texto vigente. Para aplicar: autorizar a troca da exceção.
+* **L3-1123 (`_JDAI_0002A`@136): retirada; texto vigente mantido (decisão da rodada 96, 24/12).** Registro do motivo: "apare— cof" é travessão da regra V2 (palavra cortada), que só passa com exceção de texto exato em `testes/pontuacao_l5_excecoes.tsv`. A exceção existente vale para o texto vigente ("apar— cof"), e o pedido da rodada não autoriza alterar esse arquivo. Com a L3-1123 aplicada, `teste_pontuacao_travessao_reticencias.py` acusou 1 falha; ela não foi aplicada, e a cena ficou com o texto vigente.
 * **L3-1117:** aprovada; mede exatamente 480 u, dentro do limite.
 * **オジサマ diverge entre as cenas do bloco:** "titio" em `_JDAI_0002A` @74 e @75 (Saori); "coroa"/"senhor coroa" em `_JDAI_0006A` @64, @67, @97, @116, @124, @126, @129, @137 e @170 e "o senhor" na @119 (Sena). Sem mudança: depende da persona de quem fala. Reavaliar a `_JDAI_0006A` na parte 3.
 * **むぅ do Daisuke diverge:** "Hum" em `_JDAI_0000A`@270, `_JDAI_0004A`@328, `_JDAI_0007A`@96 e @318; "Hmm" em `_JDAI_0001A`@257 e `_JDAI_0002A`@281. Só listado; sem mudança.
@@ -204,7 +204,7 @@ Mãe da Kirino e do Kyousuke e mulher do Daisuke (母さん, お父さん, あ�
 - EN: Daisuke「My daughter is featur- *cough*  I mean, I love to read them.」
 - Atual: São as que a minha filha apar— cof, não, são leituras minhas.
 - Proposta: **A minha filha apare— cof, não, são leituras minhas.**
-- Aplicação: retida; a cena mantém o texto vigente.
+- Aplicação: retirada; texto vigente mantido.
 - Layout: 1>1 cx; 1 lin; 470
 - Motivo: Erro de regência ("as que a minha filha aparece", sem o "em"), e o corte "apar—" cai no meio da sílaba. "Apare—" corta entre sílabas (a-pa-re-ce), como o 載って── do JP.
 

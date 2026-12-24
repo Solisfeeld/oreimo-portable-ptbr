@@ -1,6 +1,6 @@
 # L3, bloco 15, parte 2: Cenários extras (`_JDAI_0003A` e `_JDAI_0004A`) — 24/12/2026
 
-**Estado: leitura concluída; 20 propostas (L3-1125 a L3-1144) aguardando aprovação. NADA APLICADO às cenas.**
+**Estado: 20 propostas (L3-1125 a L3-1144) APROVADAS (autonomia editorial, sem ajuste) e APLICADAS ao fonte em 24/12 (item `L3_B15_P2`, `--sem-obj`; 0 recusadas). OBJ em memória pendente na etapa local.** Parte 3 do bloco 15 (`_JDAI_0006A` e `_JDAI_0007A`) a ler.
 
 * Cobertura: 387 falas L3 (238 + 149) + 2 títulos = 389 registros. O `COBERTURA_L3_BLOCO15_P2.tsv` tem 394 linhas: os 389 registros e as 5 T-5 excluídas. Bate com o pedido.
 * **Alcance real da leitura:** das 387 falas, 16 estão no `revisao_humana/` e foram só identificadas pelo script; o texto delas não foi exibido nem avaliado. As outras 371 (238 + 133) foram lidas contra JP, EN e ES (onde há), sem o contexto das linhas mascaradas. O texto das T-5 também não foi exibido.
@@ -12,18 +12,20 @@
 * Pontuação: `violacoes()` sem ocorrência nos 20 textos. Reticências, travessões, quebra ＿ e sinal final comparados por script; iguais aos vigentes.
 * Layout: medido com `construir.layout`; todas em 1 caixa, como o PT vigente, até 3 linhas e no máximo 472 u (L3-1139). O medidor reproduziu 17 dos 17 valores registrados na parte 1.
 * Títulos `@1` ("Manami", "Ayase"): sem erro objetivo. O `envpsp.tsv` não tem token com 麻奈実編 ou あやせ編 sozinhos; os tokens 6187 e 6188 só trazem o nome do arquivo da cena. Não há texto a comparar.
-* Não rodados, por ser rodada de leitura: `ling_aplicar_17dez.py` e os testes da nuvem.
+* Na rodada de leitura não foram rodados o aplicador nem os testes da nuvem. Os 6 testes da nuvem e a conferência das cenas foram rodados na aplicação, antes do commit.
 
 ## Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local)
 
 Nenhum item novo.
 
-## Pontos para decidir
+## Pontos decididos na aprovação
 
-* **Pares da `_JDAI_0003A` (L3-1125 a L3-1134):** decidir os dois IDs de cada par juntos.
-* **L3-1138 a L3-1141:** a mesma conversa sobre namoro e casamento; convém decidir as quatro juntas. A L3-1140 e a L3-1141 dependem uma da outra.
+* **L3-1125 a L3-1144:** as 20 aprovadas como propostas.
+* **Pares da `_JDAI_0003A` (L3-1125 a L3-1134):** aprovados e aplicados nos dois lados, com texto idêntico.
+* **L3-1138 a L3-1141:** a mesma conversa sobre namoro e casamento (恋人 × 夫婦); aprovadas juntas.
 * **Separadas com decalque, sem texto proposto:** `_JDAI_0003A`@189/@463 ("que eu sou conveniente"), `_JDAI_0004A`@119 ("cumpre a melhor qualidade") e `_JDAI_0004A`@152 ("S-sei lá", caso de L3-74 e L3-141). Ficam para a revisão humana.
 * **Idade da Manami:** a cena não a diz. Como a Ayase se apresenta aqui como aluna do 中学三年生, a Manami pode ser menor nesta época; por isso as falas amorosas dela foram separadas.
+* **Separadas para revisão humana (46) e as 16 linhas do `revisao_humana/`:** intocadas nesta aplicação; ficam para a auditoria `RH_B15`.
 
 ## Papel da Yoshino (佳乃)
 

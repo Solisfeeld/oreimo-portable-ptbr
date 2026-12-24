@@ -285,5 +285,9 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 ## L3, bloco 15, parte 1 (aprovado por autonomia editorial em 24/12; item `L3_B15_P1`)
 - 16 falas do D2 em 3 cenas (`_JDAI_0000A` 4, `_JDAI_0001A` 6, `_JDAI_0002A` 6): L3-1108 a L3-1122 e L3-1124, a L3-1120 com ajuste ("Não sou seu titio. Chame-me de professor."). ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B15_P1_22DEZ/`. Entrada: `entradas_22dez/L3_B15_P1.tsv` (sem escape de aspas).
 - Layout: todas em 1 cx, até 2 linhas; L3-1117 larg. 480 (no limite); L3-1113 e L3-1119 larg. 465; L3-1120 larg. 400. Pontuação: sinal final, reticências, travessões, aspas e ＿ iguais aos de antes. As linhas do `revisao_humana/`, as T-5, as separadas por critério na leitura, os títulos, os avisos e `envpsp.tsv` intocados. OBJ em memória pendente na etapa local. Auditoria das separadas (`RH_B15`) pendente.
-- L3-1123 (`_JDAI_0002A`@136) aprovada, mas RETIDA: exige exceção nova em `testes/pontuacao_l5_excecoes.tsv`, a decidir (com ela, o teste de pontuação acusa 1 falha V2). A cena mantém o texto vigente.
-- Partes 2 e 3 do bloco 15 (`_JDAI_0003A` a `_JDAI_0007A`) a ler.
+- L3-1123 (`_JDAI_0002A`@136) retirada; texto vigente mantido (com ela, o teste de pontuação acusava 1 falha V2).
+
+## L3, bloco 15, parte 2 (aprovado por autonomia editorial em 24/12; item `L3_B15_P2`)
+- 20 falas do D2 em 2 cenas (`_JDAI_0003A` 10, em 5 pares; `_JDAI_0004A` 10): L3-1125 a L3-1144, sem ajuste. ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B15_P2_22DEZ/`. Entrada: `entradas_22dez/L3_B15_P2.tsv` (sem escape de aspas).
+- Layout: todas em 1 cx, até 3 linhas; L3-1139 larg. 472; L3-1140 larg. 454; L3-1133 e L3-1134 larg. 453; L3-1136 larg. 441. Pontuação: sinal final, reticências, travessões, aspas e ＿ iguais aos de antes. As linhas do `revisao_humana/`, as T-5, as separadas por critério na leitura, os títulos, os avisos e `envpsp.tsv` intocados. OBJ em memória pendente na etapa local. Auditoria das separadas (`RH_B15`) pendente.
+- **Bloco 15 até aqui:** 16 + 20 = 36 unidades; parte 3 (`_JDAI_0006A` e `_JDAI_0007A`) a ler.
