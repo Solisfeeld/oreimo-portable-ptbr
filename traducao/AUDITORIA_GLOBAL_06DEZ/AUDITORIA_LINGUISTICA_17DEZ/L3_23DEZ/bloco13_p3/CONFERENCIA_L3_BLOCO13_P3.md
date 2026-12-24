@@ -1,31 +1,34 @@
 # L3, bloco 13, parte 3: rota Kanako (`_KIFK_0033T` a `_KIFK_0039E`) — 24/12/2026
 
-**Estado: SOMENTE LEITURA. 27 propostas (L3-1010 a L3-1036) aguardando aprovação; nada aplicado às cenas.** Com esta parte, a leitura do bloco 13 está completa.
+**Estado: 33 unidades (L3-1010 a L3-1042) APROVADAS (autonomia editorial) e APLICADAS ao fonte em 24/12 (item `L3_B13_P3`, `--sem-obj`; 0 recusadas): as 27 propostas da leitura, sem ajuste, e 6 acréscimos de consistência. OBJ em memória pendente na etapa local.** **BLOCO 13 ENCERRADO NO FONTE** (19 + 22 + 33 = 74 unidades); rota Kanako concluída no L3 (bloco 12: 56 + bloco 13: 74 = 130 unidades).
 
 * Cobertura: 335 falas L3 (MAPA_L3) + 8 títulos + 5 avisos = 348 registros. Cenas: 0033T 68, 0034A 50, 0035A 23, 0036A 26, 0037A 29, 0038B 19, 0038E 44, 0039E 76. O `COBERTURA_L3_BLOCO13_P3.tsv` tem 355 linhas: os 348 registros e mais 7 T-5 excluídas. Bate com o pedido.
 * **Alcance real da leitura:** das 335 falas, 69 estão no `revisao_humana/` e foram só identificadas pelo script; o texto delas não foi exibido nem avaliado (na cobertura, linhas "SEPARADA"). As outras 266 foram lidas contra JP, EN e ES (onde há), sem o contexto das linhas mascaradas. O texto das T-5 também não foi exibido.
 * **Divergência de contagem das reservadas:** o `MAPA_L3.tsv` conta 0, mas os arquivos `traducao/disco2/revisao_humana/` destas cenas listam 71 unidades (20 + 13 + 8 + 0 + 0 + 1 + 15 + 14): 1 título (`_KIFK_0035A`@1), 1 T-5 (`_KIFK_0035A`@60) e 69 falas L3. Nenhuma recebeu proposta.
 * T-5, intocadas (7): `_KIFK_0033T` @58, @67; `_KIFK_0034A` @22, @28, @49; `_KIFK_0035A` @50, @60.
 * Separadas por critério desta leitura, sem proposta (13), falas curtas de reação vizinhas do `revisao_humana/`: `_KIFK_0033T` @84, @134; `_KIFK_0034A` @104, @116; `_KIFK_0035A` @53, @56, @69, @78; `_KIFK_0038E` @15, @24, @27, @34, @52.
-* Propostas: 27 (0 graves, 15 médias, 12 leves): 0033T 5, 0034A 6, 0035A 1, 0036A 2, 0037A 4, 0038B 0, 0038E 3, 0039E 6. `ST: rev1` preservado.
+* Propostas da leitura: 27 (0 graves, 15 médias, 12 leves): 0033T 5, 0034A 6, 0035A 1, 0036A 2, 0037A 4, 0038B 0, 0038E 3, 0039E 6. `ST: rev1` preservado.
 * Pontuação: reticências, travessões, aspas e sinal final comparados por script; nenhuma proposta muda a pontuação.
 * Títulos: os 8 são iguais no `envpsp.tsv` (`_KIFK_0033T` 5905; `_KIFK_0034A` 5909; `_KIFK_0035A` 5913; `_KIFK_0036A` 5917; `_KIFK_0037A` 5921; `_KIFK_0038B` 5925, pela sequência (o mesmo título aparece em outros 12 tokens); `_KIFK_0038E` 5929; `_KIFK_0039E` 5933). O de `_KIFK_0035A` está no `revisao_humana/` e foi só comparado por script. O de `_KIFK_0037A` tem erro de português (ver a fila humana).
 * Avisos de interface (5): `_KIFK_0038B` @117, @119; `_KIFK_0039E` @159, @161, @165. Os nomes citados entre aspas batem com o `envpsp.tsv` (tokens 4474, 4478 e 6191). Sem erro objetivo; intocados.
 * Layout: cada proposta medida com `construir.layout` (mesmo número de caixas do PT vigente, até 3 linhas, até 480 u; maior: 475). O medidor reproduziu 22 dos 22 valores registrados na parte 2.
-* Não foram rodados o aplicador nem os testes da nuvem (rodada somente leitura).
+* Na rodada de leitura não foram rodados o aplicador nem os testes da nuvem. Os 6 testes da nuvem e a conferência das cenas foram rodados na aplicação, antes do commit.
 
 ## Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local)
 
 * **Título de `_KIFK_0037A`@1, token 5921 do `envpsp.tsv`:** "Até o dia em que nos vermos de novo" tem erro de conjugação. Depois de "em que", o verbo "ver" pede o futuro do subjuntivo: "nos **virmos**" (como em `CKUR_0105T`@214, "Se nos virmos"). Se for corrigido, mudar a cena e o token juntos. Nada foi alterado.
 
-## Pontos para decidir
+## Pontos decididos na aprovação
 
-* **L3-1021 + L3-1026 ("Aniki"):** seguem o `GLOSSARIO.md` §1b, mas a `NT:` das duas falas registra "mano" como escolha. `_KIFK_0029A`@239 ("—Até amanhã, mano."), lida e mantida na parte 2, é o mesmo caso e fica fora deste lote; convém decidir as três juntas.
-* **L3-1024 + L3-1025:** a mesma construção, dita por um e devolvida pelo outro; decidir juntas.
-* **L3-1030:** cita a L3-1002, já aplicada.
-* **L3-1029:** a `NT:` trata a fala como interrompida; a proposta lê わたしの como inversão.
-* **L3-1036:** tira o "Você"; a leitura vem de EN/ES e de quem responde.
-* **闇天使 ("anjo sombrio" × "anjo das trevas"), só registrado:** o `GLOSSARIO.md` traz "anjo das trevas" como provisório. `_KIFK_0014A`@68 e @96, `_KIFK_0033T`@49 e @52 e `_KIFK_0034A`@80 usam "anjo sombrio"; `_FAYA_0020B`@29 e `_KIFK_0038B`@43 usam "anjo das trevas". Sem proposta, porque a escolha é do termo e envolve cenas fora do lote.
+* **L3-1010 a L3-1036:** as 27 aprovadas integralmente, como propostas.
+* **L3-1021 + L3-1026 ("Aniki"):** aprovadas (`GLOSSARIO.md` §1b; "mano" é do Rock). A `NT:` antiga das duas fica como histórico, e a marca nova registra a decisão. `_KIFK_0029A`@239, o mesmo caso, entrou como L3-1039.
+* **L3-1024 + L3-1025:** a mesma construção, dita por um e devolvida pelo outro; aprovadas juntas.
+* **L3-1029:** aprovada, com わたしの lido como inversão. **L3-1030:** aprovada; cita a L3-1002, já aplicada.
+* **L3-1036:** aprovada, com o sujeito oculto, como no JP.
+* **L3-1017:** aprovada, com a justificativa corrigida: a fala não tem ES; só o EN mantém a gagueira.
+* **闇天使:** vale o termo do `GLOSSARIO.md`, "anjo das trevas", já usado em `_FAYA_0020B`@29 e `_KIFK_0038B`@43. As 5 falas com "anjo sombrio" entraram como L3-1037, L3-1038 e L3-1040 a L3-1042. O apelido 殺戮の闇天使 segue `_FAYA_0020B`@29 ("... da Matança"). O `GLOSSARIO.md` não mudou.
+* **Título de `_KIFK_0037A`@1 (token 5921):** registrado na Issue #2; cena e `envpsp.tsv` intocados.
+* **Separadas para revisão humana (13) e as 71 linhas do `revisao_humana/`:** intocadas nesta aplicação; ficam para a auditoria `RH_B13`.
 
 ## Lidos e mantidos de propósito
 
@@ -117,7 +120,7 @@
 - Atual: ......Hmph. Do que está falando? Não sei.
 - Proposta: **......H-hmph. Do que está falando? Não faço ideia.**
 - Layout: 1>1 cx; 1 lin; 459
-- Motivo: O JP gagueja (ふ、ふん), e EN e ES mantêm, sinal de que a Ayase foi atingida; "H-hmph" já é dela em `FAYA_0000A`@98. "Não sei", depois de "Do que está falando?", não responde a nada; 分かりませんね é fingir que não entende.
+- Motivo: O JP gagueja (ふ、ふん), e o EN mantém; a fala não tem ES. É sinal de que a Ayase foi atingida; "H-hmph" já é dela em `FAYA_0000A`@98. "Não sei", depois de "Do que está falando?", não responde a nada; 分かりませんね é fingir que não entende.
 
 **L3-1018** · LEVE · `_KIFK_0034A`@159 · あやせ
 
@@ -310,3 +313,63 @@
 - Proposta: **Não veio aqui outro dia mesmo?**
 - Layout: 1>1 cx; 1 lin; 310
 - Motivo: この前 = há poucos dias, e a Kirino responde "Faz três dias" (`@63`). "Agora há pouco" são minutos. O sujeito fica oculto, como no JP: EN e ES usam "ela" e quem responde é a Kirino, então o "Você" vigente não tem base.
+
+## Acréscimos de consistência (aprovados e aplicados junto)
+
+Falas de cenas do L3 já lidas, fora das T-5, das reservadas e do `revisao_humana/`. O `COBERTURA_L3_BLOCO13_P3.tsv` registra a leitura e não mudou.
+
+**L3-1037** · LEVE · `_KIFK_0014A`@68 · 黒猫
+
+- JP: ……殺戮の《闇天使：ダークエンジェル》『タナトス』と呼んであげて頂戴
+- EN: Kuroneko「...She's now known as the Dark Angel of Massacre, "Thanatos".」
+- Atual: ......Chame-a de "Thanatos", o anjo sombrio da carnificina.
+- Proposta: **......Chame-a de "Thanatos", o anjo das trevas da matança.**
+- Layout: 1>1 cx; 2 lin; 418 | ......Chame-a de "Thanatos", o anjo das trevas / da matança.
+- Motivo: Consistência de 闇天使: o `GLOSSARIO.md` traz "anjo das trevas", já usado em `_FAYA_0020B`@29 e `_KIFK_0038B`@43. O apelido 殺戮の闇天使 fica igual ao de `_FAYA_0020B`@29 ("da Matança").
+
+**L3-1038** · LEVE · `_KIFK_0014A`@96 · 黒猫
+
+- JP: さぁ、《闇天使：ダークエンジェル》……私が許可するわ。リア充どもを八つ裂きにしてしまいなさい
+- EN: Kuroneko「Well then, "Dark Angel..." I grant you permission. Tear the normals apart completely, limb from limb.」
+- Atual: Vamos, anjo sombrio... eu permito. Despedace todos esses de vida resolvida.
+- Proposta: **Vamos, anjo das trevas... eu permito. Despedace todos esses de vida resolvida.**
+- Layout: 1>1 cx; 2 lin; 387 | Vamos, anjo das trevas... eu permito. / Despedace todos esses de vida resolvida.
+- Motivo: Consistência de 闇天使: o `GLOSSARIO.md` traz "anjo das trevas", já usado em `_FAYA_0020B`@29 e `_KIFK_0038B`@43. Só muda o termo; o resto é o texto da L3-961, já aplicada.
+
+**L3-1039** · MÉDIA · `_KIFK_0029A`@239 · 桐乃
+
+- JP: ――兄貴、また明日
+- EN: Kirino「...See you tomorrow, Aniki.」
+- ES: 「...Nos vemos mañana, Aniki.」
+- Atual: —Até amanhã, mano.
+- Proposta: **—Até amanhã, Aniki.**
+- Layout: 1>1 cx; 1 lin; 201
+- Motivo: Kirino chamando o irmão: "Aniki" pelo `GLOSSARIO.md` (§1b); "mano" é do Rock. Mesmo caso de L3-1021 e L3-1026.
+
+**L3-1040** · LEVE · `_KIFK_0033T`@49 · 黒猫
+
+- JP: ……いいわ。“《闇天使：ダークエンジェル》”……先鋒はあなたに譲りましょう
+- EN: Kuroneko「...Very well. "Dark Angel"... I'll entrust you with the vanguard.」
+- Atual: ......Muito bem. "Anjo sombrio"... deixo a vanguarda com você.
+- Proposta: **......Muito bem. "Anjo das trevas"... deixo a vanguarda com você.**
+- Layout: 1>1 cx; 2 lin; 323 | ......Muito bem. "Anjo das trevas"... / deixo a vanguarda com você.
+- Motivo: Consistência de 闇天使: o `GLOSSARIO.md` traz "anjo das trevas", já usado em `_FAYA_0020B`@29 e `_KIFK_0038B`@43. Só muda o termo.
+
+**L3-1041** · LEVE · `_KIFK_0033T`@52 · 加奈子
+
+- JP: これから学校でも“《闇天使：ダークエンジェル》”って呼ぶかんな
+- EN: Kanako「I'm calling you "Dark Angel" at school from now on.」
+- ES: 「Te voy a llamar 'Ángel Oscuro' en la escuela de ahora en adelante.」
+- Atual: A partir de agora, na escola, eu vou te chamar de "anjo sombrio".
+- Proposta: **A partir de agora, na escola, eu vou te chamar de "anjo das trevas".**
+- Layout: 1>1 cx; 2 lin; 427 | A partir de agora, na escola, eu vou te chamar / de "anjo das trevas".
+- Motivo: Consistência de 闇天使: o `GLOSSARIO.md` traz "anjo das trevas", já usado em `_FAYA_0020B`@29 e `_KIFK_0038B`@43. Só muda o termo.
+
+**L3-1042** · LEVE · `_KIFK_0034A`@80 · 黒猫
+
+- JP: 痛いところを衝かれてしまったわね、“《闇天使：ダークエンジェル》”
+- EN: Kuroneko「It seems we've been hit in a painful spot, "Dark Angel".」
+- Atual: Ela tocou num ponto fraco, "anjo sombrio".
+- Proposta: **Ela tocou num ponto fraco, "anjo das trevas".**
+- Layout: 1>1 cx; 1 lin; 419
+- Motivo: Consistência de 闇天使: o `GLOSSARIO.md` traz "anjo das trevas", já usado em `_FAYA_0020B`@29 e `_KIFK_0038B`@43. Só muda o termo.
