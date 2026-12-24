@@ -1,6 +1,6 @@
 # L3, bloco 12, parte 2: rota Kanako (`_KIFK_0005A` a `_KIFK_0009A`) — 24/12/2026
 
-**Estado: 27 propostas (L3-925 a L3-951) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas.**
+**Estado: 27 propostas (L3-925 a L3-951) APROVADAS (autonomia editorial, sem ajuste) e APLICADAS ao fonte em 24/12 (item `L3_B12_P2`, `--sem-obj`; 0 recusadas). OBJ em memória pendente na etapa local.**
 
 * Cobertura: 402 falas L3 (MAPA_L3) + 5 títulos = 407 registros. Cenas: 0005A 130, 0006T 31, 0007A 51, 0008A 87, 0009A 103. O `COBERTURA_L3_BLOCO12_P2.tsv` tem 415 linhas: os 407 registros e mais 8 "EXCLUÍDA" (3 reservadas e 6 T-5, com 1 sobreposição em `_KIFK_0007A`@120). Não há avisos de interface. Bate com o pedido.
 * **Alcance real da leitura:** das 402 falas, 130 estão no `revisao_humana/` e foram só identificadas pelo script; o texto delas não foi exibido nem avaliado (na cobertura, linhas "SEPARADA"). As outras 272 foram lidas contra JP, EN e ES (onde há), sem o contexto das linhas mascaradas. O texto das reservadas e das T-5 também não foi exibido. Em `_KIFK_0007A` só 6 falas eram elegíveis.
@@ -15,16 +15,19 @@
 * Títulos: os 5 são iguais no `envpsp.tsv` (`_KIFK_0005A` 5793; `_KIFK_0006T` 5797; `_KIFK_0007A` 5801; `_KIFK_0008A` 5805; `_KIFK_0009A` 5809); nenhuma proposta. O `_KIFK_0007A`@1 está no `revisao_humana/` e foi só comparado por script.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item novo.
 * Layout: cada proposta medida com `construir.layout` (mesmo número de caixas do PT vigente, até 3 linhas, até 480 u; maior: 465). O medidor reproduziu 12 dos 12 valores registrados na parte 1.
-* Não foram rodados o aplicador nem os testes da nuvem (rodada somente leitura).
+* Na rodada de leitura não foram rodados o aplicador nem os testes da nuvem. Os 6 testes da nuvem e a conferência das cenas foram rodados na aplicação, antes do commit.
 
-## Pontos para decidir
+## Pontos decididos na aprovação
 
-* **L3-948 ("Ih"):** a fala não está no `revisao_humana/` e é susto, não nojo; alinhada a L3-917 e L3-919, como pedido. `_KIFK_0025A`@61, fora deste escopo, continua com "Eca".
-* **L3-927 + L3-929 (誤解):** mesma regra do `GLOSSARIO.md`; decidir juntas.
-* **L3-947:** única que muda pontuação.
-* **L3-941 ("querido"):** a @94 mantém "mãe" na boca do Daisuke, forma usada no projeto. `_JDAI_0001A`@254 também usa "pai" para o marido; só registrado.
+* **L3-948 ("Ih"):** a fala não está no `revisao_humana/` e é susto, não nojo; alinhada a L3-917 e L3-919, como pedido. Aprovada. `_KIFK_0025A`@61, fora deste escopo, continua com "Eca" e fica anotado para o bloco 13, parte 2.
+* **L3-927 + L3-929 (誤解):** mesma regra do `GLOSSARIO.md`; aprovadas juntas.
+* **L3-947:** única que muda pontuação ("!" interno para "!?"; sinal final preservado). Aprovada.
+* **L3-941 ("querido"):** a @94 mantém "mãe" na boca do Daisuke, forma usada no projeto. Aprovada. `_JDAI_0001A`@254 também usa "pai" para o marido; só registrado.
+* **L3-930 (`_KIFK_0005A`@208):** aprovada; na decisão editorial, a continuidade com a @210 ("mangaká?") foi conferida.
 
 ## Separada com possível correção (decisão humana)
+
+Intocada nesta aplicação; fica para a auditoria `RH_B12`.
 
 * `_KIFK_0009A`@53: "aqui fora da casa" põe quem fala do lado de fora, e o Kyousuke está à mesa com a família.
 
