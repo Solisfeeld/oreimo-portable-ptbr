@@ -1,6 +1,6 @@
 # L3, bloco 11, parte 2: rota Sena (`_GSEN_0023A` a `_GSEN_0025A`) — 23/12/2026
 
-**Estado: 25 propostas (L3-868 a L3-892) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas.**
+**Estado: 25 propostas (L3-868 a L3-892) APROVADAS (autonomia editorial; a L3-871 com ajuste) e APLICADAS ao fonte em 24/12 (item `L3_B11_P2`, `--sem-obj`; 0 recusadas). OBJ em memória pendente na etapa local. Parte 3 do bloco 11 a ler.**
 
 * Cobertura: 366 falas L3 (MAPA_L3) + 3 títulos = 369 registros. Cenas: 0023A 71, 0024A 167, 0025A 128. O `COBERTURA_L3_BLOCO11_P2.tsv` tem 431 linhas: os 369 registros e mais 62 "EXCLUÍDA" (19 reservadas do MAPA_L3 e 45 T-5, com 2 nas duas listas). Bate com o pedido.
 * **Divergência das reservadas em `_GSEN_0025A`:** o `revisao_humana/` lista 16 falas, e o MAPA_L3 conta 14. As 2 a mais são **@70 e @240**. O MAPA conta como reservada a fala cuja `NT:` traz o grupo G2, G3 ou "303 reservadas" (regra deduzida; reproduz a contagem das 239 cenas do MAPA). A `NT:` da @70 é do grupo G4, e a da @240, do G1. As duas foram para `SEPARADAS_REVISAO_HUMANA.tsv`, sem avaliação nem proposta.
@@ -13,16 +13,19 @@
 * Títulos: os 3 são iguais no `envpsp.tsv` (tokens 6029, 6033, 6037); nenhuma proposta.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item novo. Não há avisos de interface nestas cenas.
 * Layout: cada proposta medida com `construir.layout` (mesmo número de caixas do PT vigente, até 3 linhas, até 480 u; maior: 480). O medidor reproduziu 19 dos 19 valores registrados na parte 1.
-* Não rodados nesta rodada de leitura: o aplicador e os testes da nuvem.
+* Na rodada de leitura não foram rodados o aplicador nem os testes da nuvem. Os 6 testes da nuvem e a conferência das cenas foram rodados na aplicação, antes do commit.
 
-## Pontos para decidir
+## Pontos decididos na aprovação
 
-* **Grupo do "mano" (L3-879 e L3-885 a L3-892):** as 9 falas herdadas. Decidir juntas, para a Sena não alternar os dois tratamentos. A T-5 `_GSEN_0012A`@114 continua com "Mano".
-* **L3-875 ("maninho" → "Onii-chan"):** mesmo critério, mas fora da lista herdada: é o que a Sena escreveu no desenho.
-* **L3-890 (`_GSEN_0025A`@238):** a fala é uma declaração de amor. A proposta só troca o vocativo, porque o pedido cita esta fala; se preferir, trate-a junto das separadas.
-* **L3-872 (telefone):** o PT passa a nomear o Makabe, que o JP deixa subentendido.
+* **Grupo do "mano" (L3-879 e L3-885 a L3-892):** as 9 falas herdadas. Aprovadas em conjunto (com a L3-875), para a Sena não alternar os dois tratamentos. A T-5 `_GSEN_0012A`@114 continua com "Mano".
+* **L3-875 ("maninho" → "Onii-chan"):** mesmo critério, mas fora da lista herdada: é o que a Sena escreveu no desenho. Aprovada com o grupo.
+* **L3-890 (`_GSEN_0025A`@238):** a fala é uma declaração de amor. A mudança é só do vocativo, sem tocar no conteúdo da declaração. Aprovada com o grupo.
+* **L3-872 (telefone):** o PT passa a nomear o Makabe, que o JP deixa subentendido. Aprovada: o contexto (@131, @146 e @153) confirma que a voz comparada é a do Makabe. Continua em 2 caixas.
+* **L3-871 (人違い):** aprovada com ajuste; o texto aplicado está na própria proposta, abaixo.
 
 ## Separadas com possível correção (decisão humana)
+
+Intocadas nesta aplicação.
 
 * `_GSEN_0023A`@58: 甘えてくる = fazer manha (EN "acting like a spoiled kid"); "se joga em cima" acrescenta um contato físico que o JP não diz.
 * `_GSEN_0023A`@167: "E... isso é de mim, né." fica truncado e perde o gaguejo de お……俺のこと.
@@ -77,6 +80,7 @@
 - ES: 「Vaya... Qué caso de identidad equivocada.」
 - Atual: Quem diria... era engano de pessoa.
 - Proposta: **Quem diria... ele confundiu a pessoa.**
+- **Aplicado com ajuste (decisão editorial de 24/12): "Quem diria... era a pessoa errada."** Layout: 1 cx; 1 lin; 315. Motivo do ajuste: 人違い = a suspeita caiu na pessoa errada; é PT natural, sem decalque. O layout e o motivo abaixo são os da proposta original.
 - Layout: 1>1 cx; 1 lin; 345
 - Motivo: "Engano de pessoa" é decalque de 人違い (única ocorrência nos dois discos). O Akagi achou que a voz do CD era a de um namorado da irmã.
 

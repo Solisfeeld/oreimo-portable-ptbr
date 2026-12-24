@@ -1,0 +1,1436 @@
+# CENA _GSEN_0024A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: ラスボス赤城×勇者京介
+EN: Final Boss Akagi x Hero Kyousuke
+ES: El Jefe Final Akagi X El Héroe Kyousuke
+PT: Chefe final Akagi × herói Kyousuke
+NT: ラスボス = chefe final; paródia de RPG por turnos (narrações de batalha em hiragana → MAIÚSCULAS, como texto de RPG). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@15 fala id=14384 locutor=京介 alinh=id
+JP: ……赤城！？
+EN: Kyousuke「...Akagi!?」
+ES: 「...Akagi!?」
+PT: ......Akagi!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@16 narracao alinh=seq
+JP: こんな格好で、一体何をしてんだこいつは？
+EN: What the heck are you doing with that outfit on?
+ES: Qué demonios haces con esa vestimenta puesta?
+PT: O que é que esse cara tá fazendo vestido desse jeito?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@17 fala id=13147 locutor=赤城 alinh=id
+JP: 高坂よ……。ついさっきまで、俺にはまだ迷いがあった……
+EN: Akagi「Kousaka... Until just now, I still held on to my doubts.」
+ES: 「Kousaka... Hasta hace poco, aún tenía mis dudas.」
+PT: Kousaka... até agora há pouco, eu ainda tinha dúvidas...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@18 fala id=14385 locutor=京介 alinh=id
+JP: ……はぁ？
+EN: Kyousuke「...Huh?」
+ES: 「...Eh?」
+PT: ......Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@19 fala id=13148 locutor=赤城 alinh=id
+JP: だが、今日のお前らのデートを監視し続けて、俺の疑惑は確信に変わったんだ……
+EN: Akagi「But, after watching the two of you on your little＿date, my doubts have become a reality...」
+PT: Mas, depois de vigiar o encontro de vocês hoje o dia inteiro, a minha suspeita virou certeza...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@20 fala id=14386 locutor=京介 alinh=id
+JP: ちょ、ちょっと待て、監視してただと？
+EN: Kyousuke「W-Wait a minute. You were watching us?」
+ES: 「E-Espera un momento. Nos estabas espiando?」
+PT: P-peraí, vigiar, você disse?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@21 fala id=13149 locutor=赤城 alinh=id
+JP: ああ、仲良くジェットコースターに乗ってるところも、ソフトクリームを分け合ってるところも、俺はこの目で見た……見てしまった……
+EN: Akagi「Yeah, how you two got along on the roller-coaster,＿sharing ice cream afterward, I saw it with my own＿two eyes...」
+PT: Isso. Vocês todos juntinhos na montanha-russa, dividindo sorvete... eu vi com estes olhos... eu acabei vendo...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote B (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@22 narracao alinh=seq
+JP: 遊園地のキャラクターに変装して、＿俺と瀬菜を監視してたってことかよ！！＿……こいつ……バカだ
+EN: So he disguised himself as one of the amusement＿park mascots, just to spy on us!! This guy's an idiot.
+PT: Ele se disfarçou de personagem do parque pra ficar vigiando a mim e a Sena!! ......Esse cara... é idiota.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@23 fala id=13150 locutor=赤城 alinh=id
+JP: やっぱりおまえが裏切り者だったんだな……
+EN: Akagi「I knew you were a traitor...」
+ES: 「Sabía que eras un traidor...」
+PT: Então o traidor era você mesmo...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@24 fala id=14387 locutor=京介 alinh=id
+JP: はあ？　話がぜんっぜん見えねーよ！？
+EN: Kyousuke「Huh? I have absolutely no idea what you're on＿about!?」
+PT: Hã? Não tô entendendo nadinha do que você tá falando!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 fala id=13151 locutor=赤城 alinh=id
+JP: だいたい、おまえはことあるごとに俺の瀬菜ちゃんと＿｛120：イチャ｝｛90：イチャ｝｛130：イチャ｝｛95：イチャ｝＿しやがって……
+EN: Akagi「Most importantly, you ｛120：flirted｝ ｛90：flirted｝＿｛130：flirted｝ ｛95：flirted｝ with my Sena-chan...」
+PT: Pra começar, toda vez que pode, você fica de chamego pra cima da minha Sena-chan...
+NT: イチャイチャ com 4 comandos de escala distribuídos, um por palavra. | Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md) | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@26 fala id=14388 locutor=京介 alinh=id
+JP: う、うるせえよ！　そんなにしてねーだろ！？
+EN: Kyousuke「Sh-Shut up! I never did anything of the sort!?」
+ES: 「C-Cállate! Nunca hice nada de eso!?」
+PT: C-cala a boca! Eu não fico tanto assim, né!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 narracao alinh=seq
+JP: ……おっぱいもまだ揉んでないしね！
+EN: I haven't even groped her breasts yet!
+ES: Ni siquiera le he tocado los pechos todavía!
+PT: ...E eu ainda nem apertei os peitos dela!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@28 fala id=13152 locutor=赤城 alinh=id
+JP: まだしらばっくれるんだな……？　ならこれを見ろ。＿｛150：これが動かぬ証拠だッ！！！｝
+EN: Akagi「Still playing dumb? Then check＿this out.｛150： This irrefutable evidence!!!｝」
+PT: Ainda vai se fazer de desentendido...? Então olha isto. Esta é a prova irrefutável!!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md) | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@41 fala id=14389 locutor=京介 alinh=id
+JP: う……、これは……
+EN: Kyousuke「Ugh... This is...」
+ES: 「Ugh... Esto es...」
+PT: Ugh..., isto é...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@42 narracao alinh=seq
+JP: ばらまいた写真には、俺と瀬菜が一緒にいる様子が映し出されている。
+EN: The scattered photos were of Sena and me＿together.
+PT: As fotos espalhadas mostram eu e a Sena juntos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=13153 locutor=赤城 alinh=id
+JP: どうだ、これを見ても言い逃れができると思ってんのか！？
+EN: Akagi「How about that? Do you think you can explain your＿way out of this!?」
+PT: E aí, mesmo vendo isto, acha que ainda tem como se safar!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@44 fala id=13154 locutor=赤城 alinh=id
+JP: おまえを信用して瀬菜ちゃんのことを任せていた、俺がバカだった！！
+EN: Akagi「I had faith in you, so I entrusted Sena's issue to＿you. Looks like I'm the idiot now, huh?!」
+PT: Idiota fui eu, que confiei em você e deixei a Sena-chan nas suas mãos!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 narracao alinh=seq
+JP: 赤城の怒りの意味が、ようやく俺にも理解できた。
+EN: I finally understood the reason behind Akagi's rage.
+ES: Finalmente entendí la razón detrás de la ira de Akagi.
+PT: Finalmente eu entendi o motivo da raiva do Akagi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 narracao alinh=seq
+JP: こいつは瀬菜に男がいると思い込んでいた。＿その動きを封じるために俺に協力を頼んだのに、いつの間にか瀬菜とくっついてやがったんで、気に食わねーと。
+EN: He's convinced that Sena has a boyfriend. He sought my＿cooperation to prevent that from happening, but at some＿point, Sena fell for me, and he doesn't like that.
+PT: Ele achava que a Sena tinha um homem. Pediu a minha ajuda pra barrar o cara e, quando viu, era eu que tava junto com a Sena. Por isso não engole.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 narracao alinh=seq
+JP: 確かに、赤城の人生相談まで受けておきながら、こんな結果になっちまったしな……。
+EN: It's true, I did undertake Akagi's life counseling, and＿yet, things turned out this way instead...
+PT: É verdade: eu até ouvi o pedido de conselho de vida do Akagi, e no fim deu nisso...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@48 narracao alinh=seq
+JP: でも──すまん、赤城。
+EN: But, sorry Akagi.
+ES: Pero, perdón Akagi.
+PT: Mas — desculpa, Akagi.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@50 fala id=14390 locutor=京介 alinh=id
+JP: おまえの怒りは……もっともだ
+EN: Kyousuke「You're right to be angry.」
+ES: 「Tienes razón en estar enojado.」
+PT: A sua raiva... tem toda a razão.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@51 fala id=13155 locutor=赤城 alinh=id
+JP: はっ！　今さら物分りのいいふりをしたって、俺は騙されんぞ！
+EN: Akagi「Hah! I won't be fooled by you acting all sensible at＿this point!」
+PT: Hah! Não adianta fingir que entende agora, que eu não caio nessa!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@52 fala id=14391 locutor=京介 alinh=id
+JP: ああ。お前に許してもらおうとは思ってねえよ
+EN: Kyousuke「Yeah, I don't expect you to forgive me.」
+ES: 「Sí, no espero que me perdones.」
+PT: É. Não espero que você me perdoe.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@53 narracao alinh=seq
+JP: 気づいたら、いつの間にかこうなっちまってたんだ。＿俺はもう、瀬菜のことが──。
+EN: Once I noticed, it was already too late. I mean,＿about Sena-
+PT: Quando percebi, as coisas já tinham ficado assim. Pela Sena, eu já—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote D (complementar; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@54 fala id=14392 locutor=京介 alinh=id
+JP: 言っとくが引く気はない。おまえが立ちふさがるって言うなら、倒してでもこの先に進む！
+EN: Kyousuke「I'll just say this. I have no intention of giving up. If＿you stand in my way, I will defeat you and＿proceed!」
+PT: Só pra avisar: não vou recuar. Se você vai ficar no meu caminho, eu passo por cima e sigo em frente!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@55 fala id=13156 locutor=赤城 alinh=id
+JP: ……言ったな、高坂？
+EN: Akagi「...Is that a fact, Kousaka?」
+ES: 「...Eso es un hecho, Kousaka?」
+PT: ......Você disse, hein, Kousaka?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@56 fala id=13157 locutor=赤城 alinh=id
+JP: ｛130：だが！　貴様に絶対に瀬菜ちゃんはやらん！！｝
+EN: Akagi「｛130：But guess what! I will never let you＿have her!!｝」
+PT: Mas! Pra você eu não entrego a Sena-chan de jeito nenhum!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@69 narracao alinh=seq
+JP: ……なんだ？＿これは予想外の展開だぞ？
+EN: ...Wha? I didn't expect this to happen?
+ES: ...Qué? No esperaba que pasara esto?
+PT: ......O que é isso? Que rumo inesperado é esse?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 narracao alinh=seq
+JP: 俺はてっきり、こっから説得なり殴り合いなりに発展すると思ってたんだが、なんか勝手が……。
+EN: Here I thought we're about to settle this with our＿fists, but instead...
+PT: Eu achava que dali ia partir pra conversa ou pra porrada, mas tem alguma coisa estranha...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@71 narracao alinh=seq
+JP: 俺の頭にも、たたかうとかぼうぎょとかコマンドっぽい言葉が浮かんでくるし……。
+EN: The "Fight" and "Defend" commands started＿floating in my mind...
+PT: Até na minha cabeça aparecem umas palavras com cara de comando, tipo LUTAR, DEFENDER...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@91 fala id=13158 locutor=赤城 alinh=id
+JP: いいか高坂。瀬菜ちゃんの天使ぶりを一番良く知っているのは、この俺だ。瀬菜ちゃんが生まれた時からずっと一緒なんだからな
+EN: Akagi「Listen well, Kousaka. The one who knows how＿angelic Sena-chan can be, it's me. Cause I've been＿with her ever since she was born.」
+PT: Escuta, Kousaka. Quem mais conhece o lado anjo da Sena-chan sou eu. Eu tô com a Sena-chan desde que ela nasceu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 fala id=13159 locutor=赤城 alinh=id
+JP: 瀬菜ちゃんに対する俺の愛情の深さに、おまえは立ち向かえるか……？　さあ、かかってこい！
+EN: Akagi「Can you stand against the depth of my love for＿Sena...? Now, come at me!」
+PT: Você consegue enfrentar a profundidade do meu amor pela Sena-chan...? Vamos, pode vir!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@93 fala id=14393 locutor=京介 alinh=id
+JP: かかってくるもなにも……。俺武器とか持ってないんだけど
+EN: Kyousuke「I'm not coming at you. I mean, I don't even have a＿weapon.」
+PT: Vir como... eu nem tenho arma nem nada.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@94 narracao alinh=seq
+JP: 武器を持ってたとして、それで赤城に襲いかかるのも問題あるし。
+EN: Even if I did have one, there's the issue of actually＿attacking Akagi with a weapon.
+PT: E, mesmo se tivesse, partir pra cima do Akagi com ela também seria um problema.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 fala id=14394 locutor=京介 alinh=id
+JP: とにかく、やるだけやってみるしかねーってことか……？
+EN: Kyousuke「In any case, I'll have to rely on my own wits then...?」
+ES: 「De cualquier forma, tendré que confiar en mi propio＿ingenio, entonces...?」
+PT: Enfim, o jeito é tentar e ver no que dá...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@97 fala id=14395 locutor=京介 alinh=id
+JP: つーか……赤城
+EN: Kyousuke「Hey... Akagi.」
+ES: 「Oye... Akagi.」
+PT: Aliás... Akagi.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@98 fala id=13160 locutor=赤城 alinh=id
+JP: ふん……なんだ？
+EN: Akagi「Hmph... What?」
+ES: 「Hmph... Qué?」
+PT: Hmph... o quê?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@99 fala id=14396 locutor=京介 alinh=id
+JP: こんなコトしてたら、完全に妹のストーカーじゃねえか　瀬菜に嫌われるぞ！
+EN: Kyousuke「For you to have done this, aren't you a full-fledged＿little sister stalker? Sena will hate you for that!」
+PT: Fazendo uma coisa dessas, você vira um stalker da própria irmã, sem tirar nem pôr. A Sena vai te odiar!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 narracao alinh=seq
+JP: きょうすけのこうげき！＿あかぎに｛120：１００｝のダメージをあたえた！
+EN: Kyousuke attacks! Akagi takes ｛120：100｝＿damage!
+PT: ATAQUE DE KYOUSUKE!＿AKAGI SOFREU 100 DE DANO!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@108 fala id=13161 locutor=赤城 alinh=id
+JP: ぐはあっ
+EN: Akagi「Gbaaa!」
+ES: 「Gbaaa!」
+PT: Guaaah.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@109 narracao alinh=seq
+JP: お？　そうか、こうやって攻撃すればいいのか。
+EN: Oh? I see, so this is how I should attack.
+ES: Eh? Ya veo, así que así es como debo atacar.
+PT: Ué? Ah, então é assim que se ataca.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@110 fala id=13162 locutor=赤城 alinh=id
+JP: ……なかなかやるな。今度はこっちの番だ！
+EN: Akagi「...Not bad at all. But now it's my turn!」
+ES: 「...Nada mal. Pero ahora es mi turno!」
+PT: ......Nada mal. Agora é a minha vez!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@111 fala id=14397 locutor=京介 alinh=id
+JP: え？　おまえも攻撃してくんの？
+EN: Kyousuke「Eh? You're gonna attack too?」
+ES: 「Eh? Tú también vas a atacar?」
+PT: Hã? Você também vai atacar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@112 fala id=13163 locutor=赤城 alinh=id
+JP: 当たり前だ！　ふふふ……いいか高坂、おまえには俺が収集したとっておきの瀬菜ちゃんグッズを……
+EN: Akagi「But of course! Hehehe... You ready for this,＿Kousaka? With the Sena goods I collected, I shall＿unleash...」
+PT: Claro! Hehehe... escuta, Kousaka, eu vou te mostrar as melhores relíquias da Sena-chan que eu colecionei...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@113 fala id=14398 locutor=京介 alinh=id
+JP: 黙れストーカー！
+EN: Kyousuke「Shut up, stalker!」
+ES: 「Cállate, acosador!」
+PT: Cala a boca, stalker!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@114 narracao alinh=seq
+JP: きょうすけのこうげき！＿あかぎに｛120：１００｝のダメージをあたえた！
+EN: Kyousuke attacks! Akagi takes ｛120：100｝＿damage!
+PT: ATAQUE DE KYOUSUKE!＿AKAGI SOFREU 100 DE DANO!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@122 fala id=13164 locutor=赤城 alinh=id
+JP: ぐはああっっ
+EN: Akagi「Gbaaa!!」
+ES: 「Gbaaa!!」
+PT: Guaaaah.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@123 fala id=13165 locutor=赤城 alinh=id
+JP: ちょ、ちょっと待て。こっちの攻撃中にそういうことを言うのはナシにしてくれ
+EN: Akagi「H-Hey, hold it! Don't say those things while I'm＿preparing my attack!」
+PT: P-peraí. Falar esse tipo de coisa enquanto eu tô atacando não vale.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@124 fala id=14399 locutor=京介 alinh=id
+JP: ターン制か……す、すまん
+EN: Kyousuke「Turn-based combat, huh... m-my bad.」
+ES: 「Combate por turnos, eh... m-mi mal.」
+PT: É por turnos... d-desculpa.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@125 fala id=13166 locutor=赤城 alinh=id
+JP: 改めてふふふ……これを見ろ高坂！
+EN: Akagi「Once again, hehehe... look at this, Kousaka!」
+ES: 「Una vez más, jejeje... mira esto, Kousaka!」
+PT: De novo, hehehe... olha isto, Kousaka!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@126 narracao alinh=seq
+JP: 赤城は懐から、一枚の絵を取り出してかざして見せた。
+EN: Akagi pulled a picture from his pocket.
+ES: Akagi sacó una foto de su bolsillo.
+PT: O Akagi tirou um desenho de dentro da roupa e o ergueu pra eu ver.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@127 fala id=14400 locutor=京介 alinh=id
+JP: ん？　……子どもの描いた絵？
+EN: Kyousuke「Huh? A child's drawing?」
+ES: 「Eh? Un dibujo de niña?」
+PT: Hm? ......Um desenho de criança?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@128 fala id=13167 locutor=赤城 alinh=id
+JP: そうだ、これは瀬菜ちゃんが６歳の時に、俺のことを描いてくれた絵だ！　そして、ここを見ろ……
+EN: Akagi「Yes, when Sena was six years old, she drew me!＿And look at this...」
+PT: Isso mesmo, este é o desenho que a Sena-chan fez de mim quando tinha seis anos! E olha aqui...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@129 fala id=13168 locutor=赤城 alinh=id
+JP: 幼い瀬菜ちゃんの字で『おにいちゃんだいすき』と……書かれているんだッ……！
+EN: Akagi「The young Sena-chan wrote, "I love you Onii-chan!"」
+ES: 「La pequeña Sena-chan escribió, "Te quiero, Onii-chan!"」
+PT: Na letrinha da Sena-chan pequena, tá escrito "eu amo o maninho"...!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@130 fala id=14401 locutor=京介 alinh=id
+JP: よかったな……
+EN: Kyousuke「Good for you...」
+ES: 「Qué bien por ti...」
+PT: Que bom pra você...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@131 narracao alinh=seq
+JP: あかぎのこうげき！＿しかし、きょうすけはダメージをうけない！
+EN: Akagi attacks! But Kyousuke received 0 damage!
+ES: Akagi ataca! Pero Kyousuke recibió 0 de daño!
+PT: ATAQUE DE AKAGI!＿MAS KYOUSUKE NÃO SOFREU DANO!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@132 fala id=13169 locutor=赤城 alinh=id
+JP: なっ……なんでダメージを受けないんだよ！？
+EN: Akagi「Wha... Why didn't you take damage!?」
+ES: 「Qué... Por qué no recibiste daño?!」
+PT: C-como assim você não sofre dano!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@133 fala id=14402 locutor=京介 alinh=id
+JP: いやだって、そんな昔のもの引っ張ってこられても、微笑ましいエピソードだよなとしか……
+EN: Kyousuke「Well, with something that old, I can't think of that as＿anything but a pleasant memory.」
+PT: Não, é que, você aparecendo com uma coisa tão antiga, só dá pra pensar "que história bonitinha"...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@134 fala id=13170 locutor=赤城 alinh=id
+JP: 瀬菜ちゃん……こんな小さい時から、俺のことを好きでいてくれる瀬菜ちゃん……！　誰にも渡さねえ……！！
+EN: Akagi「Sena-chan... She has loved me from such a tender＿young age...! I won't give her to anyone...!!」
+PT: Sena-chan... a Sena-chan, que gosta de mim desde pequenininha...! Não entrego pra ninguém...!!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@135 fala id=14403 locutor=京介 alinh=id
+JP: 一人の世界に入り込んじまった……
+EN: Kyousuke「He's entered his own world.」
+ES: 「Ha entrado en su propio mundo.」
+PT: Ele entrou no mundinho dele...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@136 narracao alinh=seq
+JP: 赤城は瀬菜が描いたという絵を愛おしそうに見つめ続け、そして……。
+EN: Akagi lovingly stared at the picture Sena drew,＿then...
+PT: O Akagi continuou olhando com carinho o desenho que dizia ter sido feito pela Sena, e então...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@143 narracao alinh=seq
+JP: あかぎは　せなのえ　をつかった！＿あかぎのＨＰがかいふくした！
+EN: Akagi used Sena's drawing! Akagi's HP restored!
+ES: Akagi usó el dibujo de Sena! Los PS de Akagi se restauraron!
+PT: AKAGI USOU DESENHO DA SENA!＿O HP DE AKAGI FOI RECUPERADO!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@144 fala id=14404 locutor=京介 alinh=id
+JP: げっ！　ＨＰ全回復かよ！？
+EN: Kyousuke「Geh! A full HP recovery!?」
+ES: 「Guh! Una recuperación total de PS?!」
+PT: Ugh! Recuperou o HP todo!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@145 narracao alinh=seq
+JP: おいおい、こんなの勝てる気がしねーぞ！
+EN: Hey hey, I don't think I can win this!
+ES: Oye oye, no creo que pueda ganar esto!
+PT: Ei, ei, assim eu não tenho chance de ganhar!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@147 fala id=14405 locutor=京介 alinh=id
+JP: どんな攻撃が来るのかよくわからんが……まずは防御に徹しておくとするか……
+EN: Kyousuke「I don't know what attack is coming, but... I better＿begin with some defense.」
+PT: Não sei bem que tipo de ataque vem aí... mas, primeiro, vou me concentrar em defender...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@148 fala id=13171 locutor=赤城 alinh=id
+JP: 守りに入るっていうのか？　なら俺の瀬菜ちゃんコレクションをたっぷりと見せてやる！
+EN: Akagi「Starting to guard? Then I'll show you the extent of＿my Sena-chan collection!」
+PT: Vai se fechar na defesa? Então vou te mostrar a minha coleção da Sena-chan, com tudo!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@149 narracao alinh=seq
+JP: 小脇に抱えた箱をパカッと空け、赤城がなにやら椅子の上に広げはじめた。
+EN: Opening the bag under his arm, Akagi started＿spreading things out on the chair.
+PT: O Akagi abriu de uma vez a caixa que trazia debaixo do braço e começou a espalhar alguma coisa no banco.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@150 fala id=13172 locutor=赤城 alinh=id
+JP: これが幼稚園で白雪姫をやったときの瀬菜ちゃんの衣装だろ？　これは小学生の時に一緒に作った工作のロボットで、こっちは中学の合唱コンクールのときのＣＤ
+EN: Akagi「This is the Snow White costume Sena-chan wore for the＿kindergarten play. The robot we made together in elementary＿school. The choir tournament's CD from middle school!」
+PT: Esta é a fantasia da Sena-chan de quando ela fez a Branca de Neve no jardim de infância, né? Este é o robô que a gente fez junto num trabalho manual no primário, e este é o CD do concurso de coral do fundamental
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@151 narracao alinh=seq
+JP: あかぎのこうげき！＿しかし、きょうすけはダメージをうけない！
+EN: Akagi attacks! But Kyousuke received 0 damage!
+ES: Akagi ataca! Pero Kyousuke recibió 0 de daño!
+PT: ATAQUE DE AKAGI!＿MAS KYOUSUKE NÃO SOFREU DANO!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@152 fala id=14406 locutor=京介 alinh=id
+JP: ……おまえ……それわざわざ、家から持ってきたのか？
+EN: Kyousuke「...You actually brought those from your house, just＿for this?」
+PT: ......Cara... você trouxe isso tudo de casa de propósito?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@153 fala id=13173 locutor=赤城 alinh=id
+JP: むっ？　ぼうぎょを使ったとはいえ、なんでノーダメージなんだよ、高坂！？
+EN: Akagi「Huh? Even though you guarded, why didn't you＿take even 1 point of damage, Kousaka?」
+PT: Hm? Mesmo usando DEFENDER, como é que você não sofre dano nenhum, Kousaka!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@154 fala id=14407 locutor=京介 alinh=id
+JP: いや……すげーなとは思うけど、ダメージは受けねーよな、実際……
+EN: Kyousuke「Well, I think that collection is amazing, but I won't＿take damage from that, after all...」
+PT: Não... eu acho incrível, mas, na real, isso não dá dano, né...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@155 narracao alinh=seq
+JP: んなもん見せられて、幼少時代の微笑ましいエピソードだね、以外のどんな感想を持てっていうんだ……？
+EN: Even if you show me that stuff, it's just pleasant＿memories from her youth. Are you expecting me＿to react in some other way...?
+PT: Me mostra uma coisa dessas, e que outra coisa eu vou sentir além de "que histórias bonitinhas da infância"...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@157 fala id=14408 locutor=京介 alinh=id
+JP: つーか、このたたかうとかぼうぎょとか何なんだよ？
+EN: Kyousuke「I mean, what the heck is this "attack" and "defend"＿stuff?」
+PT: Aliás, que história é essa de LUTAR e DEFENDER?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@158 fala id=13174 locutor=赤城 alinh=id
+JP: ふふふ……そんなことでは俺は倒せないぜ？
+EN: Akagi「Fufufu... You cannot defeat me like that.」
+ES: 「Fufufu... No puedes derrotarme así.」
+PT: Hehehe... assim você não me derruba, não?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@159 fala id=14409 locutor=京介 alinh=id
+JP: なあ、赤城。この状況とルールに、俺ついていけてねえんだけど
+EN: Kyousuke「Hey, Akagi. I can't keep up with the rules in this＿situation.」
+PT: Escuta, Akagi. Eu não tô conseguindo acompanhar essa situação nem essas regras.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@160 fala id=13175 locutor=赤城 alinh=id
+JP: なら、見本を見せてやるぜ。俺の攻撃を受けてみろ！
+EN: Akagi「Well then, I'll show you an example. Take this＿attack!」
+PT: Então eu te mostro como é. Aguenta o meu ataque!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@161 narracao alinh=seq
+JP: え？　俺、今から攻撃されんの？
+EN: What? Am I going to be attacked now?
+ES: Qué? Ahora me van a atacar?
+PT: Hã? Eu vou ser atacado agora?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@162 fala id=13176 locutor=赤城 alinh=id
+JP: 高坂、おまえがゲー研に入って間もないころ、エッチなゲームを作ろうと提案したことがあるだろ？
+EN: Akagi「Kousaka, when you first joined the Games＿Research Club, you proposed to do an H game,＿right?」
+PT: Kousaka, logo que você entrou no clube de games, você não propôs fazer um jogo erótico?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@163 fala id=14410 locutor=京介 alinh=id
+JP: あ……ああ
+EN: Kyousuke「Y-Yeah.」
+ES: 「S-Sí.」
+PT: A... ah, sim.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@164 narracao alinh=seq
+JP: 俺がそそのかされてうっかり言っちまった、あのことか。
+EN: He's talking about the time I took the bait and＿ended up saying that.
+PT: Aquilo que eu, na lábia dos outros, acabei falando sem pensar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@165 fala id=13177 locutor=赤城 alinh=id
+JP: あの頃の瀬菜ちゃんは、『高坂先輩ってセクハラっぽい、お兄ちゃんからもなんとか言ってやってよ』って、俺に相談してたんだぜ！
+EN: Akagi「That time, Sena came to me for advice, saying,＿"Kousaka-senpai is acting like a sexual offender!＿Onii-chan, please say something to him!"」
+PT: Naquela época, a Sena-chan vinha me pedir conselho: "o Kousaka-senpai é meio assediador, fala alguma coisa pra ele, mano"!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@166 narracao alinh=seq
+JP: あかぎのこうげき！＿きょうすけは｛110：５０｝のダメージをうけた！
+EN: Akagi attacks! Kyousuke takes ｛110：50｝ damage!
+ES: Akagi ataca! Kyousuke recibe ｛110：50｝ de daño!
+PT: ATAQUE DE AKAGI!＿KYOUSUKE SOFREU 50 DE DANO!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@174 fala id=14411 locutor=京介 alinh=id
+JP: ぐはあっ！
+EN: Kyousuke「Gwah!」
+ES: 「Gwah!」
+PT: Guaaah!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@175 narracao alinh=seq
+JP: な……なんてエピソードだ、昔のこととはいえ、そういう相談を赤城にしてたってのはちょっと精神的に来る！
+EN: T-That was a disaster, it might be in the past, but＿for her to tell Akagi about it, what a shock!
+PT: Q-que história... mesmo sendo coisa antiga, saber que ela foi pedir esse tipo de conselho ao Akagi pesa um pouco no psicológico!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@176 narracao alinh=seq
+JP: そして、なんだいまのは……？　確かになにか、ダメージを受けたような感じが……。
+EN: Besides, what was that just now? It definitely felt＿like I received some kind of damage...
+PT: E o que foi isso agora...? Senti mesmo alguma coisa, tipo um dano...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@177 fala id=13178 locutor=赤城 alinh=id
+JP: はっはっは、どうした高坂、こうげきとぼうぎょを駆使しないと、おまえのＨＰがどんどん減っていくぞ？
+EN: Akagi「Hahaha, what's wrong, Kousaka? If you don't use＿your turns to attack or defend, you'll lose all your＿HP.」
+PT: Hahaha, o que foi, Kousaka? Se você não usar bem ATACAR e DEFENDER, o seu HP vai baixando!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@178 fala id=14412 locutor=京介 alinh=id
+JP: だからぼうぎょとかＨＰとかってなんなんだって
+EN: Kyousuke「I'm telling you, what is up with this defense and HP＿stuff?」
+PT: Já disse, que história é essa de DEFENDER e HP?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@179 narracao alinh=seq
+JP: 謎のバトルについていけず、俺はＨＰを消耗していった。＿いやだから、何度も言うけどＨＰってなんなんだよ？
+EN: Unable to keep up with this mysterious battle, my＿HP kept going down. Seriously, I'll say it again, what＿the heck is this HP nonsense?
+PT: Sem conseguir acompanhar a batalha misteriosa, eu fui gastando HP. Não, já falei, e repito: que HP é esse, afinal?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@180 fala id=13179 locutor=赤城 alinh=id
+JP: ハハハハハ、いいのか高坂、このままやられる一方で！？
+EN: Akagi「Hahahahaha, is this what you want, Kousaka? To be＿defeated in such a pathetic manner!?」
+PT: Hahahahaha, tudo bem pra você, Kousaka, só apanhando desse jeito!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@181 narracao alinh=seq
+JP: ゴンドラが一番高い位置に上り始めた頃、俺たちは相変わらず対峙した状態のままだった。
+EN: The gondola reached its peak. We were still battling.
+ES: La góndola llegó a su punto más alto. Seguíamos peleando.
+PT: Quando a cabine começou a chegar ao ponto mais alto, a gente continuava se encarando, do mesmo jeito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@182 fala id=13180 locutor=赤城 alinh=id
+JP: フッ、まあ瀬菜ちゃんがデートする気になるくらいの男だっていうのはわかった
+EN: Akagi「Hmph, well I understand now that you're a man＿capable of attracting Sena to a date.」
+PT: Hmph, bom, entendi que você é homem o bastante pra Sena-chan querer sair num encontro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@183 narracao alinh=seq
+JP: 今のでわかるのかよ！？
+EN: How did you figure that out from what happened＿earlier!?
+PT: E deu pra entender com isso!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@185 fala id=13181 locutor=赤城 alinh=id
+JP: しかしな、所詮そんなの通りすがりの他人と変わらないんだよ！！
+EN: Akagi「But you know, the fact that you're just a person＿passing by doesn't change!」
+PT: Mas, no fim das contas, gente assim não passa de um estranho que tá só de passagem!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@186 fala id=14413 locutor=京介 alinh=id
+JP: 通りすがりだと……？
+EN: Kyousuke「I'm just passing by...?」
+ES: 「Solo alguien de paso...?」
+PT: Só de passagem...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@187 fala id=13182 locutor=赤城 alinh=id
+JP: ｛125：せいぜい俺たち兄妹の鉄壁の絆を見て思い知るがいい！！｝
+EN: Akagi「｛125：You should be able to see the iron wall＿of our sibling bond!!｝」
+PT: Olha só o laço inquebrável entre nós, irmão e irmã, e aprenda a lição!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@189 fala id=14414 locutor=京介 alinh=id
+JP: おまえ、わかってるのか
+EN: Kyousuke「You do realize it, don't you?」
+ES: 「Te das cuenta, verdad?」
+PT: Você tá ciente de uma coisa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@190 fala id=13183 locutor=赤城 alinh=id
+JP: なにをだ
+EN: Akagi「What are you talking about?」
+ES: 「De qué hablas?」
+PT: Do quê?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@191 fala id=14415 locutor=京介 alinh=id
+JP: さっきおまえが無理矢理押しのけたのは、おまえの天使、瀬菜本人だぞ？
+EN: Kyousuke「The person you just forced aside earlier was your＿angel, Sena herself, right?」
+PT: Quem você empurrou à força agora há pouco foi o seu anjo, a própria Sena, sabia?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@192 narracao alinh=seq
+JP: きょうすけのこうげき！＿あかぎに｛110：５０｝のダメージをあたえた！
+EN: Kyousuke attacks! Akagi takes ｛110：50｝ damage!
+ES: Kyousuke ataca! Akagi recibe ｛110：50｝ de daño!
+PT: ATAQUE DE KYOUSUKE!＿AKAGI SOFREU 50 DE DANO!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@200 fala id=13184 locutor=赤城 alinh=id
+JP: ぐはあっ
+EN: Akagi「Gbaa!!」
+ES: 「Gbaa!!」
+PT: Guaaah.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@201 fala id=13185 locutor=赤城 alinh=id
+JP: 瀬菜ちゃんゴメン！　あとでお兄ちゃんがおくすり塗ってあげるから！！
+EN: Akagi「I'm sorry Sena-chan! Onii-chan will help you apply＿some ointment later!!」
+PT: Desculpa, Sena-chan! Depois o maninho passa remédio em você!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@202 fala id=14416 locutor=京介 alinh=id
+JP: ……それに……この遊園地デートを計画したのはな、俺じゃなくて、おまえの妹の方だ
+EN: Kyousuke「...And... The person who made these date plans, it＿wasn't me, it's your sister.」
+PT: ......E outra... quem planejou esse encontro no parque não fui eu, foi a sua irmã.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@203 narracao alinh=seq
+JP: きょうすけのこうげき！＿あかぎに｛120：１００｝のダメージをあたえた！
+EN: Kyousuke attacks! Akagi takes ｛120：100｝＿damage!
+PT: ATAQUE DE KYOUSUKE!＿AKAGI SOFREU 100 DE DANO!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@204 narracao alinh=seq
+JP: ついでにきょうすけにも｛120：１００｝のダメージ！
+EN: Kyousuke also takes ｛120：100｝ damage!
+ES: Kyousuke también recibe ｛120：100｝ de daño!
+PT: DE QUEBRA, KYOUSUKE TAMBÉM SOFREU 100 DE DANO!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@212 fala id=13325 locutor=ふたり alinh=id
+JP: ｛125：ぐはあっ｝
+EN: Both「｛125：Gbaa!｝」
+ES: 「｛125：Gbaa!｝」
+PT: Guaaah.
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@213 fala id=13187 locutor=赤城 alinh=id
+JP: くっ……なんでおまえまでやられてんだ
+EN: Akagi「Uhg... Why did you get damaged too?」
+ES: 「Ugh... Por qué recibiste daño tú también?」
+PT: Ugh... por que você também se machucou?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@214 fala id=14418 locutor=京介 alinh=id
+JP: い、いや、桐乃がもし誰かとデートとか言い出したら、俺ならどうするかって思ってな……
+EN: Kyousuke「W-Well, if Kirino suddenly brought up that she's＿dating someone, I thought about what I would do...」
+PT: N-não, é que eu pensei no que eu faria se a Kirino aparecesse falando que ia sair com alguém...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@215 fala id=13188 locutor=赤城 alinh=id
+JP: そうだろ辛いだろ！？　おまえだって妹いるなら、俺の気持ちがわかるだろうが！
+EN: Akagi「Yes, it's painful, right!? You have a sister, so you＿should know my pain!」
+PT: Doeu, né? Doeu!? Se você também tem irmã, tem que entender o que eu sinto!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@216 fala id=14419 locutor=京介 alinh=id
+JP: でも俺は妹のデートを｛120：監視したり｝はしないぞ……たぶん
+EN: Kyousuke「But I wouldn't ｛120：observe｝ her date... probably.」
+ES: 「Pero yo no ｛120：observaría｝ su cita... probablemente.」
+PT: Mas eu não ia vigiar o encontro da minha irmã... acho.
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md) | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@217 narracao alinh=seq
+JP: きょうすけのこうげき！＿あかぎに｛120：１００｝のダメージをあたえた！
+EN: Kyousuke attacks! Akagi takes ｛120：100｝＿damage!
+PT: ATAQUE DE KYOUSUKE!＿AKAGI SOFREU 100 DE DANO!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@225 fala id=13189 locutor=赤城 alinh=id
+JP: ぐはああっっ……おまえなぁ、次は俺のターンだろ！
+EN: Akagi「Gbaaa! ...Hey! It's supposed to be my turn next!」
+ES: 「Gbaaa! ...Oye! Se supone que era mi turno después!」
+PT: Guaaaah... qual é a sua? Agora era o meu turno!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@226 fala id=14420 locutor=京介 alinh=id
+JP: あ、ああ、悪りぃ
+EN: Kyousuke「Oh, yeah, sorry.」
+ES: 「Ah, sí, perdón.」
+PT: A-ah, foi mal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@227 fala id=13190 locutor=赤城 alinh=id
+JP: んじゃ改めて……ふふふ……これを見ろ高坂！
+EN: Akagi「Well then, once again... Fufufu... Look at this, Kousaka!」
+ES: 「Bueno entonces, una vez más...＿Fufufu... Mira esto, Kousaka!」
+PT: Então, de novo... hehehe... olha isto, Kousaka!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@228 narracao alinh=seq
+JP: 赤城は懐から、携帯電話を取り出して見せつけてくる。
+EN: Akagi pulled out his cellphone and showed it to me.
+ES: Akagi sacó su celular y me lo mostró.
+PT: O Akagi tirou o celular de dentro da roupa e esfregou na minha cara.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@229 fala id=14421 locutor=京介 alinh=id
+JP: ……携帯電話だな
+EN: Kyousuke「...It's a cellphone, yes.」
+ES: 「...Es un celular, sí.」
+PT: ......É um celular.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@230 fala id=13191 locutor=赤城 alinh=id
+JP: そうだ！　見ろ……俺の着信履歴はな
+EN: Akagi「Yup! Look... Here's my call history.」
+ES: 「Sip! Mira... Aquí está mi historial de llamadas.」
+PT: Isso mesmo! Olha... o meu histórico de chamadas recebidas...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote B (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@231 narracao alinh=seq
+JP: 瀬菜ちゃん①、瀬菜ちゃん①、瀬菜ちゃん①、瀬菜ちゃん①……
+EN: Sena-chan①, Sena-chan①, Sena-chan①,＿Sena-chan①...
+PT: Sena-chan①, Sena-chan①,＿Sena-chan①, Sena-chan①...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@232 fala id=13192 locutor=赤城 alinh=id
+JP: 瀬菜ちゃん以外の履歴は全部きれいに消す、それが俺のジャスティス！！
+EN: Akagi「I deleted everyone from my call history except＿Sena-chan, that is my justice!!」
+PT: Apagar todo o histórico que não seja da Sena-chan: essa é a minha justiça!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@233 fala id=14422 locutor=京介 alinh=id
+JP: ……赤城、……それはヤバイって
+EN: Kyousuke「...Akagi... That's bordering on dangerous.」
+ES: 「...Akagi... Eso raya en lo peligroso.」
+PT: ......Akagi..., isso aí já é perigoso.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@234 narracao alinh=seq
+JP: あかぎのこうげき！＿みす！　そして、きょうすけのはんげきをうけた！！
+EN: Akagi attacks! Miss! And, Kyousuke countered!!
+ES: Akagi ataca! Falla! Y, Kyousuke contraatacó!!
+PT: ATAQUE DE AKAGI!＿ERROU! E KYOUSUKE CONTRA-ATACOU!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@235 narracao alinh=seq
+JP: しかしあかぎにはつうようしない！
+EN: But it had no effect!
+ES: Pero no tuvo efecto!
+PT: MAS NÃO FEZ EFEITO EM AKAGI!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@236 fala id=14423 locutor=京介 alinh=id
+JP: ……あれ、効かないのかこれ
+EN: Kyousuke「...Huh, that didn't work?」
+ES: 「...Eh, eso no funcionó?」
+PT: ......Ué, isso não funciona?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@237 fala id=13193 locutor=赤城 alinh=id
+JP: ｛125：さんざん言われて慣れているからな！｝
+EN: Akagi「｛125：I'm already used to people telling me＿that!｝」
+PT: Eu já tô acostumado, de tanto ouvir isso!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@238 narracao alinh=seq
+JP: そこは胸を張って言うコトじゃねえだろ……。
+EN: That's not something to be proud about...
+ES: Eso no es algo de qué enorgullecerse...
+PT: Isso não é coisa pra falar de peito estufado...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@239 fala id=13194 locutor=赤城 alinh=id
+JP: ……負けるもんか……絶対に絶対に、瀬菜ちゃんは渡さねえぞッ……！！
+EN: Akagi「...I'm not gonna lose... I'm definitely, definitely not＿gonna hand over Sena-chan...!!」
+PT: ......Eu não vou perder... de jeito nenhum, de jeito nenhum eu entrego a Sena-chan...!!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@240 narracao alinh=seq
+JP: 赤城は瀬菜が描いたらしい絵を取り出した。
+EN: Akagi pulled out the drawing Sena drew again.
+ES: Akagi volvió a sacar el dibujo que Sena hizo.
+PT: O Akagi tirou um desenho que, pelo jeito, a Sena tinha feito.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@241 narracao alinh=seq
+JP: あかぎは　せなのえ　をつかった！＿あかぎのＨＰがすべてかいふくした！
+EN: Akagi used Sena's drawing! Akagi fully recovered＿his HP!
+PT: AKAGI USOU DESENHO DA SENA!＿O HP DE AKAGI FOI TOTALMENTE RECUPERADO!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@248 fala id=14424 locutor=京介 alinh=id
+JP: おいおい、そんなのありかよ！？
+EN: Kyousuke「Hey, is that even legal!?」
+ES: 「Oye, eso es siquiera legal?!」
+PT: Ei, ei, isso pode!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@250 narracao alinh=seq
+JP: 俺は心を落ち着け、赤城の攻撃を待つことにした。
+EN: I composed myself, bracing for Akagi's attack.
+ES: Me compuse, preparándome para el ataque de Akagi.
+PT: Acalmei a cabeça e resolvi esperar o ataque do Akagi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@251 fala id=13195 locutor=赤城 alinh=id
+JP: ふっ、守ってばかりでこの俺が倒せると思うのか！
+EN: Akagi「Hmph, do you think you can defeat me through＿defense!?」
+PT: Hmph, acha que dá pra me derrubar só se defendendo!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@252 narracao alinh=seq
+JP: 赤城は小脇の箱を開けてブツを取り出す。
+EN: Akagi pulled out something from the bag under his＿arm.
+PT: O Akagi abriu a caixa debaixo do braço e tirou as relíquias.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@253 fala id=13196 locutor=赤城 alinh=id
+JP: 瀬菜ちゃんがくれた歴代のバレンタインチョコの包み紙がこれ、誕生日のケーキに刺してあったロウソクもとってあるんだ。あの可愛い口で吹き消して……
+EN: Akagi「These are the wrappers of the chocolate Sena-chan gave me＿for Valentine's every year, the candles Sena-chan blew out on＿her cake every year. She blew it out with her cute mouth...」
+PT: Estes são os papéis de embrulho de todos os chocolates de Dia dos Namorados que a Sena-chan me deu, e também guardei as velas espetadas nos bolos de aniversário. Assopradas por aquela boquinha fofa...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@254 narracao alinh=seq
+JP: あかぎのこうげき！＿しかし、きょうすけはダメージをうけない！
+EN: Akagi attacks! But, Kyousuke doesn't take damage!
+ES: Akagi ataca! Pero, Kyousuke no recibe daño!
+PT: ATAQUE DE AKAGI!＿MAS KYOUSUKE NÃO SOFREU DANO!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@255 fala id=13197 locutor=赤城 alinh=id
+JP: むっ？　なぜこれでダメージを受けない！？　歴代のロウソクなんてレア中のレアアイテムなのに！
+EN: Akagi「Hmm? Why didn't you take damage!? These yearly＿candles are a rarity among rarities!」
+PT: Hm? Por que isto não te dá dano!? Velas de todos os anos são item raro dos raros!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@256 fala id=14425 locutor=京介 alinh=id
+JP: でも、これからそのローソクがずっと増えつづけるとも限らないわけで……
+EN: Kyousuke「But, the amount of candles will just increase with＿her age...」
+PT: Mas não tem garantia de que essas velas vão continuar aumentando daqui pra frente...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@257 narracao alinh=seq
+JP: きょうすけのはんげき！＿あかぎに｛120：１００｝のダメージをあたえた！
+EN: Kyousuke attacks! Akagi takes ｛120：100｝＿damage!
+PT: CONTRA-ATAQUE DE KYOUSUKE!＿AKAGI SOFREU 100 DE DANO!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@265 fala id=13198 locutor=赤城 alinh=id
+JP: ぐはあっ……ひ、卑怯なっ……！！
+EN: Akagi「Gbaa!... Th-That's cowardly...!!」
+ES: 「Gbaa!... E-Eso es cobarde...!!」
+PT: Guaaah... s-seu covarde...!!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@266 narracao alinh=seq
+JP: ……今のは卑怯なのか？
+EN: ...That was cowardly?
+ES: ...Eso fue cobarde?
+PT: ......Isso foi covardia?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@268 fala id=14426 locutor=京介 alinh=id
+JP: だから、こういうのじゃなくて真面目に話し合おうぜ、赤城？
+EN: Kyousuke「Look, let's stop this nonsense and have a serious＿heart-to-heart, alright Akagi?」
+PT: Por isso, chega disso e vamos conversar sério, Akagi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@269 fala id=13199 locutor=赤城 alinh=id
+JP: 何を真面目に話すんだ？　俺の妹を取ろうとしている野郎に！！
+EN: Akagi「What do you call a "serious heart-to-heart"? You're＿just some jerk trying to take my sister away!!」
+PT: Conversar sério o quê? Com o cara que quer roubar a minha irmã!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@270 narracao alinh=seq
+JP: だめだ、すっかり頭に血が登ってやがる……。
+EN: This isn't good, he's absolutely blinded with rage＿now...
+PT: Não adianta, o sangue subiu de vez pra cabeça dele...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@271 fala id=13200 locutor=赤城 alinh=id
+JP: 高坂、おまえは妹ばっかりのエッチなゲーム、発売日の深夜に並んで買ってたことあったよな？
+EN: Akagi「Kousaka, I seem to recall you queueing up for a＿midnight video game release... Wasn't it a little sister＿eroge?」
+PT: Kousaka, você já entrou na fila de madrugada, no dia do lançamento, pra comprar um jogo erótico só de irmãzinhas, não já?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@272 fala id=14427 locutor=京介 alinh=id
+JP: あ……ああ
+EN: Kyousuke「Y-Yeah.」
+ES: 「S-Sí.」
+PT: A... ah, sim.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@273 narracao alinh=seq
+JP: 桐乃のかわりに並んでたときか。おまえは瀬菜のかわりにＢＬゲーム買ってたな、そういや。
+EN: That time I queued up on Kirino's behalf. And you＿lined up for Sena to buy a BL game.
+PT: Aquela vez que eu entrei na fila no lugar da Kirino. Pensando bem, você comprava jogo de BL no lugar da Sena.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@274 fala id=13201 locutor=赤城 alinh=id
+JP: 瀬菜ちゃんはそのことを知ってるぞ！　俺がしっかり、おまえの買ってたタイトルまで話したからな！！
+EN: Akagi「Sena-chan knows about this! I even thoroughly told＿her all about the title you bought!」
+PT: A Sena-chan sabe disso! Eu contei direitinho, até os títulos que você comprou!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@275 narracao alinh=seq
+JP: あかぎのこうげき！＿きょうすけは｛120：１００｝のダメージをうけた！
+EN: Akagi attacks!  Kyousuke takes ｛120：100｝＿damage!
+PT: ATAQUE DE AKAGI!＿KYOUSUKE SOFREU 100 DE DANO!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@283 fala id=14428 locutor=京介 alinh=id
+JP: ぐはあっ！
+EN: Kyousuke「Gbaa!」
+ES: 「Gbaa!」
+PT: Guaaah!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@284 narracao alinh=seq
+JP: 知られたくなかった……おふくろにベッドの下のアレを見つかったくらいの衝撃だぜ、今のは。
+EN: I didn't want her to know about that... That was as＿big of a shock as if my mom found certain goods＿under my bed.
+PT: Eu não queria que ela soubesse... isso agora foi um choque do nível de a minha mãe achar aquilo debaixo da cama.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@285 narracao alinh=seq
+JP: しかもあれは俺の趣味じゃねえっつうの！
+EN: And I don't even like those sort of games!
+ES: Y ni siquiera me gustan ese tipo de juegos!
+PT: E, ainda por cima, aquilo nem é do meu gosto, poxa!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@286 narracao alinh=seq
+JP: ゆっくりと下降し始めるゴンドラの中で、俺たちふたりの不毛な争いは続いていた。
+EN: As the gondola descended, our incomprehensible＿battle raged on.
+PT: Na cabine que começava a descer devagar, a nossa briga inútil continuava.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@287 narracao alinh=seq
+JP: このままじゃまったく埒があきそうにない。
+EN: At this rate, there will be no end.
+ES: A este paso, no habrá final.
+PT: Desse jeito, isso não vai dar em nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@288 narracao alinh=seq
+JP: なにかひっさつわざのようなものでもない限り、この戦いに決着はつかねえんじゃねえかな……。
+EN: As long as I don't have a special move, this battle＿won't end in my favor...
+PT: A não ser que exista alguma coisa tipo um GOLPE ESPECIAL, acho que essa batalha não vai ter fim...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@298 narracao alinh=seq
+JP: いや待てよ。＿そうだ、あるじゃないか、こいつを倒すひっさつわざが……！
+EN: Wait a second. I do have one, don't I...! Something＿that can defeat this guy...!
+PT: Não, espera.＿É isso, tem sim um GOLPE ESPECIAL que derruba esse cara...!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@300 fala id=13202 locutor=赤城 alinh=id
+JP: どうだ高坂、俺の愛情の深さは？　恐れおののいただろう！
+EN: Akagi「How about it, Kousaka? Felt the depths of my love＿towards Sena? You must be shaking in fear!」
+PT: E aí, Kousaka, viu a profundidade do meu amor? Ficou apavorado, né!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@301 narracao alinh=seq
+JP: おまえの執念には確かに感服するよ、赤城。＿同じく一人の妹を持つ兄として、な。
+EN: I do admire your tenacity, Akagi. As someone who＿also has a little sister.
+PT: Eu admiro mesmo a sua obstinação, Akagi. Como outro irmão que também tem uma irmã.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@302 narracao alinh=seq
+JP: だからこそ、全力を出しておまえとは決着を付けたい。＿俺だってそう思ってるんだ──。
+EN: But that's exactly why I will go all out and settle＿this. That's my belief.
+PT: E é justamente por isso que eu quero acabar com isso com você usando tudo o que eu tenho. Eu também penso assim—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote D (complementar; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@304 fala id=14429 locutor=京介 alinh=id
+JP: 赤城。俺からも言いたいことがある
+EN: Kyousuke「Akagi. I have something I want to say.」
+ES: 「Akagi. Tengo algo que quiero decir.」
+PT: Akagi. Eu também tenho uma coisa pra te dizer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@305 fala id=13203 locutor=赤城 alinh=id
+JP: なんだよ。おまえが瀬菜ちゃんのことについて、俺に勝てる要素がなにかあるっていうのか？
+EN: Akagi「What are you on about? Are you saying you have＿something that you can beat me with?」
+PT: O que foi? Você acha que tem algum jeito de me ganhar quando o assunto é a Sena-chan?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@306 fala id=14430 locutor=京介 alinh=id
+JP: ああ。俺にはおまえには出せない、必殺の一撃がある
+EN: Kyousuke「Yeah. Something you don't have, an instant kill＿attack.」
+PT: Tenho. Eu tenho um golpe fatal que você não consegue usar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@307 fala id=13204 locutor=赤城 alinh=id
+JP: ハッタリを言いやがって……。いいだろう、出してみろよ、その必殺の一撃とやらを
+EN: Akagi「Trying to lie to me... Fine, I'll call your bluff, unleash＿this instant kill move of yours.」
+PT: Tá blefando... Tá bom, pode usar, esse tal golpe fatal.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@308 fala id=14431 locutor=京介 alinh=id
+JP: いいか、おまえがいくら瀬菜と仲良かろうと、他の男を遠ざけてようとな……。兄貴には、どうしても不可能なことがあるんだ
+EN: Kyousuke「Listen up, no matter how well you get along with＿Sena, how much you keep other men away... there＿is something you, as an older brother, cannot do.」
+PT: Escuta: por mais que você se dê bem com a Sena e afaste os outros homens... tem uma coisa que um irmão não consegue fazer de jeito nenhum.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@309 fala id=13205 locutor=赤城 alinh=id
+JP: ま、まさか……？　い、いや待て高坂、おまえは禁断のあのじゅもんを唱えようというのか？
+EN: Akagi「D-Don't tell me...? N-No, wait, Kousaka, you aren't＿trying to chant the forbidden spell, are you?」
+PT: N-não me diga...? E-espera aí, Kousaka, você vai conjurar aquela magia proibida?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@310 fala id=14432 locutor=京介 alinh=id
+JP: ああそうさ。おまえも知っての通り……兄妹ってのはな
+EN: Kyousuke「Yes, that's right. As you know, siblings...」
+ES: 「Sí, así es. Como sabes, los hermanos...」
+PT: Isso mesmo. Como você bem sabe... irmão e irmã...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote B (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@311 fala id=13206 locutor=赤城 alinh=id
+JP: や、やめてくれ。それだけは、それだけは……！
+EN: Akagi「S-Stop it, anything but that...!」
+ES: 「D-Detente, cualquier cosa menos eso...!」
+PT: P-para. Isso não, isso não...!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@312 fala id=14433 locutor=京介 alinh=id
+JP: 兄妹ってのはな…………
+EN: Kyousuke「Siblings can't...」
+ES: 「Los hermanos no pueden...」
+PT: Irmão e irmã............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@313 fala id=13207 locutor=赤城 alinh=id
+JP: ｛200：やめろおおおおっ！！｝
+EN: Akagi「｛200：STOOOOOOOPPPPP!!｝」
+ES: 「｛200：DETEEEEEEEEEEEENTEEEEE!!｝」
+PT: Paraaaaaa!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@314 fala id=14434 locutor=京介 alinh=id
+JP: 世界中のどこの法律でも＿｛170：結婚出来ないんだよ！！！！！！｝
+EN: Kyousuke「No matter where you live in＿this world, ｛170：siblings can't get＿married!!!!!!｝」
+PT: em nenhum lugar do mundo, por lei nenhuma, podem se casar!!!!!!
+NT: 結婚出来ないんだよ: comando ｛170：｝ mantido sobre 'podem se casar' (結婚出来ない), com a negação em 'nenhum/nenhuma'. | Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@320 fala id=13208 locutor=赤城 alinh=id
+JP: ｛150：う、うわあああああああああ！！！！！！｝
+EN: Akagi「｛150：A-Ahhhhhhhhhhhhhhhh!!!!!!!｝」
+ES: 「｛150：A-Ahhhhhhhhhhh!!!!!!!｝」
+PT: A-aaaaaaaaaaaah!!!!!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@321 fala id=14435 locutor=京介 alinh=id
+JP: だから当然、恋人とかにもなれないんだ！！！！＿いずれよその男の恋人になるもんなんだよ！！！！
+EN: Kyousuke「That's why it's obvious that you can't become her＿lover!!!! Eventually, she'll find some other guy to＿love!!!!」
+PT: Por isso, claro, também não podem namorar!!!! Um dia ela vai ser namorada de outro homem!!!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@322 narracao alinh=seq
+JP: きょうすけは『オレヨソ』のじゅもんをとなえた！＿『おれのいもうとはいつかよそのおとこのものになる！』
+EN: Kyousuke used the spell "AnotherMan"! "Someday＿my little sister will take hold of another man!"
+PT: KYOUSUKE CONJUROU A MAGIA "OREYOSO"!＿"MINHA IRMÃ UM DIA VAI SER DE OUTRO HOMEM!"
+NT: オレヨソ = sigla de 『おれのいもうとはいつかよそのおとこのものになる』; mantida em romaji, com a frase traduzida. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@323 narracao alinh=seq
+JP: ひっさつわざの効果はばつぐんだ！！
+EN: The special move was super-effective!!
+ES: El movimiento especial fue súper efectivo!!
+PT: O GOLPE ESPECIAL FOI SUPEREFETIVO!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@324 narracao alinh=seq
+JP: あかぎときょうすけにしんこくなダメージ！
+EN: Akagi and Kyousuke took fatal damage!
+ES: Akagi y Kyousuke recibieron daño fatal!
+PT: AKAGI E KYOUSUKE SOFRERAM DANO CRÍTICO!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@328 fala id=13209 locutor=赤城 alinh=id
+JP: ｛130：う、うわああああああああ！！！！！＿瀬菜ちゃんが、俺の瀬菜ちゃんがああああ！！！！！！！｝
+EN: Akagi「｛130：Ahhhhhhhhhhh!!!!!! Sena-chan, my＿Sena-chaaaaaahn!!!!!!｝」
+PT: A-aaaaaaaaaaah!!!!! A Sena-chan, a minha Sena-chaaaaaan!!!!!!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@329 fala id=14436 locutor=京介 alinh=id
+JP: ｛130：ああああああああ！！！！！＿桐乃にもいつか恋人が出来るのかあああああ！！！！｝
+EN: Kyousuke「｛130：Ahhhhhhhhhhh!!!!!! Even Kirino will get a＿boyfriend someday!!!!｝」
+PT: Aaaaaaaaaah!!!!! Um dia a Kirino também vai ter namoradooooo!!!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@330 narracao alinh=seq
+JP: 『俺の妹はいつかよその男のモノになる！』＿これは諸刃の剣だぜ……。
+EN: "Someday my little sister will take hold of another＿man!" is a double-edged sword...
+PT: "Minha irmã um dia vai ser de outro homem!"＿Isso é uma faca de dois gumes...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@331 narracao alinh=seq
+JP: だが、この必殺技は効いたらしい。
+EN: But, it looks like my move worked.
+ES: Pero, parece que mi movimiento funcionó.
+PT: Mas, pelo jeito, o golpe especial funcionou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@332 fala id=13210 locutor=赤城 alinh=id
+JP: ｛150：貴様に妹はやらんぞおおおおお！！！！｝
+EN: Akagi「｛150：I won't let anyone have heerrrr!!!!!｝」
+ES: 「｛150：No dejaré que nadie la teeengaaa!!!!!｝」
+PT: A minha irmã eu não te dou nem moooorto!!!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@365 narracao alinh=seq
+JP: 赤城は、断末魔を上げて崩れ落ちた……。
+EN: Like a video game boss saying his last words, Akagi＿fell in agony...
+PT: O Akagi soltou um grito de agonia e desabou...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@375 narracao alinh=seq
+JP: でも、やっぱり……このひっさつわざは使いたくねえんだよなあ。
+EN: But, you know... I don't wanna use this special move.
+ES: Pero, sabes... no quiero usar este movimiento especial.
+PT: Mas, mesmo assim... eu não queria usar esse golpe especial.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@376 narracao alinh=seq
+JP: まあ、いいか。＿どうせ赤城の攻撃ならそれほどダメージを受けることもねえし、このまま一周してから逃げちまえば……。
+EN: Well, whatever. It's not like Akagi's attacks are doing＿much harm anyway. I'll just escape the moment＿this ride ends...
+PT: Bom, tanto faz. O ataque do Akagi não dá tanto dano assim, mesmo; se eu der uma volta inteira assim e depois fugir...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@377 fala id=13211 locutor=赤城 alinh=id
+JP: そろそろとどめだ、高坂！　俺のじゅもんを受けても立っていられるかな？
+EN: Akagi「It's about time to end your misery, Kousaka! Can＿you withstand my spell?」
+PT: Hora do golpe final, Kousaka! Será que você continua de pé depois da minha magia?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@378 fala id=14437 locutor=京介 alinh=id
+JP: は？　じゅもん？
+EN: Kyousuke「Huh? Spell?」
+ES: 「Eh? Hechizo?」
+PT: Hã? Magia?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@379 narracao alinh=seq
+JP: あかぎは『オレシス』のじゅもんをとなえた！＿『おれのいもうとはこんなにかわいいにきまってる！』
+EN: Akagi used the spell "MySis!" "My little sister's＿definitely this cute!"
+PT: AKAGI CONJUROU A MAGIA "ORESHISU"!＿"É CLARO QUE MINHA IRMÃ É TÃO FOFA ASSIM!"
+NT: オレシス = sigla de 『俺の妹はこんなに可愛いに決まってる』 (paródia do título da série; Disco 1: 'Não tem como minha irmã ser tão fofa assim' → aqui 'É claro que minha irmã é tão fofa assim'). Sigla mantida em romaji. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@380 narracao alinh=seq
+JP: きょうすけはしんでしまった！
+EN: Kyousuke has fallen!
+ES: Kyousuke ha caído!
+PT: KYOUSUKE MORREU!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@381 fala id=14438 locutor=京介 alinh=id
+JP: ｛150：は？　おいおいなにこれ？｝
+EN: Kyousuke「｛150：Huh? Hey, what is this!?｝」
+ES: 「｛150：Eh? Oye, qué es esto!?｝」
+PT: Hã? Ei, ei, que é isso?
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@382 fala id=13212 locutor=赤城 alinh=id
+JP: 最強即死呪文『俺の妹はこんなに可愛いに決まってる』だよ。相手は死ぬ
+EN: Akagi「It's my strongest insta-kill spell "My little sister's＿definitely this cute!" The opponent dies.」
+PT: A magia de morte instantânea mais forte: "É claro que minha irmã é tão fofa assim". O oponente morre.
+NT: 相手は死ぬ: bordão de meme de internet ('o oponente morre'), mantido literal. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@387 narracao alinh=seq
+JP: 俺はじゅもんを受けてその場に倒れ込み、そしてそのまま……。
+EN: I took the spell and fell right there, and with that...
+ES: Recibí el hechizo y caí ahí mismo, y con eso...
+PT: Atingido pela magia, eu desabei ali mesmo e, assim...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@388 narracao alinh=seq
+JP: 目の前が暗く染まっていった……。
+EN: Everything faded to black...
+ES: Todo se desvaneció en negro...
+PT: tudo ficou escuro diante dos meus olhos...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
