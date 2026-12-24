@@ -1,6 +1,6 @@
 # L3, bloco 13, parte 2: rota Kanako (`_KIFK_0025A` a `_KIFK_0032A`) — 24/12/2026
 
-**Estado: 22 propostas (L3-988 a L3-1009) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas.**
+**Estado: 22 propostas (L3-988 a L3-1009) APROVADAS (autonomia editorial, sem ajuste) e APLICADAS ao fonte em 24/12 (item `L3_B13_P2`, `--sem-obj`; 0 recusadas). OBJ em memória pendente na etapa local.** Restante do bloco 13 (`_KIFK_0033T` a `_KIFK_0039E`) a ler.
 
 * Cobertura: 331 falas L3 (MAPA_L3) + 8 títulos = 339 registros. Cenas: 0025A 39, 0026A 40, 0027A 51, 0028T 40, 0029A 49, 0030T 17, 0031A 9, 0032A 86. O `COBERTURA_L3_BLOCO13_P2.tsv` tem 447 linhas: os 339 registros e mais 108 "EXCLUÍDA" (100 reservadas e 15 T-5, com 7 sobreposições). Não há avisos de interface. Bate com o pedido.
 * **Alcance real da leitura:** das 331 falas, 51 estão no `revisao_humana/` e foram só identificadas pelo script; o texto delas não foi exibido nem avaliado (na cobertura, linhas "SEPARADA"). As outras 280 foram lidas contra JP, EN e ES (onde há), sem o contexto das linhas mascaradas. O texto das reservadas e das T-5 também não foi exibido. Em `_KIFK_0026A` só 11 falas eram elegíveis, em `_KIFK_0030T` 17 e em `_KIFK_0031A` 9.
@@ -15,15 +15,16 @@
 * Títulos: os 8 são iguais no `envpsp.tsv` (`_KIFK_0025A` 5873; `_KIFK_0026A` 5877; `_KIFK_0027A` 5881; `_KIFK_0028T` 5885; `_KIFK_0029A` 5889; `_KIFK_0030T` 5893; `_KIFK_0031A` 5897; `_KIFK_0032A` 5901); nenhuma proposta. Os de `_KIFK_0026A`, `_KIFK_0030T` e `_KIFK_0031A` estão no `revisao_humana/` e foram só comparados por script.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item novo.
 * Layout: cada proposta medida com `construir.layout` (mesmo número de caixas do PT vigente, até 3 linhas, até 480 u; maior: 469). O medidor reproduziu 19 dos 19 valores registrados na parte 1.
-* Não foram rodados o aplicador nem os testes da nuvem (rodada somente leitura).
+* Na rodada de leitura não foram rodados o aplicador nem os testes da nuvem. Os 6 testes da nuvem e a conferência das cenas foram rodados na aplicação, antes do commit.
 
-## Pontos para decidir
+## Pontos decididos na aprovação
 
-* **L3-993 + L3-997:** a mesma fala, na cena e na lembrança; decidir juntas.
-* **L3-1000 + L3-1001:** a frase continua de uma fala para a outra; decidir juntas.
-* **L3-988 ("Ih"):** conferência pedida; é contrariedade, não nojo.
-* **L3-999 ("Sim?"):** única que muda o sinal final.
-* **L3-1009 ("Nós pedimos"):** o JP não diz se foi pedido ou outra forma de levá-lo; a proposta mantém o eufemismo de 〜てもらう.
+* **L3-993 + L3-997:** a mesma fala, na cena e na lembrança; aprovadas juntas.
+* **L3-1000 + L3-1001:** a frase continua de uma fala para a outra; aprovadas juntas.
+* **L3-988 ("Ih"):** conferência pedida; é contrariedade, não nojo. Aprovada.
+* **L3-999 ("Sim?"):** única que muda o sinal final. Aprovada, assim como a L3-996, que tira um ponto interno.
+* **L3-1009 ("Nós pedimos"):** o JP não diz se foi pedido ou outra forma de levá-lo; a proposta mantém o eufemismo de 〜てもらう. Aprovada.
+* **Separadas para revisão humana (16) e as 155 linhas do `revisao_humana/`:** intocadas nesta aplicação; ficam para a auditoria `RH_B13`, no encerramento do bloco 13.
 
 ## Lidos e mantidos de propósito
 
