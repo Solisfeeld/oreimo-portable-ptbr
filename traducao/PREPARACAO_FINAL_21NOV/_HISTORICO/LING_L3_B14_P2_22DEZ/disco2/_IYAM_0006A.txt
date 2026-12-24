@@ -1,0 +1,540 @@
+# CENA _IYAM_0006A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 聖天使の降臨
+EN: The Descent of a Holy Angel
+ES: El descenso de un santo ángel
+PT: A descida do anjo sagrado
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@14 narracao alinh=seq
+JP: 翌日。
+EN: The next day.
+ES: Al día siguiente.
+PT: No dia seguinte.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@15 narracao alinh=seq
+JP: 俺は黒猫から『ターゲットを捕捉、決闘を申し込んだわ』というメールをもらい、昨日と同じゲーセンへとやってきた。
+EN: After receiving a mail from Kuroneko stating, "I＿have found my target and issued my challenge", I＿went to the same Game Center as yesterday.
+PT: Recebi da Kuroneko um e-mail dizendo "Alvo localizado, desafiei para um duelo" e fui ao mesmo fliperama de ontem.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@16 fala id=15712 locutor=オタク１ alinh=id
+JP: おい、なんかすげえ勝負が始まるらしいぜ！
+EN: Otaku 1「Hey, it looks like an amazing battle is about to take＿place!」
+PT: Ei, parece que vai começar um duelo incrível!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@17 fala id=15723 locutor=オタク２ alinh=id
+JP: 最近ここらで暴れてるスゴ腕の女ゲーマーが決闘するんだろ？　相手誰よ？
+EN: Otaku 2「A challenge to the awesome female gamer that's＿been dominating here lately? Who is her opponent?」
+PT: A gamer fera que tá arrasando por aqui ultimamente vai duelar, né? Contra quem?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@18 fala id=15713 locutor=オタク１ alinh=id
+JP: なんでも噂だと、あの伝説の『松戸ブラックキャット』だとか……
+EN: Otaku 1「It's still a rumor, but they say it's the legendary＿"Matsudo Black Cat"...」
+PT: Dizem os boatos que é a lendária "Matsudo Black Cat"...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@19 fala id=15724 locutor=オタク２ alinh=id
+JP: 嘘だろ！？　千葉まで出張ってきたってのか！
+EN: Otaku 2「You're joking, right!? She came all the way out to＿Chiba!」
+PT: Mentira!? Veio até Chiba!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@20 narracao alinh=seq
+JP: ……大事になってやがる。
+EN: ...It has turned into something serious.
+ES: ...Esto se ha convertido en algo serio.
+PT: ......Virou um evento enorme.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@21 narracao alinh=seq
+JP: どんな決闘の挑み方をしたんだ、黒猫のやつ。
+EN: How in the world did Kuroneko issue her＿challenge?
+PT: Que jeito de desafiar foi esse, Kuroneko?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@22 narracao alinh=seq
+JP: 騒動の中心へと近付くと
+EN: When I approached the centre of the turmoil,
+ES: Cuando me acerqué al centro del alboroto,
+PT: Chegando perto do centro da confusão,
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 narracao alinh=seq
+JP: 昨日、ここで百人抜きをしていた女ゲーマーが、堂々と立っていた。
+EN: I saw the female gamer, who achieved the＿100-streak win yesterday, standing there with＿confidence.
+PT: lá estava, de pé com toda a pompa, a gamer que ontem conseguiu cem vitórias seguidas aqui.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 fala id=15600 locutor=京介 alinh=id
+JP: やっぱあの人か
+EN: Kyousuke「So it was her after all.」
+ES: 「Así que era ella después de todo.」
+PT: Era ela mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 narracao alinh=seq
+JP: 見るからに不遜な態度の女ゲーマーが、ギャラリーに向かって声を張り上げる。
+EN: This person, who appears to be an arrogant female＿gamer, shouted towards the peanut gallery.
+PT: A gamer, com uma atitude visivelmente arrogante, ergue a voz para a plateia.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 fala id=15207 locutor=？？ alinh=id
+JP: おお！　ずいぶん集まったものだな！
+EN: ??「Ooh! Now, this is quite the gathering!」
+ES: 「Oh! Esto es bastante multitud!」
+PT: Oh! Juntou bastante gente!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 fala id=15208 locutor=？？ alinh=id
+JP: まだ対戦相手は来ていないようだが――皆の退屈を紛らわせるために、ひとつ自己紹介をしておこうか
+EN: ??「Since my opponent hasn't arrived yet; I shall keep＿everyone entertained, let me introduce myself.」
+PT: Parece que a adversária ainda não chegou — então, para distrair todo mundo, vou me apresentar.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@43 fala id=15209 locutor=fairy alinh=id
+JP: わたしは“《fairy：フェアリー》”、世界最強の格闘ゲーマーだ！
+EN: Fairy「I am "fairy", the world's strongest fighting game＿player!」
+PT: Eu sou "fairy", a gamer de luta mais forte do mundo!
+NT: 《fairy：フェアリー》 → 'fairy' (nome em inglês, como no JP). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 fala id=15714 locutor=オタク１ alinh=id
+JP: ｛150：おおおおおおおおおお――――っ！｝
+EN: Otaku 1「｛150：Whoaaaaaaa-----!｝」
+ES: 「｛150：Whoaaaaaaa-----!｝」
+PT: Ooooooooooooooh————!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@47 fala id=15725 locutor=オタク２ alinh=id
+JP: お｛105：お｝｛110：お｝｛115：お｝｛120：お｝｛125：お｝｛130：お｝｛135：お｝｛140：お｝｛145：お｝｛150：――――っ！｝
+EN: Otaku 2「W｛105：h｝｛110：h｝｛115：o｝｛120：o｝｛125：o｝｛130：o｝｛135：o｝｛140：o｝｛145：a｝｛150：----!｝」
+ES: 「W｛105：h｝｛110：o｝｛115：o｝｛120：o｝｛125：o｝｛130：o｝｛135：o｝｛140：o｝｛145：a｝｛150：----!｝」
+PT: Ooooooooooh————!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@48 narracao alinh=seq
+JP: 盛り上がるギャラリー。
+EN: The crowd is getting excited.
+ES: La multitud se está emocionando.
+PT: A plateia vai ao delírio.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@49 narracao alinh=seq
+JP: 世界最強とはまた、大きく出やがったな。
+EN: Yet again, the world's strongest came out＿grandiosely.
+PT: "A mais forte do mundo", foi longe, hein.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@50 narracao alinh=seq
+JP: 威勢のいいねーちゃんである。
+EN: She is one spirited lady.
+ES: Es una dama muy animada.
+PT: Que moça cheia de gás.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@51 narracao alinh=seq
+JP: あの歳でフェアリーはないわ。
+EN: At that age, there's no way she's a fairy.
+ES: A esa edad, no hay manera de que sea un hada.
+PT: Naquela idade, "fairy" não dá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@52 narracao alinh=seq
+JP: 凄い自信だな、色々な意味で。
+EN: She sure has confidence, in a lot of ways.
+ES: Seguro tiene confianza, en muchos sentidos.
+PT: Que confiança, em vários sentidos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@53 fala id=15715 locutor=オタク１ alinh=id
+JP: “fairy”って、『シスカリ』の世界大会で優勝したプロゲーマーの……
+EN: Otaku 1「"fairy", the pro gamer who won the Siscaly World＿Tournament...」
+PT: "fairy", a gamer profissional que ganhou o mundial de "Siscaly"...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@59 fala id=15210 locutor=fairy alinh=id
+JP: ｛120：ハ｝｛115：ハ｝｛110：ハ｝｛105：ハ｝ハ！！　｛125：その通り！！｝
+EN: Fairy「｛120：Ha｝｛115：ha｝｛110：ha｝｛105：ha｝ha!!｛125：Exactly!!｝」
+ES: 「｛120：Ja｝｛115：ja｝｛110：ja｝｛105：ja｝ja!!｛125：Exactamente!!｝」
+PT: Hahahahaha!! Exatamente!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@60 fala id=15716 locutor=オタク１ alinh=id
+JP: ｛130：うおおおおおおおおおおおおおおお――っ！｝
+EN: Otaku 1「｛130：Wooooooooow----!｝」
+ES: 「｛130：Wooooooooow----!｝」
+PT: Uooooooooooooooooh——!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@61 fala id=15726 locutor=オタク２ alinh=id
+JP: ｛150：うおおおおおおおおおおおおおおお――っ！｝
+EN: Otaku 2「｛150：Whoooooooooaaaaaaaa----!｝」
+ES: 「｛150：Whoooooooooaaaaaaaa----!｝」
+PT: Uooooooooooooooooh——!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@62 narracao alinh=seq
+JP: オタク、大喜び。
+EN: The otakus rejoice.
+ES: Los otakus se regocijan.
+PT: Os otakus, radiantes.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@63 narracao alinh=seq
+JP: フェアリーさん、高笑いが似合いすぎである。
+EN: That loud laughter is a good fit for fairy-san.
+ES: Esa risa fuerte le queda bien a fairy-san.
+PT: A risada estrondosa combina demais com a fairy-san.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@64 fala id=15717 locutor=オタク１ alinh=id
+JP: 日本人だったのか！
+EN: Otaku 1「So she was Japanese!」
+ES: 「Así que era japonesa!」
+PT: Ela é japonesa!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@66 fala id=15211 locutor=fairy alinh=id
+JP: 応とも！
+EN: Fairy「Yes, of course!」
+ES: 「Sí, claro!」
+PT: Isso mesmo!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@67 fala id=15718 locutor=オタク１ alinh=id
+JP: 美人だ！
+EN: Otaku 1「She's a beauty!」
+ES: 「Es una belleza!」
+PT: É bonita!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 fala id=15212 locutor=fairy alinh=id
+JP: わはは！　そうだろう！　そうだろう！
+EN: Fairy「Hahaha! That's right! That's right!」
+ES: 「Jajaja! Así es! Así es!」
+PT: Hahaha! Não é? Não é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 fala id=15727 locutor=オタク２ alinh=id
+JP: fairyたんってロリじゃなかったのかよ！？　裏切られた！
+EN: Otaku 2「fairy-tan wasn't a loli!? This is a betrayal!」
+ES: 「fairy-tan no era una loli!? Esto es una traición!」
+PT: A fairy-tan não era loli!? Fui traído!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@72 fala id=15213 locutor=fairy alinh=id
+JP: ……おい、いま言ったやつ、ちょっと前出てこい
+EN: Fairy「...Hey, whoever that just said that, step out and face＿me.」
+PT: ......Ei, você que falou isso agora, vem cá na frente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=15728 locutor=オタク２ alinh=id
+JP: ババア無理すんな
+EN: Otaku 2「Don't overdo it, old hag.」
+ES: 「No te pases, vieja.」
+PT: Para de forçar, tia.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 fala id=15214 locutor=fairy alinh=id
+JP: ｛130：あ゛あ゛！？｝
+EN: Fairy「｛130：Whaaaat?!?!｝」
+ES: 「｛130：Qué?!?!｝」
+PT: Quêêê!?
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@80 narracao alinh=seq
+JP: 容赦なく鉄拳制裁を加えるフェアリーお姉さん。
+EN: And fairy-san delivered an iron fist without mercy.
+ES: Y fairy-san lanzó un puñetazo de hierro sin piedad.
+PT: A fairy-oneesan aplica sem dó a punição com os punhos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 narracao alinh=seq
+JP: 豪快な人だ。
+EN: Such a forceful person.
+ES: Qué persona tan violenta.
+PT: Que pessoa expansiva.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=15215 locutor=fairy alinh=id
+JP: ここの店長はわたしの知り合いでな、この勝負を盛り上げるために格ゲーコーナーを一時貸し切りにしてある。どうか了解して欲しい
+EN: Fairy「The manager here is an acquaintance of mine. To＿hype this match up, I have reserved the fighting＿game corner for a short time. Please understand.」
+PT: O gerente daqui é meu conhecido; para animar este duelo, reservei por um tempo a seção de jogos de luta. Peço a compreensão de vocês.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@87 narracao alinh=seq
+JP: 見れば、シスカリの筐体一つを残し、他のゲーム筐体は隅に寄せられている。
+EN: Looking closer at the layout, there's only one Siscaly＿arcade machine left, the other games were＿relocated.
+PT: Olhando bem, tirando uma máquina de Siscaly, as outras foram encostadas nos cantos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@88 narracao alinh=seq
+JP: 照明も調整されていて、ちょっとした簡易ステージのようになっている。
+EN: The lighting has also been adjusted. It's practically＿a simple stage for events now.
+PT: Até a iluminação foi ajustada; parece um pequeno palco improvisado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@89 narracao alinh=seq
+JP: これは目立つ。
+EN: This is certainly standing out.
+ES: Ciertamente esto resalta.
+PT: Isso chama atenção.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@90 narracao alinh=seq
+JP: フェアリーさん、どうやらお祭り好きな性分らしい。
+EN: fairy-san seems to be the type who enjoys the＿commotion.
+PT: Pelo jeito, a fairy-san gosta de uma festa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 fala id=15216 locutor=fairy alinh=id
+JP: 相手も世界大会出場の経験を持つゲーマーらしいからな。いい勝負を見せることができるはずだ。期待してくれ
+EN: Fairy「My opponent seems to be a gamer with＿world-tournament experience as well. It'll be a＿match worth watching. Look forward to it.」
+PT: Parece que a adversária também já participou de um mundial. Deve dar pra mostrar um bom duelo. Podem esperar!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 fala id=15719 locutor=オタク１ alinh=id
+JP: ｛120：おお――っ！｝
+EN: Otaku 1「｛120：Whoaa--!｝」
+ES: 「｛120：Whoaa--!｝」
+PT: Ooh——!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@98 fala id=15729 locutor=オタク２ alinh=id
+JP: おお――っ！
+EN: Otaku 2「Whoa--!」
+ES: 「Whoa--!」
+PT: Ooh——!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@104 fala id=15217 locutor=fairy alinh=id
+JP: さて、そろそろいい時間だ。対戦相手に入場してもらおう
+EN: Fairy「Well then, it's about time to get things started. Let＿us have the opponent come forth.」
+PT: Bem, já está na hora. Vamos chamar a adversária.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@106 fala id=15218 locutor=fairy alinh=id
+JP: さあ！　出てくるがいい！　松戸ブラックキャット！
+EN: Fairy「Now! Show yourself! Matsudo Black Cat!」
+ES: 「Ahora! Muéstrate! Matsudo Black Cat!」
+PT: Vamos! Apareça! Matsudo Black Cat!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@118 narracao alinh=seq
+JP: 照明が落ちた。
+EN: The lights turned off.
+ES: Las luces se apagaron.
+PT: As luzes se apagaram.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@119 narracao alinh=seq
+JP: そして――――
+EN: Then...
+ES: Entonces...
+PT: E então——
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@132 narracao alinh=seq
+JP: 聖天使が降臨した。
+EN: The holy angel descended.
+ES: El santo ángel descendió.
+PT: o anjo sagrado desceu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@133 fala id=15601 locutor=京介 alinh=id
+JP: ………………
+EN: Kyousuke「......」
+ES: 「......」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@134 fala id=15219 locutor=fairy alinh=id
+JP: ………………
+EN: Fairy「......」
+ES: 「......」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@135 fala id=15720 locutor=オタク１ alinh=id
+JP: ………………
+EN: Otaku 1「......」
+ES: 「......」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@136 fala id=15730 locutor=オタク２ alinh=id
+JP: ………………
+EN: Otaku 2「......」
+ES: 「......」
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@137 narracao alinh=seq
+JP: その場の全員が唖然と目を見開いた。
+EN: Everyone widened their eyes in mute amazement.
+ES: Todos abrieron sus ojos en muda sorpresa.
+PT: Todo mundo ali ficou de olhos arregalados, pasmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@138 fala id=15602 locutor=京介 alinh=id
+JP: ……な、なんだ……アレは……
+EN: Kyousuke「...W-What... that's...」
+ES: 「...Q-Qué... eso es...」
+PT: ......O-o que... é aquilo...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@142 fala id=15488 locutor=黒猫 alinh=id
+JP: ……フッ
+EN: Kuroneko「...Hmph.」
+ES: 「...Hmph.」
+PT: ......Hmph.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@143 fala id=15489 locutor=黒猫 alinh=id
+JP: お待たせしたわね“fairy”。私は『松戸ブラックキャット』……いえ、違うわね
+EN: Kuroneko「I must've kept you waiting, "fairy". I am "Matsudo＿Black Cat"... No, not anymore.」
+PT: Desculpe a demora, "fairy". Eu sou a "Matsudo Black Cat"... não, não é isso.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@144 fala id=15490 locutor=黒猫 alinh=id
+JP: いまの私は――
+EN: Kuroneko「I'm now known as--」
+ES: 「Ahora me conocen como--」
+PT: Agora eu sou—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote H (travessão duplo; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@145 fala id=15491 locutor=神猫 alinh=id
+JP: 聖天使“神猫”よ
+EN: Kamineko「The Holy Angel "Kamineko".」
+ES: 「El Santo Ángel "Kamineko".」
+PT: o anjo sagrado "Kamineko".
+NT: 神猫 = 'Kamineko' (gato divino), nova persona da Kuroneko (cf. 闇猫 'Yamineko'). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@147 narracao alinh=seq
+JP: ――黒猫がぶっ壊れた。
+EN: ...Kuroneko's beyond all hope.
+ES: ...Kuroneko está más allá de toda esperanza.
+PT: —A Kuroneko pifou de vez.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote H (travessão duplo; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@150 fala id=15721 locutor=オタク１ alinh=id
+JP: おいあれ……やばくね？
+EN: Otaku 1「Hey, that girl... Isn't that bad?」
+ES: 「Oye, esa chica... Acaso no está mal?」
+PT: Ei, aquilo... não é perigoso?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@151 fala id=15731 locutor=オタク２ alinh=id
+JP: やばいって
+EN: Otaku 2「Really bad.」
+ES: 「Realmente mal.」
+PT: É perigoso, sim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@152 fala id=15220 locutor=fairy alinh=id
+JP: …………わたしが離れている間に、日本はいったいどうなってしまったんだ
+EN: Fairy「...What has happened to Japan while I was away?」
+ES: 「...Qué ha pasado con Japón mientras estaba fuera?」
+PT: ............O que aconteceu com o Japão enquanto eu estive fora?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@153 narracao alinh=seq
+JP: さすがのフェアリーさんも愕然としている。
+EN: As expected, even fairy-san is shocked.
+ES: Como era de esperarse, hasta fairy-san está en shock.
+PT: Até a fairy-san está atônita.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@154 narracao alinh=seq
+JP: 全力でドン引き中のギャラリーたちだったが……空気を読まず、聖天使様はおっしゃった。
+EN: Facing the audience full of people trying to making＿sense of the situation... ignoring their confusion, the＿Holy Angel spoke.
+PT: A plateia recuava com todas as forças... mas, sem ler o clima, o anjo sagrado disse:
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@155 fala id=15492 locutor=神猫 alinh=id
+JP: さぁ、始めましょう、運命の闘いを。――いまの私は、神様にだって勝利してみせる
+EN: Kamineko「Now then, let the battle of destiny begin... In this＿form, I will show you that I can win even against＿God.」
+PT: Vamos começar a batalha do destino. —Agora eu venço até um deus.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@156 fala id=15221 locutor=fairy alinh=id
+JP: ……いかん、勝てそうにない
+EN: Fairy「...This is bad, I don't think I can win this.」
+ES: 「...Esto es malo, no creo que pueda ganar esto.」
+PT: ......Não dá, acho que não vou ganhar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

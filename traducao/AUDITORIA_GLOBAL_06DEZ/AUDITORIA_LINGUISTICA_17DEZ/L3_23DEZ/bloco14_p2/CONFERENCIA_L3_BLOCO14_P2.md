@@ -1,6 +1,6 @@
 # L3, bloco 14, parte 2: Cenários das irmãs da Kuroneko (`_IYAM_0006A` a `_LTAM_0000A`) — 24/12/2026
 
-**Estado: SOMENTE LEITURA. 19 propostas (L3-1068 a L3-1086) aguardando aprovação; nada aplicado às cenas.**
+**Estado: 19 propostas (L3-1068 a L3-1086) APROVADAS (autonomia editorial; L3-1070, L3-1071, L3-1076 e L3-1077 com ajuste) e APLICADAS ao fonte em 24/12 (item `L3_B14_P2`, `--sem-obj`; 0 recusadas). OBJ em memória pendente na etapa local.** Bloco 14: partes 1 e 2 aplicadas (25 + 19 = 44 unidades); parte 3 a ler.
 
 * Cobertura: 268 falas L3 (MAPA_L3) + 5 títulos + 4 avisos = 277 registros. Cenas: 0006A 61, 0007B 14, 0007E 41, 0008E 87, LTAM_0000A 65. O `COBERTURA_L3_BLOCO14_P2.tsv` tem 297 linhas: os 277 registros e mais 20 excluídas (9 reservadas canônicas + 11 T-5). Bate com o pedido.
 * **Alcance real da leitura:** das 268 falas, 47 estão no `revisao_humana/` e foram só identificadas pelo script; o texto delas não foi exibido nem avaliado (na cobertura, linhas "SEPARADA"). As outras 221 foram lidas contra JP, EN e ES (onde há), sem o contexto das linhas mascaradas. Das 11 T-5, 2 também estão no `revisao_humana/` e não foram exibidas; as outras 9 apareceram na extração só como contexto, sem reavaliação.
@@ -12,19 +12,21 @@
 * Pontuação: reticências, travessões e sinal final comparados por script; nenhuma proposta muda a pontuação do L5.
 * Títulos: os 5 são iguais no `envpsp.tsv` (`_IYAM_0006A` 6081; `_IYAM_0007B` 6085; `_IYAM_0007E` 6089; `_IYAM_0008E` 6093; `_LTAM_0000A` 6097). O de `_IYAM_0007E` está no `revisao_humana/` e foi só comparado por script.
 * Avisos: os 4 (`_IYAM_0007B`@116 e @118; `_IYAM_0008E`@160 e @162) citam os nomes de opção iguais aos do `envpsp.tsv` (tokens 4474 e 4478). Sem erro objetivo, intocados.
-* Layout: cada proposta medida com `construir.layout` (1 caixa, como o PT vigente; até 3 linhas; até 480 u; maior: 480). O medidor reproduziu 25 dos None valores registrados na parte 1 do bloco 14.
-* Não foram rodados o aplicador nem os testes da nuvem (rodada de leitura).
+* Layout: cada proposta medida com `construir.layout` (1 caixa, como o PT vigente; até 3 linhas; até 480 u; maior: 480). O medidor reproduziu 25 dos 25 valores registrados na parte 1 do bloco 14.
+* Na rodada de leitura não foram rodados o aplicador nem os testes da nuvem. Os 6 testes da nuvem e a conferência das cenas foram rodados na aplicação, antes do commit.
 
 ## Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local)
 
 Nenhum item novo.
 
-## Pontos para decidir
+## Pontos decididos na aprovação
 
-* **L3-1070 e L3-1071 ("caso grave"):** pergunta e resposta; decidir juntas.
-* **L3-1076 e L3-1077 ("eu" de outra vida):** mesmo critério; decidir juntas. Na L3-1076 as aspas passam de "eu" para "duas gerações atrás", como no JP.
-* **L3-1084 e L3-1085 (`_LTAM_0000A`):** repetem o texto da abertura do Disco 2 (`_AKYO_0000A`@908 e @911); decidir juntas.
-* **L3-1078 e L3-1079:** ficam ao lado de uma linha do `revisao_humana/` (`_IYAM_0008E`@38), que não foi lida. As correções são só de pessoa verbal e de frase truncada; se preferir, passe-as para a revisão humana.
+* **L3-1068, L3-1069, L3-1072 a L3-1075 e L3-1078 a L3-1086:** as 15 aprovadas como propostas.
+* **L3-1070 e L3-1071 (やばい):** aprovadas juntas, com ajuste: o sentido está certo, mas "caso grave" soa artificial na fala. Os textos aplicados estão nas próprias propostas, abaixo.
+* **L3-1076 e L3-1077 ("eu" de outra vida):** aprovadas juntas, com ajuste: "o meu eu de..." mantém a voz do "eu" de outra vida e evita "a eu". Na L3-1076 as aspas passam de "eu" para "duas gerações atrás", como no JP. Os textos aplicados estão nas próprias propostas, abaixo.
+* **L3-1084 e L3-1085 (`_LTAM_0000A`):** repetem o texto da abertura do Disco 2 (`_AKYO_0000A`@908 e @911); aprovadas juntas.
+* **L3-1078 e L3-1079:** ficam ao lado de uma linha do `revisao_humana/` (`_IYAM_0008E`@38), que não foi lida. As correções são só de pessoa verbal e de frase truncada; aprovadas.
+* **Separadas para revisão humana (10) e as 59 linhas do `revisao_humana/`:** intocadas nesta aplicação; ficam para a auditoria `RH_B14`.
 
 ## Lidos e mantidos de propósito
 
@@ -68,6 +70,7 @@ Nenhum item novo.
 - ES: 「Oye, esa chica... Acaso no está mal?」
 - Atual: Ei, aquilo... não é perigoso?
 - Proposta: **Ei, aquilo... não é caso grave?**
+- **Aplicado com ajuste (decisão editorial de 24/12): "Ei, aquilo... é grave, não é?"** Layout: 1 cx; 1 lin; 254. Motivo do ajuste: "caso grave" soa artificial na fala. O layout e o motivo abaixo são os da proposta original.
 - Layout: 1>1 cx; 1 lin; 279
 - Motivo: やばくね？ é o espanto com o estado da Kuroneko fantasiada (EN "Isn't that bad?"). "Perigoso" é o sentido literal e sugere risco para a plateia. "Grave" já traduz やばい em `_IYAM_0000A`@121. Par com L3-1071.
 
@@ -78,6 +81,7 @@ Nenhum item novo.
 - ES: 「Realmente mal.」
 - Atual: É perigoso, sim.
 - Proposta: **É caso grave, sim.**
+- **Aplicado com ajuste (decisão editorial de 24/12): "É grave, sim."** Layout: 1 cx; 1 lin; 130. Motivo do ajuste: retoma a palavra da L3-1070. O layout e o motivo abaixo são os da proposta original.
 - Layout: 1>1 cx; 1 lin; 176
 - Motivo: Réplica à @150: retoma a mesma palavra. Par com L3-1070.
 
@@ -132,6 +136,7 @@ Nenhum item novo.
 - EN: Kuroneko「Very well. I am not writing, but reading what my original self has written.」
 - Atual: Muito bem. Não estava escrevendo. —Estava relendo o que a "eu" de duas gerações atrás escreveu.
 - Proposta: **Muito bem. Não estava escrevendo. —Estava relendo o que eu escrevi "duas gerações atrás".**
+- **Aplicado com ajuste (decisão editorial de 24/12): `Muito bem. Não estava escrevendo. —Estava relendo o que o meu eu de "duas gerações atrás" escreveu.`** Layout: 1 cx; 3 lin; 337. Motivo do ajuste: "o meu eu de..." mantém a voz do "eu" de outra vida e evita "a eu". O layout e o motivo abaixo são os da proposta original.
 - Layout: 1>1 cx; 2 lin; 436 | Muito bem. Não estava escrevendo. —Estava / relendo o que eu escrevi "duas gerações atrás".
 - Motivo: "A 'eu' de duas gerações atrás" põe artigo em "eu", o mesmo problema de L3-71 e L3-157, aprovadas. No JP, as aspas estão em “先々代”, não em 私. A ideia de que é ela mesma em outra vida fica. Par com L3-1077.
 
@@ -141,6 +146,7 @@ Nenhum item novo.
 - EN: The book of destiny my former self has written for the coming world.
 - Atual: O livro do destino que a eu de antigamente escreveu para a vida seguinte.
 - Proposta: **O livro do destino que eu escrevi, antigamente, para a vida seguinte.**
+- **Aplicado com ajuste (decisão editorial de 24/12): "O livro do destino que o meu eu de outrora escreveu para a vida seguinte."** Layout: 1 cx; 2 lin; 472. Motivo do ajuste: o mesmo da L3-1076. O layout e o motivo abaixo são os da proposta original.
 - Layout: 1>1 cx; 2 lin; 420 | O livro do destino que eu escrevi, antigamente, / para a vida seguinte.
 - Motivo: "A eu de antigamente" não é português (critério de L3-71, L3-157 e L3-477, aprovadas). "Antigamente" já traduz かつての em `FAYA_0120E`@84 e `_DSAO_0021A`@42. Par com L3-1076.
 
