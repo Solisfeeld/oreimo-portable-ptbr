@@ -1,6 +1,6 @@
 # L3, bloco 14, parte 3: Cenários das irmãs da Kuroneko (`_LTAM_0001A` a `_LTAM_0003A`) — 24/12/2026
 
-**Estado: SOMENTE LEITURA. 21 propostas (L3-1087 a L3-1107) aguardando aprovação; nada aplicado às cenas.** Com esta parte, a leitura do bloco 14 está completa.
+**Estado: 21 propostas (L3-1087 a L3-1107) APROVADAS (autonomia editorial, sem ajuste) e APLICADAS ao fonte em 24/12 (item `L3_B14_P3`, `--sem-obj`; 0 recusadas). OBJ em memória pendente na etapa local.** BLOCO 14 ENCERRADO NO FONTE (25 + 19 + 21 = 65 unidades).
 
 * Cobertura: 345 falas L3 (MAPA_L3) + 3 títulos + 2 avisos = 350 registros. Cenas: 0001A 121, 0002A 154, 0003A 70. O `COBERTURA_L3_BLOCO14_P3.tsv` tem 418 linhas: os 350 registros e mais 68 excluídas (67 reservadas canônicas + 2 T-5, com 1 sobreposição). Bate com o pedido.
 * **Alcance real da leitura:** das 345 falas, 47 (todas de `_LTAM_0002A`) estão no `revisao_humana/` e foram só identificadas pelo script; o texto delas não foi avaliado (na cobertura, linhas "SEPARADA"). As outras 298 foram lidas contra JP, EN e ES (onde há), sem o contexto das linhas mascaradas. Ao conferir o formato do `revisao_humana/_LTAM_0001A.tsv`, o começo do arquivo (4 linhas de dados: @1, @65, @71 e @72, com o contexto vizinho) apareceu na saída; nada disso foi avaliado nem usado.
@@ -13,17 +13,21 @@
 * Títulos: os 3 são iguais no `envpsp.tsv` (`_LTAM_0001A` 6101; `_LTAM_0002A` 6105; `_LTAM_0003A` 6109). Os de `_LTAM_0001A` e `_LTAM_0003A` estão no `revisao_humana/` e foram só comparados por script. Sobre o de `_LTAM_0002A`, ver a fila humana.
 * Avisos: os 2 (`_LTAM_0003A`@364 e @366) citam os nomes de opção iguais aos do `envpsp.tsv` (tokens 4474 e 4478). Sem erro objetivo, intocados.
 * Layout: cada proposta medida com `construir.layout` (1 caixa, como o PT vigente; até 3 linhas; até 480 u; maior: 462). O medidor reproduziu 19 dos 19 valores registrados na parte 2 do bloco 14.
-* Não foram rodados o aplicador nem os testes da nuvem (rodada de leitura).
+* Na rodada de leitura não foram rodados o aplicador nem os testes da nuvem. Os 6 testes da nuvem e a conferência das cenas foram rodados na aplicação, antes do commit.
 
 ## Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local)
 
-* **Título `_LTAM_0002A`@1, "Amiga da Tamaki" (token 6105 do `envpsp.tsv`):** possível erro de gênero. 珠希と仲良し não diz quem é amigo da Tamaki (EN "Getting Along With Tamaki", ES "Llevándonos Bien Con Tamaki"), e "Amiga" exclui o Kyousuke, que passa a maior parte da cena brincando com ela (a Kirino sai na @165). Sem proposta e sem edição; se for mudado, a cena e o `envpsp.tsv` mudam juntos.
+* **Título `_LTAM_0002A`@1, "Amiga da Tamaki" (token 6105 do `envpsp.tsv`):** possível erro de gênero. 珠希と仲良し não diz quem é amigo da Tamaki (EN "Getting Along With Tamaki", ES "Llevándonos Bien Con Tamaki"), e "Amiga" exclui o Kyousuke, que passa a maior parte da cena brincando com ela (a Kirino sai na @165). Sem proposta e sem edição; registrado na Issue #2. Se for mudado, a cena e o `envpsp.tsv` mudam juntos.
 
-## Pontos para decidir
+## Pontos decididos na aprovação
 
-* **L3-1103 e L3-1104 (`_LTAM_0003A`@241 e @245):** papel da Hinata na brincadeira e a reação dela; decidir juntas.
-* **L3-1091, L3-1100 e L3-1101:** ficam perto de linhas do `revisao_humana/` que não foram avaliadas. As correções são só de interjeição e de termo omitido; se preferir, passe-as para a revisão humana.
-* **L3-1087 ("Como é que é?"):** é a mais discutível; recupera o tom, não corrige um erro de português.
+* **L3-1087 a L3-1107:** as 21 aprovadas como propostas.
+* **L3-1087 ("Como é que é?"):** aprovada; あ゛？ é ameaça, não dúvida (as veias saltam na @251).
+* **L3-1090:** aprovada; segue o `GLOSSARIO.md` (邪気眼厨二病女 = "pirada do olho maligno, chuuni").
+* **L3-1103 e L3-1104 (`_LTAM_0003A`@241 e @245):** aprovadas juntas; おねぇちゃん é a Hinata, "Onee-chan", em paralelo com "A Nee-sama é o bebê!".
+* **L3-1091, L3-1100 e L3-1101:** aprovadas; não estão no `revisao_humana/` e corrigem só interjeição e termo omitido.
+* **Título `_LTAM_0002A`@1 (token 6105):** registrado na Issue #2; não editado.
+* **Separadas para revisão humana (28) e as 117 linhas do `revisao_humana/`:** intocadas nesta aplicação; ficam para a auditoria `RH_B14`.
 
 ## Lidos e mantidos de propósito
 
