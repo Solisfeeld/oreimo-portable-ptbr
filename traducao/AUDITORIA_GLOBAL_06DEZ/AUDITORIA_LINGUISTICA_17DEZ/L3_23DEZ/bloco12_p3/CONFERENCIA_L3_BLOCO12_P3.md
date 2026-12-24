@@ -1,6 +1,6 @@
 # L3, bloco 12, parte 3: rota Kanako (`_KIFK_0010A` a `_KIFK_0016A`) — 24/12/2026
 
-**Estado: 17 propostas (L3-952 a L3-968) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas.** Com esta parte, a leitura do bloco 12 está completa.
+**Estado: 17 propostas (L3-952 a L3-968) APROVADAS (autonomia editorial, sem ajuste) e APLICADAS ao fonte em 24/12 (item `L3_B12_P3`, `--sem-obj`; 0 recusadas). OBJ em memória pendente na etapa local.** Bloco 12 encerrado no fonte: 12 + 27 + 17 = 56 unidades.
 
 * Cobertura: 324 falas L3 (MAPA_L3) + 7 títulos = 331 registros. Cenas: 0010A 28, 0011A 40, 0012A 75, 0013A 34, 0014A 52, 0015A 46, 0016A 49. O `COBERTURA_L3_BLOCO12_P3.tsv` tem 336 linhas: os 331 registros e mais 5 "EXCLUÍDA" (T-5). Não há avisos de interface. Bate com o pedido.
 * **Alcance real da leitura:** das 324 falas, 105 estão no `revisao_humana/` e foram só identificadas pelo script; o texto delas não foi exibido nem avaliado (na cobertura, linhas "SEPARADA"). As outras 219 foram lidas contra JP, EN e ES (onde há), sem o contexto das linhas mascaradas. O texto das T-5 também não foi exibido. Em `_KIFK_0013A` só 5 falas curtas eram elegíveis.
@@ -14,12 +14,14 @@
 * Títulos: os 7 são iguais no `envpsp.tsv` (`_KIFK_0010A` 5813; `_KIFK_0011A` 5817; `_KIFK_0012A` 5821; `_KIFK_0013A` 5825; `_KIFK_0014A` 5829; `_KIFK_0015A` 5833; `_KIFK_0016A` 5837); nenhuma proposta. O `_KIFK_0013A`@1 está no `revisao_humana/` e foi só comparado por script.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item novo.
 * Layout: cada proposta medida com `construir.layout` (mesmo número de caixas do PT vigente, até 3 linhas, até 480 u; maior: 480). O medidor reproduziu 27 dos 27 valores registrados na parte 2.
-* Não foram rodados o aplicador nem os testes da nuvem (rodada somente leitura).
+* Na rodada de leitura não foram rodados o aplicador nem os testes da nuvem. Os 6 testes da nuvem e a conferência das cenas foram rodados na aplicação, antes do commit.
 
-## Pontos para decidir
+## Pontos decididos na aprovação
 
-* **L3-952 ("pelos pais"):** 親 não tem possessivo no JP. O EN lê "my parents"; "pais dos outros" era interpretação do PT. A proposta deixa em aberto de quem são os pais.
-* **L3-964:** sincroniza a lembrança com a L3-938, já aplicada. Se for recusada, a mesma fala fica com dois textos no jogo.
+* **L3-952 ("pelos pais"):** 親 não tem possessivo no JP. O EN lê "my parents"; "pais dos outros" era interpretação do PT. A proposta deixa em aberto de quem são os pais. Aprovada.
+* **L3-964:** sincroniza a lembrança com a L3-938, já aplicada. Aprovada; aspas literais preservadas, sem escape CSV na entrada.
+* **L3-967:** aprovada com 480 u, no limite.
+* **Separadas para revisão humana (32) e as 107 linhas do `revisao_humana/`:** intocadas nesta aplicação; ficam para a auditoria `RH_B12`.
 
 ## Lidos e mantidos de propósito
 
