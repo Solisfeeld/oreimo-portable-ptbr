@@ -1,28 +1,30 @@
 # L3, bloco 14, parte 1: Cenários das irmãs da Kuroneko (`_IYAM_0000A` a `_IYAM_0005A`) — 24/12/2026
 
-**Estado: SOMENTE LEITURA. 23 propostas (L3-1043 a L3-1065) aguardando aprovação; nada aplicado às cenas.**
+**Estado: 25 unidades (L3-1043 a L3-1067) APROVADAS (autonomia editorial) e APLICADAS ao fonte em 24/12 (item `L3_B14_P1`, `--sem-obj`; 0 recusadas): as 23 propostas da leitura, sem ajuste, e 2 acréscimos de consistência. OBJ em memória pendente na etapa local.** Partes 2 e 3 do bloco 14 a ler.
 
 * Cobertura: 306 falas L3 (MAPA_L3) + 6 títulos = 312 registros. Cenas: 0000A 77, 0001A 22, 0002A 75, 0003T 40, 0004A 15, 0005A 77. O `COBERTURA_L3_BLOCO14_P1.tsv` tem 325 linhas: os 312 registros e mais 13 T-5 excluídas. Bate com o pedido.
 * **Alcance real da leitura:** das 306 falas, 43 estão no `revisao_humana/` e foram só identificadas pelo script; o texto delas não foi exibido nem avaliado (na cobertura, linhas "SEPARADA"). As outras 263 foram lidas contra JP, EN e ES (onde há), sem o contexto das linhas mascaradas. Das 13 T-5, 5 também estão no `revisao_humana/` e não foram exibidas; as outras 8 apareceram na extração só como contexto, sem reavaliação.
 * **Divergência de contagem das reservadas:** o `MAPA_L3.tsv` conta 0, mas os arquivos `traducao/disco2/revisao_humana/` destas cenas listam 49 unidades (0 + 0 + 1 + 18 + 9 + 21): 1 título (`_IYAM_0004A`@1), 5 T-5 (`_IYAM_0002A`@93; `_IYAM_0004A`@23; `_IYAM_0005A`@172, @199, @219) e 43 falas L3. Nenhuma recebeu proposta.
 * T-5, intocadas (13): `_IYAM_0000A` @92; `_IYAM_0002A` @27, @85, @93, @97, @112; `_IYAM_0004A` @18, @23, @33; `_IYAM_0005A` @67, @172, @199, @219.
 * Separadas por critério desta leitura, sem proposta (9), falas vizinhas do `revisao_humana/` ou do mesmo trecho pessoal entre a Kuroneko e o Kyousuke: `_IYAM_0002A` @94; `_IYAM_0003T` @67, @91; `_IYAM_0005A` @92, @203, @260, @261, @269, @274.
-* Propostas: 23 (0 graves, 10 médias, 13 leves): 0000A 6, 0001A 3, 0002A 8, 0003T 1, 0004A 1, 0005A 4. `ST: rev1` preservado.
+* Propostas da leitura: 23 (0 graves, 10 médias, 13 leves): 0000A 6, 0001A 3, 0002A 8, 0003T 1, 0004A 1, 0005A 4. `ST: rev1` preservado.
 * Pontuação: reticências, travessões, aspas e sinal final comparados por script; nenhuma proposta muda a pontuação do L5.
 * Títulos: os 6 são iguais no `envpsp.tsv` (`_IYAM_0000A` 6057; `_IYAM_0001A` 6061; `_IYAM_0002A` 6065; `_IYAM_0003T` 6069; `_IYAM_0004A` 6073; `_IYAM_0005A` 6077). O de `_IYAM_0004A` está no `revisao_humana/` e foi só comparado por script.
 * Layout: cada proposta medida com `construir.layout` (mesmo número de caixas do PT vigente, até 2 linhas, até 480 u; maior: 473). O medidor reproduziu 33 dos 33 valores registrados na parte 3 do bloco 13.
-* Não foram rodados o aplicador nem os testes da nuvem (rodada de leitura).
+* Na rodada de leitura não foram rodados o aplicador nem os testes da nuvem. Os 6 testes da nuvem e a conferência das cenas foram rodados na aplicação, antes do commit.
 
 ## Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local)
 
 Nenhum item novo.
 
-## Pontos para decidir
+## Pontos decididos na aprovação
 
-* **L3-1044, L3-1053, L3-1054 e L3-1061 (risadas):** são a mesma regra do `GLOSSARIO.md` §1b (risada conforme o JP). Convém decidir juntas.
-* **L3-1049 e L3-1050:** `_CKUR_0008A`@156, de bloco já concluído, junta as duas frases e tem as mesmas formas. Se forem aprovadas, vale levar a correção para lá.
-* **L3-1056 ("máquina"):** o JP corta a frase antes do substantivo. "Máquina" vem do contexto (`@91`, 他の機械) e do EN ("That thing").
-* **L3-1064 (`_IYAM_0005A`@216):** fica perto de linhas do `revisao_humana/` (`@219` e `@220`). Propus porque o erro é só de resposta ao chamado; se preferir, passe para a revisão humana.
+* **L3-1043 a L3-1065:** as 23 aprovadas integralmente, como propostas.
+* **L3-1044, L3-1053, L3-1054 e L3-1061 (risadas):** aprovadas juntas, conforme o JP (`GLOSSARIO.md` §1b). `_KIFK_0014A`@49, o mesmo ククク da L3-1044, entrou como L3-1067.
+* **L3-1049 e L3-1050:** aprovadas; a mesma correção foi para `_CKUR_0008A`@156, como L3-1066.
+* **L3-1056 ("máquina"):** aprovada. O JP corta a frase antes do substantivo; "máquina" vem do contexto (`@91`, 他の機械) e do EN ("That thing").
+* **L3-1064 ("O-oi."):** aprovada.
+* **Separadas para revisão humana (9) e as 49 linhas do `revisao_humana/`:** intocadas nesta aplicação; ficam para a auditoria `RH_B14`.
 
 ## Lidos e mantidos de propósito
 
@@ -36,7 +38,7 @@ Nenhum item novo.
 
 ## Fora do escopo, só registrado
 
-* ククク da Kuroneko também está como "Hehehe" em `_KIFK_0014A`@49 e `_IYAM_0008E`@108 (esta, de parte ainda não lida).
+* ククク da Kuroneko também estava como "Hehehe" em `_KIFK_0014A`@49 (corrigida aqui, L3-1067) e está em `_IYAM_0008E`@108 (de parte ainda não lida).
 
 ## Propostas
 
@@ -268,3 +270,26 @@ Nenhum item novo.
 - Proposta: **você sabe? O boato de que um gamer muito forte apareceu nesta cidade...**
 - Layout: 1>1 cx; 2 lin; 464 | você sabe? O boato de que um gamer muito forte / apareceu nesta cidade...
 - Motivo: 来ている = já está aqui (EN "has shown up around here"). "Está vindo" diz que ele ainda não chegou e contradiz a @61 de `_IYAM_0001A`, em que ele já anda pela região.
+
+## Acréscimos de consistência (aprovados e aplicados junto)
+
+Falas de cenas do L3 já lidas, fora das T-5, das reservadas e do `revisao_humana/`. O `COBERTURA_L3_BLOCO14_P1.tsv` registra a leitura e não mudou.
+
+**L3-1066** · LEVE · `_CKUR_0008A`@156 · narração (Kyousuke)
+
+- JP: シスカリの世界大会ねえ。＿前に、黒猫が出場して負けちまったアレか。
+- EN: The Siscaly World Tournament. The one Kuroneko participated in and lost.
+- Atual: Mundial de Siscaly, é.＿Aquele em que a Kuroneko participou e perdeu.
+- Proposta: **Mundial de Siscaly, hein.＿Aquele de que a Kuroneko participou uma vez e perdeu.**
+- Layout: 1>1 cx; 3 lin; 410 | Mundial de Siscaly, hein. / Aquele de que a Kuroneko participou uma vez / e perdeu.
+- Motivo: Consistência com a L3-1049 e a L3-1050: a mesma narração, aqui numa só fala. "Hein" traz o ねえ pensativo; "participar de" corrige a regência, e "uma vez" traz o 前に. A quebra ＿ fica.
+
+**L3-1067** · MÉDIA · `_KIFK_0014A`@49 · 黒猫
+
+- JP: ……ククク
+- EN: Kuroneko「...Ku ku ku.」
+- ES: 「...Ku ku ku.」
+- Atual: ......Hehehe.
+- Proposta: **......Kukuku.**
+- Layout: 1>1 cx; 1 lin; 118
+- Motivo: Consistência com a L3-1044: ククク é a risada teatral da Kuroneko, "Kukuku" (EN e ES "Ku ku ku"); risada conforme o JP (`GLOSSARIO.md` §1b). A pontuação fica.

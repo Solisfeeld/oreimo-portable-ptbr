@@ -1,0 +1,622 @@
+# CENA _IYAM_0002A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 闇に降り立った猫
+EN: The Cat Which Descended to the Darkness
+ES: La Gata Que Descendió A La Oscuridad
+PT: A gata que desceu às trevas
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@13 narracao alinh=seq
+JP: 俺は駅前のゲーセンへとやってきた。
+EN: I arrived at the Game Center in front of the station.
+ES: Llegué a la sala de juegos frente a la estación.
+PT: Cheguei ao fliperama em frente à estação.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@14 narracao alinh=seq
+JP: 相変わらずやかましい場所である。
+EN: The place is as noisy as ever.
+ES: El lugar está tan ruidoso como siempre.
+PT: Barulhento como sempre.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@15 narracao alinh=seq
+JP: まずは黒猫がいそうな、格闘ゲームコーナーへ。
+EN: For starters, I'll check the fighting game corner＿where she's likely to be.
+PT: Primeiro, a seção de jogos de luta, onde a Kuroneko deve estar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=15711 locutor=オタク１ alinh=id
+JP: ｛125：おおっ！　ついに百人抜き達成！｝
+EN: Otaku 1「｛125：Whoaa! Finally, a 100-win streak!｝」
+ES: 「｛125：Wow! Por fin, una racha de 100 victorias!｝」
+PT: Oh! Finalmente, cem vitórias seguidas!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@28 fala id=15722 locutor=オタク２ alinh=id
+JP: むちゃくちゃ強いなあの《女：ひと》！　しかも美人だし……
+EN: Otaku 2「She's ridiculously strong! And a beauty too...」
+ES: 「Es increíblemente fuerte! Y también es hermosa...」
+PT: Que forte é aquela moça! E ainda é bonita...
+NT: 《女：ひと》 → 'moça'. | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@29 fala id=15547 locutor=京介 alinh=id
+JP: おっ
+EN: Kyousuke「Oh...」
+ES: 「Oh...」
+PT: Opa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@30 narracao alinh=seq
+JP: もしや黒猫か？
+EN: Could that be Kuroneko?
+ES: Podría ser Kuroneko?
+PT: Será a Kuroneko?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 narracao alinh=seq
+JP: 俺は人混みをかきわけて、百人抜きを達成したという女プレイヤーの顔を一目見ようと進み出た。
+EN: I made my way through the crowd, trying to catch＿a glimpse of this female gamer who achieved a＿100-win streak.
+PT: Abri caminho pela multidão pra ver de perto a cara da jogadora que conseguiu cem vitórias seguidas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 narracao alinh=seq
+JP: だが――
+EN: However...
+ES: Sin embargo...
+PT: Mas—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote H (travessão duplo; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@37 fala id=15548 locutor=京介 alinh=id
+JP: ……別人か
+EN: Kyousuke「...Not her.」
+ES: 「...No es ella.」
+PT: ......Outra pessoa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 narracao alinh=seq
+JP: 黒猫以外にも、あんなに強い女ゲーマーがいるんだな。
+EN: There seems to be female gamers who are as＿skilled as Kuroneko.
+PT: Além da Kuroneko, tem outras gamers tão fortes assim, hein.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@39 narracao alinh=seq
+JP: もしかしたらあの人が、瀬菜が言っていたスゴ腕ゲーマーなのかもしれない。
+EN: Maybe she's the one Sena was talking about.
+ES: Tal vez sea de la que hablaba Sena.
+PT: Talvez aquela seja a gamer fera de que a Sena falou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 narracao alinh=seq
+JP: まあ、いまは関係ないか。
+EN: Well, that's the least of my worries right now.
+ES: Bueno, esa es la menor de mis preocupaciones ahora mismo.
+PT: Bom, agora isso não importa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@56 fala id=15549 locutor=京介 alinh=id
+JP: ……いねぇな
+EN: Kyousuke「...Can't find her.」
+ES: 「...No la encuentro.」
+PT: ......Não tá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@57 narracao alinh=seq
+JP: この店にはいないのか――
+EN: Is she even in here?
+ES: Siquiera está aquí?
+PT: Será que não tá neste lugar—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote H (travessão duplo; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@58 narracao alinh=seq
+JP: 半ば諦めて、ダメ元で残されたメダルゲームコーナーを探しに行く。
+EN: In the midst of giving up and having no luck, I＿headed to the remaining medal game corner.
+PT: Meio desistindo, fui procurar na última seção que faltava, a de jogos de fichas, sem muita esperança.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@59 narracao alinh=seq
+JP: すると――
+EN: When I arrived...
+ES: Cuando llegué...
+PT: E então—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote H (travessão duplo; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@60 fala id=15230 locutor=？？？？ alinh=id
+JP: いけるわ！
+EN: ????「You're doing it!」
+ES: 「Lo estás logrando!」
+PT: Dá pra ganhar!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=15231 locutor=？？？？ alinh=id
+JP: 黒猫さん！　あなたは天才よ！　まさに闇に降り立った猫……！
+EN: ????「Kuroneko-san! You are a genius! Indeed, the cat＿that descended to darkness...!」
+PT: Kuroneko-san! Você é um gênio! É mesmo a gata que desceu às trevas...!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@62 narracao alinh=seq
+JP: ………………。
+EN: ...
+ES: ...
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@63 fala id=15550 locutor=京介 alinh=id
+JP: おいおい……あの声、聞き覚えがありすぎんぞ
+EN: Kyousuke「Whoa now... That voice sounds so familiar.」
+ES: 「Vaya ahora... Esa voz suena tan familiar.」
+PT: Ei, ei... essa voz eu conheço até demais.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@71 narracao alinh=seq
+JP: 慌てて近寄った俺が見たものは――
+EN: I approached the voice in a hurry and-
+ES: Me acerqué a la voz apresuradamente y-
+PT: Fui correndo até lá e vi—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote H (travessão duplo; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@76 narracao alinh=seq
+JP: 御覧のとおりの光景だった。
+EN: ...it was this very scene you see here.
+ES: ...era esta misma escena que ven aquí.
+PT: a cena que vocês estão vendo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 narracao alinh=seq
+JP: なぁ……どう思う、コレ？
+EN: Hey... What does one make of this?
+ES: Oye... Qué se supone que significa esto?
+PT: Diz aí... o que acha disto?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@78 fala id=15425 locutor=黒猫 alinh=id
+JP: ……っふ……この程度のことで驚かれてもらっては困るわね
+EN: Kuroneko「...Hmph... You shouldn't be surprised over something＿as trivial as this.」
+PT: ......Hmph... não me venha se surpreender com uma coisa dessas.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@79 fala id=15426 locutor=黒猫 alinh=id
+JP: ほら、またきたわ
+EN: Kuroneko「Look, here it comes again.」
+ES: 「Mira, aquí viene de nuevo.」
+PT: Veja, veio de novo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 fala id=15232 locutor=フェイト alinh=id
+JP: ｛200：キャ――――ッ①｝
+EN: Fate「｛200：Kyaaa!①｝」
+ES: 「｛200：Kyaaa!①｝」
+PT: Kyaaaa——①
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@86 fala id=15233 locutor=フェイト alinh=id
+JP: 素敵！　どうなってるのコレ！？　ただの目押しじゃないわよね！？
+EN: Fate「Beautiful! How did you do that?! It's not just＿targeting a winning sequence, right?!」
+PT: Maravilhoso! Como é que você faz isso!? Não é só pegar o tempo no olho, é!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@87 fala id=15427 locutor=黒猫 alinh=id
+JP: ……ふっふ……直感よ。闇の波動を感じ取っているの
+EN: Kuroneko「...Fufu... It's intuition. I am sensing the waves of＿darkness.」
+PT: ......Hmph... é intuição. Estou captando a onda das trevas.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@88 fala id=15234 locutor=フェイト alinh=id
+JP: よくわかんないけど、もうなんでもいいわ！　さすが黒猫さん！
+EN: Fate「I don't really understand but that doesn't matter!＿As expected of Kuroneko-san!」
+PT: Não entendi direito, mas tanto faz! Incrível, Kuroneko-san!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@89 fala id=15428 locutor=黒猫 alinh=id
+JP: いまの私は黒猫ではなく、闇猫よ。……間違えないで頂戴
+EN: Kuroneko「My current form is not known as Kuroneko, but＿Yamineko. Please don't be mistaken.」
+PT: Agora eu não sou Kuroneko, sou Yamineko. ......Não confunda.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@90 fala id=15235 locutor=フェイト alinh=id
+JP: はい闇猫さんね！　オーケーオーケー！
+EN: Fate「Yes, Yamineko-san, right? Okay, okay!」
+ES: 「Sí, Yamineko-san, verdad? Bien, bien!」
+PT: Tá, Yamineko-san! Ok, ok!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 fala id=15236 locutor=フェイト alinh=id
+JP: ねぇねぇ、他の機械でも同じことってできる？
+EN: Fate「Hey, so, can you do the same with the other＿machines too?」
+PT: Ei, ei, consegue fazer a mesma coisa nas outras máquinas?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@92 fala id=15429 locutor=黒猫 alinh=id
+JP: たやすいことよ
+EN: Kuroneko「A simple task.」
+ES: 「Una tarea simple.」
+PT: É fácil.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@93 fala id=15237 locutor=フェイト alinh=id
+JP: ｛150：素敵！　黒猫さん愛してる！｝
+EN: Fate「｛150：Impressive! I love you,＿Kuroneko-san!｝」
+PT: Incrível! Kuroneko-san, eu te amo!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@94 fala id=15430 locutor=黒猫 alinh=id
+JP: 気持ち悪いことを言わないで頂戴
+EN: Kuroneko「Please stop saying such disgusting things.」
+ES: 「Por favor deja de decir cosas tan repugnantes.」
+PT: Não diga coisas nojentas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 fala id=15238 locutor=フェイト alinh=id
+JP: クフフフ……じゅるっ！　この娘を上手く使えば、ボロもうけ確定じゃない！　勝った！　俺妹完！！
+EN: Fate「Kufufufu... *slurp*! If I can use this girl's skills, I'll＿definitely be riding the gravy train! Victory! The＿ending of Oreimo!」
+PT: Hehehehe... slurp! Usando bem essa menina, o lucro é garantido! Ganhei! OreImo — FIM!
+NT: 俺妹完 → 'OreImo — FIM!' (piada metalinguística). | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@96 fala id=15551 locutor=京介 alinh=id
+JP: なにやってんすか
+EN: Kyousuke「What are you doing?」
+ES: 「Qué estás haciendo?」
+PT: O que vocês tão fazendo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 fala id=15431 locutor=黒猫 alinh=id
+JP: ｛200：！？｝
+EN: Kuroneko「｛200：!?｝」
+ES: 「｛200：?!｝」
+PT: !?
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@98 fala id=15239 locutor=フェイト alinh=id
+JP: あ、あら、誰かと思えば京介くんじゃない。どうしたの？
+EN: Fate「O-Oh, I thought it was some random person but it's＿just Kyousuke-kun. What's up?」
+PT: A-ora, quem diria, o Kyousuke-kun. O que houve?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@99 narracao alinh=seq
+JP: ……えーと、知らないヤツもいるかもしれないから、一応説明しておこう。
+EN: ...Uh, there may be people who might not recognize＿her, so I'll explain.
+PT: ......Bom, pra quem não conhece, deixa eu explicar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 narracao alinh=seq
+JP: この金の亡者なお姉さんは、伊織《・Ｆ・：フェイト》刹那。
+EN: This money-monger of a woman is Iori Fate＿Setsuna.
+PT: Esta moça louca por dinheiro é a Iori Fate Setsuna.
+NT: 伊織《・Ｆ・：フェイト》刹那 → 'Iori Fate Setsuna'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@101 narracao alinh=seq
+JP: 色々あって無職となった、伝説のフリーターである。
+EN: Many things happened and she became＿unemployed, a Legendary Freeter, one who＿survives through part-time jobs.
+PT: Depois de muita coisa, ficou desempregada e virou uma verdadeira lenda dos bicos.
+NT: Claude: revisada e integrada 2026-11-04 | L17 (lote 3) aprovada pelo Mike e aplicada em 22/12
+ST: rev1
+
+@102 fala id=15552 locutor=京介 alinh=id
+JP: どうしたのじゃないっすよ。なにやってんですか、こんなところで
+EN: Kyousuke「What do you mean "what's up?" What are you＿doing in a place like this?」
+PT: Que "o que houve", nada. O que você tá fazendo num lugar desses?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@103 fala id=15240 locutor=フェイト alinh=id
+JP: 見て分からないの？　スロットよ！
+EN: Fate「Can't you tell by looking? I'm hitting the slots!」
+ES: 「No puedes verlo con solo mirar? Estoy jugando a＿las tragamonedas!」
+PT: Não tá vendo? Caça-níquel!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@104 fala id=15553 locutor=京介 alinh=id
+JP: 見ればわかります。そうじゃなくて、黒猫を抱き込んで、何を企んでるんですかって話です
+EN: Kyousuke「I can tell! I don't mean that, but about what you're＿scheming while embracing Kuroneko.」
+PT: Isso eu tô vendo. Não é isso: tô perguntando o que você tá tramando, aliciando a Kuroneko.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@105 fala id=15241 locutor=フェイト alinh=id
+JP: キミも見たでしょ？　いまの有り得ないスーパー目押しテクを！
+EN: Fate「You've seen it too, haven't you? That impossible＿Super Winning Sequence Technique!」
+PT: Você também viu, não viu? Essa técnica impossível de pegar o tempo no olho!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@106 fala id=15242 locutor=フェイト alinh=id
+JP: 彼女ならきっと攻略できるわ！　何人ものギャンブラーを破滅させたあの――
+EN: Fate「If it's her, she can easily conquer it! That thing＿which ruined so many gamblers, that-」
+PT: Ela, com certeza, consegue vencer! Aquela que arruinou tantos apostadores—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote H (travessão duplo; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@107 fala id=15554 locutor=京介 alinh=id
+JP: はいそこまで
+EN: Kyousuke「Okay stop right there.」
+ES: 「Bien, detente ahí.」
+PT: Tá, chega.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@108 fala id=15243 locutor=フェイト alinh=id
+JP: あん、もうなぁに？　いいところだったのに
+EN: Fate「Aw, what's with you? I was getting to the good＿part.」
+PT: Ah, que foi? Tava na melhor parte.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@109 fala id=15555 locutor=京介 alinh=id
+JP: 言わんでもなんとなくわかりましたから
+EN: Kyousuke「I get the gist of it, even if you don't say it.」
+ES: 「Entiendo la idea general, aunque no lo digas.」
+PT: Nem precisa dizer, já entendi mais ou menos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@110 fala id=15244 locutor=フェイト alinh=id
+JP: そう！　それなら話は早いわ！
+EN: Fate「Well! In that case, this discussion is simple!」
+ES: 「Bueno! En ese caso, esta discusión es simple!」
+PT: É? Então fica mais fácil!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@111 fala id=15245 locutor=フェイト alinh=id
+JP: そういうわけだから、我らの勝利を祈っていて頂戴
+EN: Fate「That's how it is, so please pray for our success.」
+ES: 「Así es la cosa, así que por favor reza por nuestro éxito.」
+PT: Então reze pela nossa vitória.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@112 fala id=15556 locutor=京介 alinh=id
+JP: ｛150：祈るかっ！｝
+EN: Kyousuke「｛150：Like hell I will!｝」
+ES: 「｛150：Ni de broma!｝」
+PT: Rezar coisa nenhuma!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@113 fala id=15557 locutor=京介 alinh=id
+JP: 黒猫を怪しい企みに巻き込まないでくださいよ
+EN: Kyousuke「Please don't involve Kuroneko in your shady＿scheme.」
+PT: Não envolve a Kuroneko em tramoia suspeita.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@114 fala id=15246 locutor=フェイト alinh=id
+JP: 怪しい企みじゃありません～
+EN: Fate「But it's not a shady scheme~」
+ES: 「Pero no es un plan turbio~!」
+PT: Não é tramoia suspeitaaa~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@115 fala id=15247 locutor=フェイト alinh=id
+JP: 人生を懸けた最後の大勝負ですぅ～
+EN: Fate「It's gambling your life away for the final victory~」
+ES: 「Es apostar la vida por la victoria final~!」
+PT: É a última grande aposta, em que eu jogo a vida inteiraaa~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@116 fala id=15558 locutor=京介 alinh=id
+JP: なお悪いわ！
+EN: Kyousuke「That's even worse!」
+ES: 「Eso es aún peor!」
+PT: Pior ainda!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@117 fala id=15559 locutor=京介 alinh=id
+JP: はぁ……ほら、いくぞ黒猫。こんな人に付き合ってることねえって
+EN: Kyousuke「*sigh*... Come on, let's go, Kuroneko. You shouldn't＿associate yourself with such people.」
+PT: Haa... vamos, Kuroneko. Não precisa ficar com uma pessoa dessas.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@118 fala id=15432 locutor=黒猫 alinh=id
+JP: ……黒猫？　誰のことかしら？
+EN: Kuroneko「...Kuroneko? Who might that be?」
+ES: 「...Kuroneko? Quién podría ser esa?」
+PT: ......Kuroneko? Quem seria?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@119 fala id=15433 locutor=黒猫 alinh=id
+JP: 我は復讐の天使“闇猫”……闇に心を蝕まれた忌むべき存在
+EN: Kuroneko「I am the angel of vengeance "Yamineko"... An＿abominable being whose heart was ruined by the＿darkness.」
+PT: Eu sou o anjo da vingança, "Yamineko"... um ser abominável, com o coração corroído pelas trevas.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@120 fala id=15434 locutor=黒猫 alinh=id
+JP: 去りなさい人間。私はこのまま、破滅への道を歩んでいくわ
+EN: Kuroneko「Leave, human. I shall continue down this path of＿destruction.」
+PT: Vá embora, humano. Eu vou seguir assim pelo caminho da ruína.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@121 fala id=15560 locutor=京介 alinh=id
+JP: …………
+EN: Kyousuke「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@122 narracao alinh=seq
+JP: いかん。
+EN: Not good.
+ES: Esto no es bueno.
+PT: Não dá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@123 narracao alinh=seq
+JP: 黒猫がグレている。
+EN: Kuroneko is straying from the right path.
+ES: Kuroneko se está desviando del camino correcto.
+PT: A Kuroneko virou rebelde.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@124 narracao alinh=seq
+JP: 日向ちゃんの話を聞いてから、薄々そうじゃないかと思っちゃいたんだが――
+EN: I had my suspicions that she's slightly off from＿usual, going by what Hinata-chan said, but-
+PT: Desde que ouvi a história da Hinata-chan, eu já meio que desconfiava, mas—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote H (travessão duplo; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@142 fala id=15435 locutor=黒猫 alinh=id
+JP: ……っふ……さっきから違うと言っているでしょう？
+EN: Kuroneko「Hmph. I've told you already.」
+ES: 「Hmph. Ya te lo he dicho.」
+PT: ......Hmph... já disse que não sou, não disse?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@148 fala id=15436 locutor=黒猫 alinh=id
+JP: いまの私は……復讐の天使“闇猫”よ
+EN: Kuroneko「Right now... I'm the angel of vengeance, Yamineko.」
+ES: 「Ahora mismo... soy el ángel de la venganza, Yamineko.」
+PT: Agora eu sou... o anjo da vingança, "Yamineko".
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@162 narracao alinh=seq
+JP: アレ、まだ治ってなかったのか。
+EN: Ah, so she hasn't recovered from that yet.
+ES: Ah, así que todavía no se ha recuperado de eso.
+PT: Aquilo ainda não tinha passado?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@163 narracao alinh=seq
+JP: むしろ悪化しているじゃないか。
+EN: In fact, it looks like things might be getting worse.
+ES: De hecho, parece que las cosas podrían estar empeorando.
+PT: Pelo contrário, piorou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@164 fala id=15248 locutor=フェイト alinh=id
+JP: ほーら、聞いたでしょ？
+EN: Fate「See? You heard her, didn't you?」
+ES: 「Ves? La escuchaste, verdad?」
+PT: Viu? Ouviu, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@165 narracao alinh=seq
+JP: フェイトさんはビシリと俺の顔を指差し
+EN: Fate-san pointed sternly at my face.
+ES: Fate-san me apuntó severamente a la cara.
+PT: A Fate-san apontou bem pra minha cara e
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@166 fala id=15249 locutor=フェイト alinh=id
+JP: 人間風情は、さっさと家に帰りなさいよ！
+EN: Fate「Humans like you should just go back home!」
+ES: 「Humanos como tú deberían simplemente irse a casa!」
+PT: Um mero humano como você, vá logo pra casa!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@167 fala id=15250 locutor=フェイト alinh=id
+JP: そう――僕たちは、闇のゲームに命を賭ける堕天使……
+EN: Fate「Yes, we are fallen angels, staking our lives in this＿game of darkness...」
+PT: Isso — nós somos anjos caídos que apostam a vida no jogo das trevas...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@168 fala id=15251 locutor=フェイト alinh=id
+JP: キミの出る幕なんて、ありはしないのさ
+EN: Fate「This is no place for the likes of you.」
+ES: 「Este no es lugar para gente como tú.」
+PT: Não há lugar pra você aqui.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@169 narracao alinh=seq
+JP: 戻ってる戻ってる！
+EN: She has regressed, she has regressed!
+ES: Ha regresado, ha regresado!
+PT: Voltou, voltou!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@170 narracao alinh=seq
+JP: この人まで中学生に戻ってるよ！
+EN: Even this one has regressed into a middle schooler!
+ES: Hasta esta ha regresado a la etapa de secundaria!
+PT: Até essa mulher voltou pra fase da oitava série!
+NT: 中学生に戻ってる / 邪気眼厨二病 → 'fase da oitava série' / 'doença da oitava série com olho maligno' (chuunibyou). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@171 narracao alinh=seq
+JP: “闇猫”のオーラ恐るべし。
+EN: This aura of "Yamineko" is terrifying.
+ES: Esta aura de "Yamineko" es aterradora.
+PT: Que aura terrível a do "Yamineko".
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@172 narracao alinh=seq
+JP: 邪気眼厨二“病”とはいうものの……
+EN: The "sickness" known as Chuunibyou...
+ES: La "enfermedad" conocida como chuunibyou...
+PT: Chamam de "doença" da oitava série com olho maligno, mas...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@173 fala id=15561 locutor=京介 alinh=id
+JP: ……伝染る病気じゃねえだろうなコレ
+EN: Kyousuke「...This isn't contagious, right?」
+ES: 「...Esto no es contagioso, verdad?」
+PT: ......Não é uma doença que pega, é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

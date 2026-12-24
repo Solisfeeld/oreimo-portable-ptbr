@@ -1,0 +1,147 @@
+# CENA _IYAM_0004A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 光の皇子
+EN: The Prince of Light
+ES: El príncipe de la luz
+PT: O príncipe da luz
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@12 fala id=15456 locutor=黒猫 alinh=id
+JP: ……先輩
+EN: Kuroneko「...Senpai.」
+ES: 「...Senpai.」
+PT: ......Senpai.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@13 fala id=15457 locutor=黒猫 alinh=id
+JP: 私の心はいま、光に満ちているわ
+EN: Kuroneko「My heart is full of light now.」
+ES: 「Mi corazón ahora está lleno de luz.」
+PT: Meu coração agora está repleto de luz.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@14 fala id=15580 locutor=京介 alinh=id
+JP: そ、そうなんだ
+EN: Kyousuke「I-Is that right?」
+ES: 「E-En serio?」
+PT: A-ah, é?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@15 narracao alinh=seq
+JP: よく分からんが、機嫌が回復したらしい。
+EN: I don't know what she means by that, but it seems＿her mood has recovered.
+PT: Não entendi direito, mas parece que o humor dela voltou.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@16 fala id=15581 locutor=京介 alinh=id
+JP: じゃあ、帰ろうぜ
+EN: Kyousuke「All right, let's go home.」
+ES: 「Muy bien, vámonos a casa.」
+PT: Então, vamos pra casa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@17 fala id=15458 locutor=黒猫 alinh=id
+JP: ええ、帰りましょう、先輩
+EN: Kuroneko「Yes, let us return, senpai.」
+ES: 「Sí, regresemos, senpai.」
+PT: Sim, vamos, senpai.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@18 fala id=15252 locutor=フェイト alinh=id
+JP: ｛125：ちょ、ちょっと待って！　私の計画は！？｝
+EN: Fate「｛125：W-Wait just a minute! What about my＿plans!?｝」
+PT: P-pera aí! E o meu plano!?
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@19 fala id=15459 locutor=黒猫 alinh=id
+JP: フフフ……闇の眷属フェイトよ。……いまの私はもはや＿“闇猫”ではない
+EN: Kuroneko「Fufufu... Oh Fate, Denizen of Darkness... At present,＿I'm no longer "Yamineko."」
+PT: Hehehe... Fate, serva das trevas. ......Agora eu já não sou "Yamineko".
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@20 fala id=15460 locutor=黒猫 alinh=id
+JP: もう、あなたの邪悪なる計画に協力することはできないわ
+EN: Kuroneko「I can no longer assist with your devious schemes.」
+ES: 「Ya no puedo ayudar con tus planes siniestros.」
+PT: Já não posso colaborar com o seu plano maligno.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@21 fala id=15461 locutor=黒猫 alinh=id
+JP: 破滅への道は、“光の皇子”によって断たれてしまったの
+EN: Kuroneko「The road to destruction has been severed by the＿"Prince of Light".」
+PT: O caminho da ruína foi cortado pelo "príncipe da luz".
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@22 fala id=15253 locutor=フェイト alinh=id
+JP: “光の皇子”なんて顔じゃないでしょ！　よく見なさい！
+EN: Fate「That face of his does not resemble a "Prince of＿Light"! Take a good look!」
+PT: Essa cara aí não é de "príncipe da luz"! Olhe direito!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@23 fala id=15582 locutor=京介 alinh=id
+JP: ｛125：悪かったな！｝
+EN: Kyousuke「｛125：Sorry for not looking like one!｝」
+ES: 「｛125：Perdón por no parecerlo!｝」
+PT: Desculpa aí!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@28 fala id=15462 locutor=黒猫 alinh=id
+JP: ……先輩を悪く言うのは、許さないわ
+EN: Kuroneko「...I will not allow you to speak ill of Senpai.」
+ES: 「...No permitiré que hables mal de Senpai.」
+PT: ......Não vou permitir que falem mal do senpai.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@30 fala id=15463 locutor=黒猫 alinh=id
+JP: 罰として、一生金運に恵まれない呪いをかけてあげましょう
+EN: Kuroneko「As punishment, I'll put a curse on you, to banish＿your luck with money for a lifetime.」
+PT: Como castigo, vou lançar sobre você uma maldição: azar com dinheiro pela vida inteira.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 fala id=15254 locutor=フェイト alinh=id
+JP: ｛125：やめて｝ぇぇぇぇ｛110：え｝ぇ｛105：ぇ｝｛110：ぇ｝｛125：え｝｛120：ぇ｝｛115：ぇ｝ぇ――――！！
+EN: Fate「｛125：Don't｝ ｛110：do｝ ｛105：iiiiiiiiiiiiiiiiit-!!｝」
+ES: 「｛125：No lo｝ ｛110：ha｝ ｛105：gaaaaaaaaas-!!｝」
+PT: Paraaaaaaaaaaaaa————!!
+NT: auditoria 04/11: faltavam ―――― e !!. | Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@34 narracao alinh=seq
+JP: ………………。
+EN: ......
+ES: ......
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 narracao alinh=seq
+JP: ………………。
+EN: ......
+ES: ......
+PT: ..................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 narracao alinh=seq
+JP: まぁ……色々あったけど、上手くいったの……か？
+EN: Well... Many things happened, but guess it turned out＿fine... right?
+PT: Bom... teve de tudo, mas deu certo... será?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
