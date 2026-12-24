@@ -15,3 +15,4 @@ Registro separado da auditoria das falas reservadas/separadas que o `@claude` n√
 | 8 | Ayase (`_FAYA_0000A` a `_FAYA_0014A`) | `RH_B8` | 430 | 21 | 409 | `BLOCO08_REVISAO_HUMANA.md` |
 | 9 | Ayase (`_FAYA_0015A` a `_FAYA_0033E`) | `RH_B9` | 502 | 36 | 466 | `BLOCO09_REVISAO_HUMANA.md` |
 | 10 | Sena (`_GSEN_0000A` a `_GSEN_0016A`) | `RH_B10` | 222 | 17 | 205 | `BLOCO10_REVISAO_HUMANA.md` |
+| 11 | Sena (`_GSEN_0017T` a `_GSEN_0029E`) | `RH_B11` | 227 | 22 | 205 | `BLOCO11_REVISAO_HUMANA.md` |
