@@ -8,3 +8,4 @@ Registro separado da auditoria das falas reservadas/separadas que o `@claude` n√
 | 2 | Kuroneko (incl. 3 cenas 100% reservadas) | `RH_B2` | 518 | 58 | 460 | `BLOCO02_REVISAO_HUMANA.md` |
 | 3 | Saori | `RH_B3` | 94 | 5 | 89 | `BLOCO03_REVISAO_HUMANA.md` |
 | 4 | Saori | `RH_B4` | 25 | 6 | 19 | `BLOCO04_REVISAO_HUMANA.md` |
+| L2 | Kirino (`_BKIR_0000A` a `_BKIR_0024A`) | `RH_L2` | 231 | 8 | 223 | `L2_REVISAO_HUMANA.md` |

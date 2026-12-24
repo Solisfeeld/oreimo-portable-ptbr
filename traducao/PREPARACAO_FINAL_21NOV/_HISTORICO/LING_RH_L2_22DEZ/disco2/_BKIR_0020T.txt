@@ -1,0 +1,265 @@
+# CENA _BKIR_0020T
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 妄想大暴走
+EN: Great Delusional Rampage
+ES: Delirio Desatado
+PT: Delírio desenfreado
+ST: rev1
+
+@25 fala id=2889 locutor=瀬菜 alinh=id
+JP: どッ、どどど、ど、｛110：なっ｝｛130：なっ｝｛150：な――｝
+EN: Sena「H-H-H-H-Ho-, ｛110：wh-｝｛130：wh-｝｛150：wha-｝」
+ES: 「Q-Q-Q-Q-Qui-, ｛110：qué-｝｛130：qué-｝｛150：QUÉ-｝」
+PT: Q-q-q-q, quequequêêê——
+NT: Escalas ｛110｝｛130｝｛150｝ crescentes mantidas. | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@28 fala id=2890 locutor=瀬菜 alinh=id
+JP: ｛125：なんてこと……ッ！？＿兄妹でなんてことしてんですか――！！｝
+EN: Sena「｛125：What is this...?! What are you siblings＿doing--!!｝」
+PT: Mas o que é isso...!?＿O que vocês, irmãos, estão fazendo—!!
+NT: ｛125｝ do JP com o ＿ dentro do comando: o construtor fecha e reabre o comando em cada linha. | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md) | L5 lote I (travessão duplo; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@29 fala id=2475 locutor=京介 alinh=id
+JP: くっ……
+EN: Kyousuke「Kuh...」
+ES: 「Kuh...」
+PT: Ngh...
+ST: rev1
+
+@30 narracao alinh=seq
+JP: よりにもよって……厄介なやつに見つかったもんだぜ。
+EN: Of all the people... we were seen by a troublesome＿person.
+PT: Com tanta gente... fomos ser vistos justo por uma criatura problemática.
+NT: L2-59 (L2 bloco 3) aprovada pelo Mike
+ST: rev1
+
+@31 narracao alinh=seq
+JP: おまえは大人しくマッチョの尻でも追っかけていろよ。
+EN: Just go quietly and chase after some macho men＿asses, you.
+PT: Vai lá correr atrás de bunda de marombado, quietinha, vai.
+ST: rev1
+
+@35 fala id=2891 locutor=瀬菜 alinh=id
+JP: へ、変態変態変態！！　つ、通報しますよ！！
+EN: Sena「P-Pervert, pervert, pervert!! I-I'll report you!!」
+ES: 「P-Pervertidos, pervertidos, pervertidos!! D-Denunciaré!」
+PT: P-pervertido, pervertido, pervertido!! E-eu vou chamar a polícia!!
+ST: rev1
+
+@37 fala id=2476 locutor=京介 alinh=id
+JP: 人の芸風をパクるんじゃない！
+EN: Kyousuke「Don't steal other people's lines!」
+ES: 「No robes las líneas de otras personas!」
+PT: Não copia o bordão dos outros!
+NT: 芸風をパクる: Sena copia o bordão da Ayase (変態変態変態, 通報しますよ).
+ST: rev1
+
+@38 fala id=920 locutor=桐乃 alinh=id
+JP: そんな些細なことにツッコんでる場合じゃないでしょ！
+EN: Kirino「This isn't the time to retort over that!」
+ES: 「No es momento para replicar sobre eso!」
+PT: Não é hora de dar réplica pra uma bobagem dessas!
+ST: rev1
+
+@39 narracao alinh=seq
+JP: まったくである。
+EN: She's absolutely right.
+ES: Tiene absoluta razón.
+PT: Ela tem toda a razão.
+NT: L2-60 (L2 bloco 3) aprovada pelo Mike
+ST: rev1
+
+@42 narracao alinh=seq
+JP: くそ！　あやせみてーなこと言いやがって！
+EN: Damn it! She's saying the same kind of thing Ayase＿would!
+PT: Droga! Falando igualzinho à Ayase!
+ST: rev1
+
+@44 fala id=2892 locutor=瀬菜 alinh=id
+JP: い、妹に手を出すなんて！　この変態鬼畜兄貴っ！！
+EN: Sena「L-Laying your hands on your little sister! You＿perverted and brutish older brother!!」
+PT: P-pôr as mãos na própria irmã! Seu irmão pervertido e desumano!!
+ST: rev1
+
+@45 fala id=2477 locutor=京介 alinh=id
+JP: 違う違う。まぁ聞けって
+EN: Kyousuke「Look, you got the wrong idea. Just listen for a＿second.」
+PT: Não, não. Escuta aqui.
+ST: rev1
+
+@48 fala id=2893 locutor=瀬菜 alinh=id
+JP: きゃーっ！　セクハラ先輩に《穢：けが》されるぅ――！
+EN: Sena「Kyaaaah! I'm going to be defiled by the sexual＿harassment senpai--!」
+PT: Kyaaa! O Veterano do Assédio vai me desonraaar——!
+NT: セクハラ先輩 → 'Veterano do Assédio' (= Record do Disco 2). 《穢：けが》される → 'desonrar'.
+ST: rev1
+
+@51 fala id=2894 locutor=瀬菜 alinh=id
+JP: 桐乃ちゃんだけじゃ飽き足らず、あたしまで毒牙にかけられるぅ――！
+EN: Sena「He isn't satisfied with just Kirino-chan, he's even＿laying his poisonous fangs on me--!」
+PT: Não satisfeito com a Kirino-chan, agora vai me pegar nas garras tambééém——!
+ST: rev1
+
+@52 fala id=2478 locutor=京介 alinh=id
+JP: 人聞き悪ぃ――なクソ！
+EN: Kyousuke「Stop ruining my reputation, damn it!」
+ES: 「Deja de arruinar mi reputación, maldición!」
+PT: Isso pega muito maaal, droga!
+NT: L2-61 (L2 bloco 3) aprovada pelo Mike
+ST: rev1
+
+@53 fala id=921 locutor=桐乃 alinh=id
+JP: ちょ、やばいって。このままだと人が集まって来ちゃう
+EN: Kirino「Hey, this is bad. At this rate, people are going to＿gather around this commotion.」
+PT: Pera, isso tá ficando feio. Desse jeito vai juntar gente.
+ST: rev1
+
+@54 fala id=2479 locutor=京介 alinh=id
+JP: おまえからも説得してくれ。仲良くなったんだろ？
+EN: Kyousuke「You try persuading her too. You two get along,＿right?」
+PT: Tenta convencer ela também. Vocês não ficaram amigas?
+ST: rev1
+
+@55 fala id=922 locutor=桐乃 alinh=id
+JP: お、おっけー
+EN: Kirino「O-Okay.」
+ES: 「V-Vale.」
+PT: T-tá bom.
+ST: rev1
+
+@56 fala id=923 locutor=桐乃 alinh=id
+JP: ちょ、ちょっとちょっと、せなちーってば！
+EN: Kirino「W-Wait, wait, Senachi!」
+ES: 「E-Espera, espera, Senachi!」
+PT: P-pera, pera, Senachi!
+ST: rev1
+
+@59 fala id=2895 locutor=瀬菜 alinh=id
+JP: ど、どうしよう！　どどどど、どうしよう！　このままじゃお兄ちゃんが高坂せんぱいに捨てられちゃう！
+EN: Sena「W-What do I do!?! W-W-W-W-What should I do?! At＿this rate, Onii-chan will be dumped by＿Kousaka-senpai!」
+PT: O-o que eu faço?! O-o-o-o que eu faço?! Desse jeito o Kousaka-senpai vai largar o meu irmão!
+NT: Sena: delírio BL — Kousaka-senpai 'largar' o irmão dela (o Akagi).
+ST: rev1
+
+@60 fala id=924 locutor=桐乃 alinh=id
+JP: 聞いてねえ――！！　うう、こ、こうなったら……！！
+EN: Kirino「She isn't listening...!! Urgh, i-in that case...!!」
+ES: 「No está escuchando...!! Ugh, e-en ese caso...!!」
+PT: Ela não tá ouvindooo——!! Uuh, e-então, já que é assim...!!
+ST: rev1
+
+@61 fala id=925 locutor=桐乃 alinh=id
+JP: あっ！　あんなところにマッチョのホモカップルが！
+EN: Kirino「Ah! There's a macho homo couple over there!」
+ES: 「Ah! Hay una pareja homo musculosa por allá!」
+PT: Ah! Ali, ó, um casal gay de marombados!
+NT: ホモカップル → 'casal gay' (ホモ → 'gay', como no Disco 1).
+ST: rev1
+
+@64 fala id=2896 locutor=瀬菜 alinh=id
+JP: ｛150：なにぃ――――っ！！｝
+EN: Sena「｛150：Whaaaaaaaaat!!｝」
+ES: 「｛150：QUÉEEEEEE!!｝」
+PT: O quêêêêê————!!
+NT: T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@68 fala id=2897 locutor=瀬菜 alinh=id
+JP: どこ！？　どこどこどこ！？　どこにいるんですか桐乃ちゃん！！
+EN: Sena「Where?! Where, where, where?! Where are they,＿Kirino-chan?!!」
+PT: Onde?! Onde, onde, onde?! Onde eles estão, Kirino-chan?!
+ST: rev1
+
+@70 fala id=2480 locutor=京介 alinh=id
+JP: 嘘に決まってんだろバーカ
+EN: Kyousuke「It's obviously a lie, stupid.」
+ES: 「Obviamente es mentira, idiota.」
+PT: É mentira, óbvio, sua boba.
+ST: rev1
+
+@72 fala id=2898 locutor=瀬菜 alinh=id
+JP: ひどい！！　騙したんですね！！
+EN: Sena「How cruel! You tricked me!!」
+ES: 「Qué cruel! Me engañaste!!」
+PT: Que maldade!! Vocês me enganaram!!
+ST: rev1
+
+@73 fala id=2481 locutor=京介 alinh=id
+JP: 泣くほどのことかよ！！
+EN: Kyousuke「Is that really something to cry over!?!」
+ES: 「Realmente es algo por lo que llorar!?!」
+PT: É motivo pra chorar, isso?!
+ST: rev1
+
+@74 narracao alinh=seq
+JP: そんなにホモカップルを見たかったのか。
+EN: So she wanted to see a homo couple that badly.
+ES: Así que quería tan mal ver una pareja homo.
+PT: Ela queria tanto assim ver um casal gay?
+ST: rev1
+
+@77 fala id=926 locutor=桐乃 alinh=id
+JP: ……まさか本当に釣れるとは思わなかった
+EN: Kirino「...I didn't think she'd really fall for it.」
+ES: 「...No pensé que realmente caería.」
+PT: ......Não achei que ela ia cair mesmo.
+ST: rev1
+
+@78 narracao alinh=seq
+JP: 俺も俺も。
+EN: Me neither.
+ES: Yo tampoco.
+PT: Nem eu, nem eu.
+ST: rev1
+
+@80 fala id=2899 locutor=瀬菜 alinh=id
+JP: 嘘だったの！？　ひどい！！　ひどすぎる！！
+EN: Sena「It was a lie?! How cruel!! That's just too cruel!!」
+ES: 「Era mentira?! Qué cruel!! Eso es simplemente demasiado＿cruel!!」
+PT: Era mentira?! Que maldade!! É maldade demais!!
+NT: L2-62 (L2 bloco 3) aprovada pelo Mike
+ST: rev1
+
+@81 fala id=927 locutor=桐乃 alinh=id
+JP: 話聞いてくんないからでしょ！　とりあえず落ち着いてよ！！
+EN: Kirino「It's because you weren't listening to us! Anyway,＿just calm down!!」
+PT: É porque você não escuta! Primeiro, se acalma!!
+ST: rev1
+
+@83 fala id=2900 locutor=瀬菜 alinh=id
+JP: ううう……
+EN: Sena「Urgh...」
+ES: 「Ngh...」
+PT: Uuuh...
+ST: rev1
+
+@84 fala id=928 locutor=桐乃 alinh=id
+JP: ……せなちー、えっと、水でも飲む？
+EN: Kirino「...Senachi, err, do you want some water?」
+ES: 「...Senachi, err, quieres un poco de agua?」
+PT: ......Senachi, hã, quer um pouco de água?
+ST: rev1
+
+@88 fala id=2901 locutor=瀬菜 alinh=id
+JP: だ、大丈夫です
+EN: Sena「I-I'm fine.」
+ES: 「E-Estoy bien.」
+PT: E-eu tô bem.
+ST: rev1
+
+@91 fala id=2902 locutor=瀬菜 alinh=id
+JP: あたしは正気に戻りました
+EN: Sena「I regained my sanity.」
+ES: 「Recuperé mi cordura.」
+PT: Recuperei o juízo.
+ST: rev1
+
+@92 narracao alinh=seq
+JP: 自分でそーゆうこと言うやつが一番怪しいんだよ。
+EN: People who can say that kind of thing are the most＿suspicious.
+PT: Quem diz isso de si mesmo é o mais suspeito.
+ST: rev1
