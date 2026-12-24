@@ -1,6 +1,6 @@
 # L3, bloco 15, parte 3: Cenários extras (`_JDAI_0006A` e `_JDAI_0007A`) — 24/12/2026
 
-**Estado: leitura concluída; 14 propostas (L3-1145 a L3-1158) aguardando aprovação. NADA APLICADO às cenas.** Com esta parte, a leitura do bloco 15, o último do `MAPA_L3.tsv`, está completa.
+**Estado: 14 propostas (L3-1145 a L3-1158) APROVADAS (autonomia editorial, sem ajuste) e APLICADAS ao fonte em 24/12 (item `L3_B15_P3`, `--sem-obj`; 0 recusadas). OBJ em memória pendente na etapa local.** BLOCO 15 ENCERRADO NO FONTE (16 + 20 + 14 = 50 unidades). É o último bloco do `MAPA_L3.tsv`.
 
 * Cobertura: 257 falas L3 (116 + 141) + 2 títulos = 259 registros. O `COBERTURA_L3_BLOCO15_P3.tsv` tem 271 linhas: os 259 registros, a reservada e as 11 T-5. Bate com o pedido.
 * **Alcance real da leitura:** as 257 falas foram lidas contra JP, EN e ES (onde há). O script de extração não mascarou as linhas excluídas: o texto da reservada `_JDAI_0006A`@106 e o das 11 T-5 apareceu na saída como contexto. Nenhuma delas foi avaliada nem recebeu proposta.
@@ -11,13 +11,21 @@
 * Pontuação: `violacoes()` sem ocorrência nos 14 textos. Número de reticências e de travessões e sinal final iguais aos vigentes.
 * Layout: medido com `construir.layout`; todas em 1 caixa, como o PT vigente, até 3 linhas e no máximo 450 u (L3-1156). O medidor reproduziu 20 dos 20 valores registrados na parte 2.
 * Títulos `@1` ("Sena", "Kanako"): sem erro objetivo. O `envpsp.tsv` não tem token com 瀬菜編 ou 加奈子編; os tokens 6190 e 6189 só trazem o nome do arquivo da cena. Não há texto a comparar.
-* Não rodados, por ser rodada de leitura: `ling_aplicar_17dez.py` e os testes da nuvem.
+* Na rodada de leitura não foram rodados o aplicador nem os testes da nuvem. Os 6 testes da nuvem e a conferência das cenas foram rodados na aplicação, antes do commit.
 
 ## Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local)
 
 Nenhum item novo.
 
-## Pontos para decidir
+## Pontos decididos na aprovação
+
+* **L3-1145 a L3-1158:** as 14 aprovadas como propostas.
+* **L3-1155 e L3-1156:** aprovadas juntas.
+* **L3-1146, L3-1157 e L3-1158:** ふふふ/ふふ = "Fufufu"/"Fufu" (`GLOSSARIO.md` §1b).
+* **`_JDAI_0006A`@292 (ウフフ):** sem mudança; o §1b não fixa essa risada.
+* **Separadas para revisão humana (19, inclusive @72 e @149) e a linha do `revisao_humana/`:** intocadas nesta aplicação; ficam para a auditoria `RH_B15`.
+
+Observações da leitura:
 
 * **L3-1147 ("Que moça mais absurda"):** とんでもない não tem outra ocorrência parecida no projeto; a escolha da palavra é a mais discutível do lote.
 * **L3-1153 ("ganhar a vida fazendo o que a gente ama"):** 好きなこと é "o que gosta"; "ama" entra para evitar a regência de "gostar de".

@@ -290,4 +290,10 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 ## L3, bloco 15, parte 2 (aprovado por autonomia editorial em 24/12; item `L3_B15_P2`)
 - 20 falas do D2 em 2 cenas (`_JDAI_0003A` 10, em 5 pares; `_JDAI_0004A` 10): L3-1125 a L3-1144, sem ajuste. ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B15_P2_22DEZ/`. Entrada: `entradas_22dez/L3_B15_P2.tsv` (sem escape de aspas).
 - Layout: todas em 1 cx, até 3 linhas; L3-1139 larg. 472; L3-1140 larg. 454; L3-1133 e L3-1134 larg. 453; L3-1136 larg. 441. Pontuação: sinal final, reticências, travessões, aspas e ＿ iguais aos de antes. As linhas do `revisao_humana/`, as T-5, as separadas por critério na leitura, os títulos, os avisos e `envpsp.tsv` intocados. OBJ em memória pendente na etapa local. Auditoria das separadas (`RH_B15`) pendente.
-- **Bloco 15 até aqui:** 16 + 20 = 36 unidades; parte 3 (`_JDAI_0006A` e `_JDAI_0007A`) a ler.
+- **Bloco 15 até a parte 2:** 16 + 20 = 36 unidades.
+
+## L3, bloco 15, parte 3 (aprovado por autonomia editorial em 24/12; item `L3_B15_P3`)
+- 14 falas do D2 em 2 cenas (`_JDAI_0006A` 3, `_JDAI_0007A` 11): L3-1145 a L3-1158, sem ajuste. ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_L3_B15_P3_22DEZ/`. Entrada: `entradas_22dez/L3_B15_P3.tsv` (sem escape de aspas).
+- Layout: todas em 1 cx, até 2 linhas; L3-1156 larg. 450; L3-1154 larg. 448; L3-1152 larg. 443; L3-1150 larg. 440. Pontuação: sinal final, número de reticências e de travessões e aspas iguais aos de antes. A linha do `revisao_humana/`, as T-5, as 19 separadas por critério na leitura, os títulos, os avisos e `envpsp.tsv` intocados. OBJ em memória pendente na etapa local. Auditoria das separadas (`RH_B15`) pendente.
+- **BLOCO 15 ENCERRADO NO FONTE:** 16 + 20 + 14 = 50 unidades.
+- **L3 ENCERRADO NO FONTE em 24/12:** as cenas dos 15 blocos do `MAPA_L3.tsv` foram lidas e as unidades aprovadas estão aplicadas; nada foi validado no jogo. Das 15.338 falas do mapa, 14.022 foram lidas e avaliadas; as outras 1.316 estão em `traducao/disco2/revisao_humana/` e foram só identificadas, sem avaliação do texto. Pendentes: OBJ em memória (etapa local), revisão humana (auditorias `RH_B13`, `RH_B14` e `RH_B15` e as separadas anteriores) e os títulos da Issue #2.

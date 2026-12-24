@@ -1,0 +1,945 @@
+# CENA _JDAI_0006A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 瀬菜編
+EN: Sena Chapter
+ES: Capítulo de Sena
+PT: Sena
+NT: 瀬菜編 → 'Sena' (padrão de _JDAI_0001A). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=17025 locutor=佳乃 alinh=id
+JP: ステージに上がると力がみなぎって、まるでモンスターみたいになるんだ
+EN: Yoshino「"I'm so powerful on stage, I seem to have created＿a monster."」
+PT: Quando subo ao palco, a energia transborda, e eu viro uma espécie de monstro.
+NT: Citação atribuída a Freddie Mercury, traduzida do JP. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 fala id=17026 locutor=佳乃 alinh=id
+JP: ――フレディ・マーキュリー
+EN: Yoshino「- Freddie Mercury」
+ES: 「- Freddie Mercury」
+PT: —Freddie Mercury
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=17027 locutor=佳乃 alinh=id
+JP: こちらは千葉のとある場所にあります高坂邸
+EN: Yoshino「This is the Kousaka household, located somewhere＿in Chiba.」
+PT: Esta é a residência dos Kousaka, situada em algum lugar de Chiba.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 fala id=17028 locutor=佳乃 alinh=id
+JP: このお屋敷には、人生の達人の回答を求めて、夜な夜な悩める乙女たちが集います
+EN: Yoshino「In this residence, worried maidens assemble,＿seeking answers from the master of life, every night.」
+PT: Nesta mansão, noite após noite, reúnem-se donzelas aflitas em busca das respostas de um mestre da vida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@29 fala id=17029 locutor=佳乃 alinh=id
+JP: さぁて、今夜のお客様はどなたでしょう……？
+EN: Yoshino「Now then, I wonder who tonight's guest will be...?」
+ES: 「Ahora entonces, me pregunto quién será la invitada＿de esta noche...?」
+PT: E então, quem será a nossa convidada desta noite...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@58 fala id=16841 locutor=瀬菜 alinh=id
+JP: こ、こんにちわ～
+EN: Sena「H-Hello~」
+ES: 「H-Hola~」
+PT: O-olá~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@59 fala id=16077 locutor=大介 alinh=id
+JP: よく来たな……
+EN: Daisuke「So you have come...」
+ES: 「Así que has venido...」
+PT: Seja bem-vinda...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@62 fala id=16842 locutor=瀬菜 alinh=id
+JP: うわぁっ！　び、びっくりした～
+EN: Sena「Uwah! Y-You surprised me!」
+ES: 「Uwah! M-Me sorprendiste!」
+PT: Uaah! Q-que susto~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@64 fala id=16843 locutor=瀬菜 alinh=id
+JP: ｛70：こ、これまたダンディーでガチムチなオジサマがっ……！｝
+EN: Sena「｛70：W-What a dandy and muscular Uncle...!｝」
+ES: 「｛70：Q-Qué tío tan dandi y musculoso...!｝」
+PT: Q-que coroa mais dândi e parrudo...!
+NT: オジサマ (o 'senhor maduro e atraente' do jargão fujoshi) → 'coroa'; ガチムチ → 'parrudo'. | Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md) | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@66 fala id=16844 locutor=瀬菜 alinh=id
+JP: もっ、もしや、あなたがこの部屋の主ですか？
+EN: Sena「B-By any chance, are you the owner of this place?」
+ES: 「E-De casualidad, eres el dueño de este lugar?」
+PT: S-será que o senhor é o dono deste quarto?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@67 fala id=16078 locutor=大介 alinh=id
+JP: オジサマではない。高坂大介だ……ここでは先生と呼ぶがいい
+EN: Daisuke「I'm no Uncle. I'm Kousaka Daisuke... Here, you＿address me by Sensei.」
+PT: Não sou coroa. Sou Kousaka Daisuke... Aqui, chame-me de professor.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@69 fala id=16845 locutor=瀬菜 alinh=id
+JP: せ、先生ですか……
+EN: Sena「S-Sensei...?」
+ES: 「S-Sensei...?」
+PT: P-professor...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@72 fala id=16846 locutor=瀬菜 alinh=id
+JP: エヘヘ……じゅる……そ、そう呼ばせているんですね？
+EN: Sena「Heheh...*slurp* S-So you want people to call you＿that, huh?」
+PT: Hehe... slurp... e-então o senhor faz os outros te chamarem assim?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@73 fala id=16079 locutor=大介 alinh=id
+JP: ……おまえは何者だ？
+EN: Daisuke「...And who are you?」
+ES: 「...Y tú quién eres?」
+PT: ......Quem é você?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 fala id=16847 locutor=瀬菜 alinh=id
+JP: あ、どうも……赤城瀬菜と言います
+EN: Sena「Ah, hello... I'm Akagi Sena.」
+ES: 「Ah, hola... Soy Akagi Sena.」
+PT: Ah, prazer... eu me chamo Akagi Sena.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@76 fala id=16080 locutor=大介 alinh=id
+JP: うむ……して、おまえの人生相談とはなんだ？
+EN: Daisuke「Yes... Then, what is the topic of your life counseling?」
+ES: 「Sí... Entonces, cuál es el tema de tu consejería de vida?」
+PT: Hum... e então, qual é o seu pedido de conselho de vida?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@78 fala id=16848 locutor=瀬菜 alinh=id
+JP: え？　人生相談ですか……？　そうですねぇ……
+EN: Sena「Eh? Life counseling...? That's right...」
+ES: 「Eh? Consejería de vida...? Es cierto...」
+PT: Hã? Conselho de vida...? Deixa eu ver...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@79 fala id=16081 locutor=大介 alinh=id
+JP: ……どうした？
+EN: Daisuke「...What's wrong?」
+ES: 「...Qué pasa?」
+PT: ......O que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@81 fala id=16849 locutor=瀬菜 alinh=id
+JP: いえいえ、よく考えてみれば、あたし自身にはなんの問題もないので
+EN: Sena「Oh nothing, I've given it some thought, I don't think＿I have any worries.」
+PT: Não, não, pensando bem, eu mesma não tenho problema nenhum.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@83 fala id=16850 locutor=瀬菜 alinh=id
+JP: あるとすればお兄ちゃんとか五更さんとか、部活の人たちのことでしょうかね？
+EN: Sena「Even if I do, it probably involves Onii-chan or＿Gokou-san, even the club members as well, right?」
+PT: Se tem algum, é com o meu irmão, a Gokou-san, o pessoal do clube, acho?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@85 fala id=16851 locutor=瀬菜 alinh=id
+JP: ウザいとか臭いとか――あと、真壁先輩と部長の関係とか
+EN: Sena「Some of them are annoying, while the others are＿smelly... Oh, let's not forget the relationship between＿Makabe-senpai and the club president.」
+PT: Que é chato, que fede — e também a relação entre o Makabe-senpai e o presidente.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@86 fala id=16082 locutor=大介 alinh=id
+JP: ……？
+EN: Daisuke「...?」
+ES: 「...?」
+PT: ......?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@89 fala id=16852 locutor=瀬菜 alinh=id
+JP: いえいえ、こっちの話です
+EN: Sena「Oh sorry, just talking to myself.」
+ES: 「Oh perdón, solo hablaba sola.」
+PT: Não, não, é coisa minha.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@91 fala id=16853 locutor=瀬菜 alinh=id
+JP: あ、あの……人生相談の前に、私からいくつか質問しても？
+EN: Sena「U-Um... Before the life counseling starts, can I ask a＿few questions?」
+PT: É... antes do conselho de vida, posso fazer umas perguntas?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@92 fala id=16083 locutor=大介 alinh=id
+JP: なんだ？　言ってみろ
+EN: Daisuke「What? Go ahead.」
+ES: 「Qué? Adelante.」
+PT: O quê? Pode dizer.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@95 fala id=16854 locutor=瀬菜 alinh=id
+JP: ええ、では遠慮なく――
+EN: Sena「Okay then, I will be blunt...」
+ES: 「Vale entonces, seré directa...」
+PT: Bom, então, sem cerimônia—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 fala id=16855 locutor=瀬菜 alinh=id
+JP: この部屋にはオジサマ専用の愛奴はいらっしゃらないのですか？
+EN: Sena「Is your love slave somewhere here in this room?」
+ES: 「Está tu esclavo amoroso en algún lugar aquí en esta＿habitación?」
+PT: Neste quarto não tem um escravo do amor exclusivo do senhor coroa?
+NT: 愛奴 → 'escravo do amor'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@98 fala id=16084 locutor=大介 alinh=id
+JP: ｛200：ブッ――！！！！｝
+EN: Daisuke「｛200：Pfft!!!!｝」
+ES: 「｛200：Pfft!!!!｝」
+PT: Pffft—!!!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@100 fala id=16085 locutor=大介 alinh=id
+JP: お、おまえは何を……
+EN: Daisuke「W-What are you...」
+ES: 「Q-Qué estás...」
+PT: O-o que é que você...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@103 fala id=16856 locutor=瀬菜 alinh=id
+JP: 愛奴ですよ、あ・い・ど……分かります？
+EN: Sena「A love slave, Lo-ve S-la-ve... Do you understand?」
+ES: 「Un esclavo amoroso, Es-cla-vo A-mo-ro-so... Entiendes?」
+PT: Escravo do amor, sabe, es-cra-vo do a-mor... entende?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@106 fala id=16857 locutor=瀬菜 alinh=id
+JP: オジサマに可愛がられるための青年とか少年とかのことです
+EN: Sena「A boy or young man that exists to be loved by you.」
+ES: 「Un chico o joven que existe para ser amado por ti.」
+PT: É um rapaz ou um menino que existe para ser mimado por um senhorzinho.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@107 fala id=16086 locutor=大介 alinh=id
+JP: ｛150：ば、馬鹿者がっ！！｝　そんな得体のしれん者がいるわけがなかろう！！
+EN: Daisuke「｛150：F-Fool!!｝ There's no way such a＿person of that nature is here!!」
+PT: S-sua tola!! Como haveria de existir uma criatura tão suspeita!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@109 fala id=16858 locutor=瀬菜 alinh=id
+JP: う～ん……残念。ちょっと期待したのに
+EN: Sena「Ohh... Too bad. I was kind of expecting something.」
+ES: 「Ohh... Qué pena. Esperaba algo más o menos.」
+PT: Hmm... que pena. Eu tava meio esperançosa.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@110 fala id=16087 locutor=大介 alinh=id
+JP: なにを期待していたと言うのだ！？　私を愚弄しているのか！？
+EN: Daisuke「What were you expecting!? Are you mocking me!?」
+ES: 「Qué estabas esperando!? Acaso te estás burlando de mí!?」
+PT: Esperançosa de quê!? Está zombando de mim!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@113 fala id=16859 locutor=瀬菜 alinh=id
+JP: 愚弄だなんて、そんなつもりはないですよー
+EN: Sena「Mocking? I didn't even plan on doing that.」
+ES: 「Burlándome? Ni siquiera planeaba hacer eso.」
+PT: Zombando, que nada, não é essa a intenção~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@116 fala id=16860 locutor=瀬菜 alinh=id
+JP: ただ……オジサマの肉体があまりにも立派だったもので①
+EN: Sena「It's just... Your flesh is way too nice, Uncle①」
+ES: 「Es solo... Tu carne es demasiado buena, Tío①」
+PT: É só que... o corpo do senhor coroa é tão imponente①
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@117 fala id=16088 locutor=大介 alinh=id
+JP: 肉体……？
+EN: Daisuke「Flesh...?」
+ES: 「Carne...?」
+PT: Corpo...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@119 fala id=16861 locutor=瀬菜 alinh=id
+JP: ええ。その体つき……オジサマは只者ではありませんね？
+EN: Sena「Yes. Your body... You aren't any ordinary person, are＿you?」
+PT: É. Esse físico... o senhor não é qualquer um, né?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@120 fala id=16089 locutor=大介 alinh=id
+JP: ほ、ほう……おまえはこの身体が鍛え抜かれたものだとわかるのか
+EN: Daisuke「H-Hmph... So you understand the amount of＿discipline this body has gone through.」
+PT: O-oh... você percebe que este corpo foi treinado à exaustão?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@123 fala id=16862 locutor=瀬菜 alinh=id
+JP: そりゃ勿論。これでも男を見る目にはかなりの自信がありますから
+EN: Sena「Of course. All things aside, I have confidence in my＿eye for men.」
+PT: Claro. Por incrível que pareça, eu tenho muita confiança no meu olho pra homens.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@124 fala id=16090 locutor=大介 alinh=id
+JP: ふむ……悪くない着眼点だ。だがオジサマはやめなさい
+EN: Daisuke「Hmm... Not a bad viewpoint. But stop it with the＿Uncle.」
+PT: Hum... não é um mau ponto de vista. Mas pare com esse "coroa".
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@126 fala id=16863 locutor=瀬菜 alinh=id
+JP: いえ、もう無理ですよ。なんだかオジサマで定着しちゃいましたから
+EN: Sena「No, I can't. It's already established that I'll call you＿Uncle.」
+PT: Não, agora não dá mais. Sei lá, o "coroa" já pegou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@129 fala id=16864 locutor=瀬菜 alinh=id
+JP: それに――オジサマを先生とお呼びして仕える人に失礼ですし……エヘヘ……
+EN: Sena「Besides, if I call Uncle a Sensei, it would be rude to＿all of the people who serve you... Hehehe...」
+PT: E também — seria falta de respeito com quem chama o senhor coroa de professor e o serve... hehe...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@130 fala id=16091 locutor=大介 alinh=id
+JP: 何を想像しているか知らんが、ここには私と女房、そしてふたりの子どもしかおらん
+EN: Daisuke「I don't know what you are imagining but, only me,＿my wife, and my two children live here.」
+PT: Não sei o que você está imaginando, mas aqui só moramos eu, a minha esposa e os nossos dois filhos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@133 fala id=16865 locutor=瀬菜 alinh=id
+JP: え――結婚してるんですか……
+EN: Sena「Eh, you're married...?」
+ES: 「Eh, estás casado...?」
+PT: Hã — o senhor é casado...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@135 fala id=16866 locutor=瀬菜 alinh=id
+JP: うはっ！　そ、それって、妻には内緒の……背徳の恋じゃないですか！！
+EN: Sena「Uha! D-Does that mean, you have a secret affair＿apart from your wife!!?」
+PT: Uhá! E-então é um amor proibido, escondido da esposa!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@137 fala id=16867 locutor=瀬菜 alinh=id
+JP: お、オジサマ……普段はどんなお仕事を？
+EN: Sena「Y-You... What do you do for work?」
+ES: 「Y-Tú... A qué te dedicas?」
+PT: S-senhor coroa... e no dia a dia, trabalha com o quê?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@138 fala id=16092 locutor=大介 alinh=id
+JP: ……なぜ、今それが関係ある
+EN: Daisuke「...Why? What does that have to do with anything＿now?」
+PT: ......Que importância tem isso agora?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@141 fala id=16868 locutor=瀬菜 alinh=id
+JP: ふふふ、私の目はごまかせませんよ……
+EN: Sena「Fufufu, you can't fool my eyes...」
+ES: 「Fufufu, no puedes engañar a mis ojos...」
+PT: Hihihi, o meu olho não se engana...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@143 fala id=16869 locutor=瀬菜 alinh=id
+JP: 人生相談にその身体は必要ないでしょう？
+EN: Sena「You don't need such a body for life counseling,＿right?」
+PT: Pra dar conselho de vida não precisa desse corpo, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@144 fala id=16093 locutor=大介 alinh=id
+JP: ……今はおまえたちのために人生相談を聞いてやっているがな、本来の私は現職の警察官だ
+EN: Daisuke「...I'm doing life counseling for people like you. In＿actuality, I'm an active police officer.」
+PT: ......Agora estou ouvindo os pedidos de conselho de vida de vocês, mas, na verdade, sou policial na ativa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@146 fala id=16870 locutor=瀬菜 alinh=id
+JP: けっ、警察官！？
+EN: Sena「P-Police officer!?」
+ES: 「P-Policía!?」
+PT: P-policial!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@149 fala id=16871 locutor=瀬菜 alinh=id
+JP: ふ、ふふふ……ふふふふふ……こ、これは、レアシチュｋｔｋｒ！！
+EN: Sena「Fu-fufufu... fufufufufu... Th-This rare situation has＿come!!」
+PT: Hi, hihihi... hihihihihi... i-isso é situação rara, chegou, chegou!!
+NT: ｋｔｋｒ (きたこれ, gíria de internet: 'chegou!') → 'chegou, chegou!!'. | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@153 fala id=16872 locutor=瀬菜 alinh=id
+JP: 些細なミスで取り逃した犯人……相手は何年も追い続けてきた宿敵……
+EN: Sena「You let a criminal run free due to a slight mistake...＿the old enemy you've chased for years...」
+PT: O criminoso que escapou por um descuido bobo... o arqui-inimigo que ele perseguiu por anos...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@155 fala id=16873 locutor=瀬菜 alinh=id
+JP: なのに、手配写真を見るたびになぜか高鳴る＿胸の鼓動――
+EN: Sena「And yet, whenever you look at his wanted poster＿your heart beats faster, your heart throbs...」
+PT: E, mesmo assim, toda vez que vê a foto de procurado, sem saber por quê, o coração dispara—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@158 fala id=16874 locutor=瀬菜 alinh=id
+JP: 今度こそ捕まえる……そんな気持ちが、いつの間にかこれまでとは違うものに――
+EN: Sena「"I'll get him this time, for sure..." That feeling, at＿some point, just turned into something else entirely.」
+PT: "Desta vez eu te pego"... esse sentimento, sem ele perceber, vira outra coisa—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@159 fala id=16094 locutor=大介 alinh=id
+JP: な、なんの話をしているのだ？
+EN: Daisuke「W-What are you talking about?」
+ES: 「Q-Qué estás diciendo?」
+PT: D-do que você está falando?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@161 fala id=16875 locutor=瀬菜 alinh=id
+JP: そして数年ぶりの遭遇っ！　少しやつれた相手の苦労を偲びつつ――
+EN: Sena「Then after a few years, the encounter! You＿somehow sense the hardships of your worn-out＿opponent-」
+PT: E então o reencontro, depois de anos! Imaginando o sofrimento do outro, um pouco abatido—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@163 fala id=16876 locutor=瀬菜 alinh=id
+JP: はぁ……はぁ……廃屋の柱に手錠で縛りつけ『もうお前を逃がしはしない……！』とベルトに手を掛け――
+EN: Sena「Haa... Haa... Hand-cuffing him to a pillar in an＿abandoned house "I'm never letting you get away＿again...!" You say as you reach for the belt--」
+PT: Haa... haa... algemado a uma pilastra de um casarão abandonado, "agora você não me escapa mais...!", e põe a mão no cinto—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@165 fala id=16877 locutor=瀬菜 alinh=id
+JP: うはぁッ！！　う｛105：は｝｛110：は｝｛115：は｝｛120：は｝｛125：ぁ｝｛130：ッ｝｛135：！｝｛140：！｝｛145：！｝｛150：！｝
+EN: Sena「Uhaa!! U｛105：ha｝｛110：ha｝｛115：ha｝｛120：ha｝｛125：a｝｛130：a｝｛135：!｝｛140：!｝｛145：!｝｛150：!｝」
+ES: 「Uhaa!! U｛105：ha｝｛110：ha｝｛115：ha｝｛120：ha｝｛125：a｝｛130：a｝｛135：!｝｛140：!｝｛145：!｝｛150：!｝」
+PT: Uháh!! Uháháah!!!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@168 fala id=16878 locutor=瀬菜 alinh=id
+JP: ああっ！　でもでも犯人の鬼畜攻め×ガチムチオヤジ受けも悪くないですよっ！？
+EN: Sena「Ahh! But then again, the culprit being a brute seme＿x muscular uncle uke ain't bad at all!?」
+PT: Aah! Mas, mas, o criminoso ativo e cruel × o coroa parrudo passivo também não é nada mal!?
+NT: 攻め/受け (jargão BL) → 'ativo'/'passivo', como em _GSEN_0029E. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@170 fala id=16879 locutor=瀬菜 alinh=id
+JP: うへへ……黒光りする警棒がオジサマめがけてずっぷりと――
+EN: Sena「Uhehe... Then you take your black lustrous baton＿and you soakingly-」
+PT: Uhehe... o cassetete preto e lustroso entrando fundo no senhor coroa—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@171 fala id=16095 locutor=大介 alinh=id
+JP: ずっぷりと――どうなるというのだ？
+EN: Daisuke「Soakingly? What are you saying happens?」
+ES: 「Empapadamente? Qué dices que pasa?」
+PT: Entrando fundo — e o que acontece?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@174 fala id=16880 locutor=瀬菜 alinh=id
+JP: ハッ――！！
+EN: Sena「Haaa!!」
+ES: 「Haaa!!」
+PT: Ah—!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@176 fala id=16881 locutor=瀬菜 alinh=id
+JP: い、いえ……これは……その……
+EN: Sena「N-No... I mean... um...」
+ES: 「N-No... Quiero decir... em...」
+PT: N-não... isso... é que...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@178 fala id=16882 locutor=瀬菜 alinh=id
+JP: あう……
+EN: Sena「Ahhh...」
+ES: 「Ahhh...」
+PT: Auh...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@180 fala id=16883 locutor=瀬菜 alinh=id
+JP: ううっ……
+EN: Sena「Urghhh...」
+ES: 「Ughhh...」
+PT: Uuh...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@181 fala id=16096 locutor=大介 alinh=id
+JP: ど、どうしたのだ……？
+EN: Daisuke「W-What's wrong...?」
+ES: 「Q-Qué pasa...?」
+PT: O-o que houve...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@183 fala id=16884 locutor=瀬菜 alinh=id
+JP: うううっ……うわぁぁぁぁぁぁん！！
+EN: Sena「Uuu...Uwaaaaaaaahh!!」
+ES: 「Uuu...Uwaaaaaaaahh!!」
+PT: Uuuh... uaaaaaaaaaah!!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@185 fala id=16885 locutor=瀬菜 alinh=id
+JP: ま、またやっちゃったよ～！
+EN: Sena「I-I did it again!」
+ES: 「L-Lo hice otra vez!」
+PT: E-eu fiz de novo~!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@188 fala id=16886 locutor=瀬菜 alinh=id
+JP: いやぁぁぁだれか殺して～！　早く殺して～！！
+EN: Sena「Nooooooo, somebody kill me! Hurry up and kill me!!」
+ES: 「Nooooooo, alguien mátame! Apúrate y mátame!!」
+PT: Nããão, alguém me mata~! Me mata logo~!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@189 fala id=16097 locutor=大介 alinh=id
+JP: お、落ち着け……！
+EN: Daisuke「C-Calm down...!」
+ES: 「C-Cálmate...!」
+PT: A-acalme-se...!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@191 fala id=16887 locutor=瀬菜 alinh=id
+JP: これが落ち着いていられるものですか～！　っていうか殺せ～！！
+EN: Sena「I can't calm down after that! So kill me!!」
+ES: 「No puedo calmarme después de eso! Así que mátame!!」
+PT: Como é que eu vou ficar calma~! Aliás, me mata~!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@192 fala id=16098 locutor=大介 alinh=id
+JP: ぐ……ぐぬぬ……
+EN: Daisuke「Gn... uuuu...」
+ES: 「Gn... uuuu...」
+PT: Gr... grrr...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@193 fala id=16099 locutor=大介 alinh=id
+JP: はぁ～～～～
+EN: Daisuke「Haaaa~~」
+ES: 「Haaaa~~」
+PT: Haaaaaaa...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote B (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@194 fala id=16100 locutor=大介 alinh=id
+JP: ｛150：喝ぁぁぁぁぁぁっ｝
+EN: Daisuke「｛150：Stoooooop!!｝」
+ES: 「｛150：Paraaaaa!!｝」
+PT: KATSUUUUUUU!
+NT: 喝 (grito de repreensão zen) → 'KATSU'. | Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@200 fala id=16888 locutor=瀬菜 alinh=id
+JP: ヒィッ――！！
+EN: Sena「Eeeeek!!」
+ES: 「Eeeeek!!」
+PT: Hiii—!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@202 fala id=16889 locutor=瀬菜 alinh=id
+JP: …………
+EN: Sena「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@204 fala id=16890 locutor=瀬菜 alinh=id
+JP: ……ぐすっ
+EN: Sena「...*sniffle*」
+ES: 「...*snif*」
+PT: ......Snif.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@205 fala id=16891 locutor=瀬菜 alinh=id
+JP: す、すいません先生……
+EN: Sena「S-Sorry, Sensei...」
+ES: 「S-Perdón, Sensei...」
+PT: D-desculpa, professor...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@206 fala id=16101 locutor=大介 alinh=id
+JP: ふん……落ち着いたか
+EN: Daisuke「Mmm... Have you calmed down now?」
+ES: 「Mmm... Te has calmado ahora?」
+PT: Hmpf... acalmou-se?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@207 fala id=16102 locutor=大介 alinh=id
+JP: 突然どうしたというのだ。もはや何でもないとは言わせんぞ？
+EN: Daisuke「What's with that sudden outburst? You can't tell＿me that it's nothing, right?」
+PT: O que deu em você, de repente? Agora não vou deixar você dizer que não é nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@209 fala id=16892 locutor=瀬菜 alinh=id
+JP: ううっ……。そ、その……あたしって妄想による補完力が抜群なんですよね……
+EN: Sena「Uuu... U-Um... I'm really good at having delusions...」
+ES: 「Uuu... U-Um... Soy realmente buena teniendo delirios...」
+PT: Uuh... é-é que... eu tenho uma capacidade enorme de completar as coisas com a imaginação...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@211 fala id=16893 locutor=瀬菜 alinh=id
+JP: それで……妄想が止まらなくなってしまうというか……暴走してしまうというか……
+EN: Sena「And... I can't stop my delusions from happening, or＿rather... I go berserk...」
+PT: Aí... a fantasia não para, ou melhor... sai do controle...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@212 fala id=16894 locutor=瀬菜 alinh=id
+JP: いつもこうなんです……周りが見えなくなっちゃって……
+EN: Sena「It's always like this... I lose sight of what's around＿me...」
+PT: É sempre assim... eu deixo de ver o que tá em volta...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@215 fala id=16895 locutor=瀬菜 alinh=id
+JP: っていうか、もういやぁぁぁっ！　こんなの見られたら生きていけないよーっ！
+EN: Sena「I mean, no moreeee! I can't live after being seen＿like this!」
+PT: Aliás, não aguento maaais! Se alguém me vê assim, eu não consigo mais viver!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@216 narracao id=16103 alinh=id
+JP: ……一応、世間とズレているという認識はあるのだな
+EN: ...Well, at least she realizes that it isn't normal in the＿eyes of society.
+PT: ......Ao menos ela tem consciência de que está fora do normal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@217 fala id=16104 locutor=大介 alinh=id
+JP: ふむ……むしろ、お前はもっと自分を晒すべきではないのか……？
+EN: Daisuke「Hmm... On the contrary, shouldn't you try to expose＿your true nature more...?」
+PT: Hum... pelo contrário, não seria melhor você se mostrar mais...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@219 fala id=16896 locutor=瀬菜 alinh=id
+JP: そ、そんなことしたら浮いちゃうじゃないですか～
+EN: Sena「I-If I do that, then I'll be cut off from society.」
+ES: 「S-Si hago eso, quedaré cortada de la sociedad.」
+PT: S-se eu fizer isso, vou ficar deslocada~
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@220 fala id=16105 locutor=大介 alinh=id
+JP: 何を恐れることがある……？
+EN: Daisuke「What's so scary about that...?」
+ES: 「Qué tiene de miedo eso...?」
+PT: O que há para temer...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@222 fala id=16897 locutor=瀬菜 alinh=id
+JP: だ、だってこんなんじゃ人とうまくコミュニケーションが取れないですし
+EN: Sena「I mean, I won't be able to communicate with＿people if I act like that.」
+PT: É-é que, desse jeito, eu não consigo me comunicar direito com as pessoas.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@224 fala id=16898 locutor=瀬菜 alinh=id
+JP: ゲーム制作の現場では、周囲との連携を取ることが一番重要なんです……！
+EN: Sena「In the field of game development, the most＿important thing is earning the cooperation of＿others...!」
+PT: Num ambiente de criação de jogos, o mais importante é a colaboração com quem tá em volta...!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@225 fala id=16106 locutor=大介 alinh=id
+JP: ゲーム制作？
+EN: Daisuke「Game development?」
+ES: 「Desarrollo de juegos?」
+PT: Criação de jogos?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@228 fala id=16899 locutor=瀬菜 alinh=id
+JP: ぐすっ……あたしの目指す、夢なんです
+EN: Sena「*sniffle*...It's my goal, my dream.」
+ES: 「*snif*...Es mi meta, mi sueño.」
+PT: Snif... é o sonho que eu quero alcançar.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@229 fala id=16107 locutor=大介 alinh=id
+JP: そうか……
+EN: Daisuke「Really...」
+ES: 「De verdad...」
+PT: Entendo...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@231 fala id=16108 locutor=大介 alinh=id
+JP: だがむしろそれを隠すことで困るのはお前の方ではないのか？
+EN: Daisuke「However, wouldn't that mean that you would be＿troubled over hiding it?」
+PT: Mas, escondendo isso, quem vai ter problemas não é você?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@233 fala id=16900 locutor=瀬菜 alinh=id
+JP: え……？
+EN: Sena「Eh...?」
+ES: 「Eh...?」
+PT: Hã...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@235 fala id=16109 locutor=大介 alinh=id
+JP: 本音を隠したうわべだけの付き合いで、真の連携など取れるはずがなかろう
+EN: Daisuke「Having a superficial relationship while you hide＿your true feelings, there's no way you could have＿true cooperation.」
+PT: Numa convivência só de fachada, escondendo o que se sente de verdade, não há como haver colaboração de verdade.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@236 fala id=16110 locutor=大介 alinh=id
+JP: 真の連携とは相互理解の上に成り立つものだからな
+EN: Daisuke「True cooperation is formed on the basis of mutual＿understanding.」
+PT: Porque a colaboração de verdade se constrói sobre a compreensão mútua.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@238 fala id=16901 locutor=瀬菜 alinh=id
+JP: う……
+EN: Sena「Urgh...」
+ES: 「Ugh...」
+PT: Ugh...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@240 fala id=16902 locutor=瀬菜 alinh=id
+JP: …………
+EN: Sena「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@242 fala id=16903 locutor=瀬菜 alinh=id
+JP: ……確かに……そうかもしれません……
+EN: Sena「...Certainly... That may be true...」
+ES: 「...Ciertamente... Puede que sea cierto...」
+PT: ......É... talvez seja isso.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@243 fala id=16111 locutor=大介 alinh=id
+JP: 警察の現場でも、長年連れ添った相棒ほど頼りになる者はいない。互いをよく理解しあっているからな
+EN: Daisuke「Even in the police force, there is no one as reliable＿as one's partner whom you've worked many years＿with. They understand each other too well.」
+PT: Na polícia também, ninguém é mais confiável do que um parceiro de muitos anos. Porque um compreende bem o outro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@244 fala id=16112 locutor=大介 alinh=id
+JP: 自分の、そして他人の命を預かる仕事である以上、真の己が恥ずかしいなどと言っている場合ではない
+EN: Daisuke「When you're in a job where your life, and other＿lives are on the line, there is no time to be＿embarrassed about yourself.」
+PT: Num trabalho em que se tem nas mãos a própria vida e a dos outros, não dá para ficar dizendo que tem vergonha de quem se é de verdade.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@245 fala id=16113 locutor=大介 alinh=id
+JP: そして、それは警察に限らずどの現場でも同じと言えるはずである――たとえゲーム制作の場であろうともな
+EN: Daisuke「And this isn't limited to the police. You could say＿this about any job, even game development.」
+PT: E isso deve valer para qualquer ambiente, não só a polícia — mesmo que seja o da criação de jogos.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@247 fala id=16904 locutor=瀬菜 alinh=id
+JP: はい……
+EN: Sena「Yeah...」
+ES: 「Sí...」
+PT: Sim...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@249 fala id=16905 locutor=瀬菜 alinh=id
+JP: ……というか、長年連れ添った相棒って……うへへｗｗｗ
+EN: Sena「...But wait, partner you've worked many years with...＿Uhehe lol.」
+PT: ......Aliás, parceiro de muitos anos... uhehe kkk
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@251 fala id=16906 locutor=瀬菜 alinh=id
+JP: や、やっぱ警察と言えばバディものの俺様攻め×ツンデレ受けが鉄板ですよね！！
+EN: Sena「I-I guess when the topic is about the police, a＿selfish seme x a tsundere uke is sure to happen!!」
+PT: N-no fim, falou em polícia, história de dupla com o ativo convencido × o passivo tsundere é o clássico, né!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@252 fala id=16114 locutor=大介 alinh=id
+JP: …………
+EN: Daisuke「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@255 fala id=16907 locutor=瀬菜 alinh=id
+JP: ――ハッ！？
+EN: Sena「...Ah?!」
+ES: 「...Ah?!」
+PT: —Ah!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@256 fala id=16115 locutor=大介 alinh=id
+JP: ただし、もっと晒せとは言ったが、どこでもいいということではない！
+EN: Daisuke「However, when I said to expose your true nature＿more often, I don't mean you can do it anywhere＿you like!」
+PT: Mas, embora eu tenha dito para se mostrar mais, não é em qualquer lugar!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@257 fala id=16116 locutor=大介 alinh=id
+JP: 人が話しているときは真面目に聞けっ！！
+EN: Daisuke「Listen carefully to people when they are talking!!」
+ES: 「Escucha cuidadosamente＿a la gente cuando está hablando!!」
+PT: Quando alguém está falando, ouça com seriedade!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@259 fala id=16908 locutor=瀬菜 alinh=id
+JP: ヒッ！　す、すいませーん！
+EN: Sena「Eek! S-Sorry!」
+ES: 「Eek! P-Perdón!」
+PT: Hii! D-desculpaaa!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@263 fala id=16909 locutor=瀬菜 alinh=id
+JP: ありがとうございましたー
+EN: Sena「Thank you very much~」
+ES: 「Muchas gracias~」
+PT: Muito obrigadaaa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@274 fala id=16117 locutor=大介 alinh=id
+JP: ……行ったか
+EN: Daisuke「...So she left.」
+ES: 「...Así que se fue.」
+PT: ......Já foi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@275 narracao id=16118 alinh=id
+JP: ……とんでもない娘だったな
+EN: ...What an outrageous girl.
+ES: ...Qué chica tan escandalosa.
+PT: ......Que moça incrível.
+NT: Narração (N): o Daisuke pensando. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@277 fala id=16119 locutor=大介 alinh=id
+JP: 本日の教訓！！
+EN: Daisuke「Today's moral lesson!!」
+ES: 「La lección moral de hoy!!」
+PT: A lição de hoje!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@278 fala id=16120 locutor=大介 alinh=id
+JP: ｛135：己を偽るな！＿偽ることこそ己を追いつめることだ！！｝
+EN: Daisuke「｛135：Don't pretend to be somebody you're＿not! A false pretense will only drive＿you into a corner!!｝」
+PT: Não finja ser quem não é!＿Fingir é justamente se encurralar!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@286 fala id=17030 locutor=佳乃 alinh=id
+JP: ――こうして大介さんは今夜も、迷える乙女の道を照らし出したのです。＿それではまた、月夜の晩にお会いしましょう
+EN: Yoshino「And so, Daisuke has guided the path of another lost＿maiden. Let us meet on another moonlit night.」
+PT: —E assim, mais uma noite, o Daisuke iluminou o caminho de uma donzela perdida.＿Então, até a próxima noite de luar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@290 fala id=17031 locutor=佳乃 alinh=id
+JP: ねえ、お父さん……
+EN: Yoshino「Hey, Darling...」
+ES: 「Oye, Querido...」
+PT: Querido...
+NT: お父さん (a esposa chamando o marido) → 'Querido', como em _JDAI_0000A. | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@291 fala id=16121 locutor=大介 alinh=id
+JP: なんだ？
+EN: Daisuke「What is it?」
+ES: 「Qué pasa?」
+PT: O que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@292 fala id=17032 locutor=佳乃 alinh=id
+JP: ……あなたがツンデレ受けって……悪くないと思うのよ、ウフフ……
+EN: Yoshino「...You being a tsundere uke... I don't think that's bad,＿ufufu...」
+PT: ......Você como passivo tsundere... acho que não é nada mal, hihihi...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@293 fala id=16122 locutor=大介 alinh=id
+JP: ……か、母さん……？
+EN: Daisuke「...H-Honey...?」
+ES: 「...M-Mi amor...?」
+PT: ......M-mãe...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
