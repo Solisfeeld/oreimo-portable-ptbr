@@ -9,3 +9,6 @@ Registro separado da auditoria das falas reservadas/separadas que o `@claude` n�
 | 3 | Saori | `RH_B3` | 94 | 5 | 89 | `BLOCO03_REVISAO_HUMANA.md` |
 | 4 | Saori | `RH_B4` | 25 | 6 | 19 | `BLOCO04_REVISAO_HUMANA.md` |
 | L2 | Kirino (`_BKIR_0000A` a `_BKIR_0024A`) | `RH_L2` | 231 | 8 | 223 | `L2_REVISAO_HUMANA.md` |
+| 5 | Manami (`_EMAN_0001A` a `_EMAN_0009A`) | `RH_B5` (sem ocorrências) | 0 | 0 | 0 | — (conferido em `BLOCO07_REVISAO_HUMANA.md`) |
+| 6 | Manami (`_EMAN_0010A` a `_EMAN_0021A`) | `RH_B6` (sem ocorrências) | 0 | 0 | 0 | — (conferido em `BLOCO07_REVISAO_HUMANA.md`) |
+| 7 | Manami (`_EMAN_0022A` a `_EMAN_0030E`) | `RH_B7` | 14 | 4 | 10 | `BLOCO07_REVISAO_HUMANA.md` |
