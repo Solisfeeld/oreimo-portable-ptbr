@@ -1,6 +1,6 @@
 # L3, bloco 12, parte 1: rota Kanako (`_KIFK_0000A` a `_KIFK_0004A`) — 24/12/2026
 
-**Estado: 12 propostas (L3-913 a L3-924) AGUARDANDO APROVAÇÃO. Nada aplicado às cenas.**
+**Estado: 12 propostas (L3-913 a L3-924) APROVADAS (autonomia editorial, sem ajuste) e APLICADAS ao fonte em 24/12 (item `L3_B12_P1`, `--sem-obj`; 0 recusadas). OBJ em memória pendente na etapa local.**
 
 * Cobertura: 333 falas L3 (MAPA_L3) + 5 títulos = 338 registros. Cenas: 0000A 62, 0001T 72, 0002A 75, 0003A 83, 0004A 41. O `COBERTURA_L3_BLOCO12_P1.tsv` tem 349 linhas: os 338 registros e mais 11 "EXCLUÍDA" (10 reservadas e 1 T-5, sem sobreposição). Não há avisos de interface. Bate com o pedido.
 * **Alcance real da leitura:** das 333 falas, 177 estão no `revisao_humana/` e foram só identificadas pelo script; o texto delas não foi exibido nem avaliado (na cobertura, linhas "SEPARADA"). As outras 156 foram lidas contra JP, EN e ES (onde há), sem o contexto das linhas mascaradas. O texto das 10 reservadas e da T-5 também não foi exibido.
@@ -15,14 +15,16 @@
 * Títulos: os 5 são iguais no `envpsp.tsv` (tokens 5773, 5777, 5781, 5785, 5789); nenhuma proposta. O `_KIFK_0001T`@1 está no `revisao_humana/` e foi só comparado por script.
 * Fila humana (título/`envpsp.tsv`, gráfico/UI, máquina local): nenhum item novo.
 * Layout: cada proposta medida com `construir.layout` (mesmo número de caixas do PT vigente, até 3 linhas, até 480 u; maior: 476). O medidor reproduziu 20 dos 20 valores registrados na parte 3 do bloco 11.
-* Não rodados nesta rodada de leitura: o aplicador e os testes da nuvem.
+* Na rodada de leitura não foram rodados o aplicador nem os testes da nuvem. Os 6 testes da nuvem e a conferência das cenas foram rodados na aplicação, antes do commit.
 
-## Pontos para decidir
+## Pontos decididos na aprovação
 
-* **L3-917 + L3-919 ("Ih"):** mesma interjeição, na mesma cena; decidir juntas. `_KIFK_0009A`@156 e `_KIFK_0025A`@61, fora deste escopo, também usam "Eca" para げ; só registrado.
-* **L3-915 (`_KIFK_0001T`@63):** a pergunta a que a Ayase responde está no `revisao_humana/` e não foi lida; a proposta se apoia no EN e na @64.
+* **L3-917 + L3-919 ("Ih"):** mesma interjeição, na mesma cena; aprovadas juntas. `_KIFK_0009A`@156 e `_KIFK_0025A`@61, fora deste escopo, também usam "Eca" para げ; só registrado.
+* **L3-915 (`_KIFK_0001T`@63):** a pergunta a que a Ayase responde está no `revisao_humana/` e não foi lida; a proposta se apoiou no EN e na @64. Aprovada: na decisão editorial, o contexto foi conferido contra a @60 ("......Quer saber?").
 
 ## Separadas com possível correção (decisão humana)
+
+Intocadas nesta aplicação; ficam para a auditoria `RH_B12`.
 
 * `_KIFK_0003A`@214: 肩を組んで é um com o braço no ombro do outro; "de braço dado" descreve outra pose.
 * `_KIFK_0004A`@103: "hoje" fica solto no fim da frase.
