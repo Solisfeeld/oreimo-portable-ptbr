@@ -18,3 +18,4 @@ Registro separado da auditoria das falas reservadas/separadas que o `@claude` n√
 | 11 | Sena (`_GSEN_0017T` a `_GSEN_0029E`) | `RH_B11` | 227 | 22 | 205 | `BLOCO11_REVISAO_HUMANA.md` |
 | 12 | Kanako (`_KIFK_0000A` a `_KIFK_0016A`) | `RH_B12` | 507 | 13 | 494 | `BLOCO12_REVISAO_HUMANA.md` |
 | 13 | Kanako (`_KIFK_0017A` a `_KIFK_0039E`) | `RH_B13` | 419 | 14 | 405 | `BLOCO13_REVISAO_HUMANA.md` |
+| 14 | Irm√£s da Kuroneko (`_IYAM_0000A` a `_LTAM_0003A`) | `RH_B14` | 268 | 15 | 253 | `BLOCO14_REVISAO_HUMANA.md` |

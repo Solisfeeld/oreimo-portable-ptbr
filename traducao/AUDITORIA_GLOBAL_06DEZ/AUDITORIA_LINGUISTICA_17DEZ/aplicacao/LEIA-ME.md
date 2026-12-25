@@ -306,3 +306,7 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 ## Auditoria `revisao_humana/`, bloco 13 (24/12; item `RH_B13`)
 - 14 falas do D2 em 8 cenas (`_KIFK_0017A` 1, `_KIFK_0022A` 2, `_KIFK_0023A` 2, `_KIFK_0027A` 3, `_KIFK_0029A` 1, `_KIFK_0030T` 3, `_KIFK_0031A` 1, `_KIFK_0032A` 1): **419 falas auditadas** (`405` mantidas, `0` recusadas; 6 títulos `@1` ignorados). ST sem mudança (`rev1`); aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_RH_B13_22DEZ/`. Entrada: `entradas_22dez/RH_B13.tsv`.
 - Exceções L5: **2 removidas** (`_KIFK_0023A`@70 e @71, V5; **191 restantes**). Relatório: `L3_23DEZ/revisao_humana_auditoria/BLOCO13_REVISAO_HUMANA.md` + `COBERTURA_RH_BLOCO13.tsv`. OBJ em memória pendente na etapa local.
+
+## Auditoria `revisao_humana/`, bloco 14 (24/12; item `RH_B14`)
+- 15 falas do D2 em 6 cenas (`_IYAM_0005A` 3, `_IYAM_0008E` 1, `_LTAM_0000A` 2, `_LTAM_0001A` 4, `_LTAM_0002A` 3, `_LTAM_0003A` 2): **268 falas auditadas** (`253` mantidas, `0` recusadas; 4 títulos `@1` ignorados; inclui `_LTAM_0000A`@138/@164 de `L2_22dez/bloco3/SEPARADAS_REVISAO_HUMANA.tsv`). ST sem mudança (`rev1`); aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_RH_B14_22DEZ/`. Entrada: `entradas_22dez/RH_B14.tsv`.
+- Exceções L5: **6 removidas** (`_LTAM_0000A`@122/@138, `_LTAM_0001A`@91/@349, `_LTAM_0002A`@439/@440; **185 restantes**). Relatório: `L3_23DEZ/revisao_humana_auditoria/BLOCO14_REVISAO_HUMANA.md` + `COBERTURA_RH_BLOCO14.tsv`. OBJ em memória pendente na etapa local.
