@@ -302,3 +302,7 @@ Autorização: `AG/PROMPT_MIKE_17DEZ_DECISOES_ETAPA2_LINGUISTICA.md` (aprovaçã
 - 4 falas do D2 em 3 cenas (`_KIFK_0038E` 1, `_IYAM_0004A` 1, `_JDAI_0002A` 2): `AUD-L3-01` (`L3-1029`), `AUD-L3-02` (`L3-1061`, 闇の眷属 = "da estirpe das trevas"), `AUD-L3-03` (`L3-1119`, registro da Saori + "conselhos de vida") e `AUD-L3-04` (resolve a retida `L3-1123` em `_JDAI_0002A`@136 sem corte no meio de sílaba). ST sem mudança (`rev1`); 0 recusadas; aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_AUD_L3_B13_B15_22DEZ/`. Entrada: `entradas_22dez/AUD_L3_B13_B15.tsv` (sem escape de aspas).
 - Exceções L5: **1 removida** de `testes/pontuacao_l5_excecoes.tsv` (`_JDAI_0002A`@136, V2; **193 restantes**).
 - Layout: todas em 1 cx, até 2 linhas (`_JDAI_0002A`@68 larg. 463; `_IYAM_0004A`@19 larg. 448; `_KIFK_0038E`@22 larg. 360; `_JDAI_0002A`@136 larg. 358). OBJ em memória pendente na etapa local.
+
+## Auditoria `revisao_humana/`, bloco 13 (24/12; item `RH_B13`)
+- 14 falas do D2 em 8 cenas (`_KIFK_0017A` 1, `_KIFK_0022A` 2, `_KIFK_0023A` 2, `_KIFK_0027A` 3, `_KIFK_0029A` 1, `_KIFK_0030T` 3, `_KIFK_0031A` 1, `_KIFK_0032A` 1): **419 falas auditadas** (`405` mantidas, `0` recusadas; 6 títulos `@1` ignorados). ST sem mudança (`rev1`); aplicação `--sem-obj`; backup `PF/_HISTORICO/LING_RH_B13_22DEZ/`. Entrada: `entradas_22dez/RH_B13.tsv`.
+- Exceções L5: **2 removidas** (`_KIFK_0023A`@70 e @71, V5; **191 restantes**). Relatório: `L3_23DEZ/revisao_humana_auditoria/BLOCO13_REVISAO_HUMANA.md` + `COBERTURA_RH_BLOCO13.tsv`. OBJ em memória pendente na etapa local.
