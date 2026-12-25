@@ -19,3 +19,5 @@ Registro separado da auditoria das falas reservadas/separadas que o `@claude` n�
 | 12 | Kanako (`_KIFK_0000A` a `_KIFK_0016A`) | `RH_B12` | 507 | 13 | 494 | `BLOCO12_REVISAO_HUMANA.md` |
 | 13 | Kanako (`_KIFK_0017A` a `_KIFK_0039E`) | `RH_B13` | 419 | 14 | 405 | `BLOCO13_REVISAO_HUMANA.md` |
 | 14 | Irmãs da Kuroneko (`_IYAM_0000A` a `_LTAM_0003A`) | `RH_B14` | 268 | 15 | 253 | `BLOCO14_REVISAO_HUMANA.md` |
+| 15 | Cenários extras (`_JDAI_0000A` a `_JDAI_0007A`) | `RH_B15` | 152 | 7 | 145 | `BLOCO15_REVISAO_HUMANA.md` |
+| **Total** | **100% (`RH_L2` + `RH_B1` a `RH_B15`)** | **16 itens** | **3850** | **233** | **3617** | **Fila 100% encerrada na nuvem (0 pendentes)** |
