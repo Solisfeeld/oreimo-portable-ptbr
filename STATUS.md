@@ -1,5 +1,10 @@
 # STATUS — Oreimo PT-BR
 
+> **26/12/2026 — Balão "página" da Lista O.R.E. (`sg_page`, D1 e D2) refeito com as letras do "page" original e aprovado pelo Mike:**
+> - `traducao/AUDITORIA_GLOBAL_06DEZ/SG_PAGE_LETRAS_ORIGINAIS_APROVADO_26DEZ/`. `RESERVA_22NOV_aq.tsv`: 2 linhas novas (327 de dados). O manifesto `22NOV_ap` não mudou e nenhuma ISO foi gerada.
+> - Tela Instalar: "Troca concluída." e "Pressione um botão" mantidos por decisão do Mike (não reabrir). As 17 Dicas do D1 com "......" aguardam decisão separada, sem reabrir o T-8.
+> - Falta ver no PPSSPP, nos dois discos, na Lista O.R.E.
+
 > **26/12/2026 — Rodapés de comando padronizados nos dois discos (aprovado pelo Mike e aplicado no fonte; falta ver no jogo):**
 > - Padrão único: escala `0,600` nos 78 comandos e margem direita `476` nos 23 tokens de x, por disco (101 números em cada `envpsp_numeros.tsv`; antes, `0,70` e `470`). Cores, `y`, alinhamento e largura do Histórico não mudaram.
 > - Textos: `表示切替` → "Trocar" (D1 6, D2 6); D2 `バックジャンプ` → "Voltar à fala" (2) e `再生` → "Tocar" em Músicas e Cenas (7). No Histórico, `再生` continua "Ouvir". Isto substitui os textos do `T-9`.

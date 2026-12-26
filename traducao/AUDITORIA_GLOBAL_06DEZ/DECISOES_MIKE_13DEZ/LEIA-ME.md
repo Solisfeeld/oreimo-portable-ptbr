@@ -64,6 +64,9 @@ só o que você autorizar. Depois vem o manifesto 22NOV_aq, a ISO de teste, a co
 G-1…G-13, foi o `bd_tmenu` (Iniciar / Ajuda / Sair do minijogo, D1 l.348 e D2 l.351), aprovado em `AG/BD_TMENU_LETTERING_EN_APROVADO_26DEZ/`. Falta ver no
 PPSSPP o que está na reserva.
 
+**26/12 — depois do encerramento:** o balão "página" (`sg_page`, D1 l.5 e D2 l.6) foi refeito com as letras do "page" original e aprovado:
+`AG/SG_PAGE_LETRAS_ORIGINAIS_APROVADO_26DEZ/`.
+
 ## 2. Texto (cenas, envpsp, Extras)
 | id | item | situação | opções / recomendação técnica | se aprovar | se rejeitar | material |
 |---|---|---|---|---|---|---|

@@ -4,6 +4,9 @@ Tradução brasileira nova de *Ore no Imouto ga Konna ni Kawaii Wake ga Nai
 Portable ga Tsuzuku Wake ga Nai*, **a partir do japonês**. Leia antes de agir:
 `STATUS.md` (onde paramos), `FORMATOS.md` (formatos), `GLOSSARIO.md` (estilo).
 
+> **26/12/2026 — Balão "página" da Lista O.R.E. (`sg_page`, D1 e D2)** refeito com as letras do original, aprovado e na `RESERVA_22NOV_aq.tsv`:
+> `traducao/AUDITORIA_GLOBAL_06DEZ/SG_PAGE_LETRAS_ORIGINAIS_APROVADO_26DEZ/`. Tela Instalar mantida ("Troca concluída."). Falta conferir no PPSSPP.
+
 > **26/12/2026 — Rodapés de comando padronizados (D1 e D2), aplicado no fonte:** escala `0,600` e margem direita `476` em todos os rodapés (101 números por
 > disco em `envpsp_numeros.tsv`); `表示切替` → "Trocar"; no D2, "Voltar à fala" e, em Músicas e Cenas, "Tocar" (substitui os textos do `T-9`). Falta conferir no
 > PPSSPP: lista no topo do `STATUS.md`; estrutura em `FORMATOS.md` §7.

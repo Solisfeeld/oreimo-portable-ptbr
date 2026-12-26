@@ -421,3 +421,4 @@ python3 traducao/PREPARACAO_FINAL_21NOV/ferramenta_a3/testes_a3.py   # A3 (usa b
 4. G-12 e G-13: encerrados pelo Mike em 25/12 e 26/12.
 5. `T-7`, `T-9`, `T-10`, `T-11` e os 2 títulos da Issue #2 (`_KIFK_0037A`/5921 e `_LTAM_0002A`/6105): encerrados e aplicados no fonte em 26/12 (**25/28 — 89%** na lista oficial; restam no ambiente local: `E-1`/`P04`, `E-2`/`AG08`, `L-1`, reconstrução de OBJ em memória, manifesto `22NOV_aq`/build e PPSSPP).
 6. Frente gráfica: encerrada no fonte em 26/12 (grupos **19/19 — 100%**, texturas **585/585 — 100%**), com o `bd_tmenu` D1/D2 por último (`traducao/AUDITORIA_GLOBAL_06DEZ/BD_TMENU_LETTERING_EN_APROVADO_26DEZ/`); restam o manifesto `22NOV_aq`, o build e o PPSSPP.
+7. Balão "página" da Lista O.R.E. (`sg_page`, D1/D2): refeito com as letras do original e aprovado em 26/12 (`traducao/AUDITORIA_GLOBAL_06DEZ/SG_PAGE_LETRAS_ORIGINAIS_APROVADO_26DEZ/`); já na `RESERVA_22NOV_aq.tsv`; falta o PPSSPP.
