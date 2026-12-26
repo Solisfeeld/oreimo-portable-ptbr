@@ -4,6 +4,12 @@ Tradução brasileira nova de *Ore no Imouto ga Konna ni Kawaii Wake ga Nai
 Portable ga Tsuzuku Wake ga Nai*, **a partir do japonês**. Leia antes de agir:
 `STATUS.md` (onde paramos), `FORMATOS.md` (formatos), `GLOSSARIO.md` (estilo).
 
+> **26/12/2026 — Frente de texto da lista oficial encerrada (`T-7`, `T-9`, `T-10`, `T-11` e 2 títulos da Issue #2):**
+> `T-7` mantido em JP (`_AASTARTPOINT` `@8`/`@19`); `T-9` aplicado no D2 (`envpsp.tsv`: 6 tokens do rodapé do Histórico, `4194` mantido);
+> `T-10` aplicado (`album.tsv`: 71/71 completos, `cp932` OK); `T-11` concluído (4 padronizações de título em par + 2.610/2.610 promovidas para
+> `ST: ok`; total `ok` D2 = 2.630); Issue #2 (`_KIFK_0037A`/5921 e `_LTAM_0002A`/6105) aplicada em par. Lista oficial: **25/28 (89%) concluídos**;
+> pendentes apenas itens locais (`E-1`/`P04`, `E-2`/`AG08`, `L-1`, OBJ em memória, manifesto `22NOV_aq`/build e PPSSPP).
+
 > **22/12/2026 — PROJETO RETOMADO (modo nuvem, ramo `arquivo-completo`; pedido `traducao/AUDITORIA_GLOBAL_06DEZ/PROMPT_MIKE_22DEZ_RETOMADA_NUVEM_LOTES_1_2.md`).**
 > A suspensão de 17/12 está encerrada e a ordem de apagar arquivos locais não vale mais. **Etapa L1 CONCLUÍDA NO FONTE: lotes 1, 2 e 3 = 143 falas aprovadas
 > e aplicadas** (119 + 24 do lote 3, aprovado em 22/12; D1 18, D2 125; ST ok só nas 18 do T-6): `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/aplicacao/LEIA-ME.md`.

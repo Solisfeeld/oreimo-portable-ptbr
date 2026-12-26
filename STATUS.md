@@ -1,5 +1,13 @@
 # STATUS — Oreimo PT-BR
 
+> **26/12/2026 — Frente de texto da lista oficial encerrada (`T-7`, `T-9`, `T-10`, `T-11` e 2 títulos da Issue #2):**
+> - `T-7`: encerrado sem alteração (2 falas de depuração em `_AASTARTPOINT` mantidas em JP, igual ao EN).
+> - `T-9`: 6 tokens do rodapé do Histórico D2 em `envpsp.tsv` (`4198`/`4249` → `"Ir à fala"`; `4205`/`4227`/`4256`/`4271` → `"Trocar exibição"`; `4194` mantido `"Voltar para esta fala?"`).
+> - `T-10`: 13 títulos do Álbum D2 preenchidos em `traducao/disco2/sistema/album.tsv` (71/71 completos, `cp932` e largura validados).
+> - `T-11`: 4 padronizações de título em par (`_CKUR_0018A`/5297, `_GSEN_0000A`/5937, `_GSEN_0014G`/5993, `_GSEN_0021G`/6021) e 2.610/2.610 unidades promovidas para `ST: ok` (`ok` no D2: 2.630).
+> - Issue #2: 2 títulos atualizados em par (`_KIFK_0037A`/5921 → `"Até o dia em que nos virmos de novo"`; `_LTAM_0002A`/6105 → `"Se dando bem com a Tamaki"`).
+> - Lista oficial: **25/28 (89%) concluídos** (`D-D1`, `G-1..G-13`, `T-1..T-11`). Pendentes apenas itens locais (`E-1`/`P04`, `E-2`/`AG08`, `L-1`, OBJ em memória, manifesto `22NOV_aq`/build e PPSSPP).
+
 > **22/12/2026 — PROJETO RETOMADO (modo nuvem, ramo `arquivo-completo`; pedido `traducao/AUDITORIA_GLOBAL_06DEZ/PROMPT_MIKE_22DEZ_RETOMADA_NUVEM_LOTES_1_2.md`).**
 > A suspensão de 17/12 está encerrada e a ordem de apagar arquivos locais não vale mais. **Etapa L1 CONCLUÍDA NO FONTE: lotes 1, 2 e 3 = 143 falas aprovadas
 > e aplicadas** (119 + 24 do lote 3, aprovado em 22/12; D1 18, D2 125; ST ok só nas 18 do T-6): `traducao/AUDITORIA_GLOBAL_06DEZ/AUDITORIA_LINGUISTICA_17DEZ/aplicacao/LEIA-ME.md`.
