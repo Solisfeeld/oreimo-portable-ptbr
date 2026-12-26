@@ -1,5 +1,10 @@
 # STATUS — Oreimo PT-BR
 
+> **26/12/2026 — Frente gráfica encerrada no fonte: grupos gráficos 19/19 (100%), texturas sem defeito conhecido 585/585 (100%):**
+> - Último item: `bd_tmenu` (Iniciar / Ajuda / Sair do minijogo, D1 e D2), aprovado com o fundo 100% transparente e as letras do EN: `traducao/AUDITORIA_GLOBAL_06DEZ/BD_TMENU_LETTERING_EN_APROVADO_26DEZ/`.
+> - 324 texturas corrigidas e aprovadas. `RESERVA_22NOV_aq.tsv`: 325 linhas de dados, sem duplicata. O manifesto `22NOV_ap` não mudou e nenhuma ISO foi gerada.
+> - Falta na etapa local: montar o `22NOV_aq`, gerar o build e ver no PPSSPP o que está na reserva. `P04`, `AG08` e `L-1` continuam pendentes.
+
 > **26/12/2026 — Frente de texto da lista oficial encerrada (`T-7`, `T-9`, `T-10`, `T-11` e 2 títulos da Issue #2):**
 > - `T-7`: encerrado sem alteração (2 falas de depuração em `_AASTARTPOINT` mantidas em JP, igual ao EN).
 > - `T-9`: 6 tokens do rodapé do Histórico D2 em `envpsp.tsv` (`4198`/`4249` → `"Ir à fala"`; `4205`/`4227`/`4256`/`4271` → `"Trocar exibição"`; `4194` mantido `"Voltar para esta fala?"`).

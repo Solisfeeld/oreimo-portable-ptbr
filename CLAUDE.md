@@ -4,6 +4,10 @@ Tradução brasileira nova de *Ore no Imouto ga Konna ni Kawaii Wake ga Nai
 Portable ga Tsuzuku Wake ga Nai*, **a partir do japonês**. Leia antes de agir:
 `STATUS.md` (onde paramos), `FORMATOS.md` (formatos), `GLOSSARIO.md` (estilo).
 
+> **26/12/2026 — Frente gráfica encerrada no fonte:** grupos gráficos **19/19 (100%)**, texturas sem defeito conhecido **585/585 (100%)**, 324 corrigidas e
+> aprovadas. Último item: `bd_tmenu` D1/D2 (`traducao/AUDITORIA_GLOBAL_06DEZ/BD_TMENU_LETTERING_EN_APROVADO_26DEZ/`). Tudo está na `RESERVA_22NOV_aq.tsv`; faltam o
+> manifesto `22NOV_aq`, o build e a conferência no PPSSPP (etapa local).
+
 > **26/12/2026 — Frente de texto da lista oficial encerrada (`T-7`, `T-9`, `T-10`, `T-11` e 2 títulos da Issue #2):**
 > `T-7` mantido em JP (`_AASTARTPOINT` `@8`/`@19`); `T-9` aplicado no D2 (`envpsp.tsv`: 6 tokens do rodapé do Histórico, `4194` mantido);
 > `T-10` aplicado (`album.tsv`: 71/71 completos, `cp932` OK); `T-11` concluído (4 padronizações de título em par + 2.610/2.610 promovidas para
