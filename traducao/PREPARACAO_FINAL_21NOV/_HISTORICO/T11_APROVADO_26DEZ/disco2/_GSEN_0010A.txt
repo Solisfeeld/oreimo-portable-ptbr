@@ -1,0 +1,312 @@
+# CENA _GSEN_0010A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: よその妹×俺の世話
+EN: Delusional Sister x My Assistance
+ES: Hermana Delirante x Mi Asistencia
+PT: A irmã dos outros × eu cuidando dela
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@12 fala id=14117 locutor=京介 alinh=id
+JP: しかしこれは……瀬菜の暴走をいかに止めるかが、今後の課題になっていきそうだな
+EN: Kyousuke「But you know... figuring out how to stop Sena from＿going wild should be the next topic of discussion.」
+PT: Mas isso... parar o descontrole da Sena vai ser o desafio daqui pra frente.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@13 fala id=13899 locutor=黒猫 alinh=id
+JP: 勿論あなたがやってくれるのよね、先輩？
+EN: Kuroneko「Of course you'll be handling that, right, Senpai?」
+ES: 「Por supuesto que tú te encargarás＿de eso, verdad, Senpai?」
+PT: É claro que quem vai fazer isso é você, não é, senpai?
+NT: Claude: revisada e integrada 2026-11-04 | L3-808 (L3 bloco 10 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@14 fala id=14118 locutor=京介 alinh=id
+JP: お、俺が？
+EN: Kyousuke「M-Me?」
+ES: 「Y-Yo?」
+PT: E-eu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@15 fala id=13900 locutor=黒猫 alinh=id
+JP: 雑用一般は自分が受け持つと言ったでしょう。それに、あの暴走に歯止めをかけるのも、進行管理の作業の一環よ
+EN: Kuroneko「You said you would be in charge of odd jobs.＿Besides, keeping her in check is linked to what＿management entails.」
+PT: Você disse que ficava com as tarefas avulsas em geral. E frear aquele descontrole também faz parte da coordenação.
+NT: Claude: revisada e integrada 2026-11-04 | L3-809 (L3 bloco 10 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@16 fala id=14119 locutor=京介 alinh=id
+JP: そ、そうなのか……
+EN: Kyousuke「I-Is that right...?」
+ES: 「E-Es cierto...?」
+PT: É-é mesmo...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@17 narracao alinh=seq
+JP: 俺、この仕事を侮ってたかもしれん。
+EN: I might have underestimated this job of mine.
+ES: Puede que haya subestimado este trabajo mío.
+PT: Acho que eu subestimei esse trabalho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@18 fala id=13901 locutor=黒猫 alinh=id
+JP: あなたには向いている仕事だと思うわ。せいぜいがんばって頂戴、“お兄さん”
+EN: Kuroneko「I think you're fit for the job. Do give it your best,＿"Onii-san."」
+PT: Acho que é um trabalho que combina com você. Esforce-se ao máximo, "irmão mais velho".
+NT: “お兄さん” (ironia da Kuroneko) → '"irmão mais velho"'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@19 narracao alinh=seq
+JP: ああ、そうか。＿そうだよな、良く考えたら俺は、年下の女に振り回されるのは慣れっこだ。
+EN: Ah, that's right. But of course, now that I thought＿about it, I'm quite used to dealing with younger＿girls.
+PT: Ah, é mesmo. Pensando bem, ser levado de um lado pro outro por garotas mais novas é comigo mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@20 narracao alinh=seq
+JP: はぁ……。＿まったく、妹ってのはどこのやつも手がかかるもんだぜ。
+EN: *sigh* Seriously though, little sisters are a handful,＿even if she isn't related to you.
+PT: Aff... Francamente, irmã mais nova, seja de quem for, dá trabalho.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@24 fala id=14120 locutor=京介 alinh=id
+JP: なあ、瀬菜
+EN: Kyousuke「Hey, Sena.」
+ES: 「Oye, Sena.」
+PT: Escuta, Sena.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 fala id=14774 locutor=瀬菜 alinh=id
+JP: なんでしょう、高坂先輩……
+EN: Sena「What is it, Kousaka-senpai...」
+ES: 「Qué pasa, Kousaka-senpai...」
+PT: O que foi, Kousaka-senpai...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@26 fala id=14121 locutor=京介 alinh=id
+JP: なに落ち込んでんだよ。これからおまえのゲームを作るんだぞ、もっと元気出せよ
+EN: Kyousuke「What's got you down? Your game will be made＿into a reality soon, so cheer up.」
+PT: Por que essa cara de desânimo? Agora a gente vai fazer o seu jogo, anima aí.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=14775 locutor=瀬菜 alinh=id
+JP: で、でも……！　あたしのせいで、真壁先輩が真っ白に燃え尽きちゃってるんですけど……！
+EN: Sena「B-But...! It's my fault that Makabe-senpai went＿completely pale and burned out...!」
+PT: M-mas...! Por minha culpa o Makabe-senpai ficou todo branco, consumido...!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@28 fala id=14122 locutor=京介 alinh=id
+JP: 彼は…………ゲーム制作の尊い犠牲になったんだ
+EN: Kyousuke「He's a... valuable sacrifice for the game's＿development.」
+PT: Ele...... foi um sacrifício nobre pela criação do jogo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@29 fala id=14559 locutor=真壁 alinh=id
+JP: 勝手に殺さないでください！
+EN: Makabe「Please don't just kill me off like that!」
+ES: 「Por favor no me mates así sin más!」
+PT: Não me mata sem me perguntar!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@30 narracao alinh=seq
+JP: ふさぎこんでいた真壁くんが、即座にツッコミを入れる。
+EN: The moping Makabe-kun immediately responded.
+ES: El abatido Makabe-kun respondió de inmediato.
+PT: O Makabe-kun, que estava abatido, rebateu na hora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 fala id=14123 locutor=京介 alinh=id
+JP: ……フッ、真壁よ。誰かがボケたらツッコミを入れざるを得ない……ツッコミ属性の悲しいサガだな……
+EN: Kyousuke「...Heh, oh Makabe. If someone plays dumb you can't＿help but make a remark... Such a sad trait of yours...」
+PT: ......Heh, Makabe. Quando alguém faz piada, não dá pra não rebater... que triste destino de quem nasceu pra corrigir...
+NT: ツッコミ属性 = quem nasceu para fazer o papel de tsukkomi (o que corrige a piada). | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@32 fala id=14560 locutor=真壁 alinh=id
+JP: は？
+EN: Makabe「Huh?」
+ES: 「Eh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 fala id=14776 locutor=瀬菜 alinh=id
+JP: 確かに元気そうですね
+EN: Sena「He does look better now.」
+ES: 「Se ve mejor ahora.」
+PT: Ele parece mesmo bem animado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 fala id=14124 locutor=京介 alinh=id
+JP: な？　だからおまえが気に病むことはないんだって
+EN: Kyousuke「See? That's why it's nothing to worry about.」
+ES: 「Ves? Por eso no hay nada de qué preocuparse.」
+PT: Viu? Por isso não precisa se martirizar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 fala id=14777 locutor=瀬菜 alinh=id
+JP: それじゃ……自重しなくてもいいってことでしょうか？
+EN: Sena「Then... I don't have to hold back?」
+ES: 「Entonces... no tengo que contenerme?」
+PT: Então... quer dizer que eu não preciso me conter?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@36 fala id=14125 locutor=京介 alinh=id
+JP: いや、それはしろ
+EN: Kyousuke「No, please do.」
+ES: 「No, por favor hazlo.」
+PT: Não, isso precisa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 narracao alinh=seq
+JP: 瀬菜を除く部員一同が、全力でうなずいた。
+EN: Everyone in the club besides Sena furiously＿nodded.
+PT: Todos os membros do clube, menos a Sena, balançaram a cabeça com força, concordando.
+NT: Claude: revisada e integrada 2026-11-04 | L3-810 (L3 bloco 10 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@40 fala id=14778 locutor=瀬菜 alinh=id
+JP: それにしても高坂先輩、部員一同の役割分担、見事でしたね
+EN: Sena「Putting that aside, you did a great job of assigning＿everyone roles.」
+PT: Mesmo assim, Kousaka-senpai, a divisão de tarefas de todo mundo ficou perfeita, hein.
+NT: @40–41 e @43–44 são ramos alternativos (a divisão deu certo / não deu). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@41 fala id=14126 locutor=京介 alinh=id
+JP: だろ？　昨夜頑張って考えたんだぜ？
+EN: Kyousuke「Right? I gave it a lot of thought last night.」
+ES: 「Verdad? Le di muchas vueltas anoche.」
+PT: Né? Eu passei a noite pensando, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=14781 locutor=瀬菜 alinh=id
+JP: それにしても高坂先輩、さっきの部員の役割分担……＿いまいちでしたね……
+EN: Sena「Putting that aside... you didn't do so well assigning＿everyone roles...」
+PT: Mesmo assim, Kousaka-senpai, aquela divisão de tarefas de agora há pouco... não ficou lá essas coisas...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@44 fala id=14128 locutor=京介 alinh=id
+JP: す、すまん……
+EN: Kyousuke「S-Sorry...」
+ES: 「P-Perdón...」
+PT: D-desculpa...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@45 fala id=14782 locutor=瀬菜 alinh=id
+JP: でも、一緒にゲーム作りを頑張ってくれるって気持ちは分かりました。＿嬉しかったです……
+EN: Sena「Still, I can see you're doing your best to help make＿this game. I am glad...」
+PT: Mas eu entendi que você quer se esforçar junto comigo pra fazer o jogo. Fiquei feliz...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@46 fala id=14779 locutor=瀬菜 alinh=id
+JP: これからも、頼りにしてますね♪
+EN: Sena「I'll be relying on you from now on♪」
+ES: 「Contaré contigo de ahora en adelante♪」
+PT: Daqui pra frente, conto com você♪
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 fala id=14127 locutor=京介 alinh=id
+JP: お、おう
+EN: Kyousuke「Y-Yeah.」
+ES: 「S-Sí.」
+PT: C-certo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@48 narracao alinh=seq
+JP: その弾んだ声、そして弾むおっぱい……。＿こ、これは来たんじゃねえか？
+EN: That lively voice, and that lively chest... I-Is this what＿I think it is?
+PT: Essa voz animada, e esses peitos saltitantes... I-isso não significa que a hora chegou?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@59 fala id=14783 locutor=瀬菜 alinh=id
+JP: でも、今後作業を進めていくに当たって、高坂先輩には一度勉強をしてもらった方がいい気がしますね
+EN: Sena「Still, to ensure that everything goes smooth sailing, I＿think Kousaka-senpai should have a taste of what's＿to come.」
+PT: Mas, pra continuar o trabalho daqui em diante, acho que você devia estudar um pouco, Kousaka-senpai.
+NT: Claude: revisada e integrada 2026-11-04 | L3-811 (L3 bloco 10 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@60 fala id=14784 locutor=瀬菜 alinh=id
+JP: ってことで、一緒に取材に行きませんか？
+EN: Sena「On that note, wanna help me gather data?」
+ES: 「Sobre eso, quieres ayudarme a recopilar datos?」
+PT: Então, não quer ir comigo fazer uma pesquisa de campo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=14785 locutor=瀬菜 alinh=id
+JP: ……高坂先輩？　あのー、聞いてます？
+EN: Sena「...Kousaka-senpai? Um, are you listening?」
+ES: 「...Kousaka-senpai? Eh, me estás escuchando?」
+PT: ......Kousaka-senpai? Hã, tá ouvindo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 fala id=14129 locutor=京介 alinh=id
+JP: ……あ、悪い悪い
+EN: Kyousuke「...Ah, sorry, sorry.」
+ES: 「...Ah, perdón, perdón.」
+PT: ......Ah, foi mal, foi mal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@63 narracao alinh=seq
+JP: おっぱいイベント消化で、頭があっちの方に行ってたわ。
+EN: While indulging in that breast event, I lost myself for＿a moment.
+PT: Com aquele evento dos peitos, minha cabeça acabou indo para outro lado.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@64 fala id=14130 locutor=京介 alinh=id
+JP: えーっとなんの話だっけ？
+EN: Kyousuke「Uh, what did you say?」
+ES: 「Uh, qué dijiste?」
+PT: Hã, do que a gente tava falando?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@65 fala id=14786 locutor=瀬菜 alinh=id
+JP: 取材ですよ。今後の為に、一度ご一緒したいなって
+EN: Sena「Collecting data. So you know what you're in for, I＿want you to come with me to try it out once.」
+PT: Da pesquisa de campo. Pensando no que vem pela frente, queria ir com você uma vez.
+NT: Claude: revisada e integrada 2026-11-04 | L3-812 (L3 bloco 10 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@66 fala id=14131 locutor=京介 alinh=id
+JP: おー、わかった。行こうぜ？
+EN: Kyousuke「Ah, I got it. Let's go.」
+ES: 「Ah, entendido. Vamos.」
+PT: Opa, entendi. Vamos, sim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@67 narracao alinh=seq
+JP: あとから思えば、このとき取材の詳細を聞いていなかったことで、俺は大変な目に遭うことになったんだよな……。
+EN: In hindsight, I ended up in a horrible ordeal... for not＿asking what kind of data we were collecting.
+PT: Pensando depois, foi por não ter perguntado os detalhes da pesquisa naquela hora que eu me dei muito mal...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1

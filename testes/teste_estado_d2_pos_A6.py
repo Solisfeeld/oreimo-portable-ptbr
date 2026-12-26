@@ -451,7 +451,8 @@ def main():
     neg(f"escala ｛80：｝ (redução) reinserida no PT em {k_esc} (T-5)",
         lambda A2, h: setattr(A2[k_esc[0]][k_esc[1]], "pt", "｛80：" + A2[k_esc[0]][k_esc[1]].pt + "｝"),
         lambda A2, h: v_codigos_estados(R, A2))
-    neg(f"ST promovido a ok sem registro em {k_a6}", lambda A2, h: setattr(A2[k_a6[0]][k_a6[1]], "st", "ok"),
+    k_rev1 = next((c, i) for c in sorted(A) for i, e in sorted(A[c].items()) if e.st == "rev1")
+    neg(f"ST promovido a ok sem registro em {k_rev1}", lambda A2, h: setattr(A2[k_rev1[0]][k_rev1[1]], "st", "ok"),
         lambda A2, h: v_codigos_estados(R, A2))
     neg("unidade apagada (_GSEN_0003A@52)", lambda A2, h: A2["_GSEN_0003A"].pop(52), est)
     neg("JP alterado (_GSEN_0003A@52)", lambda A2, h: setattr(A2["_GSEN_0003A"][52], "jp", A2["_GSEN_0003A"][52].jp + "。"),
@@ -459,9 +460,10 @@ def main():
     neg("AG19 revertido (_KIFK_0015A@108)",
         lambda A2, h: setattr(A2["_KIFK_0015A"][108], "pt", R["AG19"][("_KIFK_0015A", 108)]["PT_antes"]), est)
     if R["EDIT"]:
-        k_ed = sorted(R["EDIT"])[0]
-        neg(f"alteração editorial aprovada revertida {k_ed}",
-            lambda A2, h: setattr(A2[k_ed[0]][k_ed[1]], "pt", R["EDIT"][k_ed]["PT_antes"]), est)
+        k_ed = next((k for k in sorted(R["EDIT"]) if R["EDIT"][k]["PT_antes"] != R["EDIT"][k]["PT_depois"]), None)
+        if k_ed:
+            neg(f"alteração editorial aprovada revertida {k_ed}",
+                lambda A2, h: setattr(A2[k_ed[0]][k_ed[1]], "pt", R["EDIT"][k_ed]["PT_antes"]), est)
     neg("fala 104 alterada (_AKYO_0000A@240)", lambda A2, h: setattr(A2["_AKYO_0000A"][240], "pt", "Ei, cadê o save?"), est)
     neg("ST da regularização perdido", lambda A2, h: setattr(A2[sorted(nt_reg)[0][0]][sorted(nt_reg)[0][1]], "st", ""), est)
     neg("arquivo de cena alterado fora do registro (hash)", lambda A2, h: h.__setitem__("_BKIR_0000A.txt", "0" * 64),
