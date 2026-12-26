@@ -1,0 +1,698 @@
+# CENA _KIFK_0008A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: それぞれの家族
+EN: Different Types of Families
+ES: Diferentes tipos de familias
+PT: Cada família
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@17 narracao alinh=seq
+JP: 夜。俺は部屋で加奈子と電話をしていた。
+EN: Evening time. I talked to Kanako on the phone while＿in my room.
+PT: À noite. Eu estava no quarto, ao telefone com a Kanako.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@18 fala id=11125 locutor=加奈子 alinh=id
+JP: なーなー京介ぇ①
+EN: Kanako「Hey, hey Kyousukee①」
+ES: 「Oye, oye Kyousukee①」
+PT: Ei, ei, Kyousukeee①
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@19 fala id=11126 locutor=加奈子 alinh=id
+JP: 明日はどこ連れてってくれんの？
+EN: Kanako「Wanna go somewhere tomorrow?」
+ES: 「Quieres ir a algún lado mañana?」
+PT: Amanhã você vai me levar aonde?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@20 fala id=12262 locutor=京介 alinh=id
+JP: 明日か……そうだな
+EN: Kyousuke「Tomorrow, huh... Let's see...」
+ES: 「Mañana, eh... Veamos...」
+PT: Amanhã... deixa eu ver.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@21 fala id=12263 locutor=京介 alinh=id
+JP: ウチとかどうだ？
+EN: Kyousuke「How about my place?」
+ES: 「Qué tal mi casa?」
+PT: Que tal lá em casa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@22 fala id=11127 locutor=加奈子 alinh=id
+JP: あん？　ウチって……おまえん家のこと？
+EN: Kanako「Huh? "My place..." as in your home?」
+ES: 「Eh? "Mi casa..." como en tu hogar?」
+PT: Hã? "Lá em casa"... na sua casa?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike | RH-B12-11 (revisao_humana bloco 12) aprovada (autonomia editorial)
+ST: rev1
+
+@23 fala id=12264 locutor=京介 alinh=id
+JP: おう。明日親父がウチにいる日だからよ
+EN: Kyousuke「Yeah. Since tomorrow is a day when my dad is＿home.」
+PT: É. Amanhã é dia de o meu pai estar em casa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=12265 locutor=京介 alinh=id
+JP: ――おまえを紹介しようと思うんだ
+EN: Kyousuke「I was thinking of introducing you.」
+ES: 「Estaba pensando en presentarte.」
+PT: —Pensei em te apresentar.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote H (travessão duplo; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@25 fala id=11128 locutor=加奈子 alinh=id
+JP: ええっ！？　――マジでぇ？
+EN: Kanako「Eeh!? ...Seriously?」
+ES: 「Eeh!? ...En serio?」
+PT: Hããã!? —Sério?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@26 fala id=12266 locutor=京介 alinh=id
+JP: マジマジ。ダメか？
+EN: Kyousuke「Seriously serious. Is that bad?」
+ES: 「Serio serio. Es eso malo?」
+PT: Sério, sério. Não pode?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=11129 locutor=加奈子 alinh=id
+JP: や……だめじゃないけど……え～～っ
+EN: Kanako「No... Not that it's bad but... ehhh...」
+ES: 「No... No es que sea malo pero... ehhh...」
+PT: N... não é que não pode, mas... hããã~
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@28 fala id=11130 locutor=加奈子 alinh=id
+JP: やばい……きんちょーしてきた
+EN: Kanako「Crap... I'm getting nervous.」
+ES: 「Crap... Me estoy poniendo nerviosa.」
+PT: Ferrou... tô ficando nervosa.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@29 fala id=12267 locutor=京介 alinh=id
+JP: 大丈夫かよ？
+EN: Kyousuke「You alright?」
+ES: 「Estás bien?」
+PT: Tá bem?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@30 fala id=11131 locutor=加奈子 alinh=id
+JP: ……桐乃から聞いたんだけどさー、怖いんでしょ？　親父さん
+EN: Kanako「...I heard this from Kirino but, isn't he scary? Your＿dad.」
+PT: ......A Kirino me contou: o seu pai é assustador, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@31 fala id=12268 locutor=京介 alinh=id
+JP: まぁな
+EN: Kyousuke「Yeah.」
+ES: 「Sí.」
+PT: Bom, é.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@32 fala id=11132 locutor=加奈子 alinh=id
+JP: 地獄の鬼みてーなツラなんでしょ？
+EN: Kanako「Doesn't he have the face of a demon from hell?」
+ES: 「Acaso no tiene la cara de un demonio del infierno?」
+PT: Tem cara de demônio do inferno, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@33 fala id=12269 locutor=京介 alinh=id
+JP: まぁな
+EN: Kyousuke「Yeah.」
+ES: 「Sí.」
+PT: Bom, é.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 fala id=11133 locutor=加奈子 alinh=id
+JP: むりむりむりむり
+EN: Kanako「NopeNopeNopeNope」
+ES: 「NopeNopeNopeNope」
+PT: Não dá, não dá, não dá, não dá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@35 fala id=11134 locutor=加奈子 alinh=id
+JP: うひぃ～、話聞いてるだけでオシッコしたくなってきたもん
+EN: Kanako「Brrr~, just listening is making me want to pee,＿geez!」
+PT: Uhiii~, só de ouvir já me deu vontade de fazer xixi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 fala id=12270 locutor=京介 alinh=id
+JP: さっさと行って来い！
+EN: Kyousuke「Hurry up and go!」
+ES: 「Apúrate y ve!」
+PT: Então vai logo!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 fala id=11135 locutor=加奈子 alinh=id
+JP: うーい
+EN: Kanako「Aight~~」
+ES: 「Aight~~」
+PT: Táaa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 narracao alinh=seq
+JP: ……ったく。
+EN: ...Geez.
+ES: ...Geez.
+PT: ......Francamente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@39 fala id=12272 locutor=京介 alinh=id
+JP: ……………………
+EN: Kyousuke「........................」
+ES: 「........................」
+PT: ........................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@40 fala id=11136 locutor=加奈子 alinh=id
+JP: でさー
+EN: Kanako「So anyway-」
+ES: 「Así que de todos modos-」
+PT: Então~
+NT: Claude: revisada e integrada 2026-11-04 | L3-937 (L3 bloco 12 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@41 fala id=12273 locutor=京介 alinh=id
+JP: トイレに携帯を持って行くんじゃない！
+EN: Kyousuke「The toilet isn't somewhere you go with a cellphone!」
+ES: 「El inodoro no es a donde vas con un celular!」
+PT: Não leva o celular pro banheiro!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@42 fala id=11137 locutor=加奈子 alinh=id
+JP: チッ、うっせーな
+EN: Kanako「Tch, you're annoying.」
+ES: 「Tch, eres molesto.」
+PT: Tsc, que chato.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=12274 locutor=京介 alinh=id
+JP: 部屋に置いて行けよ
+EN: Kyousuke「Leave it in your room and go.」
+ES: 「Déjalo en tu habitación y ve.」
+PT: Deixa no quarto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@44 fala id=11138 locutor=加奈子 alinh=id
+JP: はいはい、わーったよ
+EN: Kanako「Yeah yeah, I understanddd~」
+ES: 「Yeah yeah, entiendooo~」
+PT: Tá, tá, entendi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 narracao alinh=seq
+JP: ……今度こそ行ったらしい。
+EN: ...Looks like she went this time for sure.
+ES: ...Parece que fue esta vez seguro.
+PT: ......Desta vez parece que foi mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 narracao alinh=seq
+JP: やれやれ……デリカシーってもんをもうちょい身につけて欲しいぜ。
+EN: Good grief... I'd like her to learn more about this＿little thing called "delicacy".
+PT: Francamente... queria que ela tivesse um pouco mais de noção.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@47 narracao alinh=seq
+JP: …………。
+EN: ............。
+ES: ............。
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@48 fala id=11879 locutor=彼方 alinh=id
+JP: もしもーし、きょーすけくん？
+EN: Kanata「Heeello, Kyou-suke-kun?」
+ES: 「Heeello, Kyou-suke-kun?」
+PT: Alôôô, Kyousuke-kun?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@49 fala id=12278 locutor=京介 alinh=id
+JP: えっ！？　か、彼方さん？
+EN: Kyousuke「Eh!? Ka-Kanata-san?」
+ES: 「Eh!? Ka-Kanata-san?」
+PT: Hã!? K-Kanata-san?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@50 fala id=11880 locutor=彼方 alinh=id
+JP: ですです
+EN: Kanata「Yup, yup.」
+ES: 「Yup, yup.」
+PT: Isso mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@51 fala id=11881 locutor=彼方 alinh=id
+JP: いまちょっと聞こえちゃったんだけど、カナちゃんをご家族に紹介するんだって？
+EN: Kanata「I overheard a bit just now, but you're going to＿introduce Kana-chan to your family, huh?」
+PT: Acabei ouvindo agora há pouco: você vai apresentar a Kana-chan pra sua família, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@52 fala id=12279 locutor=京介 alinh=id
+JP: ええ、そのつもりです
+EN: Kyousuke「Yeah, that's the plan.」
+ES: 「Sí, ese es el plan.」
+PT: Sim, é a ideia.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@53 fala id=11882 locutor=彼方 alinh=id
+JP: そっか。じゃ、話しちゃおっかな
+EN: Kanata「I see. Well, I guess I should tell you then.」
+ES: 「Ya veo. Bueno, supongo que debería decirte entonces.」
+PT: Ah, é. Então vou te contar uma coisa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@55 fala id=12280 locutor=京介 alinh=id
+JP: ？　はあ
+EN: Kyousuke「?  Huh...」
+ES: 「? Huh...」
+PT: ? Tá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@57 fala id=11883 locutor=彼方 alinh=id
+JP: ――あたしたち、親と仲が悪くてさ。で――いま姉妹で二人暮らししてんだよね
+EN: Kanata「-We're on bad terms with our parents, see. So, we＿siblings are living with just the two of us.」
+PT: —A gente não se dá bem com os nossos pais. E aí — agora a gente mora junto, só as duas irmãs.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike | L5 lote H (travessão duplo; norma de 17/12) aprovado pelo Mike | L3-938 (L3 bloco 12 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@58 fala id=11884 locutor=彼方 alinh=id
+JP: あはは、いわゆる複雑な家庭環境ってやつ？
+EN: Kanata「Ahaha, what is it called, the so called "complicated＿family background" kind of thing?」
+PT: Ahaha, o tal ambiente familiar complicado, sabe?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@59 narracao alinh=seq
+JP: ………………そうだったのか。
+EN: ..................That's how it was.
+ES: ..................Así era.
+PT: ..................Então era isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@60 narracao alinh=seq
+JP: だから――
+EN: That's why-
+ES: Por eso-
+PT: Por isso—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote H (travessão duplo; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@79 fala id=11139 locutor=加奈子 alinh=id
+JP: それに――――
+EN: Kanako「Besides...」
+ES: 「Además...」
+PT: E também——
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@80 fala id=11140 locutor=加奈子 alinh=id
+JP: ――――ウチ、親いねーし
+EN: Kanako「...I don't have parents.」
+ES: 「...Yo no tengo padres.」
+PT: ——lá em casa não tem pai nem mãe.
+NT: Repete a fala de _KIFK_0005A @56 (lembrança). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@97 fala id=12283 locutor=京介 alinh=id
+JP: ……………………
+EN: Kyousuke「........................」
+ES: 「........................」
+PT: ........................
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@98 fala id=11885 locutor=彼方 alinh=id
+JP: あ、深刻っぽく取らないでよ？　あたしたちにとっては、こんなの全然たいしたことないんだから
+EN: Kanata「Ah, don't take it so seriously, okay? Because for us,＿it's no big deal at all.」
+PT: Ah, não leva pro lado sério, tá? Pra gente, isso não é nada de mais.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@99 fala id=11886 locutor=彼方 alinh=id
+JP: シリアスモードになられると、むしろ困るかな
+EN: Kanata「If you go "serious mode," I think it's actually＿bothersome.」
+PT: Se você entrar no modo sério, até atrapalha.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 fala id=12284 locutor=京介 alinh=id
+JP: 分かりました。シリアスにならんように聞いときます
+EN: Kyousuke「I understand. I'll listen without getting serious.」
+ES: 「Entiendo. Escucharé sin ponerme serio.」
+PT: Entendi. Vou ouvir sem ficar sério.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@101 narracao alinh=seq
+JP: 複雑な家庭環境――か。
+EN: "Complicated family background", huh.
+ES: "Antecedentes familiares complicados", eh.
+PT: Ambiente familiar complicado — hein.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike | L3-939 (L3 bloco 12 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@102 fala id=11887 locutor=彼方 alinh=id
+JP: そうしてくれると助かるよ
+EN: Kanata「I'll appreciate it if you'd do just that.」
+ES: 「Lo apreciaré si haces justo eso.」
+PT: Assim você me ajuda.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@103 fala id=11888 locutor=彼方 alinh=id
+JP: で、えっと、結局何が言いたいかっていうとね
+EN: Kanata「So, um, about what I've been wanting to say.」
+ES: 「Entonces, um, sobre lo que he estado queriendo decir.」
+PT: Então, é, no fim o que eu quero dizer é:
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@104 fala id=11889 locutor=彼方 alinh=id
+JP: カナちゃん、まともな家庭ってのに免疫ないから、すっごい緊張しちゃうと思うんだ
+EN: Kanata「Kana-chan isn't used to a wholesome family, so I＿think she'll get super nervous.」
+PT: a Kana-chan não tem costume com uma família normal, então acho que ela vai ficar supernervosa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@106 fala id=11890 locutor=彼方 alinh=id
+JP: だから――
+EN: Kanata「Therefore...」
+ES: 「Por lo tanto...」
+PT: Por isso—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote H (travessão duplo; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@108 fala id=12286 locutor=京介 alinh=id
+JP: フォローします、俺が
+EN: Kyousuke「I'll back her up.」
+ES: 「La respaldaré.」
+PT: Eu dou uma força pra ela.
+NT: Claude: revisada e integrada 2026-11-04 | L3-940 (L3 bloco 12 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@109 fala id=12287 locutor=京介 alinh=id
+JP: 任せてください
+EN: Kyousuke「Leave it to me.」
+ES: 「Déjalo a mí.」
+PT: Pode deixar comigo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@110 fala id=11891 locutor=彼方 alinh=id
+JP: …………ありがとう
+EN: Kanata「...Thanks.」
+ES: 「...Gracias.」
+PT: ............Obrigada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@111 fala id=11892 locutor=彼方 alinh=id
+JP: すっごいね
+EN: Kanata「Amazing, isn't it?」
+ES: 「Increíble, no es así?」
+PT: Que incrível.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@112 fala id=12288 locutor=京介 alinh=id
+JP: え？
+EN: Kyousuke「Eh?」
+ES: 「Eh?」
+PT: Hã?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@113 fala id=11893 locutor=彼方 alinh=id
+JP: ――カナちゃん、いい人見つけたよ
+EN: Kanata「...Kana-chan found a good person.」
+ES: 「...Kana-chan encontró una buena persona.」
+PT: —A Kana-chan encontrou uma pessoa boa.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@114 fala id=11894 locutor=彼方 alinh=id
+JP: さっき初めて会ったときは『ヤバ……姉妹揃って男の趣味同じじゃん』ってハラハラしたんだけどさ
+EN: Kanata「When we met for the first time earlier, I was so＿flustered thinking "Crap, us sisters have the same＿taste in men."」
+PT: Quando te conheci agora há pouco, fiquei apreensiva pensando "ferrou... as duas irmãs com o mesmo gosto pra homem".
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@115 fala id=12289 locutor=京介 alinh=id
+JP: ど、どういう意味ですか！？
+EN: Kyousuke「W-What do you mean by that?!」
+ES: 「Q-Qué quieres decir con eso?! 」
+PT: C-como assim!?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@116 fala id=11895 locutor=彼方 alinh=id
+JP: あははははは
+EN: Kanata「Ahahahahaha!」
+ES: 「Ahahahahaha!」
+PT: Ahahahahaha.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@117 fala id=11896 locutor=彼方 alinh=id
+JP: ――安心したって意味だよん♪
+EN: Kanata「It means I'm relieved♪」
+ES: 「Significa que estoy aliviada♪」
+PT: —Quer dizer que eu fiquei aliviada♪
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@118 fala id=11141 locutor=加奈子 alinh=id
+JP: ふぃ～、すっきり
+EN: Kanako「Phew~, so refreshing~」
+ES: 「Phew~, tan refrescante~」
+PT: Ufaaa, que alívio.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@119 fala id=11897 locutor=彼方 alinh=id
+JP: おおっと、戻ってきやがったか！
+EN: Kanata「Whoa, she's coming back!」
+ES: 「Whoa, ella está volviendo!」
+PT: Opa, voltou!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@120 fala id=11898 locutor=彼方 alinh=id
+JP: んじゃね、きょーすけくん。愛してるよん①
+EN: Kanata「See you, Kyousuke-kun. I wuv you~①」
+ES: 「Nos vemos, Kyousuke-kun. Te amo~①」
+PT: Então tchau, Kyousuke-kun. Te amo, viu①
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@123 fala id=12290 locutor=京介 alinh=id
+JP: ………………ふぅ、やっぱ姉妹だな
+EN: Kyousuke「...*sigh*, they're definitely sisters.」
+ES: 「...*suspiro*, definitivamente son hermanas.」
+PT: ..................Ufa, são irmãs mesmo.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@124 fala id=11142 locutor=加奈子 alinh=id
+JP: おまたー
+EN: Kanako「I'm back~」
+ES: 「Ya volví~」
+PT: Desculpa a demora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@125 fala id=12291 locutor=京介 alinh=id
+JP: おう
+EN: Kyousuke「Yo.」
+ES: 「Yo.」
+PT: Tá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@126 fala id=12292 locutor=京介 alinh=id
+JP: 結局どうする？　マジでキツいなら、また今度でもいいけど
+EN: Kyousuke「So, what are we going to do? If it's too hard, we＿can always do it some other time.」
+PT: No fim, o que você quer fazer? Se for muito pesado, pode ficar pra outra vez.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@127 fala id=11143 locutor=加奈子 alinh=id
+JP: うーん、いまトイレで考えてたんだけどよー
+EN: Kanako「Hmmm, I thought about it just now while on the＿toilet but...」
+PT: Hmm, eu tava pensando no banheiro agora, sabe,
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@128 fala id=11144 locutor=加奈子 alinh=id
+JP: 結局いつかは会わなくちゃなんねーんだよなぁ
+EN: Kanako「I'll have to meet them eventually anyway...」
+ES: 「Tendré que conocerlos eventualmente de todos modos...」
+PT: no fim, uma hora eu vou ter que encontrar ele, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@129 fala id=12293 locutor=京介 alinh=id
+JP: まぁ、付き合ってりゃ、いつかはな
+EN: Kyousuke「Well, since we're dating, sooner or later.」
+ES: 「Bueno, ya que estamos saliendo, tarde o temprano.」
+PT: Bom, se a gente tá namorando, uma hora vai ter.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@130 narracao alinh=seq
+JP: 俺が加奈子の両親に会う日も、いつか来るのだろうか。
+EN: I wonder if the day when I meet Kanako's parents＿will come someday.
+PT: Será que um dia também vai chegar a hora de eu conhecer os pais da Kanako?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA | RH-B12-12 (revisao_humana bloco 12) aprovada (autonomia editorial)
+ST: rev1
+
+@131 fala id=11145 locutor=加奈子 alinh=id
+JP: じゃ、明日会うわ
+EN: Kanako「Then, I'll meet them tomorrow.」
+ES: 「Entonces, los conoceré mañana.」
+PT: Então eu vou amanhã.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@132 fala id=12295 locutor=京介 alinh=id
+JP: そか
+EN: Kyousuke「I see.」
+ES: 「Ya veo.」
+PT: Ah, é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@133 fala id=12296 locutor=京介 alinh=id
+JP: まぁ、安心しとけ。俺が付いててやるからよ
+EN: Kyousuke「Well, relax. Since I'll be with you.」
+ES: 「Bueno, relájate. Ya que estaré contigo.」
+PT: Bom, fica tranquila. Eu vou estar do seu lado.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@134 fala id=11146 locutor=加奈子 alinh=id
+JP: ………………へっ？
+EN: Kanako「...Huh?」
+ES: 「...Eh?」
+PT: ..................Hã?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@135 narracao alinh=seq
+JP: ……フッ、決まった。
+EN: ...Heh, perfect.
+ES: ...Heh, perfecto.
+PT: ......Heh, mandei bem.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@136 narracao alinh=seq
+JP: この女、いまので俺に惚れ直したね。
+EN: This girl, with this she'll fall in love with me all over＿again.
+PT: Com essa, a garota se apaixonou por mim de novo.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@139 fala id=11147 locutor=加奈子 alinh=id
+JP: ぷっ
+EN: Kanako「Pfft-」
+ES: 「Pfft-」
+PT: Pff.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@140 fala id=12299 locutor=京介 alinh=id
+JP: オイ、いま噴き出したろ？
+EN: Kyousuke「Hey, you just laughed, didn't you?」
+ES: 「Oye, te reíste recién, verdad?」
+PT: Ei, você riu agora, não riu?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@141 fala id=11148 locutor=加奈子 alinh=id
+JP: いや、だっておめー
+EN: Kanako「I mean, you just-」
+ES: 「O sea, tú acabas de-」
+PT: Não, é que você...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@142 fala id=11149 locutor=加奈子 alinh=id
+JP: 『俺が付いててやるからよ』
+EN: Kanako「"Since I'll be with you."」
+ES: 「"Ya que estaré contigo."」
+PT: "Eu vou estar do seu lado."
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@143 fala id=11150 locutor=加奈子 alinh=id
+JP: ｛150：ブフーッｗｗｗｗ｝
+EN: Kanako「｛150：Bwahaha!! lololol｝」
+ES: 「｛150：Bwahaha!! jajajaja｝」
+PT: Bwahahah kkkk
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@144 fala id=12300 locutor=京介 alinh=id
+JP: こ、このクソガキ……
+EN: Kyousuke「Th-This damn brat...」
+ES: 「E-Esta maldita mocosa...」
+PT: E-essa pirralha...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@145 fala id=11151 locutor=加奈子 alinh=id
+JP: うひゃひゃひゃ……ハァ……ハァ……
+EN: Kanako「Ahahaha... haa... haa...」
+ES: 「Ahahaha... haa... haa...」
+PT: Uhyahyahya... haa... haa...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@148 fala id=11152 locutor=加奈子 alinh=id
+JP: ――頼りにしてんよ、京介①
+EN: Kanako「-I'll be relying on you, Kyousuke①」
+ES: 「-Voy a confiar en ti, Kyousuke①」
+PT: —Tô contando com você, Kyousuke①
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1

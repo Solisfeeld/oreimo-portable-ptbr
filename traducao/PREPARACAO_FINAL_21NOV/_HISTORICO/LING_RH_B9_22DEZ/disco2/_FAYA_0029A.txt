@@ -1,0 +1,686 @@
+# CENA _FAYA_0029A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 嵐の夜に
+EN: On a Stormy Night
+ES: En Una Noche De Tormenta
+PT: Numa noite de tempestade
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@20 narracao alinh=seq
+JP: 俺は建物から出てすぐのところで待っていたあやせに、首を横に振った。
+EN: I left the building and went straight for where＿Ayase was waiting, shaking my head.
+PT: Saindo do prédio, fiz que não com a cabeça pra Ayase, que me esperava logo ali.
+NT: Claude: revisada e integrada 2026-11-04 | L3-755 (L3 bloco 9 parte 3) aprovada (autonomia editorial)
+ST: rev1
+
+@21 fala id=10649 locutor=京介 alinh=id
+JP: ……ダメだ。こっちも部屋は一杯だってさ
+EN: Kyousuke「...No good. They're all booked up.」
+ES: 「...No hay suerte. Están todos reservados.」
+PT: ......Não deu. Aqui também tá lotado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@23 fala id=9434 locutor=あやせ alinh=id
+JP: そうですか……
+EN: Ayase「I see...」
+ES: 「Ya veo...」
+PT: Ah, é...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@24 narracao alinh=seq
+JP: そう言ってあやせが見つめるのは、厚く垂れ込めた雲。吹きすさぶ風が大量の雨を叩きつけてくる。
+EN: Ayase looked up at the dark cloudy sky. It was＿raining heavily outside, accompanied with strong＿gusty winds.
+PT: Dizendo isso, a Ayase olha as nuvens pesadas. O vento forte joga chuva em cima da gente.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@30 fala id=9435 locutor=あやせ alinh=id
+JP: やっぱり、電車も止まってるみたいです。これからもっと風が強くなるって……
+EN: Ayase「Even the trains won't leave. They say the weather＿will get worse...」
+PT: Parece que o trem também parou mesmo. Disseram que o vento vai ficar ainda mais forte...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@31 fala id=10650 locutor=京介 alinh=id
+JP: ……やっぱり、どこかで宿を探すしかないか
+EN: Kyousuke「...We have to find somewhere to stay.」
+ES: 「...Tenemos que encontrar dónde quedarnos.」
+PT: ......O jeito é procurar um lugar pra ficar, então.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@37 fala id=9436 locutor=あやせ alinh=id
+JP: ……はい
+EN: Ayase「...Yes.」
+ES: 「...Sí.」
+PT: ......Sim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@38 narracao alinh=seq
+JP: どうやら台風が迫っている、らしい。規模も大きくて、ここももうすぐ暴風圏内に入るって話だ。
+EN: Apparently, a typhoon was drawing near. And a＿pretty big one, meaning we would soon find＿ourselves in the middle of the storm.
+PT: Pelo jeito, tem um tufão chegando. É grande, e logo esta região vai entrar na área de ventos fortes.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@39 narracao alinh=seq
+JP: その影響で交通機関はストップしてしまい、当然ホテルにも観光客の問い合わせが殺到して、満室状態だった。
+EN: Due to the weather conditions, all public＿transportation had stopped and as tourists flooded＿the hotels, they quickly ran out of rooms.
+PT: Por causa disso, o transporte parou e, claro, os hotéis foram inundados de turistas perguntando por vagas: lotados.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 fala id=9437 locutor=あやせ alinh=id
+JP: でも、他に宿は見当たりませんし……
+EN: Ayase「But we still can't find somewhere to stay...」
+ES: 「Pero todavía no podemos encontrar dónde quedarnos...」
+PT: Mas não tem outro lugar pra ficar...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@46 fala id=10651 locutor=京介 alinh=id
+JP: 空いてるかもしれない宿を聞いてきた。そこに行ってみよう
+EN: Kyousuke「Actually, I asked around and there might just be a＿place. Want to take a look?」
+PT: Perguntei por aí, e tem uma pousada que talvez tenha vaga. Vamos lá.
+NT: Claude: revisada e integrada 2026-11-04 | L3-756 (L3 bloco 9 parte 3) aprovada (autonomia editorial)
+ST: rev1
+
+@48 fala id=9438 locutor=あやせ alinh=id
+JP: 本当ですか？
+EN: Ayase「Really?」
+ES: 「En serio?」
+PT: Sério?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@49 fala id=10652 locutor=京介 alinh=id
+JP: 確証はないんだけど……ここでこうしているよりは、マシだろ
+EN: Kyousuke「I couldn't get any confirmation, but checking it out＿is better than just standing here.」
+PT: Não é garantido... mas é melhor do que ficar aqui parado.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@50 narracao alinh=seq
+JP: このままこうしていても、風邪をひくのがオチだしな。
+EN: Besides, we're both going to catch a cold if we＿stand around here much longer.
+PT: Se ficarmos assim, o mais provável é pegar um resfriado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@66 narracao alinh=seq
+JP: 結論から言うと、なんとか部屋を取ることはできた。……まあ、正直この台風で吹き飛んじまわないか心配なくらい、ボロい旅館だったけど。
+EN: After that, we managed to get a room to stay... Well,＿honestly I'm kind of worried whether this worn-out＿Japanese inn can stand against the strong winds.
+PT: Resumindo: conseguimos um quarto. ......Sinceramente, a pousada era tão caindo aos pedaços que eu tive medo de o tufão levar tudo.
+NT: auditoria 04/11: faltava ボロい旅館. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=9439 locutor=あやせ alinh=id
+JP: よかったですね、部屋が空いていて
+EN: Ayase「It's a good thing we found a vacant room, isn't it?」
+ES: 「Es bueno que encontráramos una habitación vacía, no?」
+PT: Que bom que tinha quarto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@74 fala id=10653 locutor=京介 alinh=id
+JP: 本当にな
+EN: Kyousuke「It sure is.」
+ES: 「Claro que sí.」
+PT: Pois é.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@75 narracao alinh=seq
+JP: お互いびしょびしょになってしまっていた。
+EN: We were both soaked to the bone.
+ES: Ambos estábamos empapados hasta los huesos.
+PT: Estávamos os dois encharcados.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@77 fala id=9440 locutor=あやせ alinh=id
+JP: ……このままじゃ、風邪をひいちゃいますね
+EN: Ayase「...We'll catch a cold like this.」
+ES: 「...Nos vamos a resfriar así.」
+PT: ......Assim, a gente vai se resfriar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@78 fala id=10654 locutor=京介 alinh=id
+JP: だな。先に風呂入るか……
+EN: Kyousuke「I guess. We should take a bath before that＿happens...」
+PT: É. Vamos tomar banho primeiro...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@97 narracao alinh=seq
+JP: 窓の外では、未だに雨と風の音が鳴り響いている。ニュースだと、今晩中には通り過ぎるって話だったけど……
+EN: The rain and wind were still loud outside the＿windows. The news had said the storm would pass＿during the evening, but...
+PT: Lá fora, ainda se ouve a chuva e o vento. No noticiário, diziam que o tufão ia passar ainda esta noite, mas...
+NT: Claude: revisada e integrada 2026-11-04 | L3-757 (L3 bloco 9 parte 3) aprovada (autonomia editorial)
+ST: rev1
+
+@98 fala id=9441 locutor=あやせ alinh=id
+JP: ……なんだか、落ち着きませんね
+EN: Ayase「It doesn't seem to be calming down...」
+ES: 「No parece calmarse...」
+PT: ......Sei lá, não consigo ficar tranquila.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@99 narracao alinh=seq
+JP: あやせが、俺の隣でぎこちなく笑った。多分俺も、同じような顔をしているだろう。
+EN: Ayase was sitting next to me, smiling awkwardly. I＿was probably also stuck with a pretty awkward＿expression.
+PT: A Ayase sorriu, meio sem jeito, do meu lado. Eu devia estar com a mesma cara.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@100 narracao alinh=seq
+JP: なにせ日帰りのはずが、いきなり一泊旅行になってしまったんだしな。緊張して当然っていうか……
+EN: What was supposed to have been a day trip had＿now turned into a trip over a day and a night. It's＿pretty natural to be nervous here...
+PT: Afinal, o que era pra ser um bate-volta virou de repente uma viagem com pernoite. É natural ficar nervoso...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@101 narracao alinh=seq
+JP: にしても、浴衣姿のあやせも可愛いな。マジで。
+EN: Still, Ayase is really cute in a yukata. Seriously.
+ES: Aun así, Ayase se ve realmente linda en yukata. En serio.
+PT: Mesmo assim, a Ayase de yukata também é fofa. Sério.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@102 fala id=9442 locutor=あやせ alinh=id
+JP: ……
+EN: Ayase「...」
+ES: 「...」
+PT: ......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@103 fala id=10655 locutor=京介 alinh=id
+JP: ……
+EN: Kyousuke「...」
+ES: 「...」
+PT: ......
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@104 fala id=10656 locutor=京介 alinh=id
+JP: 台風、早く過ぎるといいな？
+EN: Kyousuke「It'd be nice if the typhoon passes quickly.」
+ES: 「Sería agradable si el tifón pasara rápido.」
+PT: Tomara que o tufão passe logo, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@105 fala id=9443 locutor=あやせ alinh=id
+JP: そ、そうですね
+EN: Ayase「I-It would.」
+ES: 「S-Sí lo sería.」
+PT: É-é mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@106 fala id=9444 locutor=あやせ alinh=id
+JP: 電車、まだ復旧してないみたいですね
+EN: Ayase「And it seems the train isn't back up and running yet＿either.」
+PT: Parece que o trem ainda não voltou a funcionar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@107 fala id=10657 locutor=京介 alinh=id
+JP: あ、ああ……
+EN: Kyousuke「Y-Yeah...」
+ES: 「S-Sí...」
+PT: A-ah...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@108 fala id=9445 locutor=あやせ alinh=id
+JP: ……あっ！　せっかくの旅館なんで、お饅頭たべましょう！
+EN: Ayase「Ah! It's rare that we're at a Japanese inn, we just＿have to eat some steamed buns!」
+PT: ......Ah! Já que estamos numa pousada, vamos comer os manju!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@109 narracao alinh=seq
+JP: ぎこちない会話にたまりかねたのか、あやせがひときわ明るい声で言う。
+EN: Maybe she couldn't take any more of this awkward＿conversation, since she spoke up in a conspicuously＿bright voice.
+PT: Pelo jeito, sem aguentar a conversa travada, a Ayase falou com uma voz especialmente animada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@113 fala id=9446 locutor=あやせ alinh=id
+JP: あ、これ結構美味しいですよ？
+EN: Ayase「Ah, this is surprisingly good!」
+ES: 「Ah, esto es sorprendentemente rico!」
+PT: Ah, isto aqui é bem gostoso, viu?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@114 fala id=10658 locutor=京介 alinh=id
+JP: ……それじゃあ、俺もひとつ
+EN: Kyousuke「...I guess I'll have one too.」
+ES: 「...Supongo que yo también probaré uno.」
+PT: ......Então eu também vou pegar um.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@115 narracao alinh=seq
+JP: あやせの話題に乗っかるように、俺も饅頭に手を伸ばす。……あれ？　なんか味、変じゃないか？
+EN: Going with the flow, I took a steamed bun... Huh?＿Doesn't this taste kind of strange?
+PT: Entrando no assunto da Ayase, também peguei um manju. ......Ué? O gosto não tá estranho?
+NT: Os manju eram 酒饅頭 (com saquê) — revelado em @162 (reservada). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@119 fala id=9447 locutor=あやせ alinh=id
+JP: そういえば、お風呂も結構広かったですね
+EN: Ayase「That reminds me, the bath was pretty big, wasn't＿it?」
+PT: Pensando bem, o banho era bem grande, né?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@120 fala id=10659 locutor=京介 alinh=id
+JP: そうだな。……まあ、ボロかったけど
+EN: Kyousuke「I guess it was. Though it was still pretty worn-out.」
+ES: 「Supongo que sí. Aunque seguía bastante deteriorado.」
+PT: É. ......Bom, era meio caindo aos pedaços.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@121 narracao alinh=seq
+JP: あやせは緊張のためか、結構なペースで饅頭をパクパク食べている。
+EN: Ayase was quickly stuffing her mouth with the＿steamed buns. I guess she's still a bit nervous.
+PT: Talvez de nervoso, a Ayase come os manju num ritmo bem acelerado.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@122 fala id=9448 locutor=あやせ alinh=id
+JP: でも、やっぱり湯船で足を伸ばせるのって気持ちいいですよ
+EN: Ayase「Still, it feels good to be able to stretch your legs in＿the bath.」
+PT: Mas poder esticar as pernas na banheira é tão bom.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@123 fala id=9449 locutor=あやせ alinh=id
+JP: 他にお客さんもいなかったから、貸切みたいでしたし……
+EN: Ayase「And since there weren't any other guests, it was as＿if we reserved the entire bath.」
+PT: Não tinha mais nenhum hóspede, parecia até reservado só pra nós...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@127 narracao alinh=seq
+JP: 急にあやせの体が、くらっと揺れた。
+EN: Ayase's body suddenly started to sway for a＿moment.
+PT: De repente, o corpo da Ayase cambaleou.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@128 fala id=9450 locutor=あやせ alinh=id
+JP: あ、あれ……？
+EN: Ayase「H-Huh?」
+ES: 「H-Eh?」
+PT: U-ué...?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@129 fala id=10660 locutor=京介 alinh=id
+JP: おい、大丈夫か？
+EN: Kyousuke「Hey, are you okay?」
+ES: 「Hey, estás bien?」
+PT: Ei, tá tudo bem?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@130 fala id=9451 locutor=あやせ alinh=id
+JP: は、はい……なんでもないです……
+EN: Ayase「Y-Yes... It's nothing...」
+ES: 「S-Sí... No es nada...」
+PT: S-sim... não é nada...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@131 narracao alinh=seq
+JP: あやせは笑いながらそう言うと――こてん、と俺の方に頭を倒した。
+EN: Ayase smiled as she replied... and her head fell on＿my shoulder.
+PT: A Ayase disse isso sorrindo e—tomp—deitou a cabeça no meu ombro.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@135 fala id=10661 locutor=京介 alinh=id
+JP: お、おい……
+EN: Kyousuke「H-Hey...」
+ES: 「H-Hey...」
+PT: E-ei...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@136 fala id=9452 locutor=あやせ alinh=id
+JP: あの、お兄さん……？
+EN: Ayase「Um, Onii-san...?」
+ES: 「Um, Onii-san...?」
+PT: É, Onii-san...?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@137 narracao alinh=seq
+JP: とろけるように細められた瞳。
+EN: Her eyes were half-closed.
+ES: Sus ojos estaban entrecerrados.
+PT: Seus olhos estavam semicerrados, como se estivessem derretendo.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@138 fala id=9453 locutor=あやせ alinh=id
+JP: 手、握ってもらってもいいですか？
+EN: Ayase「Can you... hold my hand?」
+ES: 「Puedes... tomar mi mano?」
+PT: Pode segurar a minha mão?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@139 narracao alinh=seq
+JP: 上気した頬。
+EN: Her face was completely flushed.
+ES: Su cara estaba completamente roja.
+PT: As bochechas coradas.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Codex; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@140 fala id=10662 locutor=京介 alinh=id
+JP: あ、ああ、いいけど……
+EN: Kyousuke「S-Sure, I don't mind...」
+ES: 「C-Claro, no me molesta...」
+PT: A-ah, posso, mas...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@141 fala id=9454 locutor=あやせ alinh=id
+JP: なんだか、熱くって……これきっと、お兄さんのせいです……
+EN: Ayase「I'm feeling all hot... It just has to be your fault,＿Onii-san.」
+PT: Eu me sinto tão quente... Com certeza a culpa é sua, Onii-san...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@142 narracao alinh=seq
+JP: 浴衣もなんだか着崩れていて……
+EN: Even her yukata was worn-out...
+ES: Hasta su yukata estaba gastada...
+PT: Até o yukata dela estava meio desalinhado...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@143 fala id=9455 locutor=あやせ alinh=id
+JP: お兄さんも今、ドキドキしてるでしょう？　手を握ってるだけで、伝わってきます……
+EN: Ayase「Onii-san, your heart is also beating really fast, isn't it?＿I can feel it through your hand...」
+PT: Onii-san, seu coração também está disparado, não está? Só de segurar sua mão, já consigo sentir......
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Codex; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@144 fala id=9456 locutor=あやせ alinh=id
+JP: わたしも……確かめてみます……？
+EN: Ayase「Want to... check my pulse...?」
+ES: 「Quieres... revisar mi pulso...?」
+PT: Você quer... conferir o meu também...?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@145 narracao alinh=seq
+JP: こ、これは！　……そ、そういうことなのか！？　だとしても、まだ心の準備が……
+EN: W-Wait! ...Does she mean... that?! My body is not＿ready...
+PT: I-isso...! ......É-é disso que se trata!? Mesmo que seja, ainda não estou preparado......
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Codex; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@146 fala id=10663 locutor=京介 alinh=id
+JP: お、おいっ、冗談はそのくらいにしとけって……
+EN: Kyousuke「H-Hey, let's stop joking around now.」
+ES: 「H-Hey, dejemos de bromear ahora.」
+PT: E-ei, chega de brincadeira...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@147 fala id=9457 locutor=あやせ alinh=id
+JP: ね、確かめないんですか……？
+EN: Ayase「Hey, aren't you going to check...?」
+ES: 「Hey, no vas a revisar...?」
+PT: Então, não vai conferir......?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Codex; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@148 fala id=9458 locutor=あやせ alinh=id
+JP: お兄さん……
+EN: Ayase「Onii-san...」
+ES: 「Onii-san...」
+PT: Onii-san...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@155 narracao alinh=seq
+JP: 吐息が頬を撫でる。潤んだ視線が、迷う俺の心を鷲掴みにしていた。
+EN: Her breath was brushing against my face. Her＿clouded eyes took a hold of my confused heart.
+PT: A respiração dela roçava em minha bochecha. Aquele olhar úmido agarrava com força o meu coração confuso.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@156 fala id=10664 locutor=京介 alinh=id
+JP: あ、あやせっ！
+EN: Kyousuke「A-Ayase!」
+ES: 「A-Ayase!」
+PT: A-Ayase!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@157 narracao alinh=seq
+JP: 覚悟を決めて、あやせの顔をのぞき込んだ俺は――
+EN: I made up my mind and turned to look into her＿eyes...
+PT: Tomei coragem e me inclinei pra olhar o rosto de Ayase——
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Codex; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@158 fala id=10665 locutor=京介 alinh=id
+JP: ……あやせ？
+EN: Kyousuke「...Ayase?」
+ES: 「...Ayase?」
+PT: ......Ayase?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@159 narracao alinh=seq
+JP: 俺の肩に頭を載せたまま眠りこけているあやせの顔に、毒気を抜かれてしまった。
+EN: Ayase had fallen asleep with her head on my＿shoulder with an intoxicated expression on her face.
+PT: Vendo o rosto da Ayase, que tinha caído no sono com a cabeça no meu ombro, perdi toda a tensão.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@160 fala id=10666 locutor=京介 alinh=id
+JP: あやせ？　あやせさ～ん？　……完全に、寝てらっしゃる？
+EN: Kyousuke「Ayase? Ayase-san~? ...She's sound asleep?」
+ES: 「Ayase? Ayase-san~? ...Está profundamente dormida?」
+PT: Ayase? Ayase-saaan? ......A senhorita está dormindo pesado?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@161 narracao alinh=seq
+JP: ふと気になって、積み上げられた饅頭の包装紙を確認してみる。
+EN: Suddenly curious, I checked the wrapping paper＿on the remaining buns.
+PT: Fiquei curioso de repente e fui olhar a embalagem dos manjus empilhados.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@162 fala id=10667 locutor=京介 alinh=id
+JP: 酒饅頭……？　つまりあやせは、こいつのせいで……？
+EN: Kyousuke「Sake buns...? So thanks to these, Ayase...」
+ES: 「Panecillos de sake...? Así que gracias a estos, Ayase...」
+PT: Manju de saquê...? Então a Ayase ficou assim por causa disso...?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@163 narracao alinh=seq
+JP: 俺は思わず脱力しちまった。はは、そうですよね……
+EN: I suddenly felt all my energy drain from my body.＿Haha, yeah, that's it...
+PT: Perdi as forças na hora. Haha, claro, né...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G2 — só verificação objetiva (conteúdo sugestivo com menor); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@177 fala id=9459 locutor=あやせ alinh=id
+JP: お、おはようございます……
+EN: Ayase「G-Good morning...」
+ES: 「G-Buenos días...」
+PT: B-bom dia...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@178 narracao alinh=seq
+JP: 翌朝、あやせは昨日の夜の様子なんて微塵もなく――むしろ、一層ガチガチに緊張した様子だった。
+EN: The next morning, Ayase was back to normal... No＿actually, she might be even more nervous now than＿yesterday.
+PT: Na manhã seguinte, a Ayase não tinha nem sombra do jeito da noite anterior — pelo contrário, estava ainda mais travada de nervoso.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@179 narracao alinh=seq
+JP: どうやら、昨夜の記憶はあるみたいだけど……
+EN: She seems to remember some parts of last night,＿but...
+PT: Parece que ela se lembra da noite passada, mas...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@180 fala id=10668 locutor=京介 alinh=id
+JP: 台風、通り過ぎたみたいだな
+EN: Kyousuke「Looks like the typhoon has passed.」
+ES: 「Parece que el tifón pasó.」
+PT: Parece que o tufão passou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@186 fala id=9460 locutor=あやせ alinh=id
+JP: は、はい、そうですね……
+EN: Ayase「Y-Yes, it has.」
+ES: 「S-Sí, lo hizo.」
+PT: S-sim, é mesmo...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@187 fala id=10669 locutor=京介 alinh=id
+JP: ……帰るか
+EN: Kyousuke「...Let's go home, shall we?」
+ES: 「...Volvamos a casa, vale?」
+PT: ......Vamos pra casa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@189 fala id=9461 locutor=あやせ alinh=id
+JP: はい……
+EN: Ayase「Yes...」
+ES: 「Sí...」
+PT: Sim...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@202 fala id=9462 locutor=あやせ alinh=id
+JP: あの、お兄さん……？
+EN: Ayase「Um, Onii-san?」
+ES: 「Um, Onii-san?」
+PT: É... Onii-san...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote B (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@203 fala id=10670 locutor=京介 alinh=id
+JP: な、なんだ？
+EN: Kyousuke「W-What is it?」
+ES: 「Q-Qué pasa?」
+PT: Q-que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@209 fala id=9463 locutor=あやせ alinh=id
+JP: や、やっぱりいいです……
+EN: Ayase「N-No, it's nothing...」
+ES: 「N-No, no es nada...」
+PT: N-nada, deixa pra lá...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@210 narracao alinh=seq
+JP: 地元に帰ってきてからも、俺たちの間にはギクシャクとした空気が流れていた。
+EN: Even after we got back, there was this＿awkwardness between us.
+PT: Mesmo depois de voltarmos pra cidade, ainda pairava um clima travado entre nós.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@211 narracao alinh=seq
+JP: にしても、あの時のあやせ、めちゃくちゃ色っぽかったな……
+EN: On the other hand, Ayase had been so erotic last＿night...
+PT: Mas, falando nisso, a Ayase estava absurdamente sexy naquela hora...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: externa; grupo: G3 — reservada para revisão humana especializada; aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@226 fala id=9464 locutor=あやせ alinh=id
+JP: それじゃあ、ここで……
+EN: Ayase「Okay, I'm going this way, so...」
+ES: 「Okay, yo voy por aquí, así que...」
+PT: Então, eu fico por aqui...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike | L3-758 (L3 bloco 9 parte 3) aprovada (autonomia editorial)
+ST: rev1
+
+@227 fala id=10671 locutor=京介 alinh=id
+JP: 家の近くまで送ってくよ
+EN: Kyousuke「I'll walk you home.」
+ES: 「Te acompaño a casa.」
+PT: Eu te levo até perto da sua casa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@229 fala id=9465 locutor=あやせ alinh=id
+JP: いえ……ここで大丈夫ですから……
+EN: Ayase「No... I'm fine from here.」
+ES: 「No... Estoy bien desde aquí.」
+PT: Não... aqui está bom...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@230 fala id=10672 locutor=京介 alinh=id
+JP: ……わかった。気を付けて帰れよ？
+EN: Kyousuke「...Alright. Be careful on your way home.」
+ES: 「...Bien. Cuídate al volver a casa.」
+PT: ......Tá bom. Volta com cuidado, tá?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@236 fala id=9466 locutor=あやせ alinh=id
+JP: お兄さんも……じゃあ、また連絡します……
+EN: Ayase「You too, Onii-san... I'll call you.」
+ES: 「Tú también, Onii-san... Te llamaré.」
+PT: Você também... depois eu te mando mensagem...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@237 fala id=10673 locutor=京介 alinh=id
+JP: ああ
+EN: Kyousuke「Sure.」
+ES: 「Claro.」
+PT: Tá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@241 narracao alinh=seq
+JP: 俺はあやせの背中が見えなくなるまで見送っていた……。
+EN: I stood there looking after her until she＿disappeared from my view.
+PT: Fiquei olhando as costas da Ayase até ela sumir de vista...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@242 narracao alinh=seq
+JP: こうして俺とあやせの初めての旅行は、幕を閉じたのだった。
+EN: And so the curtains closed on our first trip together.
+ES: Y así, el telón se cerró en nuestro primer viaje juntos.
+PT: E assim terminou a primeira viagem minha e da Ayase.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

@@ -1,0 +1,822 @@
+# CENA _JDAI_0002A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 沙織編
+EN: Saori Chapter
+ES: Capítulo de Saori
+PT: Saori
+NT: 沙織編: título do segmento ('Saori'); conferir com o padrão dos títulos da rota do Daisuke (桐乃編 etc.). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=17000 locutor=佳乃 alinh=id
+JP: 難しいのは愛する技術ではなく、愛される技術である
+EN: Yoshino「"It's not the art of loving that's hard, but the art of＿being loved."」
+PT: O difícil não é a arte de amar, mas a arte de ser amado.
+NT: Citação atribuída a Alphonse Daudet no JP; tradução própria do JP. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 fala id=17001 locutor=佳乃 alinh=id
+JP: ――アルフォンス・ドーテ
+EN: Yoshino「- Alphonse Daudet」
+ES: 「- Alphonse Daudet」
+PT: —Alphonse Daudet
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=17002 locutor=佳乃 alinh=id
+JP: こちらは千葉のとある場所にあります高坂邸
+EN: Yoshino「This is the Kousaka household, located somewhere＿in Chiba.」
+PT: Esta é a residência dos Kousaka, situada em algum lugar de Chiba.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 fala id=17003 locutor=佳乃 alinh=id
+JP: このお屋敷には、人生の達人の回答を求めて、夜な夜な悩める乙女たちが集います
+EN: Yoshino「In this residence, worried maidens assemble,＿seeking answers from the master of life, every night.」
+PT: Nesta mansão, noite após noite, reúnem-se donzelas aflitas em busca das respostas de um mestre da vida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@29 fala id=17004 locutor=佳乃 alinh=id
+JP: さぁて、今夜のお客様はどなたでしょう……？
+EN: Yoshino「Now then, I wonder who tonight's guest will be...?」
+ES: 「Ahora entonces, me pregunto quién será la invitada＿de esta noche...?」
+PT: E então, quem será a nossa convidada desta noite...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@58 fala id=15904 locutor=大介 alinh=id
+JP: 入れ……
+EN: Daisuke「Come in...」
+ES: 「Pasa...」
+PT: Entre...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@59 fala id=16790 locutor=沙織 alinh=id
+JP: し、失礼します
+EN: Saori「E-Excuse me.」
+ES: 「D-Disculpe.」
+PT: C-com licença.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@60 fala id=15905 locutor=大介 alinh=id
+JP: 貴様、何者だ？
+EN: Daisuke「Who goes there?」
+ES: 「Quién anda ahí?」
+PT: Quem é você?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@62 fala id=16791 locutor=沙織 alinh=id
+JP: ひっ――
+EN: Saori「Eeek!」
+ES: 「Eeek!」
+PT: Hii—
+NT: Claude: revisada e integrada 2026-11-04 | L3-1118 (L3 bloco 15 parte 1) aprovada (autonomia editorial)
+ST: rev1
+
+@65 fala id=16792 locutor=沙織 alinh=id
+JP: も、申し遅れました、沙織と申します
+EN: Saori「M-My apologies for the late introduction. I am Saori.」
+ES: 「M-Mis disculpas por la presentación tardía. Soy Saori.」
+PT: D-desculpe não ter me apresentado antes. Meu nome é Saori.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@66 fala id=15906 locutor=大介 alinh=id
+JP: うむ……
+EN: Daisuke「Hmm...」
+ES: 「Hmm...」
+PT: Hum...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@68 fala id=16793 locutor=沙織 alinh=id
+JP: あの、こちらに来れば人生相談に乗っていただけると伺ってきたのですが
+EN: Saori「Um, I heard that if I were to come here, I could＿take part in a life consultation.」
+PT: Hã... disseram-me que, se eu viesse aqui, o senhor me daria conselhos sobre a vida.
+NT: Claude: revisada e integrada 2026-11-04 | L3-1119 (L3 bloco 15 parte 1) aprovada (autonomia editorial)
+ST: rev1
+
+@69 fala id=15907 locutor=大介 alinh=id
+JP: その通りだ。ここは君のように迷える若者に道を示すためにある
+EN: Daisuke「Correct. This place exists to show the way to lost＿youths like you.」
+PT: Exato. Este lugar existe para mostrar o caminho a jovens perdidos como você.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 fala id=15908 locutor=大介 alinh=id
+JP: 遠慮せず、なんでも言ってみるといい
+EN: Daisuke「In here, hold nothing back, just say whatever you＿want.」
+PT: Não se acanhe. Pode dizer o que quiser.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@71 fala id=15909 locutor=大介 alinh=id
+JP: その代わり、こちらも遠慮はせんがな
+EN: Daisuke「In return, I will not hold back either.」
+ES: 「A cambio, yo tampoco me contendré.」
+PT: Em troca, eu também não vou me acanhar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@74 fala id=16794 locutor=沙織 alinh=id
+JP: ううっ……ご相談するのがなんだか怖いですわ、オジサマ
+EN: Saori「Ugh... The mere thought of having a consultation＿with you is terrifying, Uncle.」
+PT: Ugh... Que medo de pedir conselho, titio.
+NT: オジサマ (tio/senhor, afetado) → 'titio'; Daisuke corrige para 先生 = 'professor'. | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@75 fala id=15910 locutor=大介 alinh=id
+JP: 誰がオジサマだ。私のことは先生と呼べ
+EN: Daisuke「Who are you calling Uncle? Address me by Sensei.」
+ES: 「A quién llamas Tío? Dirígete a mí como Sensei.」
+PT: Não sou seu titio. Chame-me de professor.
+NT: Claude: revisada e integrada 2026-11-04 | L3-1120 (L3 bloco 15 parte 1) aprovada com ajuste (autonomia editorial)
+ST: rev1
+
+@78 fala id=16795 locutor=沙織 alinh=id
+JP: は、はい、先生……
+EN: Saori「Y-Yes, Sensei...」
+ES: 「S-Sí, Sensei...」
+PT: S-sim, professor...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@79 fala id=16796 locutor=沙織 alinh=id
+JP: え、えと……ご相談があるのですが
+EN: Saori「U-Umm... I have something to consult with you.」
+ES: 「E-Emm... Tengo algo que consultarle.」
+PT: B-bem... eu queria um conselho.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@80 fala id=15911 locutor=大介 alinh=id
+JP: 何かね？
+EN: Daisuke「What is it?」
+ES: 「Qué es?」
+PT: O que é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@82 fala id=16797 locutor=沙織 alinh=id
+JP: そ、その……最近わたし、よくスルーされてしまうんですの
+EN: Saori「W-Well... Lately, I've been constantly tuned out.」
+ES: 「B-Bueno... Últimamente he estado constantemente fuera＿de sintonía.」
+PT: É-é que... ultimamente vivem me skipando.
+NT: スルー (anglicismo jovem 'through' = ignorar) → 'skipar' (anglicismo de gamer = pular): mantém a piada de @101/@104 (o pai não entende palavra estrangeira dos jovens) e a explicação de @113. | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@83 fala id=15912 locutor=大介 alinh=id
+JP: スルー……？
+EN: Daisuke「Tuned out...?」
+ES: 「Fuera de sintonía...?」
+PT: Skipando...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@85 fala id=16798 locutor=沙織 alinh=id
+JP: はい
+EN: Saori「Yes.」
+ES: 「Sí.」
+PT: Sim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@87 fala id=16799 locutor=沙織 alinh=id
+JP: わたしはオタク代表として――
+EN: Saori「As a representative for otaku...」
+ES: 「Como representante de los otaku...」
+PT: Eu, como representante dos otakus—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@88 fala id=16800 locutor=沙織 alinh=id
+JP: 作品のカラーを引っ張っていく存在として満を持して登場したにもかかわらず、です！
+EN: Saori「I have done well to be able to showcase the best＿of what a work has to offer. Surely!」
+PT: como aquela que dita o tom da obra, fiz a minha entrada com toda a pompa, e mesmo assim!
+NT: 作品のカラーを引っ張っていく存在 = quem dá o tom/puxa a obra. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@90 fala id=16801 locutor=沙織 alinh=id
+JP: なのに……わたしの知らないところで話が進んでいたり、時にはすべての問題が解決済みで、さらりと事後報告されたり――
+EN: Saori「And yet... the plot thickens without my knowledge,＿and sometimes whole problems get resolved while＿I'm told what happens afterwards...」
+PT: Mesmo assim... a história avança sem eu saber e, às vezes, os problemas já estão todos resolvidos e só me contam depois, de passagem—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@92 fala id=16802 locutor=沙織 alinh=id
+JP: これはきっと、普段のわたしが意外と常識人でちょっとおっちょこちょいで
+EN: Saori「I believe this is definitely due to my unexpected＿lack of life experience.」
+PT: Com certeza é porque, no dia a dia, eu sou surpreendentemente sensata, um pouco desastrada
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@93 fala id=16803 locutor=沙織 alinh=id
+JP: 気の弱い普通の超可愛いお嬢様だからいけないのだと思うのです
+EN: Saori「And I'm just a timid, ordinary super-cute lady,＿which led to that happening.」
+PT: e uma moça tímida, comum e superfofa: acho que o problema está aí.
+NT: auditoria 06/11: faltava だからいけないのだと思うのです. | Claude: revisada e integrada 2026-11-06
+ST: rev1
+
+@94 fala id=15913 locutor=大介 alinh=id
+JP: う、うむ……
+EN: Daisuke「H-Hmm...」
+ES: 「H-Hmm...」
+PT: C-certo...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@96 fala id=16804 locutor=沙織 alinh=id
+JP: もちろん、今作はこの姿での登場と聞いて喜びましたわ。町中駆け回ってしまいたいほどに
+EN: Saori「Naturally, I heard I'm able to appear as such in＿this game, so I was pleased. Enough to run laps＿around town.」
+PT: É claro que fiquei felicíssima ao saber que, nesta obra, eu apareceria assim. A ponto de sair correndo pela cidade inteira.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@98 fala id=16805 locutor=沙織 alinh=id
+JP: けれど、この通りの人間ですから……人前に出るとどうしても緊張してしまって……
+EN: Saori「But, since I'm like that... I can't help but get＿embarrassed in front of others...」
+PT: Mas, sendo do jeito que sou... quando fico na frente dos outros, não consigo deixar de ficar nervosa...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@99 fala id=16806 locutor=沙織 alinh=id
+JP: もっとストーリーをぐいぐい引っ張っていきたいのですが……どうしても、素のわたしでは……
+EN: Saori「I wanted to take the reins of the story but... for＿someone like me...」
+PT: Eu queria puxar a história com mais vigor... mas, sendo eu mesma, simplesmente não...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@100 fala id=15914 locutor=大介 alinh=id
+JP: なるほど……だいぶ悩んでいるようだな。＿ところで――
+EN: Daisuke「I see... It seems you have plenty to worry about. By＿the way...」
+PT: Entendo... Parece estar bem aflita.＿A propósito—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@101 fala id=15915 locutor=大介 alinh=id
+JP: スルー、とはなんだ？
+EN: Daisuke「What does "tuned out" mean?」
+ES: 「Qué significa "fuera de sintonía"?」
+PT: O que é "skipar"?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@103 fala id=16807 locutor=沙織 alinh=id
+JP: えっ……？
+EN: Saori「Eh...?」
+ES: 「Eh...?」
+PT: Hã...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@104 fala id=15916 locutor=大介 alinh=id
+JP: 新聞は読んでいるのだがな、若者世代の使う横文字にはどうもついていけん
+EN: Daisuke「I've read newspapers but, I can't keep up with all＿the words the youth uses these days.」
+PT: Eu leio o jornal, mas essas palavras estrangeiras dos jovens eu não consigo acompanhar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@107 fala id=16808 locutor=沙織 alinh=id
+JP: ……この方、本当に先生なのでしょうか
+EN: Saori「...Is this person really qualified to be a sensei?」
+ES: 「...Acaso esta persona realmente está calificada para ser＿sensei?」
+PT: ......Este senhor é mesmo um professor?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@108 fala id=15917 locutor=大介 alinh=id
+JP: 何かね？
+EN: Daisuke「What?」
+ES: 「Qué?」
+PT: O que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@111 fala id=16809 locutor=沙織 alinh=id
+JP: い、いえなんでも……
+EN: Saori「N-No, nothing...」
+ES: 「N-No, nada...」
+PT: N-nada, não...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@113 fala id=16810 locutor=沙織 alinh=id
+JP: 僭越ながら、ご説明させていただきますと……スルーとは、つまり通過すること――
+EN: Saori「While it may be arrogant of me to explain... being＿tuned out means, getting passed by-」
+PT: Com a sua licença, eu explico... "skipar" quer dizer pular—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@114 fala id=16811 locutor=沙織 alinh=id
+JP: この場合、わたしを無視して話が進んで行ってしまうということですわ、先生
+EN: Saori「In this case, ignoring me and progressing the story,＿Sensei.」
+PT: neste caso, a história seguir em frente pulando a minha parte, professor.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@115 fala id=15918 locutor=大介 alinh=id
+JP: ふむ……おまえはそれが許せん、と
+EN: Daisuke「Hmm... And to you, it's unforgivable.」
+ES: 「Hmm... Y para ti, es imperdonable.」
+PT: Hum... E isso você não admite.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@117 fala id=16812 locutor=沙織 alinh=id
+JP: 許せない……とまではいきませんが――＿悔しいですわ
+EN: Saori「"Unforgivable"... is going a bit too far, but I'm＿frustrated by it.」
+PT: Dizer que não admito seria demais... mas — ＿fico frustrada.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike | L3-1121 (L3 bloco 15 parte 1) aprovada (autonomia editorial)
+ST: rev1
+
+@119 fala id=16813 locutor=沙織 alinh=id
+JP: せっかくジョーカーのような能力を与えられているというのに……それを発揮することなく話は展開していく
+EN: Saori「I've been granted the ability of the Joker card and＿yet... the story advances without a chance for me to＿demonstrate it.」
+PT: Me deram uma habilidade que é um verdadeiro curinga... e a história se desenrola sem que eu a use.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@121 fala id=16814 locutor=沙織 alinh=id
+JP: わたしはのぼせ上がったみなさんに、水をぶっかけるだけの存在ではありませんことよっ！
+EN: Saori「I'm not limited to just being the character that＿defuses heated arguments by pouring water onto＿people, you know?!」
+PT: Eu não existo só para jogar um balde de água fria nos outros quando se empolgam demais!
+NT: Claude: revisada e integrada 2026-11-04 | L3-1122 (L3 bloco 15 parte 1) aprovada (autonomia editorial)
+ST: rev1
+
+@122 fala id=15919 locutor=大介 alinh=id
+JP: …………
+EN: Daisuke「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@123 fala id=15920 locutor=大介 alinh=id
+JP: ……言いたいことはそれだけか、小娘？
+EN: Daisuke「...Is that all you have to say, little girl?」
+ES: 「...Es todo lo que tenías que decir, muchachita?」
+PT: ......É só isso que tem a dizer, mocinha?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@125 fala id=16815 locutor=沙織 alinh=id
+JP: えっ……！？
+EN: Saori「Eh...!?」
+ES: 「Eh...!?」
+PT: Hã...!?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@126 fala id=15921 locutor=大介 alinh=id
+JP: ふん、私から言わせれば、そんなものは悩みでもなんでもない……
+EN: Daisuke「Hmm, if you ask me, that's not even worth worrying＿about...」
+PT: Hmpf. Para mim, isso não é problema nenhum...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@127 fala id=15922 locutor=大介 alinh=id
+JP: おまえがスルーされるのは、おまえ自身に問題があるからではないのか？
+EN: Daisuke「Being tuned out, doesn't that mean you have some＿underlying issues already?」
+PT: Se você é skipada, não é porque o problema está em você mesma?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@130 fala id=16816 locutor=沙織 alinh=id
+JP: そ、それは……
+EN: Saori「W-Well...」
+ES: 「B-Bueno...」
+PT: I-isso...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@131 fala id=15923 locutor=大介 alinh=id
+JP: ……これを見ろ
+EN: Daisuke「...Look at this.」
+ES: 「...Mira esto.」
+PT: ......Olhe isto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@135 fala id=16817 locutor=沙織 alinh=id
+JP: なんでしょうか、その雑誌の山は……？
+EN: Saori「What is this? A mountain of magazines...?」
+ES: 「Qué es esto? Una montaña de revistas...?」
+PT: O que é essa pilha de revistas...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@136 fala id=15924 locutor=大介 alinh=id
+JP: 娘が載って──コホン、いや、愛読しているものだ
+EN: Daisuke「My daughter is featur- *cough*  I mean, I love to＿read them.」
+PT: São as que a minha filha apar— cof, não, são leituras minhas.
+NT: 娘が載って── = 'em que minha filha aparece' (Kirino é modelo); ele se corrige. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@137 fala id=15925 locutor=大介 alinh=id
+JP: ここにこんなことが書かれていた。見るがいい
+EN: Daisuke「There's this passage here. Read it.」
+ES: 「Hay un pasaje aquí. Léelo.」
+PT: Aqui estava escrito o seguinte. Veja.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@138 fala id=15926 locutor=大介 alinh=id
+JP: 特集『男から見るよくあるウザい女の子――』
+EN: Daisuke「Special Feature, "What Men Often See in Annoying＿Women"...」
+PT: Matéria especial: "As garotas chatas mais comuns, segundo os homens—"
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@140 fala id=16818 locutor=沙織 alinh=id
+JP: ｛125：なっ――――｝
+EN: Saori「｛125：Wha---｝」
+ES: 「｛125：Qu---｝」
+PT: O quê————
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@141 fala id=15927 locutor=大介 alinh=id
+JP: その一『常に受け身の女』
+EN: Daisuke「Point one, "A constantly passive woman".」
+ES: 「Punto uno, "Una mujer constantemente pasiva".」
+PT: Número um: "A garota sempre passiva".
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@149 fala id=16819 locutor=沙織 alinh=id
+JP: ううっ……！
+EN: Saori「Ughhh...!」
+ES: 「Ughhh...!」
+PT: Ugh...!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@150 fala id=15928 locutor=大介 alinh=id
+JP: その二『目を合わせようとせず、顔をそむける』
+EN: Daisuke「Point two, "Looks away without making eye＿contact".」
+PT: Número dois: "Não olha nos olhos e vira o rosto".
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@162 fala id=16820 locutor=沙織 alinh=id
+JP: くぅ……！
+EN: Saori「Gahhh...!」
+ES: 「Gahhh...!」
+PT: Ngh...!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@163 fala id=15929 locutor=大介 alinh=id
+JP: その三『大人しすぎて相槌ばかり、キャッチボールが成立しない』
+EN: Daisuke「Point three, "Too docile in conversations, only＿responding with hmms or ahhs, nothing of＿substance".」
+PT: Número três: "Tão quieta que só concorda, e a conversa não flui".
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@183 fala id=16821 locutor=沙織 alinh=id
+JP: ひぃぃぃッ！！
+EN: Saori「Eeeek!!」
+ES: 「Eeeek!!」
+PT: Iiiiih!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@184 fala id=15930 locutor=大介 alinh=id
+JP: そして……｛125：『なぐさめてと言わんばかりに自分の話ばかりする』｝！
+EN: Daisuke「Finally... ｛125："Always talks about herself as if＿she wants someone to comfort her"｝!」
+PT: E... "Só fala de si mesma, como quem implora por consolo"!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md) | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@192 fala id=16822 locutor=沙織 alinh=id
+JP: あ、あああ……あああああっ……！！
+EN: Saori「A-Ahhhh...AHHHHHHHH...!!」
+ES: 「A-Ahhh...AHHHHHHHH...!!」
+PT: A-aaah... aaaaah...!!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@194 fala id=16823 locutor=沙織 alinh=id
+JP: も、もうやめてください……わたし、このまま立ち直れなくなりそうですわ……
+EN: Saori「P-Please stop... I... might not be able to recover from＿this...」
+PT: P-pare, por favor... Desse jeito, eu acho que não vou me recuperar nunca mais...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@195 fala id=15931 locutor=大介 alinh=id
+JP: ……思い当たる節があるようだな
+EN: Daisuke「...It looks like it struck a nerve.」
+ES: 「...Parece que tocó un nervio.」
+PT: ......Pelo visto, você se reconheceu.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@197 fala id=16824 locutor=沙織 alinh=id
+JP: たしかに……先生のおっしゃる通り、わたしは問題だらけの人間です……
+EN: Saori「Yes... It's exactly as you say, I am just riddled with＿many problems...」
+PT: De fato... é como o senhor diz, professor. Sou uma pessoa cheia de problemas...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@199 fala id=16825 locutor=沙織 alinh=id
+JP: やはりこんなわたしでは、作品を引っ張っていくことなどできないのでしょうか……？
+EN: Saori「I knew it deep down already, someone like me just＿isn't capable of taking the reins of a story...?」
+PT: Então, sendo como eu sou, não tenho mesmo como puxar a obra...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@201 fala id=15932 locutor=大介 alinh=id
+JP: そんなことはない
+EN: Daisuke「That's not true.」
+ES: 「Eso no es verdad.」
+PT: Não é bem assim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@203 fala id=16826 locutor=沙織 alinh=id
+JP: え……
+EN: Saori「Eh...」
+ES: 「Eh...」
+PT: Hã...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@205 fala id=15933 locutor=大介 alinh=id
+JP: スルーされるのが嫌なのであれば、スルーできなくさせればいいだけの話
+EN: Daisuke「If you hate being tuned out, then make it so they＿can't tune you out.」
+PT: Se não gosta de ser skipada, basta fazer com que não consigam skipar você.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@207 fala id=16827 locutor=沙織 alinh=id
+JP: ど、どうすれば……
+EN: Saori「H-How would I...」
+ES: 「C-Cómo haría eso...」
+PT: C-como...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@208 fala id=15934 locutor=大介 alinh=id
+JP: ひとつ、アドバイスをくれてやろう
+EN: Daisuke「I'll give you a piece of advice.」
+ES: 「Te daré un consejo.」
+PT: Vou lhe dar um conselho.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@210 fala id=16828 locutor=沙織 alinh=id
+JP: アドバイス――＿まさか、先生もぐるぐる眼鏡をかけろと……
+EN: Saori「Advice- Don't tell me, you're gonna recommend the＿spiral glasses too...」
+PT: Um conselho—＿Não me diga que o senhor também vai mandar eu pôr os óculos espiral...
+NT: ぐるぐる眼鏡 = 'óculos espiral' (GLOSSARIO §2): o 'modo otaku' da Saori. | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@211 fala id=15935 locutor=大介 alinh=id
+JP: ぐるぐる眼鏡？　何のことだ？
+EN: Daisuke「Spiral glasses? What is that?」
+ES: 「Lentes espirales? Qué es eso?」
+PT: Óculos espiral? Do que está falando?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@214 fala id=16829 locutor=沙織 alinh=id
+JP: い、いえ、こちらのことですわ
+EN: Saori「N-Nothing, I was talking to myself.」
+ES: 「N-Nada, hablaba sola.」
+PT: N-nada, é coisa minha.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@215 fala id=15936 locutor=大介 alinh=id
+JP: とにかく。……まずは身体を鍛えてみてはどうだ？
+EN: Daisuke「Anyway... For starters, why not try training your＿body?」
+PT: Enfim. ......Primeiro, que tal treinar o corpo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@216 fala id=15937 locutor=大介 alinh=id
+JP: それこそ、のぼせあがったあいつらとやらを、一撃で葬り去れるほどに
+EN: Daisuke「That way, when people get ahead of themselves,＿you can send them into oblivion with one strike.」
+PT: A ponto de, com um golpe só, liquidar esses tais que se empolgam demais.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@219 fala id=16830 locutor=沙織 alinh=id
+JP: そ、そんな……わたしそんな恐ろしいこと……！
+EN: Saori「N-No way... I could never do something so dreadful...!」
+ES: 「N-No puedo... Nunca podría hacer algo tan espantoso...!」
+PT: M-mas... eu, fazer uma coisa tão assustadora...!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@221 fala id=16831 locutor=沙織 alinh=id
+JP: しかもヤンデレ枠はすでに埋まって――
+EN: Saori「I mean, the yandere role is already filled-」
+ES: 「Digo, el rol de yandere ya está ocupado-」
+PT: E, além disso, a vaga de yandere já está ocupada—
+NT: ヤンデレ枠 = 'a vaga de yandere' (piada com a Ayase). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@222 fala id=15938 locutor=大介 alinh=id
+JP: 実際に葬り去れと言っているのではない！　この馬鹿者がっ！
+EN: Daisuke「I'm not telling you to actually murder people! You＿fool!」
+PT: Não estou dizendo para liquidar de verdade! Sua tonta!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@223 fala id=15939 locutor=大介 alinh=id
+JP: 威厳を持て、と言っているのだ！
+EN: Daisuke「What I mean is, have some dignity!」
+ES: 「Lo que quiero decir es, ten algo de dignidad!」
+PT: Estou dizendo para ter imponência!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@225 fala id=16832 locutor=沙織 alinh=id
+JP: ……威厳を……
+EN: Saori「...Dignity...」
+ES: 「...Dignidad...」
+PT: ......Imponência...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@226 fala id=15940 locutor=大介 alinh=id
+JP: 黙秘を続ける容疑者によく使う手だ
+EN: Daisuke「It's a technique often used against suspects who＿stay silent.」
+PT: É um truque que se usa muito com suspeitos que continuam em silêncio.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@227 fala id=15941 locutor=大介 alinh=id
+JP: 鋼のごとき肉体と精神を感じさせ、『こいつには敵わん』と思わせるのだ
+EN: Daisuke「By having both a body and nerves of steel, others＿will have the impression, "No way I can beat this＿person".」
+PT: Você passa a impressão de ter corpo e espírito de aço e faz o outro pensar: "desse aí eu não ganho".
+NT: Claude: revisada e integrada 2026-11-04 | L3-1124 (L3 bloco 15 parte 1) aprovada (autonomia editorial)
+ST: rev1
+
+@228 fala id=15942 locutor=大介 alinh=id
+JP: そうすれば、相手も自然とこちらを無視できなくなる
+EN: Daisuke「If you do that, everyone else will have no choice＿but to take notice of you.」
+PT: Assim, naturalmente, o outro não consegue mais ignorar você.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@230 fala id=16833 locutor=沙織 alinh=id
+JP: は、はい……
+EN: Saori「O-Okay...」
+ES: 「V-Vale...」
+PT: S-sim...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@231 fala id=15943 locutor=大介 alinh=id
+JP: 肉体の充実は精神の充実を促す……鍛えられた肉体にこそ、武器や道具に頼ることのない真の強さが宿るのだ
+EN: Daisuke「Training the body will train the mind... A trained＿body without the need for weapons or tools is＿where true strength lies.」
+PT: Um corpo pleno leva a um espírito pleno... É num corpo treinado que mora a força verdadeira, que não depende de armas nem ferramentas.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@232 fala id=15944 locutor=大介 alinh=id
+JP: 最近知ったお前たちの言葉を借りれば――＿いわゆる俺ＴＵＥＥＥＥＥＥＥ！　というやつだな
+EN: Daisuke「If I were to use one of the slang from youth like＿you, you would be OP! Something like that.」
+PT: Usando uma expressão de vocês que aprendi há pouco — ＿é o tal do "EU SOU APELÃÃÃÃÃO!".
+NT: 俺ＴＵＥＥＥＥＥＥＥ (gíria de internet: protagonista apelão) → 'EU SOU APELÃÃÃÃÃO!'. | Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@233 fala id=15945 locutor=大介 alinh=id
+JP: この際、真の俺ＴＵＥＥＥＥＥＥＥ！　を目指してみるがいい
+EN: Daisuke「Seize the opportunity, aim for being truly OP!」
+ES: 「Aprovecha la oportunidad, apunta a ser verdaderamente＿OP!」
+PT: Já que é assim, tente chegar ao verdadeiro "EU SOU APELÃÃÃÃÃO!".
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@235 fala id=16834 locutor=沙織 alinh=id
+JP: わたしに足りないのは、威厳……
+EN: Saori「What I lack, is dignity...」
+ES: 「Lo que me falta, es dignidad...」
+PT: O que me falta é imponência...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@236 fala id=16835 locutor=沙織 alinh=id
+JP: 真の、俺ＴＵＥＥＥＥＥＥＥ……
+EN: Saori「To be truly OP...」
+ES: 「Para ser verdaderamente OP...」
+PT: O verdadeiro "EU SOU APELÃÃÃÃÃO"...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@238 fala id=16836 locutor=沙織 alinh=id
+JP: わ、わかりましたわっ！
+EN: Saori「I-I understand!」
+ES: 「E-Entiendo!」
+PT: E-entendi!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@240 fala id=16837 locutor=沙織 alinh=id
+JP: わたし、さっそくお家に帰って筋トレはじめてみますっ！
+EN: Saori「I will go straight home and start working out!」
+ES: 「Iré directo a casa y comenzaré a hacer ejercicio!」
+PT: Vou para casa agora mesmo começar a fazer musculação!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@241 fala id=15946 locutor=大介 alinh=id
+JP: うむ、それでいい
+EN: Daisuke「Yes, a wise decision.」
+ES: 「Sí, una decisión sabia.」
+PT: Hum. Muito bem.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@243 fala id=16838 locutor=沙織 alinh=id
+JP: ありがとうございます、先生！
+EN: Saori「Thank you, Sensei!」
+ES: 「Gracias, Sensei!」
+PT: Muito obrigada, professor!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@246 fala id=16839 locutor=沙織 alinh=id
+JP: 先生のことは、これから第二の師匠と呼ばせていただきますわっ！
+EN: Saori「I will call you master #2 from now on!」
+ES: 「Te llamaré maestro #2 de ahora en adelante!」
+PT: De hoje em diante, vou chamar o senhor de meu segundo mestre!
+NT: 第二の師匠: o primeiro mestre da Saori é outro (a piada de @279). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@248 fala id=16840 locutor=沙織 alinh=id
+JP: それでは、失礼いたします
+EN: Saori「Well then, excuse me.」
+ES: 「Bueno entonces, con permiso.」
+PT: Então, com licença.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@263 fala id=15947 locutor=大介 alinh=id
+JP: ふん……行ったか
+EN: Daisuke「Mmm... she left.」
+ES: 「Mmm... ella se fue.」
+PT: Hmpf... Já foi.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@265 fala id=15948 locutor=大介 alinh=id
+JP: 本日の教訓！！
+EN: Daisuke「Today's moral lesson!!」
+ES: 「La lección moral de hoy!!」
+PT: A lição de hoje!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@266 fala id=15949 locutor=大介 alinh=id
+JP: ｛135：他人を恐れる前に、まず自分を鍛えなおせっ！！｝
+EN: Daisuke「｛135：Before becoming afraid of others, you＿should first train yourself!!｝」
+PT: Antes de temer os outros, comece treinando a si mesmo!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@274 fala id=17005 locutor=佳乃 alinh=id
+JP: ――こうして大介さんは今夜も、迷える乙女の道を照らし出したのです。＿それではまた、月夜の晩にお会いしましょう
+EN: Yoshino「And so, Daisuke has guided the path of another lost＿maiden. Let us meet on another moonlit night.」
+PT: —E assim, mais uma noite, o Daisuke iluminou o caminho de uma donzela perdida.＿Então, até a próxima noite de luar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@278 fala id=17006 locutor=佳乃 alinh=id
+JP: 今日のアドバイスは、本当にすばらしかったわ、あなた
+EN: Yoshino「Your advice today was really magnificent, darling.」
+ES: 「Tu consejo de hoy fue realmente magnífico, querido.」
+PT: O conselho de hoje foi realmente maravilhoso, querido.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@279 fala id=15950 locutor=大介 alinh=id
+JP: 第二の師匠……一番目、ではないのか……
+EN: Daisuke「Master #2... I'm not the first then...」
+ES: 「Maestro #2... Entonces no soy el primero...」
+PT: Segundo mestre... e não o primeiro...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@280 fala id=17007 locutor=佳乃 alinh=id
+JP: ……あんなに立派なご高説だったのに、こだわるところはそこなの？
+EN: Yoshino「...You gave such a splendid suggestion, yet you're＿fussing about that?」
+PT: ......Depois de um discurso tão admirável, é com isso que você se preocupa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@281 fala id=15951 locutor=大介 alinh=id
+JP: むぅ……
+EN: Daisuke「Mmm...」
+ES: 「Mmm...」
+PT: Hmm...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1

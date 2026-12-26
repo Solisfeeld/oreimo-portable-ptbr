@@ -1,0 +1,1152 @@
+# CENA _JDAI_0004A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: あやせ編
+EN: Ayase Chapter
+ES: Capítulo de Ayase
+PT: Ayase
+NT: あやせ編 → 'Ayase' (padrão de _JDAI_0001A). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@24 fala id=17016 locutor=佳乃 alinh=id
+JP: 女の美は性格の中にあるのです。情熱の中にあるのです
+EN: Yoshino「"A woman's beauty lies in her personality. It lies in＿her passion."」
+PT: A beleza da mulher está no caráter. Está na paixão.
+NT: Citação atribuída a Rodin, traduzida do JP. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 fala id=17017 locutor=佳乃 alinh=id
+JP: ――オーギュスト・ロダン
+EN: Yoshino「- Auguste Rodin」
+ES: 「- Auguste Rodin」
+PT: —Auguste Rodin
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@27 fala id=17018 locutor=佳乃 alinh=id
+JP: こちらは千葉のとある場所にあります高坂邸
+EN: Yoshino「This is the Kousaka household, located somewhere＿in Chiba.」
+PT: Esta é a residência dos Kousaka, situada em algum lugar de Chiba.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@28 fala id=17019 locutor=佳乃 alinh=id
+JP: このお屋敷には、人生の達人の回答を求めて、夜な夜な悩める乙女たちが集います
+EN: Yoshino「In this residence, worried maidens assemble,＿seeking answers from the master of life, every night.」
+PT: Nesta mansão, noite após noite, reúnem-se donzelas aflitas em busca das respostas de um mestre da vida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@29 fala id=17020 locutor=佳乃 alinh=id
+JP: さぁて、今夜のお客様はどなたでしょう……？
+EN: Yoshino「Now then, I wonder who tonight's guest will be...?」
+ES: 「Ahora entonces, me pregunto quién será la invitada＿de esta noche...?」
+PT: E então, quem será a nossa convidada desta noite...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@58 fala id=15732 locutor=あやせ alinh=id
+JP: えと……お邪魔します
+EN: Ayase「Um... Pardon my intrusion.」
+ES: 「Em... Perdón por la intrusión.」
+PT: É... com licença.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@60 fala id=15733 locutor=あやせ alinh=id
+JP: こちらで人生相談を受け付けていると聞いたのですが
+EN: Ayase「I heard you can get a life counseling session here...」
+ES: 「Escuché que aquí se puede recibir una sesión＿de consejería de vida...」
+PT: Ouvi dizer que aqui se atendem pedidos de conselho de vida.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@61 fala id=16005 locutor=大介 alinh=id
+JP: いかにも。ここは君のような若者に道を示すための場所だ
+EN: Daisuke「Indeed. This is a place dedicated to guiding youths＿such as you.」
+PT: De fato. Este é um lugar para mostrar o caminho a jovens como você.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@63 fala id=15734 locutor=あやせ alinh=id
+JP: よかった。親友の家に似ていたんで、ちょっとびっくりしちゃいました
+EN: Ayase「Great. It looked just like my best friend's house, so＿I was a bit surprised.」
+PT: Que bom. Parecia a casa da minha melhor amiga, e eu me assustei um pouco.
+NT: 親友 = a Kirino (a casa é a dos Kousaka); sem nomear, como no JP. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@64 fala id=16006 locutor=大介 alinh=id
+JP: 君は？
+EN: Daisuke「And you are?」
+ES: 「Y tú quién eres?」
+PT: E você é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@66 fala id=15735 locutor=あやせ alinh=id
+JP: 新垣あやせ、中学三年生です
+EN: Ayase「I am Aragaki Ayase, a third year middle school＿student.」
+PT: Aragaki Ayase, do terceiro ano do fundamental.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@67 fala id=16007 locutor=大介 alinh=id
+JP: 高坂大介だ。ここでは先生と呼びなさい
+EN: Daisuke「I'm Kousaka Daisuke. You can address me as＿Sensei.」
+PT: Sou Kousaka Daisuke. Aqui, chame-me de professor.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@69 fala id=15736 locutor=あやせ alinh=id
+JP: はい。よろしくお願いします、先生
+EN: Ayase「Yes. I'll be in your care, Sensei.」
+ES: 「Sí. Estaré en tus manos, Sensei.」
+PT: Sim. Muito prazer, professor.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@70 fala id=16008 locutor=大介 alinh=id
+JP: それで、君の相談というのはどんなことかな？
+EN: Daisuke「So, what is it that you need counseling for?」
+ES: 「Entonces, para qué necesitas consejería?」
+PT: E então, que conselho você deseja?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@73 fala id=15737 locutor=あやせ alinh=id
+JP: ……ええ、相談というのは――
+EN: Ayase「Well, about that...」
+ES: 「Bueno, sobre eso...」
+PT: ......Bem, o conselho que eu queria é—
+NT: Claude: revisada e integrada 2026-11-04 | L3-1135 (L3 bloco 15 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@75 fala id=15738 locutor=あやせ alinh=id
+JP: 男性から見た、いい女の条件を教えていただければと思います
+EN: Ayase「I want to know what makes a good woman from a＿man’s perspective.」
+PT: Eu gostaria que o senhor me dissesse quais são as qualidades de uma boa mulher, do ponto de vista de um homem.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@76 fala id=16009 locutor=大介 alinh=id
+JP: 男性から見たいい女……
+EN: Daisuke「A man’s criterion of good women...」
+ES: 「El criterio de un hombre sobre las buenas mujeres...」
+PT: Uma boa mulher do ponto de vista＿de um homem...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@79 fala id=15739 locutor=あやせ alinh=id
+JP: はい……一般的な意見で結構です
+EN: Ayase「Yes... Just a general opinion is fine.」
+ES: 「Sí... Solo una opinión general está bien.」
+PT: Sim... uma opinião geral já basta.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@81 fala id=15740 locutor=あやせ alinh=id
+JP: 男性は、どのような女性を好むのかな、と
+EN: Ayase「Like, what kind of woman would a man like, and＿such...」
+PT: Que tipo de mulher os homens preferem, sabe.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@82 fala id=16010 locutor=大介 alinh=id
+JP: …………
+EN: Daisuke「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@83 fala id=16011 locutor=大介 alinh=id
+JP: ふむ……せっかく来ていただいて申し訳ないが
+EN: Daisuke「Hm... You've come all the way here, but＿unfortunately...」
+PT: Hum... sinto muito, já que você teve o trabalho de vir,
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@84 fala id=16012 locutor=大介 alinh=id
+JP: それを答えるのは控えさせてもらおう
+EN: Daisuke「I'll have to refrain from answering that.」
+ES: 「Tendré que abstenerme de responder eso.」
+PT: mas vou me abster de responder a isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@86 fala id=15741 locutor=あやせ alinh=id
+JP: え――なんでですか？
+EN: Ayase「Huh? Why is that?」
+ES: 「Eh? Por qué es eso?」
+PT: Hã — por quê?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@88 fala id=16013 locutor=大介 alinh=id
+JP: 男が好む女性像など、それは都合のいい理想であり、まやかしのようなものだ
+EN: Daisuke「A man's preference, the conveniently ideal woman,＿is an illusion.」
+PT: A imagem de mulher que os homens preferem é um ideal conveniente, uma espécie de ilusão.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@89 fala id=16014 locutor=大介 alinh=id
+JP: こうあるべしと言って、できるものではない
+EN: Daisuke「I cannot give my advice over becoming someone＿that doesn't exist.」
+PT: Não é algo que se consiga só porque se diz "deve ser assim".
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@90 fala id=16015 locutor=大介 alinh=id
+JP: 相手のために努力する姿勢は素晴らしいと思うが、己を殺しては心が持たんぞ
+EN: Daisuke「It's wonderful that you're ready to work hard for＿your partner, but you won’t last if you destroy＿your real self.」
+PT: A atitude de se esforçar pelo outro é admirável, mas, se você anular a si mesma, o coração não aguenta.
+NT: Claude: revisada e integrada 2026-11-04 | L3-1136 (L3 bloco 15 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@93 fala id=15742 locutor=あやせ alinh=id
+JP: 大丈夫ですよ、わたし、なりますから
+EN: Ayase「It's fine. I will definitely become his ideal.」
+ES: 「Está bien. Definitivamente me convertiré en su ideal.」
+PT: Tudo bem, eu vou ser assim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@96 fala id=15743 locutor=あやせ alinh=id
+JP: 大好きな人のためなら、頑張れるって思うんです！
+EN: Ayase「If it's for my beloved, I know I can do it!」
+ES: 「Si es por mi amado, sé que puedo hacerlo!」
+PT: Se for pela pessoa que eu amo, acho que eu consigo me esforçar!
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@97 fala id=16016 locutor=大介 alinh=id
+JP: ほう……
+EN: Daisuke「Oh?」
+ES: 「Oh?」
+PT: Oh...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@99 fala id=15744 locutor=あやせ alinh=id
+JP: いつか……温かい家庭を作りたいんです
+EN: Ayase「Someday... I want to be able to create a warm and＿loving family.」
+PT: Um dia... eu quero construir um lar acolhedor.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@101 fala id=15745 locutor=あやせ alinh=id
+JP: 旦那さんが帰ってきて、ネクタイを緩めてのんびりできるような
+EN: Ayase「One where my husband can come home from＿work and leisurely take off his necktie in peace.」
+PT: Um lugar onde o marido chegue, afrouxe a gravata e possa relaxar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@103 fala id=15746 locutor=あやせ alinh=id
+JP: 時間があったら、おこずかいを増やしてあげられるよう、ちょっとパートしたり、家庭菜園なんかもして――
+EN: Ayase「And if I had time, I could add to our income by＿working part-time, managing our kitchen garden,＿and...」
+PT: Quando sobrar tempo, trabalhar meio período pra aumentar a mesada dele, cuidar de uma hortinha em casa—
+NT: おこずかい (mesada do marido, costume japonês) → 'aumentar a mesada dele'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@105 fala id=15747 locutor=あやせ alinh=id
+JP: って、それはわたしの話ですね
+EN: Ayase「Shoot, I'm just talking about myself.」
+ES: 「Rayos, solo estoy hablando de mí misma.」
+PT: —ah, isso já é a minha história, né.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@108 fala id=15748 locutor=あやせ alinh=id
+JP: とにかく、ここが帰ってくる場所なんだって、安らげる場所になってあげられたらなって、思います
+EN: Ayase「Anyway, I just want to make him feel like our＿home is a place where he can come back and be＿cozy.」
+PT: Enfim, acho que eu queria ser um lugar de descanso, onde ele sinta que é pra ali que se volta.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@109 narracao id=16017 alinh=id
+JP: 真面目で素直な子が来たな
+EN: You're a pretty honest and diligent girl, huh.
+ES: Eres una chica bastante honesta y diligente, eh?
+PT: Que moça séria e sincera veio desta vez.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@110 narracao id=16018 alinh=id
+JP: ここに来る娘たちには、みなこうであってもらいたいものだ……
+EN: If only the other girls coming here could be like＿her...
+PT: Gostaria que todas as moças que vêm aqui fossem assim...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@111 fala id=16019 locutor=大介 alinh=id
+JP: いい女の条件といったな？
+EN: Daisuke「You want to know what it takes to become a good＿woman?」
+PT: Você falou das qualidades de uma boa mulher?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@114 fala id=15749 locutor=あやせ alinh=id
+JP: はい……
+EN: Ayase「Yes...」
+ES: 「Sí...」
+PT: Sim...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@115 fala id=16020 locutor=大介 alinh=id
+JP: 私にはさほど悩むことのようには思えん
+EN: Daisuke「Well, I don't see much reason for you to worry.」
+ES: 「Bueno, no veo mucha razón para que te preocupes.」
+PT: A mim não parece algo com que você precise se afligir tanto.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@117 fala id=15750 locutor=あやせ alinh=id
+JP: なぜですか？
+EN: Ayase「Why is that?」
+ES: 「Por qué es eso?」
+PT: Por quê?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@118 fala id=16021 locutor=大介 alinh=id
+JP: 相手のために努力しようと思うこと――
+EN: Daisuke「To be willing to work hard for your partner...」
+ES: 「Estar dispuesta a trabajar duro por tu pareja...」
+PT: Querer se esforçar pelo outro—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@119 fala id=16022 locutor=大介 alinh=id
+JP: それこそ理想の女性としての最高の条件を満たしていると私には思える
+EN: Daisuke「I believe that alone is the best qualification as the＿ideal woman.」
+PT: isso, a meu ver, já cumpre a melhor qualidade de uma mulher ideal.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@121 fala id=15751 locutor=あやせ alinh=id
+JP: そ、そうですか……ありがとうございます！
+EN: Ayase「R-Really? Thank you very much!」
+ES: 「R-En serio? Muchas gracias!」
+PT: É-é mesmo... muito obrigada!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@122 fala id=16023 locutor=大介 alinh=id
+JP: 君のような女性に好かれて道を間違えるような男はおらんだろう、安心なさい
+EN: Daisuke「Being loved by a girl like you would keep any man＿from going astray. Don't worry.」
+PT: Nenhum homem amado por uma mulher como você haveria de se desviar do caminho. Fique tranquila.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@125 fala id=15752 locutor=あやせ alinh=id
+JP: そ、それが……そうでもないんです……
+EN: Ayase「W-Well... I don't think so.」
+ES: 「B-Bueno... No creo eso.」
+PT: É-é que... não é bem assim...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@127 fala id=15753 locutor=あやせ alinh=id
+JP: 私の好きな人のまわりには、素敵な女性がたくさんいますし……
+EN: Ayase「There are a lot of wonderful girls around the guy I＿like...」
+PT: Em volta da pessoa de quem eu gosto tem muitas mulheres maravilhosas...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@129 fala id=15754 locutor=あやせ alinh=id
+JP: 付き合ったからと言って、安心できないかもしれません……
+EN: Ayase「Even if I can say we're dating, I don't think I can＿really feel at ease.」
+PT: Mesmo namorando, talvez eu não consiga ficar tranquila...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@130 fala id=16024 locutor=大介 alinh=id
+JP: ならば早く射止めるのだな。そうすれば浮気などできまい
+EN: Daisuke「Then you just have to make him yours. So he＿wouldn't be able to cheat on you.」
+PT: Então conquiste-o logo. Assim, ele não poderá trair.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@132 fala id=15755 locutor=あやせ alinh=id
+JP: もちろん、そのつもりです
+EN: Ayase「Of course. That's what I plan to do.」
+ES: 「Claro. Eso es lo que pienso hacer.」
+PT: Claro, é o que pretendo.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@135 fala id=15756 locutor=あやせ alinh=id
+JP: そもそも、浮気なんかしたら……殺しますけどね、ふふ
+EN: Ayase「Besides, if he was cheating on me... I would kill him.＿Hehe.」
+PT: Aliás, se ele me trair... eu mato, hihi.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@136 fala id=16025 locutor=大介 alinh=id
+JP: うむ。そうだ
+EN: Daisuke「Yes. That's right.」
+ES: 「Sí. Así es.」
+PT: Hum. Isso mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@139 fala id=15757 locutor=あやせ alinh=id
+JP: え――
+EN: Ayase「Eh?」
+ES: 「Eh?」
+PT: Hã—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@141 fala id=15758 locutor=あやせ alinh=id
+JP: 殺したらいけないとか、言わないんですか？
+EN: Ayase「You're not going to say I can't kill him?」
+ES: 「No vas a decir que no puedo matarlo?」
+PT: O senhor não vai dizer que não pode matar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@142 fala id=16026 locutor=大介 alinh=id
+JP: 本当に殺すわけではないのだろう？
+EN: Daisuke「It's not like you'll really kill him, right?」
+ES: 「No es que realmente lo vayas a matar, verdad?」
+PT: Você não vai matar de verdade, não é?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@145 fala id=15759 locutor=あやせ alinh=id
+JP: あ、あたりまえじゃないですか……ははは
+EN: Ayase「O-Of course not! ...Hahaha.」
+ES: 「C-Claro que no! ...Jajaja.」
+PT: C-claro que não... hahaha.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@147 fala id=15760 locutor=あやせ alinh=id
+JP: でも、もっと寛大になりたいのに、ときどき黒い感情が……
+EN: Ayase「But even if I want to be more tolerant, I sometimes＿get caught up in dark thoughts...」
+PT: Mas, por mais que eu queira ser mais tolerante, às vezes me vêm uns sentimentos sombrios...
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@148 fala id=16027 locutor=大介 alinh=id
+JP: それは相手を思う気持ちに他なるまい。それほど好きだという気持ちを大切にするがいい
+EN: Daisuke「Don't let that change your feelings for your partner.＿You just have to remember that your feelings for＿him are the most important.」
+PT: Isso nada mais é do que gostar da outra pessoa. Valorize esse sentimento de gostar tanto assim.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@150 fala id=15761 locutor=あやせ alinh=id
+JP: そ、そうですよね……
+EN: Ayase「Y-Yes, I see...」
+ES: 「S-Sí, ya veo...」
+PT: É-é verdade...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@152 fala id=15762 locutor=あやせ alinh=id
+JP: な、なんだか嬉しいです、わかっていただけて！
+EN: Ayase「I-I'm glad you understand!」
+ES: 「M-Me alegra que entiendas!」
+PT: S-sei lá, fico feliz de o senhor me entender!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@154 fala id=15763 locutor=あやせ alinh=id
+JP: 私の好きな人が、先生のような旦那さんになってくれたら素敵だなって思います
+EN: Ayase「I think it would be wonderful if he would turn out＿to be a nice husband like you, Sensei.」
+PT: Eu acho que seria maravilhoso se a pessoa de quem eu gosto virasse um marido como o senhor, sensei.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@155 fala id=16028 locutor=大介 alinh=id
+JP: う、うむ……そうか
+EN: Daisuke「O-Oh, I see...」
+ES: 「O-Oh, ya veo...」
+PT: Hu-hum... é mesmo?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@156 fala id=16029 locutor=大介 alinh=id
+JP: しかし私は厳しいだけの人間だからな。どれほど妻に苦労を掛けているかはわからん
+EN: Daisuke「However, I am a very rigid man. I don't know how＿much trouble that caused for my wife.」
+PT: Mas eu sou só um homem severo. Nem sei o quanto tenho dado trabalho à minha esposa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@158 fala id=15764 locutor=あやせ alinh=id
+JP: そんなことありませんよ
+EN: Ayase「That's not true.」
+ES: 「Eso no es cierto.」
+PT: Que nada.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@159 fala id=16030 locutor=大介 alinh=id
+JP: いや……仕事を理由に子どもを任せてきた一面はある
+EN: Daisuke「No... For starters, I've left raising our children to her＿by using my work as a pretext.」
+PT: Não... há o lado de eu ter deixado os filhos aos cuidados dela, com a desculpa do trabalho.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@160 fala id=16031 locutor=大介 alinh=id
+JP: 母さんには本当に感謝している
+EN: Daisuke「I'm really grateful to her.」
+ES: 「Estoy realmente agradecido con ella.」
+PT: Sou muito grato à minha mulher.
+NT: 母さん (o Daisuke chamando a esposa de 'mãe' diante de terceiros) → 'a minha mulher'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@162 fala id=15765 locutor=あやせ alinh=id
+JP: 素敵ですね……
+EN: Ayase「That's so wonderful...」
+ES: 「Qué tan maravilloso...」
+PT: Que bonito...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@164 fala id=15766 locutor=あやせ alinh=id
+JP: 先生、恋愛が長続きするための秘訣ってあるんですか？
+EN: Ayase「Sensei, is there a secret formula to making love last＿as long as yours?」
+PT: Sensei, existe algum segredo para um amor durar muito?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@165 fala id=16032 locutor=大介 alinh=id
+JP: 長続きするための秘訣か……
+EN: Daisuke「A secret formula to making love last this long, huh...」
+ES: 「Una fórmula secreta para hacer＿que el amor dure tanto, eh...」
+PT: O segredo para durar...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@166 fala id=16033 locutor=大介 alinh=id
+JP: そうだな……秘訣という意味では、もう一言付け加えさせてもらおう
+EN: Daisuke「Let's see... I guess there is one thing that could＿count as that.」
+PT: Vejamos... já que o assunto é esse segredo, permita-me acrescentar mais uma coisa.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike | L3-1137 (L3 bloco 15 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@168 fala id=15767 locutor=あやせ alinh=id
+JP: はい、なんでしょう？
+EN: Ayase「Yes, what is it?」
+ES: 「Sí, cuál es?」
+PT: Sim, o quê?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@169 fala id=16034 locutor=大介 alinh=id
+JP: 浮気をされたら、あきらめろ
+EN: Daisuke「If he cheats on you, give up on him.」
+ES: 「Si te pone los cuernos, renuncia a él.」
+PT: Se for traída, conforme-se.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@171 fala id=15768 locutor=あやせ alinh=id
+JP: ｛150：え゛――？｝
+EN: Ayase「｛150：Wha--?!｝」
+ES: 「｛150：Qu--?!｝」
+PT: Hããã—?
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@173 fala id=15769 locutor=あやせ alinh=id
+JP: な、何を言ってるんですか？
+EN: Ayase「W-What are you saying?」
+ES: 「Q-Qué estás diciendo?」
+PT: O-o que o senhor tá dizendo?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@174 fala id=16035 locutor=大介 alinh=id
+JP: そんな男を選んだのは、自分の落ち度でもあるのだから、あきらめろと言っているのだ
+EN: Daisuke「I'm telling you that if you've chosen a man like that,＿it's partly your own fault and you should give up＿on him.」
+PT: Estou dizendo que escolher um homem assim também foi falha sua, então conforme-se.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@177 fala id=15770 locutor=あやせ alinh=id
+JP: あ……あきらめろだなんて、そんなことできませんよ！
+EN: Ayase「I... I can't just give up on him!」
+ES: 「Yo... No puedo simplemente renunciar a él!」
+PT: C-conformar-se, isso eu não consigo!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@179 fala id=16036 locutor=大介 alinh=id
+JP: 許せないのは自分の度量が狭いからだ
+EN: Daisuke「Rather, blame your own narrow-mindedness if that＿happens.」
+PT: Não conseguir perdoar é porque a sua tolerância é pequena.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@181 fala id=15771 locutor=あやせ alinh=id
+JP: わ、わたしの、ですか……？
+EN: Ayase「M-My own...?」
+ES: 「M-Mi propia...?」
+PT: A-a minha...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@183 fala id=16037 locutor=大介 alinh=id
+JP: 家庭を作るということは、恋人関係の延長線にあるものではない
+EN: Daisuke「Creating a family is not an extension of your time as＿lovers.」
+PT: Construir um lar não é um prolongamento do namoro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@185 fala id=15772 locutor=あやせ alinh=id
+JP: でも、恋人が結婚して夫婦になるわけですから
+EN: Ayase「But lovers will still become a family if they marry,＿won't they?」
+PT: Mas são os namorados que se casam e viram marido e mulher.
+NT: Claude: revisada e integrada 2026-11-04 | L3-1138 (L3 bloco 15 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@188 fala id=15773 locutor=あやせ alinh=id
+JP: 恋人関係の先にないというのであれば、お付き合いする意味がないじゃないですか……！
+EN: Ayase「Besides, what's the point of dating if being lovers＿won't lead to anything?」
+PT: Se o casamento não vem depois do namoro, então nem faz sentido namorar...!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike | L3-1139 (L3 bloco 15 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@189 fala id=16038 locutor=大介 alinh=id
+JP: では逆に問う。何のために結婚という儀式があるのか？
+EN: Daisuke「Then let me ask you this, what is the meaning＿behind the ceremony called marriage?」
+PT: Então, pergunto o contrário. Para que existe a cerimônia do casamento?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@192 fala id=15774 locutor=あやせ alinh=id
+JP: えっと、それは……
+EN: Ayase「Um, that's...」
+ES: 「Em, eso es...」
+PT: É, isso é...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@193 fala id=16039 locutor=大介 alinh=id
+JP: 恋人と夫婦は違うということだ
+EN: Daisuke「It basically means that being lovers and being＿married are two completely different things.」
+PT: É que namoro e casamento são coisas diferentes.
+NT: Claude: revisada e integrada 2026-11-04 | L3-1140 (L3 bloco 15 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@194 fala id=16040 locutor=大介 alinh=id
+JP: 恋人の場合は気に入らなければ別れればいいだけの話。だが夫婦はそういうわけにいかない
+EN: Daisuke「If you're lovers, you can just break up if you lose＿interest in each other. However, that is not the case＿for a married couple.」
+PT: Entre namorados, se algo não agrada, basta terminar. Mas num casamento não é assim.
+NT: Claude: revisada e integrada 2026-11-04 | L3-1141 (L3 bloco 15 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@195 fala id=16041 locutor=大介 alinh=id
+JP: たとえ相手が１００％悪い問題であろうとも、それら全てをふたりで解決していく――
+EN: Daisuke「For example, even if there is a situation that's 100%＿your partner's fault, that's something both of you＿have to resolve together.」
+PT: Mesmo que a culpa seja 100% do outro, resolver todos esses problemas a dois—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@196 fala id=16042 locutor=大介 alinh=id
+JP: そういう覚悟が必要なのだ
+EN: Daisuke「You need to have that resolve.」
+ES: 「Necesitas tener esa determinación.」
+PT: é preciso estar preparado para isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@198 fala id=15775 locutor=あやせ alinh=id
+JP: はぁ……
+EN: Ayase「Huh...」
+ES: 「Huh...」
+PT: Ah...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@199 fala id=16043 locutor=大介 alinh=id
+JP: もちろん浮気だけに限った話ではない。何か問題が生じて別れるようでは、一緒になる意味などないからな
+EN: Daisuke「Naturally, this isn't limited to cheating. If any＿problem makes you feel like breaking up, then it’s＿meaningless to be together in the first place.」
+PT: Claro que não se limita à traição. Se é para se separar quando surge algum problema, não há sentido em ficarem juntos.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@201 fala id=15776 locutor=あやせ alinh=id
+JP: そう……ですね。おっしゃる通りだと思います
+EN: Ayase「I... see. I think what you are saying is correct.」
+ES: 「Ya... veo. Creo que lo que dices es correcto.」
+PT: É... é verdade. Acho que é como o senhor diz.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@203 fala id=15777 locutor=あやせ alinh=id
+JP: 言ってることはわかるんです。でも……気持ちは、納得できません
+EN: Ayase「I understand what you mean. But... I just can't＿agree with it.」
+PT: Eu entendo o que o senhor diz. Mas... o meu coração não aceita.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@204 fala id=16044 locutor=大介 alinh=id
+JP: 納得しろとは言わん
+EN: Daisuke「I'm not telling you to agree.」
+ES: 「No te estoy diciendo que estés de acuerdo.」
+PT: Não estou dizendo que você tem que aceitar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@206 fala id=15778 locutor=あやせ alinh=id
+JP: じゃあ、そんな時はどうすれば……？
+EN: Ayase「So, what should I do if that happened?」
+ES: 「Entonces, qué debería hacer si eso pasara?」
+PT: Então, numa hora dessas, o que eu faço...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@207 fala id=16045 locutor=大介 alinh=id
+JP: 浮気をされたらお前もしてみたらどうだ
+EN: Daisuke「If he cheats on you, how about you cheat on him?」
+ES: 「Si te pone los cuernos, qué tal si se los pones tú a él?」
+PT: Se for traída, por que não trai também?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@209 fala id=15779 locutor=あやせ alinh=id
+JP: ｛150：は――！？｝
+EN: Ayase「｛150：Huh?!｝」
+ES: 「｛150：Eh?!｝」
+PT: O quê—!?
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@210 fala id=16046 locutor=大介 alinh=id
+JP: 納得できないのであればその感情をどうにかするしかあるまい
+EN: Daisuke「If you can't agree with it, you will have to do＿something else with those feelings.」
+PT: Se não consegue aceitar, só resta dar um jeito nesse sentimento.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@211 fala id=16047 locutor=大介 alinh=id
+JP: そのために多少の腹いせが必要なら、それをするまでのこと
+EN: Daisuke「If what you need is a little revenge, then that is＿what you'll have to do.」
+PT: Se para isso precisar de alguma desforra, é só fazê-la.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@213 fala id=15780 locutor=あやせ alinh=id
+JP: 腹いせって……余計に問題がこじれるじゃないですか！
+EN: Ayase「Revenge... But wouldn't that just make things more＿complicated?」
+PT: Desforra... isso só complica mais o problema!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@214 fala id=16048 locutor=大介 alinh=id
+JP: 本音を言えば、血の涙を流して耐えろと言いたいところだが、これは倫理の問題だ
+EN: Daisuke「Frankly speaking, I'd normally tell you to endure it＿even if you are shedding bitter tears, but this is an＿ethical problem.」
+PT: Para ser franco, eu gostaria de dizer "chore lágrimas de sangue e aguente", mas isso é uma questão de ética.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@215 fala id=16049 locutor=大介 alinh=id
+JP: 古い価値観では今の若者は耐えられんだろう
+EN: Daisuke「The youth today probably can't tolerate these old＿values.」
+PT: Os jovens de hoje não aguentariam valores antiquados.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@217 fala id=15781 locutor=あやせ alinh=id
+JP: それで浮気を勧めてどうするんですっ！　そんなこと、できるわけがないでしょう！！
+EN: Ayase「But how can you recommend cheating on him?＿There's no way I could do that!」
+PT: E aí o senhor recomenda traição!? Isso não tem cabimento, eu nunca ia fazer uma coisa dessas!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@218 fala id=16050 locutor=大介 alinh=id
+JP: 浮気でなくてもかまわん。いわゆる代償行為というやつだ
+EN: Daisuke「It doesn't have to be cheating. It can be something＿like an act of compensation.」
+PT: Não precisa ser traição. É o que chamam de ato compensatório.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@219 fala id=16051 locutor=大介 alinh=id
+JP: 若い女性の間ではホスト遊びなるものが流行っているようではないか。やってみたらどうだ？
+EN: Daisuke「Host clubbing has been pretty popular among＿young girls lately. Why not try that?」
+PT: Parece que, entre as moças, está na moda essa tal de diversão com hosts. Por que não experimenta?
+NT: ホスト遊び = frequentar host clubs; 'diversão com hosts'. | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@221 fala id=15782 locutor=あやせ alinh=id
+JP: ほ、ほほほほほホスト遊び……？
+EN: Ayase「H... H-H-Host c-c-c-clubbing?!」
+ES: 「C... C-C-C-Club de c-c-c-anfitriones?!」
+PT: D-d-d-d-diversão com hosts...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@223 fala id=15783 locutor=あやせ alinh=id
+JP: ちゅ、中学生に何言ってるんですかっ！？
+EN: Ayase「W-What do you think you're saying to a middle＿schooler?!」
+PT: O-o que o senhor tá dizendo pra uma aluna do fundamental!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@234 fala id=15784 locutor=あやせ alinh=id
+JP: ――――！！！？
+EN: Ayase「*gasp*」
+ES: 「*jadeo*」
+PT: ————!!!?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@236 fala id=15785 locutor=あやせ alinh=id
+JP: う、受け止めたっ！？　そんな……
+EN: Ayase「Y-You parried it? No way...」
+ES: 「Y-YLa esquivaste? No puede ser...」
+PT: E-ele segurou!? Não pode ser...
+NT: Entre @223 e @236 a Ayase dá um chute (sem texto). | Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@237 fala id=16052 locutor=大介 alinh=id
+JP: うむ……いい蹴りだ
+EN: Daisuke「Yes... That's a magnificent kick.」
+ES: 「Sí... Esa fue una patada magnífica.」
+PT: Hum... belo chute.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@239 fala id=15786 locutor=あやせ alinh=id
+JP: あ……こ、これは……その、ちょっと足が滑っただけで……
+EN: Ayase「Ah... I-I just... Um, my leg just slipped...」
+ES: 「Ah... Y-Yo solo... Em, mi pierna simplemente resbaló...」
+PT: Ah... i-isso foi... é que o meu pé escorregou um pouquinho...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@240 narracao id=16053 alinh=id
+JP: ……それにしては急所を狙った鋭い一撃だったがな
+EN: ...Regardless, that was a well-aimed hit towards my＿vital organs.
+PT: ......Para um escorregão, foi um golpe afiado, mirando o ponto vital.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@241 fala id=16054 locutor=大介 alinh=id
+JP: ……殺意はホンモノ。キレはいいが、しかし踏み込みが甘い
+EN: Daisuke「...Your killing intent is the real deal. You moved＿swiftly, but you didn't commit to it.」
+PT: ......A intenção de matar é verdadeira. O golpe é afiado, mas falta firmeza no avanço.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@242 fala id=16055 locutor=大介 alinh=id
+JP: それでは相手を確実にしとめることはできん！
+EN: Daisuke「You won't be able to defeat your opponent with＿that!」
+PT: Assim não há como ter certeza de abater o adversário!
+NT: Claude: revisada e integrada 2026-11-04 | L3-1142 (L3 bloco 15 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@245 fala id=15787 locutor=あやせ alinh=id
+JP: そ、そんな……殺意だなんて
+EN: Ayase「W-What... Killing intent...?」
+ES: 「Q-Qué... Intención asesina...?」
+PT: N-nada disso... intenção de matar...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote B (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@246 fala id=16056 locutor=大介 alinh=id
+JP: これだけ鋭い蹴りを持ちながら、お前はどこかで手を抜いているようだ
+EN: Daisuke「You've got a good and sharp kick, and yet it seems＿like you're holding back somewhere.」
+PT: Mesmo tendo um chute tão afiado, em algum ponto você está se segurando.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@247 fala id=16057 locutor=大介 alinh=id
+JP: 本気ならば手を抜くな。それは温かい家庭を作ることにおいても同じだ
+EN: Daisuke「If you're serious, don't hold back, never let up.＿That's how you create a warm and loving family.」
+PT: Se é para valer, não se segure. O mesmo vale para construir um lar acolhedor.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@249 fala id=15788 locutor=あやせ alinh=id
+JP: そんなのは当然ですよ……！　でも、それと浮気は──
+EN: Ayase「Well, of course! But what does cheating have to do＿with...」
+PT: Isso é óbvio...! Mas isso e traição—
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@250 fala id=16058 locutor=大介 alinh=id
+JP: もちろん、浮気は許せん行為ではある
+EN: Daisuke「Naturally, cheating is an unforgivable deed.」
+ES: 「Naturalmente, poner los cuernos＿es un acto imperdonable.」
+PT: Claro que a traição é um ato imperdoável.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@251 fala id=16059 locutor=大介 alinh=id
+JP: しかも、夫婦という関係というものは、起きてしまったことを、どちらかが納得できなかろうと、ふたりで一生背負うことになる
+EN: Daisuke「Moreover, once married, if something happens and＿neither person can agree to it, you'll be burdened＿for the rest of your lives.」
+PT: E, num casamento, o que aconteceu, mesmo que um dos dois não consiga aceitar, os dois vão carregar juntos pela vida toda.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@252 fala id=16060 locutor=大介 alinh=id
+JP: だからこそ相手を裏切る行為をしてはならないと言っているのだ
+EN: Daisuke「That's why I'm saying it is of paramount＿importance that you do not betray your partner.」
+PT: É justamente por isso que digo que não se deve trair o outro.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@254 fala id=15789 locutor=あやせ alinh=id
+JP: それはさっき聞きましたけど……
+EN: Ayase「You said that earlier, but...」
+ES: 「Dijiste eso antes, pero...」
+PT: Isso eu já ouvi agora há pouco...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@255 fala id=16061 locutor=大介 alinh=id
+JP: だが同時に、何があってもおかしくないのが人生――
+EN: Daisuke「But at the same time, it isn’t strange if something＿were to happen, that's just life.」
+PT: Mas, ao mesmo tempo, a vida é assim: qualquer coisa pode acontecer—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@256 fala id=16062 locutor=大介 alinh=id
+JP: そもそも、許す・許さないは、人によってその基準も違うものだろう
+EN: Daisuke「And in the first place, everyone has their own＿standards on whether to forgive someone or not.」
+PT: e, de todo modo, o critério do que se perdoa ou não varia de pessoa para pessoa.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@257 fala id=16063 locutor=大介 alinh=id
+JP: 基準が違っていることに気づいたそのときには、お前が変わるか、相手が変わるかという話になる
+EN: Daisuke「Once you notice that your standards differ, it's a＿matter of whether you or your partner will change＿to suit the other.」
+PT: Quando se percebe que os critérios são diferentes, a questão passa a ser se você muda ou se o outro muda.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@259 fala id=15790 locutor=あやせ alinh=id
+JP: うっ……
+EN: Ayase「Uu...」
+ES: 「Uu...」
+PT: Ugh...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@260 fala id=16064 locutor=大介 alinh=id
+JP: つまり、温かい家庭や円満な夫婦関係というのは、なべてそういうことなのだ
+EN: Daisuke「In short, that is what having a harmonious marriage＿and a caring family is all about.」
+PT: Ou seja, um lar acolhedor e um casamento harmonioso são, em geral, isso.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@262 fala id=15791 locutor=あやせ alinh=id
+JP: …………
+EN: Ayase「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@263 fala id=15792 locutor=あやせ alinh=id
+JP: ……互いに、どこで妥協するかということでしょうか？
+EN: Ayase「...So I suppose both sides will have to compromise＿every now and then?」
+PT: ......Quer dizer, até onde cada um cede?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@266 fala id=15793 locutor=あやせ alinh=id
+JP: でも、やっぱり納得できません
+EN: Ayase「But still, I just can't agree.」
+ES: 「Pero aun así, simplemente no puedo estar de acuerdo.」
+PT: Mas, mesmo assim, eu não consigo aceitar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@267 fala id=15794 locutor=あやせ alinh=id
+JP: わたしには、そんな風に変わることはできないかもしれません……
+EN: Ayase「I don't think I could change just like that.」
+ES: 「No creo poder cambiar así como así.」
+PT: Talvez eu não consiga mudar desse jeito...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@268 fala id=16065 locutor=大介 alinh=id
+JP: ならば間違いを犯さぬよう、相手を教育するしかあるまい
+EN: Daisuke「Then you just have to make sure you educate＿your partner to avoid him going astray.」
+PT: Então só resta educar a outra pessoa para que não cometa erros.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@270 fala id=15795 locutor=あやせ alinh=id
+JP: 教育……？　好きな人をですか？
+EN: Ayase「Educate him...? Educate my beloved?」
+ES: 「Educarlo...? Educar a mi amado?」
+PT: Educar...? A pessoa de quem eu gosto?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@271 fala id=16066 locutor=大介 alinh=id
+JP: そうだ。裏切りがどれほど恐ろしい行為なのかを教え込むのだ。徹底的に
+EN: Daisuke「That's right. Teach him just how terrible an act of＿betrayal would be. Thoroughly.」
+PT: Isso. Ensine bem o quanto uma traição é terrível. A fundo.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@273 fala id=15796 locutor=あやせ alinh=id
+JP: ……徹底的に
+EN: Ayase「...Thoroughly...」
+ES: 「...A fondo...」
+PT: ......A fundo.
+NT: Eco de @271 (reservada: 'ensinar a fundo o quanto a traição é terrível'). | Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@275 fala id=15797 locutor=あやせ alinh=id
+JP: …………
+EN: Ayase「...」
+ES: 「...」
+PT: ............
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@277 fala id=15798 locutor=あやせ alinh=id
+JP: いいんでしょうか？
+EN: Ayase「Is that really okay?」
+ES: 「Acaso eso está realmente bien?」
+PT: Será que pode?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@278 fala id=16067 locutor=大介 alinh=id
+JP: お前が変わることが出来ん以上仕方なかろう。ただし、やり方は常識の範囲内で考えるのだぞ？
+EN: Daisuke「That is only if you're unable to change your ways.＿However, keep it within the boundaries of common＿sense, got it?」
+PT: Já que você não consegue mudar, não há outro jeito. Mas pense num método dentro do bom senso, entendeu?
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@280 fala id=15799 locutor=あやせ alinh=id
+JP: ……っ
+EN: Ayase「...」
+ES: 「...」
+PT: ......!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@281 fala id=16068 locutor=大介 alinh=id
+JP: どうした？
+EN: Daisuke「What's wrong?」
+ES: 「Qué pasa?」
+PT: O que foi?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@283 fala id=15800 locutor=あやせ alinh=id
+JP: いえ……わかりました。徹底的に教育します
+EN: Ayase「No... I understand. I will educate him thoroughly.」
+ES: 「No... Entiendo. Lo educaré a fondo.」
+PT: Não... entendi. Vou educá-lo a fundo.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@287 fala id=15801 locutor=あやせ alinh=id
+JP: 二度とわたしから離れられないように……ふふ
+EN: Ayase「So he'll never again leave my side... Fufu.」
+ES: 「Para que nunca más se aparte de mi lado... Fufu.」
+PT: Para que ele nunca mais consiga se afastar de mim... fufu.
+NT: A6 06/12 — importação oficial autorizada pelo Mike (autorização de importação, NÃO é aprovação editorial); procedência: Claude2; grupo: G1 — revisada individualmente JP×PT (F13, IA); aprovação humana: NÃO REGISTRADA
+ST: rev1
+
+@291 fala id=15802 locutor=あやせ alinh=id
+JP: 先生、ありがとうございました。蹴りも日々鍛錬したいと思います
+EN: Ayase「Sensei, thank you for everything! I will also make＿sure to further improve my kick.」
+PT: Professor, muito obrigada. Vou treinar o chute todos os dias também.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@292 fala id=16069 locutor=大介 alinh=id
+JP: うむ……！
+EN: Daisuke「Good.」
+ES: 「Bien.」
+PT: Hum...!
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@307 fala id=16070 locutor=大介 alinh=id
+JP: ……行ったか
+EN: Daisuke「...And she's gone.」
+ES: 「...Y ya se fue.」
+PT: ......Já foi.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@308 narracao id=16071 alinh=id
+JP: あの蹴りならば、日本代表を狙えるかもしれんな……
+EN: She can represent Japan someday with that kick...
+ES: Con esa patada podrá representar a Japón algún día...
+PT: Com aquele chute, talvez ela consiga uma vaga na seleção japonesa...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike | L3-1143 (L3 bloco 15 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@310 fala id=16072 locutor=大介 alinh=id
+JP: 本日の教訓！！
+EN: Daisuke「Today's moral lesson!」
+ES: 「La lección moral de hoy!」
+PT: A lição de hoje!!
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@311 fala id=16073 locutor=大介 alinh=id
+JP: ｛150：好きになったら手を抜くな！！｝
+EN: Daisuke「｛150：If you fall in love then don't hold＿back, never let up!｝」
+PT: Quando se apaixonar, não se segure!!
+NT: Claude: revisada e integrada 2026-11-04 | T-5 17/12: escala padronizada em 100 % (aprovado pelo Mike, PROMPT_MIKE_17DEZ_T5_APROVACAO_100_AUDITORIA_LINGUISTICA.md)
+ST: rev1
+
+@319 fala id=17021 locutor=佳乃 alinh=id
+JP: ――こうして大介さんは今夜も、迷える乙女の道を照らし出したのです。＿それではまた、月夜の晩にお会いしましょう
+EN: Yoshino「--And so, Daisuke has guided the path of another＿lost maiden. Let us meet on another moonlit night.」
+PT: —E assim, mais uma noite, o Daisuke iluminou o caminho de uma donzela perdida.＿Então, até a próxima noite de luar.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@323 fala id=17022 locutor=佳乃 alinh=id
+JP: ……あたしもこれからは旦那様を教育するべきかしら
+EN: Yoshino「...I wonder if I should educate my husband a bit＿more.」
+PT: ......Será que daqui pra frente eu também devia educar o meu marido?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@324 fala id=16074 locutor=大介 alinh=id
+JP: したいなら、そうしなさい
+EN: Daisuke「If you want to, then do so.」
+ES: 「Si quieres, hazlo.」
+PT: Se quiser, faça.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@325 fala id=17023 locutor=佳乃 alinh=id
+JP: ふふふっ。冗談ですよ。……そんなの、とっくにもうやり終えてますからねぇ……
+EN: Yoshino「Fufufu. I'm kidding... I've already finished that long＿ago...」
+PT: Fufufu. É brincadeira. ......Isso eu já terminei faz tempo...
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike | L3-1144 (L3 bloco 15 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@326 fala id=16075 locutor=大介 alinh=id
+JP: ……母さん、何か言ったか？
+EN: Daisuke「Honey, did you say something?」
+ES: 「Querida, dijiste algo?」
+PT: ......Mãe, disse alguma coisa?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@327 fala id=17024 locutor=佳乃 alinh=id
+JP: いいえ。……あなた、今日はもう遅いからお休みになったらどうですか？
+EN: Yoshino「Nope. ...Dear, it's getting late, so how about we call it＿a night?」
+PT: Não. ......Querido, já está tarde, por que não vai descansar?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@328 fala id=16076 locutor=大介 alinh=id
+JP: ……むぅ
+EN: Daisuke「Mmm...」
+ES: 「Mmm...」
+PT: ......Hum.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1

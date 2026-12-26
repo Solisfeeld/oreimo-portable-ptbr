@@ -1,0 +1,165 @@
+# CENA _DSAO_0023A
+# Edite só PT/NT/ST. PT = texto sem nome e sem 「」. '＿' quebra linha, '¶' nova caixa.
+
+@1 titulo alinh=seq
+JP: 玄関の外でお出迎え
+EN: Meeting At The Entrance
+ES: Encuentro En La Entrada
+PT: Recepção do lado de fora
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@12 narracao alinh=seq
+JP: ……やれやれ、余興って……何をするつもりなんだか。
+EN: ...Good grief, a sideshow... Just what do they have in＿mind?
+PT: ......Francamente, atração... o que é que elas vão fazer.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@19 narracao alinh=seq
+JP: しばし待つと、ほどなく沙織がやってきた。
+EN: After waiting for a bit, Saori arrived.
+ES: Después de esperar un rato, Saori llegó.
+PT: Esperei um pouco, e logo a Saori chegou.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@25 fala id=6841 locutor=沙織 alinh=id
+JP: こんにちは、京介さん
+EN: Saori「Hello, Kyousuke-san.」
+ES: 「Hola, Kyousuke-san.」
+PT: Olá, Kyousuke-san.
+NT: Claude: revisada e integrada 2026-11-04 | L3-127 (L3 bloco 4 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@26 fala id=6130 locutor=京介 alinh=id
+JP: おう。今日はそっちなんだな
+EN: Kyousuke「Hey, so you're that Saori today.」
+ES: 「Hey, así que hoy eres esa Saori.」
+PT: Oi. Hoje é essa Saori, então.
+NT: Claude: revisada e integrada 2026-11-04 | L3-122 (L3 bloco 4 parte 2) aprovada (autonomia editorial)
+ST: rev1
+
+@28 fala id=6842 locutor=沙織 alinh=id
+JP: はい
+EN: Saori「Yes.」
+ES: 「Sí.」
+PT: Sim.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@34 fala id=6843 locutor=沙織 alinh=id
+JP: だって――今日はお二人に、わたしたちのこと……打ち明けるのでしょう？
+EN: Saori「I mean, today we... are going to... tell them about us,＿right?」
+PT: Afinal — hoje nós vamos contar a elas sobre nós... não é?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@35 fala id=6131 locutor=京介 alinh=id
+JP: そうだったな
+EN: Kyousuke「Ah, yeah.」
+ES: 「Ah, sí.」
+PT: É mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@36 narracao alinh=seq
+JP: だから、『ありのまま』の――その格好ってわけね。
+EN: That's why she is in "her true form".
+ES: Por eso está en “su verdadera forma”.
+PT: Por isso, com essa roupa — do jeito que ela é de verdade.
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@42 fala id=6844 locutor=沙織 alinh=id
+JP: わざわざ外まで出迎えに来てくださったのですか？
+EN: Saori「Did you come all the way out here to meet me?」
+ES: 「Viniste hasta aquí afuera a encontrarme?」
+PT: Você veio me receber aqui fora de propósito?
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@43 fala id=6132 locutor=京介 alinh=id
+JP: まあな
+EN: Kyousuke「Yeah, kinda.」
+ES: 「Sí, algo así.」
+PT: Bom, é.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@44 narracao alinh=seq
+JP: ウソです。
+EN: I lied.
+ES: Mentí.
+PT: Mentira.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@45 narracao alinh=seq
+JP: 妹に追い出されただけです。
+EN: I was totally kicked out by my sister.
+ES: Fui completamente echado por mi hermana.
+PT: Só fui expulso pela minha irmã.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@46 fala id=6133 locutor=京介 alinh=id
+JP: もう黒猫も来てるんだが――
+EN: Kyousuke「Kuroneko's already here, but...」
+ES: 「Kuroneko ya está aquí, pero...」
+PT: A Kuroneko já tá lá dentro, mas—
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@47 fala id=6134 locutor=京介 alinh=id
+JP: 余興の準備をしたいから、俺たちは外で時間潰してこいってさ
+EN: Kyousuke「She said they're preparing a sideshow, so we're＿gonna have to kill some time outside.」
+PT: elas querem preparar uma atração, então mandaram a gente passar o tempo aqui fora.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@49 fala id=6845 locutor=沙織 alinh=id
+JP: 余興ですか？　お二人は、いったい何をするつもりなのでしょう……？
+EN: Saori「A sideshow? What do they plan on doing to us...?」
+ES: 「Un espectáculo secundario? Qué planean hacernos...?」
+PT: Atração? O que será que as duas vão fazer...?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote A (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@50 fala id=6135 locutor=京介 alinh=id
+JP: さあな
+EN: Kyousuke「Who knows.」
+ES: 「Quién sabe.」
+PT: Sei lá.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@51 fala id=6136 locutor=京介 alinh=id
+JP: そういうわけだから、ひとまず公園の休憩所にでも行こうぜ
+EN: Kyousuke「That's the situation, so let's just go to the rest area＿at the park.」
+PT: Então, por enquanto, vamos pro quiosque do parque.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@52 fala id=6137 locutor=京介 alinh=id
+JP: 二人で話したいこともあるしよ
+EN: Kyousuke「There is something I want to talk to you about too.」
+ES: 「También hay algo de lo que quiero hablar contigo.」
+PT: Tem uma coisa que eu queria falar a sós com você.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
+
+@54 fala id=6846 locutor=沙織 alinh=id
+JP: ああ、なるほど――昨日おっしゃっていた、＿どなたかに『余計なお世話』をしにいこうというお話ですのね？
+EN: Saori「Ah, I see, the "meddling" you talked about＿yesterday?」
+PT: Ah, entendi — é a história de ontem, de ir "se meter na vida" de alguém?
+NT: Claude: revisada e integrada 2026-11-04 | L5 lote C (pontuação; norma de 17/12) aprovado pelo Mike
+ST: rev1
+
+@55 fala id=6138 locutor=京介 alinh=id
+JP: ――そういうこと
+EN: Kyousuke「Exactly.」
+ES: 「Exacto.」
+PT: —Isso mesmo.
+NT: Claude: revisada e integrada 2026-11-04
+ST: rev1
