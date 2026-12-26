@@ -235,7 +235,7 @@ O histórico completo, item a item, com datas, md5/sha e caminhos, está em `CLA
 * **Texto aprovado:** T-1 (D2 `_JDAI_0001A`), T-2, T-3, T-4 (envpsp D1/D2), T-5 (diálogos PT em 100 % nos dois discos; regressão
   `testes/teste_dialogos_escala_100.py`), T-6 (18 falas tipo 104, `ST: ok`), T-7 (2 falas de depuração em `_AASTARTPOINT` mantidas em JP,
   igual ao EN), T-8 v4 (Dicas, 165 páginas, 58 alterações, EBOOT do D1; `AG/T8_APROVADO_V4_17DEZ/` + `testes/teste_t8_dicas_aprovado.py`),
-  T-9 (6 tokens do rodapé do Histórico D2: `"Ir à fala"` + `"Trocar exibição"`), T-10 (13 títulos do Álbum D2 em `album.tsv`, 71/71 preenchidos),
+  T-9 (6 tokens do rodapé do Histórico D2: `"Ir à fala"` + `"Trocar exibição"`, substituídos em 26/12 por `"Voltar à fala"` + `"Trocar"` no padrão único dos rodapés), T-10 (13 títulos do Álbum D2 em `album.tsv`, 71/71 preenchidos),
   T-11 (2.610 unidades promovidas para `ST: ok` + 4 padronizações de título em par com `envpsp.tsv`) e 2 títulos da Issue #2 (`_KIFK_0037A`/5921
   e `_LTAM_0002A`/6105). Total da lista oficial: **25/28 (89%) concluídos** (`D-D1`, `G-1..G-13`, `T-1..T-11`).
 * **Correções técnicas:** extrator tipo 104, AG19 (quebras ＿), AG21 (Record BKIR_0107A, corrigido na entrega D-D1), E5 transparências.
@@ -278,6 +278,9 @@ O histórico completo, item a item, com datas, md5/sha e caminhos, está em `CLA
 * **T-8:** encerrado; falta integrar no build (procedimento em `AG/T8_APROVADO_V4_17DEZ/`).
 * Conferências no PPSSPP previstas para a ISO de teste consolidada do D2: G-5, G-7, G-8 (animação/áudio), G-9 (tela Ajuda sw 1× e GL 2×),
   G-10 (amostra), T-1, T-5.
+* **Rodapés de comando (26/12):** padrão único aplicado no fonte dos dois discos (escala 0,600, margem 476, "Trocar"); falta a conferência no PPSSPP,
+  com a lista no topo do `STATUS.md`. O `envpsp.dat` do build não terá mais o sha256 da pasta do T-8, porque os rodapés mudaram; quem decide é
+  `testes/teste_t8_dicas_aprovado.py`.
 * Montar o manifesto **22NOV_aq** a partir da reserva → ISO de teste consolidada do D2 → regressões → conferência do Mike.
 * Build novo do D1 com os itens reservados (só com autorização).
 * Lacunas registradas da auditoria funcional (6, abaixo do limite) — `COBERTURA_FALAS_12DEZ/CLASSIFICACAO_LACUNAS_13DEZ.md` §7.2.

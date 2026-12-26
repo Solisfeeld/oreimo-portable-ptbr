@@ -1,5 +1,17 @@
 # STATUS — Oreimo PT-BR
 
+> **26/12/2026 — Rodapés de comando padronizados nos dois discos (aprovado pelo Mike e aplicado no fonte; falta ver no jogo):**
+> - Padrão único: escala `0,600` nos 78 comandos e margem direita `476` nos 23 tokens de x, por disco (101 números em cada `envpsp_numeros.tsv`; antes, `0,70` e `470`). Cores, `y`, alinhamento e largura do Histórico não mudaram.
+> - Textos: `表示切替` → "Trocar" (D1 6, D2 6); D2 `バックジャンプ` → "Voltar à fala" (2) e `再生` → "Tocar" em Músicas e Cenas (7). No Histórico, `再生` continua "Ouvir". Isto substitui os textos do `T-9`.
+> - `testes/teste_t8_dicas_aprovado.py` espera os valores novos só nos 3 números do rodapé da Lista O.R.E. de cada disco. A pasta aprovada do T-8 não mudou; o `envpsp.dat` do próximo build não terá mais o sha256 dela, e isso é esperado.
+> - Registro: item `RODAPES` em `APROVACOES_EDITORIAIS_D1.tsv` e `APROVACOES_EDITORIAIS_D2_INTERFACE.tsv`. Backup: `traducao/PREPARACAO_FINAL_21NOV/_HISTORICO/RODAPES_D1_D2_26DEZ/`. Estrutura dos tokens: `FORMATOS.md` §7.
+> - **Conferir no PPSSPP (etapa local):**
+>   1. telas que ainda não têm captura do rodapé: Carregar rápido, Fluxograma, Músicas, Cenas, Cenários extras, CG aberta com 2 e com 5 comandos e Histórico do D1;
+>   2. alinhamento vertical do texto com os ícones, que não mudam de tamanho (a simulação indica o texto cerca de 1,7 px mais alto);
+>   3. leitura do texto na escala `0,600`;
+>   4. desempenho: em 23/10, as escalas `0,75` e `0,78` no texto do Histórico derrubaram o PPSSPP para cerca de 0,7% da velocidade (`FORMATOS.md` §6b). O rodapé é outro texto e já usava `0,70`, mas `0,600` nunca foi testada: rolar o Histórico para baixo e abrir cada tela;
+>   5. com a ISO: `testes/teste_t8_dicas_aprovado.py 1|2 <ISO>` e `ferramentas/ppsspp/cenarios/teste_rodapes.py`.
+
 > **26/12/2026 — Frente gráfica encerrada no fonte: grupos gráficos 19/19 (100%), texturas sem defeito conhecido 585/585 (100%):**
 > - Último item: `bd_tmenu` (Iniciar / Ajuda / Sair do minijogo, D1 e D2), aprovado com o fundo 100% transparente e as letras do EN: `traducao/AUDITORIA_GLOBAL_06DEZ/BD_TMENU_LETTERING_EN_APROVADO_26DEZ/`.
 > - 324 texturas corrigidas e aprovadas. `RESERVA_22NOV_aq.tsv`: 325 linhas de dados, sem duplicata. O manifesto `22NOV_ap` não mudou e nenhuma ISO foi gerada.
@@ -7,7 +19,7 @@
 
 > **26/12/2026 — Frente de texto da lista oficial encerrada (`T-7`, `T-9`, `T-10`, `T-11` e 2 títulos da Issue #2):**
 > - `T-7`: encerrado sem alteração (2 falas de depuração em `_AASTARTPOINT` mantidas em JP, igual ao EN).
-> - `T-9`: 6 tokens do rodapé do Histórico D2 em `envpsp.tsv` (`4198`/`4249` → `"Ir à fala"`; `4205`/`4227`/`4256`/`4271` → `"Trocar exibição"`; `4194` mantido `"Voltar para esta fala?"`).
+> - `T-9`: 6 tokens do rodapé do Histórico D2 em `envpsp.tsv` (`4198`/`4249` → `"Ir à fala"`; `4205`/`4227`/`4256`/`4271` → `"Trocar exibição"`; `4194` mantido `"Voltar para esta fala?"`). Textos substituídos no mesmo dia pelo padrão dos rodapés: "Voltar à fala" e "Trocar".
 > - `T-10`: 13 títulos do Álbum D2 preenchidos em `traducao/disco2/sistema/album.tsv` (71/71 completos, `cp932` e largura validados).
 > - `T-11`: 4 padronizações de título em par (`_CKUR_0018A`/5297, `_GSEN_0000A`/5937, `_GSEN_0014G`/5993, `_GSEN_0021G`/6021) e 2.610/2.610 unidades promovidas para `ST: ok` (`ok` no D2: 2.630).
 > - Issue #2: 2 títulos atualizados em par (`_KIFK_0037A`/5921 → `"Até o dia em que nos virmos de novo"`; `_LTAM_0002A`/6105 → `"Se dando bem com a Tamaki"`).

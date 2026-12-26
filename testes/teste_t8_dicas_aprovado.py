@@ -5,7 +5,8 @@ Referência somente leitura: traducao/AUDITORIA_GLOBAL_06DEZ/T8_APROVADO_V4_17DE
 Uso: python3 testes/teste_t8_dicas_aprovado.py <disco 1|2> <ISO>
 Confere na ISO (sem extrair nada para o disco):
  1. as 285 strings das Dicas (120 títulos + 165 páginas; D1 151, D2 134) = as aprovadas, inclusive quebras de linha (_) e título em 2 linhas;
- 2. os números do envpsp da faixa da lista O.R.E. (do 1º token das Dicas ao fim do bloco de layout) = os aprovados;
+ 2. os números do envpsp da faixa da lista O.R.E. (do 1º token das Dicas ao fim do bloco de layout) = os aprovados, salvo os 3 números do
+    rodapé Dicas / Voltar, que seguem o padrão único dos rodapés aprovado em 26/12/2026 (RODAPE: escala 0,600 e x 476);
  3. o bloco de layout (figura 296,40 128×128; título 55,42 escala 0,82; descrição 56,80 escala 0,7) = LAYOUT_DICAS.json;
  4. D1: os bytes do patch do EBOOT (jal 0x6b9f8 → 0x21b150 e o código na área livre) = os aprovados.
 Sai com 0 se tudo confere; 1 se algo diverge (lista os tokens/faixas)."""
@@ -22,6 +23,9 @@ import isofs  # noqa: E402
 
 REF = ROOT / "traducao/AUDITORIA_GLOBAL_06DEZ/T8_APROVADO_V4_17DEZ"
 F = lambda v: round(struct.unpack("<f", struct.pack("<I", v))[0], 4)  # noqa: E731
+# rodapé da Lista O.R.E.: token -> valor aprovado em 26/12/2026 (a pasta do T-8, de 17/12, fica com 0,70 e 470)
+E060 = struct.unpack("<I", struct.pack("<f", 0.6))[0]
+RODAPE = {1: {2778: E060, 2785: E060, 2786: 476}, 2: {2833: E060, 2840: E060, 2841: 476}}
 
 
 def main(d, iso):
@@ -36,7 +40,8 @@ def main(d, iso):
         dif = [i for i in toks if t_iso[i] != t_ref[i]]
         falhas += [f"string {i} diverge: {t_iso[i][1][:60]!r} × aprovado {t_ref[i][1][:60]!r}" for i in dif]
         a, b = min(toks), lay["tokens"][1]
-        falhas += [f"número {i} diverge: {t_iso[i]} × {t_ref[i]}" for i in range(a, b + 1) if t_ref[i][0] != "s" and t_iso[i] != t_ref[i]]
+        num = {i: ("n", RODAPE[d][i]) if i in RODAPE[d] else t_ref[i] for i in range(a, b + 1) if t_ref[i][0] != "s"}
+        falhas += [f"número {i} diverge: {t_iso[i]} × {v}" for i, v in num.items() if t_iso[i] != v]
         i = lay["tokens"][0]
         got = {"figura_x_y_l_a": [t_iso[i + k][1] for k in range(4)], "titulo_x_y_escala": [t_iso[i + 4][1], t_iso[i + 5][1], F(t_iso[i + 6][1])],
                "descricao_x_y_escala": [t_iso[i + 9][1], t_iso[i + 10][1], F(t_iso[i + 11][1])]}

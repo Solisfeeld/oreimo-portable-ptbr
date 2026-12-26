@@ -4,6 +4,10 @@ Tradução brasileira nova de *Ore no Imouto ga Konna ni Kawaii Wake ga Nai
 Portable ga Tsuzuku Wake ga Nai*, **a partir do japonês**. Leia antes de agir:
 `STATUS.md` (onde paramos), `FORMATOS.md` (formatos), `GLOSSARIO.md` (estilo).
 
+> **26/12/2026 — Rodapés de comando padronizados (D1 e D2), aplicado no fonte:** escala `0,600` e margem direita `476` em todos os rodapés (101 números por
+> disco em `envpsp_numeros.tsv`); `表示切替` → "Trocar"; no D2, "Voltar à fala" e, em Músicas e Cenas, "Tocar" (substitui os textos do `T-9`). Falta conferir no
+> PPSSPP: lista no topo do `STATUS.md`; estrutura em `FORMATOS.md` §7.
+
 > **26/12/2026 — Frente gráfica encerrada no fonte:** grupos gráficos **19/19 (100%)**, texturas sem defeito conhecido **585/585 (100%)**, 324 corrigidas e
 > aprovadas. Último item: `bd_tmenu` D1/D2 (`traducao/AUDITORIA_GLOBAL_06DEZ/BD_TMENU_LETTERING_EN_APROVADO_26DEZ/`). Tudo está na `RESERVA_22NOV_aq.tsv`; faltam o
 > manifesto `22NOV_aq`, o build e a conferência no PPSSPP (etapa local).

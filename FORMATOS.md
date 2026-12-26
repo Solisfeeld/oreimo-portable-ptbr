@@ -217,6 +217,14 @@ Tokenizador: `ferramentas/envpsp.py` (round-trip byte a byte JP e EN; ambiguidad
 | ~4539–4546 | dados de instalação (caminho `/PSP/SAVEDATA/…` — **não traduzir**) | — |
 | ~8447–12243 | por cena (`AKYO_0025A.txt` …): títulos de capítulo por rota ("桐乃編・…") | sim |
 
+**Rodapés de comando** (faixa inferior com os botões; 30 rodapés e 78 comandos por disco, a mesma estrutura nos dois):
+* Cada comando ocupa 7 tokens: `[id do botão, texto, 1, 7, 0xFFFFFFFF, 0xFF000000, escala]`. O token da escala é o do texto + 5.
+* Depois dos comandos vem a posição `[x da margem direita, y 254, alinhamento 2]`. O Fluxograma tem 3 valores de x e o Histórico, 4 (um por
+  variante). São 23 tokens de x por disco.
+* **Padrão único desde 26/12/2026 (aprovado pelo Mike): escala 0,600 e x 476** (JP: 0,70 e 470), nos `envpsp_numeros.tsv` dos dois discos.
+  O ícone do botão tem tamanho fixo e não acompanha a escala.
+* O texto termina cerca de 6,3 px antes do x, e a faixa começa em x ≈ 228–230 na altura do texto. Um rótulo novo precisa caber nesse espaço.
+
 Strings técnicas que **nunca** se traduzem: IDs (ULJS00358, NPJH5056x), caminhos,
 códigos BGxx, nomes de arquivo `*.txt`, dígitos de fonte (０１２３…).
 
@@ -354,7 +362,7 @@ gravação na ISO e comparação byte a byte de todos os arquivos).
   não usa escala**: as 368 falas do D2 estão em 100 % (`traducao/AUDITORIA_GLOBAL_06DEZ/T5_APROVADO_17DEZ/`); `verificar.py`,
   `auditoria_pre_integracao_d2.py`, `testes/teste_estado_d2_pos_A6.py` e `testes/teste_dialogos_escala_100.py` acusam qualquer
   ｛N：｝ no PT (antes conferiam que o PT tinha as mesmas escalas do JP). O suporte do construtor fica (não é usado).
-* **envpsp.dat**: 3.449 strings. Os 4 números de layout do Disco 1 equivalem aos tokens 3029, 3033, 4061 e 4068
+* **envpsp.dat**: 3.449 strings. Os 4 números de layout do Disco 1 (fora os dos rodapés, §7) equivalem aos tokens 3029, 3033, 4061 e 4068
   (`traducao/disco2/sistema/envpsp_numeros.tsv`).
 * **Vídeos**: sem os OIP_GEB01/02 do Disco 1; tem OIP_OP e dois encerramentos (OreImo_BS_ED2, OreImo_BS_ED_KA) — conteúdo a inventariar.
 * **Texturas**: 1.286 conteúdos GIM únicos; 414 idênticos a algum do Disco 1, 872 novos (91 em image_tukkomi, 252 image_event,

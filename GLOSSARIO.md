@@ -235,8 +235,9 @@ maligno, chuuni"; 田村先輩（ベルフェゴール） = "Belphegor" (Kuronek
 |---|---|---|
 | バックログ | Histórico | (EN: Backlog) **[provisório]** |
 | バックジャンプ (□, Histórico) | Voltar à fala | volta a história até a fala selecionada (confirmado no jogo) |
-| 表示切替 (△, Histórico) | Trocar exibição | cicla: esconde o texto → esconde toda a interface (só a imagem) → normal. Era "Alternar exibição"; encurtado em 16/10 para o □ não encostar na borda inclinada da faixa verde (o rodapé é alinhado à direita pelo jogo, sem posições no envpsp) |
+| 表示切替 (△, Histórico; Carregar e Carregar rápido) | Trocar | no Histórico, cicla: esconde o texto → esconde toda a interface (só a imagem) → normal. Padrão único dos rodapés, D1 e D2, aprovado em 26/12 (antes "Alternar exibição" e "Trocar exibição"). O rodapé é alinhado à direita; escala e margem ficam no envpsp (FORMATOS §7) |
 | 再生 (○, Histórico) | Ouvir | toca a voz da fala selecionada |
+| 再生 (Músicas e Cenas) | Tocar | toca a música ou a cena escolhida; D1 e D2 iguais desde 26/12 |
 | データ連動 / 引き継ぎ | conexão de dados / transferência de dados salvos | mensagens do jogo anterior; como rótulo de menu: "Conexão de dados" |
 | ツーショット弾幕 / ツーショットヒント | Comentários na Conversa a Dois / Dicas da Conversa a Dois | Opções e avisos 302 |
 | 遅/速, 薄/濃, 小/大 (extremos dos controles deslizantes) | - / + | o EN deixou em japonês |
