@@ -269,8 +269,8 @@ O histórico completo, item a item, com datas, md5/sha e caminhos, está em `CLA
 ### 7.2 Gráficos e outros
 * **G-12** (três botões do menu de pausa do minijogo: Continuar, Personagens, Título; inclui o AG20 "ersonagens") — ADIADO pelo Mike.
   Candidata AG20 validada no jogo (`build/iso_teste/Oreimo_D2_teste_AG20_07dez.iso`, agora patch xdelta3), aprovação pendente.
-* **G-13** (pictograma CENÁRIOS EXTRAS / 人生相談) + cartaz CG312A ("SALA DE CONSELHOS DE VIDA" em uma linha) — ADIADO; kanji JP mantido
-  temporariamente (não é aprovação); referência B em `AG/G13_JINSEI_SOUDAN_17DEZ/`.
+* **G-13** (pictograma CENÁRIOS EXTRAS / 人生相談) + cartaz CG312A ("SALA DE CONSELHOS DE VIDA" em uma linha) — ENCERRADO pelo Mike em 26/12:
+  kanji mantido definitivamente, como no EN; cartaz aprovado em `AG/CG312A_UMA_LINHA_APROVADO_26DEZ/`.
 * **T-5:** aprovado e aplicado; falta a conferência visual com capturas reais na ISO de teste consolidada do D2.
 * **T-8:** encerrado; falta integrar no build (procedimento em `AG/T8_APROVADO_V4_17DEZ/`).
 * Conferências no PPSSPP previstas para a ISO de teste consolidada do D2: G-5, G-7, G-8 (animação/áudio), G-9 (tela Ajuda sw 1× e GL 2×),
@@ -412,4 +412,4 @@ python3 traducao/PREPARACAO_FINAL_21NOV/ferramenta_a3/testes_a3.py   # A3 (usa b
    conferência de @263)**, aplicar com `ling_aplicar_17dez.py`, rodar as regressões, registrar; depois as 17 reavaliações e as 4 de
    pontuação; depois L2 (1.902 falas do D2) e L5. Não aplicar as 13 reservadas nem L3/L4 sem nova decisão.
 3. Montar o manifesto 22NOV_aq e a ISO de teste consolidada do D2; conferências pendentes no PPSSPP (§7.2).
-4. G-12 e G-13 só quando o Mike retomar a revisão gráfica.
+4. G-12 e G-13: encerrados pelo Mike em 25/12 e 26/12.

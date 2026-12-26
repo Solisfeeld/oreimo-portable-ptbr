@@ -1,7 +1,9 @@
 # G-13 — 「人生相談」 no 7º ícone dos Extras ("CENÁRIOS EXTRAS", D2) — apresentação para decisão (17/12/2026)
 
 Pedido: `AG/PROMPT_MIKE_17DEZ_G11_APROVACAO_BD_TBG_D1.md` ("Prossiga para o G-13"). Origem: `AG/CONFERENCIA_MIKE_12DEZ_EDITORIAL/LEIA-ME.md` §5.
-**Estado (17/12): G-13 ADIADO.** A candidata B NÃO foi aprovada (lettering pequeno, fino, com peso inferior ao JP) e fica só como referência (`AG/PROMPT_MIKE_17DEZ_G13_ADIADO_CG312A_T1.md`). A revisão gráfica futura será feita em conjunto com o cartaz CG312A ("SALA DE CONSELHOS DE VIDA" em uma linha), buscando peso, proporção, legibilidade e acabamento equivalentes ao JP. O kanji JP fica temporariamente, o que não é aprovação definitiva. Nenhuma candidata foi feita: a B só será preparada com autorização. Nenhuma ISO foi construída.
+**Estado (26/12): G-13 ENCERRADO pelo Mike. Não reabrir.** O 7º ícone do `et_icon2` mantém o kanji 人生相談 definitivamente, como no EN, com o rótulo "CENÁRIOS EXTRAS". Nenhum PNG muda: vale a textura aprovada no G-11 (md5 a3dd5fe7, reserva l.369). A candidata B continua recusada. O cartaz `CG312A` em uma linha foi aprovado em `AG/CG312A_UMA_LINHA_APROVADO_26DEZ/`.
+
+*Histórico.* **Estado (17/12): G-13 ADIADO.** A candidata B NÃO foi aprovada (lettering pequeno, fino, com peso inferior ao JP) e fica só como referência (`AG/PROMPT_MIKE_17DEZ_G13_ADIADO_CG312A_T1.md`). A revisão gráfica futura será feita em conjunto com o cartaz CG312A ("SALA DE CONSELHOS DE VIDA" em uma linha), buscando peso, proporção, legibilidade e acabamento equivalentes ao JP. O kanji JP fica temporariamente, o que não é aprovação definitiva. Nenhuma candidata foi feita: a B só será preparada com autorização. Nenhuma ISO foi construída.
 
 ## Fatos medidos
 
