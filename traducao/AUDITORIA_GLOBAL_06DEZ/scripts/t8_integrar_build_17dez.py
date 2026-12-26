@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""T-8 — integração da v4 APROVADA (AG/T8_APROVADO_V4_17DEZ/) aos envpsp oficiais, para o build consolidado.
+"""T-8 — integração da v5 APROVADA (AG/T8_APROVADO_V5_26DEZ/) aos envpsp oficiais, para o build consolidado.
 
 Uso: t8_integrar_build_17dez.py            → só VERIFICA (padrão; não grava nada)
      t8_integrar_build_17dez.py --aplicar  → SÓ no build consolidado, com autorização do Mike: backup dos oficiais em
@@ -15,7 +15,7 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
-REF = ROOT / "traducao/AUDITORIA_GLOBAL_06DEZ/T8_APROVADO_V4_17DEZ"
+REF = ROOT / "traducao/AUDITORIA_GLOBAL_06DEZ/T8_APROVADO_V5_26DEZ"
 HIST = ROOT / "traducao/PREPARACAO_FINAL_21NOV/_HISTORICO"
 
 
@@ -31,7 +31,7 @@ def main(aplicar):
         dic.setdefault(int(r["disco"]), set()).add(r["token"])
     for d in (1, 2):
         ofi = ROOT / f"traducao/disco{d}/sistema/envpsp.tsv"
-        apr = {r["token"]: r for r in csv.DictReader(open(REF / f"envpsp_D{d}_T8_v4.tsv", encoding="utf-8"), delimiter="\t")}
+        apr = {r["token"]: r for r in csv.DictReader(open(REF / f"envpsp_D{d}_T8_v5.tsv", encoding="utf-8"), delimiter="\t")}
         linhas = ofi.read_bytes().decode("utf-8").split("\n")
         ip, ij = linhas[0].split("\t").index("pt"), linhas[0].split("\t").index("jp")
         trocar, vistos = 0, 0

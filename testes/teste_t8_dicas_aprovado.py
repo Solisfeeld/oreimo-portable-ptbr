@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Regressão do T-8 (Dicas O.R.E.), APROVADO DEFINITIVAMENTE pelo Mike em 17/12/2026 (v4).
-Referência somente leitura: traducao/AUDITORIA_GLOBAL_06DEZ/T8_APROVADO_V4_17DEZ/.
+"""Regressão do T-8 (Dicas O.R.E.), APROVADO DEFINITIVAMENTE pelo Mike em 17/12/2026 (v4); v5 aprovada em 26/12/2026
+(só as reticências de 18 Dicas do D1). Referência somente leitura: traducao/AUDITORIA_GLOBAL_06DEZ/T8_APROVADO_V5_26DEZ/.
 
 Uso: python3 testes/teste_t8_dicas_aprovado.py <disco 1|2> <ISO>
 Confere na ISO (sem extrair nada para o disco):
@@ -21,9 +21,9 @@ sys.path.insert(0, str(ROOT / "ferramentas"))
 import envpsp  # noqa: E402
 import isofs  # noqa: E402
 
-REF = ROOT / "traducao/AUDITORIA_GLOBAL_06DEZ/T8_APROVADO_V4_17DEZ"
+REF = ROOT / "traducao/AUDITORIA_GLOBAL_06DEZ/T8_APROVADO_V5_26DEZ"
 F = lambda v: round(struct.unpack("<f", struct.pack("<I", v))[0], 4)  # noqa: E731
-# rodapé da Lista O.R.E.: token -> valor aprovado em 26/12/2026 (a pasta do T-8, de 17/12, fica com 0,70 e 470)
+# rodapé da Lista O.R.E.: token -> valor aprovado em 26/12/2026 (o .dat de referência do T-8, de 17/12, fica com 0,70 e 470)
 E060 = struct.unpack("<I", struct.pack("<f", 0.6))[0]
 RODAPE = {1: {2778: E060, 2785: E060, 2786: 476}, 2: {2833: E060, 2840: E060, 2841: 476}}
 
@@ -32,7 +32,7 @@ def main(d, iso):
     falhas = []
     toks = [int(r["token"]) for r in csv.DictReader(open(REF / "TOKENS_DICAS.tsv", encoding="utf-8"), delimiter="\t") if r["disco"] == str(d)]
     lay = json.load(open(REF / "LAYOUT_DICAS.json", encoding="utf-8"))[str(d)]
-    t_ref = envpsp.tokenize((REF / f"envpsp_D{d}_T8_v4.dat").read_bytes())[1]
+    t_ref = envpsp.tokenize((REF / f"envpsp_D{d}_T8_v5.dat").read_bytes())[1]
     t_iso = envpsp.tokenize(isofs.read_file(iso, "/PSP_GAME/USRDIR/envpsp.dat"))[1]
     if len(t_iso) != len(t_ref):
         falhas.append(f"estrutura do envpsp: {len(t_iso)} tokens × {len(t_ref)} aprovados")

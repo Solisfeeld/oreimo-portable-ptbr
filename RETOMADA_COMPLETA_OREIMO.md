@@ -206,7 +206,7 @@ ARQUIVAMENTO/           tudo sobre este arquivamento
 * **Entrega vigente:** `entrega/Oreimo_Disco1_PTBR.iso`, md5 1ea0b2ba…, sha256 9b67a1f8… (D-D1, promovida em 14/12 com autorização;
   = EXP de 07/12 com E5 + AG21 + v6). Anterior (publicada no Internet Archive): md5 53eab298… (`backups/disco1/`).
 * Cenas do D1 sem alteração desde 01/11; `envpsp.tsv` do D1 sha256 656d4d89… (com T-2, T-3, T-4 aplicados para um build novo).
-* Aprovados e reservados para um **build novo do D1** (não estão na entrega): T-2, T-3, T-4 (envpsp), T-8 v4 (Dicas + EBOOT), G-5, G-9,
+* Aprovados e reservados para um **build novo do D1** (não estão na entrega): T-2, T-3, T-4 (envpsp), T-8 v5 (Dicas + EBOOT), G-5, G-9,
   G-11 bd_tbg V4, G-3 lettering final. Regra de build do D1: `OREIMO_ANEL_LEGADO=1` enquanto as 119 correções de contorno do D1 não forem
   autorizadas (`ferramentas/tukkomi.py`).
 * Reservas de revisão: D1 FORA 4.073 falas (dependem do Mike; `AUDITORIA_LINGUISTICA_17DEZ/etapa2/PLANO_REVISAO_LINGUISTICA.md`).
@@ -234,7 +234,7 @@ O histórico completo, item a item, com datas, md5/sha e caminhos, está em `CLA
   `traducao/AUDITORIA_GLOBAL_06DEZ/G*_APROVADO*/` e `…_FINAL_15DEZ/`.
 * **Texto aprovado:** T-1 (D2 `_JDAI_0001A`), T-2, T-3, T-4 (envpsp D1/D2), T-5 (diálogos PT em 100 % nos dois discos; regressão
   `testes/teste_dialogos_escala_100.py`), T-6 (18 falas tipo 104, `ST: ok`), T-7 (2 falas de depuração em `_AASTARTPOINT` mantidas em JP,
-  igual ao EN), T-8 v4 (Dicas, 165 páginas, 58 alterações, EBOOT do D1; `AG/T8_APROVADO_V4_17DEZ/` + `testes/teste_t8_dicas_aprovado.py`),
+  igual ao EN), T-8 v5 (Dicas, 165 páginas, 58 alterações, 18 reticências do D1, EBOOT do D1; `AG/T8_APROVADO_V5_26DEZ/` + `testes/teste_t8_dicas_aprovado.py`),
   T-9 (6 tokens do rodapé do Histórico D2: `"Ir à fala"` + `"Trocar exibição"`, substituídos em 26/12 por `"Voltar à fala"` + `"Trocar"` no padrão único dos rodapés), T-10 (13 títulos do Álbum D2 em `album.tsv`, 71/71 preenchidos),
   T-11 (2.610 unidades promovidas para `ST: ok` + 4 padronizações de título em par com `envpsp.tsv`) e 2 títulos da Issue #2 (`_KIFK_0037A`/5921
   e `_LTAM_0002A`/6105). Total da lista oficial: **25/28 (89%) concluídos** (`D-D1`, `G-1..G-13`, `T-1..T-11`).
@@ -275,7 +275,7 @@ O histórico completo, item a item, com datas, md5/sha e caminhos, está em `CLA
 * **G-13** (pictograma CENÁRIOS EXTRAS / 人生相談) + cartaz CG312A ("SALA DE CONSELHOS DE VIDA" em uma linha) — ENCERRADO pelo Mike em 26/12:
   kanji mantido definitivamente, como no EN; cartaz aprovado em `AG/CG312A_UMA_LINHA_APROVADO_26DEZ/`.
 * **T-5:** aprovado e aplicado; falta a conferência visual com capturas reais na ISO de teste consolidada do D2.
-* **T-8:** encerrado; falta integrar no build (procedimento em `AG/T8_APROVADO_V4_17DEZ/`).
+* **T-8:** encerrado; falta integrar no build (procedimento em `AG/T8_APROVADO_V5_26DEZ/`).
 * Conferências no PPSSPP previstas para a ISO de teste consolidada do D2: G-5, G-7, G-8 (animação/áudio), G-9 (tela Ajuda sw 1× e GL 2×),
   G-10 (amostra), T-1, T-5.
 * **Rodapés de comando (26/12):** padrão único aplicado no fonte dos dois discos (escala 0,600, margem 476, "Trocar"); falta a conferência no PPSSPP,
@@ -390,9 +390,9 @@ python3 traducao/PREPARACAO_FINAL_21NOV/ferramenta_a3/testes_a3.py   # A3 (usa b
 * **D1 entrega vigente (1ea0b2ba):** pelo patch (§3.3) ou pelo procedimento de `traducao/AUDITORIA_GLOBAL_06DEZ/DD1_RECONSTRUCAO_D1_14DEZ/LEIA-ME.md`
   (reconstrução byte a byte provada em 14/12).
 * **D1 build novo (com T-2/T-3/T-4/T-8/G-*):** `OREIMO_ANEL_LEGADO=1 python3 ferramentas/construir.py --saida build/iso_teste/<nome>.iso`
-  + integração do T-8 (`AG/T8_APROVADO_V4_17DEZ/`, EBOOT com desvio 0x6b9f8 → 0x21b150) + recursos reservados; só com autorização.
+  + integração do T-8 (`AG/T8_APROVADO_V5_26DEZ/`, EBOOT com desvio 0x6b9f8 → 0x21b150) + recursos reservados; só com autorização.
 * **D2 ISO de teste consolidada:** montar o 22NOV_aq a partir de `RESERVA_22NOV_aq.tsv` → A3 → `construir.py --base-jp …` (D2) → `--hud`;
-  procedimentos: `ISO_EXP_D2_07DEZ/LEIA-ME.md`, `PLANO_ISO_TESTE_D2_POS_A6_06DEZ.md` §5, `T8_APROVADO_V4_17DEZ/`.
+  procedimentos: `ISO_EXP_D2_07DEZ/LEIA-ME.md`, `PLANO_ISO_TESTE_D2_POS_A6_06DEZ.md` §5, `T8_APROVADO_V5_26DEZ/`.
 * A reprodutibilidade das ISOs de teste está registrada nos LEIA-ME de cada uma (md5 esperados); compare com a §3.3.
 
 ## 13. Site público (GitHub Pages) — restaurar no futuro
@@ -422,3 +422,4 @@ python3 traducao/PREPARACAO_FINAL_21NOV/ferramenta_a3/testes_a3.py   # A3 (usa b
 5. `T-7`, `T-9`, `T-10`, `T-11` e os 2 títulos da Issue #2 (`_KIFK_0037A`/5921 e `_LTAM_0002A`/6105): encerrados e aplicados no fonte em 26/12 (**25/28 — 89%** na lista oficial; restam no ambiente local: `E-1`/`P04`, `E-2`/`AG08`, `L-1`, reconstrução de OBJ em memória, manifesto `22NOV_aq`/build e PPSSPP).
 6. Frente gráfica: encerrada no fonte em 26/12 (grupos **19/19 — 100%**, texturas **585/585 — 100%**), com o `bd_tmenu` D1/D2 por último (`traducao/AUDITORIA_GLOBAL_06DEZ/BD_TMENU_LETTERING_EN_APROVADO_26DEZ/`); restam o manifesto `22NOV_aq`, o build e o PPSSPP.
 7. Balão "página" da Lista O.R.E. (`sg_page`, D1/D2): refeito com as letras do original e aprovado em 26/12 (`traducao/AUDITORIA_GLOBAL_06DEZ/SG_PAGE_LETRAS_ORIGINAIS_APROVADO_26DEZ/`); já na `RESERVA_22NOV_aq.tsv`; falta o PPSSPP.
+8. T-8 v5: reticências de 18 Dicas do D1 (26 trocas, mesmas quebras), aprovadas em 26/12 (`traducao/AUDITORIA_GLOBAL_06DEZ/T8_APROVADO_V5_26DEZ/`); entram no `envpsp.tsv` oficial com `--aplicar`, na etapa local; falta o PPSSPP.

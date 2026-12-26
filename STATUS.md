@@ -1,8 +1,14 @@
 # STATUS — Oreimo PT-BR
 
+> **26/12/2026 — Reticências de 18 Dicas do D1 padronizadas (T-8 v5, aprovado pelo Mike):**
+> - 26 trocas de `......` para `...` no meio e no fim das frases; nenhuma palavra e nenhuma quebra de linha mudou. Referência vigente do T-8: `traducao/AUDITORIA_GLOBAL_06DEZ/T8_APROVADO_V5_26DEZ/`; a `T8_APROVADO_V4_17DEZ/` fica intacta, como histórico. D2, layout e patch do EBOOT são os da v4.
+> - `testes/teste_t8_dicas_aprovado.py` e `t8_integrar_build_17dez.py` leem a v5. Os `envpsp.tsv` oficiais não mudaram: os textos entram com `--aplicar`, na etapa local.
+> - Registro: item `T-8 v5` em `APROVACOES_EDITORIAIS_D1.tsv`. Backup: `traducao/PREPARACAO_FINAL_21NOV/_HISTORICO/T8_V5_RETICENCIAS_DICAS_D1_26DEZ/`.
+> - Falta na etapa local: `--aplicar`, patch do EBOOT do D1, build, o teste do T-8 com a ISO e o PPSSPP.
+
 > **26/12/2026 — Balão "página" da Lista O.R.E. (`sg_page`, D1 e D2) refeito com as letras do "page" original e aprovado pelo Mike:**
 > - `traducao/AUDITORIA_GLOBAL_06DEZ/SG_PAGE_LETRAS_ORIGINAIS_APROVADO_26DEZ/`. `RESERVA_22NOV_aq.tsv`: 2 linhas novas (327 de dados). O manifesto `22NOV_ap` não mudou e nenhuma ISO foi gerada.
-> - Tela Instalar: "Troca concluída." e "Pressione um botão" mantidos por decisão do Mike (não reabrir). As 17 Dicas do D1 com "......" aguardam decisão separada, sem reabrir o T-8.
+> - Tela Instalar: "Troca concluída." e "Pressione um botão" mantidos por decisão do Mike (não reabrir). As Dicas do D1 com "......" foram resolvidas no mesmo dia (T-8 v5, acima).
 > - Falta ver no PPSSPP, nos dois discos, na Lista O.R.E.
 
 > **26/12/2026 — Rodapés de comando padronizados nos dois discos (aprovado pelo Mike e aplicado no fonte; falta ver no jogo):**

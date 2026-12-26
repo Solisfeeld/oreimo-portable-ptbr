@@ -4,6 +4,10 @@ Tradução brasileira nova de *Ore no Imouto ga Konna ni Kawaii Wake ga Nai
 Portable ga Tsuzuku Wake ga Nai*, **a partir do japonês**. Leia antes de agir:
 `STATUS.md` (onde paramos), `FORMATOS.md` (formatos), `GLOSSARIO.md` (estilo).
 
+> **26/12/2026 — T-8 v5: reticências de 18 Dicas do D1** (26 trocas `......` → `...`, mesmas quebras), aprovado. Referência vigente do T-8:
+> `traducao/AUDITORIA_GLOBAL_06DEZ/T8_APROVADO_V5_26DEZ/` (a v4 fica como histórico, intacta); o teste e o integrador do T-8 já leem a v5. Os `envpsp.tsv`
+> oficiais só mudam no `--aplicar`, na etapa local.
+
 > **26/12/2026 — Balão "página" da Lista O.R.E. (`sg_page`, D1 e D2)** refeito com as letras do original, aprovado e na `RESERVA_22NOV_aq.tsv`:
 > `traducao/AUDITORIA_GLOBAL_06DEZ/SG_PAGE_LETRAS_ORIGINAIS_APROVADO_26DEZ/`. Tela Instalar mantida ("Troca concluída."). Falta conferir no PPSSPP.
 
