@@ -156,6 +156,7 @@ p { margin: 0 0 1em; }
 .controles tbody tr:last-child > * { border-bottom: 0; }
 .controles thead th { color: var(--rosa-escuro); font-size: .92rem; }
 .controles tbody th { font-weight: 800; white-space: nowrap; padding-right: 26px; }
+.controles tbody td:nth-child(2) { white-space: nowrap; padding-right: 26px; }
 .nota { margin: 18px 0 0; color: var(--texto-suave); }
 
 /* Perguntas */
@@ -213,6 +214,7 @@ details p { margin: 0; padding: 0 20px 18px; color: var(--texto-suave); }
   .controles th, .controles td { display: block; padding: 0; border: 0; }
   .controles td { margin-top: 6px; }
   .controles td:empty { display: none; }
-  .controles td:nth-child(2)::before { content: "História: "; font-weight: 800; }
-  .controles td:nth-child(3)::before { content: "Menus: "; font-weight: 800; }
+  .controles td:nth-child(2)::before { content: "Tecla no PC: "; font-weight: 800; }
+  .controles td:nth-child(3)::before { content: "História: "; font-weight: 800; }
+  .controles td:nth-child(4)::before { content: "Menus: "; font-weight: 800; }
 }
