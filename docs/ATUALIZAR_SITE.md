@@ -25,10 +25,10 @@ Para atualizar um download:
 
 Endereços atuais:
 
-* Disco 1: versão anterior, `https://archive.org/download/oreimo-portable-ga-tsuzuku-ptbr/Oreimo_Disco1_PTBR.iso`; o link da versão nova entra na próxima atualização.
-* Disco 2: ainda sem link.
+* Disco 1: `https://archive.org/download/oreimo-portable-ga-tsuzuku-ptbr/Oreimo_Disco1_PTBR.iso`
+* Disco 2: `https://archive.org/download/oreimo-portable-ga-tsuzuku-ptbr/Oreimo_Disco2_PTBR.iso`
 
-Os endereços aparecem no `README.md` (seção Download), em `site/index.html` (seção `downloads`) e neste arquivo. Ao trocar, reveja também os textos "em breve" de `docs/USO.md`, `docs/PATCH.md` e das perguntas frequentes.
+Os endereços aparecem no `README.md` (seção Download), em `site/index.html` (seção `downloads`) e neste arquivo. Ao trocar, atualize também os MD5s nesses dois lugares, os dados de `docs/PATCH.md`, `docs/USO.md` e as perguntas frequentes.
 
 ## Regras
 

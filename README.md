@@ -19,11 +19,14 @@ Feita direto do japonês, com as vozes e músicas originais preservadas.
 
 ## 📥 Download
 
-**Os links da versão nova dos dois discos entram aqui em breve.**
+| Disco | Download | Tamanho | MD5 |
+|---|---|---|---|
+| **Disco 1** | **[BAIXAR DISCO 1](https://archive.org/download/oreimo-portable-ga-tsuzuku-ptbr/Oreimo_Disco1_PTBR.iso)** | 1,7 GB | `d3ce9e0dc76e233200412d86c40ff159` |
+| **Disco 2** | **[BAIXAR DISCO 2](https://archive.org/download/oreimo-portable-ga-tsuzuku-ptbr/Oreimo_Disco2_PTBR.iso)** | 1,5 GB | `4be3f69fdbf7a0a8c07df40682c5cf0b` |
 
-Enquanto isso, a versão anterior do Disco 1 continua no ar: **[BAIXAR DISCO 1 — VERSÃO ANTERIOR](https://archive.org/download/oreimo-portable-ga-tsuzuku-ptbr/Oreimo_Disco1_PTBR.iso)**
+Também na [página do projeto no Internet Archive](https://archive.org/details/oreimo-portable-ga-tsuzuku-ptbr). O MD5 serve para conferir se o arquivo baixou inteiro.
 
-Quem já tem o Disco 1 deve baixar de novo quando o link novo sair: a versão nova traz correções.
+Quem baixou o Disco 1 antes de 29/12/2026 deve baixar de novo: a versão atual traz correções.
 
 ## 🕹️ Como jogar
 

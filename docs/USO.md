@@ -2,13 +2,13 @@
 
 ## Para jogar
 
-**A tradução dos dois discos está concluída. Os links da versão nova, no Internet Archive, entram em breve no [README](../README.md#-download).**
+**A tradução dos dois discos está concluída. Os links, no Internet Archive, estão no [README](../README.md#-download).**
 
 1. Baixe a ISO do Disco 1 (`Oreimo_Disco1_PTBR.iso`, cerca de 1,7 GB) e a do Disco 2 (`Oreimo_Disco2_PTBR.iso`, cerca de 1,5 GB).
 2. Abra o PPSSPP.
 3. Comece pelo Disco 1 e depois abra o Disco 2. Os botões estão em [Controles](../README.md#%EF%B8%8F-controles).
 
-Textos em português brasileiro e áudio original em japonês. Quem já tem o Disco 1 deve baixar a versão nova, que traz correções.
+Textos em português brasileiro e áudio original em japonês. Quem baixou o Disco 1 antes de 29/12/2026 deve baixar de novo: a versão atual traz correções.
 
 As ISOs não estão no Git nem no GitHub Pages. Não há patch independente ou instalador de patch; nenhuma ferramenta abaixo é necessária para jogar.
 

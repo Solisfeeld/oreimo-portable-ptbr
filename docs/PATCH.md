@@ -1,13 +1,13 @@
 # Distribuição dos dois discos: situação
 
-**Situação em 28/12/2026: as ISOs dos dois discos estão prontas e os links entram em breve no [README](../README.md#-download). Não há patch independente nem instalador de patch.**
+**Situação em 29/12/2026: as ISOs dos dois discos estão disponíveis, com os links no [README](../README.md#-download). Não há patch independente nem instalador de patch.**
 
-Dados da versão nova, para conferir o arquivo baixado:
+Dados da versão atual, para conferir o arquivo baixado:
 
 | arquivo | bytes | MD5 | SHA-256 |
 |---|---|---|---|
-| `Oreimo_Disco1_PTBR.iso` | 1.697.132.544 | `5c9ad4bede7f2f0a8339f2a733f9360f` | `cae8b34d5af2725c067af63dcd568cbdcf8501f22218c647c4da4cce2be7bd1c` |
-| `Oreimo_Disco2_PTBR.iso` | 1.502.027.776 | `b7373ce0e5d501e1014dc622eb9e3d67` | `057176810129453bfbf32cf7eb206e232ed0c6fe51eef914f128def11f7a75d7` |
+| `Oreimo_Disco1_PTBR.iso` | 1.697.132.544 | `d3ce9e0dc76e233200412d86c40ff159` | `2ceb699deff032aedb2638976e988d584fd255d6c8ca8bfc15f6c496c5676ec3` |
+| `Oreimo_Disco2_PTBR.iso` | 1.502.027.776 | `4be3f69fdbf7a0a8c07df40682c5cf0b` | `bfa09db44f1a0f7ca4c94aaf994efbbfca8a6b8cc5d385da6d9a5a3be33fa03f` |
 
 A versão anterior do Disco 1 (MD5 `53eab2987b900657fc51d702f92518aa`) foi substituída.
 

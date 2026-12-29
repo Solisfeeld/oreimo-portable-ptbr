@@ -1,11 +1,13 @@
 # Histórico de versões
 
-## Não lançado
+## 29/12/2026: os dois discos em português
 
+* ISOs dos Discos 1 e 2 disponíveis no Internet Archive. Links no [README](README.md#-download); tamanhos e hashes em [docs/PATCH.md](docs/PATCH.md).
 * Disco 2 concluído: 269 cenas, menus e imagens em português, para jogar no PPSSPP.
 * Disco 1 atualizado. Correções principais: uma escolha de Record que levava à cena errada; travamento ao trocar de página na Lista de cenas; sombras escuras em volta de algumas imagens.
 * Nos dois discos: títulos longos passam em letreiro, sem corte nem reticências; data dos saves em DD/MM/AAAA; letras mais fáceis de ler.
 * Nos dois discos: menus, balões, botões e placar sem traços nem cortes em alta resolução; "pressione start", degradês dos letreiros e rótulos dos Extras mais próximos do original.
+* Nos dois discos: ícone animado da tela de carregamento sem riscos em alta resolução.
 * Seção Controles no site e no README, com um diagrama do PSP, as teclas padrão do PPSSPP no PC e a função de cada uma.
 * Perguntas frequentes e documentação pública atualizadas para distinguir a ISO disponível de um patch independente, que não existe.
 * Site e README com a capa oficial do jogo, galeria de capturas reais e textos voltados aos jogadores.
