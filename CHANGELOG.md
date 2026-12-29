@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## v7 (29/12/2026): letreiros da Conversa a Dois
+
+* Três letreiros com novo desenho das letras: "Início da Conversa a Dois", "Fim da Conversa a Dois" e "Fuga de emergência!?". Eles aparecem nas Conversas a Dois do Disco 1.
+* A arte nova está nas ISOs dos dois discos. Textos, vozes e o resto do jogo não mudaram.
+* Novos tamanhos e hashes em [docs/PATCH.md](docs/PATCH.md).
+
 ## 29/12/2026: os dois discos em português
 
 * ISOs dos Discos 1 e 2 disponíveis no Internet Archive. Links no [README](README.md#-download); tamanhos e hashes em [docs/PATCH.md](docs/PATCH.md).

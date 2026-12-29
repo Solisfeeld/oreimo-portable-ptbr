@@ -19,10 +19,10 @@ Feita direto do japonês, com as vozes e músicas originais preservadas.
 
 ## 📥 Download
 
-| Disco | Download | Tamanho | MD5 |
+| Disco | Download | Tamanho | MD5 (v7) |
 |---|---|---|---|
-| **Disco 1** | **[BAIXAR DISCO 1](https://archive.org/download/oreimo-portable-ga-tsuzuku-ptbr/Oreimo_Disco1_PTBR.iso)** | 1,7 GB | `d3ce9e0dc76e233200412d86c40ff159` |
-| **Disco 2** | **[BAIXAR DISCO 2](https://archive.org/download/oreimo-portable-ga-tsuzuku-ptbr/Oreimo_Disco2_PTBR.iso)** | 1,5 GB | `4be3f69fdbf7a0a8c07df40682c5cf0b` |
+| **Disco 1** | **[BAIXAR DISCO 1](https://archive.org/download/oreimo-portable-ga-tsuzuku-ptbr/Oreimo_Disco1_PTBR.iso)** | 1,7 GB | `f7eaa44566993ea297ed0ace9951f9a8` |
+| **Disco 2** | **[BAIXAR DISCO 2](https://archive.org/download/oreimo-portable-ga-tsuzuku-ptbr/Oreimo_Disco2_PTBR.iso)** | 1,5 GB | `48dab9815b429f8eb5465bfed77badfa` |
 
 Também na [página do projeto no Internet Archive](https://archive.org/details/oreimo-portable-ga-tsuzuku-ptbr). O MD5 serve para conferir se o arquivo baixou inteiro.
 
