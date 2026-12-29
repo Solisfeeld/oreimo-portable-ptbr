@@ -43,12 +43,12 @@ Em **Opções**, "Pular texto" e "Pular com R" (tecla W) definem se o jogo pula 
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="site/assets/capturas/disco1-titulo.jpg" alt="Tela de título do Disco 1 em português, com Manami"><br><b>Disco 1: tela de título</b></td>
-<td align="center" width="50%"><img src="site/assets/capturas/disco1-conversa-a-dois.jpg" alt="Conversa a Dois com Kirino no Disco 1, com um balão de réplica em português"><br><b>Disco 1: Conversa a Dois</b></td>
+<td align="center" width="50%"><img src="site/assets/capturas/disco1-conversa-a-dois.jpg" alt="Conversa a Dois com Kirino no Disco 1, com um balão de réplica em português"><br><b>Disco 1: Conversa a Dois com a Kirino</b></td>
+<td align="center" width="50%"><img src="site/assets/capturas/disco1-manami.jpg" alt="Diálogo em português com Manami no parque, no Disco 1"><br><b>Disco 1: diálogo com a Manami</b></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="site/assets/capturas/disco2-titulo.jpg" alt="Tela de título do Disco 2 em português, com Kirino"><br><b>Disco 2: tela de título</b></td>
-<td align="center" width="50%"><img src="site/assets/capturas/disco2-conversa-a-dois.jpg" alt="Conversa a Dois com Sena no Disco 2, com um balão de réplica em português"><br><b>Disco 2: Conversa a Dois</b></td>
+<td align="center" width="50%"><img src="site/assets/capturas/disco2-conversa-a-dois.jpg" alt="Conversa a Dois com Sena no Disco 2, com um balão de réplica em português"><br><b>Disco 2: Conversa a Dois com a Sena</b></td>
+<td align="center" width="50%"><img src="site/assets/capturas/disco2-kuroneko.jpg" alt="Diálogo em português com Kuroneko no fliperama, no Disco 2"><br><b>Disco 2: Kuroneko no fliperama</b></td>
 </tr>
 </table>
 
