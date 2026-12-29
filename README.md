@@ -26,8 +26,6 @@ Feita direto do japonês, com as vozes e músicas originais preservadas.
 
 Também na [página do projeto no Internet Archive](https://archive.org/details/oreimo-portable-ga-tsuzuku-ptbr). O MD5 serve para conferir se o arquivo baixou inteiro.
 
-Quem baixou o Disco 1 antes de 29/12/2026 deve baixar de novo: a versão atual traz correções.
-
 ## 🕹️ Como jogar
 
 1. Baixe as ISOs dos dois discos.

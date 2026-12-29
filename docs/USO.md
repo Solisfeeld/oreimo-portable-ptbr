@@ -8,7 +8,7 @@
 2. Abra o PPSSPP.
 3. Comece pelo Disco 1 e depois abra o Disco 2. Os botões estão em [Controles](../README.md#%EF%B8%8F-controles).
 
-Textos em português brasileiro e áudio original em japonês. Quem baixou o Disco 1 antes de 29/12/2026 deve baixar de novo: a versão atual traz correções.
+Textos em português brasileiro e áudio original em japonês.
 
 As ISOs não estão no Git nem no GitHub Pages. Não há patch independente ou instalador de patch; nenhuma ferramenta abaixo é necessária para jogar.
 
