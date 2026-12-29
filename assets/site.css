@@ -150,13 +150,6 @@ p { margin: 0 0 1em; }
 /* Controles */
 .diagrama { display: block; margin-bottom: 26px; }
 .diagrama img { width: 100%; border-radius: var(--raio); box-shadow: 0 10px 26px rgba(90, 40, 70, .12); }
-.tabela-caixa { background: #fff; border-radius: var(--raio); padding: 6px 20px; box-shadow: 0 10px 26px rgba(90, 40, 70, .1); }
-.controles { width: 100%; border-collapse: collapse; text-align: left; }
-.controles th, .controles td { padding: 12px 14px 12px 0; border-bottom: 1px dashed #e7d4c2; vertical-align: middle; }
-.controles tbody tr:last-child > * { border-bottom: 0; }
-.controles thead th { color: var(--rosa-escuro); font-size: .92rem; }
-.controles tbody th { font-weight: 800; white-space: nowrap; padding-right: 26px; }
-.controles tbody td:nth-child(2) { white-space: nowrap; padding-right: 26px; }
 .nota { margin: 18px 0 0; color: var(--texto-suave); }
 
 /* Perguntas */
@@ -208,13 +201,4 @@ details p { margin: 0; padding: 0 20px 18px; color: var(--texto-suave); }
   .pacotes, .pacotes-dois, .passos, .precisa, .galeria { grid-template-columns: 1fr; }
   .acoes .botao { flex: 1 1 100%; }
   .ficha div { grid-template-columns: 1fr; gap: 0; }
-  .controles thead { display: none; }
-  .controles tr { display: block; padding: 14px 0; border-bottom: 1px dashed #e7d4c2; }
-  .controles tbody tr:last-child { border-bottom: 0; }
-  .controles th, .controles td { display: block; padding: 0; border: 0; }
-  .controles td { margin-top: 6px; }
-  .controles td:empty { display: none; }
-  .controles td:nth-child(2)::before { content: "Tecla no PC: "; font-weight: 800; }
-  .controles td:nth-child(3)::before { content: "História: "; font-weight: 800; }
-  .controles td:nth-child(4)::before { content: "Menus: "; font-weight: 800; }
 }
