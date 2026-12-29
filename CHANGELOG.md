@@ -6,7 +6,7 @@
 * Disco 1 atualizado. Correções principais: uma escolha de Record que levava à cena errada; travamento ao trocar de página na Lista de cenas; sombras escuras em volta de algumas imagens.
 * Nos dois discos: títulos longos passam em letreiro, sem corte nem reticências; data dos saves em DD/MM/AAAA; letras mais fáceis de ler.
 * Nos dois discos: menus, balões, botões e placar sem traços nem cortes em alta resolução; "pressione start", degradês dos letreiros e rótulos dos Extras mais próximos do original.
-* Seção Controles no site e no README, com um diagrama do PSP e a função de cada botão; tabela detalhada no site.
+* Seção Controles no site e no README, com um diagrama do PSP, as teclas padrão do PPSSPP no PC e a função de cada uma; tabela detalhada no site.
 * Perguntas frequentes e documentação pública atualizadas para distinguir a ISO disponível de um patch independente, que não existe.
 * Site e README com a capa oficial do jogo, galeria de capturas reais e textos voltados aos jogadores.
 * Limitações conhecidas e detalhes técnicos movidos para `docs/`.

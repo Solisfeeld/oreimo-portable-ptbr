@@ -34,10 +34,10 @@ Quem já tem o Disco 1 deve baixar de novo quando o link novo sair: a versão no
 ## 🎛️ Controles
 
 <div align="center">
-<a href="site/assets/controles-psp.svg"><img src="site/assets/controles-psp.svg" alt="Desenho de um PSP com um traço saindo de cada botão até a função dele no jogo" width="100%"></a>
+<a href="site/assets/controles-psp.svg"><img src="site/assets/controles-psp.svg" alt="Desenho de um PSP com um traço saindo de cada botão até a tecla do PC e a função dela no jogo" width="100%"></a>
 </div>
 
-Em **Opções**, "Pular texto" e "Pular com R" definem se o jogo pula tudo ou só o que você já leu. No PPSSPP, veja ou troque as teclas em Configurações → Controles.
+Em **Opções**, "Pular texto" e "Pular com R" (tecla W) definem se o jogo pula tudo ou só o que você já leu. As teclas são as padrão do PPSSPP no PC; para trocar, abra Configurações → Controles → Mapeamento dos controles.
 
 ## 🎮 Imagens da tradução
 
