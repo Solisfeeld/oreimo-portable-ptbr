@@ -41,10 +41,16 @@ Em **Opções**, "Pular texto" e "Pular com R" (tecla W) definem se o jogo pula 
 
 ## 🎮 Imagens da tradução
 
-<div align="center">
-<img src="site/assets/capturas/conversa-a-dois.jpg" alt="Conversa a Dois com Kirino e um balão de réplica em português" width="48%"> <img src="site/assets/capturas/titulo.jpg" alt="Tela de título em português" width="48%">
-<img src="site/assets/capturas/opcoes.jpg" alt="Tela de Opções traduzida" width="48%"> <img src="site/assets/capturas/extras.jpg" alt="Menu de Extras em português" width="48%">
-</div>
+<table>
+<tr>
+<td align="center" width="50%"><img src="site/assets/capturas/disco1-titulo.jpg" alt="Tela de título do Disco 1 em português, com Manami"><br><b>Disco 1: tela de título</b></td>
+<td align="center" width="50%"><img src="site/assets/capturas/disco1-conversa-a-dois.jpg" alt="Conversa a Dois com Kirino no Disco 1, com um balão de réplica em português"><br><b>Disco 1: Conversa a Dois</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="site/assets/capturas/disco2-titulo.jpg" alt="Tela de título do Disco 2 em português, com Kirino"><br><b>Disco 2: tela de título</b></td>
+<td align="center" width="50%"><img src="site/assets/capturas/disco2-conversa-a-dois.jpg" alt="Conversa a Dois com Sena no Disco 2, com um balão de réplica em português"><br><b>Disco 2: Conversa a Dois</b></td>
+</tr>
+</table>
 
 ## ✨ Conteúdo traduzido
 
