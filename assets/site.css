@@ -89,7 +89,7 @@ p { margin: 0 0 1em; }
 .botao-espera, .botao-espera:hover { background: #ece6ef; color: var(--texto-suave); transform: none; }
 .botao-escuro { background: var(--tinta); color: #fff; }
 .capa-caixa { position: relative; margin: 0; justify-self: center; width: min(340px, 100%); perspective: 1400px; }
-.capa-caixa img { position: relative; width: 100%; border-radius: 6px; box-shadow: -14px 0 0 -2px #d9dbe3, -15px 2px 0 -2px #8b8f9c, 0 26px 50px rgba(0, 0, 0, .55); transform: rotateY(-13deg); transition: transform .4s ease; }
+.capa-caixa img { position: relative; width: 100%; border-radius: 6px; box-shadow: 0 26px 50px rgba(0, 0, 0, .55); transform: rotateY(-13deg); transition: transform .4s ease; }
 .capa-caixa:hover img { transform: rotateY(-4deg); }
 
 /* Faixa de números */
