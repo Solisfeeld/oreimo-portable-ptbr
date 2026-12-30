@@ -1,5 +1,14 @@
 # Histórico de versões
 
+## v8 (30/12/2026): acentos, botões e letreiros sem cortes
+
+* Nos dois discos: as letras maiúsculas com acento (É, Á, Ó, Ã e as outras) aparecem inteiras, sem corte em cima.
+* Nos dois discos: os botões de Sim e Não e as barras de volume das Opções aparecem com a base inteira, sem o risco no "50%".
+* Nos dois discos: a estrela dos letreiros "Início da Conversa a Dois" e "Fim da Conversa a Dois" aparece com a ponta inteira.
+* Disco 2: o círculo do ícone pequeno "Instinto" não sai mais cortado embaixo.
+* Textos, vozes, músicas e o resto do jogo não mudaram.
+* Novos hashes em [docs/PATCH.md](docs/PATCH.md).
+
 ## v7 (29/12/2026): letreiros da Conversa a Dois
 
 * Três letreiros com novo desenho das letras: "Início da Conversa a Dois", "Fim da Conversa a Dois" e "Fuga de emergência!?". Eles aparecem nas Conversas a Dois do Disco 1.

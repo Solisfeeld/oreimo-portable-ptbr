@@ -19,7 +19,7 @@ Os dois discos têm ISO hospedada externamente; não há patch independente. O e
 Para atualizar um download:
 
 1. Confirme que o arquivo está acessível publicamente e que nome, tamanho e metadados correspondem ao arquivo aprovado.
-2. Mantenha o botão da seção `id="downloads"` como link HTML normais para a URL direta do arquivo. Não dependa de `download` entre domínios nem de JavaScript para iniciar o download.
+2. Mantenha o botão da seção `id="downloads"` como link HTML normal para a URL direta do arquivo. Não dependa de `download` entre domínios nem de JavaScript para iniciar o download.
 3. Atualize os selos, a seção `id="instalacao"`, as perguntas frequentes e o `README.md` com o mesmo endereço e estado.
 4. Verifique o layout em computador e celular e acompanhe o workflow e o site público depois do push.
 
@@ -28,7 +28,7 @@ Endereços atuais:
 * Disco 1: `https://archive.org/download/oreimo-portable-ga-tsuzuku-ptbr/Oreimo_Disco1_PTBR.iso`
 * Disco 2: `https://archive.org/download/oreimo-portable-ga-tsuzuku-ptbr/Oreimo_Disco2_PTBR.iso`
 
-Os endereços aparecem no `README.md` (seção Download), em `site/index.html` (seção `downloads`) e neste arquivo. Ao trocar, atualize também os MD5s nesses dois lugares, os dados de `docs/PATCH.md`, `docs/USO.md` e as perguntas frequentes.
+Os endereços aparecem no `README.md` (seção Download), em `site/index.html` (seção `downloads`) e neste arquivo. Ao trocar, atualize também os dados de `docs/PATCH.md`, onde ficam o MD5 e o SHA-256, `docs/USO.md` e as perguntas frequentes. O site e o `README.md` não mostram MD5 nem número de versão.
 
 ## Regras
 
