@@ -2,14 +2,14 @@
 
 **Situação em 30/12/2026: as ISOs dos dois discos estão disponíveis, com os links no [README](../README.md#-download). Não há patch independente nem instalador de patch.**
 
-Dados da versão atual (v8), para conferir o arquivo baixado:
+Dados da versão atual (v9), para conferir o arquivo baixado:
 
 | arquivo | bytes | MD5 | SHA-256 |
 |---|---|---|---|
-| `Oreimo_Disco1_PTBR.iso` | 1.697.382.400 | `c5d592d3ff9f7682f1289faa35b48a0f` | `1e56ea31b0ccb219bc1a31e09f2f933d5a8ca2c1c230ecd659343435fd4562e6` |
-| `Oreimo_Disco2_PTBR.iso` | 1.502.027.776 | `3ab5060e320f40b0bfab94ca258e21a9` | `ff66ea47dd45b3ec54606d6681ef62ac98b0bea8add678e5b330b34bd71556fb` |
+| `Oreimo_Disco1_PTBR.iso` | 1.697.382.400 | `1e4257353a9c676bbfd780e365798f41` | `f50a3a40b37f64a57c6887562ad0495c6f97b96ba6f17c3b28dfad00f5b0ed7a` |
+| `Oreimo_Disco2_PTBR.iso` | 1.502.027.776 | `13d731db471ab57624a6c99b6dce134a` | `9d639a523b805fedb0900590e124520fafdf41a1c1a031e98bc303860a80bb00` |
 
-Versões anteriores, já substituídas: v7 (MD5 `f7eaa44566993ea297ed0ace9951f9a8` no Disco 1 e `48dab9815b429f8eb5465bfed77badfa` no Disco 2), v6 (MD5 `d3ce9e0dc76e233200412d86c40ff159` no Disco 1 e `4be3f69fdbf7a0a8c07df40682c5cf0b` no Disco 2) e a primeira do Disco 1 (MD5 `53eab2987b900657fc51d702f92518aa`).
+Versões anteriores, já substituídas: v8 (MD5 `c5d592d3ff9f7682f1289faa35b48a0f` no Disco 1 e `3ab5060e320f40b0bfab94ca258e21a9` no Disco 2), v7 (MD5 `f7eaa44566993ea297ed0ace9951f9a8` no Disco 1 e `48dab9815b429f8eb5465bfed77badfa` no Disco 2), v6 (MD5 `d3ce9e0dc76e233200412d86c40ff159` no Disco 1 e `4be3f69fdbf7a0a8c07df40682c5cf0b` no Disco 2) e a primeira do Disco 1 (MD5 `53eab2987b900657fc51d702f92518aa`).
 
 A primeira análise mostrou que a versão traduzida dependia de arquivos do patch inglês. As versões atuais dos dois discos partem da base japonesa e deixam de usar esses arquivos, com uma exceção decidida pelo projeto: a fonte.
 

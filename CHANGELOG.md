@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## v9 (30/12/2026): aviso da Pulseira e ícone "Instinto"
+
+* Disco 1: o "Pegou!" do aviso da palavra-chave "Pulseira" tem novo desenho, com altura, largura e posição proporcionais às do original japonês.
+* Disco 2: o ícone pequeno "Instinto" não tem mais o ponto azulado ao lado da letra "I".
+* O resto do jogo não mudou.
+* Novos hashes em [docs/PATCH.md](docs/PATCH.md).
+
 ## v8 (30/12/2026): acentos, botões e letreiros sem cortes
 
 * Nos dois discos: as letras maiúsculas com acento (É, Á, Ó, Ã e as outras) aparecem inteiras, sem corte em cima.
