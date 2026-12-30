@@ -86,7 +86,6 @@ p { margin: 0 0 1em; }
 .botao:hover { transform: translateY(-2px); }
 .botao-principal { background: var(--rosa); color: #fff; box-shadow: 0 8px 22px rgba(255, 61, 127, .4); }
 .botao-secundario { background: transparent; color: #fff; box-shadow: inset 0 0 0 2px #fff; }
-.pacote .md5 { font-size: .8rem; color: var(--texto-suave); overflow-wrap: anywhere; }
 .botao-espera, .botao-espera:hover { background: #ece6ef; color: var(--texto-suave); transform: none; }
 .botao-escuro { background: var(--tinta); color: #fff; }
 .capa-caixa { position: relative; margin: 0; justify-self: center; width: min(340px, 100%); perspective: 1400px; }
