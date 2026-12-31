@@ -1,5 +1,15 @@
 # Histórico de versões
 
+## v10 (31/12/2026): Histórico, O.R.E. já vistos e tela Opções
+
+* Nos dois discos: o Histórico com a página cheia não some nem trava mais ao abrir a caixa que pergunta se você quer voltar para a fala.
+* Nos dois discos: as opções de O.R.E. já vistas agora ficam registradas em 10 pontos que falhavam, 4 no Disco 1 e 6 no Disco 2. Seu progresso salvo continua valendo; nesses pontos, o registro aparece depois que você passar por eles de novo.
+* Nos dois discos: na tela Opções, os números, os sinais de "-" e "+", os botões e as barras de volume estão alinhados e inteiros.
+* Nos dois discos: o botão de Sim e Não da tela Instalar está alinhado.
+* Nos dois discos: dois ajustes de texto na instalação, um espaço que faltava depois de "Progresso:" e uma palavra repetida no aviso de espaço livre.
+* O resto do jogo não mudou.
+* Novos hashes em [docs/PATCH.md](docs/PATCH.md).
+
 ## v9 (30/12/2026): aviso da Pulseira e ícone "Instinto"
 
 * Disco 1: o "Pegou!" do aviso da palavra-chave "Pulseira" tem novo desenho, com altura, largura e posição proporcionais às do original japonês.
