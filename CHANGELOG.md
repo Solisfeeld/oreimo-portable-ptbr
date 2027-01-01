@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## v13 (01/01/2027): descrição de "Sair" e botão "Repetir", nos dois discos
+
+* Nos dois discos: a descrição de "Sair" no Menu Sistema volta a ser "Volta para a tela de título.". O nome do item continua "Sair".
+* Nos dois discos: no menu de fim de fase do Quebra-blocos, some o risco horizontal que podia aparecer embaixo do botão "Repetir", selecionado ou não. Os outros botões não mudam.
+* Site do projeto: ícones em PNG e ICO e ícone para a tela de início do iPhone e do iPad.
+* O resto do jogo não mudou.
+* Novos hashes em [docs/PATCH.md](docs/PATCH.md).
+
 ## v12 (01/01/2027): "Sair" no Menu Sistema, nos dois discos
 
 * Nos dois discos: o último item do Menu Sistema, que abre com START durante a história, passa de "Título" para "Sair". A descrição ao lado também foi ajustada para acompanhar o original japonês.
