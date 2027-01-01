@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## v12 (01/01/2027): "Sair" no Menu Sistema, nos dois discos
+
+* Nos dois discos: o último item do Menu Sistema, que abre com START durante a história, passa de "Título" para "Sair". A descrição ao lado também foi ajustada para acompanhar o original japonês.
+* O botão "Título" da pausa do minijogo Quebra-blocos continua igual.
+* O resto do jogo não mudou.
+* Novos hashes em [docs/PATCH.md](docs/PATCH.md).
+
 ## v11 (01/01/2027): letreiros "Missão" do Quebra-blocos, só no Disco 2
 
 * Disco 2: os quatro letreiros do minijogo Quebra-blocos ("Missão Iniciada!", "Missão Cumprida!", "Missão Completa!" e "Missão Fracassada!") têm as bordas mais nítidas, com o contorno e a transparência refeitos. Fonte, tamanho e posição são os mesmos.

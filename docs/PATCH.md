@@ -2,14 +2,14 @@
 
 **Situação em 01/01/2027: as ISOs dos dois discos estão disponíveis, com os links no [README](../README.md#-download). Não há patch independente nem instalador de patch.**
 
-Dados da versão atual (v11), para conferir o arquivo baixado. O Disco 1 é o mesmo da v10:
+Dados da versão atual (v12), para conferir o arquivo baixado:
 
 | arquivo | bytes | MD5 | SHA-256 |
 |---|---|---|---|
-| `Oreimo_Disco1_PTBR.iso` | 1.697.382.400 | `c0419e0c2584bc8f40fb0be10ea1195d` | `2e65f724f5e895acf77ad8d6f7d44c15af76ff258953a3cc20682bd96de35f57` |
-| `Oreimo_Disco2_PTBR.iso` | 1.502.027.776 | `0fbd9a94f3f2ecd5caad2f064e6f77f4` | `bcf765757dd78c08a74b958ba73e76c35531bc84d95395401bf828b7ef7746a7` |
+| `Oreimo_Disco1_PTBR.iso` | 1.697.382.400 | `18639d585db66325b0ee18bfcbaac761` | `a126b5218fd90f0583df2931d544ee70ffcfa82869801d20d1bb53efe09e1b50` |
+| `Oreimo_Disco2_PTBR.iso` | 1.502.027.776 | `9785bc5ca5edfa69d6ad738274a6d114` | `d58b6e8485f04a396086443a6f5653a58aebc25f1f29d5b7aa935a369c129e11` |
 
-Versões anteriores, já substituídas: v10 (MD5 `eb70f9bcae791f31777407663a6b738c` no Disco 2; o Disco 1 é o mesmo da v11), v9 (MD5 `1e4257353a9c676bbfd780e365798f41` no Disco 1 e `13d731db471ab57624a6c99b6dce134a` no Disco 2), v8 (MD5 `c5d592d3ff9f7682f1289faa35b48a0f` no Disco 1 e `3ab5060e320f40b0bfab94ca258e21a9` no Disco 2), v7 (MD5 `f7eaa44566993ea297ed0ace9951f9a8` no Disco 1 e `48dab9815b429f8eb5465bfed77badfa` no Disco 2), v6 (MD5 `d3ce9e0dc76e233200412d86c40ff159` no Disco 1 e `4be3f69fdbf7a0a8c07df40682c5cf0b` no Disco 2) e a primeira do Disco 1 (MD5 `53eab2987b900657fc51d702f92518aa`).
+Versões anteriores, já substituídas: v11 (MD5 `c0419e0c2584bc8f40fb0be10ea1195d` no Disco 1 e `0fbd9a94f3f2ecd5caad2f064e6f77f4` no Disco 2), v10 (MD5 `eb70f9bcae791f31777407663a6b738c` no Disco 2; o Disco 1 é o mesmo da v11), v9 (MD5 `1e4257353a9c676bbfd780e365798f41` no Disco 1 e `13d731db471ab57624a6c99b6dce134a` no Disco 2), v8 (MD5 `c5d592d3ff9f7682f1289faa35b48a0f` no Disco 1 e `3ab5060e320f40b0bfab94ca258e21a9` no Disco 2), v7 (MD5 `f7eaa44566993ea297ed0ace9951f9a8` no Disco 1 e `48dab9815b429f8eb5465bfed77badfa` no Disco 2), v6 (MD5 `d3ce9e0dc76e233200412d86c40ff159` no Disco 1 e `4be3f69fdbf7a0a8c07df40682c5cf0b` no Disco 2) e a primeira do Disco 1 (MD5 `53eab2987b900657fc51d702f92518aa`).
 
 A primeira análise mostrou que a versão traduzida dependia de arquivos do patch inglês. As versões atuais dos dois discos partem da base japonesa e deixam de usar esses arquivos, com uma exceção decidida pelo projeto: a fonte.
 
