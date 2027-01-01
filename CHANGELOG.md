@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## v11 (01/01/2027): letreiros "Missão" do Quebra-blocos, só no Disco 2
+
+* Disco 2: os quatro letreiros do minijogo Quebra-blocos ("Missão Iniciada!", "Missão Cumprida!", "Missão Completa!" e "Missão Fracassada!") têm as bordas mais nítidas, com o contorno e a transparência refeitos. Fonte, tamanho e posição são os mesmos.
+* Disco 1: não mudou. O arquivo é idêntico ao da v10, com o mesmo MD5.
+* O resto do jogo não mudou.
+* Novo hash do Disco 2 em [docs/PATCH.md](docs/PATCH.md).
+
 ## v10 (31/12/2026): Histórico, O.R.E. já vistos e tela Opções
 
 * Nos dois discos: o Histórico com a página cheia não some nem trava mais ao abrir a caixa que pergunta se você quer voltar para a fala.
