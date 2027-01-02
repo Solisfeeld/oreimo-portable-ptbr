@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## v14 (02/01/2027): botão "Iniciar" do Quebra-blocos, só no Disco 2
+
+* Disco 2: na tela inicial do Quebra-blocos, a letra "c" do botão "Iniciar" tem o traço uniforme e não escurece mais na parte de baixo, com o botão selecionado ou não. Os outros botões não mudam.
+* Disco 1: não mudou. O arquivo é idêntico ao da v13, com o mesmo MD5.
+* O resto do jogo não mudou.
+* Novo hash do Disco 2 em [docs/PATCH.md](docs/PATCH.md).
+
 ## v13 (01/01/2027): descrição de "Sair" e botão "Repetir", nos dois discos
 
 * Nos dois discos: a descrição de "Sair" no Menu Sistema volta a ser "Volta para a tela de título.". O nome do item continua "Sair".
