@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## v15 (02/01/2027): espaços entre as letras dos botões do Quebra-blocos, nos dois discos
+
+* Nos dois discos: na tela inicial do Quebra-blocos, os espaços entre as letras dos botões "Iniciar", "Ajuda" e "Sair" ficaram uniformes, e cada palavra está no centro do botão, selecionado ou não.
+* O resto do jogo não mudou.
+* Novos hashes em [docs/PATCH.md](docs/PATCH.md).
+
 ## v14 (02/01/2027): botão "Iniciar" do Quebra-blocos, só no Disco 2
 
 * Disco 2: na tela inicial do Quebra-blocos, a letra "c" do botão "Iniciar" tem o traço uniforme e não escurece mais na parte de baixo, com o botão selecionado ou não. Os outros botões não mudam.
