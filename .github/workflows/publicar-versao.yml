@@ -1,23 +1,60 @@
 name: Publicar versão
 
+# Uma nota nova em .github/notas/ (vN.md e vN.titulo) na main publica a versão: cria a tag e a Release e, se a nota da versão
+# anterior já tiver o aviso "Substituída pela", põe o aviso no topo da Release dela. Se a Release já existe, não muda nada.
 on:
   push:
-    tags: ["v*"]
+    branches: [main]
+    paths: [".github/notas/**", ".github/workflows/publicar-versao.yml"]
+  workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: publicar-versao
+  cancel-in-progress: false
+
 jobs:
   publicar:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Criar a Release a partir de .github/notas
+      - name: Publicar a versão mais recente e avisar na anterior
         env:
           GH_TOKEN: ${{ github.token }}
-          VERSAO: ${{ github.ref_name }}
+          GH_REPO: ${{ github.repository }}
         run: |
-          case "$VERSAO" in v0.*) TIPO=--prerelease ;; *) TIPO=--latest ;; esac
-          gh release create "$VERSAO" --verify-tag "$TIPO" \
-            --title "$(cat ".github/notas/$VERSAO.titulo")" \
-            --notes-file ".github/notas/$VERSAO.md"
+          set -euo pipefail
+          cd .github/notas
+          mapfile -t versoes < <(ls | grep -E '^v[0-9]+(\.[0-9]+)*\.md$' | sed 's/\.md$//' | sort -V)
+          nova=${versoes[-1]}
+          anterior=${versoes[-2]:-}
+          test -s "$nova.titulo"
+          if grep -nF '{{' "$nova.md" "$nova.titulo"; then echo "::error::A nota $nova ainda tem marcadores"; exit 1; fi
+
+          existentes=$(gh api --paginate "repos/$GH_REPO/releases" --jq '.[].tag_name')
+          if grep -qxF "$nova" <<< "$existentes"; then
+            echo "$nova: a Release já existe; nada a criar"
+          else
+            gh release create "$nova" --target "$GITHUB_SHA" --latest --title "$(cat "$nova.titulo")" --notes-file "$nova.md"
+          fi
+
+          # O aviso só entra quando a nova já é a mais recente no ar, e só se a anterior ainda não o tiver. O resto do texto fica igual.
+          for i in 1 2 3 4 5 6; do
+            recente=$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)
+            [ "$recente" = "$nova" ] && break
+            sleep 5
+          done
+          [ "$recente" = "$nova" ] || { echo "::error::A mais recente no ar é $recente, não $nova"; exit 1; }
+          [ -n "$anterior" ] && grep -qxF "$anterior" <<< "$existentes" || { echo "Sem Release anterior"; exit 0; }
+          aviso=$(head -n 1 "$anterior.md")
+          [[ "$aviso" == "> **Substituída pela [$nova]("* ]] || { echo "$anterior: a nota não tem aviso para a $nova"; exit 0; }
+          corpo=$(gh api "repos/$GH_REPO/releases/tags/$anterior" --jq .body | tr -d '\r')
+          if [[ "$corpo" == "> **Substituída pela"* ]]; then
+            echo "$anterior: o aviso já está no ar"
+          else
+            printf '%s\n\n%s\n' "$aviso" "$corpo" > "$RUNNER_TEMP/corpo.md"
+            gh release edit "$anterior" --notes-file "$RUNNER_TEMP/corpo.md"
+          fi
